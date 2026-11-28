@@ -1,0 +1,112 @@
+name: Карточки — соответствие шаблонам и автоисправление
+
+# Акционизирует scripts/check_cards.py: карточки базы знаний сверяются с шаблонами
+# своей зоны (структура файла, обязательные поля, enum'ы, v6/v10.1/v11/§12.7),
+# а детерминированные дефекты формата исправляются автоматически:
+#   • push в main / вручную — исправления коммитятся в ту же ветку
+#     от github-actions[bot] с маркером [skip ci] (циклов нет: push от GITHUB_TOKEN
+#     не запускает воркфлоу повторно);
+#   • pull_request — исправления коммитятся в ветку автора (тот же репозиторий);
+#     PR из форка — только отчёт (ветка недоступна для push), исправьте локально:
+#     python3 scripts/check_cards.py --fix;
+#   • ошибки, которые нельзя исправить автоматически (структура, обязательные
+#     поля, enum, ссылки), валят job — нужен человек.
+# Оптимизации как в ci.yml: path-фильтры, concurrency, кэш pip, таймаут.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/check_cards.py'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/lint-cards.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/check_cards.py'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/lint-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lint-cards-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint-and-fix:
+    name: check_cards.py --fix + коммит
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # PR из того же репозитория — ветка автора (чтобы коммитить исправления
+          # в неё); PR из форка и push — обычный ref события
+          ref: ${{ github.event_name == 'pull_request' &&
+                  !github.event.pull_request.head.repo.fork &&
+                  github.head_ref || github.ref }}
+
+      - name: Python 3.12 + кэш pip
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Установка зависимостей
+        run: pip install --requirement scripts/requirements.txt
+
+      - name: Проверка и автоисправление карточек
+        id: lint
+        continue-on-error: true   # сначала коммитим исправления, итог — отдельным шагом
+        run: python3 scripts/check_cards.py --fix
+
+      - name: Коммит исправлений (если есть)
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # PR из форка: ветка автора недоступна для push из базового репозитория
+          if [ "${{ github.event_name }}" = "pull_request" ] && \
+             [ "${{ github.event.pull_request.head.repo.fork }}" = "true" ]; then
+            echo "::notice::PR из форка — автоисправление недоступно. Локально: python3 scripts/check_cards.py --fix"
+            exit 0
+          fi
+
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Исправлений нет."
+            exit 0
+          fi
+
+          echo "::group::Автоисправленные файлы"
+          git diff --cached --stat
+          echo "::endgroup::"
+
+          git commit -m "fix(карточки): автоисправление формата — check_cards.py --fix [skip ci]"
+
+          # push с одним ретраем через rebase (на случай гонки с прямым пушем)
+          if ! git push; then
+            echo "::warning::push отклонён — подтягиваю изменения и повторяю"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Итог (ошибки, которые нельзя исправить автоматически)
+        if: steps.lint.outcome == 'failure'
+        run: |
+          echo "::error::Остались ошибки карточек, требующие ручного исправления — см. шаг «Проверка и автоисправление карточек»"
+          exit 1
