@@ -48,4 +48,3 @@ canonical_inherits: material_tungsten
 W электроды — искровые промежутки
 
 ## Источники
-

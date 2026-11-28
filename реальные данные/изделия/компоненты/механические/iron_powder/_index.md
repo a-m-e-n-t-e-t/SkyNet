@@ -48,4 +48,3 @@ canonical_inherits: material_karbonilnoe_zhelezo
 Fe порошок — рабочая среда электромагнитной муфты
 
 ## Источники
-

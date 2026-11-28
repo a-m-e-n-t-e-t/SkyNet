@@ -48,4 +48,3 @@ canonical_inherits: material_copper
 Cu провод (AWG 24-30) с эмалевой изоляцией
 
 ## Источники
-

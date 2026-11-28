@@ -3,7 +3,7 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
 канонический_id: 'tekhnologia_vakuumnaya_infiltratsiya_mos2'
 тип: технология
 категория: обработка
-область_применения: 
+область_применения:
   - химическая_обработка
   - вакуумная_инфильтрация_MoS2
 версия: реальная
@@ -15,7 +15,7 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
   верификация: []
 источник: user_input
 источник_разбора: пользовательский ввод
-основные: 
+основные:
   температура_режима_C:
           min: 200
           max: 800

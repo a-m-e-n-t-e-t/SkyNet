@@ -48,4 +48,3 @@ canonical_inherits: material_aluminum
 Al электролитический конденсатор — банк конденсаторов coilgun
 
 ## Источники
-
