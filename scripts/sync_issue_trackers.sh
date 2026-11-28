@@ -1,0 +1,96 @@
+#!/usr/bin/env bash
+# Синхронизация постоянных трекер-issues базы знаний SkyNet.
+#
+# Для каждого трекера из manifest.json (сгенерирован scripts/issue_trackers.py):
+#   • issue не существует → создать (тело tracker-N.md), добавить метку, закрепить;
+#   • issue закрыт        → переоткрыть и закрепить (трекеры незакрываемые);
+#   • issue открыт        → обновить тело (если изменилось), закрепить.
+#
+# Трекер ищется по маркеру <!-- skynet-tracker:N --> в теле (заголовок можно
+# менять), затем — по названию. Issues с меткой «трекер» исключены из
+# close-all-issues.yml.
+#
+# Использование: scripts/sync_issue_trackers.sh <каталог_с_tracker-N.md_и_manifest.json>
+# Окружение: GH_TOKEN, GITHUB_REPOSITORY (в Actions задаются автоматически).
+set -euo pipefail
+
+OUT_DIR="${1:?укажите каталог с tracker-N.md и manifest.json}"
+REPO="${GITHUB_REPOSITORY:?нужен GITHUB_REPOSITORY}"
+LABEL="трекер"
+LABEL_DESC="Постоянные трекеры базы знаний — не закрывать (issue-trackers.yml)"
+LABEL_COLOR="5319E7"
+
+echo "==> Репозиторий: $REPO; отчёты: $OUT_DIR"
+
+# ── 1. метка «трекер» ────────────────────────────────────────────────────────
+if gh label create "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
+     --color "$LABEL_COLOR" 2>/dev/null; then
+  echo "==> Метка «$LABEL» создана"
+else
+  gh label edit "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
+    --color "$LABEL_COLOR" 2>/dev/null || true
+fi
+
+# ── 2. существующие issues с меткой (любого состояния) ──────────────────────
+: "${RUNNER_TEMP:=/tmp}"          # локальный запуск без Actions
+ISSUES_JSON="$RUNNER_TEMP/labelled_issues.json"
+gh issue list --repo "$REPO" --label "$LABEL" --state all \
+  --json number,state,title,body --limit 300 > "$ISSUES_JSON"
+echo "==> Issues с меткой «$LABEL»: $(jq 'length' "$ISSUES_JSON")"
+
+# ── 3. обход трекеров из manifest.json ──────────────────────────────────────
+for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
+  TITLE=$(jq -r --arg n "$N" '.[$n].title' "$OUT_DIR/manifest.json")
+  MARKER=$(jq -r --arg n "$N" '.[$n].marker' "$OUT_DIR/manifest.json")
+  BODY="$OUT_DIR/tracker-$N.md"
+
+  # 3а. поиск по маркеру в теле, затем по названию
+  NUMBER=$(jq -r --arg m "$MARKER" \
+    '.[] | select((.body // "") | contains($m)) | .number' "$ISSUES_JSON" | head -1)
+  if [[ -z "$NUMBER" ]]; then
+    NUMBER=$(jq -r --arg t "$TITLE" \
+      '.[] | select((.title // "") == $t) | .number' "$ISSUES_JSON" | head -1)
+  fi
+  if [[ -z "$NUMBER" ]]; then
+    # последняя попытка: маркер в теле любого issue (метку могли снять)
+    NUMBER=$(gh issue list --repo "$REPO" --state all \
+      --search "\"$MARKER\" in:body" --json number --limit 20 2>/dev/null \
+      | jq -r '.[].number' | head -1) || true
+  fi
+
+  # 3б. создать / переоткрыть / обновить
+  if [[ -z "$NUMBER" ]]; then
+    URL=$(gh issue create --repo "$REPO" --title "$TITLE" \
+      --body-file "$BODY" --label "$LABEL")
+    NUMBER="${URL##*/}"
+    echo "==> Трекер $N ($MARKER): создан issue #$NUMBER — $TITLE"
+  else
+    STATE=$(jq -r --arg n "$NUMBER" '.[] | select(.number == ($n|tonumber)) | .state' \
+      "$ISSUES_JSON")
+    if [[ "$STATE" == "CLOSED" ]]; then
+      gh issue reopen "$NUMBER" --repo "$REPO"
+      echo "==> Трекер $N ($MARKER): issue #$NUMBER был закрыт — переоткрыт"
+    fi
+    gh issue edit "$NUMBER" --repo "$REPO" --add-label "$LABEL" >/dev/null
+    CURRENT=$(jq -r --arg n "$NUMBER" \
+      '.[] | select(.number == ($n|tonumber)) | .body // ""' "$ISSUES_JSON")
+    if [[ "$CURRENT" != "$(cat "$BODY")" ]]; then
+      if gh issue edit "$NUMBER" --repo "$REPO" --body-file "$BODY" >/dev/null; then
+        echo "==> Трекер $N ($MARKER): issue #$NUMBER обновлён"
+      else
+        echo "::warning::не удалось обновить тело issue #$NUMBER"
+      fi
+    else
+      echo "==> Трекер $N ($MARKER): issue #$NUMBER уже актуален"
+    fi
+  fi
+
+  # 3в. закрепить (409 «already pinned» — не ошибка для нас)
+  if gh api -X PUT "repos/$REPO/issues/$NUMBER/pin" >/dev/null 2>&1; then
+    echo "==> Трекер $N: issue #$NUMBER закреплён"
+  else
+    echo "==> Трекер $N: issue #$NUMBER уже закреплён (или закрепление недоступно)"
+  fi
+done
+
+echo "==> Готово: трекеров обработано — $(jq 'length' "$OUT_DIR/manifest.json")"

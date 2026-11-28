@@ -3,6 +3,10 @@ name: Close All Open Issues (Turbo)
 # Максимально быстрая версия: GraphQL batch mutations с aliases.
 # Скорость: ~50-100x быстрее оригинала (1 314 issues ≈ 10-30 секунд).
 # Использует GraphQL напрямую через curl, без gh CLI overhead.
+#
+# ИСКЛЮЧЕНИЕ: issues с меткой «трекер» не закрываются — это постоянные
+# трекеры базы знаний, их создаёт и переоткрывает issue-trackers.yml
+# (scripts/issue_trackers.py + scripts/sync_issue_trackers.sh).
 
 on:
   workflow_dispatch:
@@ -56,7 +60,7 @@ jobs:
               repository(owner:$owner,name:$name){
                 issues(first:100,after:$after,states:OPEN){
                   pageInfo{endCursor hasNextPage}
-                  nodes{number id}
+                  nodes{number id labels(first:10){nodes{name}}}
                 }
               }
             }'
@@ -79,7 +83,11 @@ jobs:
               exit 1
             fi
 
-            echo "$RESPONSE" | jq -r '.data.repository.issues.nodes[] | "\(.number)\t\(.id)"' >> /tmp/issue_nodes.txt
+            # Метка «трекер» — постоянные трекеры базы, их не закрываем.
+            echo "$RESPONSE" | jq -r '
+              .data.repository.issues.nodes[]
+              | select((.labels.nodes // []) | map(.name) | index("трекер") | not)
+              | "\(.number)\t\(.id)"' >> /tmp/issue_nodes.txt
 
             HAS_NEXT=$(echo "$RESPONSE" | jq -r '.data.repository.issues.pageInfo.hasNextPage')
             END_CURSOR=$(echo "$RESPONSE" | jq -r '.data.repository.issues.pageInfo.endCursor')
@@ -179,3 +187,4 @@ jobs:
             --limit 10000 \
             -q 'length')
           echo "==> Remaining open issues: $REMAINING"
+          echo "    (постоянные трекеры с меткой «трекер» не закрываются — issue-trackers.yml)"
