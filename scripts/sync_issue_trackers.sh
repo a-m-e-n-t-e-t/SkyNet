@@ -85,11 +85,18 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
     fi
   fi
 
-  # 3в. закрепить (409 «already pinned» — не ошибка для нас)
-  if gh api -X PUT "repos/$REPO/issues/$NUMBER/pin" >/dev/null 2>&1; then
+  # 3в. закрепить через GraphQL pinIssue (REST-эндпоинта закрепления нет);
+  #     «уже закреплён» и лимит (3 pinned issues на репозиторий) — штатно
+  NODE_ID=$(gh api "repos/$REPO/issues/$NUMBER" --jq .node_id)
+  PIN_RESP=$(gh api graphql \
+    -f query='mutation($id: ID!) { pinIssue(input: {issueId: $id}) { issue { number } } }' \
+    -f id="$NODE_ID" 2>/dev/null || echo '{}')
+  if echo "$PIN_RESP" | jq -e '.data.pinIssue.issue.number' >/dev/null 2>&1; then
     echo "==> Трекер $N: issue #$NUMBER закреплён"
+  elif echo "$PIN_RESP" | jq -e '[.errors[]?.message | test("pinned|Maximum"; "i")] | any' >/dev/null 2>&1; then
+    echo "==> Трекер $N: issue #$NUMBER уже закреплён либо достигнут лимит закреплений"
   else
-    echo "==> Трекер $N: issue #$NUMBER уже закреплён (или закрепление недоступно)"
+    echo "::warning::закрепление issue #$NUMBER: $(echo "$PIN_RESP" | head -c 200)"
   fi
 done
 
