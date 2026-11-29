@@ -1,0 +1,924 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""SkyNet — генератор отчётов для постоянных трекер-issues базы знаний.
+
+Пять трекеров (метка «трекер», создаются и обновляются воркфлоу
+.github/workflows/issue-trackers.yml, см. scripts/sync_issue_trackers.sh):
+
+  0  Конфликты между файлами      — дубликаты id, id↔имя файла, родитель↔дочерние,
+                                    циклы иерархии, повреждённый front matter
+  1  Материалы                    — пустые шаблоны и заглушки, приоритет заполнения
+                                    по числу обратных ссылок, статусы, классы
+  2  Полный состав изделий        — декомпозиция, материалы частей, суммы долей
+                                    массы, наследуемые материалы, технологии частей
+  3  Висячие ссылки               — материалы, технологии, группы, модели,
+                                    битые Markdown-ссылки
+  4  Сводные списки               — generate_lists.py --check, счётчики списков,
+                                    конвейер синхронизации
+
+Использование:
+  python3 scripts/issue_trackers.py --list              # перечень трекеров
+  python3 scripts/issue_trackers.py --out КАТАЛОГ       # файлы трекеров + manifest.json
+  python3 scripts/issue_trackers.py --report 2          # тело одного трекера в stdout
+
+Каждое тело начинается HTML-комментарием <!-- skynet-tracker:N --> — это ключ,
+по которому скрипт синхронизации находит свой issue (название можно менять).
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as _dt
+import json
+import pathlib
+import re
+import subprocess
+import sys
+from collections import Counter, defaultdict
+
+import yaml
+
+# sync_materials.py — единственный источник псевдонимов материалов (ALIASES)
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import sync_materials as sm  # noqa: E402
+
+TODAY = _dt.date.today().isoformat()
+GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
+TOP = 25                      # строк в детальном списке по умолчанию
+
+# ─────────────────────────── зоны базы знаний ───────────────────────────
+# (подпуть, рекурсивно ли обходить)
+ZONY = [
+    ("реальные данные/материалы", False),
+    ("реальные данные/технологии", False),
+    ("реальные данные/стандарты", False),
+    ("реальные данные/исследовательские_группы", False),
+    ("реальные данные/изделия", True),
+    ("фантастические данные/материалы", False),
+    ("фантастические данные/произведения", False),
+    ("работа и и/материалы", False),
+    ("работа и и/технологии", False),
+    ("работа и и/изделия", True),
+    ("результаты/модели", True),
+]
+
+TIPY_UZLOV = {"изделие", "часть", "сборка"}   # узлы иерархии BOM
+STUB_STATUSES = {"пустой_шаблон", "заглушка"}  # незаполненные материалы
+
+
+# ─────────────────────────── разбор базы ───────────────────────────
+def read_fm(path: pathlib.Path):
+    """front matter карточки; (None, причина) при повреждении."""
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError as e:
+        return None, f"не читается: {e}"
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return None, "нет «---» в первой строке"
+    for i in range(1, len(lines)):
+        if lines[i].strip() == "---":
+            try:
+                return yaml.safe_load("\n".join(lines[1:i])) or {}, None
+            except yaml.YAMLError as e:
+                return None, f"YAML не парсится: {str(e).splitlines()[0]}"
+    return None, "нет закрывающего «---»"
+
+
+class Baza:
+    """Скан базы знаний: карточки, битые файлы, индексы."""
+
+    def __init__(self, root: pathlib.Path):
+        self.root = root
+        self.cards = []        # dict(path, rel, zone, fm, id, тип)
+        self.broken = []       # (path, причина)
+        for zone, rec in ZONY:
+            zp = root / zone
+            if not zp.is_dir():
+                continue
+            it = zp.rglob("*.md") if rec else zp.glob("*.md")
+            for p in sorted(it):
+                if p.name.startswith("_") and p.name != "_index.md":
+                    continue                                   # сводные списки
+                fm, err = read_fm(p)
+                if fm is None:
+                    self.broken.append((p.relative_to(root).as_posix(), err))
+                    continue
+                mid = str(fm.get("id") or "").strip()
+                self.cards.append({
+                    "path": p,
+                    "rel": p.relative_to(root).as_posix(),
+                    "zone": zone,
+                    "fm": fm,
+                    "id": mid if mid and mid != "None" else "",
+                    "тип": str(fm.get("тип") or ""),
+                })
+        # индексы
+        self.by_id = defaultdict(list)
+        for c in self.cards:
+            if c["id"]:
+                self.by_id[c["id"]].append(c)
+
+    # ── выборки ──
+    def zone(self, *zones):
+        return [c for c in self.cards if c["zone"] in zones]
+
+    def tip(self, t, zones=None):
+        return [c for c in self.cards if c["тип"] == t
+                and (zones is None or c["zone"] in zones)]
+
+    def in_rezultaty(self, c) -> bool:
+        return c["zone"] == "результаты/модели"
+
+    # ── индексы ссылок ──
+    def material_stems(self) -> set[str]:
+        """Известные материалы: стемы файлов + id (все три зоны материалов)."""
+        known = set()
+        for zone in ("реальные данные/материалы",
+                     "фантастические данные/материалы",
+                     "работа и и/материалы"):
+            for c in self.zone(zone):
+                known.add(c["path"].stem)
+                if c["id"]:
+                    known.add(sm.ref_to_stem(c["id"]))
+        return known
+
+    def collect_material_refs(self) -> dict[str, set[str]]:
+        """Живые обратные ссылки на материалы: стем → откуда ссылаются.
+
+        Считаются ссылки на ВСЕ материалы (включая существующие карточки —
+        для приоритета заполнения стабов); висячие определяются на месте:
+        стем не входит в material_stems().
+        """
+        refs: dict[str, set[str]] = defaultdict(set)
+
+        def add(ref, src_rel):
+            stem = sm.ref_to_stem(ref)
+            if not stem or not sm.is_id_shaped(ref):
+                return
+            stem = sm.resolve_alias(stem)
+            refs[stem].add(src_rel)
+
+        for zone in ("реальные данные/изделия", "работа и и/изделия"):
+            for c in self.zone(zone):
+                struct: list = []
+                sm.walk_struct_refs(c["fm"], "", struct)
+                for r in struct:
+                    add(r["ref"], c["rel"])
+                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                    add(m, c["rel"])
+        for zone in ("реальные данные/технологии", "работа и и/технологии",
+                     "реальные данные/материалы", "работа и и/материалы"):
+            for c in self.zone(zone):
+                struct = []
+                sm.walk_struct_refs(c["fm"], "", struct)
+                for r in struct:
+                    add(r["ref"], c["rel"])
+                own = str((c["fm"] or {}).get("id") or "")
+                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                    if sm.ref_to_stem(m) != sm.ref_to_stem(own):
+                        add(m, c["rel"])
+        return refs
+
+    def tech_known(self) -> set[str]:
+        known = set()
+        for zone in ("реальные данные/технологии", "работа и и/технологии"):
+            for c in self.zone(zone):
+                known.add(c["path"].stem)
+                if c["id"]:
+                    s = sm.ref_to_stem(c["id"])
+                    known.add(s)
+        return known
+
+    def group_known(self) -> set[str]:
+        known = set()
+        for c in self.zone("реальные данные/исследовательские_группы"):
+            known.add(c["path"].stem)
+            if c["id"]:
+                known.add(c["id"])
+                known.add(c["id"].removeprefix("group_"))
+        return known
+
+    def model_ids(self) -> set[str]:
+        return {c["id"] for c in self.tip("модель_SkyNet") if c["id"]}
+
+
+# ─────────────────────────── форматирование ───────────────────────────
+def status_of(fm: dict) -> str:
+    """Статус карточки: метаданные.статус (v10.1) или верхний статус (старый формат)."""
+    md = fm.get("метаданные")
+    if isinstance(md, dict) and md.get("статус"):
+        return str(md["статус"])
+    return str(fm.get("статус") or "")
+
+
+def clip(rows: list, n: int = TOP, what: str = "позиций") -> list[str]:
+    """Строки списка + хвост «… ещё K», если обрезано."""
+    out = rows[:n]
+    if len(rows) > n:
+        out.append(f"- … ещё {len(rows) - n} {what} (см. полный список в базе)")
+    return out
+
+
+def table(headers: list[str], rows: list[list]) -> str:
+    if not rows:
+        return "— (пусто)"
+    head = "| " + " | ".join(headers) + " |"
+    sep = "|" + "|".join("---" for _ in headers) + "|"
+    body = "\n".join("| " + " | ".join(str(x) for x in r) + " |" for r in rows)
+    return "\n".join([head, sep, body])
+
+
+def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
+    """Шапка тела issue: маркер, назначение, правила ведения."""
+    lines = [
+        f"<!-- skynet-tracker:{nomer} -->",
+        "",
+        f"> **{opisanie}**",
+        "> Постоянный трекер базы знаний: обновляется автоматически, вручную не закрывается.",
+        "",
+        "**Правила ведения** (чтобы воркфлоу находил этот issue):",
+        *["- " + p for p in pravila],
+        "",
+        f"_Отчёт сформирован `scripts/issue_trackers.py` {TODAY}; "
+        f"обновляется воркфлоу «Трекеры базы — постоянные issues» "
+        f"(пуш карточек в main, понедельник 06:00 UTC, ручной запуск)._",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+PRAVILA = [
+    "не закрывать и не переименовывать issue — воркфлоу пересоздаст его заново;",
+    "не снимать метку «трекер» (защита от close-all-issues);",
+    "обсуждение — в комментариях; тело перезаписывается автоматически;",
+    "починили карточку — изменения попадут в отчёт при следующем запуске воркфлоу.",
+]
+
+
+# ═════════════════════════ ТРЕКЕР 0 — конфликты ═════════════════════════
+def build_0(b: Baza) -> str:
+    zagolovok = ("Трекер 0 — конфликты между файлами базы знаний: "
+                 "дубликаты id, рассинхрон иерархии, повреждённые карточки")
+    parts = [shapka(0, "konflikty", zagolovok, PRAVILA)]
+
+    # ── 0.1 повреждённый front matter ──
+    rows = [f"- `{p}` — {err}" for p, err in b.broken]
+    parts.append("## 1. Повреждённый front matter (YAML)\n")
+    parts.append("\n".join(clip(rows, 15, "файлов")) if rows else "Повреждений нет.")
+    parts.append("")
+
+    # ── 0.2 дубликаты id ──
+    kopii_realizacii = []       # легитимные копии реализаций
+    konflikty = []              # настоящие повторы
+    for mid, cs in sorted(b.by_id.items()):
+        if len(cs) < 2:
+            continue
+        orig = [c for c in cs if not b.in_rezultaty(c)]
+        kopi = [c for c in cs if b.in_rezultaty(c)]
+        if kopi and len(orig) <= 1:
+            kopii_realizacii.append((mid, orig, kopi))
+        else:
+            konflikty.append((mid, cs))
+    total_kopii = sum(len(k) for _, _, k in kopii_realizacii)
+    rows_k = [f"- `{mid}` — {len(kopi)} копий (оригинал: "
+              f"`{orig[0]['rel'] if orig else '—'}`)"
+              for mid, orig, kopi in sorted(kopii_realizacii, key=lambda x: -len(x[2]))]
+    parts.append("## 2. Дубликаты id\n")
+    parts.append(f"**Копии реализаций моделей (штатный механизм, не ошибка): "
+                 f"{len(kopii_realizacii)} id × {total_kopii} копий.** "
+                 "Карточка изделия копируется в `результаты/модели/<модель>/"
+                 "реальная реализация/` с сохранением id — это заявленный дизайн "
+                 "ведомости реализаций.\n")
+    parts.append("\n".join(clip(rows_k, 10, "id")) if rows_k else "Копий реализаций нет.")
+    parts.append("")
+    rows_c = []
+    for mid, cs in konflikty:
+        rows_c.append(f"- `{mid}`:")
+        rows_c.extend(f"  - `{c['rel']}" + ("`" if c["id"] else " (нет id)`")
+                      for c in cs)
+    parts.append("**Настоящие конфликты id (один id — несколько карточек вне "
+                 "механизма реализаций):**\n")
+    parts.append("\n".join(clip(rows_c, 30, "строк")) if rows_c else "Конфликтов нет.")
+    parts.append("")
+
+    # ── 0.3 id ↔ имя файла/папки и тип ↔ префикс id ──
+    ras = []
+    for c in b.zone("реальные данные/материалы"):
+        if c["id"] and c["id"] != f"material_{c['path'].stem}":
+            ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ `material_{c['path'].stem}`")
+    for c in b.zone("реальные данные/изделия"):
+        if not c["id"] or c["тип"] not in TIPY_UZLOV:
+            continue
+        dirn = c["path"].parent.name
+        want = c["id"].removeprefix("izdelie_") if c["id"].startswith("izdelie_") else c["id"]
+        if c["id"] and dirn != want:
+            ras.append(f"- `{c['rel']}`: id `{c['id']}`, папка `{dirn}`")
+        # тип должен соответствовать префиксу id (изделие↔izdelie_, часть↔часть_)
+        if c["тип"] == "изделие" and c["id"].startswith("часть_"):
+            ras.append(f"- `{c['rel']}`: тип `изделие`, а id `{c['id']}` — часть без декомпозиции")
+        if c["тип"] == "часть" and c["id"].startswith("izdelie_"):
+            ras.append(f"- `{c['rel']}`: тип `часть`, а id `{c['id']}` — изделие")
+    parts.append("## 3. Рассинхрон: id ↔ имя файла/папки, тип ↔ префикс id\n")
+    parts.append("\n".join(clip(ras, 20, "карточек")) if ras else "Рассинхрона нет.")
+    parts.append("")
+
+    # ── 0.4 родитель ↔ дочерние_части ──
+    uzly = [c for c in b.zone("реальные данные/изделия", "работа и и/изделия")
+            if c["тип"] in TIPY_UZLOV]
+    id_uzla = {c["id"]: c for c in uzly if c["id"]}
+    visiachie, ne_chislit = [], []
+    for c in uzly:
+        for d in c["fm"].get("дочерние_части") or []:
+            d = str(d)
+            child = id_uzla.get(d)
+            if child is None:
+                visiachie.append(f"- `{c['id']}` числит `{d}`, но такой карточки нет")
+            elif str(child["fm"].get("родитель")) != c["id"]:
+                ne_chislit.append(
+                    f"- `{d}`: родитель `{child['fm'].get('родитель')}`, "
+                    f"а `{c['id']}` числит его в дочерних")
+    for c in uzly:
+        rod = str(c["fm"].get("родитель") or "")
+        if rod in ("", "None", "null"):
+            continue
+        parent = id_uzla.get(rod)
+        if parent is None:
+            visiachie.append(f"- `{c['id']}` ссылается на несуществующего родителя `{rod}`")
+        elif c["id"] not in [str(x) for x in parent["fm"].get("дочерние_части") or []]:
+            ne_chislit.append(f"- `{c['id']}`: родитель `{rod}` не числит его в дочерних")
+    parts.append("## 4. Иерархия BOM: родитель ↔ дочерние_части\n")
+    parts.append(f"Узлов иерархии (изделие/часть/сборка): **{len(uzly)}**.\n")
+    parts.append("**Висячие связи (карточки нет):**\n" +
+                 ("\n".join(clip(visiachie, 15, "связей"))
+                  if visiachie else "Висячих связей нет."))
+    parts.append("")
+    parts.append("**Двусторонние рассинхроны:**\n" +
+                 ("\n".join(clip(ne_chislit, 15, "рассинхронов"))
+                  if ne_chislit else "Рассинхронов нет."))
+    parts.append("")
+
+    # ── 0.5 циклы и уровни ──
+    cyc = set()
+    for start in uzly:
+        seen, cur = set(), start
+        while True:
+            rod = str(cur["fm"].get("родитель") or "")
+            if rod in ("", "None", "null"):
+                break
+            if rod in seen:
+                cyc.add((start["id"], rod))
+                break
+            seen.add(rod)
+            nxt = id_uzla.get(rod)
+            if nxt is None:
+                break
+            cur = nxt
+    rows_cy = [f"- цикл достигается из `{s}` через `{r}`" for s, r in sorted(cyc)]
+    parts.append("## 5. Циклы в иерархии\n")
+    parts.append("\n".join(clip(rows_cy, 10, "циклов")) if rows_cy else "Циклов нет.")
+    parts.append("")
+
+    urovni = []
+    for c in uzly:
+        rod = str(c["fm"].get("родитель") or "")
+        if rod in ("", "None", "null"):
+            continue
+        parent = id_uzla.get(rod)
+        if not parent:
+            continue
+        try:
+            u_cur = int(c["fm"].get("уровень_номер"))
+            u_rod = int(parent["fm"].get("уровень_номер"))
+        except (TypeError, ValueError):
+            continue
+        if u_cur != u_rod + 1:
+            urovni.append(f"- `{c['id']}`: уровень {u_cur}, у родителя `{rod}` — {u_rod}")
+    parts.append("## 6. Номера уровней (уровень_номер ≠ родительский + 1)\n")
+    parts.append("\n".join(clip(urovni, 15, "узлов")) if urovni else "Уровни согласованы.")
+
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
+# ═════════════════════════ ТРЕКЕР 1 — материалы ═════════════════════════
+def build_1(b: Baza) -> str:
+    zagolovok = ("Трекер 1 — материалы: поиск и заполнение карточек "
+                 "(пустые шаблоны, заглушки, приоритеты, классы)")
+    parts = [shapka(1, "materialy", zagolovok, PRAVILA)]
+
+    real = b.zone("реальные данные/материалы")
+    fant = b.zone("фантастические данные/материалы")
+    obor = b.zone("работа и и/материалы")
+
+    st = Counter(status_of(c["fm"]) or "— не задан —" for c in real)
+    nezapoln = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
+    kl = Counter(str(c["fm"].get("класс") or "—") for c in real)
+
+    parts.append("## Сводка\n")
+    parts.append(table(
+        ["Показатель", "Значение"],
+        [["Карточки материалов (реальные данные)", len(real)],
+         ["Фантастические материалы", len(fant)],
+         ["ИИ-обёртки (работа и и)", len(obor)],
+         ["Незаполненные (пустой_шаблон + заглушка)", len(nezapoln)],
+         ["Извлечено / верифицировано / оптимизировано",
+          f"{st.get('извлечено', 0)} / {st.get('верифицировано', 0)} / "
+          f"{st.get('оптимизировано', 0)}"]]))
+    parts.append("")
+    parts.append("Распределение статусов: " +
+                 ", ".join(f"`{k}` — {v}" for k, v in st.most_common()) + ".\n")
+    parts.append("Классы: " +
+                 ", ".join(f"`{k}` — {v}" for k, v in kl.most_common()) + ".\n")
+
+    # ── приоритет заполнения по обратным ссылкам ──
+    refs = b.collect_material_refs()
+    rows = []
+    for c in sorted(nezapoln, key=lambda c: -len(refs.get(c["path"].stem, ()))):
+        n = len(refs.get(c["path"].stem, ()))
+        primer = sorted(refs.get(c["path"].stem, ()))[:1]
+        primer = f" — например, `{primer[0]}`" if primer else ""
+        rows.append(f"- `{c['path'].stem}` ({status_of(c['fm'])}) — "
+                    f"**{n} ссылок**{primer}")
+    parts.append("## Приоритет заполнения (по числу обратных ссылок)\n")
+    parts.append("Пустой шаблон создаёт `sync_materials.py`, когда на материал "
+                 "ссылаются изделия/технологии, а карточки нет. Чем больше ссылок — "
+                 "тем раньше стоит заполнить карточку "
+                 "(`шаблоны/шаблон_материала.md`, затем `метаданные.статус` → "
+                 "`извлечено`).\n")
+    parts.append("\n".join(clip(rows, 30, "материалов")) if rows
+                 else "Незаполненных материалов нет.")
+    parts.append("")
+
+    # ── висячие ссылки (что sync создаст при следующем прогоне) ──
+    known = b.material_stems()
+    visyachie = {st: src for st, src in refs.items() if st not in known}
+    if visyachie:
+        rows2 = [f"- `{stem}` — {len(src)} ссылок" for stem, src in
+                 sorted(visyachie.items(), key=lambda kv: -len(kv[1]))]
+        parts.append("## Упомянуты в базе, карточки нет вовсе\n")
+        parts.append("Эти материалы встречаются в ссылках, но карточки нет даже "
+                     "в виде пустого шаблона — их создаст ближайший прогон "
+                     "`update-lists.yml` (sync_materials.py).\n")
+        parts.append("\n".join(clip(rows2, 15, "материалов")))
+        parts.append("")
+
+    # ── заполненные с классом «прочее» ──
+    proch = [c for c in real
+             if status_of(c["fm"]) not in STUB_STATUSES
+             and status_of(c["fm"]) != ""
+             and str(c["fm"].get("класс")) == "прочее"]
+    rows3 = [f"- `{c['path'].stem}`" for c in proch]
+    parts.append("## Заполненные, но с классом «прочее» — уточнить класс\n")
+    parts.append("\n".join(clip(rows3, 20, "материалов")) if rows3
+                 else "Все заполненные материалы классифицированы.")
+    parts.append("")
+
+    # ── заполненные без химического состава ──
+    bez_sost = [c for c in real
+                if status_of(c["fm"]) not in STUB_STATUSES
+                and (c["fm"].get("химический_состав") in (None, "", "null"))]
+    rows4 = [f"- `{c['path'].stem}`" for c in bez_sost]
+    parts.append("## Заполненные без химического состава\n")
+    parts.append("\n".join(clip(rows4, 15, "материалов")) if rows4
+                 else "Состав указан у всех заполненных карточек.")
+
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
+# ═════════════════════════ ТРЕКЕР 2 — изделия ═════════════════════════
+def build_2(b: Baza) -> str:
+    zagolovok = ("Трекер 2 — полный состав изделий: декомпозиция на части, "
+                 "материалы частей, доли массы, наследуемые материалы")
+    parts = [shapka(2, "izdeliya", zagolovok, PRAVILA)]
+
+    izd = b.tip("изделие", zones={"реальные данные/изделия"})
+    sborki = b.tip("сборка", zones={"реальные данные/изделия"})
+    chasti = b.tip("часть", zones={"реальные данные/изделия"})
+
+    s_dek = [c for c in izd if c["fm"].get("дочерние_части")]
+    bez_dek = [c for c in izd if not c["fm"].get("дочерние_части")]
+    komponenty = [c for c in bez_dek if c["fm"].get("подсистема") == "компоненты"]
+    nast = [c for c in bez_dek if c["fm"].get("подсистема") != "компоненты"]
+
+    po_podsis = defaultdict(lambda: [0, 0])
+    for c in izd:
+        k = po_podsis[str(c["fm"].get("подсистема") or "—")]
+        k[0] += 1
+        k[1] += 1 if c["fm"].get("дочерние_части") else 0
+
+    parts.append("## Сводка\n")
+    parts.append(table(
+        ["Показатель", "Значение"],
+        [["Изделий (реальные данные/изделия)", len(izd)],
+         ["С декомпозицией (есть дочерние_части)", len(s_dek)],
+         ["Без декомпозиции — настоящие (не компоненты)", len(nast)],
+         ["Без декомпозиции — компоненты (штатно)", len(komponenty)],
+         ["Сборки (промежуточные узлы)", len(sborki)],
+         ["Части", len(chasti)]]))
+    parts.append("")
+    parts.append("## Декомпозиция по подсистемам\n")
+    parts.append(table(["Подсистема", "Изделий", "С декомпозицией"],
+                       [[k, v[0], v[1]] for k, v in sorted(po_podsis.items())]))
+    parts.append("")
+
+    rows = [f"- `{c['id']}` [{c['fm'].get('подсистема')}] — `{c['rel']}`"
+            for c in nast]
+    parts.append("## Изделия без декомпозиции (требуют разбора на части)\n")
+    parts.append("\n".join(clip(rows, 20, "изделий")) if rows
+                 else "Все настоящие изделия разобраны на части.")
+    parts.append("")
+
+    # части без массы
+    bez_massy = [c for c in chasti
+                 if not ((c["fm"].get("основные") or {}).get("масса_kg")
+                         not in (None, "", "null"))]
+    rows2 = [f"- `{c['id']}` — `{c['rel']}`" for c in bez_massy]
+    parts.append("## Части без массы (основные.масса_kg)\n")
+    parts.append("\n".join(clip(rows2, 15, "частей")) if rows2
+                 else "Масса указана у всех частей.")
+    parts.append("")
+
+    # суммы долей массы
+    nedo, pere = [], []
+    for c in izd + sborki:
+        mf = c["fm"].get("материалы_частей") or []
+        if not mf:
+            continue
+        try:
+            s = sum(float(x.get("доля_массы") or 0) for x in mf)
+        except (TypeError, ValueError):
+            continue
+        if s < 0.95:
+            nedo.append((c["id"], s, len(mf)))
+        elif s > 1.05:
+            pere.append((c["id"], s, len(mf)))
+    nedo.sort(key=lambda x: x[1])
+    pere.sort(key=lambda x: -x[1])
+    parts.append("## Сумма долей массы материалов (норма ≈ 1.0)\n")
+    parts.append(f"Недоучёт массы (< 0.95): **{len(nedo)}**; "
+                 f"переучёт (> 1.05): **{len(pere)}** "
+                 "(шаблон изделия: «сумма долей частей ≈ 1.0»).\n")
+    if nedo:
+        parts.append("**Наибольший недоучёт:**\n" + "\n".join(clip(
+            [f"- `{i}` — сумма {s:.2f} по {n} записям" for i, s, n in nedo], 15,
+            "изделий")))
+        parts.append("")
+    if pere:
+        parts.append("**Наибольший переучёт:**\n" + "\n".join(clip(
+            [f"- `{i}` — сумма {s:.2f} по {n} записям" for i, s, n in pere], 15,
+            "изделий")))
+        parts.append("")
+
+    # оптимальная_структура (F62)
+    bez_f62, f62_vsego = [], 0
+    for c in izd:
+        mf = c["fm"].get("материалы_частей") or []
+        if not mf:
+            continue
+        n_bad = sum(1 for x in mf
+                    if not (isinstance(x.get("оптимальная_структура"), dict)
+                            and x["оптимальная_структура"].get("вариант_id")))
+        f62_vsego += len(mf)
+        if n_bad:
+            bez_f62.append((c["id"], n_bad, len(mf)))
+    bez_f62.sort(key=lambda x: -x[1])
+    n_bad_vsego = sum(x[1] for x in bez_f62)
+    parts.append("## Связь «часть → структурный вариант материала» (F62)\n")
+    parts.append(f"Записей `материалы_частей` без "
+                 f"`оптимальная_структура.вариант_id`: **{n_bad_vsego} из "
+                 f"{f62_vsego}** в {len(bez_f62)} изделиях — без неё связь "
+                 "«применение → структура материала» (P062, порог 0.90) "
+                 "невозможна.\n")
+    parts.append("\n".join(clip(
+        [f"- `{i}` — {nb} из {n} записей" for i, nb, n in bez_f62], 15,
+        "изделий")) if bez_f62 else "Все записи ссылаются на вариант структуры.")
+    parts.append("")
+
+    # наследуемые материалы
+    bez_nasl = [c for c in izd
+                if c["fm"].get("материалы_частей")
+                and not c["fm"].get("наследуемые_материалы")]
+    rows5 = [f"- `{c['id']}`" for c in bez_nasl]
+    parts.append("## Изделия с материалами частей, но без наследуемых\n")
+    parts.append("\n".join(clip(rows5, 15, "изделий")) if rows5
+                 else "Агрегаты наследуемых_материалов заполнены везде.")
+    parts.append("")
+
+    # технологии частей
+    bez_teh = [c for c in izd
+               if c["fm"].get("дочерние_части")
+               and not c["fm"].get("технологии_частей")]
+    rows6 = [f"- `{c['id']}`" for c in bez_teh]
+    parts.append("## Изделия с частями, но без технологий обработки\n")
+    parts.append("\n".join(clip(rows6, 15, "изделий")) if rows6
+                 else "Технологии частей указаны везде.")
+    parts.append("")
+
+    # уровни
+    ur = Counter()
+    for c in chasti + sborki:
+        try:
+            ur[int(c["fm"].get("уровень_номер"))] += 1
+        except (TypeError, ValueError):
+            ur["—"] += 1
+    parts.append("## Глубина декомпозиции (уровень_номер узлов)\n")
+    parts.append(", ".join(f"уровень {k} — {v}" for k, v in sorted(
+        ur.items(), key=lambda kv: str(kv[0]))) + ".\n")
+
+    # реализации
+    rea = [c for c in b.tip("изделие") if b.in_rezultaty(c)
+           and "реальная реализация" in c["rel"]]
+    ii = [c for c in b.cards if b.in_rezultaty(c)
+          and "доработанная ии реализация" in c["rel"]]
+    parts.append("## Зеркала в реализациях моделей (информативно)\n")
+    parts.append(f"- копий изделий в «реальная реализация»: {len(rea)}; "
+                 f"карточек в «доработанная ии реализация»: {len(ii)} — "
+                 "составы моделей наследуют BOM реальных изделий "
+                 "(повторы id — штатный механизм, см. Трекер 0).")
+
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
+# ═════════════════════════ ТРЕКЕР 3 — висячие ссылки ═════════════════════════
+def build_3(b: Baza) -> str:
+    zagolovok = ("Трекер 3 — висячие ссылки: материалы, технологии, группы, "
+                 "модели и битые Markdown-ссылки")
+    parts = [shapka(3, "ssylki", zagolovok, PRAVILA)]
+
+    # ── материалы ──
+    refs = b.collect_material_refs()
+    known_mat = b.material_stems()
+    visyachie = {st: src for st, src in refs.items() if st not in known_mat}
+    rows = [f"- `{stem}` — {len(src)} ссылок (например, `{sorted(src)[0]}`)"
+            for stem, src in sorted(visyachie.items(), key=lambda kv: -len(kv[1]))]
+    parts.append("## 1. Ссылки на несуществующие материалы\n")
+    parts.append("Ссылки вида `material_<имя>` из BOM и технологий, для которых "
+                 "нет карточки даже в виде пустого шаблона (ближайший прогон "
+                 "`update-lists.yml` создаст шаблоны автоматически — см. Трекер 1).\n")
+    parts.append("\n".join(clip(rows, 15, "материалов")) if rows
+                 else "Все ссылки на материалы резолвятся.")
+    parts.append("")
+
+    # ── технологии ──
+    teh_known = b.tech_known()
+    teh_refs = Counter()
+    teh_primer = defaultdict(list)
+    for zone in ("реальные данные/изделия", "работа и и/изделия"):
+        for c in b.zone(zone):
+            for tp in c["fm"].get("технологии_частей") or []:
+                t = str(tp.get("технология") or "")
+                if not t:
+                    continue
+                st_ = sm.ref_to_stem(t).removeprefix("tekhnologia_")
+                if st_ not in teh_known:
+                    teh_refs[t] += 1
+                    if len(teh_primer[t]) < 2:
+                        teh_primer[t].append(c["rel"])
+    rows2 = [f"- `{t}` — {n} ссылок (например, `{teh_primer[t][0]}`)"
+             for t, n in teh_refs.most_common()]
+    parts.append("## 2. Ссылки на несуществующие технологии\n")
+    parts.append("`технологии_частей[].технология` из карточек изделий, для "
+                 "которых нет карточки в `реальные данные/технологии/` "
+                 "(создать карточку по `шаблоны/шаблон_технологии.md`).\n")
+    parts.append("\n".join(clip(rows2, 20, "ссылок")) if rows2
+                 else "Все ссылки на технологии резолвятся.")
+    parts.append("")
+
+    # ── группы ──
+    grp_known = b.group_known()
+    grp_refs = Counter()
+    grp_primer = defaultdict(list)
+    for zone in ("реальные данные/изделия", "реальные данные/материалы",
+                 "реальные данные/технологии", "работа и и/изделия"):
+        for c in b.zone(zone):
+            g = str(c["fm"].get("исследовательская_группа") or "")
+            if g in ("", "None", "null", "требует_верификации"):
+                continue
+            if g not in grp_known:
+                grp_refs[g] += 1
+                if len(grp_primer[g]) < 2:
+                    grp_primer[g].append(c["rel"])
+    rows3 = [f"- `{g}` — {n} карточек (например, `{grp_primer[g][0]}`)"
+             for g, n in grp_refs.most_common()]
+    parts.append("## 3. Ссылки на несуществующие исследовательские группы\n")
+    parts.append("Поле `исследовательская_группа` ссылается на группу без "
+                 "карточки в `реальные данные/исследовательские_группы/` "
+                 "(создать карточку или заменить на `null`).\n")
+    parts.append("\n".join(clip(rows3, 20, "значений")) if rows3
+                 else "Все ссылки на группы резолвятся.")
+    parts.append("")
+
+    # ── модели в произведениях ──
+    modeli = b.model_ids()
+    mod_bad = Counter()
+    for c in b.zone("фантастические данные/произведения"):
+        for m in c["fm"].get("модели_в_произведении") or []:
+            if str(m) not in modeli:
+                mod_bad[str(m)] += 1
+    rows4 = [f"- `{m}` — {n} упоминаний" for m, n in mod_bad.most_common()]
+    parts.append("## 4. Модели без карточки в «модели_в_произведении»\n")
+    parts.append("\n".join(clip(rows4, 15, "моделей")) if rows4
+                 else "Все модели произведений имеют карточки.")
+    parts.append("")
+
+    # ── битые Markdown-ссылки ──
+    RE_MD = re.compile(r"\]\(([^)#\s]+?\.md)\)")
+    md_tot = md_bad = 0
+    vne_realizacii = Counter()
+    for c in b.cards:
+        txt = c["path"].read_text(encoding="utf-8", errors="replace")
+        for m in RE_MD.finditer(txt):
+            if m.group(1).lower().startswith(("http://", "https://", "/")):
+                continue                   # абсолютные URL и пути от корня сайта
+            md_tot += 1
+            tgt = (c["path"].parent / m.group(1)).resolve()
+            try:
+                tgt.relative_to(b.root)
+            except ValueError:
+                continue                       # ссылки за пределы базы
+            if not tgt.exists():
+                md_bad += 1
+                if not b.in_rezultaty(c):
+                    vne_realizacii[f"{m.group(1)} ← {c['rel']}"] += 1
+    parts.append("## 5. Битые Markdown-ссылки на файлы .md\n")
+    parts.append(f"Проверено ссылок: **{md_tot}**, битых: **{md_bad}**.\n\n"
+                 "Основная причина — копии в `результаты/модели/<модель>/…`: "
+                 "карточки перенесены глубже по дереву, а относительные пути "
+                 "вида `../../../материалы/…` остались от исходного "
+                 "расположения и ведут мимо цели. Чинится перегенерацией "
+                 "реализаций с пересчётом глубины путей.\n")
+    rows5 = [f"- `{k}`" for k in vne_realizacii]
+    n_vne = len(vne_realizacii)
+    parts.append(f"**Вне зоны реализаций (настоящие ошибки): {n_vne}.**\n" +
+                 ("\n".join(clip(rows5, 20, "ссылок"))
+                  if rows5 else "Вне реализаций битых ссылок нет."))
+
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
+# ═════════════════════════ ТРЕКЕР 4 — списки ═════════════════════════
+def build_4(b: Baza, root: pathlib.Path) -> str:
+    zagolovok = ("Трекер 4 — сводные списки и конвейер синхронизации: "
+                 "generate_lists.py --check, счётчики, даты обновления")
+    parts = [shapka(4, "spiski", zagolovok, PRAVILA)]
+
+    # generate_lists.py --check
+    try:
+        r = subprocess.run(
+            [sys.executable, str(root / "scripts" / "generate_lists.py"), "--check",
+             str(root)],
+            capture_output=True, text=True, timeout=300, cwd=str(root))
+        vyvod = (r.stdout or r.stderr).strip()
+        code = r.returncode
+    except (OSError, subprocess.SubprocessError) as e:
+        vyvod, code = f"generate_lists.py не запустился: {e}", -1
+    lines = [ln for ln in vyvod.splitlines() if ln.strip()]
+    ok_l = [ln for ln in lines if "АКТУАЛЕН" in ln]
+    bad_l = [ln for ln in lines if ("РАСХОЖДЕНИЕ" in ln or "УСТАРЕЛ" in ln
+                                    or ln.startswith("!"))]
+    diag = [ln for ln in lines if ln.startswith("  ?")]
+    parts.append("## 1. Сверка сводных списков (generate_lists.py --check)\n")
+    parts.append(f"Выходной код: {code} "
+                 f"({'0 — расхождений нет' if code == 0 else 'не 0 — есть расхождения'}). "
+                 f"Списков актуально: **{len(ok_l)}**"
+                 + (f", с расхождениями: **{len(bad_l)}**" if bad_l else "") + ".\n")
+    if bad_l:
+        parts.append("\n".join(clip(bad_l, 15, "списков")))
+        parts.append("")
+    if diag:
+        parts.append("**Диагностика скрипта** (ссылки на стандарты без карточек "
+                     "и т.п.):\n" + "\n".join(clip(diag, 12, "строк")))
+        parts.append("")
+
+    # счётчики шапок списков vs живые числа; подсчёт как у generate_lists.py:
+    # по типу карточки И префиксу id (часть_* с типом «изделие» — часть)
+    def zhivoye(tip, zones, prefiks=None, zapret=None):
+        return sum(1 for c in b.tip(tip, zones=zones)
+                   if (prefiks is None or c["id"].startswith(prefiks))
+                   and (zapret is None or not c["id"].startswith(zapret)))
+
+    spiski = [
+        ("реальные данные/материалы/_список_материалов.md", "материал",
+         {"реальные данные/материалы"}, None, None),
+        ("реальные данные/изделия/_список_изделий.md", "изделие",
+         {"реальные данные/изделия"}, "izdelie_", "часть_"),
+        ("реальные данные/технологии/_список_технологий.md", "технология",
+         {"реальные данные/технологии"}, None, None),
+        ("фантастические данные/произведения/_список_произведений.md",
+         "произведение", {"фантастические данные/произведения"}, None, None),
+    ]
+    rows = []
+    for put, tip, zones, prefiks, zapret in spiski:
+        p = root / put
+        if not p.exists():
+            rows.append([put.split("/")[0], put.split("/")[-1], "файла нет", "—", "—"])
+            continue
+        fm, _ = read_fm(p)
+        if fm is None:
+            rows.append([put.split("/")[0], put.split("/")[-1],
+                         "front matter не читается", "—", "—"])
+            continue
+        schet = ((fm.get("метаданные") or {}).get("счётчики") or {}).get("всего")
+        zhivo = zhivoye(tip, zones, prefiks, zapret)
+        rows.append([put.split("/")[0], put.split("/")[-1],
+                     schet if schet is not None else "—", zhivo,
+                     "OK" if schet == zhivo else "РАСХОЖДЕНИЕ"])
+    parts.append("## 2. Счётчики шапок списков vs фактические карточки\n")
+    parts.append(table(["Зона", "Список", "В списке", "Фактически", "Статус"], rows))
+    parts.append("")
+
+    # даты обновления списков
+    daty = []
+    for put, *_ in spiski:
+        p = root / put
+        fm, _ = read_fm(p) if p.exists() else (None, None)
+        d = ((fm or {}).get("метаданные") or {}).get("обновлено") or "—"
+        daty.append([put.split("/")[-1], d])
+    parts.append("## 3. Даты обновления списков (метаданные.обновлено)\n")
+    parts.append(table(["Список", "Обновлено"], daty))
+    parts.append("")
+    parts.append("## 4. Конвейер\n")
+    parts.append("- `update-lists.yml` (пуш карточек в main): sync_materials.py "
+                 "создаёт пустые шаблоны материалов → generate_lists.py "
+                 "перегенерирует 14 списков → коммит `[skip ci]`;\n"
+                 "- `issue-trackers.yml` (этот трекер): после конвейера, "
+                 "по расписанию и вручную обновляет тела пяти трекеров;\n"
+                 "- `close-all-issues.yml`: закрывает все issues, кроме "
+                 "помеченных меткой «трекер».")
+
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
+# ═════════════════════════ реестр и CLI ═════════════════════════
+TRACKERY = {
+    0: {"slug": "konflikty",
+        "title": "Трекер 0 — Конфликты между файлами базы знаний",
+        "build": lambda b, r: build_0(b)},
+    1: {"slug": "materialy",
+        "title": "Трекер 1 — Материалы: поиск и заполнение карточек",
+        "build": lambda b, r: build_1(b)},
+    2: {"slug": "izdeliya",
+        "title": "Трекер 2 — Полный состав изделий: декомпозиция и материалы",
+        "build": lambda b, r: build_2(b)},
+    3: {"slug": "ssylki",
+        "title": "Трекер 3 — Висячие ссылки: технологии, группы, файлы",
+        "build": lambda b, r: build_3(b)},
+    4: {"slug": "spiski",
+        "title": "Трекер 4 — Сводные списки и конвейер синхронизации",
+        "build": build_4},
+}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("--list", action="store_true", help="перечень трекеров")
+    ap.add_argument("--report", type=int, metavar="N", help="тело трекера N в stdout")
+    ap.add_argument("--out", metavar="КАТ", help="записать тела в каталог + manifest.json")
+    ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — родитель scripts/)")
+    args = ap.parse_args()
+
+    root = pathlib.Path(args.koren).resolve() if args.koren else \
+        pathlib.Path(__file__).resolve().parent.parent
+    if not root.is_dir():
+        print(f"! Корень не найден: {root}")
+        return 2
+
+    if args.list:
+        for n, t in TRACKERY.items():
+            print(f"{n}  {t['slug']:<12} {t['title']}")
+        return 0
+
+    b = Baza(root)
+    print(f"База: {root}", file=sys.stderr)
+    print(f"Карточек: {len(b.cards)}; повреждено: {len(b.broken)}", file=sys.stderr)
+
+    if args.report is not None:
+        if args.report not in TRACKERY:
+            print(f"! Нет трекера {args.report}; см. --list")
+            return 2
+        print(TRACKERY[args.report]["build"](b, root), end="")
+        return 0
+
+    if args.out:
+        outdir = pathlib.Path(args.out)
+        outdir.mkdir(parents=True, exist_ok=True)
+        manifest = {}
+        for n, t in TRACKERY.items():
+            body = t["build"](b, root)
+            (outdir / f"tracker-{n}.md").write_text(body, encoding="utf-8")
+            manifest[str(n)] = {"id": n, "slug": t["slug"], "title": t["title"],
+                                "marker": f"skynet-tracker:{n}",
+                                "bytes": len(body.encode("utf-8"))}
+            print(f"трекер {n} ({t['slug']}): {len(body)} символов", file=sys.stderr)
+        (outdir / "manifest.json").write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+        return 0
+
+    # по умолчанию — все тела в stdout
+    for n, t in TRACKERY.items():
+        print(f"{'=' * 20} ТРЕКЕР {n} — {t['title']} {'=' * 20}")
+        print(t["build"](b, root))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

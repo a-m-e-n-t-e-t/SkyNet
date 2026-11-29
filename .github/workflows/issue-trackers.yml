@@ -1,0 +1,76 @@
+name: Трекеры базы — постоянные issues
+
+# Создаёт и поддерживает пять постоянных НЕЗАКРЫВАЕМЫХ issues-трекеров базы
+# знаний (метка «трекер»):
+#   0 — конфликты между файлами (дубликаты id, иерархия BOM, битый YAML);
+#   1 — материалы: поиск и заполнение карточек (пустые шаблоны, приоритеты);
+#   2 — полный состав изделий (декомпозиция, материалы частей, доли массы);
+#   3 — висячие ссылки (технологии, группы, модели, битые .md-ссылки);
+#   4 — сводные списки и конвейер синхронизации.
+#
+# Цикл работы: scripts/issue_trackers.py строит тела отчётов по фактическому
+# состоянию базы, scripts/sync_issue_trackers.sh создаёт отсутствующие issues,
+# переоткрывает закрытые, обновляет тела и закрепляет issues наверху списка
+# (GitHub ограничивает закрепление 3 issues — закрепляются трекеры 0–2;
+# остальные ищутся по метке «трекер»).
+# Issues с меткой «трекер» исключены из close-all-issues.yml; если их всё же
+# закрыть вручную — ближайший прогон этого воркфлоу переоткроет и закрепит.
+#
+# Запуски: пуш карточек в main; после завершения «Сводные списки —
+# автогенерация» (чтобы видеть уже синхронизированное состояние); каждый
+# понедельник 06:00 UTC; вручную (workflow_dispatch).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1"          # понедельник 06:00 UTC
+  workflow_run:
+    workflows: ["Сводные списки — автогенерация"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/issue_trackers.py'
+      - 'scripts/sync_materials.py'
+      - '.github/workflows/issue-trackers.yml'
+
+permissions:
+  issues: write
+  contents: read
+
+# Повторные прогоны не отменяют друг друга: обновления должны ложиться по порядку.
+concurrency:
+  group: issue-trackers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Отчёты + синхронизация трекер-issues
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 + кэш pip
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Установка зависимостей
+        run: pip install --requirement scripts/requirements.txt
+
+      - name: Генерация отчётов трекеров
+        run: python3 scripts/issue_trackers.py --out "$RUNNER_TEMP/trackers"
+
+      - name: Синхронизация issues (создать/обновить/переоткрыть/закрепить)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: bash scripts/sync_issue_trackers.sh "$RUNNER_TEMP/trackers"
