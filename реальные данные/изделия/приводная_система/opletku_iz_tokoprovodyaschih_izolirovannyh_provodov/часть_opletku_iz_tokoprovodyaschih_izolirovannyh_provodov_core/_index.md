@@ -185,4 +185,3 @@ graph TD
     core --> ekran
     core --> zashchitnaya_obmotka
 ```
-

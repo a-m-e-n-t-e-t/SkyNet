@@ -48,4 +48,3 @@ canonical_inherits: material_silver
 Au покрытие — отражатель TPV
 
 ## Источники
-

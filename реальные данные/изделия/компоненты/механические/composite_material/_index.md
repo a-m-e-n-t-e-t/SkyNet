@@ -48,4 +48,3 @@ canonical_inherits: material_cnt
 Композитный материал (углерод-волокно/эпоксид) — ствол coilgun
 
 ## Источники
-

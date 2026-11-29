@@ -2,7 +2,7 @@
 id: tekhnologia_aktivnoe_shumopodavlenie
 тип: технология
 категория: обработка
-область_применения: 
+область_применения:
   - акустическая_обработка
   - ANC_active_noise_cancellation
 версия: реальная
@@ -14,7 +14,7 @@ id: tekhnologia_aktivnoe_shumopodavlenie
   верификация: []
 источник: user_input
 источник_разбора: пользовательский ввод
-основные: 
+основные:
   температура_режима_C:
           min: 20
           max: 85

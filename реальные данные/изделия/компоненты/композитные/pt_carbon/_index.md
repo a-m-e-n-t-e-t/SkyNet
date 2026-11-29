@@ -48,4 +48,3 @@ canonical_inherits: material_pt
 Pt (20-40 мас.%) на углеродной подложке (Vulcan XC-72)
 
 ## Источники
-

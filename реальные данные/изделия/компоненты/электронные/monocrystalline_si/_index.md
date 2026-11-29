@@ -48,4 +48,3 @@ canonical_inherits: material_si
 Si монокристалл (Czochralski) — фотоэлектрический преобразователь
 
 ## Источники
-

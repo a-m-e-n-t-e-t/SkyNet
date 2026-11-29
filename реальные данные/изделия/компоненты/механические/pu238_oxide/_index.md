@@ -48,4 +48,3 @@ canonical_inherits: material_dioksid_plutoniya-238
 ²³⁸PuO₂ (плутоний-238 диоксид) — радиоизотопный источник тепла
 
 ## Источники
-

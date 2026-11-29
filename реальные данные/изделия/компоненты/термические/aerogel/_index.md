@@ -48,4 +48,3 @@ canonical_inherits: material_sio2_amorphous
 SiO₂ аэрогель — термоизоляция
 
 ## Источники
-

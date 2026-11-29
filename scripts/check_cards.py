@@ -1,0 +1,580 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Проверка карточек базы знаний SkyNet на соответствие шаблонам + автоисправление.
+
+Использование:
+  python3 scripts/check_cards.py [КОРЕНЬ]         # только проверка (CI): exit 1 при любых проблемах
+  python3 scripts/check_cards.py --fix [КОРЕНЬ]   # исправить формат, затем сверка: exit 1 только
+                                                  # при неисправимых ошибках
+
+КОРЕНЬ по умолчанию — родитель папки scripts/ (клон базы знаний).
+
+Карточка — файл *.md базы знаний, не начинающийся с «_» (кроме _index.md).
+Зона размещения определяет шаблон и ожидаемый тип (шаблоны/README, «Состав 21»):
+  реальные данные/материалы/                 → шаблон_материала.md            (тип: материал)
+  реальные данные/изделия/**                 → шаблон_изделия.md              (тип: изделие)
+  реальные данные/технологии/                → шаблон_технологии.md           (тип: технология)
+  реальные данные/стандарты/                 → шаблон_стандарта.md            (тип: стандарт)
+  реальные данные/исследовательские_группы/  → шаблон_исследовательской_группы.md
+  фантастические данные/модели/              → шаблон_модели.md               (тип: модель_SkyNet)
+  фантастические данные/произведения/        → шаблон_произведения.md         (тип: произведение)
+  фантастические данные/материалы/           → шаблон_фантастического_материала.md
+  работа и и/материалы/, /технологии/        → шаблон_ии_улучшения.md         (id: <предок>__ii)
+  работа и и/изделия/**                      → шаблон_ии_улучшения.md
+  результаты/модели/<м>/<тип>/<имя>/_index.md → шаблон_реализации_модели.md   (глубина 4)
+
+Автоисправления (--fix) — детерминированные, только формат, смысл не меняется:
+  • UTF-8 BOM удаляется; CRLF/CR → LF; пробелы в конце строк; ровно один перевод строки в EOF;
+  • пустые строки перед первым «---» удаляются (front matter снова распознаётся GitHub);
+  • даты ДД.ММ.ГГГГ / ГГГГ.ММ.ДД / ДД/ММ/ГГГГ → ГГГГ-ММ-ДД (создано/обновлено/проверено/дата);
+  • отсутствующее метаданные.обновлено заполняется значением создано (карточка не обновлялась).
+
+Ошибки (автоисправить нельзя — нужен человек, exit 1):
+  • структура: строка 1 ≠ «---»; «---» не ровно 2; «---» в Markdown-теле; YAML не парсится;
+  • обязательные поля: id; тип по зоне; метаданные.{версия_схемы, источник, создано, обновлено};
+  • незаменённые плейсхолдеры «<…>» в значениях front matter; маркеры TBD/FIXME/XXX (§24.2);
+  • даты не в формате ГГГГ-ММ-ДД; enum-поля вне допустимых значений;
+  • v6: конструкция {min, max, nominal}; v10.1: структурные_варианты; v11: основные (технология/
+    реализация), обозначение (стандарт), специализация (группа); §12.7: предок/улучшения/real_check;
+  • тело: без заголовка «# …», без блок-цитаты («Единый источник данных» / «Материал из канона»),
+    без «Чек-листа» (для карточек, у которых он есть в шаблоне).
+"""
+from __future__ import annotations
+
+import argparse
+import pathlib
+import re
+import sys
+
+import yaml
+
+# ─────────────────────────── enum'ы (синхронизированы с шаблонами) ───────────────────────────
+
+KLASSY_MATERIALOV = ["металл", "сплав", "керамика", "полупроводник", "полимер",
+                     "композит", "радиоизотоп", "прочее"]
+VARIANTY_STRUKTUR = ["монокристаллический", "поликристаллический", "микрокристаллический",
+                     "полукристаллический", "нанокристаллический", "аморфный", "стеклокерамика",
+                     "квазикристаллический", "жидкокристаллический", "композиционный",
+                     "жидкость", "газ", "молекулярный_кристалл", "не_определён"]
+KATEGORII_IZDELI = ["машиностроение", "электроника", "оптика", "энергетика", "прочее"]
+KATEGORII_TEHNOLOGII = ["обработка", "сборка", "испытание", "модификация", "прочее"]
+TIPY_MODELEI = ["стационарный", "гуманоидный", "воздушный", "наземный_гусеничный",
+                "наземный_колёсный", "водный_надводный", "водный_подводный"]
+KATEGORII_MODELEI = ["стандартный", "жидкий_металл", "ранняя_наземная", "воздушный_HK",
+                     "наземный_HK", "водный_HK", "ИИ-ядро", "гибрид",
+                     "альтернативный_производитель", "GRACE", "прочее"]
+KATEGORII_STANDARTOV = ["промышленный_стандарт", "прочее"]
+KATEGORII_PROIZVEDENII = ["фильм", "сериал", "игра", "книга", "комикс", "HTML-концепция"]
+
+# «Чек-лист» есть во всех карточных шаблонах, кроме материала и фантастического материала
+BEZ_CHEK_LISTA = {"материал", "фант_материал"}
+
+# Каталог зон: (подпуть, карточка, ожидаемый тип, шаблон)
+ZONY_PLANO = [
+    ("реальные данные/материалы", "материал", "материал", "шаблон_материала.md"),
+    ("реальные данные/технологии", "технология", "технология", "шаблон_технологии.md"),
+    ("реальные данные/стандарты", "стандарт", "стандарт", "шаблон_стандарта.md"),
+    ("реальные данные/исследовательские_группы", "группа",
+     "исследовательская_группа", "шаблон_исследовательской_группы.md"),
+    ("фантастические данные/модели", "модель", "модель_SkyNet", "шаблон_модели.md"),
+    ("фантастические данные/произведения", "произведение", "произведение",
+     "шаблон_произведения.md"),
+    ("фантастические данные/материалы", "фант_материал", "материал",
+     "шаблон_фантастического_материала.md"),
+    ("работа и и/материалы", "обёртка", "материал", "шаблон_ии_улучшения.md"),
+    ("работа и и/технологии", "обёртка", "технология", "шаблон_ии_улучшения.md"),
+]
+# изделия — рекурсивно (подсистемы), _index.md и плоские файлы частей
+ZONY_IZDELI = [
+    ("реальные данные/изделия", "изделие", "изделие", "шаблон_изделия.md"),
+    ("работа и и/изделия", "обёртка", "изделие", "шаблон_ии_улучшения.md"),
+]
+
+RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+RE_DATE_FIELD = re.compile(
+    r"^(\s*(?:создано|обновлено|проверено|дата)\s*:\s*)(\S[^#]*?)(\s*(?:#.*)?)$")
+RE_TODO = re.compile(r"\b(TBD|FIXME|XXX)\b")
+
+
+# ─────────────────────────── обход базы знаний ───────────────────────────
+
+def collect_cards(root: pathlib.Path) -> list[dict]:
+    """Собирает карточки по зонам; возвращает список записей {path, kind, тип, шаблон}."""
+    cards: list[dict] = []
+
+    def add(path: pathlib.Path, kind: str, tip: str, shablon: str):
+        cards.append({"path": path, "kind": kind, "тип": tip, "шаблон": shablon})
+
+    for rel, kind, tip, shablon in ZONY_PLANO:
+        zone_dir = root / rel
+        if not zone_dir.is_dir():
+            continue
+        for p in sorted(zone_dir.glob("*.md")):
+            if p.name.startswith("_"):
+                continue
+            add(p, kind, tip, shablon)
+
+    for rel, kind, tip, shablon in ZONY_IZDELI:
+        zone_dir = root / rel
+        if not zone_dir.is_dir():
+            continue
+        for p in sorted(zone_dir.rglob("*.md")):
+            if p.name.startswith("_") and p.name != "_index.md":
+                continue
+            add(p, kind, tip, shablon)
+
+    res = root / "результаты" / "модели"
+    if res.is_dir():
+        # результаты/модели/<модель>/<тип реализация>/<имя>/_index.md — глубина 4
+        for p in sorted(res.rglob("_index.md")):
+            if len(p.relative_to(res).parts) == 4:
+                add(p, "реализация", "реализация_модели", "шаблон_реализации_модели.md")
+    return cards
+
+
+# ─────────────────────────── автоисправления формата ───────────────────────────
+
+def normalize_date(value: str) -> str | None:
+    """ДД.ММ.ГГГГ / ГГГГ.ММ.ДД / ДД/ММ/ГГГГ → ГГГГ-ММ-ДД; None, если не дата и не чинится."""
+    v = value.strip().strip("'\"")
+    for pat, groups in ((r"^(\d{4})[./](\d{1,2})[./](\d{1,2})$", (1, 2, 3)),
+                        (r"^(\d{1,2})[./](\d{1,2})[./](\d{4})$", (3, 2, 1)),
+                        (r"^(\d{1,2})/(\d{1,2})/(\d{4})$", (3, 1, 2))):
+        m = re.match(pat, v)
+        if m:
+            y, mo, d = (int(m.group(g)) for g in groups)
+            if 1 <= mo <= 12 and 1 <= d <= 31:
+                return f"{y:04d}-{mo:02d}-{d:02d}"
+    return None
+
+
+def format_fixes(text: str) -> tuple[str, list[str]]:
+    """Канонизация формата файла (в памяти). Возвращает (текст, [описания исправлений])."""
+    fixes: list[str] = []
+    lines = text.split("\n")
+
+    if text.startswith("\ufeff"):
+        fixes.append("удалён UTF-8 BOM")
+        lines[0] = lines[0].lstrip("\ufeff")
+
+    if "\r" in text:
+        fixes.append("переводы строк CRLF/CR → LF")
+
+    while lines and not lines[0].strip():
+        lines.pop(0)
+        if "пустые строки перед «---»" not in " ".join(fixes):
+            fixes.append("удалены пустые строки перед первым «---» (front matter распознаётся GitHub)")
+
+    n_sp = sum(1 for ln in lines if ln != ln.rstrip())
+    if n_sp:
+        fixes.append(f"пробелы в конце строк убраны ({n_sp} стр.)")
+    lines = [ln.rstrip() for ln in lines]
+
+    while lines and not lines[-1].strip():
+        lines.pop()
+    if not lines:
+        return text, fixes
+    text = "\n".join(lines) + "\n"
+    if not text.endswith("\n"):
+        pass  # недостижимо: join+'\n' всегда даёт EOF-newline
+    return text, fixes
+
+
+def frontmatter_date_fixes(lines: list[str], close_i: int):
+    """Нормализация дат полей создано/обновлено/проверено/дата внутри front matter (построчно)."""
+    fixes: list[str] = []
+    for i in range(1, close_i):
+        m = RE_DATE_FIELD.match(lines[i])
+        if not m:
+            continue
+        iso = normalize_date(m.group(2))
+        if iso and iso != m.group(2).strip().strip("'\""):
+            lines[i] = f"{m.group(1)}{iso}{m.group(3)}"
+            fixes.append(f"дата «{m.group(2).strip()}» → {iso} (строка {i + 1})")
+    return fixes
+
+
+def insert_updated(lines: list[str], close_i: int, sozdano: str):
+    """метаданные.обновлено отсутствует → вставка после «создано:» (значение создано)."""
+    for i in range(1, close_i):
+        m = re.match(r"^(\s*)создано\s*:\s*(.+?)\s*(?:#.*)?$", lines[i])
+        if m:
+            indent, val = m.group(1), m.group(2)
+            lines.insert(i + 1, f"{indent}обновлено: {val}")
+            return f"метаданные.обновлено ← создано ({val.strip()})"
+    return None
+
+
+# ─────────────────────────── проверки ───────────────────────────
+
+def find_minmaxnominal(node, prefix=""):
+    """v6: рекурсивный запрет конструкции {min, max, nominal} (одно свойство — одно значение)."""
+    found: list[str] = []
+    if isinstance(node, dict):
+        if set(node.keys()) == {"min", "max", "nominal"}:
+            found.append(prefix or "<корень>")
+        for k, v in node.items():
+            if isinstance(v, (dict, list)):
+                found += find_minmaxnominal(v, f"{prefix}.{k}" if prefix else str(k))
+    elif isinstance(node, list):
+        for i, item in enumerate(node):
+            if isinstance(item, (dict, list)):
+                found += find_minmaxnominal(item, f"{prefix}[{i}]")
+    return found
+
+
+def find_placeholders(node, prefix=""):
+    """Незаменённые плейсхолдеры «<…>» в значениях front matter (§24.2)."""
+    found: list[str] = []
+    if isinstance(node, dict):
+        for k, v in node.items():
+            p = f"{prefix}.{k}" if prefix else str(k)
+            found += find_placeholders(v, p)
+    elif isinstance(node, list):
+        for i, item in enumerate(node):
+            found += find_placeholders(item, f"{prefix}[{i}]")
+    elif isinstance(node, str) and re.search(r"<[^<>\n]+>", node):
+        found.append(f"{prefix} = {node[:40]!r}")
+    return found
+
+
+def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bool:
+    """Полный цикл одной карточки: формат → даты → семантика. True = файл изменён."""
+    path: pathlib.Path = card["path"]
+    rel = path.relative_to(card["_root"])
+    tag = f"{rel} ({card['шаблон']})"
+    raw_text = path.read_text(encoding="utf-8", errors="replace")
+    changed = False
+
+    # 1. формат (BOM, CRLF, пустые строки, хвостовые пробелы, EOF) — в памяти всегда,
+    #    запись — только в fix-режиме; заметки едины для обоих режимов
+    text, fmt_fixes = format_fixes(raw_text)
+    if fmt_fixes:
+        fixes.extend(f"{rel}: {f}" for f in fmt_fixes)
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines = lines[:-1]
+
+    # 2. структура «---»
+    sep_idx = [i for i, ln in enumerate(lines) if ln.strip() == "---"]
+    if not lines or lines[0].strip() != "---":
+        errors.append(f"{tag}: строка 1 не «---» — GitHub не распознает front matter "
+                      "(см. «Правила структуры файла», п. 1)")
+        return changed
+    if len(sep_idx) != 2:
+        hint = (" — возможно, «---» использован в Markdown-теле: разделы разделяются "
+                "только заголовками «##»" if len(sep_idx) > 2 else "")
+        errors.append(f"{tag}: разделителей «---» {len(sep_idx)} (ожидается ровно 2){hint}")
+        return changed
+    open_i, close_i = sep_idx
+    body = lines[close_i + 1:]
+
+    if any(ln.strip() == "---" for ln in body):
+        errors.append(f"{tag}: в Markdown-теле есть «---» — разделы разделяются только "
+                      "заголовками «##» (иначе рендер «склеивает» разделы)")
+
+    # 3. даты → ISO (в памяти всегда — семантика проверяет уже исправленные значения;
+    #    непонятные даты остаются и ловятся проверкой формата ниже)
+    date_fixes = frontmatter_date_fixes(lines, close_i)
+    fixes.extend(f"{rel}: {d}" for d in date_fixes)
+
+    # 4. YAML front matter
+    try:
+        data = yaml.safe_load("\n".join(lines[1:close_i]))
+    except yaml.YAMLError as exc:
+        errors.append(f"{tag}: YAML front matter не парсится: {str(exc).splitlines()[0]}")
+        return changed
+    if not isinstance(data, dict):
+        errors.append(f"{tag}: front matter — не словарь")
+        return changed
+
+    # 5. обновлено ← создано (в памяти всегда; если создано тоже нет — ошибка ниже)
+    meta = data.get("метаданные")
+    if isinstance(meta, dict) and "создано" in meta and "обновлено" not in meta:
+        ins = insert_updated(lines, close_i, str(meta["создано"]))
+        if ins:
+            fixes.append(f"{rel}: {ins}")
+            # вставка внутри front matter сдвинула закрывающий «---» на строку вниз
+            try:
+                data = yaml.safe_load("\n".join(lines[1:close_i + 1]))
+                meta = data.get("метаданные")
+            except yaml.YAMLError:
+                pass  # вставка не могла сломать YAML (простая строка «ключ: значение»)
+
+    new_text = "\n".join(lines) + "\n"
+    if fix and new_text != raw_text:
+        path.write_text(new_text, encoding="utf-8", newline="\n")
+    changed = new_text != raw_text
+
+    # ── далее — семантические проверки по распарсенным данным ──
+    kind = card["kind"]
+
+    cid = data.get("id")
+    # для сквозных проверок (уникальность id, ссылки обёрток §12.7)
+    card["id"] = str(cid) if cid else ""
+    card["предок"] = str(data.get("предок") or "")
+    card["предок_путь"] = str(data.get("предок_путь") or "")
+    if not cid or not str(cid).strip():
+        errors.append(f"{tag}: нет поля id")
+    elif re.search(r"[\s<>]", str(cid)):
+        errors.append(f"{tag}: id содержит пробелы/угловые скобки: {cid!r}")
+
+    if str(data.get("тип")) != card["тип"]:
+        errors.append(f"{tag}: тип = {data.get('тип')!r}, ожидается «{card['тип']}» "
+                      "(тип фиксирован зоной размещения)")
+
+    # v6: {min, max, nominal}
+    for bad in find_minmaxnominal(data):
+        errors.append(f"{tag}: поле «{bad}» — конструкция {{min, max, nominal}} "
+                      "(v6: одно свойство — одно значение)")
+
+    # плейсхолдеры в значениях + TODO-маркеры
+    for ph in find_placeholders(data):
+        errors.append(f"{tag}: незаменённый плейсхолдер «<…>» — {ph} (§24.2)")
+    todo_hits = RE_TODO.findall(text)
+    if todo_hits:
+        errors.append(f"{tag}: TODO-маркеры {'/'.join(sorted(set(todo_hits)))} запрещены (§24.2)")
+
+    # метаданные — единый блок (v10/v11)
+    if not isinstance(meta, dict):
+        errors.append(f"{tag}: нет единого блока «метаданные» (v10/v11)")
+    else:
+        for field in ("версия_схемы", "источник", "создано", "обновлено"):
+            if field not in meta:
+                errors.append(f"{tag}: в блоке метаданные нет поля «{field}» (v10/v11)")
+        for field in ("создано", "обновлено"):
+            if field in meta and not RE_ISO.match(str(meta[field]).strip()):
+                errors.append(f"{tag}: метаданные.{field} = {meta[field]!r} — дата должна быть "
+                              "в формате ГГГГ-ММ-ДД")
+
+    # тело карточки
+    body_text = "\n".join(body)
+    first_body = next((ln for ln in body if ln.strip()), "")
+    if not (first_body.strip().startswith("<!--") or first_body.strip().startswith("# ")):
+        errors.append(f"{tag}: после закрывающего «---» нет заголовка «# …» / HTML-комментария")
+    quote = "Материал из канона" if kind == "фант_материал" else "Единый источник данных"
+    if quote not in body_text:
+        errors.append(f"{tag}: нет блок-цитаты «{quote}»")
+    if kind not in BEZ_CHEK_LISTA and "Чек-лист" not in body_text:
+        errors.append(f"{tag}: нет раздела «Чек-лист» (есть в шаблоне)")
+
+    # ── типоспецифичные правила (v10.1 / v11 / §12.7) ──
+    if kind == "материал":
+        if str(data.get("класс")) not in KLASSY_MATERIALOV:
+            errors.append(f"{tag}: класс = {data.get('класс')!r} вне enum "
+                          f"({'|'.join(KLASSY_MATERIALOV)})")
+        sv = data.get("структурные_варианты")
+        if not (isinstance(sv, list) and sv and all(isinstance(v, dict) for v in sv)):
+            errors.append(f"{tag}: структурные_варианты — непустой список вариантов (v10.1, F5)")
+        else:
+            for key in ("id", "вариант", "основной", "существует"):
+                if key not in sv[0]:
+                    errors.append(f"{tag}: в варианте структурных_вариантов нет поля «{key}» (v10.1)")
+            osn = [v for v in sv if str(v.get("основной")) == "да"]
+            if len(osn) != 1:
+                errors.append(f"{tag}: основных вариантов (основной: да) должно быть ровно 1, "
+                              f"найдено {len(osn)}")
+            for v in sv:
+                if str(v.get("вариант")) not in VARIANTY_STRUKTUR:
+                    errors.append(f"{tag}: вариант {v.get('вариант')!r} вне enum (14 значений, v10.1)")
+                    break
+            if len({str(v.get("id")) for v in sv}) != len(sv):
+                errors.append(f"{tag}: id вариантов структурных_вариантов не уникальны")
+        if isinstance(meta, dict) and str(meta.get("реальность")) not in ("", "реальный") \
+                and "реальность" in meta:
+            errors.append(f"{tag}: метаданные.реальность = {meta.get('реальность')!r} — "
+                          "в реальные данные/ только реальный")
+
+    if kind == "фант_материал":
+        if str(data.get("класс")) != "фантастический_материал":
+            errors.append(f"{tag}: класс = фантастический_материал (§12.3a)")
+        if not data.get("канон_факты"):
+            errors.append(f"{tag}: нет блока канон_фактов (§12.3a)")
+        if str(data.get("химический_состав")) != "не_определён":
+            errors.append(f"{tag}: химический_состав = не_определён (реальный состав запрещён)")
+        if isinstance(meta, dict) and str(meta.get("реальность")) != "канон":
+            errors.append(f"{tag}: метаданные.реальность = канон")
+
+    if kind == "изделие":
+        if str(data.get("категория")) not in KATEGORII_IZDELI:
+            errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
+                          f"({'|'.join(KATEGORII_IZDELI)})")
+
+    if kind == "технология":
+        if str(data.get("категория")) not in KATEGORII_TEHNOLOGII:
+            errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
+                          f"({'|'.join(KATEGORII_TEHNOLOGII)})")
+        osn = data.get("основные")
+        if not isinstance(osn, dict):
+            errors.append(f"{tag}: нет блока основных параметров режима")
+        else:
+            for field in ("температура_режима_C", "давление_Pa", "время_цикла_s",
+                          "кпд_pct", "производительность_шт_ч",
+                          "потребление_энергии_kWh", "потребление_воды_L"):
+                if field not in osn:
+                    errors.append(f"{tag}: в основных нет поля «{field}» (v11)")
+        if "прототип" not in data:
+            errors.append(f"{tag}: нет поля «прототип» (v11 — для наследуемых)")
+
+    if kind == "модель":
+        if "класс" in data:
+            errors.append(f"{tag}: поле «класс» удалено (дубль тип_модели, v3)")
+        if str(data.get("тип_модели")) not in TIPY_MODELEI:
+            errors.append(f"{tag}: тип_модели = {data.get('тип_модели')!r} вне enum §11.0")
+        if str(data.get("категория")) not in KATEGORII_MODELEI:
+            errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum (11 значений)")
+
+    if kind == "реализация":
+        if str((meta or {}).get("вариант")) not in ("промышленный", "ии-улучшенный"):
+            errors.append(f"{tag}: метаданные.вариант = промышленный | ии-улучшенный")
+        osn = data.get("основные")
+        if not isinstance(osn, dict):
+            errors.append(f"{tag}: нет блока основных")
+        else:
+            for field in ("масса_kg", "выработка_энергии_W", "выработка_тепла_W"):
+                if field not in osn:
+                    errors.append(f"{tag}: в основных нет поля «{field}»")
+
+    if kind == "стандарт":
+        for field in ("обозначение", "название", "статус_действия"):
+            if field not in data:
+                errors.append(f"{tag}: нет поля «{field}» (v11)")
+        if str(data.get("категория")) not in KATEGORII_STANDARTOV:
+            errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
+                          f"({'|'.join(KATEGORII_STANDARTOV)})")
+        if isinstance(meta, dict) and "реальность" in meta \
+                and str(meta.get("реальность")) != "реальный":
+            errors.append(f"{tag}: метаданные.реальность = реальный")
+
+    if kind == "группа":
+        spec = data.get("специализация")
+        if not (isinstance(spec, list) and spec):
+            errors.append(f"{tag}: специализация — непустой список направлений (v11)")
+        if "изделий_в_группе_счёт" in data:
+            errors.append(f"{tag}: счётчик изделий_в_группе_счёт удалён (v11 — вычисляемые "
+                          "значения — в списках/CI)")
+        if isinstance(meta, dict) and "реальность" in meta \
+                and str(meta.get("реальность")) != "реальный":
+            errors.append(f"{tag}: метаданные.реальность = реальный")
+
+    if kind == "произведение":
+        if str(data.get("категория")) not in KATEGORII_PROIZVEDENII:
+            errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
+                          f"({'|'.join(KATEGORII_PROIZVEDENII)})")
+        if not data.get("название"):
+            errors.append(f"{tag}: нет поля «название»")
+        if not re.match(r"^\d{4}$", str(data.get("год") or "")):
+            errors.append(f"{tag}: год = ГГГГ (4 цифры)")
+        if not re.match(r"^work_\d+\.md$", path.name):
+            errors.append(f"{tag}: имя файла должно быть work_NNN.md (§15a.1)")
+
+    if kind == "обёртка":
+        if not str(cid or "").endswith("__ii"):
+            errors.append(f"{tag}: id должен заканчиваться на «__ii» (id предка + __ii, §12.7)")
+        ok_name = path.name.endswith("__ии.md") or \
+            (path.name == "_index.md" and "__ии" in path.parent.name)
+        if not ok_name:
+            errors.append(f"{tag}: файл должен называться «<оригинал>__ии.md» "
+                          "(папка «<оригинал>__ии/_index.md» для изделий), §15a.1")
+        if not data.get("предок"):
+            errors.append(f"{tag}: нет поля «предок» (§12.7)")
+        if not data.get("предок_путь"):
+            errors.append(f"{tag}: нет поля «предок_путь» (§12.7)")
+        uluch = data.get("улучшения")
+        if not (isinstance(uluch, list) and uluch and isinstance(uluch[0], dict)):
+            errors.append(f"{tag}: улучшения — список ≥1 записи (§12.7)")
+        elif any(k not in uluch[0] for k in ("тип", "что", "причина", "источник")):
+            errors.append(f"{tag}: в записи улучшений нет тип/что/причина/источник (§12.7)")
+        rc = data.get("real_check")
+        if not (isinstance(rc, dict) and "статус" in rc and "метод" in rc):
+            errors.append(f"{tag}: real_check (статус/метод) обязателен (§12.7)")
+        m = meta if isinstance(meta, dict) else {}
+        if str(m.get("версия")) != "ии-улучшенная":
+            errors.append(f"{tag}: метаданные.версия = ии-улучшенная")
+        if str(m.get("статус_реальности")) != "ии-улучшенная":
+            errors.append(f"{tag}: метаданные.статус_реальности = ии-улучшенная")
+        if str(m.get("ии_перепроектирован")) != "да":
+            errors.append(f"{tag}: метаданные.ии_перепроектирован = да")
+
+    return changed
+
+
+# ─────────────────────────── main ───────────────────────────
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Проверка карточек базы знаний на соответствие "
+                                             "шаблонам (+ автоисправление формата)")
+    ap.add_argument("root", nargs="?", default=str(pathlib.Path(__file__).resolve().parent.parent),
+                    help="корень базы знаний (по умолчанию — родитель scripts/)")
+    ap.add_argument("--fix", action="store_true",
+                    help="применить безопасные автоисправления формата")
+    args = ap.parse_args()
+
+    root = pathlib.Path(args.root).resolve()
+    cards = collect_cards(root)
+    for c in cards:
+        c["_root"] = root
+
+    print(f"=== КАРТОЧКИ: {len(cards)} ===")
+    if not cards:
+        print("  Карточек базы знаний не найдено — проверять нечего.")
+        print("  (шаблоны проверяет validate_templates.py, списки — generate_lists.py --check)")
+        return 0
+
+    errors: list[str] = []
+    fixes: list[str] = []
+    for card in cards:
+        try:
+            check_card(card, args.fix, errors, fixes)
+        except OSError as exc:
+            errors.append(f"{card['path']}: не прочитан: {exc}")
+
+    # сквозные проверки (шаблоны: «id — уникальный»; §12.7: предок существует)
+    by_id: dict[str, str] = {}
+    for card in cards:
+        cid = card.get("id")
+        if not cid:
+            continue
+        rel = str(card["path"].relative_to(root))
+        if cid in by_id:
+            errors.append(f"id «{cid}» не уникален: {by_id[cid]} и {rel} "
+                          "(id уникален в пределах базы знаний)")
+        else:
+            by_id[cid] = rel
+    for card in cards:
+        if card.get("kind") != "обёртка":
+            continue
+        rel = str(card["path"].relative_to(root))
+        predok = card.get("предок")
+        if predok and predok not in by_id:
+            errors.append(f"{rel}: предок «{predok}» не найден среди карточек базы (§12.7)")
+        pput = card.get("предок_путь")
+        if pput:
+            f = root / (pput if pput.endswith(".md") else pput + ".md")
+            d = root / pput
+            # предок-изделие — папка <имя>/_index.md (шаблон изделия), остальные — <имя>.md
+            if not f.is_file() and not (d / "_index.md").is_file():
+                errors.append(f"{rel}: предок_путь «{pput}» — файл не существует (§12.7)")
+
+    if fixes:
+        print(f"=== {'АВТОИСПРАВЛЕНО' if args.fix else 'ИСПРАВИМО (запустите с --fix)'}: "
+              f"{len(fixes)} ===")
+        for f in fixes:
+            print(f"  {'✓' if args.fix else '~'} {f}")
+    else:
+        print("=== ФОРМАТ: нареканий нет ===")
+
+    print(f"=== ОШИБКИ: {len(errors)} ===" if errors else "=== ОШИБКИ: 0 (все карточки "
+          "соответствуют шаблонам) ===")
+    for e in errors:
+        print(f"  ! {e}")
+
+    if errors:
+        return 1
+    if fixes and not args.fix:
+        return 1  # в режиме проверки наличие исправимого = проблема
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
