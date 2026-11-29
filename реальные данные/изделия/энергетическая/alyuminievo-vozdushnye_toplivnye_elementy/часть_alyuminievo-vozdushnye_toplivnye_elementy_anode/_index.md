@@ -7,16 +7,15 @@ id: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 подсистема: энергетическая
 подтип: Al_анод
 стандарты:
-  - ASTM B209
-  - IEC 62282
+- ASTM B209
+- IEC 62282
 исследовательская_группа: null
 родитель: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
 дочерние_части: []
 материалы_частей:
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
-    материал: aluminum_1100
-    доля_массы: 1.0
-
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
+  материал: aluminum_1100
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -27,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 1.9
-  доля_массы_родителя: 0.38
+  масса_kg: 0.833
+  доля_массы_родителя: 0.1666
   габариты_mm:
     l: 180
     w: 130
@@ -38,12 +37,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11145468/
 источник_дата: 2026-11-04
 ---
+
 
 # Часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 

@@ -7,24 +7,22 @@ id: часть_marx_generator_spark_gaps
 подсистема: энергетическая
 подтип: искровые_промежутки
 стандарты:
-  - DMP Photonics Spark Gaps
+- DMP Photonics Spark Gaps
 исследовательская_группа: null
 родитель: izdelie_marx_generator
 дочерние_части: []
 материалы_частей:
-  - часть: часть_marx_generator_spark_gaps
-    материал: oksid_alyuminiya
-    форма: высоковольтные_изоляторы
-    доля_массы: 1.0
-
-# F27e: технология обработки части (vakuumnoe_spekanie; файл технологии/ существует)
+- часть: часть_marx_generator_spark_gaps
+  материал: oksid_alyuminiya
+  форма: высоковольтные_изоляторы
+  доля_массы: 1.0
 технологии_частей:
-  - часть: часть_marx_generator_spark_gaps
-    технология: vakuumnoe_spekanie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: oksid_alyuminiya
-        роль: обрабатываемый
+- часть: часть_marx_generator_spark_gaps
+  технология: vakuumnoe_spekanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: oksid_alyuminiya
+    роль: обрабатываемый
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -35,7 +33,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 50
+  масса_kg: 50.0
   доля_массы_родителя: 0.1
   габариты_mm:
     l: 50
@@ -46,12 +44,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: http://www.dmphotonics.com/Triggered%20Spark%20Gap%20with%20standoff%2040kV/Triggered%20spark%20gaps%20with%20standoff%20of%20up%20to%2040%20kV,%20a%20peak%20current%20of%20around%2010%20kA,%20a%20pulse%20energy%20of%20100%20J,%20and%20a%20pulse%20rep%20rate%20of%2020%20Hz.htm
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_marx_generator_spark_gaps
 
 ## Описание

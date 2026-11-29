@@ -12,52 +12,45 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
-- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
+- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
+- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
+- часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
 материалы_частей:
-  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-    материал: silicone-textile_composite
-    форма: протезная_кожа_силиконовая
-    доля_массы: 0.5
-  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.38
-  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
-    материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.1
-  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
-    материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.02
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
+  материал: silikon_40_50_shore_a
+  форма: экструзионная трубка
+  доля_массы: 0.25
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
+  материал: aramid
+  форма: плетёный чулок
+  доля_массы: 0.45
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
+  материал: al_6061-t6
+  форма: точёные детали
+  доля_массы: 0.3
 технологии_частей:
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-  технология: pletenie_opletki
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: uhmwpe
-    роль: обрабатываемый
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
+  - материал: silikon_40_50_shore_a
+    роль: пузырь
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
+  технология: spiralnaya_navivka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: aramid
+    роль: плетёные волокна
+  - материал: neilon_6_66
+    роль: плетёные волокна
+- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
-  технология: tokarnaya_obrabotka_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
-  технология: frezervanie_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
+    роль: корпуса фитингов
+  - материал: ss_aisi_304
+    роль: штуцеры и хомуты
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -68,22 +61,13 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 292
     w: 36
     h: 38
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 масштабируемость:
   режим: масштабируемая
@@ -109,107 +93,103 @@ scaling_type: количественный
     max_массы: 0.5
     min_силы: 10
     max_силы: 500
-  закон_масштабирования: 'линейный — масса_системы = N × масса_мышцы (soft actuator);
-    типовая установка: McKibben artificial muscle (silicone bladder + UHMWPE braid,
-    50-200g, contraction 20-30%, 10-500N force, hydraulic/pneumatic)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_мышцы (soft actuator); типовая установка:
+    McKibben artificial muscle (silicone bladder + UHMWPE braid, 50-200g, contraction 20-30%, 10-500N
+    force, hydraulic/pneumatic)'
   ограничивающие_части:
-  - часть_..._core (silicone-textile_composite + UHMWPE braid — критическая точность
-    производства)
+  - часть_..._core (silicone-textile_composite + UHMWPE braid — критическая точность производства)
   - часть_..._housing (aluminum + anodizing — стандартное производство)
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://en.wikipedia.org/wiki/Pneumatic_artificial_muscle
-источник_дата: '2026-11-11'
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle; https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
+  https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
+источник_дата: '2026-11-29'
 наследуемые_материалы:
-  - материал: silicone-textile_composite
-    форма: протезная_кожа_силиконовая
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.38
-    источники_частей:
-      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-  - материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.12
-    источники_частей:
-      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
-      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
+- материал: silikon_40_50_shore_a
+  форма: экструзионная трубка
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
+- материал: aramid
+  форма: плетёный чулок
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
+- материал: al_6061-t6
+  форма: точёные детали
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle; https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
+      https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Гидравлические искусственные мышцы МакКиббена (McKibben PAM: эластомерный пузырь в плетёной оболочке)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Приводная сборка на основе гидравлической искусственной мышцы Мак-Киббена: эластичная камера в текстильной оплётке (активная длина 250 мм, Ø15 мм) в жёстком защитном кожухе (288 мм) с концевыми цанговыми фитингами и блоком разъёмов/манометрирования. Референс-класс — Fluidic Muscle Festo DMSP/MAS (размер 20: внутренний Ø20 мм, номинальная длина 250 мм, макс. сокращение 25 % номинальной длины, расширение до Ø40 мм при полном ходе). Габариты сборки 292×36×38 мм — конверт «мышца в кожухе + фланец разъёма 38999 (32.9×32.9×36)»; масса 0.05–50 кг, номинал 1 кг (кластерное исполнение из нескольких мышц на общем коллекторе).
-
-Полное наименование (как в CSV): `гидравлические искусственные мышцы МакКиббена`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 1 | kg | canon |
-| габариты (Д×Ш×В) | 292×36×38 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Мышца Мак-Киббена — тянущий пневмо/гидропривод: эластичная внутренняя камера (силикон) в оплётке из высокопрочных волокон (Kevlar). При подаче рабочего давления (гидравлика/пневматика) камера расширяется, оплётка раскрывает угол плетения — мышца сокращается по длине (до 20–25 %) и наращивает тянущее усилие. Одностороннее действие; возврат — внешней пружиной/нагрузкой/антагонистом. Класс Festo DMSP/MAS: номинальная длина до 2250 мм, стандартная длина ≈ 10× внутреннего диаметра, макс. сокращение 25 % номинальной длины.
+Гидравлические искусственные мышцы МакКиббена (McKibben PAM: эластомерный пузырь в плетёной оболочке). Реальная конструкция подтверждена: McKibben = цилиндрический внутренний резиновый пузырь, заключённый в плетёную оболочку с почти нерастяжимыми нитями (ScienceDirect; ASME: inflatable elastomeric bladder enclosed within braided mesh sleeve; Chou & Hannaford 1996). При наддуве пузырь расширяется радиально, оболочка укорачивается — тяговое усилие.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core` — основной_элемент;
-- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing` — корпус;
-- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors` — разъёмы;
-- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting` — крепёж.
-
-## Используемые технологии
-
-- `pletenie_opletki` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-- `tokarnaya_obrabotka_chpu` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr` — мембрана;
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka` — оболочка;
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi` — фитинг;
 
 ## Используемые материалы
 
-- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../материалы/silicone-textile_composite.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `silikon_40_50_shore_a` (форма: экструзионная трубка) → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
+- `aramid` (форма: плетёный чулок) → [`aramid`](../../../материалы/aramid.md)
+- `al_6061-t6` (форма: точёные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+
+## Принцип работы
+
+Гидравлические искусственные мышцы МакКиббена (McKibben PAM: эластомерный пузырь в плетёной оболочке): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по структуре McKibben PAM: плетёная оболочка и пузырь — доминанты, концевые фитинги — остальное).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Festo Fluidic Muscle MAS-20 datasheet: https://ftp.festo.com/public/PNEUMATIC/SOFTWARE_SERVICE/DataSheet/EN_GB/534202.pdf
-- Festo DMSP/MAS документация (nominal length, 25 % contraction, стандартная длина = 10×Ø): https://ftp.festo.com/public/pneumatic/SOFTWARE_SERVICE/Documentation/2020/US/MAS_ENUS.PDF
-- Pneumatic artificial muscles (обзор принципа): https://en.wikipedia.org/wiki/Pneumatic_artificial_muscles
-
----
+- ScienceDirect — McKibben PAM (bladder + braided sheath) — https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle
+- Chou & Hannaford 1996 — Measurement and Modeling of McKibben PAM (IEEE) — https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf
+- ASME — McKibben Actuators With Helical Inextensibility — https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena["izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena"]
-    n1["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core"]
+    n1["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr"]
     izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n1
-    n2["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing"]
+    n2["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka"]
     izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n2
-    n3["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors"]
+    n3["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi"]
     izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n3
-    n4["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting"]
-    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

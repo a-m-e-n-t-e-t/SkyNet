@@ -12,27 +12,22 @@ id: izdelie_elektroflyuidnye_volokna_mit
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_elektroflyuidnye_volokna_mit_core
-- часть_elektroflyuidnye_volokna_mit_housing
-- часть_elektroflyuidnye_volokna_mit_connectors
-- часть_elektroflyuidnye_volokna_mit_mounting
+- часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
+- часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
+- часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
 материалы_частей:
-  - часть: часть_elektroflyuidnye_volokna_mit_core
-    материал: ionnaya_zhidkost_emim_tfsi
-    форма: электролит_батарей_и_суперконденсаторов
-    доля_массы: 0.55
-  - часть: часть_elektroflyuidnye_volokna_mit_housing
-    материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.15
-  - часть: часть_elektroflyuidnye_volokna_mit_connectors
-    материал: poliimid
-    форма: подложка_fpc
-    доля_массы: 0.05
-  - часть: часть_elektroflyuidnye_volokna_mit_mounting
-    материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    доля_массы: 0.25
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
+  материал: silikon_40_50_shore_a
+  форма: экструзионное волокно
+  доля_массы: 0.45
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
+  материал: copper
+  форма: тонкие проводники
+  доля_массы: 0.2
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
+  материал: aramid
+  форма: плетёная оплётка
+  доля_массы: 0.35
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -43,65 +38,64 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 133
     w: 12
     h: 10
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://en.wikipedia.org/wiki/Ionic_liquid
-источник_дата: '2026-11-11'
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems;
+  https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles; https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
+источник_дата: '2026-11-29'
 технологии_частей:
-- часть: часть_elektroflyuidnye_volokna_mit_core
-  технология: mikrovolokna_electrospinning
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
+  технология: vityagivanie_opticheskogo_volokna
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ionnaya_zhidkost_emim_tfsi
-    роль: обрабатываемый
-- часть: часть_elektroflyuidnye_volokna_mit_housing
-  технология: anodirovanie
+  - материал: silikonovoe_maslo
+    роль: рабочая жидкость
+  - материал: silikon_40_50_shore_a
+    роль: упругая микроканальная оболочка
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: copper
+    роль: электроды
+  - материал: ionogel
+    роль: ионные контакты
+- часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
+  технология: spiralnaya_navivka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: aramid
+    роль: силовые нити
+  - материал: tedlar_pet
+    роль: полиэфирные волокна
 наследуемые_материалы:
-  - материал: ionnaya_zhidkost_emim_tfsi
-    форма: электролит_батарей_и_суперконденсаторов
-    суммарная_доля_массы: 0.55
-    источники_частей:
-      - часть_elektroflyuidnye_volokna_mit_core
-  - материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_elektroflyuidnye_volokna_mit_housing
-  - материал: poliimid
-    форма: подложка_fpc
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_elektroflyuidnye_volokna_mit_connectors
-  - материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    суммарная_доля_массы: 0.25
-    источники_частей:
-      - часть_elektroflyuidnye_volokna_mit_mounting
+- материал: silikon_40_50_shore_a
+  форма: экструзионное волокно
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
+- материал: copper
+  форма: тонкие проводники
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
+- материал: aramid
+  форма: плетёная оплётка
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -126,79 +120,79 @@ scaling_type: количественный
     max_массы: 0.1
     min_напряжения: 1
     max_напряжения: 10
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator,
-    no overhead); типовая установка: MIT electrofluidic fibers (EMIM-TFSI ionic liquid
-    + silicone microfibers, 1-10V, low-voltage actuation)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator, no overhead); типовая
+    установка: MIT electrofluidic fibers (EMIM-TFSI ionic liquid + silicone microfibers, 1-10V, low-voltage
+    actuation)'
   ограничивающие_части:
-  - часть_elektroflyuidnye_volokna_mit_core (EMIM-TFSI ionic liquid + electrospun
-    microfibers — критическая точность производства)
-  - часть_elektroflyuidnye_volokna_mit_housing (aluminum + anodizing — стандартное
-    производство)
+  - часть_elektroflyuidnye_volokna_mit_core (EMIM-TFSI ionic liquid + electrospun microfibers — критическая
+    точность производства)
+  - часть_elektroflyuidnye_volokna_mit_housing (aluminum + anodizing — стандартное производство)
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems;
+      https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles; https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Электрофлюидные волокна MIT — модуль пучка электрофлюидных волоконных мышц (Electrofluidic Fiber Muscles, MIT / Science Robotics 2026, Afsar, Cacucciolo и др.): волокна миллиметрового масштаба (не толще зубочистки, несколько граммов каждое) с миниатюрными EHD-насосами твёрдотельного типа, закачивающими заряд в диэлектрическую жидкость в замкнутом контуре (без внешнего резервуара). Пучок конфигурации «strong» поднимает 4 кг; рычаг «fast» — выброс за 0.2 с; плетёная пара «бицепс-трицепс» сгибает роборукую. Габаритный конверт модуля 133×12×10 мм — осевая сборка: кожух пучка 115×8×8 (часть_elektroflyuidnye_volokna_mit_housing: волокно 100×5×5 с припуском ~15 %) + торцевой манифольд-блок 18×12×10 (часть_elektroflyuidnye_volokna_mit_mounting: 6× посадок Ø1.2 мм, флюидный порт ISO 6149 M3), продолжающий ось: 115+18=133 мм; ZIF-шлейф 18×5×2.6 (часть_elektroflyuidnye_volokna_mit_connectors) укладывается вдоль блока. Проверка упаковки: V(конверт)=133×12×10=15 960 мм³ ≥ Σ V(детей)=12 254 мм³ × 1.15 = 14 092 мм³ (коэффициент запаса 1.30); по осям 133≥115, 12≥12, 10≥10.
-
-Полное наименование (как в CSV): `Электрофлюидные волокна MIT`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 1 | kg | canon |
-| габариты (Д×Ш×В) | 133×12×10 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Требует описания на основе инженерного анализа.
+Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025). Реальная разработка MIT (Science Robotics, 2025): электрофлюидные волоконные мышцы — заполненные жидкостью волокна с электроконтуром, сокращаются без движущихся частей и насосов; преднагруженный контур (bias pressure) поднимает удельную мощность до уровня скелетной мышцы (Politecnico di Bari review). Волокна гибкие, совместимы с текстилем (MIT strain-programmable fiber drawing).
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_elektroflyuidnye_volokna_mit_core` — основной_элемент;
-- `часть_elektroflyuidnye_volokna_mit_housing` — корпус;
-- `часть_elektroflyuidnye_volokna_mit_connectors` — разъёмы;
-- `часть_elektroflyuidnye_volokna_mit_mounting` — крепёж.
-
-## Используемые технологии
-
-- `mikrovolokna_electrospinning` (доля: 1.0)
-- `anodirovanie` (доля: 1.0)
-
+- `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur` — волоконный_контур;
+- `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya` — электроактивация;
+- `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` — оболочка;
 
 ## Используемые материалы
 
-- `ionnaya_zhidkost_emim_tfsi` (форма: электролит_батарей_и_суперконденсаторов) → [`ionnaya_zhidkost_emim_tfsi`](../../../материалы/ionnaya_zhidkost_emim_tfsi.md)
-- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `poliimid` (форма: подложка_fpc) → [`poliimid`](../../../материалы/poliimid.md)
-- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `silikon_40_50_shore_a` (форма: экструзионное волокно) → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
+- `copper` (форма: тонкие проводники) → [`copper`](../../../материалы/copper.md)
+- `aramid` (форма: плетёная оплётка) → [`aramid`](../../../материалы/aramid.md)
+
+## Принцип работы
+
+Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции волоконного контура: доминирует волоконная оболочка с жидкостью, остальное — электроды и электроконтур).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- MIT — Electrofluidic fiber muscles (Science Robotics, обзор) — https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems
+- Politecnico di Bari — Electrofluidic fiber muscles (bias pressure, power density) — https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles
+- MIT — Strain-programmable fiber-based artificial muscle (iterative fiber drawing) — https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_elektroflyuidnye_volokna_mit["izdelie_elektroflyuidnye_volokna_mit"]
-    n1["часть_elektroflyuidnye_volokna_mit_core"]
+    n1["часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur"]
     izdelie_elektroflyuidnye_volokna_mit --> n1
-    n2["часть_elektroflyuidnye_volokna_mit_housing"]
+    n2["часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya"]
     izdelie_elektroflyuidnye_volokna_mit --> n2
-    n3["часть_elektroflyuidnye_volokna_mit_connectors"]
+    n3["часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka"]
     izdelie_elektroflyuidnye_volokna_mit --> n3
-    n4["часть_elektroflyuidnye_volokna_mit_mounting"]
-    izdelie_elektroflyuidnye_volokna_mit --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

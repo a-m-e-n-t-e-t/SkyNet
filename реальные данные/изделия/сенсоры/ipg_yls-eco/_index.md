@@ -12,27 +12,42 @@ id: izdelie_ipg_yls-eco
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_ipg_yls-eco_core
-- часть_ipg_yls-eco_housing
-- часть_ipg_yls-eco_connectors
-- часть_ipg_yls-eco_mounting
+- часть_ipg_yls-eco_ipg_yls_eco_shkaf
+- часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+- часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+- часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+- часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+- часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+- часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
 материалы_частей:
-  - часть: часть_ipg_yls-eco_core
-    материал: stal_st3
-    форма: силовые_элементы_конструкций
-    доля_массы: 0.45
-  - часть: часть_ipg_yls-eco_housing
-    материал: aluminum
-    форма: корпуса_электроники
-    доля_массы: 0.35
-  - часть: часть_ipg_yls-eco_connectors
-    материал: al_6061-t6
-    форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.05
-  - часть: часть_ipg_yls-eco_mounting
-    материал: stal_st3
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.15
+- часть: часть_ipg_yls-eco_ipg_yls_eco_shkaf
+  материал: ss_aisi_304
+  форма: листовые панели
+  доля_массы: 0.29
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+  материал: electrical_steel
+  форма: шихтованные сердечники
+  доля_массы: 0.25
+- часть: часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+  материал: copper
+  форма: паяные пакеты пластин
+  доля_массы: 0.18
+- часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+  материал: copper
+  форма: фрезерованные холодные плиты
+  доля_массы: 0.15
+- часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+  материал: al_6061-t6
+  форма: корпуса
+  доля_массы: 0.07
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+  материал: fr4
+  форма: платы
+  доля_массы: 0.04
+- часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
+  материал: ss_aisi_304
+  форма: оплётка и гильзы
+  доля_массы: 0.02
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -43,63 +58,146 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 50.0
-    max: 500.0
-    nominal: 380.0
+  масса_kg: 380.0
   габариты_mm:
     l: 860
     w: 810
     h: 1210
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_ipg_yls-eco_core
-  технология: frezervanie_chpu
+- часть: часть_ipg_yls-eco_ipg_yls_eco_shkaf
+  технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: панели и двери
+  - материал: stal_st3
+    роль: силовая рама
+- часть: часть_ipg_yls-eco_ipg_yls_eco_shkaf
+  технология: lbw
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+  технология: izolirovannye_emalyu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: electrical_steel
+    роль: магнитопроводы трансформаторов и дросселей
+  - материал: copper
+    роль: обмотки и силовые шины
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_ipg_yls-eco_housing
-  технология: anodirovanie
+    роль: охладители силовых ключей
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+  технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: copper
+    роль: пластины водо-водяного теплообменника
+  - материал: ss_316l
+    роль: трубки, бак, фитинги
+  - материал: ptfe
+    роль: уплотнения и прокладки
+- часть: часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+  технология: lbw
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+  технология: mocvd_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: холодные плиты и теплоотводы
+  - материал: al_6061-t6
+    роль: корпуса модулей
+  - материал: aln
+    роль: субмонтажи диодов
+- часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+  технология: vityagivanie_opticheskogo_volokna
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: quartz
+    роль: кварцевое двухоболочечное волокно
+  - материал: al_6061-t6
+    роль: герметичный бокс и катушка
+  - материал: silikon-pena_20_30_shore_a
+    роль: акустическое демпфирование
+- часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+  технология: splavlenie_opticheskih_volokon
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы управления
+  - материал: copper
+    роль: дорожки, разъёмы, кабели
+  - материал: si
+    роль: контроллеры и ПЛИС
+- часть: часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+  технология: parylene_c
+  доля_использования: 1.0
+- часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
+  технология: pletenie_opletki
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: броня-оплётка и гильзы разъёмов
+  - материал: quartz
+    роль: кварцевое процессное волокно
+  - материал: pe_pp
+    роль: внешняя оболочка кабеля
+- часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
+  технология: obzhim_kontaktov
+  доля_использования: 1.0
 наследуемые_материалы:
-  - материал: stal_st3
-    форма: силовые_элементы_конструкций
-    суммарная_доля_массы: 0.45
-    источники_частей:
-      - часть_ipg_yls-eco_core
-  - материал: aluminum
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.35
-    источники_частей:
-      - часть_ipg_yls-eco_housing
-  - материал: al_6061-t6
-    форма: пруток_автоматный_ASTM_B16
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_ipg_yls-eco_connectors
-  - материал: stal_st3
-    форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_ipg_yls-eco_mounting
+- материал: ss_aisi_304
+  форма: листовые панели
+  суммарная_доля_массы: 0.29
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_shkaf
+- материал: electrical_steel
+  форма: шихтованные сердечники
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+- материал: copper
+  форма: паяные пакеты пластин
+  суммарная_доля_массы: 0.18
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+- материал: copper
+  форма: фрезерованные холодные плиты
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+- материал: al_6061-t6
+  форма: корпуса
+  суммарная_доля_массы: 0.07
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+- материал: fr4
+  форма: платы
+  суммарная_доля_массы: 0.04
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+- материал: ss_aisi_304
+  форма: оплётка и гильзы
+  суммарная_доля_массы: 0.02
+  источники_частей:
+  - часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -124,82 +222,99 @@ scaling_type: количественный
     max_мощности: 10000
     min_массы: 50.0
     max_массы: 500.0
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на chiller+power supply); типовая установка: IPG YLS-2000-ECO (856×806×1206
-    mm, 380 kg, 2 kW, 1070 nm, wall-plug efficiency >50%); YLS-10000-ECO (410-440
-    kg, 10 kW)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на chiller+power
+    supply); типовая установка: IPG YLS-2000-ECO (856×806×1206 mm, 380 kg, 2 kW, 1070 nm, wall-plug efficiency
+    >50%); YLS-10000-ECO (410-440 kg, 10 kW)'
   ограничивающие_части:
-  - часть_ipg_yls-eco_core (Yb-doped fiber + pump diodes — критическая зависимость
-    от IPG Photonics поставок)
-  - часть_ipg_yls-eco_housing (aluminum cabinet + air/water chiller — стандартное
-    производство)
-источник_url: https://www.ipgphotonics.com/products/lasers/industrial-cw-fiber-lasers/high-efficiency-fiber-lasers
-источник_дата: '2026-11-11'
+  - часть_ipg_yls-eco_core (Yb-doped fiber + pump diodes — критическая зависимость от IPG Photonics поставок)
+  - часть_ipg_yls-eco_housing (aluminum cabinet + air/water chiller — стандартное производство)
+источник_url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco; https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
+  https://pdf.directindustry.com/pdf/ipg-photonics-corporation/yls-eco-series/29249-1140218.html
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco; https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
+      https://pdf.directindustry.com/pdf/ipg-photonics-corporation/yls-eco-series/29249-1140218.html
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: IPG Photonics YLS-1000-ECO — высокоэффективный иттербиевый волоконный лазер серии YLS-ECO (1–6 кВт, шкаф 380 кг)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-IPG YLS-ECO — волоконный лазер
-
-Полное наименование (как в CSV): `IPG YLS-ECO — волоконный лазер`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | canon |
-| подтип | прочее | — | canon |
-| масса | 380 | kg | canon |
-| габариты (Д×Ш×В) | 860×810×1210 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–10 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Требует описания на основе инженерного анализа.
+IPG Photonics YLS-1000-ECO — высокоэффективный иттербиевый волоконный лазер серии YLS-ECO (1–6 кВт, шкаф 380 кг). Реальный серийный продукт: IPG YLS-1000-ECO из линейки YLS-ECO (КПД от розетки >50 %, 1074±6 нм, режим CW/модулированный 0–5 кГц, стабильность ±2 %, регулировка 10–100 %). Шкаф 380 кг содержит избыточные модули одноэмиттерных насосных диодов, активное иттербиевое волокно в изолированном боксе, силовой блок IPG, жидкостный контур охлаждения, блок управления и процессный жгут; точных поэлементных масс IPG не публикует — доли инженерная оценка.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
 
-- `часть_ipg_yls-eco_core` — основной_элемент;
-- `часть_ipg_yls-eco_housing` — корпус;
-- `часть_ipg_yls-eco_connectors` — разъёмы;
-- `часть_ipg_yls-eco_mounting` — крепёж.
-
-## Используемые технологии
-
-- `frezervanie_chpu` (доля: 1.0)
-- `anodirovanie` (доля: 1.0)
-
+- `часть_ipg_yls-eco_ipg_yls_eco_shkaf` — шкаф;
+- `часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya` — блок_питания;
+- `часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya` — система_охлаждения;
+- `часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli` — насосные_диодные_модули;
+- `часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator` — волоконный_резонатор;
+- `часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya` — блок_управления;
+- `часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut` — оптический_жгут;
 
 ## Используемые материалы
 
-- `stal_st3` (форма: силовые_элементы_конструкций) → [`stal_st3`](../../../материалы/stal_st3.md)
-- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
-- `al_6061-t6` (форма: пруток_автоматный_ASTM_B16) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `stal_st3` (форма: крепёж_и_монтажные_плиты) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `ss_aisi_304` (форма: листовые панели) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `electrical_steel` (форма: шихтованные сердечники) → [`electrical_steel`](../../../материалы/electrical_steel.md)
+- `copper` (форма: паяные пакеты пластин) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: фрезерованные холодные плиты) → [`copper`](../../../материалы/copper.md)
+- `al_6061-t6` (форма: корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
+- `ss_aisi_304` (форма: оплётка и гильзы) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+
+## Принцип работы
+
+IPG Photonics YLS-1000-ECO — высокоэффективный иттербиевый волоконный лазер серии YLS-ECO (1–6 кВт, шкаф 380 кг): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (общая масса 380 кг и габариты 856×806×1206 мм — карточка YLS-1000-ECO (GoPhotonics/IPG); распределение массы по узлам шкафа — инженерная оценка по составу промышленных волоконных лазеров IPG (БП с интегрированной защитой, контур охлаждения, избыточные диодные модули, акустически изолированный волоконный резонатор)).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- YLS-1000-ECO карточка (856×806×1206 мм, 380 кг, волокно 50/100/200 мкм) — https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco
+- IPG YLS-ECO High Efficiency Lasers Brochure (КПД >50 %) — https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers
+- YLS-ECO SERIES — спецификация (1074±6 нм, CW/модуляция 0–5 кГц, ±2 %) — https://pdf.directindustry.com/pdf/ipg-photonics-corporation/yls-eco-series/29249-1140218.html
+- YLS-Series datasheet (интегрированный куло́н/beam switch, габариты) — https://cdn.specpick.com/pdfs/photonics/29_152_yls_10000.pdf
+- IPG YLS-5000/6000 Manual (встроенный чиллер, цепи безопасности) — https://www.scribd.com/document/860291955/IPG-YLS-5000-Manual
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_ipg_yls-eco["izdelie_ipg_yls-eco"]
-    n1["часть_ipg_yls-eco_core"]
+    n1["часть_ipg_yls-eco_ipg_yls_eco_shkaf"]
     izdelie_ipg_yls-eco --> n1
-    n2["часть_ipg_yls-eco_housing"]
+    n2["часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya"]
     izdelie_ipg_yls-eco --> n2
-    n3["часть_ipg_yls-eco_connectors"]
+    n3["часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya"]
     izdelie_ipg_yls-eco --> n3
-    n4["часть_ipg_yls-eco_mounting"]
+    n4["часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli"]
     izdelie_ipg_yls-eco --> n4
+    n5["часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator"]
+    izdelie_ipg_yls-eco --> n5
+    n6["часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya"]
+    izdelie_ipg_yls-eco --> n6
+    n7["часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut"]
+    izdelie_ipg_yls-eco --> n7
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

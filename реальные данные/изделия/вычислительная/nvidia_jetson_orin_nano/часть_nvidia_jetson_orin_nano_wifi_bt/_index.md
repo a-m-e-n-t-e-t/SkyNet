@@ -7,15 +7,14 @@ id: часть_nvidia_jetson_orin_nano_wifi_bt
 подсистема: вычислительная
 подтип: WiFi_BT_модуль
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_nvidia_jetson_orin_nano
 дочерние_части: []
 материалы_частей:
-  - часть: часть_nvidia_jetson_orin_nano_wifi_bt
-    материал: fr4
-    доля_массы: 1.0
-
+- часть: часть_nvidia_jetson_orin_nano_wifi_bt
+  материал: fr4
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -26,8 +25,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.0052
-  доля_массы_родителя: 0.04
+  масса_kg: 0.01
+  доля_массы_родителя: 0.0769
   габариты_mm:
     l: 30
     w: 22
@@ -36,19 +35,21 @@ scaling_type: количественный
   выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
-  тип: 'беспроводной модуль M.2 Key-E на чипе Realtek RTL8822CE (Wi-Fi 5 + BT 5.0), установлен в девкит Jetson Orin Nano'
-  стандарт_модуля: 'M.2 2230-E (30 мм × 22 мм), высота с экранирующим кожухом 2.15 мм'
-  интерфейсы: 'PCIe 2.1 ×1 — Wi-Fi, USB 2.0 FS — Bluetooth; антенны U.FL/IPEX'
-  функции: '802.11ac 2×2 MU-MIMO (до 867 Мбит/с), Bluetooth 5.0'
-  источник_url: 'https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit'
+  тип: беспроводной модуль M.2 Key-E на чипе Realtek RTL8822CE (Wi-Fi 5 + BT 5.0), установлен в девкит
+    Jetson Orin Nano
+  стандарт_модуля: M.2 2230-E (30 мм × 22 мм), высота с экранирующим кожухом 2.15 мм
+  интерфейсы: PCIe 2.1 ×1 — Wi-Fi, USB 2.0 FS — Bluetooth; антенны U.FL/IPEX
+  функции: 802.11ac 2×2 MU-MIMO (до 867 Мбит/с), Bluetooth 5.0
+  источник_url: https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit
   источник_дата: 2026-11-05
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://wiki.seeedstudio.com/rtl8822ce_wireless_module_for_jetson
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_nvidia_jetson_orin_nano_wifi_bt
 
 ## Описание

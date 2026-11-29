@@ -7,15 +7,14 @@ id: часть_nvidia_jetson_orin_nano_storage
 подсистема: вычислительная
 подтип: eMMC_флеш
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_nvidia_jetson_orin_nano
 дочерние_части: []
 материалы_частей:
-  - часть: часть_nvidia_jetson_orin_nano_storage
-    материал: epoksid_epon_828_teta
-    доля_массы: 1.0
-
+- часть: часть_nvidia_jetson_orin_nano_storage
+  материал: epoksid_epon_828_teta
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -26,8 +25,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.0065
-  доля_массы_родителя: 0.05
+  масса_kg: 0.032
+  доля_массы_родителя: 0.2462
   габариты_mm:
     l: 11.5
     w: 13
@@ -36,19 +35,20 @@ scaling_type: количественный
   выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
-  тип: 'eMMC 5.1 64 ГБ — встроенная флеш-память модуля'
-  пакет: '153 FBGA, 11.5×13×0.8 мм (Samsung eMMC 5.1)'
-  интерфейс: 'HS400, VCC 2.7–3.6 В, VCCQ 1.7–1.95 В'
-  ёмкость: '64 ГБ (конфигурация Jetson Orin Nano 8 GB)'
-  источник_url: 'https://semiconductor.samsung.com/estorage/emmc/'
+  тип: eMMC 5.1 64 ГБ — встроенная флеш-память модуля
+  пакет: 153 FBGA, 11.5×13×0.8 мм (Samsung eMMC 5.1)
+  интерфейс: HS400, VCC 2.7–3.6 В, VCCQ 1.7–1.95 В
+  ёмкость: 64 ГБ (конфигурация Jetson Orin Nano 8 GB)
+  источник_url: https://semiconductor.samsung.com/estorage/emmc/
   источник_дата: '2026-11-05'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_url: https://semiconductor.samsung.com/estorage/emmc/
 источник_дата: 2026-11-05
 источник_разбора: канон
 ---
+
 # Часть: часть_nvidia_jetson_orin_nano_storage
 
 ## Описание

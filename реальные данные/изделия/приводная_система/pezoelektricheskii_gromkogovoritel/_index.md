@@ -12,52 +12,58 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_pezoelektricheskii_gromkogovoritel_core
-- часть_pezoelektricheskii_gromkogovoritel_housing
-- часть_pezoelektricheskii_gromkogovoritel_connectors
-- часть_pezoelektricheskii_gromkogovoritel_mounting
+- часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
+- часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
+- часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
+- часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
 материалы_частей:
-  - часть: часть_pezoelektricheskii_gromkogovoritel_core
-    материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.55
-  - часть: часть_pezoelektricheskii_gromkogovoritel_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.2
-  - часть: часть_pezoelektricheskii_gromkogovoritel_connectors
-    материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.1
-  - часть: часть_pezoelektricheskii_gromkogovoritel_mounting
-    материал: latun_c36000
-    форма: крепёж_пружины_холоднодеформ
-    доля_массы: 0.15
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
+  материал: batio3
+  форма: керамический диск
+  доля_массы: 0.25
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
+  материал: latun_c36000
+  форма: штампованный диск
+  доля_массы: 0.3
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
+  материал: neilon_6_66
+  форма: литьё под давлением
+  доля_массы: 0.38
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
+  материал: copper
+  форма: проволока
+  доля_массы: 0.07
 технологии_частей:
-- часть: часть_pezoelektricheskii_gromkogovoritel_core
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
+  технология: goryachaya_shtampovka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: batio3
+    роль: пьезокерамика PZT-класса
+  - материал: silver
+    роль: электроды
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: latun_c36000
-    роль: обрабатываемый
-- часть: часть_pezoelektricheskii_gromkogovoritel_housing
-  технология: frezervanie_chpu
+    роль: мембрана
+  - материал: epoxy
+    роль: склейка с PZT-диском
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
+  технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_pezoelektricheskii_gromkogovoritel_connectors
-  технология: tokarnaya_obrabotka_chpu
+  - материал: neilon_6_66
+    роль: корпус
+- часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: latun_c36000
-    роль: обрабатываемый
-- часть: часть_pezoelektricheskii_gromkogovoritel_mounting
-  технология: frezervanie_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: ss_aisi_304
-    роль: обрабатываемый
+  - материал: copper
+    роль: выводы
+  - материал: fr4
+    роль: подложка генератора
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -68,46 +74,41 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 100
     w: 50
     h: 50
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 наследуемые_материалы:
-  - материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    суммарная_доля_массы: 0.65
-    источники_частей:
-      - часть_pezoelektricheskii_gromkogovoritel_core
-      - часть_pezoelektricheskii_gromkogovoritel_connectors
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.2
-    источники_частей:
-      - часть_pezoelektricheskii_gromkogovoritel_housing
-  - материал: latun_c36000
-    форма: крепёж_пружины_холоднодеформ
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_pezoelektricheskii_gromkogovoritel_mounting
+- материал: batio3
+  форма: керамический диск
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
+- материал: latun_c36000
+  форма: штампованный диск
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
+- материал: neilon_6_66
+  форма: литьё под давлением
+  суммарная_доля_массы: 0.38
+  источники_частей:
+  - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
+- материал: copper
+  форма: проволока
+  суммарная_доля_массы: 0.07
+  источники_частей:
+  - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -132,76 +133,85 @@ scaling_type: количественный
     max_массы: 0.1
     min_частоты: 1
     max_частоты: 20
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead);
-    типовая установка: Murata 7BB-35-3L0 (35mm dia, 2.8kHz, 30nF); KSN1090A (33g,
-    50W, 450Hz-20kHz)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead); типовая установка:
+    Murata 7BB-35-3L0 (35mm dia, 2.8kHz, 30nF); KSN1090A (33g, 50W, 450Hz-20kHz)'
   ограничивающие_части:
-  - часть_pezoelektricheskii_gromkogovoritel_core (piezo ceramic disc + brass diaphragm
-    — критическая точность производства)
-  - часть_pezoelektricheskii_gromkogovoritel_housing (al_6061-t6 + anodizing — стандартное
-    производство)
-источник_url: https://en.wikipedia.org/wiki/Piezoelectric_speaker
-источник_дата: '2026-11-11'
+  - часть_pezoelektricheskii_gromkogovoritel_core (piezo ceramic disc + brass diaphragm — критическая
+    точность производства)
+  - часть_pezoelektricheskii_gromkogovoritel_housing (al_6061-t6 + anodizing — стандартное производство)
+источник_url: https://www.bestartech.com/product-category/piezo-elements/; https://www.americanpiezo.com/products-services/buzzers;
+  http://m.piezoelements.com/piezo-ceramic/piezo-disc/piezo-disk.html
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.bestartech.com/product-category/piezo-elements/; https://www.americanpiezo.com/products-services/buzzers;
+      http://m.piezoelements.com/piezo-ceramic/piezo-disc/piezo-disk.html
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
-# Изделие: пьезоэлектрический громкоговоритель
+# Изделие: Пьезоэлектрический громкоговоритель/зуммер (PZT-диск на металлической мембране, класс APC/bestartech)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-пьезоэлектрический громкоговоритель
-
-Полное наименование (как в CSV): `пьезоэлектрический громкоговоритель`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Пьезоэлектрический громкоговоритель/зуммер (PZT-диск на металлической мембране, класс APC/bestartech). Реальная конструкция подтверждена: пьезоэлемент = PZT-керамический диск с электродами, склеенный с металлической мембраной (латунь/нерж. сталь/никелевый сплав, <0,5 мм — bestartech); корпус с резонансной камерой и выводы; рабочее напряжение 3–250 В (APC International).
 
 ## Состав
 
 Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_pezoelektricheskii_gromkogovoritel_core` — основной_элемент;
-- `часть_pezoelektricheskii_gromkogovoritel_housing` — корпус;
-- `часть_pezoelektricheskii_gromkogovoritel_connectors` — разъёмы;
-- `часть_pezoelektricheskii_gromkogovoritel_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk` — пьезоэлемент;
+- `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana` — мембрана;
+- `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator` — корпус;
+- `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator` — электроника;
 
 ## Используемые материалы
 
-- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `latun_c36000` (форма: крепёж_пружины_холоднодеформ) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `batio3` (форма: керамический диск) → [`batio3`](../../../материалы/batio3.md)
+- `latun_c36000` (форма: штампованный диск) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `copper` (форма: проволока) → [`copper`](../../../материалы/copper.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Пьезоэлектрический громкоговоритель/зуммер (PZT-диск на металлической мембране, класс APC/bestartech): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от типовой массы пьезоэлемента зуммера Ø20–27 мм (~2–3 г): PZT-диск, латунная мембрана, корпус с резонатором, выводы).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Bestar Tech — Piezo Elements (PZT-диск + латунная мембрана <0,5 мм) — https://www.bestartech.com/product-category/piezo-elements/
+- APC International — Piezoelectric Buzzers (3–250 В, варианты генераторов) — https://www.americanpiezo.com/products-services/buzzers
+- Piezo Disk Manufacturers — конструкция (керамика + металлическая пластина) — http://m.piezoelements.com/piezo-ceramic/piezo-disc/piezo-disk.html
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_pezoelektricheskii_gromkogovoritel["izdelie_pezoelektricheskii_gromkogovoritel"]
-    n1["часть_pezoelektricheskii_gromkogovoritel_core"]
+    n1["часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk"]
     izdelie_pezoelektricheskii_gromkogovoritel --> n1
-    n2["часть_pezoelektricheskii_gromkogovoritel_housing"]
+    n2["часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana"]
     izdelie_pezoelektricheskii_gromkogovoritel --> n2
-    n3["часть_pezoelektricheskii_gromkogovoritel_connectors"]
+    n3["часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator"]
     izdelie_pezoelektricheskii_gromkogovoritel --> n3
-    n4["часть_pezoelektricheskii_gromkogovoritel_mounting"]
+    n4["часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator"]
     izdelie_pezoelektricheskii_gromkogovoritel --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

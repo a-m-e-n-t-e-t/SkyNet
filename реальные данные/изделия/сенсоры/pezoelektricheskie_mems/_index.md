@@ -6,43 +6,44 @@ id: izdelie_pezoelektricheskie_mems
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_pezoelektricheskie_mems_core
-  - часть_pezoelektricheskie_mems_housing
-  - часть_pezoelektricheskie_mems_connectors
-  - часть_pezoelektricheskie_mems_mounting
+- часть_pezoelektricheskie_mems_piezoplanka_pzt
+- часть_pezoelektricheskie_mems_kremnievye_membrany
+- часть_pezoelektricheskie_mems_korpus_lga
 материалы_частей:
-  - часть: часть_pezoelektricheskie_mems_core
-    материал: aln
-    доля_массы: 0.25
-  - часть: часть_pezoelektricheskie_mems_housing
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_pezoelektricheskie_mems_connectors
-    материал: latun_c36000
-    доля_массы: 0.15
-  - часть: часть_pezoelektricheskie_mems_mounting
-    материал: al_6061-t6
-    доля_массы: 0.15
+- часть: часть_pezoelektricheskie_mems_piezoplanka_pzt
+  материал: pzt_keramika
+  форма: тонкие плёнки
+  доля_массы: 0.05
+- часть: часть_pezoelektricheskie_mems_kremnievye_membrany
+  материал: si
+  форма: кремниевые пластины
+  доля_массы: 0.35
+- часть: часть_pezoelektricheskie_mems_korpus_lga
+  материал: fr4
+  форма: подложка LGA
+  доля_массы: 0.6
 наследуемые_материалы:
-  - материал: aln
-    суммарная_доля_массы: 0.25
-    источники_частей:
-      - часть_pezoelektricheskie_mems_core
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.6
-    источники_частей:
-      - часть_pezoelektricheskie_mems_housing
-      - часть_pezoelektricheskie_mems_mounting
-  - материал: latun_c36000
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_pezoelektricheskie_mems_connectors
+- материал: pzt_keramika
+  форма: тонкие плёнки
+  суммарная_доля_массы: 0.05
+  источники_частей:
+  - часть_pezoelektricheskie_mems_piezoplanka_pzt
+- материал: si
+  форма: кремниевые пластины
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_pezoelektricheskie_mems_kremnievye_membrany
+- материал: fr4
+  форма: подложка LGA
+  суммарная_доля_массы: 0.6
+  источники_частей:
+  - часть_pezoelektricheskie_mems_korpus_lga
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,89 +53,115 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.mdpi.com/2504-3900/1/4/364; https://www.comsol.com/model/piezoelectric-mems-speaker-78021;
+  https://www.mdpi.com/1424-8220/21/1/157
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.mdpi.com/2504-3900/1/4/364; https://www.comsol.com/model/piezoelectric-mems-speaker-78021;
+      https://www.mdpi.com/1424-8220/21/1/157
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_pezoelektricheskie_mems_piezoplanka_pzt
+  технология: mocvd_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: pzt_keramika
+    роль: пьезоплёнка PZT
+- часть: часть_pezoelektricheskie_mems_kremnievye_membrany
+  технология: reaktivnoe_ionnoe_travlenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: мембраны и несущие структуры
+  - материал: sio2_amorphous
+    роль: изоляция
+- часть: часть_pezoelektricheskie_mems_korpus_lga
+  технология: germetichnaya_pajka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: ламинат
+  - материал: kovar
+    роль: крышка
+  - материал: copper
+    роль: контакты
 ---
-# Изделие: Пьезоэлектрические MEMS
+
+# Изделие: Пьезоэлектрические МЭМС-устройства на тонких плёнках PZT/AlN на кремнии (класс пьезо-МЭМС сенсоров)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Пьезоэлектрические MEMS
-
-Полное наименование (как в CSV): `Пьезоэлектрические MEMS`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Пьезоэлектрические МЭМС-устройства на тонких плёнках PZT/AlN на кремнии (класс пьезо-МЭМС сенсоров). Реальная архитектура подтверждена: пьезо-МЭМС используют тонкие плёнки PZT/AlN на кремниевых мембранах/консолях с электродами (MDPI pMUT; COMSOL piezo MEMS speaker — PZT-слой с электродами на Si). Заглушки заменены на узлы пьезо-МЭМС кристалла, корпусированного в LGA.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_pezoelektricheskie_mems_core` — основной_элемент;
-- `часть_pezoelektricheskie_mems_housing` — корпус;
-- `часть_pezoelektricheskie_mems_connectors` — разъёмы;
-- `часть_pezoelektricheskie_mems_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_pezoelektricheskie_mems_piezoplanka_pzt` — пьезоструктура;
+- `часть_pezoelektricheskie_mems_kremnievye_membrany` — механоструктуры;
+- `часть_pezoelektricheskie_mems_korpus_lga` — корпус;
 
 ## Используемые материалы
 
-- `aln` → [`aln`](../../../материалы/aln.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `pzt_keramika` (форма: тонкие плёнки) → [`pzt_keramika`](../../../материалы/pzt_keramika.md)
+- `si` (форма: кремниевые пластины) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: подложка LGA) → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Пьезоэлектрические МЭМС-устройства на тонких плёнках PZT/AlN на кремнии (класс пьезо-МЭМС сенсоров): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по структуре пьезо-МЭМС-кристалла: доминирует кремниевая подложка и корпус, функциональная пьезоплёнка — микрометровый слой).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- MDPI Proceedings — AlN-based pMUT array (Sadeghpour 2017) — https://www.mdpi.com/2504-3900/1/4/364
+- COMSOL — Piezoelectric MEMS Speaker (PZT on Si, электроды, Si-слой) — https://www.comsol.com/model/piezoelectric-mems-speaker-78021
+- MDPI Sensors — Directly Modulated PMUT (Pop 2020) — https://www.mdpi.com/1424-8220/21/1/157
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_pezoelektricheskie_mems["izdelie_pezoelektricheskie_mems"]
-    n1["часть_pezoelektricheskie_mems_core"]
+    n1["часть_pezoelektricheskie_mems_piezoplanka_pzt"]
     izdelie_pezoelektricheskie_mems --> n1
-    n2["часть_pezoelektricheskie_mems_housing"]
+    n2["часть_pezoelektricheskie_mems_kremnievye_membrany"]
     izdelie_pezoelektricheskie_mems --> n2
-    n3["часть_pezoelektricheskie_mems_connectors"]
+    n3["часть_pezoelektricheskie_mems_korpus_lga"]
     izdelie_pezoelektricheskie_mems --> n3
-    n4["часть_pezoelektricheskie_mems_mounting"]
-    izdelie_pezoelektricheskie_mems --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

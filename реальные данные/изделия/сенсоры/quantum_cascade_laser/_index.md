@@ -6,48 +6,74 @@ id: izdelie_quantum_cascade_laser
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_quantum_cascade_laser_core
-  - часть_quantum_cascade_laser_housing
-  - часть_quantum_cascade_laser_connectors
-  - часть_quantum_cascade_laser_mounting
+- часть_quantum_cascade_laser_qcl_lazernyy_chip
+- часть_quantum_cascade_laser_qcl_hhl_korpus
+- часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
+- часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
+- часть_quantum_cascade_laser_qcl_plata_drayvera
+- часть_quantum_cascade_laser_qcl_radiatornyy_korpus
 материалы_частей:
-  - часть: часть_quantum_cascade_laser_core
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.4
-  - часть: часть_quantum_cascade_laser_housing
-    материал: al_6061-t6
-    доля_массы: 0.35
-  - часть: часть_quantum_cascade_laser_connectors
-    материал: latun_c36000
-    доля_массы: 0.1
-  - часть: часть_quantum_cascade_laser_mounting
-    материал: becu
-    доля_массы: 0.15
+- часть: часть_quantum_cascade_laser_qcl_lazernyy_chip
+  материал: inp
+  форма: полупроводниковые пластины
+  доля_массы: 0.01
+- часть: часть_quantum_cascade_laser_qcl_hhl_korpus
+  материал: tungsten_alloy
+  форма: плитные основания
+  доля_массы: 0.15
+- часть: часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
+  материал: bi2te3
+  форма: термоэлектрические столбики
+  доля_массы: 0.06
+- часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
+  материал: znse_optika
+  форма: оптические детали
+  доля_массы: 0.03
+- часть: часть_quantum_cascade_laser_qcl_plata_drayvera
+  материал: fr4
+  форма: платы
+  доля_массы: 0.25
+- часть: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
+  материал: al_6061-t6
+  форма: фрезерованные/литьевые корпуса
+  доля_массы: 0.5
 наследуемые_материалы:
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.4
-    источники_частей:
-      - часть_quantum_cascade_laser_core
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.35
-    источники_частей:
-      - часть_quantum_cascade_laser_housing
-  - материал: latun_c36000
-    суммарная_доля_массы: 0.1
-    источники_частей:
-      - часть_quantum_cascade_laser_connectors
-  - материал: becu
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_quantum_cascade_laser_mounting
+- материал: inp
+  форма: полупроводниковые пластины
+  суммарная_доля_массы: 0.01
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_lazernyy_chip
+- материал: tungsten_alloy
+  форма: плитные основания
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_hhl_korpus
+- материал: bi2te3
+  форма: термоэлектрические столбики
+  суммарная_доля_массы: 0.06
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
+- материал: znse_optika
+  форма: оптические детали
+  суммарная_доля_массы: 0.03
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
+- материал: fr4
+  форма: платы
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_plata_drayvera
+- материал: al_6061-t6
+  форма: фрезерованные/литьевые корпуса
+  суммарная_доля_массы: 0.5
+  источники_частей:
+  - часть_quantum_cascade_laser_qcl_radiatornyy_korpus
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -57,90 +83,172 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package;
+  https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package;
+      https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_quantum_cascade_laser_qcl_lazernyy_chip
+  технология: mbe_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: inp
+    роль: подложка InP и эпитаксиальная сверхрешётка
+  - материал: aln
+    роль: субмонтаж чипа
+  - материал: copper
+    роль: теплоотводная подложка
+- часть: часть_quantum_cascade_laser_qcl_lazernyy_chip
+  технология: litografiya_dfb_reshetki
+  доля_использования: 1.0
+- часть: часть_quantum_cascade_laser_qcl_hhl_korpus
+  технология: germetichnaya_pajka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: tungsten_alloy
+    роль: основание из CuW (согласование ТКЛР с InP)
+  - материал: kovar
+    роль: крышка и выводы
+  - материал: alumina
+    роль: изоляторы выводов
+- часть: часть_quantum_cascade_laser_qcl_hhl_korpus
+  технология: galvanika
+  доля_использования: 1.0
+- часть: часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: bi2te3
+    роль: ветви Пельтье
+  - материал: alumina
+    роль: керамические платы модуля
+  - материал: copper
+    роль: токовая коммутация
+- часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
+  технология: almaznoe_tochenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: znse_optika
+    роль: асферическая ИК-линза
+  - материал: sio2_amorphous
+    роль: просветляющие слои
+- часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
+  технология: ionno-luchevoe_raspylenie
+  доля_использования: 1.0
+- часть: часть_quantum_cascade_laser_qcl_plata_drayvera
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы драйвера и ТК
+  - материал: copper
+    роль: дорожки и шины
+  - материал: si
+    роль: контроллеры и операционные усилители
+- часть: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус-радиатор
+  - материал: graphite
+    роль: термопрокладки
+- часть: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
+  технология: anodirovanie
+  доля_использования: 1.0
 ---
-# Изделие: Quantum Cascade Laser
+
+# Изделие: DFB-лазер квантового каскада в герметичном корпусе HHL (класс Alpes Lasers / Thorlabs / mirSense) в составе OEM-модуля с драйвером
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Quantum Cascade Laser
-
-Полное наименование (как в CSV): `Quantum Cascade Laser`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+DFB-лазер квантового каскада в герметичном корпусе HHL (класс Alpes Lasers / Thorlabs / mirSense) в составе OEM-модуля с драйвером. QCL — полупроводниковый лазер среднего ИК-диапазона (3–20 мкм) на межподзонных переходах сверхрешётки InGaAs/InAlAs на подложке InP; серийно поставляется в герметичном 9-выводном корпусе HHL с Peltier-элементом, датчиком NTC 10K4CG и коллимирующей ИК-оптикой. Изделие 0,5 кг — типовой OEM-модуль (HHL-лазер + плата драйвера в радиаторном корпусе); поэлементные массы производители не публикуют, доли — оценка.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-- `часть_quantum_cascade_laser_core` — основной_элемент;
-- `часть_quantum_cascade_laser_housing` — корпус;
-- `часть_quantum_cascade_laser_connectors` — разъёмы;
-- `часть_quantum_cascade_laser_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_quantum_cascade_laser_qcl_lazernyy_chip` — лазерный_чип;
+- `часть_quantum_cascade_laser_qcl_hhl_korpus` — корпус_hhl;
+- `часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul` — термоэлектрический_модуль;
+- `часть_quantum_cascade_laser_qcl_kollimacionnaya_optika` — коллимационная_оптика;
+- `часть_quantum_cascade_laser_qcl_plata_drayvera` — плата_драйвера;
+- `часть_quantum_cascade_laser_qcl_radiatornyy_korpus` — радиатор_корпус;
 
 ## Используемые материалы
 
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `becu` → [`becu`](../../../материалы/becu.md)
+- `inp` (форма: полупроводниковые пластины) → [`inp`](../../../материалы/inp.md)
+- `tungsten_alloy` (форма: плитные основания) → [`tungsten_alloy`](../../../материалы/tungsten_alloy.md)
+- `bi2te3` (форма: термоэлектрические столбики) → [`bi2te3`](../../../материалы/bi2te3.md)
+- `znse_optika` (форма: оптические детали) → [`znse_optika`](../../../материалы/znse_optika.md)
+- `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные/литьевые корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+DFB-лазер квантового каскада в герметичном корпусе HHL (класс Alpes Lasers / Thorlabs / mirSense) в составе OEM-модуля с драйвером: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (габариты HHL 44,5×31,7×19 мм и состав корпуса (Peltier, NTC 10K4CG, коллимирующая оптика) — Alpes Lasers; доли узлов OEM-модуля 0,5 кг (HHL + драйвер + радиаторный корпус) — инженерная оценка).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Alpes Lasers — Packaging in HHL housing (44,5×31,7×19 мм, Peltier, NTC 10K4CG, М3) — https://www.alpeslasers.ch/encapsulation-in-hhl-housing
+- Thorlabs — Quantum and Interband Cascade Lasers, DFB, HHL Package — https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package
+- mirSense — Single mode DFB CW QCL (10–17 мкм) — https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
+- QCL in airborne atmospheric measurements: a review (Optica Express) — https://opg.optica.org/oe/fulltext.cfm?uri=oe-33-11-22745
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_quantum_cascade_laser["izdelie_quantum_cascade_laser"]
-    n1["часть_quantum_cascade_laser_core"]
+    n1["часть_quantum_cascade_laser_qcl_lazernyy_chip"]
     izdelie_quantum_cascade_laser --> n1
-    n2["часть_quantum_cascade_laser_housing"]
+    n2["часть_quantum_cascade_laser_qcl_hhl_korpus"]
     izdelie_quantum_cascade_laser --> n2
-    n3["часть_quantum_cascade_laser_connectors"]
+    n3["часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul"]
     izdelie_quantum_cascade_laser --> n3
-    n4["часть_quantum_cascade_laser_mounting"]
+    n4["часть_quantum_cascade_laser_qcl_kollimacionnaya_optika"]
     izdelie_quantum_cascade_laser --> n4
+    n5["часть_quantum_cascade_laser_qcl_plata_drayvera"]
+    izdelie_quantum_cascade_laser --> n5
+    n6["часть_quantum_cascade_laser_qcl_radiatornyy_korpus"]
+    izdelie_quantum_cascade_laser --> n6
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

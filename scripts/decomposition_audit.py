@@ -252,7 +252,7 @@ for pid, c in sorted(cards.items()):
     # материалы в теле vs B-BOM
     sec = re.search(r"## Используемые материалы\s*\n(.*?)(?=\n## |\Z)", text, re.S)
     if sec:
-        body_mats = set(re.findall(r"`([a-z0-9_\-\.]+)`", sec.group(1)))
+        body_mats = set(re.findall(r"`([A-Za-z0-9_\-\.]+)`", sec.group(1)))
         bom_mats = {r.get("материал") for r in rows(fm, "материалы_частей")}
         extra = {x for x in body_mats if x and not x.startswith(("часть", "izdelie"))}
         if bom_mats and (extra - bom_mats):

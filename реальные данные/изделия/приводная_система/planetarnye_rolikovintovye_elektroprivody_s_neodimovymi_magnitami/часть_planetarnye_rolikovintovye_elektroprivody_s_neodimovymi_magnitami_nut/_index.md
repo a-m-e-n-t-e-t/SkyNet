@@ -7,16 +7,15 @@ id: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 подсистема: приводная_система
 подтип: гайка
 стандарты:
-  - Schaeffler TPI 291
-  - DIN 17230 (100Cr6)
+- Schaeffler TPI 291
+- DIN 17230 (100Cr6)
 исследовательская_группа: null
 родитель: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 дочерние_части: []
 материалы_частей:
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-    материал: 100cr6
-    доля_массы: 1.0
-
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+  материал: 100cr6
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -27,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.9
-  доля_массы_родителя: 0.18
+  масса_kg: 1.4
+  доля_массы_родителя: 0.28
   габариты_mm:
     l: 60
     w: 60
@@ -38,12 +37,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/tpi/downloads_8/tpi_291_de_en.pdf
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
 
 ## Описание

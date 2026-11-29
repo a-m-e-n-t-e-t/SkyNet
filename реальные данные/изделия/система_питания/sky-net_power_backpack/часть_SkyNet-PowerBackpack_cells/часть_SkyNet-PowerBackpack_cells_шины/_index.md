@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.03022
+  масса_kg: 0.0256
   доля_массы_родителя: 0.0062
   габариты_mm:
     l: 200
@@ -49,7 +49,7 @@ scaling_type: количественный
   закон_масштабирования: фиксированный — leaf node в составе PowerBackpack cells (часть_SkyNet-PowerBackpack_cells_шины)
   ограничивающие_части: []
 дата_создания: 2026-11-07
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_url: https://themakerschest.com/blogs/spot-welding-hub/nickel-strip-vs-copper-strip-for-battery-packs-what-you-need-to-know
 источник_дата: 2026-11-07
@@ -62,6 +62,7 @@ scaling_type: количественный
   - материал: nickel
     роль: обрабатываемый
 ---
+
 
 
 # Часть: часть_SkyNet-PowerBackpack_cells_шины

@@ -6,45 +6,43 @@ id: izdelie_elastomernyh_dempferah
 уровень_номер: 1
 подсистема: каркас
 подтип: прочее
-стандарты: 
-  - ISO 9001
+стандарты:
+- ISO 9001
 исследовательская_группа: various
 родитель: null
 дочерние_части:
-  - часть_elastomernyh_dempferah_core
-  - часть_elastomernyh_dempferah_housing
-  - часть_elastomernyh_dempferah_connectors
-  - часть_elastomernyh_dempferah_mounting
+- часть_elastomernyh_dempferah_elastomernyi_massiv
+- часть_elastomernyh_dempferah_metallicheskie_armatury
+- часть_elastomernyh_dempferah_krepiozh_i_regulirovki
 материалы_частей:
-  - часть: часть_elastomernyh_dempferah_core
-    материал: silikon_40_50_shore_a
-    доля_массы: 0.55
-  - часть: часть_elastomernyh_dempferah_housing
-    материал: al_6061-t6
-    доля_массы: 0.25
-  - часть: часть_elastomernyh_dempferah_connectors
-    материал: becu
-    доля_массы: 0.02
-  - часть: часть_elastomernyh_dempferah_mounting
-    материал: stal_st3
-    доля_массы: 0.18
+- часть: часть_elastomernyh_dempferah_elastomernyi_massiv
+  материал: epdm-kevlar
+  форма: формованный массив
+  доля_массы: 0.4
+- часть: часть_elastomernyh_dempferah_metallicheskie_armatury
+  материал: stal_st3
+  форма: штампованные/точёные детали
+  доля_массы: 0.5
+- часть: часть_elastomernyh_dempferah_krepiozh_i_regulirovki
+  материал: steel_1045
+  форма: крепёж
+  доля_массы: 0.1
 наследуемые_материалы:
-  - материал: silikon_40_50_shore_a
-    суммарная_доля_массы: 0.55
-    источники_частей:
-      - часть_elastomernyh_dempferah_core
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.25
-    источники_частей:
-      - часть_elastomernyh_dempferah_housing
-  - материал: becu
-    суммарная_доля_массы: 0.02
-    источники_частей:
-      - часть_elastomernyh_dempferah_connectors
-  - материал: stal_st3
-    суммарная_доля_массы: 0.18
-    источники_частей:
-      - часть_elastomernyh_dempferah_mounting
+- материал: epdm-kevlar
+  форма: формованный массив
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_elastomernyh_dempferah_elastomernyi_massiv
+- материал: stal_st3
+  форма: штампованные/точёные детали
+  суммарная_доля_массы: 0.5
+  источники_частей:
+  - часть_elastomernyh_dempferah_metallicheskie_armatury
+- материал: steel_1045
+  форма: крепёж
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_elastomernyh_dempferah_krepiozh_i_regulirovki
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -54,90 +52,115 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.1
-          max: 100
-          nominal: 5
+основные:
+  масса_kg: 5
   габариты_mm:
-          l: 200
-          w: 200
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 100
-          nominal: 0
-  выработка_тепла_W:
-          min: 0
-          max: 100
-          nominal: 1
+    l: 200
+    w: 200
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators; https://www.elastoproxy.com/center-bonded-rubber-mounts;
+  https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators; https://www.elastoproxy.com/center-bonded-rubber-mounts;
+      https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_elastomernyh_dempferah_elastomernyi_massiv
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: epdm-kevlar
+    роль: EPDM-эластомер
+  - материал: silikon_40_50_shore_a
+    роль: силиконовый эластомер
+  - материал: poliuretan
+    роль: ПУ-эластомер (демпферы)
+- часть: часть_elastomernyh_dempferah_metallicheskie_armatury
+  технология: goryachaya_shtampovka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stal_st3
+    роль: арматуры
+  - материал: al_6061-t6
+    роль: лёгкие исполнения
+- часть: часть_elastomernyh_dempferah_krepiozh_i_regulirovki
+  технология: goryachaya_shtampovka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: steel_1045
+    роль: крепёж и шайбы
 ---
-# Изделие: эластомерных демпферах
+
+# Изделие: Виброизолирующие узлы на эластомерах (rubber-to-metal bonded isolators, класс Hutchinson/LORD)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-эластомерных демпферах
-
-Полное наименование (как в CSV): `эластомерных демпферах`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | прочее | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Виброизолирующие узлы на эластомерах (rubber-to-metal bonded isolators, класс Hutchinson/LORD). Реальная конструкция подтверждена: вибродемпфирующие опоры — эластомер (натуральный каучук, неопрен, силикон или EPDM), привулканизированный к металлу (Hutchinson); центрально-связанные (center-bonded) узлы предотвращают передачу вибраций (Elastoproxy); формованные эластомерные компоненты (Moldtech).
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_elastomernyh_dempferah_core` — основной_элемент;
-- `часть_elastomernyh_dempferah_housing` — корпус;
-- `часть_elastomernyh_dempferah_connectors` — разъёмы;
-- `часть_elastomernyh_dempferah_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_elastomernyh_dempferah_elastomernyi_massiv` — эластомерный_массив;
+- `часть_elastomernyh_dempferah_metallicheskie_armatury` — арматура;
+- `часть_elastomernyh_dempferah_krepiozh_i_regulirovki` — крепёж;
 
 ## Используемые материалы
 
-- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `becu` → [`becu`](../../../материалы/becu.md)
-- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `epdm-kevlar` (форма: формованный массив) → [`epdm-kevlar`](../../../материалы/epdm-kevlar.md)
+- `stal_st3` (форма: штампованные/точёные детали) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `steel_1045` (форма: крепёж) → [`steel_1045`](../../../материалы/steel_1045.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Виброизолирующие узлы на эластомерах (rubber-to-metal bonded isolators, класс Hutchinson/LORD): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции резинометаллических демпферов: доминирует эластомерный массив, остальное — металлические арматуры и крепёж).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Hutchinson — Standard Anti-Vibration Isolators (эластомер, вулканизация к металлу) — https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators
+- Elastoproxy — Center-Bonded Rubber Mounts (rubber-to-metal bonded assemblies) — https://www.elastoproxy.com/center-bonded-rubber-mounts
+- Moldtech — Rubber Dampers & Isolators (molded elastomeric) — https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_elastomernyh_dempferah["izdelie_elastomernyh_dempferah"]
-    n1["часть_elastomernyh_dempferah_core"]
+    n1["часть_elastomernyh_dempferah_elastomernyi_massiv"]
     izdelie_elastomernyh_dempferah --> n1
-    n2["часть_elastomernyh_dempferah_housing"]
+    n2["часть_elastomernyh_dempferah_metallicheskie_armatury"]
     izdelie_elastomernyh_dempferah --> n2
-    n3["часть_elastomernyh_dempferah_connectors"]
+    n3["часть_elastomernyh_dempferah_krepiozh_i_regulirovki"]
     izdelie_elastomernyh_dempferah --> n3
-    n4["часть_elastomernyh_dempferah_mounting"]
-    izdelie_elastomernyh_dempferah --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

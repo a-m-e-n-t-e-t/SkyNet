@@ -12,52 +12,58 @@ id: izdelie_povorotnoe_uplotnenie
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_povorotnoe_uplotnenie_core
-- часть_povorotnoe_uplotnenie_housing
-- часть_povorotnoe_uplotnenie_connectors
-- часть_povorotnoe_uplotnenie_mounting
+- часть_povorotnoe_uplotnenie_korpus
+- часть_povorotnoe_uplotnenie_val
+- часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya
+- часть_povorotnoe_uplotnenie_podshipniki
 материалы_частей:
-  - часть: часть_povorotnoe_uplotnenie_core
-    материал: ptfe
-    форма: уплотнения_и_скользящие_узлы
-    доля_массы: 0.5
-  - часть: часть_povorotnoe_uplotnenie_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.335
-  - часть: часть_povorotnoe_uplotnenie_connectors
-    материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    доля_массы: 0.09
-  - часть: часть_povorotnoe_uplotnenie_mounting
-    материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    доля_массы: 0.075
+- часть: часть_povorotnoe_uplotnenie_korpus
+  материал: ss_316l
+  форма: точёный корпус
+  доля_массы: 0.42
+- часть: часть_povorotnoe_uplotnenie_val
+  материал: steel_1045
+  форма: калиброванный пруток
+  доля_массы: 0.3
+- часть: часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya
+  материал: sic_b4c_nanostrukturirovannyi_gibrid
+  форма: шлифованные кольца
+  доля_массы: 0.12
+- часть: часть_povorotnoe_uplotnenie_podshipniki
+  материал: 100cr6
+  форма: подшипниковые кольца
+  доля_массы: 0.16
 технологии_частей:
-- часть: часть_povorotnoe_uplotnenie_core
-  технология: tokarnaya_obrabotka_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: ptfe
-    роль: обрабатываемый
-- часть: часть_povorotnoe_uplotnenie_housing
+- часть: часть_povorotnoe_uplotnenie_korpus
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
-- часть: часть_povorotnoe_uplotnenie_connectors
-  технология: tokarnaya_obrabotka_chpu
+  - материал: ss_316l
+    роль: корпус
+  - материал: stal_st3
+    роль: крепёжные фланцы
+- часть: часть_povorotnoe_uplotnenie_val
+  технология: honing_plateau_finish
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_povorotnoe_uplotnenie_mounting
-  технология: frezervanie_chpu
+  - материал: steel_1045
+    роль: вал
+- часть: часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya
+  технология: lazer_abrazivnaya_rezka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ss_aisi_304
-    роль: обрабатываемый
+  - материал: sic_b4c_nanostrukturirovannyi_gibrid
+    роль: кольца пары трения
+  - материал: fkm-silikon
+    роль: вторичные уплотнения
+- часть: часть_povorotnoe_uplotnenie_podshipniki
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 100cr6
+    роль: кольца и шарики
+  - материал: stal_st3
+    роль: сепаратор
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -68,52 +74,43 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 120
     w: 107.95
     h: 107.95
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://advanced-emc.com/when-to-use-a-ptfe-rotary-shaft-seal
-источник_дата: '2026-11-11'
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248; https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
+источник_дата: '2026-11-29'
 наследуемые_материалы:
-  - материал: ptfe
-    форма: уплотнения_и_скользящие_узлы
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_povorotnoe_uplotnenie_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.335
-    источники_частей:
-      - часть_povorotnoe_uplotnenie_housing
-  - материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    суммарная_доля_массы: 0.09
-    источники_частей:
-      - часть_povorotnoe_uplotnenie_connectors
-  - материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    суммарная_доля_массы: 0.075
-    источники_частей:
-      - часть_povorotnoe_uplotnenie_mounting
+- материал: ss_316l
+  форма: точёный корпус
+  суммарная_доля_массы: 0.42
+  источники_частей:
+  - часть_povorotnoe_uplotnenie_korpus
+- материал: steel_1045
+  форма: калиброванный пруток
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_povorotnoe_uplotnenie_val
+- материал: sic_b4c_nanostrukturirovannyi_gibrid
+  форма: шлифованные кольца
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya
+- материал: 100cr6
+  форма: подшипниковые кольца
+  суммарная_доля_массы: 0.16
+  источники_частей:
+  - часть_povorotnoe_uplotnenie_podshipniki
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -138,89 +135,79 @@ scaling_type: количественный
     max_массы: 0.5
     min_диаметра: 5
     max_диаметра: 100
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
-    PTFE rotary shaft seal (Advanced EMC Technologies, 20-100 mm dia, PTFE lip + spring,
-    -200 до +250 °C)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: PTFE rotary
+    shaft seal (Advanced EMC Technologies, 20-100 mm dia, PTFE lip + spring, -200 до +250 °C)'
   ограничивающие_части:
-  - часть_povorotnoe_uplotnenie_core (PTFE sealing lip + spring — критическая точность
-    производства)
-  - часть_povorotnoe_uplotnenie_housing (aluminum housing + anodizing — стандартное
-    производство)
+  - часть_povorotnoe_uplotnenie_core (PTFE sealing lip + spring — критическая точность производства)
+  - часть_povorotnoe_uplotnenie_housing (aluminum housing + anodizing — стандартное производство)
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248; https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Поворотное уплотнение (rotary union) класса Deublin
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Поворотное уплотнение (rotary union)
-
-Полное наименование (как в CSV): `Поворотное уплотнение (rotary union)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 1 | kg | canon |
-| габариты (Д×Ш×В) | 120×107.95×107.95 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Поворотное соединение (rotary union) подаёт гидравлическую среду из неподвижной магистрали
-во вращающийся узел через 2 независимых канала. Герметичность обеспечивается балансированным
-механическим торцевым уплотнением (SiC/SiC, микролапка ≤2 световых полос): давление среды
-уравновешивает силу прижима, снижая износ. Корпус (housing) фиксируется против вращения,
-ротор с фланцем Ø107.95 мм монтируется на вал машины; присоединение среды — резьбовое
-1/4"-18 NPT. Серия ST252 допускает самоустановку (self-aligning) с компенсацией перекоса.
-Источник: Deublin ST252 steel-industry brochure; https://www.deublin.com/en/products/2620-000-252 (проверено 2026-11-08).
+Поворотное уплотнение (rotary union) класса Deublin. Реальная конструкция подтверждена документацией Deublin (Maco): корпус, вал/ротор, шарикоподшипники (ball bearings lubricated for life), балансированные механические уплотнения из карбида кремния (balanced mechanical seals silicon carbide), шпоночный ротор (keyed rotor). Заглушки заменены реальными узлами вращающегося соединения.
 
 ## Состав
 
 Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_povorotnoe_uplotnenie_core` — уплотнение;
-- `часть_povorotnoe_uplotnenie_housing` — корпус;
-- `часть_povorotnoe_uplotnenie_connectors` — разъёмы;
-- `часть_povorotnoe_uplotnenie_mounting` — крепёж.
-
-## Используемые технологии
-
-- `tokarnaya_obrabotka_chpu` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-- `tokarnaya_obrabotka_chpu` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_povorotnoe_uplotnenie_korpus` — корпус;
+- `часть_povorotnoe_uplotnenie_val` — вал;
+- `часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya` — механическое_уплотнение;
+- `часть_povorotnoe_uplotnenie_podshipniki` — подшипники;
 
 ## Используемые материалы
 
-- `ptfe` (форма: уплотнения_и_скользящие_узлы) → [`ptfe`](../../../материалы/ptfe.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `ss_316l` (форма: точёный корпус) → [`ss_316l`](../../../материалы/ss_316l.md)
+- `steel_1045` (форма: калиброванный пруток) → [`steel_1045`](../../../материалы/steel_1045.md)
+- `sic_b4c_nanostrukturirovannyi_gibrid` (форма: шлифованные кольца) → [`sic_b4c_nanostrukturirovannyi_gibrid`](../../../материалы/sic_b4c_nanostrukturirovannyi_gibrid.md)
+- `100cr6` (форма: подшипниковые кольца) → [`100cr6`](../../../материалы/100cr6.md)
+
+## Принцип работы
+
+Поворотное уплотнение (rotary union) класса Deublin: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от типовой массы Deublin-узла среднего размера (~1–3 кг): корпус и вал — доминанты, механические уплотнения и подшипники — остальное).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Deublin 2620-000-252 product page (серия ST252): https://www.deublin.com/en/products/2620-000-252 (проверено 2026-11-08)
-- Deublin ST252 brochure: https://www.deublin.com/_Resources/Persistent/5/6/6/8/56683bfe9757615589678c9d6a347919abc3f6fd/SteelBrochure%20-%20ST252%20US_LowRes.pdf
-
----
+- Maco — Deublin Rotary Union (balanced mechanical seals, SiC) — https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248
+- Maco — Deublin Rotary Union (keyed rotor seal, ball bearings) — https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_povorotnoe_uplotnenie["izdelie_povorotnoe_uplotnenie"]
-    n1["часть_povorotnoe_uplotnenie_core"]
+    n1["часть_povorotnoe_uplotnenie_korpus"]
     izdelie_povorotnoe_uplotnenie --> n1
-    n2["часть_povorotnoe_uplotnenie_housing"]
+    n2["часть_povorotnoe_uplotnenie_val"]
     izdelie_povorotnoe_uplotnenie --> n2
-    n3["часть_povorotnoe_uplotnenie_connectors"]
+    n3["часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya"]
     izdelie_povorotnoe_uplotnenie --> n3
-    n4["часть_povorotnoe_uplotnenie_mounting"]
+    n4["часть_povorotnoe_uplotnenie_podshipniki"]
     izdelie_povorotnoe_uplotnenie --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

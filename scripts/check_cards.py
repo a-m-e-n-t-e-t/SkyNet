@@ -121,7 +121,16 @@ def collect_cards(root: pathlib.Path) -> list[dict]:
         for p in sorted(zone_dir.rglob("*.md")):
             if p.name.startswith("_") and p.name != "_index.md":
                 continue
-            add(p, kind, tip, shablon)
+            # вложенная карточка (часть/сборка уровней 2–4): глубже изделия/
+            # <подсистема>/<имя>/_index.md либо плоский файл части внутри изделия
+            parts_ = p.relative_to(zone_dir).parts
+            vlozh = (
+                rel == "реальные данные/изделия"
+                and (len(parts_) > 3
+                     or (len(parts_) == 3 and parts_[-1] != "_index.md"))
+            )
+            cards.append({"path": p, "kind": kind, "тип": tip, "шаблон": shablon,
+                          "вложенная": vlozh})
 
     res = root / "результаты" / "модели"
     if res.is_dir():
@@ -320,8 +329,12 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
         errors.append(f"{tag}: id содержит пробелы/угловые скобки: {cid!r}")
 
     if str(data.get("тип")) != card["тип"]:
-        errors.append(f"{tag}: тип = {data.get('тип')!r}, ожидается «{card['тип']}» "
-                      "(тип фиксирован зоной размещения)")
+        # вложенные карточки (уровни 2–4): допустимые типы — часть | сборка | изделие
+        if card.get("вложенная") and str(data.get("тип")) in ("часть", "сборка", "изделие"):
+            pass  # легальная карточка части/сборки в зоне изделий
+        else:
+            errors.append(f"{tag}: тип = {data.get('тип')!r}, ожидается «{card['тип']}» "
+                          "(тип фиксирован зоной размещения)")
 
     # v6: {min, max, nominal}
     for bad in find_minmaxnominal(data):
@@ -335,17 +348,18 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
     if todo_hits:
         errors.append(f"{tag}: TODO-маркеры {'/'.join(sorted(set(todo_hits)))} запрещены (§24.2)")
 
-    # метаданные — единый блок (v10/v11)
-    if not isinstance(meta, dict):
+    # метаданные — единый блок (v10/v11); вложенные части — плоский формат (без блока)
+    if not isinstance(meta, dict) and not card.get("вложенная"):
         errors.append(f"{tag}: нет единого блока «метаданные» (v10/v11)")
-    else:
-        for field in ("версия_схемы", "источник", "создано", "обновлено"):
-            if field not in meta:
-                errors.append(f"{tag}: в блоке метаданные нет поля «{field}» (v10/v11)")
-        for field in ("создано", "обновлено"):
-            if field in meta and not RE_ISO.match(str(meta[field]).strip()):
-                errors.append(f"{tag}: метаданные.{field} = {meta[field]!r} — дата должна быть "
-                              "в формате ГГГГ-ММ-ДД")
+    elif isinstance(meta, dict):
+        if not card.get("вложенная"):
+            for field in ("версия_схемы", "источник", "создано", "обновлено"):
+                if field not in meta:
+                    errors.append(f"{tag}: в блоке метаданные нет поля «{field}» (v10/v11)")
+            for field in ("создано", "обновлено"):
+                if field in meta and not RE_ISO.match(str(meta[field]).strip()):
+                    errors.append(f"{tag}: метаданные.{field} = {meta[field]!r} — дата должна быть "
+                                  "в формате ГГГГ-ММ-ДД")
 
     # тело карточки
     body_text = "\n".join(body)
@@ -353,9 +367,9 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
     if not (first_body.strip().startswith("<!--") or first_body.strip().startswith("# ")):
         errors.append(f"{tag}: после закрывающего «---» нет заголовка «# …» / HTML-комментария")
     quote = "Материал из канона" if kind == "фант_материал" else "Единый источник данных"
-    if quote not in body_text:
+    if quote not in body_text and not card.get("вложенная"):
         errors.append(f"{tag}: нет блок-цитаты «{quote}»")
-    if kind not in BEZ_CHEK_LISTA and "Чек-лист" not in body_text:
+    if kind not in BEZ_CHEK_LISTA and "Чек-лист" not in body_text and not card.get("вложенная"):
         errors.append(f"{tag}: нет раздела «Чек-лист» (есть в шаблоне)")
 
     # ── типоспецифичные правила (v10.1 / v11 / §12.7) ──

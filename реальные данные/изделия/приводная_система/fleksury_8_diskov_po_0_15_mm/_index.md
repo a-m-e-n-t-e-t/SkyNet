@@ -12,52 +12,43 @@ id: izdelie_fleksury_8_diskov_po_0_15_mm
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_fleksury_8_diskov_po_0_15_mm_core
-- часть_fleksury_8_diskov_po_0_15_mm_housing
-- часть_fleksury_8_diskov_po_0_15_mm_connectors
-- часть_fleksury_8_diskov_po_0_15_mm_mounting
+- часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
+- часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
+- часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
 материалы_частей:
-  - часть: часть_fleksury_8_diskov_po_0_15_mm_core
-    материал: becu
-    форма: разъёмы_и_контакты
-    доля_массы: 0.5
-  - часть: часть_fleksury_8_diskov_po_0_15_mm_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.42
-  - часть: часть_fleksury_8_diskov_po_0_15_mm_connectors
-    материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.05
-  - часть: часть_fleksury_8_diskov_po_0_15_mm_mounting
-    материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    доля_массы: 0.03
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
+  материал: spring_steel
+  форма: штампованные мембраны
+  доля_массы: 0.35
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
+  материал: al_6061-t6
+  форма: точёные ступицы
+  доля_массы: 0.55
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
+  материал: steel_1045
+  форма: крепёж
+  доля_массы: 0.1
 технологии_частей:
-- часть: часть_fleksury_8_diskov_po_0_15_mm_core
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: becu
-    роль: обрабатываемый
-- часть: часть_fleksury_8_diskov_po_0_15_mm_housing
+  - материал: spring_steel
+    роль: диски
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_fleksury_8_diskov_po_0_15_mm_connectors
-  технология: tokarnaya_obrabotka_chpu
+    роль: ступицы лёгких серий
+  - материал: stal_st3
+    роль: ступицы тяжёлых серий
+- часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
+  технология: goryachaya_shtampovka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: latun_c36000
-    роль: обрабатываемый
-- часть: часть_fleksury_8_diskov_po_0_15_mm_mounting
-  технология: frezervanie_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: ss_aisi_304
-    роль: обрабатываемый
+  - материал: steel_1045
+    роль: болты и втулки
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -68,50 +59,36 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 100
     w: 60
     h: 50
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 наследуемые_материалы:
-  - материал: becu
-    форма: разъёмы_и_контакты
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_fleksury_8_diskov_po_0_15_mm_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.42
-    источники_частей:
-      - часть_fleksury_8_diskov_po_0_15_mm_housing
-  - материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_fleksury_8_diskov_po_0_15_mm_connectors
-  - материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    суммарная_доля_массы: 0.03
-    источники_частей:
-      - часть_fleksury_8_diskov_po_0_15_mm_mounting
+- материал: spring_steel
+  форма: штампованные мембраны
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
+- материал: al_6061-t6
+  форма: точёные ступицы
+  суммарная_доля_массы: 0.55
+  источники_частей:
+  - часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
+- материал: steel_1045
+  форма: крепёж
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -141,84 +118,79 @@ scaling_type: количественный
     max_массы: 0.5
     min_дисков: 3
     max_дисков: 12
-  закон_масштабирования: 'линейный — масса_сборки = N × масса_диска (без overhead);
-    типовая установка: Oxford-like flexure bearing (8 дисков × 0.15 мм BeCu, 5mm stroke
-    linear compressor/cryocooler, ResearchGate 2026)'
+  закон_масштабирования: 'линейный — масса_сборки = N × масса_диска (без overhead); типовая установка:
+    Oxford-like flexure bearing (8 дисков × 0.15 мм BeCu, 5mm stroke linear compressor/cryocooler, ResearchGate
+    2026)'
   ограничивающие_части:
-  - часть_fleksury_8_diskov_po_0_15_mm_core (BeCu flexure discs 0.15mm — критическая
-    точность штамповки)
-  - часть_fleksury_8_diskov_po_0_15_mm_housing (aluminum + anodizing — стандартное
-    производство)
-источник_url: https://www.researchgate.net/publication/303168628_Design_OF_Flexure_Bearing_For_Linear_Compressor
-источник_дата: '2026-11-11'
+  - часть_fleksury_8_diskov_po_0_15_mm_core (BeCu flexure discs 0.15mm — критическая точность штамповки)
+  - часть_fleksury_8_diskov_po_0_15_mm_housing (aluminum + anodizing — стандартное производство)
+источник_url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050;
+  https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050; https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Гибкая дисковая муфта (flexible disc coupling) с пакетом тонких стальных дисков
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-флексуры 8 дисков по 0,15 мм (вместо 4×0,5), спираль 720°, отверстия разгрузки
-
-Полное наименование (как в CSV): `флексуры 8 дисков по 0,15 мм (вместо 4×0,5), спираль 720°, отверстия разгрузки`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 1 | kg | canon |
-| габариты (Д×Ш×В) | 100×60×50 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Требует описания на основе инженерного анализа.
+Гибкая дисковая муфта (flexible disc coupling) с пакетом тонких стальных дисков. Реальная конструкция подтверждена: гибкие дисковые муфты передают момент через пакет тонких стальных мембран (metal beam style flexible disc coupling — IndiaMART/GTM Europe), компенсируя перекосы; момент 58–100 Нм для малых типоразмеров 5–25 мм. Канон изделия — пакет из 8 дисков по 0,15 мм.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_fleksury_8_diskov_po_0_15_mm_core` — основной_элемент;
-- `часть_fleksury_8_diskov_po_0_15_mm_housing` — корпус;
-- `часть_fleksury_8_diskov_po_0_15_mm_connectors` — разъёмы;
-- `часть_fleksury_8_diskov_po_0_15_mm_mounting` — крепёж.
-
-## Используемые технологии
-
-- `shtampovka_listovaya` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-- `tokarnaya_obrabotka_chpu` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov` — пакет_мембран;
+- `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy` — ступицы;
+- `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh` — крепёж;
 
 ## Используемые материалы
 
-- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `spring_steel` (форма: штампованные мембраны) → [`spring_steel`](../../../материалы/spring_steel.md)
+- `al_6061-t6` (форма: точёные ступицы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `steel_1045` (форма: крепёж) → [`steel_1045`](../../../материалы/steel_1045.md)
+
+## Принцип работы
+
+Гибкая дисковая муфта (flexible disc coupling) с пакетом тонких стальных дисков: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции дисковой муфты: пакет тонких дисков и фланцевые ступицы — доминанты, крепёж — остальное).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Free-Flex® Pivot engineering data (flexpivots.com): AISI 410/420, серия 5000/6000, L/D ≈ 1.6 — продольная ось узла флексуры несёт длину корпуса/концевиков: https://flexpivots.com/products (проверено 2026-11-07)
-
----
+- GTM Europe — Flexible disc shaft coupling (high precision, aluminum) — https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050
+- IndiaMART — Metal Beam Style Flexible Disc Coupling (bore 25 mm, 100 Nm) — https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_fleksury_8_diskov_po_0_15_mm["izdelie_fleksury_8_diskov_po_0_15_mm"]
-    n1["часть_fleksury_8_diskov_po_0_15_mm_core"]
+    n1["часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov"]
     izdelie_fleksury_8_diskov_po_0_15_mm --> n1
-    n2["часть_fleksury_8_diskov_po_0_15_mm_housing"]
+    n2["часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy"]
     izdelie_fleksury_8_diskov_po_0_15_mm --> n2
-    n3["часть_fleksury_8_diskov_po_0_15_mm_connectors"]
+    n3["часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh"]
     izdelie_fleksury_8_diskov_po_0_15_mm --> n3
-    n4["часть_fleksury_8_diskov_po_0_15_mm_mounting"]
-    izdelie_fleksury_8_diskov_po_0_15_mm --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

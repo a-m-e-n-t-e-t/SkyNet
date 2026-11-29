@@ -16,18 +16,18 @@ id: часть_SkyNet-PowerBackpack_cells
 - часть_SkyNet-PowerBackpack_cells_шины
 - часть_SkyNet-PowerBackpack_cells_термопрокладки
 материалы_частей:
-  - часть: часть_SkyNet-PowerBackpack_cells_ячейки
-    материал: nmc_graphite
-    форма: nmc811_graphite_baseline
-    доля_массы: 0.9907
-  - часть: часть_SkyNet-PowerBackpack_cells_шины
-    материал: nickel
-    форма: легирующий_элемент_и_покрытия
-    доля_массы: 0.0062
-  - часть: часть_SkyNet-PowerBackpack_cells_термопрокладки
-    материал: pcm_rt35
-    форма: аккумуляторные_термопрокладки
-    доля_массы: 0.0031
+- часть: часть_SkyNet-PowerBackpack_cells_ячейки
+  материал: nmc_graphite
+  форма: nmc811_graphite_baseline
+  доля_массы: 0.9907
+- часть: часть_SkyNet-PowerBackpack_cells_шины
+  материал: nickel
+  форма: легирующий_элемент_и_покрытия
+  доля_массы: 0.0062
+- часть: часть_SkyNet-PowerBackpack_cells_термопрокладки
+  материал: pcm_rt35
+  форма: аккумуляторные_термопрокладки
+  доля_массы: 0.0031
 технологии_частей:
 - часть: часть_SkyNet-PowerBackpack_cells
   технология: tape_casting
@@ -36,21 +36,21 @@ id: часть_SkyNet-PowerBackpack_cells
   - материал: nmc_graphite
     роль: обрабатываемый
 наследуемые_материалы:
-  - материал: nmc_graphite
-    форма: nmc811_graphite_baseline
-    суммарная_доля_массы: 0.9907
-    источники_частей:
-      - часть_SkyNet-PowerBackpack_cells_ячейки
-  - материал: nickel
-    форма: легирующий_элемент_и_покрытия
-    суммарная_доля_массы: 0.0062
-    источники_частей:
-      - часть_SkyNet-PowerBackpack_cells_шины
-  - материал: pcm_rt35
-    форма: аккумуляторные_термопрокладки
-    суммарная_доля_массы: 0.0031
-    источники_частей:
-      - часть_SkyNet-PowerBackpack_cells_термопрокладки
+- материал: nmc_graphite
+  форма: nmc811_graphite_baseline
+  суммарная_доля_массы: 0.9907
+  источники_частей:
+  - часть_SkyNet-PowerBackpack_cells_ячейки
+- материал: nickel
+  форма: легирующий_элемент_и_покрытия
+  суммарная_доля_массы: 0.0062
+  источники_частей:
+  - часть_SkyNet-PowerBackpack_cells_шины
+- материал: pcm_rt35
+  форма: аккумуляторные_термопрокладки
+  суммарная_доля_массы: 0.0031
+  источники_частей:
+  - часть_SkyNet-PowerBackpack_cells_термопрокладки
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -61,8 +61,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 4.875
-  доля_массы_родителя: 0.65
+  масса_kg: 4.125
+  доля_массы_родителя: 0.55
   габариты_mm:
     l: 260
     w: 160
@@ -72,7 +72,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-05
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Lithium-ion_battery
@@ -101,16 +101,15 @@ scaling_type: количественный
     max_ёмкости: 50
     min_массы: 1.5
     max_массы: 5.0
-  закон_масштабирования: 'линейный — масса_сборки = N × масса_ячейки × 1.05 (5% overhead
-    на шины+термопрокладки); типовая установка: NMC811+graphite Li-ion ячейки (IEC
-    62619, UN 38.3); 18650/21700 form factor'
+  закон_масштабирования: 'линейный — масса_сборки = N × масса_ячейки × 1.05 (5% overhead на шины+термопрокладки);
+    типовая установка: NMC811+graphite Li-ion ячейки (IEC 62619, UN 38.3); 18650/21700 form factor'
   ограничивающие_части:
-  - часть_SkyNet-PowerBackpack_cells_ячейки (NMC811 cathode + graphite anode — критическая
-    зависимость от cell suppliers)
+  - часть_SkyNet-PowerBackpack_cells_ячейки (NMC811 cathode + graphite anode — критическая зависимость
+    от cell suppliers)
   - часть_SkyNet-PowerBackpack_cells_шины (nickel bus bars — стандартное производство)
-  - часть_SkyNet-PowerBackpack_cells_термопрокладки (PCM RT35 phase-change material
-    — критическая терморегуляция)
+  - часть_SkyNet-PowerBackpack_cells_термопрокладки (PCM RT35 phase-change material — критическая терморегуляция)
 ---
+
 
 # Часть: часть_SkyNet-PowerBackpack_cells
 

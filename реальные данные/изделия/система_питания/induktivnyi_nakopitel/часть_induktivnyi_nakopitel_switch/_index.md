@@ -7,15 +7,14 @@ id: часть_induktivnyi_nakopitel_switch
 подсистема: система_питания
 подтип: коммутатор
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_induktivnyi_nakopitel
 дочерние_части: []
 материалы_частей:
-  - часть: часть_induktivnyi_nakopitel_switch
-    материал: copper
-    доля_массы: 1.0
-
+- часть: часть_induktivnyi_nakopitel_switch
+  материал: copper
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -37,12 +36,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://shop.fellten.com/shop/gv200qa-1-gigavac-500-a-12-800-v-dc-contactor-hyper9-12957
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_induktivnyi_nakopitel_switch
 
 ## Описание

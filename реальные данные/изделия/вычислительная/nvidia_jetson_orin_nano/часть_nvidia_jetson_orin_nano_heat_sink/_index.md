@@ -7,15 +7,14 @@ id: часть_nvidia_jetson_orin_nano_heat_sink
 подсистема: вычислительная
 подтип: радиатор
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_nvidia_jetson_orin_nano
 дочерние_части: []
 материалы_частей:
-  - часть: часть_nvidia_jetson_orin_nano_heat_sink
-    материал: al_6063-t5
-    доля_массы: 1.0
-
+- часть: часть_nvidia_jetson_orin_nano_heat_sink
+  материал: al_6063-t5
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -26,8 +25,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.0416
-  доля_массы_родителя: 0.32
+  масса_kg: 0.01
+  доля_массы_родителя: 0.0769
   габариты_mm:
     l: 63
     w: 40
@@ -36,20 +35,22 @@ scaling_type: количественный
   выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
-  референсный_продукт: 'Connect Tech ThermiQ XHG324 — NVIDIA Jetson Orin Nano Passive Heat Sink'
-  покрытие: 'черное анодирование Type II (6063-T5 Aluminum Alloy with Black Anodize)'
-  тип_охлаждения: 'пассивный (конвекция), рассчитан на внешний поток воздуха'
-  комплектация: 'листовая пружина (leaf spring), установочный винт с буртиком (shoulder screw), термопаста в комплекте'
-  посадочное_место: 'модуль NVIDIA Jetson Orin Nano 69.6×45 мм'
-  источник_url: 'https://connecttech.com/product/nvidia-jetson-orin-nano-passive-heat-sink'
+  референсный_продукт: Connect Tech ThermiQ XHG324 — NVIDIA Jetson Orin Nano Passive Heat Sink
+  покрытие: черное анодирование Type II (6063-T5 Aluminum Alloy with Black Anodize)
+  тип_охлаждения: пассивный (конвекция), рассчитан на внешний поток воздуха
+  комплектация: листовая пружина (leaf spring), установочный винт с буртиком (shoulder screw), термопаста
+    в комплекте
+  посадочное_место: модуль NVIDIA Jetson Orin Nano 69.6×45 мм
+  источник_url: https://connecttech.com/product/nvidia-jetson-orin-nano-passive-heat-sink
   источник_дата: '2026-11-05'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_url: https://connecttech.com/product/nvidia-jetson-orin-nano-passive-heat-sink
 источник_дата: 2026-11-05
 источник_разбора: канон
 ---
+
 # Часть: часть_nvidia_jetson_orin_nano_heat_sink
 
 ## Описание

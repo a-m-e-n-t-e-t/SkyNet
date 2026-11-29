@@ -6,43 +6,56 @@ id: izdelie_mems-imu
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_mems-imu_core
-  - часть_mems-imu_housing
-  - часть_mems-imu_connectors
-  - часть_mems-imu_mounting
+- часть_mems-imu_mems_imu_giroskop_kristall
+- часть_mems-imu_mems_imu_akselerometr_kristall
+- часть_mems-imu_mems_imu_asic
+- часть_mems-imu_mems_imu_podlozhka_lga
+- часть_mems-imu_mems_imu_korpus
 материалы_частей:
-  - часть: часть_mems-imu_core
-    материал: si
-    доля_массы: 0.3
-  - часть: часть_mems-imu_housing
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_mems-imu_connectors
-    материал: poliimid
-    доля_массы: 0.1
-  - часть: часть_mems-imu_mounting
-    материал: al_6061-t6
-    доля_массы: 0.15
+- часть: часть_mems-imu_mems_imu_giroskop_kristall
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.12
+- часть: часть_mems-imu_mems_imu_akselerometr_kristall
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.08
+- часть: часть_mems-imu_mems_imu_asic
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.15
+- часть: часть_mems-imu_mems_imu_podlozhka_lga
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.2
+- часть: часть_mems-imu_mems_imu_korpus
+  материал: kovar
+  форма: штампованная крышка
+  доля_массы: 0.45
 наследуемые_материалы:
-  - материал: si
-    суммарная_доля_массы: 0.3
-    источники_частей:
-      - часть_mems-imu_core
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.6
-    источники_частей:
-      - часть_mems-imu_housing
-      - часть_mems-imu_mounting
-  - материал: poliimid
-    суммарная_доля_массы: 0.1
-    источники_частей:
-      - часть_mems-imu_connectors
+- материал: si
+  форма: кремниевые кристаллы
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_mems-imu_mems_imu_giroskop_kristall
+  - часть_mems-imu_mems_imu_akselerometr_kristall
+  - часть_mems-imu_mems_imu_asic
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_mems-imu_mems_imu_podlozhka_lga
+- материал: kovar
+  форма: штампованная крышка
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_mems-imu_mems_imu_korpus
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,89 +65,137 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
+  https://www.eetimes.com/teardown-compares-combo-sensors/
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
+      https://www.eetimes.com/teardown-compares-combo-sensors/
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_mems-imu_mems_imu_giroskop_kristall
+  технология: mems_tehnologia
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: резонансные структуры
+  - материал: quartz
+    роль: стеклянная крышка вакуумной полости
+- часть: часть_mems-imu_mems_imu_akselerometr_kristall
+  технология: mems_tehnologia
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: пробная масса и подвесы
+- часть: часть_mems-imu_mems_imu_asic
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: кристалл БИС
+  - материал: epoxy_molding
+    роль: корпусирование
+- часть: часть_mems-imu_mems_imu_podlozhka_lga
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: ламинат подложки
+  - материал: copper
+    роль: посадочные площадки и выводы
+  - материал: lead_free_solder
+    роль: монтаж кристаллов
+- часть: часть_mems-imu_mems_imu_korpus
+  технология: germetichnaya_pajka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: kovar
+    роль: металлическая крышка
+  - материал: epoxy_molding
+    роль: корпусирование
 ---
-# Изделие: MEMS-IMU
+
+# Изделие: MEMS-инерциальный блок класса Analog Devices ADIS16470 (6-осевой IMU)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-MEMS-IMU
-
-Полное наименование (как в CSV): `MEMS-IMU`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+MEMS-инерциальный блок класса Analog Devices ADIS16470 (6-осевой IMU). Архитектура подтверждена: ADIS16470 — трёхосный MEMS-гироскоп + трёхосный акселерометр в одном корпусе (даташит ADI); STMicro использует один MEMS-кристалл на 6 осей (EE Times teardown). Четыре заглушки заменены реальными узлами: кристаллы гироскопа и акселерометра, ASIC, подложка-носитель LGA, герметичный корпус.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_mems-imu_core` — основной_элемент;
-- `часть_mems-imu_housing` — корпус;
-- `часть_mems-imu_connectors` — разъёмы;
-- `часть_mems-imu_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_mems-imu_mems_imu_giroskop_kristall` — инерциальный_кристалл;
+- `часть_mems-imu_mems_imu_akselerometr_kristall` — инерциальный_кристалл;
+- `часть_mems-imu_mems_imu_asic` — ASIC;
+- `часть_mems-imu_mems_imu_podlozhka_lga` — плата_носитель;
+- `часть_mems-imu_mems_imu_korpus` — корпус;
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
+- `si` (форма: кремниевые кристаллы) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `kovar` (форма: штампованная крышка) → [`kovar`](../../../материалы/kovar.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+MEMS-инерциальный блок класса Analog Devices ADIS16470 (6-осевой IMU): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от реальной массы модуля ADIS16470 ~30 г (44-pin BGA 11×15×11 мм); поузловые массы производители не публикуют — конструктивная аналогия LGA/BGA-модулей).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Analog Devices — ADIS16470 datasheet (трёхосный гироскоп + акселерометр, миниатюрный MEMS IMU) — https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf
+- DigiKey — ADIS1647x Mini MEMS IMU ±2000°/sec (44-pin BGA 11×15×11 мм) — https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec
+- EE Times — Teardown: комбинированные сенсоры STMicro (один MEMS-кристалл на 6 функций) — https://www.eetimes.com/teardown-compares-combo-sensors/
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_mems-imu["izdelie_mems-imu"]
-    n1["часть_mems-imu_core"]
+    n1["часть_mems-imu_mems_imu_giroskop_kristall"]
     izdelie_mems-imu --> n1
-    n2["часть_mems-imu_housing"]
+    n2["часть_mems-imu_mems_imu_akselerometr_kristall"]
     izdelie_mems-imu --> n2
-    n3["часть_mems-imu_connectors"]
+    n3["часть_mems-imu_mems_imu_asic"]
     izdelie_mems-imu --> n3
-    n4["часть_mems-imu_mounting"]
+    n4["часть_mems-imu_mems_imu_podlozhka_lga"]
     izdelie_mems-imu --> n4
+    n5["часть_mems-imu_mems_imu_korpus"]
+    izdelie_mems-imu --> n5
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

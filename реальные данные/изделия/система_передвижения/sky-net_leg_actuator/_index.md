@@ -13,26 +13,26 @@ id: izdelie_SkyNet-LegActuator
 родитель: null
 дочерние_части:
 - часть_SkyNet-LegActuator_hip
+- часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
 - часть_SkyNet-LegActuator_knee
 - часть_SkyNet-LegActuator_ankle
-- часть_SkyNet-LegActuator_mounting
 материалы_частей:
-  - часть: часть_SkyNet-LegActuator_hip
-    материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.35
-  - часть: часть_SkyNet-LegActuator_knee
-    материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.3
-  - часть: часть_SkyNet-LegActuator_ankle
-    материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.25
-  - часть: часть_SkyNet-LegActuator_mounting
-    материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    доля_массы: 0.1
+- часть: часть_SkyNet-LegActuator_hip
+  материал: steel_1045
+  форма: зубчатые узлы
+  доля_массы: 0.48
+- часть: часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
+  материал: al_6061-t6
+  форма: фрезерованные корпуса
+  доля_массы: 0.1867
+- часть: часть_SkyNet-LegActuator_knee
+  материал: copper
+  форма: обмотки_электрических_машин
+  доля_массы: 0.1667
+- часть: часть_SkyNet-LegActuator_ankle
+  материал: copper
+  форма: обмотки_электрических_машин
+  доля_массы: 0.1666
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -43,10 +43,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 1.5
-    max: 6.0
-    nominal: 3.5
+  масса_kg: 3.5
   габариты_mm:
     l: 380
     w: 180
@@ -62,50 +59,53 @@ scaling_type: количественный
   число_степеней_свободы: 6
   пиковый_момент_Нм: 220
   тип_привода: BLDC + harmonic drive
-дата_создания: 2026-11-05
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-05
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://en.wikipedia.org/wiki/Humanoid_robot
-источник_дата: '2026-11-11'
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
+  https://en.bonsystems.com/newsletter/qdd-actuator
+источник_дата: '2026-11-29'
 технологии_частей:
 - часть: часть_SkyNet-LegActuator_hip
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_SkyNet-LegActuator_knee
-  технология: ebw
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: ti-6al-4v
-    роль: обрабатываемый
-- часть: часть_SkyNet-LegActuator_ankle
+  - материал: ndfeb
+    роль: магниты BLDC
+  - материал: electrical_steel
+    роль: магнитопроводы
+  - материал: copper
+    роль: обмотки
+  - материал: steel_1045
+    роль: планетарные редукторы и валы
+  - материал: si
+    роль: энкодеры
+- часть: часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_SkyNet-LegActuator_mounting
-  технология: shtampovka_listovaya
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: ss_aisi_304
-    роль: обрабатываемый
+    роль: корпуса-картеры
+  - материал: 100cr6
+    роль: выходные подшипники
 наследуемые_материалы:
-  - материал: copper
-    форма: обмотки_электрических_машин
-    суммарная_доля_массы: 0.9
-    источники_частей:
-      - часть_SkyNet-LegActuator_hip
-      - часть_SkyNet-LegActuator_knee
-      - часть_SkyNet-LegActuator_ankle
-  - материал: ss_aisi_304
-    форма: крепёж_пружины_холоднодеформ
-    суммарная_доля_массы: 0.1
-    источники_частей:
-      - часть_SkyNet-LegActuator_mounting
+- материал: steel_1045
+  форма: зубчатые узлы
+  суммарная_доля_массы: 0.48
+  источники_частей:
+  - часть_SkyNet-LegActuator_hip
+- материал: al_6061-t6
+  форма: фрезерованные корпуса
+  суммарная_доля_массы: 0.1867
+  источники_частей:
+  - часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
+- материал: copper
+  форма: обмотки_электрических_машин
+  суммарная_доля_массы: 0.3333
+  источники_частей:
+  - часть_SkyNet-LegActuator_knee
+  - часть_SkyNet-LegActuator_ankle
 масштабируемость:
   режим: квантуемая
   параметры:
@@ -123,65 +123,60 @@ scaling_type: количественный
     max_единиц_в_системе: 4
     min_массы: 2.0
     max_массы: 10.0
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
-    LegActuator для гуманоидного робота (hip+knee+ankle, Al/Ti/SS joints)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: LegActuator
+    для гуманоидного робота (hip+knee+ankle, Al/Ti/SS joints)'
   ограничивающие_части:
   - часть_SkyNet-LegActuator_hip (al_6061-t6 hip joint — критическая механика)
   - часть_SkyNet-LegActuator_knee (ti-6al-4v knee joint — high-strength)
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
+      https://en.bonsystems.com/newsletter/qdd-actuator
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: SkyNet LegActuator — модуль привода ноги (класс QDD: BLDC pancake + одноступенчатый планетарный редуктор)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Гуманоидный нога-привод (leg actuator assembly): модуль из 3 сочленений (тазобедренное hip, коленное knee, голеностопное ankle) с BLDC-моторами + harmonic-drive редукторами, формирующий одну ногу гуманоидной платформы класса Atlas/Optimus. Аналог энергоблока SkyNet-гуманоидов (T700/T900/T950/TRIP): 6 степеней свободы на ногу, пиковый момент 220 Нм на hip, работа до 4 часов от батарейного рюкзака. Envelope модуля 380×180×120 мм, масса 3.5 кг (пара ног — 7 кг из ~75 кг корпуса робота).
-
-Родитель: верхний уровень иерархии (подсистема: `система_передвижения`).
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | система_передвижения | — | canon |
-| подтип | привод_конечности | — | canon |
-| масса | 3.5 | kg | canon |
-| габариты (Д×Ш×В) | 380×180×120 | mm | canon |
-| выработка энергии | 0–0 | W | canon |
-| выработка тепла | 50–800 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Каждое сочленение — модульная сборка «BLDC + strain-wave (harmonic) редуктор + torque sensor + absolute encoder»: мотор разгоняется до 9000 об/мин, harmonic drive (ratio 100–160:1) снижает до 60–90 об/мин на выходе с моментом 100–220 Нм. Контроллер FOC (field-oriented control) на 400 Гц с датчиком тока и момента закрывает петлю обратной связи; trajectory-planner верхнего уровня выдаёт целевые углы суставов с частотой 1 кГц. Гуманоидная походка поддерживается баланс-контроллером (MPC + ZMP). Источник: Boston Dynamics Atlas spec sheet + humanoid.guide (актyator commonality).
+SkyNet LegActuator — модуль привода ноги (класс QDD: BLDC pancake + одноступенчатый планетарный редуктор). Канон: модуль из 3 сочленений (hip/knee/ankle) с BLDC-моторами. Заглушка «mounting» заменена реальным конструктивным узлом QDD-модуля: несущей опорой с подшипниковым узлом (основной несущий подшипник на выходе редуктора — ключевой признак QDD-актуаторов, MIT Mini Cheetah класс: pancake BLDC + одноступенчатый планетарный ≤10:1 + подшипниковая опора).
 
 ## Состав
 
 Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
 - `часть_SkyNet-LegActuator_hip` — привод_конечности;
+- `часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom` — опора;
 - `часть_SkyNet-LegActuator_knee` — привод_конечности;
 - `часть_SkyNet-LegActuator_ankle` — привод_конечности;
-- `часть_SkyNet-LegActuator_mounting` — крепёж.
-
-## Используемые технологии
-
-- `frezervanie_chpu` (доля: 1.0)
-- `ebw` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-- `shtampovka_listovaya` (доля: 1.0)
-
 
 ## Используемые материалы
 
+- `steel_1045` (форма: зубчатые узлы) → [`steel_1045`](../../../материалы/steel_1045.md)
+- `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `copper` (форма: обмотки_электрических_машин) → [`copper`](../../../материалы/copper.md)
-- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+
+## Принцип работы
+
+SkyNet LegActuator — модуль привода ноги (класс QDD: BLDC pancake + одноступенчатый планетарный редуктор): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена 1 заглушки (mounting); существующие сочленения (hip, knee, ankle) сохранены; доли — по конструкции QDD-актуаторов (MIT Mini Cheetah класс)).
 
 ## Источники
 
-- Канон: декомпозиция SkyNet-гуманоидных моделей (web_search 2026-11-05)
-- Boston Dynamics Atlas (electric): https://bostondynamics.com/products/atlas
-- Humanoid actuator commonality: https://humanoid.guide/humanoid-actuator-commonality
-- Материалы: реальные данные/материалы/
+- Humanoid Guide — Quasi-Direct-Drive Actuators (Mini Cheetah 9:1 planetary) — https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots
+- ODrive — High-torque actuator for legged robots (MIT Cheetah схема) — https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776
+- BonSystems — QDD actuator (планетарный редуктор в полом валу) — https://en.bonsystems.com/newsletter/qdd-actuator
 
 ## Декомпозиция
 
@@ -190,10 +185,18 @@ graph TD
     izdelie_SkyNet-LegActuator["izdelie_SkyNet-LegActuator"]
     n1["часть_SkyNet-LegActuator_hip"]
     izdelie_SkyNet-LegActuator --> n1
-    n2["часть_SkyNet-LegActuator_knee"]
+    n2["часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom"]
     izdelie_SkyNet-LegActuator --> n2
-    n3["часть_SkyNet-LegActuator_ankle"]
+    n3["часть_SkyNet-LegActuator_knee"]
     izdelie_SkyNet-LegActuator --> n3
-    n4["часть_SkyNet-LegActuator_mounting"]
+    n4["часть_SkyNet-LegActuator_ankle"]
     izdelie_SkyNet-LegActuator --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

@@ -7,15 +7,14 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
 подсистема: приводная_система
 подтип: криостат
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 дочерние_части: []
 материалы_частей:
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
-    материал: ss_aisi_304
-    доля_массы: 1.0
-
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
+  материал: ss_aisi_304
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -26,8 +25,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 3.5
-  доля_массы_родителя: 0.35
+  масса_kg: 0.909
+  доля_массы_родителя: 0.0909
   габариты_mm:
     l: 170
     w: 170
@@ -37,12 +36,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.mdpi.com/2076-0825/11/8/215
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
 
 ## Описание

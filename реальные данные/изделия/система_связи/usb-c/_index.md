@@ -12,27 +12,27 @@ id: izdelie_usb-c
 исследовательская_группа: harris_thales
 родитель: null
 дочерние_части:
-- часть_usb-c_core
-- часть_usb-c_housing
-- часть_usb-c_connectors
-- часть_usb-c_mounting
+- часть_usb-c_usb_c_metallicheskie_shell
+- часть_usb-c_usb_c_yazychok_s_kontaktami
+- часть_usb-c_usb_c_nesushchaya_izolyaciya
+- часть_usb-c_usb_c_krepiozh_lapy
 материалы_частей:
-  - часть: часть_usb-c_core
-    материал: becu
-    форма: разъёмы_и_контакты
-    доля_массы: 0.5
-  - часть: часть_usb-c_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.405
-  - часть: часть_usb-c_connectors
-    материал: latun_c36000
-    форма: разъёмы_и_контакты
-    доля_массы: 0.015
-  - часть: часть_usb-c_mounting
-    материал: ss_aisi_304
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.08
+- часть: часть_usb-c_usb_c_metallicheskie_shell
+  материал: stainless_steel_440c
+  форма: штампованный корпус
+  доля_массы: 0.5
+- часть: часть_usb-c_usb_c_yazychok_s_kontaktami
+  материал: copper_alloy
+  форма: штампованные контакты
+  доля_массы: 0.25
+- часть: часть_usb-c_usb_c_nesushchaya_izolyaciya
+  материал: tedlar_pet
+  форма: литьё под давлением
+  доля_массы: 0.15
+- часть: часть_usb-c_usb_c_krepiozh_lapy
+  материал: stainless_steel_440c
+  форма: штампованные элементы
+  доля_массы: 0.1
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -43,22 +43,13 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.01
-    max: 0.5
-    nominal: 0.05
+  масса_kg: 0.05
   габариты_mm:
     l: 100
     w: 31
     h: 21
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.01
-    max: 5
-    nominal: 1.2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1.2
 наследуемые: {}
 дополнительные:
   цена_usd: null
@@ -81,44 +72,60 @@ scaling_type: количественный
   источник_url_2: https://www.ti.com/product/TPS25750
   источник_url_3: https://www.te.com/en/products/connectors/audio-and-video-connectors/usb-connectors/usb-type-c-connectors.html
   источник_дата: 2026-11-08
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_usb-c_core
+- часть: часть_usb-c_usb_c_metallicheskie_shell
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: becu
-    роль: обрабатываемый
-- часть: часть_usb-c_housing
-  технология: anodirovanie
+  - материал: stainless_steel_440c
+    роль: корпус-экран
+  - материал: tin
+    роль: лужение
+- часть: часть_usb-c_usb_c_yazychok_s_kontaktami
+  технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: copper_alloy
+    роль: контакты
+  - материал: tedlar_pet
+    роль: изолятор язычка (LCP-класс)
+- часть: часть_usb-c_usb_c_nesushchaya_izolyaciya
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: tedlar_pet
+    роль: LCP-изолятор (аналог класса)
+- часть: часть_usb-c_usb_c_krepiozh_lapy
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stainless_steel_440c
+    роль: лапы shell
 наследуемые_материалы:
-  - материал: becu
-    форма: разъёмы_и_контакты
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_usb-c_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.405
-    источники_частей:
-      - часть_usb-c_housing
-  - материал: latun_c36000
-    форма: разъёмы_и_контакты
-    суммарная_доля_массы: 0.015
-    источники_частей:
-      - часть_usb-c_connectors
-  - материал: ss_aisi_304
-    форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.08
-    источники_частей:
-      - часть_usb-c_mounting
+- материал: stainless_steel_440c
+  форма: штампованный корпус
+  суммарная_доля_массы: 0.5
+  источники_частей:
+  - часть_usb-c_usb_c_metallicheskie_shell
+- материал: copper_alloy
+  форма: штампованные контакты
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_usb-c_usb_c_yazychok_s_kontaktami
+- материал: tedlar_pet
+  форма: литьё под давлением
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_usb-c_usb_c_nesushchaya_izolyaciya
+- материал: stainless_steel_440c
+  форма: штампованные элементы
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_usb-c_usb_c_krepiozh_lapy
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -143,92 +150,85 @@ scaling_type: количественный
     max_массы: 0.5
     min_скорости: 480
     max_скорости: 40000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead,
-    discrete component); типовая установка: USB Type-C cable assembly (24-pin reversible,
-    USB-IF spec R2.5, plug 8.4×2.6 mm, 1-4m cable, USB4 40 Gbps, USB PD 100W)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead, discrete component);
+    типовая установка: USB Type-C cable assembly (24-pin reversible, USB-IF spec R2.5, plug 8.4×2.6 mm,
+    1-4m cable, USB4 40 Gbps, USB PD 100W)'
   ограничивающие_части:
   - часть_usb-c_core (becu contacts + 24-pin receptacle — критическая точность производства)
   - часть_usb-c_housing (aluminum shielding + anodizing — стандартное производство)
-источник_url: https://en.wikipedia.org/wiki/USB-C
-источник_дата: '2026-11-11'
+источник_url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets; https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered;
+  https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets; https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered;
+      https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Разъём USB Type-C (класс GCT USB4125/4130, 6–24 pin)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-USB-C
-
-Полное наименование (как в CSV): `USB-C`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | система_связи | — | canon |
-| подтип | прочее | — | canon |
-| масса | 0.05 | kg | canon |
-| габариты (Д×Ш×В) | 100×31×21 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.01–5 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-USB-C станция обеспечивает силовую доставку (USB PD 3.1, до 240 Вт) и передачу данных (USB4 40 Гбит/с) через симметричный 24-pin разъём Type-C. Тепловой поток распределён между четырьмя дочерними частями:
-
-1. **Ядро (`часть_usb-c_core`)** — основной теплогенерирующий элемент. Под PD-нагрузкой (5A на 4 контактах VBUS при контактном сопротивлении ~20 мОм) выделяет P = 4 × I²R = 4 × 25 × 0.02 = 2 Вт в пике; усреднённая скважность USB-станции 50% → 1.0 Вт nominal.
-2. **Разъёмы (`часть_usb-c_connectors`)** — IEC 60320 C14 inlet (10A/250V) + кабельный жгут. Ohmic потери при типовой нагрузке USB-станции (низкая скважность, 5-10% цикла) → 0.1 Вт average.
-3. **Корпус (`часть_usb-c_housing`)** — алюминиевый кожух AL 6061-T6, пассивный элемент. Отводит тепло от ядра к окружающей среде (конвекция + излучение).
-4. **Монтаж (`часть_usb-c_mounting`)** — стальная пластина AISI 304, пассивный элемент. Механическое удержание разъёма (20K циклов, USB-IF) + теплоотвод в шасси.
-
-Собственные потери родителя (0.1 Вт): TI TPS25750/25751 PD-контроллер в Idle-режиме (datasheet §6.7 Active/Idle/Sleep states), DC-DC buck quiescent (5/9/15/20 В выходы, 90-95% КПД), EMI-фильтр (differential-mode choke I²R), status LEDs.
-
-Баланс: P(parent) = 1.2 Вт = Σ(детей) 1.1 Вт + собственные потери 0.1 Вт ✓
+Разъём USB Type-C (класс GCT USB4125/4130, 6–24 pin). Реальная конструкция подтверждена: центральный mating tongue, контактирующий с обеих сторон (DigiKey: centered mating tongue, prevents bending — двусторонний реверсивный интерфейс); исполнения 6/16/24 pin и только-силовые 6-pin варианты (GCT: 3 А, SMT-контакты, SMT/TH-корпус); малогабаритный и прочнее предшественников (Mouser).
 
 ## Состав
 
 Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_usb-c_core` — основной_элемент;
-- `часть_usb-c_housing` — корпус;
-- `часть_usb-c_connectors` — разъёмы;
-- `часть_usb-c_mounting` — крепёж.
-
-## Используемые технологии
-
-- `stampovka_progressive` (доля: 1.0)
-- `anodirovanie` (доля: 1.0)
-
+- `часть_usb-c_usb_c_metallicheskie_shell` — корпус;
+- `часть_usb-c_usb_c_yazychok_s_kontaktami` — контакты;
+- `часть_usb-c_usb_c_nesushchaya_izolyaciya` — изоляция;
+- `часть_usb-c_usb_c_krepiozh_lapy` — крепёж;
 
 ## Используемые материалы
 
-- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `latun_c36000` (форма: разъёмы_и_контакты) → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `ss_aisi_304` (форма: крепёж_и_монтажные_плиты) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `stainless_steel_440c` (форма: штампованный корпус) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
+- `copper_alloy` (форма: штампованные контакты) → [`copper_alloy`](../../../материалы/copper_alloy.md)
+- `tedlar_pet` (форма: литьё под давлением) → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
+- `stainless_steel_440c` (форма: штампованные элементы) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
+
+## Принцип работы
+
+Разъём USB Type-C (класс GCT USB4125/4130, 6–24 pin): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от массы разъёма USB-C ~0,3–0,7 г: доминирует металлический корпус-экран, остальное — язычок с контактами и печатная часть).
 
 ## Источники
 
-- USB Type-C Cable and Connector Spec R2.0 (USB-IF, Aug 2019) — 5A current rating, PD 3.1 до 240 Вт: https://www.usb.org/sites/default/files/USB%20Type-C%20Spec%20R2.0%20-%20August%202019.pdf
-- TE Connectivity USB Type-C Connectors (USB4950 datasheet, 5A VBUS collective): https://www.te.com/en/products/connectors/audio-and-video-connectors/usb-connectors/usb-type-c-connectors.html
-- Texas Instruments TPS25750/TPS25751 USB Type-C и PD Controller — §6.7 Power Consumption (Active/Idle/Sleep states): https://www.ti.com/product/TPS25750
-- IEC 60320-1 — Appliance couplers (C14 inlet 10A/250V rating)
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- GCT/DigiKey — USB Type-C sockets 6/16/24-pin (3 A, SMT) — https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets
+- DigiKey Blog — USB-C centered mating tongue (двусторонний контакт) — https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered
+- Mouser — The Three C's of USB Type-C — https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_usb-c["izdelie_usb-c"]
-    n1["часть_usb-c_core"]
+    n1["часть_usb-c_usb_c_metallicheskie_shell"]
     izdelie_usb-c --> n1
-    n2["часть_usb-c_housing"]
+    n2["часть_usb-c_usb_c_yazychok_s_kontaktami"]
     izdelie_usb-c --> n2
-    n3["часть_usb-c_connectors"]
+    n3["часть_usb-c_usb_c_nesushchaya_izolyaciya"]
     izdelie_usb-c --> n3
-    n4["часть_usb-c_mounting"]
+    n4["часть_usb-c_usb_c_krepiozh_lapy"]
     izdelie_usb-c --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

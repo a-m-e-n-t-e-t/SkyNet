@@ -12,27 +12,42 @@ id: izdelie_lidar
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_lidar_core
-- часть_lidar_housing
-- часть_lidar_connectors
-- часть_lidar_mounting
+- часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+- часть_lidar_os1_lazernyi_peredatchik
+- часть_lidar_os1_priemnik_spad
+- часть_lidar_os1_plata_upravleniya
+- часть_lidar_os1_korpus
+- часть_lidar_os1_montazhnaya_kryshka
+- часть_lidar_os1_razemy
 материалы_частей:
-  - часть: часть_lidar_core
-    материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    доля_массы: 0.5
-  - часть: часть_lidar_housing
-    материал: aluminum
-    форма: корпуса_электроники
-    доля_массы: 0.32
-  - часть: часть_lidar_connectors
-    материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.05
-  - часть: часть_lidar_mounting
-    материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.13
+- часть: часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+  материал: al_6061-t6
+  форма: точёные корпусные детали
+  доля_массы: 0.19
+- часть: часть_lidar_os1_lazernyi_peredatchik
+  материал: algaas
+  форма: полупроводниковые лазерные кристаллы
+  доля_массы: 0.1
+- часть: часть_lidar_os1_priemnik_spad
+  материал: si
+  форма: полупроводниковые кристаллы
+  доля_массы: 0.12
+- часть: часть_lidar_os1_plata_upravleniya
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.16
+- часть: часть_lidar_os1_korpus
+  материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  доля_массы: 0.26
+- часть: часть_lidar_os1_montazhnaya_kryshka
+  материал: al_6061-t6
+  форма: фрезерованные монтажные детали
+  доля_массы: 0.15
+- часть: часть_lidar_os1_razemy
+  материал: becu
+  форма: штампованные контакты
+  доля_массы: 0.02
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -43,63 +58,130 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.5
-    max: 2.0
-    nominal: 0.83
+  масса_kg: 0.83
   габариты_mm:
     l: 130
     w: 130
     h: 80
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_lidar_core
+- часть: часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: вращающийся барабан с кольцевым окном
+  - материал: 100cr6
+    роль: шарикоподшипники узла вращения
+  - материал: ndfeb
+    роль: магниты электродвигателя
+- часть: часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+- часть: часть_lidar_os1_lazernyi_peredatchik
+  технология: mocvd_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: algaas
+    роль: лазерные гетероструктуры 865 нм (оценка)
+  - материал: copper
+    роль: корпуса диодов и драйверы
+  - материал: fr4
+    роль: плата драйверов
+- часть: часть_lidar_os1_lazernyi_peredatchik
+  технология: bare-die_integration
+  доля_использования: 1.0
+- часть: часть_lidar_os1_priemnik_spad
+  технология: 3d-stacking_tsv
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: КМОП-кристалл SPAD-матрицы
+  - материал: opticheskoe_steklo
+    роль: приёмная оптика (оценка)
+- часть: часть_lidar_os1_plata_upravleniya
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: si
+    роль: SoC, память
+  - материал: copper
+    роль: проводящие слои, пайка
+- часть: часть_lidar_os1_korpus
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_lidar_housing
+    роль: корпусные детали
+  - материал: ss_aisi_304
+    роль: крепёж
+  - материал: copper
+    роль: контакты в основании
+- часть: часть_lidar_os1_korpus
   технология: anodirovanie
   доля_использования: 1.0
+- часть: часть_lidar_os1_montazhnaya_kryshka
+  технология: frezervanie_chpu
+  доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: al_6061-t6
+    роль: крышка
+  - материал: ss_aisi_304
+    роль: крепёж
+- часть: часть_lidar_os1_razemy
+  технология: obzhim_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: becu
+    роль: пружинные контакты
+  - материал: neilon_6_66
+    роль: изоляторы разъёмов
 наследуемые_материалы:
-  - материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_lidar_core
-  - материал: aluminum
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.32
-    источники_частей:
-      - часть_lidar_housing
-  - материал: latun_c36000
-    форма: пруток_автоматный_ASTM_B16
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_lidar_connectors
-  - материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.13
-    источники_частей:
-      - часть_lidar_mounting
+- материал: al_6061-t6
+  форма: точёные корпусные детали
+  суммарная_доля_массы: 0.19
+  источники_частей:
+  - часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+- материал: algaas
+  форма: полупроводниковые лазерные кристаллы
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_lidar_os1_lazernyi_peredatchik
+- материал: si
+  форма: полупроводниковые кристаллы
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_lidar_os1_priemnik_spad
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.16
+  источники_частей:
+  - часть_lidar_os1_plata_upravleniya
+- материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  суммарная_доля_массы: 0.26
+  источники_частей:
+  - часть_lidar_os1_korpus
+- материал: al_6061-t6
+  форма: фрезерованные монтажные детали
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_lidar_os1_montazhnaya_kryshka
+- материал: becu
+  форма: штампованные контакты
+  суммарная_доля_массы: 0.02
+  источники_частей:
+  - часть_lidar_os1_razemy
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -129,79 +211,106 @@ scaling_type: количественный
     max_массы: 2.0
     min_дальности: 100
     max_дальности: 200
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на mounting+cables); типовая установка: Velodyne VLP-16 Puck (103 mm
-    dia × 72 mm, 830 g, 100 m range, 8W, 16 channels, 905 nm)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mounting+cables);
+    типовая установка: Velodyne VLP-16 Puck (103 mm dia × 72 mm, 830 g, 100 m range, 8W, 16 channels,
+    905 nm)'
   ограничивающие_части:
-  - часть_lidar_core (905 nm laser + APD array — критическая зависимость от Velodyne/Ouster
-    поставок)
+  - часть_lidar_core (905 nm laser + APD array — критическая зависимость от Velodyne/Ouster поставок)
   - часть_lidar_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://ouster.com/products/hardware/vlp-16
-источник_дата: '2026-11-11'
+источник_url: https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor;
+  https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis;
+  https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor;
+      https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis;
+      https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
+# Изделие: Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарная камера; типовой представитель класса «LIDAR» по условию чанка
 
-
-
-# Изделие: LIDAR
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-LIDAR
-
-Полное наименование (как в CSV): `LIDAR`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарная камера; типовой представитель класса «LIDAR» по условию чанка. В CSV изделие обезличено («LIDAR»); по условию типовой представитель — Ouster OS-1. Каноническая масса базы 0,83 кг фактически совпадает с массой Velodyne VLP-16 (830 г, найдено в поиске), но доли посчитаны от реальной массы OS1-64 ≈ 0,45 кг и от канонической массы не зависят. Состав узлов подтверждён teardown TechInsights: главная плата на SoC Xilinx (2× ARM Cortex-A9 + ПЛИС), моторная плата, заказная SPAD-матрица (кристалл L3, STMicroelectronics), съёмные монтажные крышки (modular cap).
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
 
-- `часть_lidar_core` — основной_элемент;
-- `часть_lidar_housing` — корпус;
-- `часть_lidar_connectors` — разъёмы;
-- `часть_lidar_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel` — сканирующий_узел;
+- `часть_lidar_os1_lazernyi_peredatchik` — лазерный_передатчик;
+- `часть_lidar_os1_priemnik_spad` — фотоприёмник;
+- `часть_lidar_os1_plata_upravleniya` — электронная_плата;
+- `часть_lidar_os1_korpus` — корпус;
+- `часть_lidar_os1_montazhnaya_kryshka` — крепление;
+- `часть_lidar_os1_razemy` — разъёмы;
 
 ## Используемые материалы
 
-- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
-- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: точёные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `algaas` (форма: полупроводниковые лазерные кристаллы) → [`algaas`](../../../материалы/algaas.md)
+- `si` (форма: полупроводниковые кристаллы) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: фрезерованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` (форма: штампованные контакты) → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарная камера; типовой представитель класса «LIDAR» по условию чанка: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (реальная масса OS1-64: 377 г без крышки и 447 г с радиальной монтажной крышкой (дилер Autonomoustuff); доля монтажной крышки — расчёт (447−377)/447; доли остальных узлов — инженерная оценка от 447 г (производитель массы узлов не публикует); состав узлов — teardown TechInsights (Electronics360) и datasheet Ouster).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- TechInsights Teardown: Ouster OS1-64 lidar sensor (Electronics360) — https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor
+- STMicroelectronics Ouster OS1 LiDAR SPAD Array Sensor — L3 Chip (TechInsights) — https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis
+- Ouster OS1 Mid-Range High-Resolution Imaging Lidar, datasheet rev D v2.0 — https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
+- Ouster OS1 Datasheet (Dataspeed, 2019) — https://www.dataspeedinc.com/app/uploads/2019/10/Ouster-OS1-Datasheet.pdf
+- Ouster OS1 — Autonomoustuff (вес 377 г без крышки / 447 г с radial cap) — https://autonomoustuff.com/products/ouster-os1
+- OS1 Hardware User Manual (modular cap design) — https://data.ouster.io/downloads/hardware-user-manual/hardware-user-manual-rev05-os1.pdf
+- Ouster OS1 Data Sheet (levelfivesupplies: 865 нм, 45°, расходимость 0,18°) — https://levelfivesupplies.com/wp-content/uploads/2019/03/OS1-Data-Sheet.pdf
+- Ouster OS1 datasheet rev C v2.0 (14–20 Вт, 22–26 В) — https://data.ouster.io/downloads/datasheets/datasheet-revc-v2p0-os1.pdf
+- Ouster OS1 (Stereolabs: IP68/IP69K, gPTP) — https://www.stereolabs.com/store/products/ouster-os1
+- Ouster OS1 datasheet rev 7 v3.0 (90 м на цели 10 %) — https://data.ouster.io/downloads/datasheets/datasheet-rev7-v3p0-os1.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_lidar["izdelie_lidar"]
-    n1["часть_lidar_core"]
+    n1["часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel"]
     izdelie_lidar --> n1
-    n2["часть_lidar_housing"]
+    n2["часть_lidar_os1_lazernyi_peredatchik"]
     izdelie_lidar --> n2
-    n3["часть_lidar_connectors"]
+    n3["часть_lidar_os1_priemnik_spad"]
     izdelie_lidar --> n3
-    n4["часть_lidar_mounting"]
+    n4["часть_lidar_os1_plata_upravleniya"]
     izdelie_lidar --> n4
+    n5["часть_lidar_os1_korpus"]
+    izdelie_lidar --> n5
+    n6["часть_lidar_os1_montazhnaya_kryshka"]
+    izdelie_lidar --> n6
+    n7["часть_lidar_os1_razemy"]
+    izdelie_lidar --> n7
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

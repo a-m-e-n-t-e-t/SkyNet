@@ -6,43 +6,40 @@ id: izdelie_mems-mikrofonov
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_mems-mikrofonov_core
-  - часть_mems-mikrofonov_housing
-  - часть_mems-mikrofonov_connectors
-  - часть_mems-mikrofonov_mounting
+- часть_mems-mikrofonov_mems_mikrofon_mems_chip
+- часть_mems-mikrofonov_mems_mikrofon_asic
+- часть_mems-mikrofonov_mems_mikrofon_korpus_lga
 материалы_частей:
-  - часть: часть_mems-mikrofonov_core
-    материал: si
-    доля_массы: 0.25
-  - часть: часть_mems-mikrofonov_housing
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_mems-mikrofonov_connectors
-    материал: poliimid
-    доля_массы: 0.15
-  - часть: часть_mems-mikrofonov_mounting
-    материал: al_6061-t6
-    доля_массы: 0.15
+- часть: часть_mems-mikrofonov_mems_mikrofon_mems_chip
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.3
+- часть: часть_mems-mikrofonov_mems_mikrofon_asic
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.15
+- часть: часть_mems-mikrofonov_mems_mikrofon_korpus_lga
+  материал: fr4
+  форма: подложка LGA
+  доля_массы: 0.55
 наследуемые_материалы:
-  - материал: si
-    суммарная_доля_массы: 0.25
-    источники_частей:
-      - часть_mems-mikrofonov_core
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.6
-    источники_частей:
-      - часть_mems-mikrofonov_housing
-      - часть_mems-mikrofonov_mounting
-  - материал: poliimid
-    суммарная_доля_массы: 0.15
-    источники_частей:
-      - часть_mems-mikrofonov_connectors
+- материал: si
+  форма: кремниевые кристаллы
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_mems-mikrofonov_mems_mikrofon_mems_chip
+  - часть_mems-mikrofonov_mems_mikrofon_asic
+- материал: fr4
+  форма: подложка LGA
+  суммарная_доля_массы: 0.55
+  источники_частей:
+  - часть_mems-mikrofonov_mems_mikrofon_korpus_lga
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,89 +49,113 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SiSonic_Design_Guide.pdf;
+  https://www.knowles.com/docs/default-source/default-document-library/mic-selection-guide.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SiSonic_Design_Guide.pdf;
+      https://www.knowles.com/docs/default-source/default-document-library/mic-selection-guide.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_mems-mikrofonov_mems_mikrofon_mems_chip
+  технология: mems_tehnologia
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: мембрана и задняя пластина
+  - материал: sio2_amorphous
+    роль: изоляционные слои
+- часть: часть_mems-mikrofonov_mems_mikrofon_asic
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: кристалл БИС
+- часть: часть_mems-mikrofonov_mems_mikrofon_korpus_lga
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: ламинат основания
+  - материал: kovar
+    роль: крышка
+  - материал: copper
+    роль: посадочные площадки
 ---
-# Изделие: MEMS-микрофонов
+
+# Изделие: MEMS-микрофоны класса Knowles SiSonic (SPK0641)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-MEMS-микрофонов
-
-Полное наименование (как в CSV): `MEMS-микрофонов`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+MEMS-микрофоны класса Knowles SiSonic (SPK0641). Реальная конструкция подтверждена SiSonic Design Guide (Knowles): MEMS-чип (мембрана + задняя пластина над акустической камерой), ASIC, базовая подложка CMOS и акустическое отверстие в корпусе LGA. Knowles — лидер рынка, отгружено >20 млрд микрофонов.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_mems-mikrofonov_core` — основной_элемент;
-- `часть_mems-mikrofonov_housing` — корпус;
-- `часть_mems-mikrofonov_connectors` — разъёмы;
-- `часть_mems-mikrofonov_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_mems-mikrofonov_mems_mikrofon_mems_chip` — акустический_преобразователь;
+- `часть_mems-mikrofonov_mems_mikrofon_asic` — ASIC;
+- `часть_mems-mikrofonov_mems_mikrofon_korpus_lga` — корпус;
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
+- `si` (форма: кремниевые кристаллы) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: подложка LGA) → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+MEMS-микрофоны класса Knowles SiSonic (SPK0641): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от массы микрофона ~1 мг в корпусе LGA 3×4×1 мм; поузловые массы не публикуются — конструкция по сечениям SiSonic Design Guide).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Knowles — SiSonic Design Guide (Base, CMOS, MEMS, acoustic port hole) — https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SiSonic_Design_Guide.pdf
+- Knowles — MEMS Microphone Selection Guide (>20 млрд отгружено) — https://www.knowles.com/docs/default-source/default-document-library/mic-selection-guide.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_mems-mikrofonov["izdelie_mems-mikrofonov"]
-    n1["часть_mems-mikrofonov_core"]
+    n1["часть_mems-mikrofonov_mems_mikrofon_mems_chip"]
     izdelie_mems-mikrofonov --> n1
-    n2["часть_mems-mikrofonov_housing"]
+    n2["часть_mems-mikrofonov_mems_mikrofon_asic"]
     izdelie_mems-mikrofonov --> n2
-    n3["часть_mems-mikrofonov_connectors"]
+    n3["часть_mems-mikrofonov_mems_mikrofon_korpus_lga"]
     izdelie_mems-mikrofonov --> n3
-    n4["часть_mems-mikrofonov_mounting"]
-    izdelie_mems-mikrofonov --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

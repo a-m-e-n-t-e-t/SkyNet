@@ -12,25 +12,37 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_ultrakorotkoimpulsnye_lazery_core
-- часть_ultrakorotkoimpulsnye_lazery_housing
-- часть_ultrakorotkoimpulsnye_lazery_connectors
-- часть_ultrakorotkoimpulsnye_lazery_mounting
+- часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+- часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+- часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+- часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
+- часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+- часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
 материалы_частей:
-  - часть: часть_ultrakorotkoimpulsnye_lazery_core
-    материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    доля_массы: 0.5
-  - часть: часть_ultrakorotkoimpulsnye_lazery_housing
-    материал: aluminum
-    форма: корпуса_электроники
-    доля_массы: 0.405
-  - часть: часть_ultrakorotkoimpulsnye_lazery_connectors
-    материал: latun_c36000
-    доля_массы: 0.025
-  - часть: часть_ultrakorotkoimpulsnye_lazery_mounting
-    материал: al_6061-t6
-    доля_массы: 0.07
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+  материал: gaas
+  форма: полупроводниковые чипы
+  доля_массы: 0.15
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+  материал: yb_kgw_kristall
+  форма: оптические кристаллы
+  доля_массы: 0.05
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+  материал: quartz
+  форма: оптические детали
+  доля_массы: 0.12
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
+  материал: bi2te3
+  форма: термоэлектрические столбики
+  доля_массы: 0.18
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+  материал: fr4
+  форма: платы
+  доля_массы: 0.2
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
+  материал: al_6061-t6
+  форма: фрезерованные корпуса
+  доля_массы: 0.3
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -41,61 +53,125 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 5
-    nominal: 0.5
+  масса_kg: 0.5
   габариты_mm:
     l: 800
     w: 400
     h: 200
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_ultrakorotkoimpulsnye_lazery_core
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+  технология: mocvd_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: gaas
+    роль: чип InGaAs/GaAs
+  - материал: copper
+    роль: теплоотвод
+  - материал: aln
+    роль: субмонтаж
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+  технология: galvanika
+  доля_использования: 1.0
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+  технология: metod_chohralskogo
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: yb_kgw_kristall
+    роль: активная среда
+  - материал: copper
+    роль: термостатированный держатель
+  - материал: invar_36
+    роль: юстируемые посадки с малым ТКЛР
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+  технология: ionno-luchevoe_raspylenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: quartz
+    роль: суперполированные подложки зеркал
+  - материал: gaas
+    роль: структура SESAM (InGaAs/GaAs)
+  - материал: sio2_amorphous
+    роль: диэлектрические покрытия
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+  технология: cmp
+  доля_использования: 1.0
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: bi2te3
+    роль: ветви Пельтье
+  - материал: alumina
+    роль: керамические платы TEC
+  - материал: copper
+    роль: токовые перемычки
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы
+  - материал: copper
+    роль: дорожки и шины
+  - материал: si
+    роль: контроллеры
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+  технология: parylene_c
+  доля_использования: 1.0
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_ultrakorotkoimpulsnye_lazery_housing
+    роль: корпус-радиатор головки
+  - материал: silikon_40_50_shore_a
+    роль: уплотнения
+- часть: часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
   технология: anodirovanie
   доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
 наследуемые_материалы:
-  - материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    суммарная_доля_массы: 0.5
-    источники_частей:
-      - часть_ultrakorotkoimpulsnye_lazery_core
-  - материал: aluminum
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.405
-    источники_частей:
-      - часть_ultrakorotkoimpulsnye_lazery_housing
-  - материал: latun_c36000
-    суммарная_доля_массы: 0.025
-    источники_частей:
-      - часть_ultrakorotkoimpulsnye_lazery_connectors
-  - материал: al_6061-t6
-    суммарная_доля_массы: 0.07
-    источники_частей:
-      - часть_ultrakorotkoimpulsnye_lazery_mounting
+- материал: gaas
+  форма: полупроводниковые чипы
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+- материал: yb_kgw_kristall
+  форма: оптические кристаллы
+  суммарная_доля_массы: 0.05
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+- материал: quartz
+  форма: оптические детали
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+- материал: bi2te3
+  форма: термоэлектрические столбики
+  суммарная_доля_массы: 0.18
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
+- материал: fr4
+  форма: платы
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+- материал: al_6061-t6
+  форма: фрезерованные корпуса
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -118,78 +194,95 @@ scaling_type: количественный
     max_единиц_в_системе: 50
     min_массы: 50.0
     max_массы: 300.0
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.05 (5%
-    overhead на system integration: chiller, power supply, control unit); типовая
-    установка: Trumpf TruMicro 5000 (680×289×1060 mm, 200 kg) или Coherent Astrella
-    (1247×792×262 mm, 280 kg)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.05 (5% overhead на system
+    integration: chiller, power supply, control unit); типовая установка: Trumpf TruMicro 5000 (680×289×1060
+    mm, 200 kg) или Coherent Astrella (1247×792×262 mm, 280 kg)'
   ограничивающие_части:
-  - часть_ultrakorotkoimpulsnye_lazery_core (Ti:Sa crystal + pump diodes — критическая
-    зависимость от Coherent/Trumpf)
-  - часть_ultrakorotkoimpulsnye_lazery_housing (aluminum extrusion + anodizing — стандартное
-    производство)
-источник_url: https://www.trumpf.com/filestorage/TRUMPF_Master/Products/Lasers/02_Brochures/TRUMPF-short-ultrashort-pulsed-laser-brochure-TruMicro-EN.pdf
-источник_дата: '2026-11-11'
+  - часть_ultrakorotkoimpulsnye_lazery_core (Ti:Sa crystal + pump diodes — критическая зависимость от
+    Coherent/Trumpf)
+  - часть_ultrakorotkoimpulsnye_lazery_housing (aluminum extrusion + anodizing — стандартное производство)
+источник_url: https://www.laseratwork.com/products/hummingbird-1030; https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html;
+  https://lightcon.com/products/flint-high-repetition-rate-lasers
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.laseratwork.com/products/hummingbird-1030; https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html;
+      https://lightcon.com/products/flint-high-repetition-rate-lasers
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
-# Изделие: Ультракороткоимпульсные лазеры
+# Изделие: Компактный фемтосекундный осциллятор Yb:KGW (класс Laser At Work Hummingbird-1030 / Light Conversion FLINT) с электроникой управления
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Ультракороткоимпульсные лазеры (USPL)
-
-Полное наименование (как в CSV): `Ультракороткоимпульсные лазеры (USPL)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Компактный фемтосекундный осциллятор Yb:KGW (класс Laser At Work Hummingbird-1030 / Light Conversion FLINT) с электроникой управления. USPL канонической массы 0,5 кг интерпретирован как компактный фемтосекундный осциллятор Yb:KGW-класса: реальный продукт Hummingbird-1030 (1032 нм, >1 Вт, 50 МГц, 200 фс, головка <300 г) плюс плата управления дают ~0,5 кг. Декомпозиция — по типовой схеме диодно-накачиваемого SESAM-модулированного резонатора с термостабилизацией; поэлементных масс нет ни у одного производителя — доли оценка.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-- `часть_ultrakorotkoimpulsnye_lazery_core` — основной_элемент;
-- `часть_ultrakorotkoimpulsnye_lazery_housing` — корпус;
-- `часть_ultrakorotkoimpulsnye_lazery_connectors` — разъёмы;
-- `часть_ultrakorotkoimpulsnye_lazery_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod` — лазерный_диод;
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw` — активный_кристалл;
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — резонаторная_оптика;
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya` — термостабилизация;
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya` — плата_управления;
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_korpus` — корпус;
 
 ## Используемые материалы
 
-- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
-- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `gaas` (форма: полупроводниковые чипы) → [`gaas`](../../../материалы/gaas.md)
+- `yb_kgw_kristall` (форма: оптические кристаллы) → [`yb_kgw_kristall`](../../../материалы/yb_kgw_kristall.md)
+- `quartz` (форма: оптические детали) → [`quartz`](../../../материалы/quartz.md)
+- `bi2te3` (форма: термоэлектрические столбики) → [`bi2te3`](../../../материалы/bi2te3.md)
+- `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Компактный фемтосекундный осциллятор Yb:KGW (класс Laser At Work Hummingbird-1030 / Light Conversion FLINT) с электроникой управления: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (масса головки <300 г и габариты 70×49×28 мм референсного Hummingbird-1030; состав резонатора Yb:KGW + SESAM — публикации по SESAM-модулированным Yb:KGW-лазерам; доли узлов — инженерная оценка для комплекта головка + электроника ~0,5 кг).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Laser At Work — Hummingbird-1030 (70×49×28 мм, <300 г, 50 МГц) — https://www.laseratwork.com/products/hummingbird-1030
+- Laser2000 — Compact Femtosecond Laser Oscillator (>1 Вт, 1032 нм, 200 фс) — https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html
+- Light Conversion — FLINT (Yb:KGW фс-осцилляторы, 10/40/80 МГц) — https://lightcon.com/products/flint-high-repetition-rate-lasers
+- High-power SESAM Mode-locked Yb:KGW Laser (Current Optoelectronics, 2022) — https://www.coppjournal.org/journal/view.html?uid=1485
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_ultrakorotkoimpulsnye_lazery["izdelie_ultrakorotkoimpulsnye_lazery"]
-    n1["часть_ultrakorotkoimpulsnye_lazery_core"]
+    n1["часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod"]
     izdelie_ultrakorotkoimpulsnye_lazery --> n1
-    n2["часть_ultrakorotkoimpulsnye_lazery_housing"]
+    n2["часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw"]
     izdelie_ultrakorotkoimpulsnye_lazery --> n2
-    n3["часть_ultrakorotkoimpulsnye_lazery_connectors"]
+    n3["часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam"]
     izdelie_ultrakorotkoimpulsnye_lazery --> n3
-    n4["часть_ultrakorotkoimpulsnye_lazery_mounting"]
+    n4["часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya"]
     izdelie_ultrakorotkoimpulsnye_lazery --> n4
+    n5["часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya"]
+    izdelie_ultrakorotkoimpulsnye_lazery --> n5
+    n6["часть_ultrakorotkoimpulsnye_lazery_uspl_korpus"]
+    izdelie_ultrakorotkoimpulsnye_lazery --> n6
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+

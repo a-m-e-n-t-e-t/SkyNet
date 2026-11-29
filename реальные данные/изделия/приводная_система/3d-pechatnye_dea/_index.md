@@ -12,46 +12,45 @@ id: izdelie_3d-pechatnye_dea
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_3d-pechatnye_dea_core
-- часть_3d-pechatnye_dea_housing
-- часть_3d-pechatnye_dea_connectors
-- часть_3d-pechatnye_dea_mounting
+- часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana
+- часть_3d-pechatnye_dea_3d-pechatnye_elektrody
+- часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
 материалы_частей:
-  - часть: часть_3d-pechatnye_dea_core
-    материал: silikon_40_50_shore_a
-    форма: диэлектрик_3d_печатных_dea
-    доля_массы: 0.6
-  - часть: часть_3d-pechatnye_dea_housing
-    материал: neilon_6_66
-    форма: connector_housing
-    доля_массы: 0.15
-  - часть: часть_3d-pechatnye_dea_connectors
-    материал: becu
-    форма: разъёмы_и_контакты
-    доля_массы: 0.05
-  - часть: часть_3d-pechatnye_dea_mounting
-    материал: neilon_6_66
-    форма: connector_housing
-    доля_массы: 0.2
+- часть: часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana
+  материал: silikon_20_30_shore_a
+  форма: напечатанная мембрана
+  доля_массы: 0.4
+- часть: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
+  материал: carbon_black
+  форма: паста для печати
+  доля_массы: 0.15
+- часть: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
+  материал: neilon_6_66
+  форма: FDM-деталь
+  доля_массы: 0.45
 технологии_частей:
-- часть: часть_3d-pechatnye_dea_core
+- часть: часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana
   технология: 3d_pechat_silikona
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: silikon_40_50_shore_a
-    роль: обрабатываемый
-- часть: часть_3d-pechatnye_dea_housing
-  технология: sls
+  - материал: silikon_20_30_shore_a
+    роль: печатный диэлектрик
+- часть: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
+  технология: 3d_pechat_silikona
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: carbon_black
+    роль: проводящая фаза
+  - материал: silikon_20_30_shore_a
+    роль: эластомерная матрица электрода
+- часть: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
+  технология: 3d_pechat_silikona
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: neilon_6_66
-    роль: обрабатываемый
-- часть: часть_3d-pechatnye_dea_connectors
-  технология: tokarnaya_obrabotka_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: becu
-    роль: обрабатываемый
+    роль: печатный корпус
+  - материал: silikon_40_50_shore_a
+    роль: эластомерные демпферы рамы
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -62,46 +61,36 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 150
     w: 90
     h: 85
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-29
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 наследуемые_материалы:
-  - материал: silikon_40_50_shore_a
-    форма: диэлектрик_3d_печатных_dea
-    суммарная_доля_массы: 0.6
-    источники_частей:
-      - часть_3d-pechatnye_dea_core
-  - материал: neilon_6_66
-    форма: connector_housing
-    суммарная_доля_массы: 0.35
-    источники_частей:
-      - часть_3d-pechatnye_dea_housing
-      - часть_3d-pechatnye_dea_mounting
-  - материал: becu
-    форма: разъёмы_и_контакты
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_3d-pechatnye_dea_connectors
+- материал: silikon_20_30_shore_a
+  форма: напечатанная мембрана
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana
+- материал: carbon_black
+  форма: паста для печати
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_3d-pechatnye_dea_3d-pechatnye_elektrody
+- материал: neilon_6_66
+  форма: FDM-деталь
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -126,76 +115,78 @@ scaling_type: количественный
     max_массы: 0.5
     min_напряжения: 1000
     max_напряжения: 5000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (3D-printed
-    DEA soft actuator); типовая установка: 3D-printed DEA (silicone 40-50 Shore A
-    + nylon 6/66 housing, 1-5 kV, 3D printing manufacturing)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (3D-printed DEA soft actuator);
+    типовая установка: 3D-printed DEA (silicone 40-50 Shore A + nylon 6/66 housing, 1-5 kV, 3D printing
+    manufacturing)'
   ограничивающие_части:
-  - часть_3d-pechatnye_dea_core (3D-printed silicone DEA membrane — критическая точность
-    производства)
+  - часть_3d-pechatnye_dea_core (3D-printed silicone DEA membrane — критическая точность производства)
   - часть_3d-pechatnye_dea_housing (nylon 6/66 housing — стандартное производство)
-источник_url: https://en.wikipedia.org/wiki/Dielectric_elastomer_actuator
-источник_дата: '2026-11-11'
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
-# Изделие: 3D-печатные DEA
+# Изделие: 3D-печатные DEA (печатные силиконовые диэлектрические актуаторы)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-3D-печатные DEA
-
-Полное наименование (как в CSV): `3D-печатные DEA`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | classify_subsystem |
-| категория | прочее | — | — |
-| габариты (Д×Ш×В) | 150×90×85 | mm | bounding box лабораторной DEA-сборки: корпус 128×68×58 (acb677, SHV-консоль +41 мм), рама предрастяжения 120×60×25, HV-зазоры/standoff для 3–5 кВ (зазоры ~5–10 мм/кВ в воздухе); V=1.15 л ≥ Σ V(детей)×1.15=1.009 л |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+3D-печатные DEA (печатные силиконовые диэлектрические актуаторы). Класс полностью 3D-печатных DEA: послойная печать силиконовой мембраны и податливых электродов (вместо предрастянутой VHB — мягкие силиконы, напечатанные DIW/струйной печатью). Конструктивные принципы те же DEA (SPE/Wiley; Kofod), но материал — печатный силикон, а электроды — проводящие композиты.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-- `часть_3d-pechatnye_dea_core` — основной_элемент;
-- `часть_3d-pechatnye_dea_housing` — корпус;
-- `часть_3d-pechatnye_dea_connectors` — разъёмы;
-- `часть_3d-pechatnye_dea_mounting` — крепёж.
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana` — эластомерная_мембрана;
+- `часть_3d-pechatnye_dea_3d-pechatnye_elektrody` — электроды;
+- `часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie` — корпус;
 
 ## Используемые материалы
 
-- `silikon_40_50_shore_a` (форма: диэлектрик_3d_печатных_dea) → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
-- `neilon_6_66` (форма: connector_housing) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
-- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
+- `silikon_20_30_shore_a` (форма: напечатанная мембрана) → [`silikon_20_30_shore_a`](../../../материалы/silikon_20_30_shore_a.md)
+- `carbon_black` (форма: паста для печати) → [`carbon_black`](../../../материалы/carbon_black.md)
+- `neilon_6_66` (форма: FDM-деталь) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+3D-печатные DEA (печатные силиконовые диэлектрические актуаторы): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции полностью печатного DEA: силиконовые слои — доминанта, печатные электроды и рамка — остальное).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- SPE Wiley — DEA system (pre-strained film, compliant electrodes) — https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182
+- Kofod 2001 — DEA actuators (Riso) — https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_3d-pechatnye_dea["izdelie_3d-pechatnye_dea"]
-    n1["часть_3d-pechatnye_dea_core"]
+    n1["часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana"]
     izdelie_3d-pechatnye_dea --> n1
-    n2["часть_3d-pechatnye_dea_housing"]
+    n2["часть_3d-pechatnye_dea_3d-pechatnye_elektrody"]
     izdelie_3d-pechatnye_dea --> n2
-    n3["часть_3d-pechatnye_dea_connectors"]
+    n3["часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie"]
     izdelie_3d-pechatnye_dea --> n3
-    n4["часть_3d-pechatnye_dea_mounting"]
-    izdelie_3d-pechatnye_dea --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+
