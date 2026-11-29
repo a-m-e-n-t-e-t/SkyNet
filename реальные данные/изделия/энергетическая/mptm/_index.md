@@ -17,17 +17,20 @@ id: izdelie_mptm
   - часть_mptm_housing
 материалы_частей:
   - часть: часть_mptm_engine
-    материал: cast_iron
-    форма: двигателестроение_блоки_цилиндров
-    доля_массы: 0.28
+    материал: ss_aisi_304
+    доля_массы: 0.35
   - часть: часть_mptm_generator
     материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.15
+    доля_массы: 0.25
   - часть: часть_mptm_heat_exchanger
-    материал: stainless_steel_316
-    форма: хим_процессное_оборудование
-    доля_массы: 0.14
+    материал: ss_316l
+    доля_массы: 0.2
+  - часть: часть_mptm_controls
+    материал: al_6061-t6
+    доля_массы: 0.05
+  - часть: часть_mptm_housing
+    материал: al_6061-t6
+    доля_массы: 0.15
 технологии_частей:
   - часть: часть_mptm_engine
     технология: frezervanie_chpu
@@ -48,21 +51,23 @@ id: izdelie_mptm
       - материал: ss_316l
         роль: обрабатываемый
 наследуемые_материалы:
-  - материал: cast_iron
-    форма: двигателестроение_блоки_цилиндров
-    суммарная_доля_массы: 0.28
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.35
     источники_частей:
       - часть_mptm_engine
   - материал: copper
-    форма: обмотки_электрических_машин
-    суммарная_доля_массы: 0.15
+    суммарная_доля_массы: 0.25
     источники_частей:
       - часть_mptm_generator
   - материал: ss_316l
-    форма: хим_процессное_оборудование
-    суммарная_доля_массы: 0.14
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_mptm_heat_exchanger
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_mptm_controls
+      - часть_mptm_housing
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -95,7 +100,7 @@ scaling_type: количественный
   источник_url: https://www.microgen-engine.com/engines
   источник_url_2: https://www.researchgate.net/publication/363037100_Performance_and_Operating_Characteristics_of_the_Microgen_1kW_Free_Piston_Stirling_Engine
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://www.microgen-engine.com/engines
 источник_разбора: веб-верификация
@@ -122,7 +127,13 @@ MPTM — модуль микрокогенерации на свободнопо
 
 ## Состав
 
-Изделие верхнего уровня, 5 дочерних частей: [`часть_mptm_engine`](часть_mptm_engine/_index.md) — свободнопоршневой двигатель Стирлинга, [`часть_mptm_generator`](часть_mptm_generator/_index.md) — линейный альтернатор 1050 Вт, [`часть_mptm_heat_exchanger`](часть_mptm_heat_exchanger/_index.md) — пластинчатый теплообменник, [`часть_mptm_controls`](часть_mptm_controls/_index.md) — контроллер управления, [`часть_mptm_housing`](часть_mptm_housing/_index.md) — корпус.
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_mptm_engine` — двигатель;
+- `часть_mptm_generator` — генератор;
+- `часть_mptm_heat_exchanger` — теплообменник;
+- `часть_mptm_controls` — электроника_управления;
+- `часть_mptm_housing` — корпус.
 
 ## Используемые технологии
 
@@ -130,7 +141,10 @@ MPTM — модуль микрокогенерации на свободнопо
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -147,15 +161,15 @@ MPTM — модуль микрокогенерации на свободнопо
 
 ```mermaid
 graph TD
-    mptm["izdelie_mptm"]
-    mptm_engine["часть_mptm_engine"]
-    mptm --> mptm_engine
-    mptm_generator["часть_mptm_generator"]
-    mptm --> mptm_generator
-    mptm_heat_exchanger["часть_mptm_heat_exchanger"]
-    mptm --> mptm_heat_exchanger
-    mptm_controls["часть_mptm_controls"]
-    mptm --> mptm_controls
-    mptm_housing["часть_mptm_housing"]
-    mptm --> mptm_housing
+    izdelie_mptm["izdelie_mptm"]
+    n1["часть_mptm_engine"]
+    izdelie_mptm --> n1
+    n2["часть_mptm_generator"]
+    izdelie_mptm --> n2
+    n3["часть_mptm_heat_exchanger"]
+    izdelie_mptm --> n3
+    n4["часть_mptm_controls"]
+    izdelie_mptm --> n4
+    n5["часть_mptm_housing"]
+    izdelie_mptm --> n5
 ```

@@ -19,10 +19,33 @@ id: izdelie_ferritovye_klinya_na_kabelyah_sensorov
 материалы_частей:
   - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_core
     материал: magnitnaya_rezina_ferritovyi_poroshok
-    доля_массы: 0.45
+    доля_массы: 0.6
   - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.15
+  - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_connectors
+    материал: stal_st3
+    доля_массы: 0.1
+  - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_mounting
+    материал: peek
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: magnitnaya_rezina_ferritovyi_poroshok
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_ferritovye_klinya_na_kabelyah_sensorov_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_ferritovye_klinya_na_kabelyah_sensorov_housing
+  - материал: stal_st3
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_ferritovye_klinya_na_kabelyah_sensorov_connectors
+  - материал: peek
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_ferritovye_klinya_na_kabelyah_sensorov_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +76,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +99,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_ferritovye_klinya_na_kabelyah_sensorov_core` — основной_элемент;
+- `часть_ferritovye_klinya_na_kabelyah_sensorov_housing` — корпус;
+- `часть_ferritovye_klinya_na_kabelyah_sensorov_connectors` — разъёмы;
+- `часть_ferritovye_klinya_na_kabelyah_sensorov_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +112,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `magnitnaya_rezina_ferritovyi_poroshok` → [`magnitnaya_rezina_ferritovyi_poroshok`](../../../материалы/magnitnaya_rezina_ferritovyi_poroshok.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `peek` → [`peek`](../../../материалы/peek.md)
 
 ## Принцип работы
 
@@ -101,13 +132,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    ferritovye_klinya_na["izdelie_ferritovye_klinya_na_kabelyah_sensorov"]
-    ferritovye_klinya_na_kabe["часть_ferritovye_klinya_na_kabelyah_sensorov_core"]
-    ferritovye_klinya_na --> ferritovye_klinya_na_kabe
-    ferritovye_klinya_na_kabe["часть_ferritovye_klinya_na_kabelyah_sensorov_housing"]
-    ferritovye_klinya_na --> ferritovye_klinya_na_kabe
-    ferritovye_klinya_na_kabe["часть_ferritovye_klinya_na_kabelyah_sensorov_connectors"]
-    ferritovye_klinya_na --> ferritovye_klinya_na_kabe
-    ferritovye_klinya_na_kabe["часть_ferritovye_klinya_na_kabelyah_sensorov_mounting"]
-    ferritovye_klinya_na --> ferritovye_klinya_na_kabe
+    izdelie_ferritovye_klinya_na_kabelyah_sensorov["izdelie_ferritovye_klinya_na_kabelyah_sensorov"]
+    n1["часть_ferritovye_klinya_na_kabelyah_sensorov_core"]
+    izdelie_ferritovye_klinya_na_kabelyah_sensorov --> n1
+    n2["часть_ferritovye_klinya_na_kabelyah_sensorov_housing"]
+    izdelie_ferritovye_klinya_na_kabelyah_sensorov --> n2
+    n3["часть_ferritovye_klinya_na_kabelyah_sensorov_connectors"]
+    izdelie_ferritovye_klinya_na_kabelyah_sensorov --> n3
+    n4["часть_ferritovye_klinya_na_kabelyah_sensorov_mounting"]
+    izdelie_ferritovye_klinya_na_kabelyah_sensorov --> n4
 ```

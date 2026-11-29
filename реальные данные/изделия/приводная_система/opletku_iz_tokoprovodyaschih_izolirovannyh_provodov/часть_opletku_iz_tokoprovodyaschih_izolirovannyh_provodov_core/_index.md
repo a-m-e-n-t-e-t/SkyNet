@@ -16,22 +16,22 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
 - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran
 - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka
 материалы_частей:
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda
-  материал: copper
-  форма: шины_и_заземление
-  доля_массы: 0.53
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda
-  материал: copper
-  форма: шины_и_заземление
-  доля_массы: 0.2
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran
-  материал: copper
-  форма: теплосъём_и_экранирование
-  доля_массы: 0.16
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka
-  материал: tedlar_pet
-  форма: tpt_классическая_двусторонняя
-  доля_массы: 0.11
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda
+    материал: copper
+    форма: шины_и_заземление
+    доля_массы: 0.5333
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda
+    материал: copper
+    форма: шины_и_заземление
+    доля_массы: 0.2
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran
+    материал: copper
+    форма: теплосъём_и_экранирование
+    доля_массы: 0.1556
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka
+    материал: tedlar_pet
+    форма: tpt_классическая_двусторонняя
+    доля_массы: 0.1111
 технологии_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda
   технология: izolirovannye_emalyu
@@ -64,22 +64,22 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
   - материал: pet
     роль: лента_обмотки
 наследуемые_материалы:
-- материал: copper
-  суммарная_доля_массы: 0.73
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda
-  форма: шины_и_заземление
-- материал: copper
-  суммарная_доля_массы: 0.16
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran
-  форма: теплосъём_и_экранирование
-- материал: tedlar_pet
-  суммарная_доля_массы: 0.11
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka
-  форма: tpt_классическая_двусторонняя
+  - материал: copper
+    форма: шины_и_заземление
+    суммарная_доля_массы: 0.7333
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda
+  - материал: copper
+    форма: теплосъём_и_экранирование
+    суммарная_доля_массы: 0.1556
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran
+  - материал: tedlar_pet
+    форма: tpt_классическая_двусторонняя
+    суммарная_доля_массы: 0.1111
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -91,7 +91,7 @@ scaling_type: количественный
   верификация: []
 основные:
   масса_kg: 0.45
-  доля_массы_родителя: 0.5
+  доля_массы_родителя: 0.45
   габариты_mm:
     l: 250
     w: 180
@@ -101,7 +101,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Cable_harness
@@ -139,7 +139,7 @@ scaling_type: количественный
 | подсистема | приводная_система | — | canon |
 | подтип | основной_элемент | — | canon |
 | масса | 0.45 | kg | жгут проводов (250×180×45, медь в изоляции) |
-| доля массы родителя | 0.5 | — | canon |
+| доля массы родителя | 0.45 | — | canon |
 | габариты (Д×Ш×В) | 250×180×45 | mm | жгут проводов (250×180×45, медь в изоляции) |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 1 | W | canon |
@@ -151,19 +151,18 @@ scaling_type: количественный
 
 ## Состав
 
-Составная часть (уровень 2), декомпозирована на 4 ветки (уровень 3):
+Сборка (уровень 2), состоит из 4 частей:
 
-- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda` — силовые провода (0.24 кг, 250×40×20)
-- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda` — сигнальные провода (0.09 кг, 250×30×15)
-- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran` — экранирующая оплётка (0.07 кг, 250×35×8)
-- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka` — защитная обмотка Tedlar/PET (0.05 кг, 250×75×10)
-
-Σ масс = 0.45 кг = масса ядра; все ветки помещаются в габарит 250×180×45.
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda` — силовые_цепи;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda` — сигнальные_цепи;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran` — экранирование;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka` — изоляция.
 
 ## Используемые материалы
 
-- `copper` → [`copper.md`](../../../../материалы/copper.md) — медь (проводниковая)
-- `tedlar_pet` → [`pet.md`](../../../../материалы/pet.md) — ПЭТ (защитный чулок)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../../материалы/copper.md)
+- `copper` (форма: теплосъём_и_экранирование) → [`copper`](../../../../материалы/copper.md)
+- `tedlar_pet` (форма: tpt_классическая_двусторонняя) → [`tedlar_pet`](../../../../материалы/tedlar_pet.md)
 
 ## Источники
 
@@ -175,13 +174,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    core["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core"]
-    silovye_provoda["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda"]
-    signalnye_provoda["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda"]
-    ekran["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran"]
-    zashchitnaya_obmotka["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka"]
-    core --> silovye_provoda
-    core --> signalnye_provoda
-    core --> ekran
-    core --> zashchitnaya_obmotka
+    часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core"]
+    n1["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_silovye_provoda"]
+    часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core --> n1
+    n2["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_signalnye_provoda"]
+    часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core --> n2
+    n3["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_ekran"]
+    часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core --> n3
+    n4["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core_zashchitnaya_obmotka"]
+    часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core --> n4
 ```

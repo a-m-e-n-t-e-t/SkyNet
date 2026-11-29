@@ -23,24 +23,29 @@ id: izdelie_mmrtg
   - часть: часть_mmrtg_isotope
     материал: dioksid_plutoniya-238
     форма: ртэг_генераторы
-    доля_массы: 0.38
+    доля_массы: 0.11
   - часть: часть_mmrtg_thermocouples
     материал: pbte_teg
     форма: mmrtg_couple
-    доля_массы: 0.27
+    доля_массы: 0.09
   - часть: часть_mmrtg_cold_side
-    материал: aluminum
-    форма: теплоотводящие_узлы
-    доля_массы: 0.1425
+    материал: al_6063-t5
+    форма: T5_стенка_до_13мм
+    доля_массы: 0.08
+  - часть: часть_mmrtg_hot_side
+    материал: inconel_625
+    доля_массы: 0.06
   - часть: часть_mmrtg_housing
-    материал: titanium_alloy
-    форма: forged_bar_ams_4928
-    доля_массы: 0.285
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.6
   - часть: часть_mmrtg_thermal_insulation
     материал: sio2_amorphous
     форма: pyrogel_xte_промышленный_высокотемпературный
-    доля_массы: 0.09
-
+    доля_массы: 0.055
+  - часть: часть_mmrtg_connector
+    материал: al_6061-t6
+    доля_массы: 0.005
 технологии_частей:
   - часть: часть_mmrtg_isotope
     технология: vakuumnoe_spekanie
@@ -76,30 +81,37 @@ id: izdelie_mmrtg
 наследуемые_материалы:
   - материал: dioksid_plutoniya-238
     форма: ртэг_генераторы
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.11
     источники_частей:
       - часть_mmrtg_isotope
   - материал: pbte_teg
     форма: mmrtg_couple
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.09
     источники_частей:
       - часть_mmrtg_thermocouples
   - материал: al_6063-t5
     форма: T5_стенка_до_13мм
-    суммарная_доля_массы: 0.1425
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_mmrtg_cold_side
+  - материал: inconel_625
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_mmrtg_hot_side
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.6
     источники_частей:
       - часть_mmrtg_housing
   - материал: sio2_amorphous
     форма: pyrogel_xte_промышленный_высокотемпературный
-    суммарная_доля_массы: 0.09
+    суммарная_доля_массы: 0.055
     источники_частей:
       - часть_mmrtg_thermal_insulation
-
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.005
+    источники_частей:
+      - часть_mmrtg_connector
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -128,7 +140,7 @@ scaling_type: количественный
   T_жизни_лет: 17
   источник: NASA Multi-Mission RTG (MMRTG) — Mars 2020 Perseverance
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -151,7 +163,15 @@ MMRTG
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
+
+- `часть_mmrtg_isotope` — Pu-238_источник;
+- `часть_mmrtg_thermocouples` — термопары;
+- `часть_mmrtg_cold_side` — холодный_узел;
+- `часть_mmrtg_hot_side` — горячий_узел;
+- `часть_mmrtg_housing` — корпус;
+- `часть_mmrtg_thermal_insulation` — изоляция;
+- `часть_mmrtg_connector` — разъём.
 
 ## Используемые технологии
 
@@ -159,7 +179,13 @@ MMRTG
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `dioksid_plutoniya-238` (форма: ртэг_генераторы) → [`dioksid_plutoniya-238`](../../../материалы/dioksid_plutoniya-238.md)
+- `pbte_teg` (форма: mmrtg_couple) → [`pbte_teg`](../../../материалы/pbte_teg.md)
+- `al_6063-t5` (форма: T5_стенка_до_13мм) → [`al_6063-t5`](../../../материалы/al_6063-t5.md)
+- `inconel_625` → [`inconel_625`](../../../материалы/inconel_625.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `sio2_amorphous` (форма: pyrogel_xte_промышленный_высокотемпературный) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -176,19 +202,19 @@ MMRTG
 
 ```mermaid
 graph TD
-    mmrtg["izdelie_mmrtg"]
-    mmrtg_isotope["часть_mmrtg_isotope"]
-    mmrtg --> mmrtg_isotope
-    mmrtg_thermocouples["часть_mmrtg_thermocouples"]
-    mmrtg --> mmrtg_thermocouples
-    mmrtg_cold_side["часть_mmrtg_cold_side"]
-    mmrtg --> mmrtg_cold_side
-    mmrtg_hot_side["часть_mmrtg_hot_side"]
-    mmrtg --> mmrtg_hot_side
-    mmrtg_housing["часть_mmrtg_housing"]
-    mmrtg --> mmrtg_housing
-    mmrtg_thermal_insulation["часть_mmrtg_thermal_insulation"]
-    mmrtg --> mmrtg_thermal_insulation
-    mmrtg_connector["часть_mmrtg_connector"]
-    mmrtg --> mmrtg_connector
+    izdelie_mmrtg["izdelie_mmrtg"]
+    n1["часть_mmrtg_isotope"]
+    izdelie_mmrtg --> n1
+    n2["часть_mmrtg_thermocouples"]
+    izdelie_mmrtg --> n2
+    n3["часть_mmrtg_cold_side"]
+    izdelie_mmrtg --> n3
+    n4["часть_mmrtg_hot_side"]
+    izdelie_mmrtg --> n4
+    n5["часть_mmrtg_housing"]
+    izdelie_mmrtg --> n5
+    n6["часть_mmrtg_thermal_insulation"]
+    izdelie_mmrtg --> n6
+    n7["часть_mmrtg_connector"]
+    izdelie_mmrtg --> n7
 ```

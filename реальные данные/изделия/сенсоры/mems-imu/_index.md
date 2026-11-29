@@ -19,10 +19,30 @@ id: izdelie_mems-imu
 материалы_частей:
   - часть: часть_mems-imu_core
     материал: si
-    доля_массы: 0.45
+    доля_массы: 0.3
   - часть: часть_mems-imu_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_mems-imu_connectors
+    материал: poliimid
+    доля_массы: 0.1
+  - часть: часть_mems-imu_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: si
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_mems-imu_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_mems-imu_housing
+      - часть_mems-imu_mounting
+  - материал: poliimid
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_mems-imu_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ MEMS-IMU
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_mems-imu_core` — основной_элемент;
+- `часть_mems-imu_housing` — корпус;
+- `часть_mems-imu_connectors` — разъёмы;
+- `часть_mems-imu_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ MEMS-IMU
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ MEMS-IMU
 
 ```mermaid
 graph TD
-    mems-imu["izdelie_mems-imu"]
-    mems-imu_core["часть_mems-imu_core"]
-    mems-imu --> mems-imu_core
-    mems-imu_housing["часть_mems-imu_housing"]
-    mems-imu --> mems-imu_housing
-    mems-imu_connectors["часть_mems-imu_connectors"]
-    mems-imu --> mems-imu_connectors
-    mems-imu_mounting["часть_mems-imu_mounting"]
-    mems-imu --> mems-imu_mounting
+    izdelie_mems-imu["izdelie_mems-imu"]
+    n1["часть_mems-imu_core"]
+    izdelie_mems-imu --> n1
+    n2["часть_mems-imu_housing"]
+    izdelie_mems-imu --> n2
+    n3["часть_mems-imu_connectors"]
+    izdelie_mems-imu --> n3
+    n4["часть_mems-imu_mounting"]
+    izdelie_mems-imu --> n4
 ```

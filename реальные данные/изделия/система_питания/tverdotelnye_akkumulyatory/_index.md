@@ -23,32 +23,31 @@ id: izdelie_tverdotelnye_akkumulyatory
   - часть: часть_tverdotelnye_akkumulyatory_anode
     материал: graphite
     форма: анодный_ли_ионный_mcmb
-    доля_массы: 0.18
+    доля_массы: 0.2
   - часть: часть_tverdotelnye_akkumulyatory_cathode
     материал: lini_mn_co_o2
     форма: nmc811_высоконикелевый
-    доля_массы: 0.34
+    доля_массы: 0.32
   - часть: часть_tverdotelnye_akkumulyatory_electrolyte
     материал: li7la3zr2o12
     форма: твёрдый_электролит_ASSB
-    доля_массы: 0.19
+    доля_массы: 0.1
   - часть: часть_tverdotelnye_akkumulyatory_separator
     материал: poliimid
     форма: сепараторная_мембрана_ссб
-    доля_массы: 0.038
+    доля_массы: 0.04
   - часть: часть_tverdotelnye_akkumulyatory_current_collector_cu
     материал: copper
     форма: фольга_токосъёмника_анода
-    доля_массы: 0.0792
+    доля_массы: 0.08
   - часть: часть_tverdotelnye_akkumulyatory_current_collector_al
     материал: aluminum
     форма: гибкая_фольга_и_упаковка
-    доля_массы: 0.0792
+    доля_массы: 0.08
   - часть: часть_tverdotelnye_akkumulyatory_case
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.19
-
+    доля_массы: 0.18
 технологии_частей:
   - часть: часть_tverdotelnye_akkumulyatory_anode
     технология: pogruzhenie_v_mo-shliker
@@ -96,40 +95,39 @@ id: izdelie_tverdotelnye_akkumulyatory
 наследуемые_материалы:
   - материал: graphite
     форма: анодный_ли_ионный_mcmb
-    суммарная_доля_массы: 0.18
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_anode
   - материал: lini_mn_co_o2
     форма: nmc811_высоконикелевый
-    суммарная_доля_массы: 0.34
+    суммарная_доля_массы: 0.32
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_cathode
   - материал: li7la3zr2o12
     форма: твёрдый_электролит_ASSB
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_electrolyte
   - материал: poliimid
     форма: сепараторная_мембрана_ссб
-    суммарная_доля_массы: 0.038
+    суммарная_доля_массы: 0.04
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_separator
   - материал: copper
     форма: фольга_токосъёмника_анода
-    суммарная_доля_массы: 0.0792
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_current_collector_cu
   - материал: aluminum
     форма: гибкая_фольга_и_упаковка
-    суммарная_доля_массы: 0.0792
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_current_collector_al
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.18
     источники_частей:
       - часть_tverdotelnye_akkumulyatory_case
-
 масштабируемость:
   режим: квантуемая
   параметры: [масса_kg, ёмкость_Ач, выработка_энергии_W]
@@ -183,7 +181,7 @@ scaling_type: количественный
   источник_url: https://www.quantumscape.com/blog/a-first-look-at-the-qse-5-b-sample
   обоснование_габаритов: 'формат pouch-ячейки 5 Ач: footprint 100×50 мм, толщина 10 мм (V=50 см³ × 844 Вт·ч/л = 42 Вт·ч теоретический потолок объёма; фактическая энергия QSE-5 21.6 Вт·ч при 25.6 см³ активной зоны — запас на корпус/разгрузку слоёв); дети (электродные слои 100×50×~1 мм, фольга корпуса 100×50×0.294 мм) вложены по обеим проверкам F15g: Σ V(детей)=12 434 мм³ × 1.15 = 14 300 ≤ 50 000 мм³; оси 100≥100, 50≥50, 10≥1'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -206,7 +204,15 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня: твердотельная pouch-ячейка 5 Ач (QuantumScape QSE-5 класс), 7 дочерних частей — внутренние слои стека (anode, cathode, electrolyte, separator, collectors Cu/Al) и алюминиевая ламинат-оболочка (case). Упаковка F15g: Σ V(детей)×1.15 = 14 300 мм³ ≤ V(ячейки) 50 000 мм³.
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
+
+- `часть_tverdotelnye_akkumulyatory_anode` — графит_анод;
+- `часть_tverdotelnye_akkumulyatory_cathode` — NMC_катод;
+- `часть_tverdotelnye_akkumulyatory_electrolyte` — LiPF6_электролит;
+- `часть_tverdotelnye_akkumulyatory_separator` — сепаратор;
+- `часть_tverdotelnye_akkumulyatory_current_collector_cu` — медный_токосъёмник;
+- `часть_tverdotelnye_akkumulyatory_current_collector_al` — алюминиевый_токосъёмник;
+- `часть_tverdotelnye_akkumulyatory_case` — корпус.
 
 ## Используемые технологии
 
@@ -214,7 +220,13 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `graphite` (форма: анодный_ли_ионный_mcmb) → [`graphite`](../../../материалы/graphite.md)
+- `lini_mn_co_o2` (форма: nmc811_высоконикелевый) → [`lini_mn_co_o2`](../../../материалы/lini_mn_co_o2.md)
+- `li7la3zr2o12` (форма: твёрдый_электролит_ASSB) → [`li7la3zr2o12`](../../../материалы/li7la3zr2o12.md)
+- `poliimid` (форма: сепараторная_мембрана_ссб) → [`poliimid`](../../../материалы/poliimid.md)
+- `copper` (форма: фольга_токосъёмника_анода) → [`copper`](../../../материалы/copper.md)
+- `aluminum` (форма: гибкая_фольга_и_упаковка) → [`aluminum`](../../../материалы/aluminum.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -242,19 +254,19 @@ F15b: Σ тепла детей = 1.0 Вт = номинал родителя 1.0 
 
 ```mermaid
 graph TD
-    tverdotelnye_akkumul["izdelie_tverdotelnye_akkumulyatory"]
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_anode"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_cathode"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_electrolyte"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_separator"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_current_collector_cu"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_current_collector_al"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
-    tverdotelnye_akkumulyator["часть_tverdotelnye_akkumulyatory_case"]
-    tverdotelnye_akkumul --> tverdotelnye_akkumulyator
+    izdelie_tverdotelnye_akkumulyatory["izdelie_tverdotelnye_akkumulyatory"]
+    n1["часть_tverdotelnye_akkumulyatory_anode"]
+    izdelie_tverdotelnye_akkumulyatory --> n1
+    n2["часть_tverdotelnye_akkumulyatory_cathode"]
+    izdelie_tverdotelnye_akkumulyatory --> n2
+    n3["часть_tverdotelnye_akkumulyatory_electrolyte"]
+    izdelie_tverdotelnye_akkumulyatory --> n3
+    n4["часть_tverdotelnye_akkumulyatory_separator"]
+    izdelie_tverdotelnye_akkumulyatory --> n4
+    n5["часть_tverdotelnye_akkumulyatory_current_collector_cu"]
+    izdelie_tverdotelnye_akkumulyatory --> n5
+    n6["часть_tverdotelnye_akkumulyatory_current_collector_al"]
+    izdelie_tverdotelnye_akkumulyatory --> n6
+    n7["часть_tverdotelnye_akkumulyatory_case"]
+    izdelie_tverdotelnye_akkumulyatory --> n7
 ```

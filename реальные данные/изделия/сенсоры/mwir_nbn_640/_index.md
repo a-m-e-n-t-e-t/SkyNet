@@ -19,10 +19,27 @@ id: izdelie_mwir_nbn_640
 материалы_частей:
   - часть: часть_mwir_nbn_640_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_mwir_nbn_640_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.34
+  - часть: часть_mwir_nbn_640_connectors
+    материал: becu
+    доля_массы: 0.035
+  - часть: часть_mwir_nbn_640_mounting
+    материал: al_6061-t6
+    доля_массы: 0.125
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.965
+    источники_частей:
+      - часть_mwir_nbn_640_core
+      - часть_mwir_nbn_640_housing
+      - часть_mwir_nbn_640_mounting
+  - материал: becu
+    суммарная_доля_массы: 0.035
+    источники_частей:
+      - часть_mwir_nbn_640_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ MWIR nBn 640
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_mwir_nbn_640_core` — основной_элемент;
+- `часть_mwir_nbn_640_housing` — корпус;
+- `часть_mwir_nbn_640_connectors` — разъёмы;
+- `часть_mwir_nbn_640_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ MWIR nBn 640
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ MWIR nBn 640
 
 ```mermaid
 graph TD
-    mwir_nbn_640["izdelie_mwir_nbn_640"]
-    mwir_nbn_640_core["часть_mwir_nbn_640_core"]
-    mwir_nbn_640 --> mwir_nbn_640_core
-    mwir_nbn_640_housing["часть_mwir_nbn_640_housing"]
-    mwir_nbn_640 --> mwir_nbn_640_housing
-    mwir_nbn_640_connectors["часть_mwir_nbn_640_connectors"]
-    mwir_nbn_640 --> mwir_nbn_640_connectors
-    mwir_nbn_640_mounting["часть_mwir_nbn_640_mounting"]
-    mwir_nbn_640 --> mwir_nbn_640_mounting
+    izdelie_mwir_nbn_640["izdelie_mwir_nbn_640"]
+    n1["часть_mwir_nbn_640_core"]
+    izdelie_mwir_nbn_640 --> n1
+    n2["часть_mwir_nbn_640_housing"]
+    izdelie_mwir_nbn_640 --> n2
+    n3["часть_mwir_nbn_640_connectors"]
+    izdelie_mwir_nbn_640 --> n3
+    n4["часть_mwir_nbn_640_mounting"]
+    izdelie_mwir_nbn_640 --> n4
 ```

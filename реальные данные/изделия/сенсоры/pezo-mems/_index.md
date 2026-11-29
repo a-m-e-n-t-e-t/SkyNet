@@ -19,10 +19,33 @@ id: izdelie_pezo-mems
 материалы_частей:
   - часть: часть_pezo-mems_core
     материал: aln
-    доля_массы: 0.45
+    доля_массы: 0.25
   - часть: часть_pezo-mems_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_pezo-mems_connectors
+    материал: latun_c36000
+    доля_массы: 0.15
+  - часть: часть_pezo-mems_mounting
+    материал: ss_aisi_304
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: aln
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_pezo-mems_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_pezo-mems_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_pezo-mems_connectors
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_pezo-mems_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +76,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +99,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_pezo-mems_core` — основной_элемент;
+- `часть_pezo-mems_housing` — корпус;
+- `часть_pezo-mems_connectors` — разъёмы;
+- `часть_pezo-mems_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +112,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `aln` → [`aln`](../../../материалы/aln.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -101,13 +132,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    pezo-mems["izdelie_pezo-mems"]
-    pezo-mems_core["часть_pezo-mems_core"]
-    pezo-mems --> pezo-mems_core
-    pezo-mems_housing["часть_pezo-mems_housing"]
-    pezo-mems --> pezo-mems_housing
-    pezo-mems_connectors["часть_pezo-mems_connectors"]
-    pezo-mems --> pezo-mems_connectors
-    pezo-mems_mounting["часть_pezo-mems_mounting"]
-    pezo-mems --> pezo-mems_mounting
+    izdelie_pezo-mems["izdelie_pezo-mems"]
+    n1["часть_pezo-mems_core"]
+    izdelie_pezo-mems --> n1
+    n2["часть_pezo-mems_housing"]
+    izdelie_pezo-mems --> n2
+    n3["часть_pezo-mems_connectors"]
+    izdelie_pezo-mems --> n3
+    n4["часть_pezo-mems_mounting"]
+    izdelie_pezo-mems --> n4
 ```

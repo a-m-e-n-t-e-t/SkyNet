@@ -17,14 +17,22 @@ id: izdelie_ipg_yls-eco
 - часть_ipg_yls-eco_connectors
 - часть_ipg_yls-eco_mounting
 материалы_частей:
-- часть: часть_ipg_yls-eco_core
-  материал: stal_st3
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_ipg_yls-eco_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_ipg_yls-eco_core
+    материал: stal_st3
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.45
+  - часть: часть_ipg_yls-eco_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.35
+  - часть: часть_ipg_yls-eco_connectors
+    материал: al_6061-t6
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.05
+  - часть: часть_ipg_yls-eco_mounting
+    материал: stal_st3
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.15
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +80,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: stal_st3
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_ipg_yls-eco_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_ipg_yls-eco_housing
-  форма: корпуса_электроники
+  - материал: stal_st3
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_ipg_yls-eco_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_ipg_yls-eco_housing
+  - материал: al_6061-t6
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_ipg_yls-eco_connectors
+  - материал: stal_st3
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_ipg_yls-eco_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -118,6 +136,7 @@ scaling_type: количественный
 источник_url: https://www.ipgphotonics.com/products/lasers/industrial-cw-fiber-lasers/high-efficiency-fiber-lasers
 источник_дата: '2026-11-11'
 ---
+
 ## Описание
 
 IPG YLS-ECO — волоконный лазер
@@ -130,7 +149,7 @@ IPG YLS-ECO — волоконный лазер
 |---|---|---|---|
 | подсистема | сенсоры | — | canon |
 | подтип | прочее | — | canon |
-| масса | 50.0–500.0 (номинал 380.0) | kg | canon |
+| масса | 380 | kg | canon |
 | габариты (Д×Ш×В) | 860×810×1210 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–10 | W | canon |
@@ -144,7 +163,12 @@ IPG YLS-ECO — волоконный лазер
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_ipg_yls-eco_core` — основной_элемент;
+- `часть_ipg_yls-eco_housing` — корпус;
+- `часть_ipg_yls-eco_connectors` — разъёмы;
+- `часть_ipg_yls-eco_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -156,7 +180,8 @@ IPG YLS-ECO — волоконный лазер
 
 - `stal_st3` (форма: силовые_элементы_конструкций) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
-
+- `al_6061-t6` (форма: пруток_автоматный_ASTM_B16) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: крепёж_и_монтажные_плиты) → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Источники
 
@@ -168,13 +193,13 @@ IPG YLS-ECO — волоконный лазер
 
 ```mermaid
 graph TD
-    izdelie_ipg_yls_eco["izdelie_ipg_yls-eco"]
-    ______ipg_yls_eco_core["часть_ipg_yls-eco_core"]
-    izdelie_ipg_yls_eco --> ______ipg_yls_eco_core
-    ______ipg_yls_eco_housing["часть_ipg_yls-eco_housing"]
-    izdelie_ipg_yls_eco --> ______ipg_yls_eco_housing
-    ______ipg_yls_eco_connectors["часть_ipg_yls-eco_connectors"]
-    izdelie_ipg_yls_eco --> ______ipg_yls_eco_connectors
-    ______ipg_yls_eco_mounting["часть_ipg_yls-eco_mounting"]
-    izdelie_ipg_yls_eco --> ______ipg_yls_eco_mounting
+    izdelie_ipg_yls-eco["izdelie_ipg_yls-eco"]
+    n1["часть_ipg_yls-eco_core"]
+    izdelie_ipg_yls-eco --> n1
+    n2["часть_ipg_yls-eco_housing"]
+    izdelie_ipg_yls-eco --> n2
+    n3["часть_ipg_yls-eco_connectors"]
+    izdelie_ipg_yls-eco --> n3
+    n4["часть_ipg_yls-eco_mounting"]
+    izdelie_ipg_yls-eco --> n4
 ```

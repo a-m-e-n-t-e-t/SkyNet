@@ -20,16 +20,47 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 материалы_частей:
   - часть: часть_tverdooksidnyi_toplivnyi_element_anode
     материал: ni-ysz
-    доля_массы: 0.18
+    доля_массы: 0.22
   - часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
-    материал: ysz_electrolyte
-    доля_массы: 0.095
+    материал: 8ysz
+    доля_массы: 0.03
   - часть: часть_tverdooksidnyi_toplivnyi_element_cathode
     материал: lsm_cathode
-    доля_массы: 0.18
+    доля_массы: 0.1
   - часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
     материал: crofer_22_apu
-    доля_массы: 0.285
+    доля_массы: 0.25
+  - часть: часть_tverdooksidnyi_toplivnyi_element_seal
+    материал: glass_ceramic_bcas
+    доля_массы: 0.04
+  - часть: часть_tverdooksidnyi_toplivnyi_element_manifold
+    материал: ss_aisi_304
+    доля_массы: 0.36
+наследуемые_материалы:
+  - материал: ni-ysz
+    суммарная_доля_массы: 0.22
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_anode
+  - материал: 8ysz
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_electrolyte
+  - материал: lsm_cathode
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_cathode
+  - материал: crofer_22_apu
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_interconnect
+  - материал: glass_ceramic_bcas
+    суммарная_доля_массы: 0.04
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_seal
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.36
+    источники_частей:
+      - часть_tverdooksidnyi_toplivnyi_element_manifold
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -62,7 +93,7 @@ scaling_type: количественный
   КПД_процентов: 55
   источник: Bloom Energy Energy Server
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -85,7 +116,14 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_tverdooksidnyi_toplivnyi_element_anode` — анод_Ni_Cermet;
+- `часть_tverdooksidnyi_toplivnyi_element_electrolyte` — YSZ_электролит;
+- `часть_tverdooksidnyi_toplivnyi_element_cathode` — катод_LSM;
+- `часть_tverdooksidnyi_toplivnyi_element_interconnect` — интерконнект;
+- `часть_tverdooksidnyi_toplivnyi_element_seal` — герметизация;
+- `часть_tverdooksidnyi_toplivnyi_element_manifold` — коллектор_газа.
 
 ## Используемые технологии
 
@@ -93,7 +131,12 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ni-ysz` → [`ni-ysz`](../../../материалы/ni-ysz.md)
+- `8ysz` → [`8ysz`](../../../материалы/8ysz.md)
+- `lsm_cathode` → [`lsm_cathode`](../../../материалы/lsm_cathode.md)
+- `crofer_22_apu` → [`crofer_22_apu`](../../../материалы/crofer_22_apu.md)
+- `glass_ceramic_bcas` → [`glass_ceramic_bcas`](../../../материалы/glass_ceramic_bcas.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -110,17 +153,17 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    tverdooksidnyi_topli["izdelie_tverdooksidnyi_toplivnyi_element"]
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_anode"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_electrolyte"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_cathode"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_interconnect"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_seal"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
-    tverdooksidnyi_toplivnyi_["часть_tverdooksidnyi_toplivnyi_element_manifold"]
-    tverdooksidnyi_topli --> tverdooksidnyi_toplivnyi_
+    izdelie_tverdooksidnyi_toplivnyi_element["izdelie_tverdooksidnyi_toplivnyi_element"]
+    n1["часть_tverdooksidnyi_toplivnyi_element_anode"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n1
+    n2["часть_tverdooksidnyi_toplivnyi_element_electrolyte"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n2
+    n3["часть_tverdooksidnyi_toplivnyi_element_cathode"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n3
+    n4["часть_tverdooksidnyi_toplivnyi_element_interconnect"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n4
+    n5["часть_tverdooksidnyi_toplivnyi_element_seal"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n5
+    n6["часть_tverdooksidnyi_toplivnyi_element_manifold"]
+    izdelie_tverdooksidnyi_toplivnyi_element --> n6
 ```

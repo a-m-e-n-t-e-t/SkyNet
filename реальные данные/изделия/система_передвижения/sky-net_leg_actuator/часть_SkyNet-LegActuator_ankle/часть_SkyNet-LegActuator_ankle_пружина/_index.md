@@ -42,8 +42,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.052
-  доля_массы_родителя: 0.06
+  масса_kg: 0.06501
+  доля_массы_родителя: 0.0743
   габариты_mm:
     l: 55
     w: 55
@@ -56,7 +56,7 @@ scaling_type: количественный
   обоснование_неделимости: 'закупочная витая пружина из патентированной проволоки ASTM A228 — атомарный элемент по чек-листу F34 (подтип пружина входит в atomic-whitelist валидатора); замена целиком'
   обоснование_тепла: 'упругий элемент: гистерезисные потери при цикле деформации < 1 Вт на фоне пика модуля — ноль в масштабе баланса родителя (F15b); прецедент часть_SkyNet-LegActuator_hip_тормоз'
 дата_создания: 2026-11-08
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf
 источник_дата: 2026-11-05
@@ -74,8 +74,8 @@ Series-elastic торсионная пружина голеностопа (се�
 |---|---|---|---|
 | подсистема | система_передвижения | — | canon |
 | подтип | пружина | — | canon |
-| масса | 0.052 | kg | Boston Dynamics Atlas spec sheet (90 kg, payload 50 кг); CubeMars ankle joint motors |
-| доля массы родителя | 0.06 | — | материалы_частей `часть_SkyNet-LegActuator_ankle` |
+| масса | 0.06501 | kg | Boston Dynamics Atlas spec sheet (90 kg, payload 50 кг); CubeMars ankle joint motors |
+| доля массы родителя | 0.0743 | — | материалы_частей `часть_SkyNet-LegActuator_ankle` |
 | габариты (Д×Ш×В) | 55×55×20 | mm | Boston Dynamics Atlas spec sheet (90 kg, payload 50 кг); CubeMars ankle joint motors |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0 | W | Boston Dynamics Atlas spec sheet (90 kg, payload 50 кг); CubeMars ankle joint motors |
@@ -92,7 +92,7 @@ Series-elastic торсионная пружина голеностопа (се�
 
 ## Используемые материалы
 
-- `spring_steel` → [`spring_steel.md`](../../../../../материалы/spring_steel.md) — форма: `a228_музыкальная_проволока`
+- `spring_steel` (форма: a228_музыкальная_проволока) → [`spring_steel`](../../../../../материалы/spring_steel.md)
 
 ## Источники
 

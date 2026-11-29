@@ -18,25 +18,25 @@ id: izdelie_ni-63_betavoltaik_4h-sic
   - часть_ni-63_betavoltaik_4h-sic_case
 материалы_частей:
   - часть: часть_ni-63_betavoltaik_4h-sic_isotope
-    материал: ni63_metal
+    материал: ni-63
     форма: electroplated_foil
-    доля_массы: 0.2375
+    доля_массы: 0.06
   - часть: часть_ni-63_betavoltaik_4h-sic_sic_diode
-    материал: silicon_carbide
+    материал: monokristallicheskogo_sic
     форма: 4h-sic_monocrystal_wafer
-    доля_массы: 0.475
+    доля_массы: 0.3
   - часть: часть_ni-63_betavoltaik_4h-sic_substrate
-    материал: silicon_carbide
+    материал: monokristallicheskogo_sic
     форма: 4h-sic_monocrystal_wafer
-    доля_массы: 0.198
+    доля_массы: 0.14
   - часть: часть_ni-63_betavoltaik_4h-sic_encapsulant
-    материал: epoxy
+    материал: epoksid_epon_828_teta
     форма: cast_resin_ambient_cure
-    доля_массы: 0.095
+    доля_массы: 0.2
   - часть: часть_ni-63_betavoltaik_4h-sic_case
-    материал: titanium_alloy
+    материал: ti-6al-4v
     форма: forged_bar_ams_4928
-    доля_массы: 0.285
+    доля_массы: 0.3
 технологии_частей:
   - часть: часть_ni-63_betavoltaik_4h-sic_isotope
     технология: galvanika
@@ -69,24 +69,27 @@ id: izdelie_ni-63_betavoltaik_4h-sic
       - материал: ti-6al-4v
         роль: обрабатываемый
 наследуемые_материалы:
+  - материал: ni-63
+    форма: electroplated_foil
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_ni-63_betavoltaik_4h-sic_isotope
   - материал: monokristallicheskogo_sic
     форма: 4h-sic_monocrystal_wafer
-    суммарная_доля_массы: 0.673
+    суммарная_доля_массы: 0.44
     источники_частей:
       - часть_ni-63_betavoltaik_4h-sic_sic_diode
       - часть_ni-63_betavoltaik_4h-sic_substrate
+  - материал: epoksid_epon_828_teta
+    форма: cast_resin_ambient_cure
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_ni-63_betavoltaik_4h-sic_encapsulant
   - материал: ti-6al-4v
     форма: forged_bar_ams_4928
-    суммарная_доля_массы: 0.285
-    источники_частей: [часть_ni-63_betavoltaik_4h-sic_case]
-  - материал: ni-63
-    форма: electroplated_foil
-    суммарная_доля_массы: 0.2375
-    источники_частей: [часть_ni-63_betavoltaik_4h-sic_isotope]
-  - материал: epoxy
-    форма: cast_resin_ambient_cure
-    суммарная_доля_массы: 0.095
-    источники_частей: [часть_ni-63_betavoltaik_4h-sic_encapsulant]
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_ni-63_betavoltaik_4h-sic_case
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -148,7 +151,7 @@ scaling_type: количественный
   источник_url: 'https://pubs.aip.org/aip/apr/article/6/3/031305/123870'
   источник_дата: 2026-11-08
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -166,7 +169,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | classify_subsystem |
 | категория | энергетика | — | canon |
-| масса | 0.01 (0.005–0.05) | kg | canon |
+| масса | 0.01 | kg | canon |
 | габариты (Д×Ш×В) | 20×20×2 | mm | canon |
 | выработка энергии (эл.) | 0.0001 (0.00001–0.001) | W | µW-класс Ni-63/SiC (Widetronix Firefli-N 5–500 нВт/элемент) |
 | выработка тепла | 0.0058 (0.0006–0.058) | W | распад Ni-63: 5.8 мВт/г × 1 г; диапазон = эл. выход / КПД ~1.7 % |
@@ -179,20 +182,20 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня, 5 дочерних частей:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_ni-63_betavoltaik_4h-sic_isotope` — изотопная фольга Ni-63 5×5×0.1 мм (единственный источник тепла: 5.8 мВт распада);
-- `часть_ni-63_betavoltaik_4h-sic_sic_diode` — кристалл 4H-SiC p-n/p-i-n диода 5×5×0.35 мм (преобразователь β-излучения, по теплу пассивен);
-- `часть_ni-63_betavoltaik_4h-sic_substrate` — подложка 4H-SiC 20×20×0.35 мм (пассивный теплоотвод);
-- `часть_ni-63_betavoltaik_4h-sic_encapsulant` — заливка эпоксидной смолой (пассивная);
-- `часть_ni-63_betavoltaik_4h-sic_case` — корпус Ti-6Al-4V 20×20×2 мм (пассивный, отвод тепла в среду).
+- `часть_ni-63_betavoltaik_4h-sic_isotope` — Ni-63_источник;
+- `часть_ni-63_betavoltaik_4h-sic_sic_diode` — SiC_pn_диод;
+- `часть_ni-63_betavoltaik_4h-sic_substrate` — SiC_подложка;
+- `часть_ni-63_betavoltaik_4h-sic_encapsulant` — инкапсулянт;
+- `часть_ni-63_betavoltaik_4h-sic_case` — корпус.
 
 ## Используемые материалы
 
-- `ni-63` (электроосаждённая фольга изотопа) → [`ni-63.md`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` (4H-SiC кристалл и подложка) → [`monokristallicheskogo_sic.md`](../../../материалы/monokristallicheskogo_sic.md)
-- `ti-6al-4v` (корпус, AMS 4928) → [`ti-6al-4v.md`](../../../материалы/ti-6al-4v.md)
-- `epoksid_epon_828_teta` (заливка) → [`epoxy.md`](../../../материалы/epoxy.md)
+- `ni-63` (форма: electroplated_foil) → [`ni-63`](../../../материалы/ni-63.md)
+- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `epoksid_epon_828_teta` (форма: cast_resin_ambient_cure) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `ti-6al-4v` (форма: forged_bar_ams_4928) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы
 
@@ -219,15 +222,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    ni-63_betavoltaik_4h["izdelie_ni-63_betavoltaik_4h-sic"]
-    ni-63_betavoltaik_4h-sic_["часть_ni-63_betavoltaik_4h-sic_isotope"]
-    ni-63_betavoltaik_4h --> ni-63_betavoltaik_4h-sic_
-    ni-63_betavoltaik_4h-sic_["часть_ni-63_betavoltaik_4h-sic_sic_diode"]
-    ni-63_betavoltaik_4h --> ni-63_betavoltaik_4h-sic_
-    ni-63_betavoltaik_4h-sic_["часть_ni-63_betavoltaik_4h-sic_substrate"]
-    ni-63_betavoltaik_4h --> ni-63_betavoltaik_4h-sic_
-    ni-63_betavoltaik_4h-sic_["часть_ni-63_betavoltaik_4h-sic_encapsulant"]
-    ni-63_betavoltaik_4h --> ni-63_betavoltaik_4h-sic_
-    ni-63_betavoltaik_4h-sic_["часть_ni-63_betavoltaik_4h-sic_case"]
-    ni-63_betavoltaik_4h --> ni-63_betavoltaik_4h-sic_
+    izdelie_ni-63_betavoltaik_4h-sic["izdelie_ni-63_betavoltaik_4h-sic"]
+    n1["часть_ni-63_betavoltaik_4h-sic_isotope"]
+    izdelie_ni-63_betavoltaik_4h-sic --> n1
+    n2["часть_ni-63_betavoltaik_4h-sic_sic_diode"]
+    izdelie_ni-63_betavoltaik_4h-sic --> n2
+    n3["часть_ni-63_betavoltaik_4h-sic_substrate"]
+    izdelie_ni-63_betavoltaik_4h-sic --> n3
+    n4["часть_ni-63_betavoltaik_4h-sic_encapsulant"]
+    izdelie_ni-63_betavoltaik_4h-sic --> n4
+    n5["часть_ni-63_betavoltaik_4h-sic_case"]
+    izdelie_ni-63_betavoltaik_4h-sic --> n5
 ```

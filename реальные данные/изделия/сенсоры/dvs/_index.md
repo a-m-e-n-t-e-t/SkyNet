@@ -19,10 +19,27 @@ id: izdelie_dvs
 материалы_частей:
   - часть: часть_dvs_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.55
   - часть: часть_dvs_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.25
+  - часть: часть_dvs_connectors
+    материал: latun_c36000
+    доля_массы: 0.08
+  - часть: часть_dvs_mounting
+    материал: al_6061-t6
+    доля_массы: 0.12
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.92
+    источники_частей:
+      - часть_dvs_core
+      - часть_dvs_housing
+      - часть_dvs_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_dvs_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ DVS (Dynamic Vision Sensor)
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_dvs_core` — основной_элемент;
+- `часть_dvs_housing` — корпус;
+- `часть_dvs_connectors` — разъёмы;
+- `часть_dvs_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ DVS (Dynamic Vision Sensor)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ DVS (Dynamic Vision Sensor)
 
 ```mermaid
 graph TD
-    dvs["izdelie_dvs"]
-    dvs_core["часть_dvs_core"]
-    dvs --> dvs_core
-    dvs_housing["часть_dvs_housing"]
-    dvs --> dvs_housing
-    dvs_connectors["часть_dvs_connectors"]
-    dvs --> dvs_connectors
-    dvs_mounting["часть_dvs_mounting"]
-    dvs --> dvs_mounting
+    izdelie_dvs["izdelie_dvs"]
+    n1["часть_dvs_core"]
+    izdelie_dvs --> n1
+    n2["часть_dvs_housing"]
+    izdelie_dvs --> n2
+    n3["часть_dvs_connectors"]
+    izdelie_dvs --> n3
+    n4["часть_dvs_mounting"]
+    izdelie_dvs --> n4
 ```

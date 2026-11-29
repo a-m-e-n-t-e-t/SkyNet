@@ -17,14 +17,22 @@ id: izdelie_akusticheskaya_linza
 - часть_akusticheskaya_linza_connectors
 - часть_akusticheskaya_linza_mounting
 материалы_частей:
-- часть: часть_akusticheskaya_linza_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_akusticheskaya_linza_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_akusticheskaya_linza_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.5
+  - часть: часть_akusticheskaya_linza_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.35
+  - часть: часть_akusticheskaya_linza_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.05
+  - часть: часть_akusticheskaya_linza_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.1
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +80,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_akusticheskaya_linza_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_akusticheskaya_linza_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_akusticheskaya_linza_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_akusticheskaya_linza_housing
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_akusticheskaya_linza_connectors
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_akusticheskaya_linza_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -139,7 +157,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_akusticheskaya_linza_core` — основной_элемент;
+- `часть_akusticheskaya_linza_housing` — корпус;
+- `часть_akusticheskaya_linza_connectors` — разъёмы;
+- `часть_akusticheskaya_linza_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -147,7 +170,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -164,13 +190,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    akusticheskaya_linza["izdelie_akusticheskaya_linza"]
-    akusticheskaya_linza_core["часть_akusticheskaya_linza_core"]
-    akusticheskaya_linza --> akusticheskaya_linza_core
-    akusticheskaya_linza_hous["часть_akusticheskaya_linza_housing"]
-    akusticheskaya_linza --> akusticheskaya_linza_hous
-    akusticheskaya_linza_conn["часть_akusticheskaya_linza_connectors"]
-    akusticheskaya_linza --> akusticheskaya_linza_conn
-    akusticheskaya_linza_moun["часть_akusticheskaya_linza_mounting"]
-    akusticheskaya_linza --> akusticheskaya_linza_moun
+    izdelie_akusticheskaya_linza["izdelie_akusticheskaya_linza"]
+    n1["часть_akusticheskaya_linza_core"]
+    izdelie_akusticheskaya_linza --> n1
+    n2["часть_akusticheskaya_linza_housing"]
+    izdelie_akusticheskaya_linza --> n2
+    n3["часть_akusticheskaya_linza_connectors"]
+    izdelie_akusticheskaya_linza --> n3
+    n4["часть_akusticheskaya_linza_mounting"]
+    izdelie_akusticheskaya_linza --> n4
 ```

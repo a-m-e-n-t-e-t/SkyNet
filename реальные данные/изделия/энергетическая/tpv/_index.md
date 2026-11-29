@@ -19,17 +19,23 @@ id: izdelie_tpv
   - часть_tpv_cooling
 материалы_частей:
   - часть: часть_tpv_emitter
-    материал: tungsten
-    форма: фольга_плита_ASTM_B760
-    доля_массы: 0.285
+    материал: tasi2
+    доля_массы: 0.15
+  - часть: часть_tpv_filter
+    материал: quartz
+    доля_массы: 0.1
   - часть: часть_tpv_pv_cell
     материал: ingaassb
-    форма: mocvd_ingaassb_053ev
-    доля_массы: 0.135
+    доля_массы: 0.15
   - часть: часть_tpv_heat_source
-    материал: silicon_carbide
-    форма: теплоисточник_tpv
-    доля_массы: 0.36
+    материал: karbon
+    доля_массы: 0.2
+  - часть: часть_tpv_housing
+    материал: ti-6al-4v
+    доля_массы: 0.28
+  - часть: часть_tpv_cooling
+    материал: al_6061-t6
+    доля_массы: 0.12
 технологии_частей:
   - часть: часть_tpv_emitter
     технология: vakuumnoe_spekanie
@@ -51,17 +57,29 @@ id: izdelie_tpv
         роль: обрабатываемая_заготовка
 наследуемые_материалы:
   - материал: tasi2
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.15
     источники_частей:
       - часть_tpv_emitter
+  - материал: quartz
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_tpv_filter
   - материал: ingaassb
-    суммарная_доля_массы: 0.135
+    суммарная_доля_массы: 0.15
     источники_частей:
       - часть_tpv_pv_cell
-  - материал: cnt
-    суммарная_доля_массы: 0.36
+  - материал: karbon
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_tpv_heat_source
+  - материал: ti-6al-4v
+    суммарная_доля_массы: 0.28
+    источники_частей:
+      - часть_tpv_housing
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.12
+    источники_частей:
+      - часть_tpv_cooling
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -119,7 +137,7 @@ scaling_type: количественный
   КПД_процентов: 30
   источник: MIT Lincoln Lab TPV research
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: веб-верификация
 источник_url: https://www.nature.com/articles/s41586-022-04473-y
@@ -150,7 +168,14 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня, 6 частей (уровень 2): heat_source (источник тепла SiC, 50 Вт — весь тепловой поток), emitter (W-излучатель, перенос в ИК), filter (селективный возврат субзапрещённых фотонов), pv_cell (GaSb/InGaAsSb, 10 Вт электричества — фактический выход), cooling (отвод остаточного тепла), housing (корпус). Энергобаланс: 50 Вт тепла → 10 Вт электричества + ~40 Вт остатка на охлаждение.
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_tpv_emitter` — излучатель;
+- `часть_tpv_filter` — оптический_фильтр;
+- `часть_tpv_pv_cell` — PV_ячейка;
+- `часть_tpv_heat_source` — источник_тепла;
+- `часть_tpv_housing` — корпус;
+- `часть_tpv_cooling` — охлаждение.
 
 ## Используемые технологии
 
@@ -164,15 +189,12 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-| Материал | Часть | Форма |
-|---|---|---|
-| `tungsten` (ASTM B760) | emitter 28.5 % | фольга_плита_ASTM_B760 — кованый W-прокат до фольги 0.05–0.3 мм, селективные эмиттеры TPV 1200–1800 K |
-| `ingaassb` | pv_cell 13.5 % | mocvd_ingaassb_053ev — MOCVD-ячейка Eg 0.53 эВ на GaSb (λcutoff ≈ 2.4 мкм) |
-| `silicon_carbide` (SSiC) | heat_source 36 % | теплоисточник_tpv — спечённый поликристаллический SiC до 1600–1650 °C |
-
-Наследуемые (агрегация детских BOM × родительские доли): tasi2 (покрытие эмиттера, 0.285 ← emitter), ingaassb (0.135 ← pv_cell), karbon (0.36 ← heat_source). Части без родительской доли (filter — quartz, housing — ti-6al-4v, cooling — al_6061-t6) не агрегируются.
-
-(Ссылки на реальные_данные/материалы/: material_tungsten, material_ingaassb, material_silicon_carbide)
+- `tasi2` → [`tasi2`](../../../материалы/tasi2.md)
+- `quartz` → [`quartz`](../../../материалы/quartz.md)
+- `ingaassb` → [`ingaassb`](../../../материалы/ingaassb.md)
+- `karbon` → [`karbon`](../../../материалы/karbon.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -195,17 +217,17 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    tpv["izdelie_tpv"]
-    tpv_emitter["часть_tpv_emitter"]
-    tpv --> tpv_emitter
-    tpv_filter["часть_tpv_filter"]
-    tpv --> tpv_filter
-    tpv_pv_cell["часть_tpv_pv_cell"]
-    tpv --> tpv_pv_cell
-    tpv_heat_source["часть_tpv_heat_source"]
-    tpv --> tpv_heat_source
-    tpv_housing["часть_tpv_housing"]
-    tpv --> tpv_housing
-    tpv_cooling["часть_tpv_cooling"]
-    tpv --> tpv_cooling
+    izdelie_tpv["izdelie_tpv"]
+    n1["часть_tpv_emitter"]
+    izdelie_tpv --> n1
+    n2["часть_tpv_filter"]
+    izdelie_tpv --> n2
+    n3["часть_tpv_pv_cell"]
+    izdelie_tpv --> n3
+    n4["часть_tpv_heat_source"]
+    izdelie_tpv --> n4
+    n5["часть_tpv_housing"]
+    izdelie_tpv --> n5
+    n6["часть_tpv_cooling"]
+    izdelie_tpv --> n6
 ```

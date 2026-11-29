@@ -19,10 +19,27 @@ id: izdelie_iridium_sbd
 материалы_частей:
   - часть: часть_iridium_sbd_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.35
   - часть: часть_iridium_sbd_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.4
+  - часть: часть_iridium_sbd_connectors
+    материал: latun_c36000
+    доля_массы: 0.1
+  - часть: часть_iridium_sbd_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.9
+    источники_частей:
+      - часть_iridium_sbd_core
+      - часть_iridium_sbd_housing
+      - часть_iridium_sbd_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_iridium_sbd_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ Iridium SBD (Short Burst Data)
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_iridium_sbd_core` — основной_элемент;
+- `часть_iridium_sbd_housing` — корпус;
+- `часть_iridium_sbd_connectors` — разъёмы;
+- `часть_iridium_sbd_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ Iridium SBD (Short Burst Data)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ Iridium SBD (Short Burst Data)
 
 ```mermaid
 graph TD
-    iridium_sbd["izdelie_iridium_sbd"]
-    iridium_sbd_core["часть_iridium_sbd_core"]
-    iridium_sbd --> iridium_sbd_core
-    iridium_sbd_housing["часть_iridium_sbd_housing"]
-    iridium_sbd --> iridium_sbd_housing
-    iridium_sbd_connectors["часть_iridium_sbd_connectors"]
-    iridium_sbd --> iridium_sbd_connectors
-    iridium_sbd_mounting["часть_iridium_sbd_mounting"]
-    iridium_sbd --> iridium_sbd_mounting
+    izdelie_iridium_sbd["izdelie_iridium_sbd"]
+    n1["часть_iridium_sbd_core"]
+    izdelie_iridium_sbd --> n1
+    n2["часть_iridium_sbd_housing"]
+    izdelie_iridium_sbd --> n2
+    n3["часть_iridium_sbd_connectors"]
+    izdelie_iridium_sbd --> n3
+    n4["часть_iridium_sbd_mounting"]
+    izdelie_iridium_sbd --> n4
 ```

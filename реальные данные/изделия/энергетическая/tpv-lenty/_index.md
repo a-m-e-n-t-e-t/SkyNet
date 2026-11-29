@@ -17,16 +17,17 @@ id: izdelie_tpv-lenty
 материалы_частей:
   - часть: часть_tpv-lenty_emitter_ribbon
     материал: tungsten
-    форма: фольга_плита_ASTM_B760
-    доля_массы: 0.285
+    доля_массы: 0.2
   - часть: часть_tpv-lenty_pv_cells
     материал: ingaassb
     форма: mocvd_ingaassb_053ev
-    доля_массы: 0.27
+    доля_массы: 0.3
   - часть: часть_tpv-lenty_reflector
     материал: al_6061-t6
-    форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.24
+    доля_массы: 0.3
+  - часть: часть_tpv-lenty_cooling
+    материал: copper
+    доля_массы: 0.2
 технологии_частей:
   - часть: часть_tpv-lenty_emitter_ribbon
     технология: vakuumnoe_spekanie
@@ -56,18 +57,22 @@ id: izdelie_tpv-lenty
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: tungsten
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_tpv-lenty_emitter_ribbon
   - материал: ingaassb
     форма: mocvd_ingaassb_053ev
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_tpv-lenty_pv_cells
   - материал: al_6061-t6
-    суммарная_доля_массы: 0.24
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_tpv-lenty_reflector
+  - материал: copper
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_tpv-lenty_cooling
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -122,7 +127,7 @@ scaling_type: количественный
   T_излучателя_C: 1200
   источник: TPV ribbon research
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -145,7 +150,12 @@ TPV-ленты
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части: emitter_ribbon (W-лента), pv_cells (InGaAsSb/GaSb), reflector (Al), cooling (Cu).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_tpv-lenty_emitter_ribbon` — излучающая_лента;
+- `часть_tpv-lenty_pv_cells` — PV_ячейки;
+- `часть_tpv-lenty_reflector` — рефлектор;
+- `часть_tpv-lenty_cooling` — охлаждение.
 
 ## Используемые технологии
 
@@ -153,7 +163,10 @@ TPV-ленты
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `tungsten` → [`tungsten`](../../../материалы/tungsten.md)
+- `ingaassb` (форма: mocvd_ingaassb_053ev) → [`ingaassb`](../../../материалы/ingaassb.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
 
 ## Принцип работы
 
@@ -170,13 +183,13 @@ TPV-ленты
 
 ```mermaid
 graph TD
-    tpv-lenty["izdelie_tpv-lenty"]
-    tpv-lenty_emitter_ribbon["часть_tpv-lenty_emitter_ribbon"]
-    tpv-lenty --> tpv-lenty_emitter_ribbon
-    tpv-lenty_pv_cells["часть_tpv-lenty_pv_cells"]
-    tpv-lenty --> tpv-lenty_pv_cells
-    tpv-lenty_reflector["часть_tpv-lenty_reflector"]
-    tpv-lenty --> tpv-lenty_reflector
-    tpv-lenty_cooling["часть_tpv-lenty_cooling"]
-    tpv-lenty --> tpv-lenty_cooling
+    izdelie_tpv-lenty["izdelie_tpv-lenty"]
+    n1["часть_tpv-lenty_emitter_ribbon"]
+    izdelie_tpv-lenty --> n1
+    n2["часть_tpv-lenty_pv_cells"]
+    izdelie_tpv-lenty --> n2
+    n3["часть_tpv-lenty_reflector"]
+    izdelie_tpv-lenty --> n3
+    n4["часть_tpv-lenty_cooling"]
+    izdelie_tpv-lenty --> n4
 ```

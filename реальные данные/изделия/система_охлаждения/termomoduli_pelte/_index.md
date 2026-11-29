@@ -20,48 +20,45 @@ id: izdelie_termomoduli_pelte
   - часть: часть_termomoduli_pelte_peltier_couples
     материал: bi2te3
     форма: модуль_пельтье
-    доля_массы: 0.2
+    доля_массы: 0.517
   - часть: часть_termomoduli_pelte_ceramic_top
     материал: oksid_alyuminiya
     форма: electronic_substrate
-    доля_массы: 0.116
+    доля_массы: 0.233
   - часть: часть_termomoduli_pelte_electrodes
     материал: copper
     форма: шины_и_заземление
-    доля_массы: 0.04
+    доля_массы: 0.1
   - часть: часть_termomoduli_pelte_solder
     материал: splav_sn-pb
     форма: smt_tht_пайка_pcb
-    доля_массы: 0.04
+    доля_массы: 0.1
   - часть: часть_termomoduli_pelte_wires
     материал: copper
     форма: шины_и_заземление
-    доля_массы: 0.02
-# F29 B-BOM: агрегация (материал, форма) по частям; доли = масса_части/0.05 кг
-# (0.01→0.2; 0.0058→0.116; 0.002→0.04; 0.002→0.04; 0.001→0.02); copper = electrodes+wires
+    доля_массы: 0.05
 наследуемые_материалы:
   - материал: bi2te3
     форма: модуль_пельтье
-    суммарная_доля_массы: 0.2
+    суммарная_доля_массы: 0.517
     источники_частей:
       - часть_termomoduli_pelte_peltier_couples
   - материал: oksid_alyuminiya
     форма: electronic_substrate
-    суммарная_доля_массы: 0.116
+    суммарная_доля_массы: 0.233
     источники_частей:
       - часть_termomoduli_pelte_ceramic_top
   - материал: copper
     форма: шины_и_заземление
-    суммарная_доля_массы: 0.06
+    суммарная_доля_массы: 0.15
     источники_частей:
       - часть_termomoduli_pelte_electrodes
       - часть_termomoduli_pelte_wires
   - материал: splav_sn-pb
     форма: smt_tht_пайка_pcb
-    суммарная_доля_массы: 0.04
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_termomoduli_pelte_solder
-# F27e: технология обработки каждой части (файлы технологии/ существуют — F27c)
 технологии_частей:
   - часть: часть_termomoduli_pelte_peltier_couples
     технология: vakuumnoe_spekanie
@@ -140,7 +137,7 @@ scaling_type: количественный
   dT_max_C: 70
   источник: Marlow Industries TEC
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -163,13 +160,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня — однокаскадный термомодуль Пельтье 40×40 мм (127 пар Bi2Te3, керамика Al2O3 96 %, медные электроды, пайка Sn-Pb, медные токоподводы). Пять составных частей:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_termomoduli_pelte_peltier_couples` — p/n-термоэлементы (127 пар Bi2Te3);
-- `часть_termomoduli_pelte_ceramic_top` — керамические пластины Al2O3 (верх/низ, ×2);
-- `часть_termomoduli_pelte_electrodes` — медные коммутационные электроды;
-- `часть_termomoduli_pelte_solder` — паяные соединения Sn-Pb;
-- `часть_termomoduli_pelte_wires` — медные токоподводящие провода.
+- `часть_termomoduli_pelte_peltier_couples` — термоэлементы;
+- `часть_termomoduli_pelte_ceramic_top` — керамика_верх;
+- `часть_termomoduli_pelte_electrodes` — электроды;
+- `часть_termomoduli_pelte_solder` — припой;
+- `часть_termomoduli_pelte_wires` — провода.
 
 ## Используемые технологии
 
@@ -177,7 +174,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `bi2te3` (форма: модуль_пельтье) → [`bi2te3`](../../../материалы/bi2te3.md)
+- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/copper.md)
+- `splav_sn-pb` (форма: smt_tht_пайка_pcb) → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 
 ## Принцип работы
 
@@ -194,16 +194,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    termomoduli_pelte["izdelie_termomoduli_pelte"]
-    termomoduli_pelte_peltier["часть_termomoduli_pelte_peltier_couples"]
-    termomoduli_pelte --> termomoduli_pelte_peltier
-    termomoduli_pelte_ceramic["часть_termomoduli_pelte_ceramic_top"]
-    termomoduli_pelte --> termomoduli_pelte_ceramic
-    termomoduli_pelte --> termomoduli_pelte_ceramic
-    termomoduli_pelte_electro["часть_termomoduli_pelte_electrodes"]
-    termomoduli_pelte --> termomoduli_pelte_electro
-    termomoduli_pelte_solder["часть_termomoduli_pelte_solder"]
-    termomoduli_pelte --> termomoduli_pelte_solder
-    termomoduli_pelte_wires["часть_termomoduli_pelte_wires"]
-    termomoduli_pelte --> termomoduli_pelte_wires
+    izdelie_termomoduli_pelte["izdelie_termomoduli_pelte"]
+    n1["часть_termomoduli_pelte_peltier_couples"]
+    izdelie_termomoduli_pelte --> n1
+    n2["часть_termomoduli_pelte_ceramic_top"]
+    izdelie_termomoduli_pelte --> n2
+    n3["часть_termomoduli_pelte_electrodes"]
+    izdelie_termomoduli_pelte --> n3
+    n4["часть_termomoduli_pelte_solder"]
+    izdelie_termomoduli_pelte --> n4
+    n5["часть_termomoduli_pelte_wires"]
+    izdelie_termomoduli_pelte --> n5
 ```

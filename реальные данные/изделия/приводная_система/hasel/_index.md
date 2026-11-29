@@ -20,47 +20,40 @@ id: izdelie_hasel
   - часть: часть_hasel_core
     материал: halve_p_vdf-trfe-cfe
     форма: electroactive_actuator
-    доля_массы: 0.15625
+    доля_массы: 0.6
   - часть: часть_hasel_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.46875
+    доля_массы: 0.15
   - часть: часть_hasel_connectors
     материал: poliimid
     форма: изоляция_проводов
-    доля_массы: 0.0625
+    доля_массы: 0.05
   - часть: часть_hasel_mounting
     материал: peek
     форма: инжекционные_детали_450g
-    доля_массы: 0.3125
+    доля_массы: 0.2
 наследуемые_материалы:
   - материал: halve_p_vdf-trfe-cfe
     форма: electroactive_actuator
-    суммарная_доля_массы: 0.15625
+    суммарная_доля_массы: 0.6
     источники_частей:
       - часть_hasel_core
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.46875
+    суммарная_доля_массы: 0.15
     источники_частей:
       - часть_hasel_housing
   - материал: poliimid
     форма: изоляция_проводов
-    суммарная_доля_массы: 0.0625
+    суммарная_доля_массы: 0.05
     источники_частей:
       - часть_hasel_connectors
   - материал: peek
     форма: инжекционные_детали_450g
-    суммарная_доля_массы: 0.3125
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_hasel_mounting
-
-# F27e: технологии обработки деталей BOM HASEL (issue #953): pouch-ядро —
-# импульсная термосварка плёнок (Mitchell 2019: CNC heat sealing machine,
-# BOPP 18 µm; Gravish Lab: heat pressure stamping/CNC sealing), корпус
-# al_6061-T6 — фрезерование ЧПУ, жгут JST XH — обжим контактов (JST XH
-# Handling Manual CHM-1-151), PEEK-клеммные колодки — литьё под давлением
-# (Evonik VESTAKEEP: melt 380 °C, mold 160–200 °C).
 технологии_частей:
   - часть: часть_hasel_core
     технология: termosvarka_plenok
@@ -133,7 +126,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -171,14 +164,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня — 4 неделимых части (уровень 2):
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_hasel_core` — ядро: HASEL актуатор-модуль (halve_p_vdf-trfe-cfe, форма electroactive_actuator), 50×50×3 мм, 5 г;
-- `часть_hasel_housing` — корпус с монтажными лапами (al_6061-t6, форма корпуса_электроники), 58×58×6 мм, 15 г;
-- `часть_hasel_connectors` — разъём JST XH 2-pin + жгут (poliimid, форма изоляция_проводов), 7.5×10.5×7.4 мм, 2 г;
-- `часть_hasel_mounting` — концевые зажимы + HV клеммные колодки (peek, форма инжекционные_детали_450g), 30×50×8 мм, 10 г.
-
-Σ масс частей = 32 г; доли BOM родителя 0.15625/0.46875/0.0625/0.3125 — массовые доли частей (Σ = 1.0), агрегация в `наследуемые_материалы`.
+- `часть_hasel_core` — основной_элемент;
+- `часть_hasel_housing` — корпус;
+- `часть_hasel_connectors` — разъёмы;
+- `часть_hasel_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -186,10 +177,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `halve_p_vdf-trfe-cfe` → [`halve_p_vdf-trfe-cfe.md`](../../../материалы/halve_p_vdf-trfe-cfe.md) — P(VDF-TrFE-CFE) релаксорный ферроэлектрик, форма electroactive_actuator (ядро)
-- `al_6061-t6` → [`al_6061-t6.md`](../../../материалы/al_6061-t6.md) — алюминиевый сплав 6061-T6, форма корпуса_электроники (housing)
-- `poliimid` → [`poliimid.md`](../../../материалы/poliimid.md) — полиимид (Kapton), форма изоляция_проводов (жгут, HV-изоляция)
-- `peek` → [`peek.md`](../../../материалы/peek.md) — PEEK 450G, форма инжекционные_детали_450g (HV клеммные колодки)
+- `halve_p_vdf-trfe-cfe` (форма: electroactive_actuator) → [`halve_p_vdf-trfe-cfe`](../../../материалы/halve_p_vdf-trfe-cfe.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `poliimid` (форма: изоляция_проводов) → [`poliimid`](../../../материалы/poliimid.md)
+- `peek` (форма: инжекционные_детали_450g) → [`peek`](../../../материалы/peek.md)
 
 ## Принцип работы
 
@@ -231,13 +222,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    hasel["izdelie_hasel"]
-    hasel_core["часть_hasel_core"]
-    hasel --> hasel_core
-    hasel_housing["часть_hasel_housing"]
-    hasel --> hasel_housing
-    hasel_connectors["часть_hasel_connectors"]
-    hasel --> hasel_connectors
-    hasel_mounting["часть_hasel_mounting"]
-    hasel --> hasel_mounting
+    izdelie_hasel["izdelie_hasel"]
+    n1["часть_hasel_core"]
+    izdelie_hasel --> n1
+    n2["часть_hasel_housing"]
+    izdelie_hasel --> n2
+    n3["часть_hasel_connectors"]
+    izdelie_hasel --> n3
+    n4["часть_hasel_mounting"]
+    izdelie_hasel --> n4
 ```

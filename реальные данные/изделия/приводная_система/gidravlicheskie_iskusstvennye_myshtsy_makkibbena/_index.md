@@ -17,14 +17,22 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
 - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
 - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
 материалы_частей:
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-  материал: silicone-textile_composite
-  форма: протезная_кожа_силиконовая
-  доля_массы: 0.45
-- часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-  материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
+    материал: silicone-textile_composite
+    форма: протезная_кожа_силиконовая
+    доля_массы: 0.5
+  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.38
+  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.1
+  - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.02
 технологии_частей:
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
   технология: pletenie_opletki
@@ -111,23 +119,30 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Pneumatic_artificial_muscle
 источник_дата: '2026-11-11'
 наследуемые_материалы:
-- материал: silicone-textile_composite
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-  форма: протезная_кожа_силиконовая
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-  форма: корпуса_электроники
+  - материал: silicone-textile_composite
+    форма: протезная_кожа_силиконовая
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.38
+    источники_частей:
+      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.12
+    источники_частей:
+      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
+      - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
 ---
+
 ## Описание
 
 Приводная сборка на основе гидравлической искусственной мышцы Мак-Киббена: эластичная камера в текстильной оплётке (активная длина 250 мм, Ø15 мм) в жёстком защитном кожухе (288 мм) с концевыми цанговыми фитингами и блоком разъёмов/манометрирования. Референс-класс — Fluidic Muscle Festo DMSP/MAS (размер 20: внутренний Ø20 мм, номинальная длина 250 мм, макс. сокращение 25 % номинальной длины, расширение до Ø40 мм при полном ходе). Габариты сборки 292×36×38 мм — конверт «мышца в кожухе + фланец разъёма 38999 (32.9×32.9×36)»; масса 0.05–50 кг, номинал 1 кг (кластерное исполнение из нескольких мышц на общем коллекторе).
@@ -140,7 +155,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | приводная_система | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.05–50 (номинал 1) | kg | canon |
+| масса | 1 | kg | canon |
 | габариты (Д×Ш×В) | 292×36×38 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–50 | W | canon |
@@ -154,14 +169,12 @@ scaling_type: количественный
 
 ## Состав
 
-Сборка верхнего уровня, 4 дочерние части:
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_..._core` — гидравлическая мышца Мак-Киббена (камера + оплётка), 250×15×15 мм, 0.06 кг
-- `часть_..._housing` — жёсткий защитный кожух с монтажными лапами, 288×18×18 мм, 0.054 кг
-- `часть_..._connectors` — блок разъёмов/коллектор 38999 size 23, 32.9×32.9×36 мм, 0.1 кг
-- `часть_..._mounting` — концевые цанговые фитинги (2 шт), 28×14×14 мм, 0.02 кг
-
-Упаковка: V(конверта 292×36×38) = 399 456 мм³ ≥ ΣV(детей)×1.15 = 223 119 мм³ ✔
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core` — основной_элемент;
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing` — корпус;
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors` — разъёмы;
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -175,7 +188,7 @@ scaling_type: количественный
 
 - `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../материалы/silicone-textile_composite.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Источники
 
@@ -191,12 +204,12 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena["izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena"]
-    ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core"]
-    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core
-    ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing"]
-    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing
-    ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors"]
-    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors
-    ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting"]
-    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> ______gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting
+    n1["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_core"]
+    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n1
+    n2["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_housing"]
+    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n2
+    n3["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_connectors"]
+    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n3
+    n4["часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_mounting"]
+    izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena --> n4
 ```

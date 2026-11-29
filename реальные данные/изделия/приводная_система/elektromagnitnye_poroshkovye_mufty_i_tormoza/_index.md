@@ -20,24 +20,23 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
 материалы_частей:
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
     материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.18
+    доля_массы: 0.16
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor
-    материал: steel_1045
-    форма: валы_и_магнитопроводы_муфт
-    доля_массы: 0.285
+    материал: stal_st3
+    доля_массы: 0.2
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator
-    материал: steel_1045
-    форма: валы_и_магнитопроводы_муфт
-    доля_массы: 0.285
+    материал: stal_st3
+    доля_массы: 0.2
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_powder
     материал: karbonilnoe_zhelezo
     форма: mr_fluid_cip_ew
-    доля_массы: 0.057
+    доля_массы: 0.06
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_bearings
-    материал: stainless_steel_440c
-    форма: коррозионностойкие_подшипниковые_кольца
-    доля_массы: 0.054
+    материал: 100cr6
+    доля_массы: 0.06
+  - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_housing
+    материал: stal_st3
+    доля_массы: 0.32
 технологии_частей:
   - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
     технология: spiralnaya_navivka
@@ -72,24 +71,22 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
 
 наследуемые_материалы:
   - материал: copper
-    форма: обмотки_электрических_машин
-    суммарная_доля_массы: 0.18
+    суммарная_доля_массы: 0.16
     источники_частей:
       - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
-  - материал: steel_1045
-    форма: валы_и_магнитопроводы_муфт
-    суммарная_доля_массы: 0.57
+  - материал: stal_st3
+    суммарная_доля_массы: 0.72
     источники_частей:
       - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor
       - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator
+      - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_housing
   - материал: karbonilnoe_zhelezo
     форма: mr_fluid_cip_ew
-    суммарная_доля_массы: 0.057
+    суммарная_доля_массы: 0.06
     источники_частей:
       - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_powder
-  - материал: stainless_steel_440c
-    форма: коррозионностойкие_подшипниковые_кольца
-    суммарная_доля_массы: 0.054
+  - материал: 100cr6
+    суммарная_доля_массы: 0.06
     источники_частей:
       - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_bearings
 scaling_type: количественный
@@ -126,7 +123,7 @@ scaling_type: количественный
   источник_url: https://www.scribd.com/doc/317064781/Clutch-Fl50k-Powder-Magnetic-Particle
   источник_url_2: https://www.kendrion.com/en/products/clutches-and-brakes
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -152,7 +149,14 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), 6 частей уровня 2: coil (катушка возбуждения, copper, 0.8 кг), rotor (ротор с валом Ø30, steel_1045, 1.5 кг), stator (статорное кольцо с магнитопроводом, steel_1045, 1.5 кг), powder (магнитопорошковая смесь в рабочем зазоре, karbonilnoe_zhelezo, 0.3 кг), bearings (подшипниковые опоры вала, stainless_steel_440c, 0.3 кг), housing (корпус с фланцем Ø110 M6 и кабельным вводом, stal_st3, 5 кг оценка).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil` — электромагнит;
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor` — ротор;
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator` — статор;
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_powder` — магнитный_порошок;
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_bearings` — подшипники;
+- `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_housing` — корпус.
 
 ## Используемые технологии
 
@@ -160,7 +164,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `karbonilnoe_zhelezo` (форма: mr_fluid_cip_ew) → [`karbonilnoe_zhelezo`](../../../материалы/karbonilnoe_zhelezo.md)
+- `100cr6` → [`100cr6`](../../../материалы/100cr6.md)
 
 ## Принцип работы
 
@@ -179,17 +186,17 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    elektromagnitnye_por["izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza"]
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_powder"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_bearings"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
-    elektromagnitnye_poroshko["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_housing"]
-    elektromagnitnye_por --> elektromagnitnye_poroshko
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza["izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza"]
+    n1["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n1
+    n2["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n2
+    n3["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n3
+    n4["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_powder"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n4
+    n5["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_bearings"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n5
+    n6["часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_housing"]
+    izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza --> n6
 ```

@@ -20,11 +20,19 @@ id: izdelie_razryvnye_mufty_iso_16028
   - часть: часть_razryvnye_mufty_iso_16028_core
     материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_razryvnye_mufty_iso_16028_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
+    доля_массы: 0.29
+  - часть: часть_razryvnye_mufty_iso_16028_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.04
+  - часть: часть_razryvnye_mufty_iso_16028_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.17
 технологии_частей:
   - часть: часть_razryvnye_mufty_iso_16028_core
     технология: frezervanie_chpu
@@ -41,14 +49,24 @@ id: izdelie_razryvnye_mufty_iso_16028
 наследуемые_материалы:
   - материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    суммарная_доля_массы: 0.45
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_razryvnye_mufty_iso_16028_core
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.29
     источники_частей:
       - часть_razryvnye_mufty_iso_16028_housing
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.04
+    источники_частей:
+      - часть_razryvnye_mufty_iso_16028_connectors
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.17
+    источники_частей:
+      - часть_razryvnye_mufty_iso_16028_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -101,10 +119,11 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
+
 ## Описание
 
 Разрывные муфты ISO 16028
@@ -117,7 +136,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_связи | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.005–5 (номинал 0.1) | kg | canon |
+| масса | 0.1 | kg | canon |
 | габариты (Д×Ш×В) | 60×60×140 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–5 | W | canon |
@@ -131,12 +150,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части (4):
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_razryvnye_mufty_iso_16028_core` — ядро муфты (сталь Ст3, 40×40×95 мм, 0.28 кг)
-- `часть_razryvnye_mufty_iso_16028_housing` — защитный корпус (al_6061-t6, 46×46×110 мм, 0.252 кг)
-- `часть_razryvnye_mufty_iso_16028_connectors` — разъёмы M12 4-конт. (latun_c36000, 19.5×19.5×45 мм, 0.04 кг)
-- `часть_razryvnye_mufty_iso_16028_mounting` — монтажная скоба (al_6061-t6, 40×32×5 мм, 0.017 кг)
+- `часть_razryvnye_mufty_iso_16028_core` — основной_элемент;
+- `часть_razryvnye_mufty_iso_16028_housing` — корпус;
+- `часть_razryvnye_mufty_iso_16028_connectors` — разъёмы;
+- `часть_razryvnye_mufty_iso_16028_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -148,7 +167,8 @@ scaling_type: количественный
 
 - `stal_st3` (форма: валы_оси_и_токарные_детали) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Источники
 
@@ -164,12 +184,12 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_razryvnye_mufty_iso_16028["izdelie_razryvnye_mufty_iso_16028"]
-    ______razryvnye_mufty_iso_16028_core["часть_razryvnye_mufty_iso_16028_core"]
-    izdelie_razryvnye_mufty_iso_16028 --> ______razryvnye_mufty_iso_16028_core
-    ______razryvnye_mufty_iso_16028_housing["часть_razryvnye_mufty_iso_16028_housing"]
-    izdelie_razryvnye_mufty_iso_16028 --> ______razryvnye_mufty_iso_16028_housing
-    ______razryvnye_mufty_iso_16028_connectors["часть_razryvnye_mufty_iso_16028_connectors"]
-    izdelie_razryvnye_mufty_iso_16028 --> ______razryvnye_mufty_iso_16028_connectors
-    ______razryvnye_mufty_iso_16028_mounting["часть_razryvnye_mufty_iso_16028_mounting"]
-    izdelie_razryvnye_mufty_iso_16028 --> ______razryvnye_mufty_iso_16028_mounting
+    n1["часть_razryvnye_mufty_iso_16028_core"]
+    izdelie_razryvnye_mufty_iso_16028 --> n1
+    n2["часть_razryvnye_mufty_iso_16028_housing"]
+    izdelie_razryvnye_mufty_iso_16028 --> n2
+    n3["часть_razryvnye_mufty_iso_16028_connectors"]
+    izdelie_razryvnye_mufty_iso_16028 --> n3
+    n4["часть_razryvnye_mufty_iso_16028_mounting"]
+    izdelie_razryvnye_mufty_iso_16028 --> n4
 ```

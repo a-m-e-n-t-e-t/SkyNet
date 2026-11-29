@@ -17,16 +17,16 @@ id: izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik
 материалы_частей:
   - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope
     материал: sct
-    форма: тонкоплёночный_изотопный_слой
-    доля_массы: 0.19
+    доля_массы: 0.15
   - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
     материал: monokristallicheskogo_sic
-    форма: высокотемпературные_mems_и_сенсоры
-    доля_массы: 0.38
+    доля_массы: 0.35
   - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate
     материал: monokristallicheskogo_sic
-    форма: силовая_электроника
-    доля_массы: 0.297
+    доля_массы: 0.25
+  - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case
+    материал: ti-6al-4v
+    доля_массы: 0.25
 технологии_частей:
   - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope
     технология: dc_magnetron_sputtering
@@ -56,14 +56,18 @@ id: izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: sct
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.15
     источники_частей:
       - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope
   - материал: monokristallicheskogo_sic
-    суммарная_доля_массы: 0.677
+    суммарная_доля_массы: 0.6
     источники_частей:
       - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
       - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate
+  - материал: ti-6al-4v
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -120,7 +124,7 @@ scaling_type: количественный
   источник: 3D micropillar 4H-SiC tritium research
   тепловыделение_обоснование: 'β-распад трития: 0.5 г × 0.3240 Вт/г (калориметрия Pillinger 1961, Phys. Rev. 121, 232: 0.3240±0.0009 Вт/г) = 0.162 Вт; кросс-чек: 4.8 кКи × 5.7 кэВ (средняя энергия β) = 0.162 Вт; min = номинал/2 — после одного периода полураспада (12.32 лет); всё β-тепло генерируется в тритиевом слое (часть_..._isotope), SiC-части и корпус тепло не вырабатывают (прецедент: 4h-sic_betavoltaik, betavoltaiki)'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -144,7 +148,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части: isotope (ScT₂ слой), micropillars (4H-SiC), substrate (4H-SiC), case (Ti-6Al-4V капсула).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope` — H-3_тритий;
+- `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars` — 3D_SiC_микропилляры;
+- `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate` — SiC_подложка;
+- `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case` — корпус.
 
 ## Используемые технологии
 
@@ -152,7 +161,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `sct` → [`sct`](../../../материалы/sct.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы
 
@@ -172,13 +183,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    3d_sic-mikropillarny["izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik"]
-    3d_sic-mikropillarnyi_tri["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope"]
-    3d_sic-mikropillarny --> 3d_sic-mikropillarnyi_tri
-    3d_sic-mikropillarnyi_tri["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars"]
-    3d_sic-mikropillarny --> 3d_sic-mikropillarnyi_tri
-    3d_sic-mikropillarnyi_tri["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate"]
-    3d_sic-mikropillarny --> 3d_sic-mikropillarnyi_tri
-    3d_sic-mikropillarnyi_tri["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case"]
-    3d_sic-mikropillarny --> 3d_sic-mikropillarnyi_tri
+    izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik["izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik"]
+    n1["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope"]
+    izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik --> n1
+    n2["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars"]
+    izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik --> n2
+    n3["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate"]
+    izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik --> n3
+    n4["часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case"]
+    izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik --> n4
 ```

@@ -17,14 +17,22 @@ id: izdelie_fleksury_8_diskov_po_0_15_mm
 - часть_fleksury_8_diskov_po_0_15_mm_connectors
 - часть_fleksury_8_diskov_po_0_15_mm_mounting
 материалы_частей:
-- часть: часть_fleksury_8_diskov_po_0_15_mm_core
-  материал: becu
-  форма: разъёмы_и_контакты
-  доля_массы: 0.45
-- часть: часть_fleksury_8_diskov_po_0_15_mm_housing
-  материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_fleksury_8_diskov_po_0_15_mm_core
+    материал: becu
+    форма: разъёмы_и_контакты
+    доля_массы: 0.5
+  - часть: часть_fleksury_8_diskov_po_0_15_mm_housing
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.42
+  - часть: часть_fleksury_8_diskov_po_0_15_mm_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.05
+  - часть: часть_fleksury_8_diskov_po_0_15_mm_mounting
+    материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    доля_массы: 0.03
 технологии_частей:
 - часть: часть_fleksury_8_diskov_po_0_15_mm_core
   технология: shtampovka_listovaya
@@ -80,20 +88,30 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 наследуемые_материалы:
-- материал: becu
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_fleksury_8_diskov_po_0_15_mm_core
-  форма: разъёмы_и_контакты
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_fleksury_8_diskov_po_0_15_mm_housing
-  форма: корпуса_электроники
+  - материал: becu
+    форма: разъёмы_и_контакты
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_fleksury_8_diskov_po_0_15_mm_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.42
+    источники_частей:
+      - часть_fleksury_8_diskov_po_0_15_mm_housing
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_fleksury_8_diskov_po_0_15_mm_connectors
+  - материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_fleksury_8_diskov_po_0_15_mm_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -134,6 +152,7 @@ scaling_type: количественный
 источник_url: https://www.researchgate.net/publication/303168628_Design_OF_Flexure_Bearing_For_Linear_Compressor
 источник_дата: '2026-11-11'
 ---
+
 ## Описание
 
 флексуры 8 дисков по 0,15 мм (вместо 4×0,5), спираль 720°, отверстия разгрузки
@@ -146,7 +165,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | приводная_система | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.05–50 (номинал 1) | kg | canon |
+| масса | 1 | kg | canon |
 | габариты (Д×Ш×В) | 100×60×50 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–50 | W | canon |
@@ -160,7 +179,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_fleksury_8_diskov_po_0_15_mm_core` — основной_элемент;
+- `часть_fleksury_8_diskov_po_0_15_mm_housing` — корпус;
+- `часть_fleksury_8_diskov_po_0_15_mm_connectors` — разъёмы;
+- `часть_fleksury_8_diskov_po_0_15_mm_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -174,7 +198,8 @@ scaling_type: количественный
 
 - `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Источники
 
@@ -188,12 +213,12 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_fleksury_8_diskov_po_0_15_mm["izdelie_fleksury_8_diskov_po_0_15_mm"]
-    ______fleksury_8_diskov_po_0_15_mm_core["часть_fleksury_8_diskov_po_0_15_mm_core"]
-    izdelie_fleksury_8_diskov_po_0_15_mm --> ______fleksury_8_diskov_po_0_15_mm_core
-    ______fleksury_8_diskov_po_0_15_mm_housing["часть_fleksury_8_diskov_po_0_15_mm_housing"]
-    izdelie_fleksury_8_diskov_po_0_15_mm --> ______fleksury_8_diskov_po_0_15_mm_housing
-    ______fleksury_8_diskov_po_0_15_mm_connectors["часть_fleksury_8_diskov_po_0_15_mm_connectors"]
-    izdelie_fleksury_8_diskov_po_0_15_mm --> ______fleksury_8_diskov_po_0_15_mm_connectors
-    ______fleksury_8_diskov_po_0_15_mm_mounting["часть_fleksury_8_diskov_po_0_15_mm_mounting"]
-    izdelie_fleksury_8_diskov_po_0_15_mm --> ______fleksury_8_diskov_po_0_15_mm_mounting
+    n1["часть_fleksury_8_diskov_po_0_15_mm_core"]
+    izdelie_fleksury_8_diskov_po_0_15_mm --> n1
+    n2["часть_fleksury_8_diskov_po_0_15_mm_housing"]
+    izdelie_fleksury_8_diskov_po_0_15_mm --> n2
+    n3["часть_fleksury_8_diskov_po_0_15_mm_connectors"]
+    izdelie_fleksury_8_diskov_po_0_15_mm --> n3
+    n4["часть_fleksury_8_diskov_po_0_15_mm_mounting"]
+    izdelie_fleksury_8_diskov_po_0_15_mm --> n4
 ```

@@ -18,10 +18,33 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
 материалы_частей:
   - часть: часть_dielektricheskie_elastomernye_datchiki_core
     материал: p_vdf-trfe-cfe
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_dielektricheskie_elastomernye_datchiki_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.15
+  - часть: часть_dielektricheskie_elastomernye_datchiki_connectors
+    материал: latun_c36000
+    доля_массы: 0.1
+  - часть: часть_dielektricheskie_elastomernye_datchiki_mounting
+    материал: uv-absorbing_pmma
+    доля_массы: 0.25
+наследуемые_материалы:
+  - материал: p_vdf-trfe-cfe
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_dielektricheskie_elastomernye_datchiki_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_dielektricheskie_elastomernye_datchiki_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_dielektricheskie_elastomernye_datchiki_connectors
+  - материал: uv-absorbing_pmma
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_dielektricheskie_elastomernye_datchiki_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,7 +75,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -75,7 +98,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_dielektricheskie_elastomernye_datchiki_core` — основной_элемент;
+- `часть_dielektricheskie_elastomernye_datchiki_housing` — корпус;
+- `часть_dielektricheskie_elastomernye_datchiki_connectors` — разъёмы;
+- `часть_dielektricheskie_elastomernye_datchiki_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -83,7 +111,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `p_vdf-trfe-cfe` → [`p_vdf-trfe-cfe`](../../../материалы/p_vdf-trfe-cfe.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `uv-absorbing_pmma` → [`uv-absorbing_pmma`](../../../материалы/uv-absorbing_pmma.md)
 
 ## Принцип работы
 
@@ -100,13 +131,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    dielektricheskie_ela["izdelie_dielektricheskie_elastomernye_datchiki"]
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_core"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_housing"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_connectors"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_mounting"]
-    dielektricheskie_ela --> dielektricheskie_elastome
+    izdelie_dielektricheskie_elastomernye_datchiki["izdelie_dielektricheskie_elastomernye_datchiki"]
+    n1["часть_dielektricheskie_elastomernye_datchiki_core"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n1
+    n2["часть_dielektricheskie_elastomernye_datchiki_housing"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n2
+    n3["часть_dielektricheskie_elastomernye_datchiki_connectors"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n3
+    n4["часть_dielektricheskie_elastomernye_datchiki_mounting"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n4
 ```

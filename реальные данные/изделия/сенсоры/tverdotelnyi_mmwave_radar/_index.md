@@ -19,10 +19,27 @@ id: izdelie_tverdotelnyi_mmwave_radar
 материалы_частей:
   - часть: часть_tverdotelnyi_mmwave_radar_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.3
   - часть: часть_tverdotelnyi_mmwave_radar_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_tverdotelnyi_mmwave_radar_connectors
+    материал: latun_c36000
+    доля_массы: 0.1
+  - часть: часть_tverdotelnyi_mmwave_radar_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.9
+    источники_частей:
+      - часть_tverdotelnyi_mmwave_radar_core
+      - часть_tverdotelnyi_mmwave_radar_housing
+      - часть_tverdotelnyi_mmwave_radar_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_tverdotelnyi_mmwave_radar_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_tverdotelnyi_mmwave_radar_core` — основной_элемент;
+- `часть_tverdotelnyi_mmwave_radar_housing` — корпус;
+- `часть_tverdotelnyi_mmwave_radar_connectors` — разъёмы;
+- `часть_tverdotelnyi_mmwave_radar_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    tverdotelnyi_mmwave_["izdelie_tverdotelnyi_mmwave_radar"]
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_core"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_housing"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_connectors"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_mounting"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
+    izdelie_tverdotelnyi_mmwave_radar["izdelie_tverdotelnyi_mmwave_radar"]
+    n1["часть_tverdotelnyi_mmwave_radar_core"]
+    izdelie_tverdotelnyi_mmwave_radar --> n1
+    n2["часть_tverdotelnyi_mmwave_radar_housing"]
+    izdelie_tverdotelnyi_mmwave_radar --> n2
+    n3["часть_tverdotelnyi_mmwave_radar_connectors"]
+    izdelie_tverdotelnyi_mmwave_radar --> n3
+    n4["часть_tverdotelnyi_mmwave_radar_mounting"]
+    izdelie_tverdotelnyi_mmwave_radar --> n4
 ```

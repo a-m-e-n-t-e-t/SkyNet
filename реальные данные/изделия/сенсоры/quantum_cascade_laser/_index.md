@@ -19,10 +19,35 @@ id: izdelie_quantum_cascade_laser
 материалы_частей:
   - часть: часть_quantum_cascade_laser_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    форма: корпуса_электроники
+    доля_массы: 0.4
   - часть: часть_quantum_cascade_laser_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.35
+  - часть: часть_quantum_cascade_laser_connectors
+    материал: latun_c36000
+    доля_массы: 0.1
+  - часть: часть_quantum_cascade_laser_mounting
+    материал: becu
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_quantum_cascade_laser_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_quantum_cascade_laser_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_quantum_cascade_laser_connectors
+  - материал: becu
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_quantum_cascade_laser_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +78,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +101,12 @@ Quantum Cascade Laser
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_quantum_cascade_laser_core` — основной_элемент;
+- `часть_quantum_cascade_laser_housing` — корпус;
+- `часть_quantum_cascade_laser_connectors` — разъёмы;
+- `часть_quantum_cascade_laser_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +114,10 @@ Quantum Cascade Laser
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -101,13 +134,13 @@ Quantum Cascade Laser
 
 ```mermaid
 graph TD
-    quantum_cascade_lase["izdelie_quantum_cascade_laser"]
-    quantum_cascade_laser_cor["часть_quantum_cascade_laser_core"]
-    quantum_cascade_lase --> quantum_cascade_laser_cor
-    quantum_cascade_laser_hou["часть_quantum_cascade_laser_housing"]
-    quantum_cascade_lase --> quantum_cascade_laser_hou
-    quantum_cascade_laser_con["часть_quantum_cascade_laser_connectors"]
-    quantum_cascade_lase --> quantum_cascade_laser_con
-    quantum_cascade_laser_mou["часть_quantum_cascade_laser_mounting"]
-    quantum_cascade_lase --> quantum_cascade_laser_mou
+    izdelie_quantum_cascade_laser["izdelie_quantum_cascade_laser"]
+    n1["часть_quantum_cascade_laser_core"]
+    izdelie_quantum_cascade_laser --> n1
+    n2["часть_quantum_cascade_laser_housing"]
+    izdelie_quantum_cascade_laser --> n2
+    n3["часть_quantum_cascade_laser_connectors"]
+    izdelie_quantum_cascade_laser --> n3
+    n4["часть_quantum_cascade_laser_mounting"]
+    izdelie_quantum_cascade_laser --> n4
 ```

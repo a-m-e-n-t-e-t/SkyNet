@@ -19,10 +19,27 @@ id: izdelie_flir_boson_640
 материалы_частей:
   - часть: часть_flir_boson_640_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.3
   - часть: часть_flir_boson_640_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_flir_boson_640_connectors
+    материал: becu
+    доля_массы: 0.1
+  - часть: часть_flir_boson_640_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.9
+    источники_частей:
+      - часть_flir_boson_640_core
+      - часть_flir_boson_640_housing
+      - часть_flir_boson_640_mounting
+  - материал: becu
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_flir_boson_640_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ FLIR Boson 640
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_flir_boson_640_core` — основной_элемент;
+- `часть_flir_boson_640_housing` — корпус;
+- `часть_flir_boson_640_connectors` — разъёмы;
+- `часть_flir_boson_640_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ FLIR Boson 640
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ FLIR Boson 640
 
 ```mermaid
 graph TD
-    flir_boson_640["izdelie_flir_boson_640"]
-    flir_boson_640_core["часть_flir_boson_640_core"]
-    flir_boson_640 --> flir_boson_640_core
-    flir_boson_640_housing["часть_flir_boson_640_housing"]
-    flir_boson_640 --> flir_boson_640_housing
-    flir_boson_640_connectors["часть_flir_boson_640_connectors"]
-    flir_boson_640 --> flir_boson_640_connectors
-    flir_boson_640_mounting["часть_flir_boson_640_mounting"]
-    flir_boson_640 --> flir_boson_640_mounting
+    izdelie_flir_boson_640["izdelie_flir_boson_640"]
+    n1["часть_flir_boson_640_core"]
+    izdelie_flir_boson_640 --> n1
+    n2["часть_flir_boson_640_housing"]
+    izdelie_flir_boson_640 --> n2
+    n3["часть_flir_boson_640_connectors"]
+    izdelie_flir_boson_640 --> n3
+    n4["часть_flir_boson_640_mounting"]
+    izdelie_flir_boson_640 --> n4
 ```

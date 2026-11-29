@@ -17,14 +17,22 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
 - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors
 - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting
 материалы_частей:
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
-  материал: copper
-  форма: шины_и_заземление
-  доля_массы: 0.45
-- часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
+    материал: copper
+    форма: шины_и_заземление
+    доля_массы: 0.45
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.398
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.12
+  - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting
+    материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    доля_массы: 0.032
 технологии_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
   технология: volochenie
@@ -39,26 +47,22 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: copper
-  суммарная_доля_массы: 0.9
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
-  форма: шины_и_заземление
-- материал: copper
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
-  форма: теплосъём_и_экранирование
-- материал: tedlar_pet
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
-  форма: tpt_классическая_двусторонняя
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing
-  форма: крепёж_и_монтажные_плиты
+  - материал: copper
+    форма: шины_и_заземление
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.518
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors
+  - материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    суммарная_доля_массы: 0.032
+    источники_частей:
+      - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -114,7 +118,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Shielded_cable
@@ -145,7 +149,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1, подсистема приводная_система). Дочерние части уровня 2: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core (жгут 250×180×45, декомпозирован на 4 ветки уровня 3: силовые провода, сигнальные провода, экранирующая оплётка, защитная обмотка), часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing (кожух 288×207×52), часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors (разъёмы 37.1×37.1×38), часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting (кронштейны 45×18×18).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core` — основной_элемент;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing` — корпус;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors` — разъёмы;
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -153,7 +162,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/copper.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -172,13 +183,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    opletku_iz_tokoprovo["izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov"]
-    opletku_iz_tokoprovodyasc["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core"]
-    opletku_iz_tokoprovo --> opletku_iz_tokoprovodyasc
-    opletku_iz_tokoprovodyasc["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing"]
-    opletku_iz_tokoprovo --> opletku_iz_tokoprovodyasc
-    opletku_iz_tokoprovodyasc["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors"]
-    opletku_iz_tokoprovo --> opletku_iz_tokoprovodyasc
-    opletku_iz_tokoprovodyasc["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting"]
-    opletku_iz_tokoprovo --> opletku_iz_tokoprovodyasc
+    izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov["izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov"]
+    n1["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_core"]
+    izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov --> n1
+    n2["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_housing"]
+    izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov --> n2
+    n3["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_connectors"]
+    izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov --> n3
+    n4["часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_mounting"]
+    izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov --> n4
 ```

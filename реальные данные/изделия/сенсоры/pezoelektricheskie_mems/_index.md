@@ -19,10 +19,30 @@ id: izdelie_pezoelektricheskie_mems
 материалы_частей:
   - часть: часть_pezoelektricheskie_mems_core
     материал: aln
-    доля_массы: 0.45
+    доля_массы: 0.25
   - часть: часть_pezoelektricheskie_mems_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_pezoelektricheskie_mems_connectors
+    материал: latun_c36000
+    доля_массы: 0.15
+  - часть: часть_pezoelektricheskie_mems_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: aln
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_pezoelektricheskie_mems_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_pezoelektricheskie_mems_housing
+      - часть_pezoelektricheskie_mems_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_pezoelektricheskie_mems_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_pezoelektricheskie_mems_core` — основной_элемент;
+- `часть_pezoelektricheskie_mems_housing` — корпус;
+- `часть_pezoelektricheskie_mems_connectors` — разъёмы;
+- `часть_pezoelektricheskie_mems_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `aln` → [`aln`](../../../материалы/aln.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    pezoelektricheskie_m["izdelie_pezoelektricheskie_mems"]
-    pezoelektricheskie_mems_c["часть_pezoelektricheskie_mems_core"]
-    pezoelektricheskie_m --> pezoelektricheskie_mems_c
-    pezoelektricheskie_mems_h["часть_pezoelektricheskie_mems_housing"]
-    pezoelektricheskie_m --> pezoelektricheskie_mems_h
-    pezoelektricheskie_mems_c["часть_pezoelektricheskie_mems_connectors"]
-    pezoelektricheskie_m --> pezoelektricheskie_mems_c
-    pezoelektricheskie_mems_m["часть_pezoelektricheskie_mems_mounting"]
-    pezoelektricheskie_m --> pezoelektricheskie_mems_m
+    izdelie_pezoelektricheskie_mems["izdelie_pezoelektricheskie_mems"]
+    n1["часть_pezoelektricheskie_mems_core"]
+    izdelie_pezoelektricheskie_mems --> n1
+    n2["часть_pezoelektricheskie_mems_housing"]
+    izdelie_pezoelektricheskie_mems --> n2
+    n3["часть_pezoelektricheskie_mems_connectors"]
+    izdelie_pezoelektricheskie_mems --> n3
+    n4["часть_pezoelektricheskie_mems_mounting"]
+    izdelie_pezoelektricheskie_mems --> n4
 ```

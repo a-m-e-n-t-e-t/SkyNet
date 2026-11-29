@@ -19,13 +19,44 @@ id: izdelie_coilgun
 материалы_частей:
   - часть: часть_coilgun_coil
     материал: copper
-    доля_массы: 0.38
+    доля_массы: 0.18
   - часть: часть_coilgun_capacitor_bank
     материал: aluminum_electrolytic
-    доля_массы: 0.36
+    доля_массы: 0.4
   - часть: часть_coilgun_barrel
-    материал: composite_material
+    материал: becu
     доля_массы: 0.09
+  - часть: часть_coilgun_switch
+    материал: al_6061-t6
+    доля_массы: 0.05
+  - часть: часть_coilgun_projectile
+    материал: stal_st3
+    доля_массы: 0.01
+  - часть: часть_coilgun_housing
+    материал: stal_st3
+    доля_массы: 0.27
+наследуемые_материалы:
+  - материал: copper
+    суммарная_доля_массы: 0.18
+    источники_частей:
+      - часть_coilgun_coil
+  - материал: aluminum_electrolytic
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_coilgun_capacitor_bank
+  - материал: becu
+    суммарная_доля_массы: 0.09
+    источники_частей:
+      - часть_coilgun_barrel
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_coilgun_switch
+  - материал: stal_st3
+    суммарная_доля_массы: 0.28
+    источники_частей:
+      - часть_coilgun_projectile
+      - часть_coilgun_housing
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -57,7 +88,7 @@ scaling_type: количественный
   V_снаряд_км_с: 3
   источник: Sandia coilgun research
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -80,7 +111,14 @@ Coilgun (электромагнитная катапульта) — рельсо
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_coilgun_coil` — катушка;
+- `часть_coilgun_capacitor_bank` — батарея_конденсаторов;
+- `часть_coilgun_barrel` — ствол;
+- `часть_coilgun_switch` — коммутатор;
+- `часть_coilgun_projectile` — снаряд;
+- `часть_coilgun_housing` — корпус.
 
 ## Используемые технологии
 
@@ -88,7 +126,11 @@ Coilgun (электромагнитная катапульта) — рельсо
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `aluminum_electrolytic` → [`aluminum_electrolytic`](../../../материалы/aluminum_electrolytic.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -105,17 +147,17 @@ Coilgun (электромагнитная катапульта) — рельсо
 
 ```mermaid
 graph TD
-    coilgun["izdelie_coilgun"]
-    coilgun_coil["часть_coilgun_coil"]
-    coilgun --> coilgun_coil
-    coilgun_capacitor_bank["часть_coilgun_capacitor_bank"]
-    coilgun --> coilgun_capacitor_bank
-    coilgun_barrel["часть_coilgun_barrel"]
-    coilgun --> coilgun_barrel
-    coilgun_switch["часть_coilgun_switch"]
-    coilgun --> coilgun_switch
-    coilgun_projectile["часть_coilgun_projectile"]
-    coilgun --> coilgun_projectile
-    coilgun_housing["часть_coilgun_housing"]
-    coilgun --> coilgun_housing
+    izdelie_coilgun["izdelie_coilgun"]
+    n1["часть_coilgun_coil"]
+    izdelie_coilgun --> n1
+    n2["часть_coilgun_capacitor_bank"]
+    izdelie_coilgun --> n2
+    n3["часть_coilgun_barrel"]
+    izdelie_coilgun --> n3
+    n4["часть_coilgun_switch"]
+    izdelie_coilgun --> n4
+    n5["часть_coilgun_projectile"]
+    izdelie_coilgun --> n5
+    n6["часть_coilgun_housing"]
+    izdelie_coilgun --> n6
 ```

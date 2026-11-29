@@ -19,12 +19,19 @@ id: izdelie_polyimide_fpc
   - часть: часть_polyimide_fpc_core
     материал: poliimid
     форма: подложка_fpc
-    доля_массы: 0.45
+    доля_массы: 0.7
   - часть: часть_polyimide_fpc_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
-
+    доля_массы: 0.06
+  - часть: часть_polyimide_fpc_connectors
+    материал: poliimid
+    форма: подложка_fpc
+    доля_массы: 0.2
+  - часть: часть_polyimide_fpc_mounting
+    материал: poliimid
+    форма: подложка_fpc
+    доля_массы: 0.04
 технологии_частей:
   - часть: часть_polyimide_fpc_core
     технология: himicheskoe_travlenie_mikrokanalov
@@ -42,15 +49,16 @@ id: izdelie_polyimide_fpc
 наследуемые_материалы:
   - материал: poliimid
     форма: подложка_fpc
-    суммарная_доля_массы: 0.45
+    суммарная_доля_массы: 0.94
     источники_частей:
       - часть_polyimide_fpc_core
+      - часть_polyimide_fpc_connectors
+      - часть_polyimide_fpc_mounting
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.06
     источники_частей:
       - часть_polyimide_fpc_housing
-
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -102,7 +110,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -125,7 +133,12 @@ Polyimide FPC
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Дочерние части: `часть_polyimide_fpc_core` (гибкая плата), `часть_polyimide_fpc_housing` (корпус), `часть_polyimide_fpc_connectors` (разъёмы), `часть_polyimide_fpc_mounting` (крепёж).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_polyimide_fpc_core` — основной_элемент;
+- `часть_polyimide_fpc_housing` — корпус;
+- `часть_polyimide_fpc_connectors` — разъёмы;
+- `часть_polyimide_fpc_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -133,7 +146,8 @@ Polyimide FPC
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `poliimid` (форма: подложка_fpc) → [`poliimid`](../../../материалы/poliimid.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -150,13 +164,13 @@ Polyimide FPC
 
 ```mermaid
 graph TD
-    polyimide_fpc["izdelie_polyimide_fpc"]
-    polyimide_fpc_core["часть_polyimide_fpc_core"]
-    polyimide_fpc --> polyimide_fpc_core
-    polyimide_fpc_housing["часть_polyimide_fpc_housing"]
-    polyimide_fpc --> polyimide_fpc_housing
-    polyimide_fpc_connectors["часть_polyimide_fpc_connectors"]
-    polyimide_fpc --> polyimide_fpc_connectors
-    polyimide_fpc_mounting["часть_polyimide_fpc_mounting"]
-    polyimide_fpc --> polyimide_fpc_mounting
+    izdelie_polyimide_fpc["izdelie_polyimide_fpc"]
+    n1["часть_polyimide_fpc_core"]
+    izdelie_polyimide_fpc --> n1
+    n2["часть_polyimide_fpc_housing"]
+    izdelie_polyimide_fpc --> n2
+    n3["часть_polyimide_fpc_connectors"]
+    izdelie_polyimide_fpc --> n3
+    n4["часть_polyimide_fpc_mounting"]
+    izdelie_polyimide_fpc --> n4
 ```

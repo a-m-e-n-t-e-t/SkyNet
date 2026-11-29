@@ -19,10 +19,27 @@ id: izdelie_event_cameras
 материалы_частей:
   - часть: часть_event_cameras_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.4
   - часть: часть_event_cameras_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.35
+  - часть: часть_event_cameras_connectors
+    материал: becu
+    доля_массы: 0.1
+  - часть: часть_event_cameras_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.9
+    источники_частей:
+      - часть_event_cameras_core
+      - часть_event_cameras_housing
+      - часть_event_cameras_mounting
+  - материал: becu
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_event_cameras_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ event cameras, DVS
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_event_cameras_core` — основной_элемент;
+- `часть_event_cameras_housing` — корпус;
+- `часть_event_cameras_connectors` — разъёмы;
+- `часть_event_cameras_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ event cameras, DVS
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ event cameras, DVS
 
 ```mermaid
 graph TD
-    event_cameras["izdelie_event_cameras"]
-    event_cameras_core["часть_event_cameras_core"]
-    event_cameras --> event_cameras_core
-    event_cameras_housing["часть_event_cameras_housing"]
-    event_cameras --> event_cameras_housing
-    event_cameras_connectors["часть_event_cameras_connectors"]
-    event_cameras --> event_cameras_connectors
-    event_cameras_mounting["часть_event_cameras_mounting"]
-    event_cameras --> event_cameras_mounting
+    izdelie_event_cameras["izdelie_event_cameras"]
+    n1["часть_event_cameras_core"]
+    izdelie_event_cameras --> n1
+    n2["часть_event_cameras_housing"]
+    izdelie_event_cameras --> n2
+    n3["часть_event_cameras_connectors"]
+    izdelie_event_cameras --> n3
+    n4["часть_event_cameras_mounting"]
+    izdelie_event_cameras --> n4
 ```

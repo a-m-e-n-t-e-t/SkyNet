@@ -19,28 +19,23 @@ id: izdelie_svobodnoporshnevoi_stirling
 материалы_частей:
   - часть: часть_svobodnoporshnevoi_stirling_heater
     материал: inconel_718
-    форма: газотурбинные_двигатели
-    доля_массы: 0.19
+    доля_массы: 0.22
   - часть: часть_svobodnoporshnevoi_stirling_regenerator
     материал: ss_316l
-    форма: a316l_низкоуглеродистая
-    доля_массы: 0.1
+    доля_массы: 0.06
   - часть: часть_svobodnoporshnevoi_stirling_cooler
     материал: ss_aisi_304
-    форма: оборудование_химической_и_пищевой_обработки
-    доля_массы: 0.2
+    доля_массы: 0.12
   - часть: часть_svobodnoporshnevoi_stirling_piston
     материал: al_6061-t6
-    форма: силовые_элементы_конструкций
-    доля_массы: 0.27
+    доля_массы: 0.12
   - часть: часть_svobodnoporshnevoi_stirling_alternator
     материал: ndfeb
     форма: роторы_ev_и_промышленных_двигателей
-    доля_массы: 0.24
+    доля_массы: 0.18
   - часть: часть_svobodnoporshnevoi_stirling_gas_spring
     материал: ss_aisi_304
-    форма: криогенные_сосуды_и_конструкции
-    доля_массы: 0.2
+    доля_массы: 0.3
 технологии_частей:
   - часть: часть_svobodnoporshnevoi_stirling_heater
     технология: ebw
@@ -82,25 +77,25 @@ id: izdelie_svobodnoporshnevoi_stirling
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: inconel_718
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.22
     источники_частей:
       - часть_svobodnoporshnevoi_stirling_heater
   - материал: ss_316l
-    суммарная_доля_массы: 0.1
+    суммарная_доля_массы: 0.06
     источники_частей:
       - часть_svobodnoporshnevoi_stirling_regenerator
   - материал: ss_aisi_304
-    суммарная_доля_массы: 0.4
+    суммарная_доля_массы: 0.42
     источники_частей:
       - часть_svobodnoporshnevoi_stirling_cooler
       - часть_svobodnoporshnevoi_stirling_gas_spring
   - материал: al_6061-t6
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.12
     источники_частей:
       - часть_svobodnoporshnevoi_stirling_piston
   - материал: ndfeb
     форма: роторы_ev_и_промышленных_двигателей
-    суммарная_доля_массы: 0.24
+    суммарная_доля_массы: 0.18
     источники_частей:
       - часть_svobodnoporshnevoi_stirling_alternator
 scaling_type: количественный
@@ -163,7 +158,7 @@ scaling_type: количественный
   примечание_тепло_баланс: 'выработка_тепла_W — тепловая мощность, отводимая машиной: при номинале 500 Вт эл. и КПД ~30 % тепловой вход ~1.7 кВт, отвод ~1 кВт; узлы внутреннего тепловыделения не имеют — источник тепла внешний (горелка/солнечный концентратор/резистивный нагреватель)'
   источник: 'NASA TM-83471 (RE-1000, Sunpower Inc.); Qiu & Solomon 2018 (IntechOpen)'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -185,19 +180,19 @@ scaling_type: количественный
 | КПД (тепло → электричество) | ~30 | % | Qiu & Solomon 2018 (IntechOpen) |
 | температура нагревателя | 650 | °C | NASA TM-83471 (RE-1000) |
 | рабочее тело / давление / частота | гелий / 7 МПа / 30 Гц | — | NASA TM-83471 (RE-1000) |
-| масса | 10 (диапазон 1–50) | kg | canon |
+| масса | 10 | kg | canon |
 | габариты (Д×Ш×В) | 300×200×300 | mm | вертикальная компоновка: охладитель 276 мм + heater head; ΣV детей×1.15 учтён (обоснование_габаритов) |
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Шесть дочерних частей:
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-- `часть_svobodnoporshnevoi_stirling_heater` — нагреватель (heater head, 34 трубки Inconel 718)
-- `часть_svobodnoporshnevoi_stirling_regenerator` — регенератор (кольцевая матрица ss_316l)
-- `часть_svobodnoporshnevoi_stirling_cooler` — охладитель (референс Sunpower CryoTel GT)
-- `часть_svobodnoporshnevoi_stirling_piston` — рабочий поршень (газовые подшипники)
-- `часть_svobodnoporshnevoi_stirling_alternator` — линейный альтернатор (NdFeB, moving-magnet)
-- `часть_svobodnoporshnevoi_stirling_gas_spring` — газовая пружина (bounce space)
+- `часть_svobodnoporshnevoi_stirling_heater` — нагреватель;
+- `часть_svobodnoporshnevoi_stirling_regenerator` — регенератор;
+- `часть_svobodnoporshnevoi_stirling_cooler` — охладитель;
+- `часть_svobodnoporshnevoi_stirling_piston` — поршень;
+- `часть_svobodnoporshnevoi_stirling_alternator` — генератор;
+- `часть_svobodnoporshnevoi_stirling_gas_spring` — газовая_пружина.
 
 ## Используемые технологии
 
@@ -205,12 +200,11 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `inconel_718` — трубки нагревателя и силовой поршень (ASTM B637 / AMS 5662)
-- `ss_316l` — матрица регенератора (случайноволокнистый войлок Bekaert Bekipor)
-- `ss_aisi_304` — герметичные корпуса охладителя и газовой пружины
-- `al_6061-t6` — поршень (низкая плотность)
-- `ndfeb` — магниты линейного альтернатора
-- `copper` — катушка альтернатора
+- `inconel_718` → [`inconel_718`](../../../материалы/inconel_718.md)
+- `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ndfeb` (форма: роторы_ev_и_промышленных_двигателей) → [`ndfeb`](../../../материалы/ndfeb.md)
 
 ## Принцип работы
 
@@ -232,17 +226,17 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    svobodnoporshnevoi_s["izdelie_svobodnoporshnevoi_stirling"]
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_heater"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_regenerator"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_cooler"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_piston"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_alternator"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
-    svobodnoporshnevoi_stirli["часть_svobodnoporshnevoi_stirling_gas_spring"]
-    svobodnoporshnevoi_s --> svobodnoporshnevoi_stirli
+    izdelie_svobodnoporshnevoi_stirling["izdelie_svobodnoporshnevoi_stirling"]
+    n1["часть_svobodnoporshnevoi_stirling_heater"]
+    izdelie_svobodnoporshnevoi_stirling --> n1
+    n2["часть_svobodnoporshnevoi_stirling_regenerator"]
+    izdelie_svobodnoporshnevoi_stirling --> n2
+    n3["часть_svobodnoporshnevoi_stirling_cooler"]
+    izdelie_svobodnoporshnevoi_stirling --> n3
+    n4["часть_svobodnoporshnevoi_stirling_piston"]
+    izdelie_svobodnoporshnevoi_stirling --> n4
+    n5["часть_svobodnoporshnevoi_stirling_alternator"]
+    izdelie_svobodnoporshnevoi_stirling --> n5
+    n6["часть_svobodnoporshnevoi_stirling_gas_spring"]
+    izdelie_svobodnoporshnevoi_stirling --> n6
 ```

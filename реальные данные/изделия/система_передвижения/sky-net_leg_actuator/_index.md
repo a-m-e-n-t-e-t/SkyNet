@@ -17,22 +17,22 @@ id: izdelie_SkyNet-LegActuator
 - часть_SkyNet-LegActuator_ankle
 - часть_SkyNet-LegActuator_mounting
 материалы_частей:
-- часть: часть_SkyNet-LegActuator_hip
-  материал: al_6061-t6
-  доля_массы: 0.35
-  форма: силовые_элементы_конструкций
-- часть: часть_SkyNet-LegActuator_knee
-  материал: ti-6al-4v
-  доля_массы: 0.3
-  форма: планер_и_космические_изделия
-- часть: часть_SkyNet-LegActuator_ankle
-  материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.25
-- часть: часть_SkyNet-LegActuator_mounting
-  материал: ss_aisi_304
-  доля_массы: 0.1
-  форма: крепёж_пружины_холоднодеформ
+  - часть: часть_SkyNet-LegActuator_hip
+    материал: copper
+    форма: обмотки_электрических_машин
+    доля_массы: 0.35
+  - часть: часть_SkyNet-LegActuator_knee
+    материал: copper
+    форма: обмотки_электрических_машин
+    доля_массы: 0.3
+  - часть: часть_SkyNet-LegActuator_ankle
+    материал: copper
+    форма: обмотки_электрических_машин
+    доля_массы: 0.25
+  - часть: часть_SkyNet-LegActuator_mounting
+    материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    доля_массы: 0.1
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -63,7 +63,7 @@ scaling_type: количественный
   пиковый_момент_Нм: 220
   тип_привода: BLDC + harmonic drive
 дата_создания: 2026-11-05
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Humanoid_robot
@@ -94,48 +94,18 @@ scaling_type: количественный
   - материал: ss_aisi_304
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 1.5
-  источники_частей:
-  - часть_SkyNet-LegActuator_hip
-  - часть_SkyNet-LegActuator_knee
-  - часть_SkyNet-LegActuator_ankle
-  форма: корпуса_электроники
-- материал: copper
-  суммарная_доля_массы: 0.9
-  источники_частей:
-  - часть_SkyNet-LegActuator_hip
-  - часть_SkyNet-LegActuator_knee
-  - часть_SkyNet-LegActuator_ankle
-  форма: обмотки_электрических_машин
-- материал: 100cr6
-  суммарная_доля_массы: 0.9
-  источники_частей:
-  - часть_SkyNet-LegActuator_hip
-  - часть_SkyNet-LegActuator_knee
-  - часть_SkyNet-LegActuator_ankle
-  форма: подшипники_качения
-- материал: spring_steel
-  суммарная_доля_массы: 0.65
-  источники_частей:
-  - часть_SkyNet-LegActuator_hip
-  - часть_SkyNet-LegActuator_knee
-  форма: a229_маслоотпущенная
-- материал: ti-6al-4v
-  суммарная_доля_массы: 0.3
-  источники_частей:
-  - часть_SkyNet-LegActuator_knee
-  форма: планер_и_космические_изделия
-- материал: spring_steel
-  суммарная_доля_массы: 0.25
-  источники_частей:
-  - часть_SkyNet-LegActuator_ankle
-  форма: a228_музыкальная_проволока
-- материал: ss_aisi_304
-  суммарная_доля_массы: 0.1
-  источники_частей:
-  - часть_SkyNet-LegActuator_mounting
-  форма: крепёж_пружины_холоднодеформ
+  - материал: copper
+    форма: обмотки_электрических_машин
+    суммарная_доля_массы: 0.9
+    источники_частей:
+      - часть_SkyNet-LegActuator_hip
+      - часть_SkyNet-LegActuator_knee
+      - часть_SkyNet-LegActuator_ankle
+  - материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_SkyNet-LegActuator_mounting
 масштабируемость:
   режим: квантуемая
   параметры:
@@ -159,6 +129,7 @@ scaling_type: количественный
   - часть_SkyNet-LegActuator_hip (al_6061-t6 hip joint — критическая механика)
   - часть_SkyNet-LegActuator_knee (ti-6al-4v knee joint — high-strength)
 ---
+
 ## Описание
 
 Гуманоидный нога-привод (leg actuator assembly): модуль из 3 сочленений (тазобедренное hip, коленное knee, голеностопное ankle) с BLDC-моторами + harmonic-drive редукторами, формирующий одну ногу гуманоидной платформы класса Atlas/Optimus. Аналог энергоблока SkyNet-гуманоидов (T700/T900/T950/TRIP): 6 степеней свободы на ногу, пиковый момент 220 Нм на hip, работа до 4 часов от батарейного рюкзака. Envelope модуля 380×180×120 мм, масса 3.5 кг (пара ног — 7 кг из ~75 кг корпуса робота).
@@ -171,7 +142,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_передвижения | — | canon |
 | подтип | привод_конечности | — | canon |
-| масса | 1.5–6.0 (номинал 3.5) | kg | canon |
+| масса | 3.5 | kg | canon |
 | габариты (Д×Ш×В) | 380×180×120 | mm | canon |
 | выработка энергии | 0–0 | W | canon |
 | выработка тепла | 50–800 | W | canon |
@@ -185,20 +156,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие уровня 1, состоит из 4 дочерних частей (hip, knee, ankle, mounting). Каждое сочленение — отдельныйservo-узел; mounting-часть включает интерфейс к тазовому/стопному фланцам.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-```mermaid
-graph TD
-    izdelie_SkyNet-LegActuator["izdelie_SkyNet-LegActuator"]
-    hip["часть_SkyNet-LegActuator_hip"]
-    izdelie_SkyNet-LegActuator --> hip
-    knee["часть_SkyNet-LegActuator_knee"]
-    izdelie_SkyNet-LegActuator --> knee
-    ankle["часть_SkyNet-LegActuator_ankle"]
-    izdelie_SkyNet-LegActuator --> ankle
-    la_mounting["часть_SkyNet-LegActuator_mounting"]
-    izdelie_SkyNet-LegActuator --> la_mounting
-```
+- `часть_SkyNet-LegActuator_hip` — привод_конечности;
+- `часть_SkyNet-LegActuator_knee` — привод_конечности;
+- `часть_SkyNet-LegActuator_ankle` — привод_конечности;
+- `часть_SkyNet-LegActuator_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -210,11 +173,8 @@ graph TD
 
 ## Используемые материалы
 
-- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `copper` (форма: обмотки_электрических_машин) → [`copper`](../../../материалы/copper.md)
 - `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
-
 
 ## Источники
 
@@ -227,13 +187,13 @@ graph TD
 
 ```mermaid
 graph TD
-    izdelie_SkyNet_LegActuator["izdelie_SkyNet-LegActuator"]
-    ______SkyNet_LegActuator_hip["часть_SkyNet-LegActuator_hip"]
-    izdelie_SkyNet_LegActuator --> ______SkyNet_LegActuator_hip
-    ______SkyNet_LegActuator_knee["часть_SkyNet-LegActuator_knee"]
-    izdelie_SkyNet_LegActuator --> ______SkyNet_LegActuator_knee
-    ______SkyNet_LegActuator_ankle["часть_SkyNet-LegActuator_ankle"]
-    izdelie_SkyNet_LegActuator --> ______SkyNet_LegActuator_ankle
-    ______SkyNet_LegActuator_mounting["часть_SkyNet-LegActuator_mounting"]
-    izdelie_SkyNet_LegActuator --> ______SkyNet_LegActuator_mounting
+    izdelie_SkyNet-LegActuator["izdelie_SkyNet-LegActuator"]
+    n1["часть_SkyNet-LegActuator_hip"]
+    izdelie_SkyNet-LegActuator --> n1
+    n2["часть_SkyNet-LegActuator_knee"]
+    izdelie_SkyNet-LegActuator --> n2
+    n3["часть_SkyNet-LegActuator_ankle"]
+    izdelie_SkyNet-LegActuator --> n3
+    n4["часть_SkyNet-LegActuator_mounting"]
+    izdelie_SkyNet-LegActuator --> n4
 ```

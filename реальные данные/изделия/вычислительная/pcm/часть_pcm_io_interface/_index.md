@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
+  масса_kg: 0.002
   доля_массы_родителя: 0.2
   габариты_mm:
     l: 1.5
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.st.com/content/st_com/en/about/innovation-and-technology/pcm.html
@@ -55,7 +55,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | I/O | — | canon |
-| масса | 0.001 | kg | STMicroelectronics embedded PCM technology (18 nm FD-SOI ePCM) |
+| масса | 0.002 | kg | STMicroelectronics embedded PCM technology (18 nm FD-SOI ePCM) |
 | доля массы родителя | 0.2 | — | canon |
 | габариты (Д×Ш×В) | 1.5×1.5×0.5 | mm | STMicroelectronics embedded PCM technology (18 nm FD-SOI ePCM) |
 | выработка энергии | 0 | W | canon |
@@ -72,7 +72,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `si` → [`si.md`](../../../../материалы/si.md)
+- `si` → [`si`](../../../../материалы/si.md)
 
 ## Источники
 

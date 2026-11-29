@@ -19,10 +19,30 @@ id: izdelie_flat-face_couplings_iso_16028
 материалы_частей:
   - часть: часть_flat-face_couplings_iso_16028_core
     материал: stal_st3
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_flat-face_couplings_iso_16028_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.255
+  - часть: часть_flat-face_couplings_iso_16028_connectors
+    материал: latun_c36000
+    доля_массы: 0.045
+  - часть: часть_flat-face_couplings_iso_16028_mounting
+    материал: stal_st3
+    доля_массы: 0.2
+наследуемые_материалы:
+  - материал: stal_st3
+    суммарная_доля_массы: 0.7
+    источники_частей:
+      - часть_flat-face_couplings_iso_16028_core
+      - часть_flat-face_couplings_iso_16028_mounting
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.255
+    источники_частей:
+      - часть_flat-face_couplings_iso_16028_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.045
+    источники_частей:
+      - часть_flat-face_couplings_iso_16028_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -70,7 +90,7 @@ scaling_type: количественный
     нагрузка цикла перекачки: мгновенно 83-150 Вт при скважности 3-6% даёт
     5 Вт среднее).
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://summit-hydraulics.com/product/flat-face-hydraulic-quick-connect-female-coupler-1-2-npt-thread-iso-16028/
@@ -97,7 +117,12 @@ Flat-face couplings ISO 16028
 
 ## Состав
 
-Узел верхнего уровня, 4 части: муфтовый блок — плоскостыковые быстроразъёмы с плоскими клапанами (`часть_flat-face_couplings_iso_16028_core`, 0.25 кг), кожух муфты (`часть_flat-face_couplings_iso_16028_housing`, 0.225 кг), электрическая обвязка M12 5-контактный (`часть_flat-face_couplings_iso_16028_connectors`, 0.045 кг), плита-ложе крепления (`часть_flat-face_couplings_iso_16028_mounting`, 0.02 кг).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_flat-face_couplings_iso_16028_core` — основной_элемент;
+- `часть_flat-face_couplings_iso_16028_housing` — корпус;
+- `часть_flat-face_couplings_iso_16028_connectors` — разъёмы;
+- `часть_flat-face_couplings_iso_16028_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -105,7 +130,9 @@ Flat-face couplings ISO 16028
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -124,13 +151,13 @@ Flat-face couplings ISO 16028
 
 ```mermaid
 graph TD
-    flat-face_couplings_["izdelie_flat-face_couplings_iso_16028"]
-    flat-face_couplings_iso_1["часть_flat-face_couplings_iso_16028_core"]
-    flat-face_couplings_ --> flat-face_couplings_iso_1
-    flat-face_couplings_iso_1["часть_flat-face_couplings_iso_16028_housing"]
-    flat-face_couplings_ --> flat-face_couplings_iso_1
-    flat-face_couplings_iso_1["часть_flat-face_couplings_iso_16028_connectors"]
-    flat-face_couplings_ --> flat-face_couplings_iso_1
-    flat-face_couplings_iso_1["часть_flat-face_couplings_iso_16028_mounting"]
-    flat-face_couplings_ --> flat-face_couplings_iso_1
+    izdelie_flat-face_couplings_iso_16028["izdelie_flat-face_couplings_iso_16028"]
+    n1["часть_flat-face_couplings_iso_16028_core"]
+    izdelie_flat-face_couplings_iso_16028 --> n1
+    n2["часть_flat-face_couplings_iso_16028_housing"]
+    izdelie_flat-face_couplings_iso_16028 --> n2
+    n3["часть_flat-face_couplings_iso_16028_connectors"]
+    izdelie_flat-face_couplings_iso_16028 --> n3
+    n4["часть_flat-face_couplings_iso_16028_mounting"]
+    izdelie_flat-face_couplings_iso_16028 --> n4
 ```

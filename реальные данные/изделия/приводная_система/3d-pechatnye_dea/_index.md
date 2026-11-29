@@ -17,18 +17,22 @@ id: izdelie_3d-pechatnye_dea
 - часть_3d-pechatnye_dea_connectors
 - часть_3d-pechatnye_dea_mounting
 материалы_частей:
-- часть: часть_3d-pechatnye_dea_core
-  материал: silikon_40_50_shore_a
-  доля_массы: 0.45
-  форма: диэлектрик_3d_печатных_dea
-- часть: часть_3d-pechatnye_dea_housing
-  материал: neilon_6_66
-  доля_массы: 0.27
-  форма: connector_housing
-- часть: часть_3d-pechatnye_dea_connectors
-  материал: becu
-  доля_массы: 0.05
-  форма: разъёмы_и_контакты
+  - часть: часть_3d-pechatnye_dea_core
+    материал: silikon_40_50_shore_a
+    форма: диэлектрик_3d_печатных_dea
+    доля_массы: 0.6
+  - часть: часть_3d-pechatnye_dea_housing
+    материал: neilon_6_66
+    форма: connector_housing
+    доля_массы: 0.15
+  - часть: часть_3d-pechatnye_dea_connectors
+    материал: becu
+    форма: разъёмы_и_контакты
+    доля_массы: 0.05
+  - часть: часть_3d-pechatnye_dea_mounting
+    материал: neilon_6_66
+    форма: connector_housing
+    доля_массы: 0.2
 технологии_частей:
 - часть: часть_3d-pechatnye_dea_core
   технология: 3d_pechat_silikona
@@ -78,25 +82,26 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 наследуемые_материалы:
-- материал: silikon_40_50_shore_a
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_3d-pechatnye_dea_core
-  форма: диэлектрик_3d_печатных_dea
-- материал: neilon_6_66
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_3d-pechatnye_dea_housing
-  форма: connector_housing
-- материал: becu
-  суммарная_доля_массы: 0.05
-  источники_частей:
-  - часть_3d-pechatnye_dea_connectors
-  форма: разъёмы_и_контакты
+  - материал: silikon_40_50_shore_a
+    форма: диэлектрик_3d_печатных_dea
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_3d-pechatnye_dea_core
+  - материал: neilon_6_66
+    форма: connector_housing
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_3d-pechatnye_dea_housing
+      - часть_3d-pechatnye_dea_mounting
+  - материал: becu
+    форма: разъёмы_и_контакты
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_3d-pechatnye_dea_connectors
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -152,7 +157,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_3d-pechatnye_dea_core` — основной_элемент;
+- `часть_3d-pechatnye_dea_housing` — корпус;
+- `часть_3d-pechatnye_dea_connectors` — разъёмы;
+- `часть_3d-pechatnye_dea_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -160,7 +170,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `silikon_40_50_shore_a` (форма: диэлектрик_3d_печатных_dea) → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
+- `neilon_6_66` (форма: connector_housing) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -177,13 +189,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    3d-pechatnye_dea["izdelie_3d-pechatnye_dea"]
-    3d-pechatnye_dea_core["часть_3d-pechatnye_dea_core"]
-    3d-pechatnye_dea --> 3d-pechatnye_dea_core
-    3d-pechatnye_dea_housing["часть_3d-pechatnye_dea_housing"]
-    3d-pechatnye_dea --> 3d-pechatnye_dea_housing
-    3d-pechatnye_dea_connecto["часть_3d-pechatnye_dea_connectors"]
-    3d-pechatnye_dea --> 3d-pechatnye_dea_connecto
-    3d-pechatnye_dea_mounting["часть_3d-pechatnye_dea_mounting"]
-    3d-pechatnye_dea --> 3d-pechatnye_dea_mounting
+    izdelie_3d-pechatnye_dea["izdelie_3d-pechatnye_dea"]
+    n1["часть_3d-pechatnye_dea_core"]
+    izdelie_3d-pechatnye_dea --> n1
+    n2["часть_3d-pechatnye_dea_housing"]
+    izdelie_3d-pechatnye_dea --> n2
+    n3["часть_3d-pechatnye_dea_connectors"]
+    izdelie_3d-pechatnye_dea --> n3
+    n4["часть_3d-pechatnye_dea_mounting"]
+    izdelie_3d-pechatnye_dea --> n4
 ```

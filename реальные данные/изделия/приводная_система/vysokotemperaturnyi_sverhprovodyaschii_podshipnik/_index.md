@@ -18,21 +18,20 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing
 материалы_частей:
   - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-    материал: ybco_bulk
-    форма: магнитный_подвес_hts_подшипник
-    доля_массы: 0.285
+    материал: ybco
+    доля_массы: 0.05
   - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
     материал: ndfeb
-    форма: магнитные_подшипники_и_левитация
-    доля_массы: 0.38
+    доля_массы: 0.3
   - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
-    материал: stainless_steel_316
-    форма: a316l_низкоуглеродистая
-    доля_массы: 0.38
+    материал: ss_aisi_304
+    доля_массы: 0.35
   - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
-    материал: titanium_alloy
-    форма: авиационные_двигатели_компрессоры
-    доля_массы: 0.095
+    материал: ss_aisi_304
+    доля_массы: 0.12
+  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing
+    материал: al_6061-t6
+    доля_массы: 0.18
 технологии_частей:
   - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
     технология: tverdofaznyi_sintez
@@ -62,18 +61,22 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: ybco
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.05
     источники_частей:
       - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
   - материал: ndfeb
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
   - материал: ss_aisi_304
-    суммарная_доля_массы: 0.475
+    суммарная_доля_массы: 0.47
     источники_частей:
       - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
       - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.18
+    источники_частей:
+      - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -108,7 +111,7 @@ scaling_type: количественный
   обоснование_габаритов: 'сборочная огибающая: корпус (housing) 180×180×120 мм — внутри криостат 170×170×90 мм и магнитная пара ротор Ø150/статор 30×30×15; в плане 220×220 мм = корпус 180×180 + монтажный фланец с болтами и криогенными магистралями заливки LN2 (по 20 мм на сторону корпуса); по высоте 200 мм = корпус 120 + верхний выступ вала Ø42 мм (вал 42×42×150 мм частично выходит из корпуса для соединения с приводом) + сервисный зазор датчиков положения; V=220×220×200=9 680 000 мм³ ≥ ΣV детей×1.15=8 946 540 мм³ (ΣV детей=7 779 600 мм³ — криостат 2 601 000 + housing 3 888 000 + hts_element 13 500 + magnet 1 012 500 + shaft 264 600), запас +8.2 %; оси: l 220≥180, w 220≥180, h 200≥150'
   источник: Boeing HTS bearing research
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -135,13 +138,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части (уровень 2):
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element` — массивный YBCO-статор 30×30×15 мм (гистерезисные/вихревые потери 0.3 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — сегментированный NdFeB-ротор Ø150/Ø90×45 мм (пассивный, 0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat` — вакуумный LN2-криостат 170×170×90 мм (статический теплоприток 1.0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft` — вал (пассивный, 0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing` — корпус (пассивный, 0 Вт)
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element` — YBCO_элемент;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — магнит_ротор;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat` — криостат;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft` — вал;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing` — корпус.
 
 ## Используемые технологии
 
@@ -154,7 +157,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ybco` → [`ybco`](../../../материалы/ybco.md)
+- `ndfeb` → [`ndfeb`](../../../материалы/ndfeb.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -177,15 +183,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    vysokotemperaturnyi_["izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik"]
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik["izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik"]
+    n1["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n1
+    n2["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n2
+    n3["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n3
+    n4["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n4
+    n5["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n5
 ```

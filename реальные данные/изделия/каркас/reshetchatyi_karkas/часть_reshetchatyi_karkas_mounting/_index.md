@@ -27,8 +27,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 2.12
-  доля_массы_родителя: 0.042
+  масса_kg: 15
+  доля_массы_родителя: 0.3
   габариты_mm:
     l: 150
     w: 150
@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.lfspaceframe.com/news/construction-of-steel-space-frame-support-nodes
@@ -76,8 +76,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | каркас | — | canon |
 | подтип | крепёж | — | canon |
-| масса | 2.12 | kg | LF Space Frame — Construction of Steel Space Frame Support Nodes (закладные анкеры, опорная пластина); расчётный пример base plate 300×300×20 с 4×M24×500 (Base Plate and Anchor Bolt Design) масштабирован под номинал каркаса 50 кг |
-| доля массы родителя | 0.042 | — | оценка |
+| масса | 15 | kg | LF Space Frame — Construction of Steel Space Frame Support Nodes (закладные анкеры, опорная пластина); расчётный пример base plate 300×300×20 с 4×M24×500 (Base Plate and Anchor Bolt Design) масштабирован под номинал каркаса 50 кг |
+| доля массы родителя | 0.3 | — | оценка |
 | габариты (Д×Ш×В) | 150×150×12 | mm | LF Space Frame — Construction of Steel Space Frame Support Nodes (закладные анкеры, опорная пластина); расчётный пример base plate 300×300×20 с 4×M24×500 (Base Plate and Anchor Bolt Design) масштабирован под номинал каркаса 50 кг |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0 | W | canon |
@@ -93,7 +93,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `stal_st3` → [`stal_st3.md`](../../../../материалы/stal_st3.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../../материалы/stal_st3.md)
 
 ## Источники
 

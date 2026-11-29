@@ -19,15 +19,40 @@ id: izdelie_granatomet_m320
   - часть: часть_granatomet_m320_core
     материал: al_6061-t6
     форма: силовые_элементы_конструкций
-    доля_массы: 0.06
+    доля_массы: 0.6
   - часть: часть_granatomet_m320_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
+    доля_массы: 0.22
   - часть: часть_granatomet_m320_connectors
     материал: becu
     форма: разъёмы_и_контакты
-    доля_массы: 0.0025
+    доля_массы: 0.03
+  - часть: часть_granatomet_m320_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_granatomet_m320_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.22
+    источники_частей:
+      - часть_granatomet_m320_housing
+  - материал: becu
+    форма: разъёмы_и_контакты
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_granatomet_m320_connectors
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_granatomet_m320_mounting
 технологии_частей:
   - часть: часть_granatomet_m320_core
     технология: frezervanie_chpu
@@ -99,7 +124,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://en.wikipedia.org/wiki/M320_Grenade_Launcher_Module
 источник_дата: 2026-11-07
@@ -125,7 +150,12 @@ M320 Grenade Launcher Module (GLM) — однозарядный 40×46mm SR на
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части: `часть_granatomet_m320_core` (ствол/приёмник/УСМ), `часть_granatomet_m320_housing` (корпус с рукоятью), `часть_granatomet_m320_connectors` (разъёмы), `часть_granatomet_m320_mounting` (крепление).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_granatomet_m320_core` — основной_элемент;
+- `часть_granatomet_m320_housing` — корпус;
+- `часть_granatomet_m320_connectors` — разъёмы;
+- `часть_granatomet_m320_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -135,7 +165,10 @@ M320 Grenade Launcher Module (GLM) — однозарядный 40×46mm SR на
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -158,13 +191,13 @@ M320 Grenade Launcher Module (GLM) — однозарядный 40×46mm SR на
 
 ```mermaid
 graph TD
-    granatomet_m320["izdelie_granatomet_m320"]
-    granatomet_m320_core["часть_granatomet_m320_core"]
-    granatomet_m320 --> granatomet_m320_core
-    granatomet_m320_housing["часть_granatomet_m320_housing"]
-    granatomet_m320 --> granatomet_m320_housing
-    granatomet_m320_connector["часть_granatomet_m320_connectors"]
-    granatomet_m320 --> granatomet_m320_connector
-    granatomet_m320_mounting["часть_granatomet_m320_mounting"]
-    granatomet_m320 --> granatomet_m320_mounting
+    izdelie_granatomet_m320["izdelie_granatomet_m320"]
+    n1["часть_granatomet_m320_core"]
+    izdelie_granatomet_m320 --> n1
+    n2["часть_granatomet_m320_housing"]
+    izdelie_granatomet_m320 --> n2
+    n3["часть_granatomet_m320_connectors"]
+    izdelie_granatomet_m320 --> n3
+    n4["часть_granatomet_m320_mounting"]
+    izdelie_granatomet_m320 --> n4
 ```

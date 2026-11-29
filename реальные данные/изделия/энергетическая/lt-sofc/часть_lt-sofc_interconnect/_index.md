@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.15
+  масса_kg: 0.6
   доля_массы_родителя: 0.3
   габариты_mm:
     l: 150
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf
@@ -57,7 +57,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | интерконнект | — | canon |
-| масса | 0.15 | kg | canon |
+| масса | 0.6 | kg | canon |
 | доля массы родителя | 0.3 | — | canon |
 | габариты (Д×Ш×В) | 150×150×0.9 | mm | VDM Metals Material Data Sheet No. 4146 Rev. 01 (2022): Crofer 22 APU — 7.7 g/cm3, CTE 10.3–12.7e-6/K, 900 C SOFC service, sheets from 0.25 mm |
 | выработка энергии | 0 | W | canon |
@@ -74,7 +74,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `crofer_22_apu` → [`crofer_22_apu.md`](../../../../материалы/crofer_22_apu.md)
+- `crofer_22_apu` → [`crofer_22_apu`](../../../../материалы/crofer_22_apu.md)
 
 ## Источники
 

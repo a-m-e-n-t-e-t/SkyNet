@@ -23,45 +23,60 @@ id: izdelie_nvidia_jetson_orin_nano
   - часть_nvidia_jetson_orin_nano_enclosure
 материалы_частей:
   - часть: часть_nvidia_jetson_orin_nano_soc
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.09
+    материал: si
+    доля_массы: 0.1
   - часть: часть_nvidia_jetson_orin_nano_memory
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.045
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.08
   - часть: часть_nvidia_jetson_orin_nano_storage
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.045
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.05
+  - часть: часть_nvidia_jetson_orin_nano_pmic
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.06
+  - часть: часть_nvidia_jetson_orin_nano_wifi_bt
+    материал: fr4
+    доля_массы: 0.04
+  - часть: часть_nvidia_jetson_orin_nano_connectors
+    материал: latun_c36000
+    доля_массы: 0.05
   - часть: часть_nvidia_jetson_orin_nano_heat_sink
-    материал: aluminum
-    форма: теплоотводящие_узлы
-    доля_массы: 0.285
+    материал: al_6063-t5
+    доля_массы: 0.32
   - часть: часть_nvidia_jetson_orin_nano_pcb
     материал: fr4
-    форма: несущая_плата_PCB
-    доля_массы: 0.32
+    доля_массы: 0.2
   - часть: часть_nvidia_jetson_orin_nano_enclosure
-    материал: aluminum
-    форма: корпуса_электроники
-    доля_массы: 0.45
+    материал: al_6061-t6
+    доля_массы: 0.1
 наследуемые_материалы:
   - материал: si
-    суммарная_доля_массы: 0.09
-    источники_частей: [часть_nvidia_jetson_orin_nano_soc]
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_soc
   - материал: epoksid_epon_828_teta
-    суммарная_доля_массы: 0.09
-    источники_частей: [часть_nvidia_jetson_orin_nano_memory, часть_nvidia_jetson_orin_nano_storage]
-  - материал: al_6063-t5
-    суммарная_доля_массы: 0.285
-    источники_частей: [часть_nvidia_jetson_orin_nano_heat_sink]
+    суммарная_доля_массы: 0.19
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_memory
+      - часть_nvidia_jetson_orin_nano_storage
+      - часть_nvidia_jetson_orin_nano_pmic
   - материал: fr4
+    суммарная_доля_массы: 0.24
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_wifi_bt
+      - часть_nvidia_jetson_orin_nano_pcb
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_connectors
+  - материал: al_6063-t5
     суммарная_доля_массы: 0.32
-    источники_частей: [часть_nvidia_jetson_orin_nano_pcb]
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_heat_sink
   - материал: al_6061-t6
-    суммарная_доля_массы: 0.45
-    источники_частей: [часть_nvidia_jetson_orin_nano_enclosure]
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_nvidia_jetson_orin_nano_enclosure
 технологии_частей:
   - часть: часть_nvidia_jetson_orin_nano_soc
     технология: ion_implantation_si
@@ -135,7 +150,7 @@ scaling_type: количественный
   цена_usd: 249
   источник: nvidia.com Jetson Orin Nano Super
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -158,7 +173,17 @@ NVIDIA Jetson Orin Nano
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 9 частей:
+
+- `часть_nvidia_jetson_orin_nano_soc` — SoC_модуль;
+- `часть_nvidia_jetson_orin_nano_memory` — LPDDR_память;
+- `часть_nvidia_jetson_orin_nano_storage` — eMMC_флеш;
+- `часть_nvidia_jetson_orin_nano_pmic` — PMIC_питание;
+- `часть_nvidia_jetson_orin_nano_wifi_bt` — WiFi_BT_модуль;
+- `часть_nvidia_jetson_orin_nano_connectors` — разъёмы;
+- `часть_nvidia_jetson_orin_nano_heat_sink` — радиатор;
+- `часть_nvidia_jetson_orin_nano_pcb` — плата;
+- `часть_nvidia_jetson_orin_nano_enclosure` — корпус.
 
 ## Используемые технологии
 
@@ -166,7 +191,12 @@ NVIDIA Jetson Orin Nano
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `fr4` → [`fr4`](../../../материалы/fr4.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `al_6063-t5` → [`al_6063-t5`](../../../материалы/al_6063-t5.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -183,23 +213,23 @@ NVIDIA Jetson Orin Nano
 
 ```mermaid
 graph TD
-    nvidia_jetson_orin_n["izdelie_nvidia_jetson_orin_nano"]
-    nvidia_jetson_orin_nano_s["часть_nvidia_jetson_orin_nano_soc"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_s
-    nvidia_jetson_orin_nano_m["часть_nvidia_jetson_orin_nano_memory"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_m
-    nvidia_jetson_orin_nano_s["часть_nvidia_jetson_orin_nano_storage"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_s
-    nvidia_jetson_orin_nano_p["часть_nvidia_jetson_orin_nano_pmic"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_p
-    nvidia_jetson_orin_nano_w["часть_nvidia_jetson_orin_nano_wifi_bt"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_w
-    nvidia_jetson_orin_nano_c["часть_nvidia_jetson_orin_nano_connectors"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_c
-    nvidia_jetson_orin_nano_h["часть_nvidia_jetson_orin_nano_heat_sink"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_h
-    nvidia_jetson_orin_nano_p["часть_nvidia_jetson_orin_nano_pcb"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_p
-    nvidia_jetson_orin_nano_e["часть_nvidia_jetson_orin_nano_enclosure"]
-    nvidia_jetson_orin_n --> nvidia_jetson_orin_nano_e
+    izdelie_nvidia_jetson_orin_nano["izdelie_nvidia_jetson_orin_nano"]
+    n1["часть_nvidia_jetson_orin_nano_soc"]
+    izdelie_nvidia_jetson_orin_nano --> n1
+    n2["часть_nvidia_jetson_orin_nano_memory"]
+    izdelie_nvidia_jetson_orin_nano --> n2
+    n3["часть_nvidia_jetson_orin_nano_storage"]
+    izdelie_nvidia_jetson_orin_nano --> n3
+    n4["часть_nvidia_jetson_orin_nano_pmic"]
+    izdelie_nvidia_jetson_orin_nano --> n4
+    n5["часть_nvidia_jetson_orin_nano_wifi_bt"]
+    izdelie_nvidia_jetson_orin_nano --> n5
+    n6["часть_nvidia_jetson_orin_nano_connectors"]
+    izdelie_nvidia_jetson_orin_nano --> n6
+    n7["часть_nvidia_jetson_orin_nano_heat_sink"]
+    izdelie_nvidia_jetson_orin_nano --> n7
+    n8["часть_nvidia_jetson_orin_nano_pcb"]
+    izdelie_nvidia_jetson_orin_nano --> n8
+    n9["часть_nvidia_jetson_orin_nano_enclosure"]
+    izdelie_nvidia_jetson_orin_nano --> n9
 ```

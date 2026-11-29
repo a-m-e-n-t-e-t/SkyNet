@@ -18,10 +18,33 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
 материалы_частей:
   - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core
     материал: stal_st3
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.38
+  - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors
+    материал: neilon_6_66
+    доля_массы: 0.03
+  - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting
+    материал: latun_c36000
+    доля_массы: 0.09
+наследуемые_материалы:
+  - материал: stal_st3
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.38
+    источники_частей:
+      - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing
+  - материал: neilon_6_66
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.09
+    источники_частей:
+      - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,7 +75,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -75,7 +98,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core` — основной_элемент;
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing` — корпус;
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors` — разъёмы;
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -83,7 +111,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `neilon_6_66` → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -100,13 +131,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    gidrostaticheskie_ga["izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii"]
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii["izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii"]
+    n1["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n1
+    n2["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n2
+    n3["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n3
+    n4["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n4
 ```

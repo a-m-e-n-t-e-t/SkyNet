@@ -27,8 +27,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 2.14
-  доля_массы_родителя: 0.214
+  масса_kg: 2
+  доля_массы_родителя: 0.2
   габариты_mm:
     l: 287
     w: 117
@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.swepgroup.com/product/brazed-plate-heat-exchanger
@@ -58,8 +58,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | теплообменник | — | canon |
-| масса | 2.14 | kg | SWEP B10 product sheet: plate pack 4.4+(2.34xNoP) mm, total weight 1.18+(0.12xNoP) kg, max NoP 140, ports 24 mm, max flow 9 m3/h, class S/M EN 13345; NoP=8 → 287x117x23.1 mm, 2.14 kg |
-| доля массы родителя | 0.214 | — | оценка |
+| масса | 2 | kg | SWEP B10 product sheet: plate pack 4.4+(2.34xNoP) mm, total weight 1.18+(0.12xNoP) kg, max NoP 140, ports 24 mm, max flow 9 m3/h, class S/M EN 13345; NoP=8 → 287x117x23.1 mm, 2.14 kg |
+| доля массы родителя | 0.2 | — | оценка |
 | габариты (Д×Ш×В) | 287×117×23.1 | mm | SWEP B10 product sheet: plate pack 4.4+(2.34xNoP) mm, total weight 1.18+(0.12xNoP) kg, max NoP 140, ports 24 mm, max flow 9 m3/h, class S/M EN 13345; NoP=8 → 287x117x23.1 mm, 2.14 kg |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 1 | W | canon |
@@ -75,7 +75,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ss_316l` → [`ss_316l.md`](../../../../материалы/ss_316l.md)
+- `ss_316l` → [`ss_316l`](../../../../материалы/ss_316l.md)
 
 ## Источники
 

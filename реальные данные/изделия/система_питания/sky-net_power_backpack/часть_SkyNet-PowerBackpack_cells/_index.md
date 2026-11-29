@@ -16,18 +16,18 @@ id: часть_SkyNet-PowerBackpack_cells
 - часть_SkyNet-PowerBackpack_cells_шины
 - часть_SkyNet-PowerBackpack_cells_термопрокладки
 материалы_частей:
-- часть: часть_SkyNet-PowerBackpack_cells_ячейки
-  материал: nmc_graphite
-  форма: nmc811_graphite_baseline
-  доля_массы: 0.99
-- часть: часть_SkyNet-PowerBackpack_cells_шины
-  материал: nickel
-  форма: легирующий_элемент_и_покрытия
-  доля_массы: 0.006
-- часть: часть_SkyNet-PowerBackpack_cells_термопрокладки
-  материал: pcm_rt35
-  форма: аккумуляторные_термопрокладки
-  доля_массы: 0.003
+  - часть: часть_SkyNet-PowerBackpack_cells_ячейки
+    материал: nmc_graphite
+    форма: nmc811_graphite_baseline
+    доля_массы: 0.9907
+  - часть: часть_SkyNet-PowerBackpack_cells_шины
+    материал: nickel
+    форма: легирующий_элемент_и_покрытия
+    доля_массы: 0.0062
+  - часть: часть_SkyNet-PowerBackpack_cells_термопрокладки
+    материал: pcm_rt35
+    форма: аккумуляторные_термопрокладки
+    доля_массы: 0.0031
 технологии_частей:
 - часть: часть_SkyNet-PowerBackpack_cells
   технология: tape_casting
@@ -36,26 +36,21 @@ id: часть_SkyNet-PowerBackpack_cells
   - материал: nmc_graphite
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: nmc_graphite
-  форма: nmc811_graphite_baseline
-  суммарная_доля_массы: 0.99
-  источники_частей:
-  - часть_SkyNet-PowerBackpack_cells_ячейки
-- материал: nickel
-  форма: легирующий_элемент_и_покрытия
-  суммарная_доля_массы: 0.006
-  источники_частей:
-  - часть_SkyNet-PowerBackpack_cells_шины
-- материал: paraffin
-  форма: аккумуляторные_термопрокладки
-  суммарная_доля_массы: 0.003
-  источники_частей:
-  - часть_SkyNet-PowerBackpack_cells_термопрокладки
-- материал: pcm_rt35
-  суммарная_доля_массы: 0.003
-  источники_частей:
-  - часть_SkyNet-PowerBackpack_cells_термопрокладки
-  форма: аккумуляторные_термопрокладки
+  - материал: nmc_graphite
+    форма: nmc811_graphite_baseline
+    суммарная_доля_массы: 0.9907
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_cells_ячейки
+  - материал: nickel
+    форма: легирующий_элемент_и_покрытия
+    суммарная_доля_массы: 0.0062
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_cells_шины
+  - материал: pcm_rt35
+    форма: аккумуляторные_термопрокладки
+    суммарная_доля_массы: 0.0031
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_cells_термопрокладки
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -77,7 +72,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-05
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Lithium-ion_battery
@@ -144,28 +139,17 @@ scaling_type: количественный
 
 ## Состав
 
-Промежуточная часть (уровень 2), сборка. Дочерние части (уровень 3):
+Сборка (уровень 2), состоит из 3 частей:
 
-- `часть_SkyNet-PowerBackpack_cells_ячейки` — 70× Samsung INR21700-50E (неделимая закупочная ячейка);
-- `часть_SkyNet-PowerBackpack_cells_шины` — никелевые соединительные шины (spot-weld 10p);
-- `часть_SkyNet-PowerBackpack_cells_термопрокладки` — межъячеечные фазовые термопрокладки RT35.
-
-```mermaid
-graph TD
-    p_cells["часть_SkyNet-PowerBackpack_cells"]
-    p_cells_yach["часть_SkyNet-PowerBackpack_cells_ячейки"]
-    p_cells_shin["часть_SkyNet-PowerBackpack_cells_шины"]
-    p_cells_term["часть_SkyNet-PowerBackpack_cells_термопрокладки"]
-    p_cells --> p_cells_yach
-    p_cells --> p_cells_shin
-    p_cells --> p_cells_term
-```
+- `часть_SkyNet-PowerBackpack_cells_ячейки` — накопитель_энергии;
+- `часть_SkyNet-PowerBackpack_cells_шины` — токопроводящие_шины;
+- `часть_SkyNet-PowerBackpack_cells_термопрокладки` — термопрокладки.
 
 ## Используемые материалы
 
-- `nmc_graphite` (форма: nmc811_graphite_baseline) → [`nmc_graphite.md`](../../../../материалы/nmc_graphite.md)
-- `nickel` (форма: легирующий_элемент_и_покрытия) → [`nickel.md`](../../../../материалы/nickel.md)
-- `pcm_rt35` (форма: аккумуляторные_термопрокладки) → [`paraffin.md`](../../../../материалы/paraffin.md)
+- `nmc_graphite` (форма: nmc811_graphite_baseline) → [`nmc_graphite`](../../../../материалы/nmc_graphite.md)
+- `nickel` (форма: легирующий_элемент_и_покрытия) → [`nickel`](../../../../материалы/nickel.md)
+- `pcm_rt35` (форма: аккумуляторные_термопрокладки) → [`pcm_rt35`](../../../../материалы/pcm_rt35.md)
 
 ## Источники
 
@@ -176,3 +160,16 @@ graph TD
 ### Энергетический расчёт (web_search 2026-11-07)
 
 Масса блока ячеек 4.875 кг / 69 г (Samsung INR21700-50E) ≈ **70 ячеек 21700**. Суммарная ёмкость: 70 × 5 Ач × 3.6 В = **1260 Втч**. Максимальный непрерывный разряд: 70 × 9.8 А × 3.6 В ≈ **2470 Вт** (datasheet Samsung 50E). Номинальная отдача 1500 Вт continuous — с 60 % запасом по току (термический режим, ресурс 500+ циклов при 0.6C). Потери на тепло при 1500 Вт (КПД ~95 %): ~75 Вт. Источник: Samsung INR21700-50E datasheet.
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    часть_SkyNet-PowerBackpack_cells["часть_SkyNet-PowerBackpack_cells"]
+    n1["часть_SkyNet-PowerBackpack_cells_ячейки"]
+    часть_SkyNet-PowerBackpack_cells --> n1
+    n2["часть_SkyNet-PowerBackpack_cells_шины"]
+    часть_SkyNet-PowerBackpack_cells --> n2
+    n3["часть_SkyNet-PowerBackpack_cells_термопрокладки"]
+    часть_SkyNet-PowerBackpack_cells --> n3
+```

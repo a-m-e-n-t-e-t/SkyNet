@@ -26,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
-  доля_массы_родителя: 0.4
+  масса_kg: 0.00105
+  доля_массы_родителя: 0.35
   габариты_mm:
     l: 4
     w: 4
@@ -38,7 +38,7 @@ scaling_type: количественный
 дополнительные:
   тепловыделение: '0 — SiC-микростолбики не содержат радиоактивных изотопов и сами не генерируют тепло; всё β-тепло (0.162 Вт) генерируется в тритиевом слое (часть_..._isotope) и поступает в p-n-переходы как тепловой поток отложения β-энергии (прецедент: часть_4h-sic_betavoltaik_sic_diode — тепло 0)'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://citylabs.net/technology-overview
@@ -56,8 +56,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | 3D_SiC_микропилляры | — | canon |
-| масса | 0.001 | kg | Tritium betavoltaic technology (solid tritide source): City Labs technology overview |
-| доля массы родителя | 0.4 | — | canon |
+| масса | 0.00105 | kg | Tritium betavoltaic technology (solid tritide source): City Labs technology overview |
+| доля массы родителя | 0.35 | — | canon |
 | габариты (Д×Ш×В) | 4×4×0.25 | mm | Tritium betavoltaic technology (solid tritide source): City Labs technology overview |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0 | W | SiC не содержит радиоизотопов — β-тепло генерируется в тритиевом слое (Pillinger 1961: 0.162 Вт) |
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic.md`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
 
 ## Источники
 

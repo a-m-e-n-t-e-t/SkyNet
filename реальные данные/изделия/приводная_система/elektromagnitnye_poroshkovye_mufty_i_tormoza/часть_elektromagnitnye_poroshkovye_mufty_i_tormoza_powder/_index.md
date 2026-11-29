@@ -42,7 +42,7 @@ scaling_type: количественный
   принцип: 'без поля — сыпучая среда с малым моментом; при намагничивании катушки — цепочки частиц передают момент'
   объём_заполнения_см3: 100
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://www.researchgate.net/publication/381533557_A_review_of_the_fabrication_of_enhanced-performance_magnetorheological_fluids_using_carbonyl_iron_powder
 источник_дата: 2026-11-05
@@ -82,7 +82,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `karbonilnoe_zhelezo` → [`karbonilnoe_zhelezo.md`](../../../../материалы/karbonilnoe_zhelezo.md)
+- `karbonilnoe_zhelezo` (форма: mr_fluid_cip_ew) → [`karbonilnoe_zhelezo`](../../../../материалы/karbonilnoe_zhelezo.md)
 
 ## Источники
 

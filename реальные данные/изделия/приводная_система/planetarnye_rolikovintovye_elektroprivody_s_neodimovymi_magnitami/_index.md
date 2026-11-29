@@ -19,21 +19,23 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
   - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing
 материалы_частей:
   - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-    материал: bearing_steel_52100
-    форма: направляющие_и_шпиндели
-    доля_массы: 0.38
+    материал: 100cr6
+    доля_массы: 0.2
   - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
-    материал: bearing_steel_52100
-    форма: тела_качения_роликовинтовых_передач
-    доля_массы: 0.19
+    материал: inconel_718
+    доля_массы: 0.2
   - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-    материал: bearing_steel_52100
-    форма: гайки_роликовинтовых_передач
-    доля_массы: 0.38
+    материал: 100cr6
+    доля_массы: 0.18
   - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-    материал: stainless_steel_440c
-    форма: шарики_и_тела_качения_подшипников
-    доля_массы: 0.09
+    материал: 100cr6
+    доля_массы: 0.1
+  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals
+    материал: fkm-silikon
+    доля_массы: 0.05
+  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing
+    материал: al_6061-t6
+    доля_массы: 0.27
 технологии_частей:
   - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
     технология: frezervanie_chpu
@@ -61,15 +63,23 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: 100cr6
-    суммарная_доля_массы: 0.85
+    суммарная_доля_массы: 0.48
     источники_частей:
       - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
       - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
       - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
   - материал: inconel_718
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
+  - материал: fkm-silikon
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.27
+    источники_частей:
+      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -126,7 +136,7 @@ scaling_type: количественный
   обоснование_габаритов: 'огибающая привода: корпус-гильза housing 90×90×450 мм (вертикальная компоновка по DIN 69051) — внутри винт screw 400×20×20 мм с профилем резьбы качения, гайка 60×60×40 мм, ролики 45×15×15 мм (планетарная группа), подшипниковый узел 25×52×15 мм, уплотнения 30×30×5 мм; по каждой оси огибающая = max(дети) + 20 мм монтажного зазора на крепёжные лапы, торцевые крышки и кабельный ввод датчика положения; V=420×100×470=19 740 000 мм³ ≥ ΣV детей×1.15=4 580 594 мм³ (ΣV=3 983 125 мм³ — housing 3 645 000 + screw 160 000 + nut 144 000 + bearings 19 500 + rollers 10 125 + seals 4 500), запас ×4.31; оси: l 420≥400 (screw), w 100≥90 (housing), h 470≥450 (housing)'
   источник: GSK / Rollvis planetary roller screw
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -149,7 +159,14 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw` — винт;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers` — ролики;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut` — гайка;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings` — подшипники;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals` — уплотнения;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing` — корпус.
 
 ## Используемые технологии
 
@@ -157,7 +174,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `100cr6` → [`100cr6`](../../../материалы/100cr6.md)
+- `inconel_718` → [`inconel_718`](../../../материалы/inconel_718.md)
+- `fkm-silikon` → [`fkm-silikon`](../../../материалы/fkm-silikon.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -174,17 +194,17 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    planetarnye_rolikovi["izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami"]
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami["izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami"]
+    n1["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n1
+    n2["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n2
+    n3["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n3
+    n4["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n4
+    n5["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n5
+    n6["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n6
 ```

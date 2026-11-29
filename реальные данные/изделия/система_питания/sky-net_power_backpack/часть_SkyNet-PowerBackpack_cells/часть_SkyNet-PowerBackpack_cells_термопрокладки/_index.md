@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.015
+  масса_kg: 0.01511
   доля_массы_родителя: 0.0031
   габариты_mm:
     l: 250
@@ -49,7 +49,7 @@ scaling_type: количественный
   закон_масштабирования: фиксированный — leaf node в составе PowerBackpack cells (часть_SkyNet-PowerBackpack_cells_термопрокладки)
   ограничивающие_части: []
 дата_создания: 2026-11-07
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5188451
 источник_дата: 2026-11-07
@@ -88,3 +88,7 @@ scaling_type: количественный
 
 - Passive Thermal Management of 21700 Li-Ion Batteries (SSRN, Thotta Jayachandran): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5188451
 - PCM RT35 properties (ResearchGate table): https://www.researchgate.net/figure/PCM-RT35-properties_tbl1_323311006
+
+## Используемые материалы
+
+- `pcm_rt35` (форма: аккумуляторные_термопрокладки) → [`pcm_rt35`](../../../../../материалы/pcm_rt35.md)

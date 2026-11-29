@@ -17,14 +17,22 @@ id: izdelie_optovolokonnaya_shina
 - часть_optovolokonnaya_shina_connectors
 - часть_optovolokonnaya_shina_mounting
 материалы_частей:
-- часть: часть_optovolokonnaya_shina_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_optovolokonnaya_shina_housing
-  материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_optovolokonnaya_shina_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.5
+  - часть: часть_optovolokonnaya_shina_housing
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.31
+  - часть: часть_optovolokonnaya_shina_connectors
+    материал: poliimid
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.01
+  - часть: часть_optovolokonnaya_shina_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.18
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -63,7 +71,7 @@ scaling_type: количественный
   источник_url_тепла: https://www.link-pp.com/resources/technical-specs/10gbase-t-sfp-power-heat-management-guide
   источник_url_2_тепла: https://core.ac.uk/download/pdf/42812227.pdf
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -80,16 +88,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_optovolokonnaya_shina_core
-  форма: силовые_элементы_конструкций
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_optovolokonnaya_shina_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_optovolokonnaya_shina_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.31
+    источники_частей:
+      - часть_optovolokonnaya_shina_housing
+  - материал: poliimid
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.01
+    источники_частей:
+      - часть_optovolokonnaya_shina_connectors
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.18
+    источники_частей:
+      - часть_optovolokonnaya_shina_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -131,6 +149,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/MIL-STD-1553
 источник_дата: '2026-11-11'
 ---
+
 ## Описание
 
 оптоволоконная шина
@@ -143,7 +162,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_связи | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.1–5.0 (номинал 0.5) | kg | canon |
+| масса | 0.5 | kg | canon |
 | габариты (Д×Ш×В) | 200×117×46 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.01–5 | W | canon |
@@ -157,7 +176,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (4 части): ядро (коммутационный блок 130×85×28), корпус (150×98×33), комплект разъёмов MPO/MTP, крепёж/жгуты (60×25×6). См. раздел Декомпозиция.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_optovolokonnaya_shina_core` — основной_элемент;
+- `часть_optovolokonnaya_shina_housing` — корпус;
+- `часть_optovolokonnaya_shina_connectors` — разъёмы;
+- `часть_optovolokonnaya_shina_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -169,7 +193,8 @@ scaling_type: количественный
 
 - `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `poliimid` (форма: пруток_автоматный_ASTM_B16) → [`poliimid`](../../../материалы/poliimid.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Источники
 
@@ -184,12 +209,12 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_optovolokonnaya_shina["izdelie_optovolokonnaya_shina"]
-    ______optovolokonnaya_shina_core["часть_optovolokonnaya_shina_core"]
-    izdelie_optovolokonnaya_shina --> ______optovolokonnaya_shina_core
-    ______optovolokonnaya_shina_housing["часть_optovolokonnaya_shina_housing"]
-    izdelie_optovolokonnaya_shina --> ______optovolokonnaya_shina_housing
-    ______optovolokonnaya_shina_connectors["часть_optovolokonnaya_shina_connectors"]
-    izdelie_optovolokonnaya_shina --> ______optovolokonnaya_shina_connectors
-    ______optovolokonnaya_shina_mounting["часть_optovolokonnaya_shina_mounting"]
-    izdelie_optovolokonnaya_shina --> ______optovolokonnaya_shina_mounting
+    n1["часть_optovolokonnaya_shina_core"]
+    izdelie_optovolokonnaya_shina --> n1
+    n2["часть_optovolokonnaya_shina_housing"]
+    izdelie_optovolokonnaya_shina --> n2
+    n3["часть_optovolokonnaya_shina_connectors"]
+    izdelie_optovolokonnaya_shina --> n3
+    n4["часть_optovolokonnaya_shina_mounting"]
+    izdelie_optovolokonnaya_shina --> n4
 ```

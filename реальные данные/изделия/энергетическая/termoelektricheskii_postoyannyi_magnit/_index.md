@@ -20,7 +20,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
   - часть: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
     материал: bi2te3
     форма: тэг_генератор
-    доля_массы: 0.36
+    доля_массы: 0.4
   - часть: часть_termoelektricheskii_postoyannyi_magnit_heat_sink_hot
     материал: al_6061-t6
     форма: теплоотводящие_узлы
@@ -37,12 +37,10 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
     материал: sio2_amorphous
     форма: аэрогель_основа
     доля_массы: 0.1
-# F29 B-BOM: агрегация (материал, форма) по частям; доли = масса_части/0.5 кг
-# (0.18→0.36; 0.1→0.2; 0.1→0.2; 0.05→0.1; 0.05→0.1); al_6061-t6 = hot+cold
 наследуемые_материалы:
   - материал: bi2te3
     форма: тэг_генератор
-    суммарная_доля_массы: 0.36
+    суммарная_доля_массы: 0.4
     источники_частей:
       - часть_termoelektricheskii_postoyannyi_magnit_teg_modules
   - материал: al_6061-t6
@@ -61,7 +59,6 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
     суммарная_доля_массы: 0.1
     источники_частей:
       - часть_termoelektricheskii_postoyannyi_magnit_insulation
-# F27e: технология обработки каждой части (прецеденты mmrtg; файлы существуют)
 технологии_частей:
   - часть: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
     технология: vakuumnoe_spekanie
@@ -141,7 +138,7 @@ scaling_type: количественный
   источник: II-VI Marlow TEG
   тепловой_баланс_обоснование: тепловой поток через сборку Q_гор = P_эл/η — при КПД 8% (модульный КПД BiTe-модулей по Nozariasbmarz 2020, iScience 23, DOI 10.1016/j.isci.2020.101340 — 8% для рекуперации отходящего тепла; Hi-Z Technology — 10-11% для источника 250°C) номинал = 1.0/0.08 = 12.5 Вт (min 0.125 Вт при P_эл 0.01 Вт, max 125 Вт при P_эл 10 Вт); сборка пропускает внешний тепловой поток через ТЕГ-стек и рассеивает Q_хол = Q_гор − P_эл = 11.5 Вт холодным радиатором; Σ внутренних тепловыделений детей = 1.785 Вт (джоулев нагрев батареи ТЕГ при согласовании нагрузки — I²R_вн = P_L) — F15b выполнен с запасом ×7
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -167,7 +164,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (энергетическая подсистема). 5 дочерних частей: горячий теплосьёмник (`часть_..._heat_sink_hot`, ребристый профиль 40×40×20 мм), батарея ТЕГ-модулей (`часть_..._teg_modules`, 15× TXL-127-25Q), холодный радиатор (`часть_..._heat_sink_cold`, 40×40×3 мм), прижимной крепёж (`часть_..._clamping`, 8× M4 A2-70), аэрогелевая изоляция (`часть_..._insulation`, Pyrogel XTE 60×60×40 мм).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_termoelektricheskii_postoyannyi_magnit_teg_modules` — ТЕГ_модули;
+- `часть_termoelektricheskii_postoyannyi_magnit_heat_sink_hot` — горячий_радиатор;
+- `часть_termoelektricheskii_postoyannyi_magnit_heat_sink_cold` — холодный_радиатор;
+- `часть_termoelektricheskii_postoyannyi_magnit_clamping` — прижимные_болты;
+- `часть_termoelektricheskii_postoyannyi_magnit_insulation` — изоляция.
 
 ## Используемые технологии
 
@@ -175,7 +178,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `bi2te3` (форма: тэг_генератор) → [`bi2te3`](../../../материалы/bi2te3.md)
+- `al_6061-t6` (форма: теплоотводящие_узлы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `sio2_amorphous` (форма: аэрогель_основа) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
 
 ## Принцип работы
 
@@ -194,15 +200,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    termoelektricheskii_["izdelie_termoelektricheskii_postoyannyi_magnit"]
-    termoelektricheskii_posto["часть_termoelektricheskii_postoyannyi_magnit_teg_modules"]
-    termoelektricheskii_ --> termoelektricheskii_posto
-    termoelektricheskii_posto["часть_termoelektricheskii_postoyannyi_magnit_heat_sink_hot"]
-    termoelektricheskii_ --> termoelektricheskii_posto
-    termoelektricheskii_posto["часть_termoelektricheskii_postoyannyi_magnit_heat_sink_cold"]
-    termoelektricheskii_ --> termoelektricheskii_posto
-    termoelektricheskii_posto["часть_termoelektricheskii_postoyannyi_magnit_clamping"]
-    termoelektricheskii_ --> termoelektricheskii_posto
-    termoelektricheskii_posto["часть_termoelektricheskii_postoyannyi_magnit_insulation"]
-    termoelektricheskii_ --> termoelektricheskii_posto
+    izdelie_termoelektricheskii_postoyannyi_magnit["izdelie_termoelektricheskii_postoyannyi_magnit"]
+    n1["часть_termoelektricheskii_postoyannyi_magnit_teg_modules"]
+    izdelie_termoelektricheskii_postoyannyi_magnit --> n1
+    n2["часть_termoelektricheskii_postoyannyi_magnit_heat_sink_hot"]
+    izdelie_termoelektricheskii_postoyannyi_magnit --> n2
+    n3["часть_termoelektricheskii_postoyannyi_magnit_heat_sink_cold"]
+    izdelie_termoelektricheskii_postoyannyi_magnit --> n3
+    n4["часть_termoelektricheskii_postoyannyi_magnit_clamping"]
+    izdelie_termoelektricheskii_postoyannyi_magnit --> n4
+    n5["часть_termoelektricheskii_postoyannyi_magnit_insulation"]
+    izdelie_termoelektricheskii_postoyannyi_magnit --> n5
 ```

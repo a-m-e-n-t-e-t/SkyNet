@@ -20,11 +20,40 @@ id: izdelie_kompensatory
   - часть: часть_kompensatory_core
     материал: inconel_718
     форма: криогенная_техника
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_kompensatory_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
+    доля_массы: 0.402
+  - часть: часть_kompensatory_connectors
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.06
+  - часть: часть_kompensatory_mounting
+    материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    доля_массы: 0.038
+наследуемые_материалы:
+  - материал: inconel_718
+    форма: криогенная_техника
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_kompensatory_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.402
+    источники_частей:
+      - часть_kompensatory_housing
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_kompensatory_connectors
+  - материал: ss_aisi_304
+    форма: крепёж_пружины_холоднодеформ
+    суммарная_доля_массы: 0.038
+    источники_частей:
+      - часть_kompensatory_mounting
 технологии_частей:
   - часть: часть_kompensatory_core
     технология: ebw
@@ -74,7 +103,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 источник_url: https://lectromec.com/blog/connector-contact-resistance
@@ -99,7 +128,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1, подсистема «каркас»). Дочерние части (4): `часть_kompensatory_core` (сильфон Inconel 718), `часть_kompensatory_housing` (корпус 6061-T6), `часть_kompensatory_connectors` (разъёмы), `часть_kompensatory_mounting` (фланцевый крепёж).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_kompensatory_core` — основной_элемент;
+- `часть_kompensatory_housing` — корпус;
+- `часть_kompensatory_connectors` — разъёмы;
+- `часть_kompensatory_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -109,10 +143,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `inconel_718` → [`inconel_718.md`](../../../материалы/inconel_718.md) — форма: `криогенная_техника` (часть_kompensatory_core, доля 0.45)
-- `al_6061-t6` → [`al_6061-t6.md`](../../../материалы/al_6061-t6.md) — форма: `корпуса_электроники` (часть_kompensatory_housing, доля 0.27)
-
-Обоснование вариантов материала: core — `криогенная_техника` (стандартное деформируемое состояние 718: закалка 1066 °C 1–2 ч + двойное старение 718/621 °C, рабочий диапазон −253…+704 °C): edge-welded сильфон собирается из тонколистовых штампованных диафрагм, свариваемых в отожжённом состоянии; Inconel 718 — штатный материал edge-welded сильфонов наряду с Inconel 625, Hastelloy C-276 и AM-350 (Metal Bellows Bellows 101), сильфоны expansion joints применяются в автоматике/контрольно-измерительных приборах, вакуумной технике, машиностроении и энергетике (Hy Nickel Alloy). housing — `корпуса_электроники`: фрезерованный корпус прибора из 6061-T6 (отраслевой стандарт корпусных деталей, анодирование).
+- `inconel_718` (форма: криогенная_техника) → [`inconel_718`](../../../материалы/inconel_718.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -151,13 +185,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    kompensatory["izdelie_kompensatory"]
-    kompensatory_core["часть_kompensatory_core"]
-    kompensatory --> kompensatory_core
-    kompensatory_housing["часть_kompensatory_housing"]
-    kompensatory --> kompensatory_housing
-    kompensatory_connectors["часть_kompensatory_connectors"]
-    kompensatory --> kompensatory_connectors
-    kompensatory_mounting["часть_kompensatory_mounting"]
-    kompensatory --> kompensatory_mounting
+    izdelie_kompensatory["izdelie_kompensatory"]
+    n1["часть_kompensatory_core"]
+    izdelie_kompensatory --> n1
+    n2["часть_kompensatory_housing"]
+    izdelie_kompensatory --> n2
+    n3["часть_kompensatory_connectors"]
+    izdelie_kompensatory --> n3
+    n4["часть_kompensatory_mounting"]
+    izdelie_kompensatory --> n4
 ```

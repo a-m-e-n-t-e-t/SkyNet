@@ -19,10 +19,30 @@ id: izdelie_lwir_boson_1024
 материалы_частей:
   - часть: часть_lwir_boson_1024_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_lwir_boson_1024_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.404
+  - часть: часть_lwir_boson_1024_connectors
+    материал: becu
+    доля_массы: 0.06
+  - часть: часть_lwir_boson_1024_mounting
+    материал: ti-6al-4v
+    доля_массы: 0.036
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.904
+    источники_частей:
+      - часть_lwir_boson_1024_core
+      - часть_lwir_boson_1024_housing
+  - материал: becu
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_lwir_boson_1024_connectors
+  - материал: ti-6al-4v
+    суммарная_доля_массы: 0.036
+    источники_частей:
+      - часть_lwir_boson_1024_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ LWIR Boson 1024
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_lwir_boson_1024_core` — основной_элемент;
+- `часть_lwir_boson_1024_housing` — корпус;
+- `часть_lwir_boson_1024_connectors` — разъёмы;
+- `часть_lwir_boson_1024_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ LWIR Boson 1024
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ LWIR Boson 1024
 
 ```mermaid
 graph TD
-    lwir_boson_1024["izdelie_lwir_boson_1024"]
-    lwir_boson_1024_core["часть_lwir_boson_1024_core"]
-    lwir_boson_1024 --> lwir_boson_1024_core
-    lwir_boson_1024_housing["часть_lwir_boson_1024_housing"]
-    lwir_boson_1024 --> lwir_boson_1024_housing
-    lwir_boson_1024_connector["часть_lwir_boson_1024_connectors"]
-    lwir_boson_1024 --> lwir_boson_1024_connector
-    lwir_boson_1024_mounting["часть_lwir_boson_1024_mounting"]
-    lwir_boson_1024 --> lwir_boson_1024_mounting
+    izdelie_lwir_boson_1024["izdelie_lwir_boson_1024"]
+    n1["часть_lwir_boson_1024_core"]
+    izdelie_lwir_boson_1024 --> n1
+    n2["часть_lwir_boson_1024_housing"]
+    izdelie_lwir_boson_1024 --> n2
+    n3["часть_lwir_boson_1024_connectors"]
+    izdelie_lwir_boson_1024 --> n3
+    n4["часть_lwir_boson_1024_mounting"]
+    izdelie_lwir_boson_1024 --> n4
 ```

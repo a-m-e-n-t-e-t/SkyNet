@@ -17,25 +17,43 @@ id: izdelie_belleville_shaiby
 - часть_belleville_shaiby_connectors
 - часть_belleville_shaiby_mounting
 материалы_частей:
-- часть: часть_belleville_shaiby_core
-  материал: spring_steel
-  форма: a231_a232_хром_ванадиевая
-  доля_массы: 0.45
-- часть: часть_belleville_shaiby_housing
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.27
+  - часть: часть_belleville_shaiby_core
+    материал: spring_steel
+    форма: a231_a232_хром_ванадиевая
+    доля_массы: 0.5
+  - часть: часть_belleville_shaiby_housing
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.385
+  - часть: часть_belleville_shaiby_connectors
+    материал: neilon_6_66
+    форма: connector_housing
+    доля_массы: 0.035
+  - часть: часть_belleville_shaiby_mounting
+    материал: 100cr6
+    форма: направляющие_и_шпиндели
+    доля_массы: 0.08
 наследуемые_материалы:
-- материал: spring_steel
-  форма: a231_a232_хром_ванадиевая
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_belleville_shaiby_core
-- материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_belleville_shaiby_housing
+  - материал: spring_steel
+    форма: a231_a232_хром_ванадиевая
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_belleville_shaiby_core
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.385
+    источники_частей:
+      - часть_belleville_shaiby_housing
+  - материал: neilon_6_66
+    форма: connector_housing
+    суммарная_доля_массы: 0.035
+    источники_частей:
+      - часть_belleville_shaiby_connectors
+  - материал: 100cr6
+    форма: направляющие_и_шпиндели
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_belleville_shaiby_mounting
 технологии_частей:
 - часть: часть_belleville_shaiby_core
   технология: shtampovka_listovaya
@@ -91,7 +109,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 масштабируемость:
@@ -140,7 +158,7 @@ Belleville шайбы
 |---|---|---|---|
 | подсистема | приводная_система | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.05–50 (номинал 1) | kg | canon |
+| масса | 1 | kg | canon |
 | габариты (Д×Ш×В) | 100×50×50 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–50 | W | canon |
@@ -154,7 +172,12 @@ Belleville шайбы
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_belleville_shaiby_core` — основной_элемент;
+- `часть_belleville_shaiby_housing` — корпус;
+- `часть_belleville_shaiby_connectors` — разъёмы;
+- `часть_belleville_shaiby_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -166,9 +189,10 @@ Belleville шайбы
 
 ## Используемые материалы
 
-- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `spring_steel` (форма: a231_a232_хром_ванадиевая) → [`spring_steel`](../../../материалы/spring_steel.md)
 - `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `neilon_6_66` (форма: connector_housing) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `100cr6` (форма: направляющие_и_шпиндели) → [`100cr6`](../../../материалы/100cr6.md)
 
 ## Источники
 
@@ -181,12 +205,12 @@ Belleville шайбы
 ```mermaid
 graph TD
     izdelie_belleville_shaiby["izdelie_belleville_shaiby"]
-    ______belleville_shaiby_core["часть_belleville_shaiby_core"]
-    izdelie_belleville_shaiby --> ______belleville_shaiby_core
-    ______belleville_shaiby_housing["часть_belleville_shaiby_housing"]
-    izdelie_belleville_shaiby --> ______belleville_shaiby_housing
-    ______belleville_shaiby_connectors["часть_belleville_shaiby_connectors"]
-    izdelie_belleville_shaiby --> ______belleville_shaiby_connectors
-    ______belleville_shaiby_mounting["часть_belleville_shaiby_mounting"]
-    izdelie_belleville_shaiby --> ______belleville_shaiby_mounting
+    n1["часть_belleville_shaiby_core"]
+    izdelie_belleville_shaiby --> n1
+    n2["часть_belleville_shaiby_housing"]
+    izdelie_belleville_shaiby --> n2
+    n3["часть_belleville_shaiby_connectors"]
+    izdelie_belleville_shaiby --> n3
+    n4["часть_belleville_shaiby_mounting"]
+    izdelie_belleville_shaiby --> n4
 ```

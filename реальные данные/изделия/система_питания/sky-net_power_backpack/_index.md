@@ -41,35 +41,23 @@ id: izdelie_SkyNet-PowerBackpack
   - материал: nmc_graphite
     форма: nmc811_graphite_baseline
     суммарная_доля_массы: 0.65
-    источники_частей: [часть_SkyNet-PowerBackpack_cells]
-  - материал: nickel
-    форма: легирующий_элемент_и_покрытия
-    суммарная_доля_массы: 0.65
-    источники_частей: [часть_SkyNet-PowerBackpack_cells]
-  - материал: pcm_rt35
-    форма: аккумуляторные_термопрокладки
-    суммарная_доля_массы: 0.65
-    источники_частей: [часть_SkyNet-PowerBackpack_cells]
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_cells
   - материал: al_6061-t6
     форма: теплоотводящие_узлы
     суммарная_доля_массы: 0.12
-    источники_частей: [часть_SkyNet-PowerBackpack_bms]
-  - материал: epoxy
-    форма: несущая_плата_PCB
-    суммарная_доля_массы: 0.12
-    источники_частей: [часть_SkyNet-PowerBackpack_bms]
-  - материал: copper
-    форма: шины_и_заземление
-    суммарная_доля_массы: 0.12
-    источники_частей: [часть_SkyNet-PowerBackpack_bms]
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_bms
   - материал: al_6061-t6
     форма: корпуса_электроники
     суммарная_доля_массы: 0.15
-    источники_частей: [часть_SkyNet-PowerBackpack_housing]
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_housing
   - материал: ss_aisi_304
     форма: крепёж_пружины_холоднодеформ
     суммарная_доля_массы: 0.08
-    источники_частей: [часть_SkyNet-PowerBackpack_mounting]
+    источники_частей:
+      - часть_SkyNet-PowerBackpack_mounting
 технологии_частей:
   # v9.62 (#945): F27e для 4 частей. cells — нанесение электродных суспензий
   # NMC/graphite на фольгу (slot-die/tape coating, см. ограничения
@@ -149,7 +137,7 @@ scaling_type: количественный
   время_разряда_ч: 4
   циклов_до_80_pct: 1000
 дата_создания: 2026-11-05
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://bostondynamics.com/products/atlas
@@ -183,26 +171,19 @@ Li-ion сборка 14s×10p (14 последовательно × 10 парал
 
 ## Состав
 
-Изделие уровня 1, состоит из 4 дочерних частей: ячейки (cells), система управления (BMS), корпус с терморегуляцией (housing), крепёж (mounting).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-```mermaid
-graph TD
-    izdelie_SkyNet-PowerBackpack["izdelie_SkyNet-PowerBackpack"]
-    cells["часть_SkyNet-PowerBackpack_cells"]
-    izdelie_SkyNet-PowerBackpack --> cells
-    bms["часть_SkyNet-PowerBackpack_bms"]
-    izdelie_SkyNet-PowerBackpack --> bms
-    housing["часть_SkyNet-PowerBackpack_housing"]
-    izdelie_SkyNet-PowerBackpack --> housing
-    pb_mounting["часть_SkyNet-PowerBackpack_mounting"]
-    izdelie_SkyNet-PowerBackpack --> pb_mounting
-```
+- `часть_SkyNet-PowerBackpack_cells` — накопитель_энергии;
+- `часть_SkyNet-PowerBackpack_bms` — накопитель_энергии;
+- `часть_SkyNet-PowerBackpack_housing` — накопитель_энергии;
+- `часть_SkyNet-PowerBackpack_mounting` — крепёж.
 
 ## Используемые материалы
 
-- `nmc_graphite` → ячейки (NMC катод / графит анод)
-- `al_6061-t6` → корпус и радиатор BMS
-- `ss_aisi_304` → крепёж + бандажные ленты
+- `nmc_graphite` (форма: nmc811_graphite_baseline) → [`nmc_graphite`](../../../материалы/nmc_graphite.md)
+- `al_6061-t6` (форма: теплоотводящие_узлы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ss_aisi_304` (форма: крепёж_пружины_холоднодеформ) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Источники
 
@@ -212,3 +193,18 @@ graph TD
 - Boston Dynamics Spot payload mounting area 850×240×270 мм, интерфейс M5 T-slot rails: https://bostondynamics.com/products/spot
 - IEC 62133-2 + UN 38.3 safety standards
 - Материалы: реальные данные/материалы/
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_SkyNet-PowerBackpack["izdelie_SkyNet-PowerBackpack"]
+    n1["часть_SkyNet-PowerBackpack_cells"]
+    izdelie_SkyNet-PowerBackpack --> n1
+    n2["часть_SkyNet-PowerBackpack_bms"]
+    izdelie_SkyNet-PowerBackpack --> n2
+    n3["часть_SkyNet-PowerBackpack_housing"]
+    izdelie_SkyNet-PowerBackpack --> n3
+    n4["часть_SkyNet-PowerBackpack_mounting"]
+    izdelie_SkyNet-PowerBackpack --> n4
+```

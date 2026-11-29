@@ -17,14 +17,22 @@ id: izdelie_reshetchatyi_karkas
 - часть_reshetchatyi_karkas_connectors
 - часть_reshetchatyi_karkas_mounting
 материалы_частей:
-- часть: часть_reshetchatyi_karkas_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_reshetchatyi_karkas_housing
-  материал: aluminum
-  доля_массы: 0.27
-  форма: корпуса_электроники
+  - часть: часть_reshetchatyi_karkas_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.55
+  - часть: часть_reshetchatyi_karkas_housing
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.1
+  - часть: часть_reshetchatyi_karkas_connectors
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.05
+  - часть: часть_reshetchatyi_karkas_mounting
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.3
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://en.wikipedia.org/wiki/Lattice_truss_structure
@@ -74,16 +82,22 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 1.35
-  источники_частей:
-  - часть_reshetchatyi_karkas_core
-  форма: силовые_элементы_конструкций
-- материал: stal_st3
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_reshetchatyi_karkas_housing
-  форма: строительные_конструкции_и_крепёж
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.55
+    источники_частей:
+      - часть_reshetchatyi_karkas_core
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_reshetchatyi_karkas_housing
+      - часть_reshetchatyi_karkas_mounting
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_reshetchatyi_karkas_connectors
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -124,21 +138,19 @@ scaling_type: количественный
 | подсистема | каркас | — | classify_subsystem |
 | категория | прочее | — | — |
 | габариты (Д×Ш×В) | 530×500×500 | mm | F15g: конверт вокруг кожуха 518×437×230 + торцевые монтажные узлы ~12 мм |
-| масса | 50 (1–1000) | kg | canon |
+| масса | 50 | kg | canon |
 | выработка тепла | 0.1 (0–0.2) | W | canon/расчёт #767 (ohmic-нагрев контактов разъёмов) |
 
 (Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Дочерние части:
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_reshetchatyi_karkas_core` — сотовая несущая решётка Al 6061-T6 (SLM+HIP), 450×380×200 мм;
-- `часть_reshetchatyi_karkas_housing` — кожух Ti-6Al-4V (ASTM B348/AMS 4928), 518×437×230 мм — габаритообразующий;
-- `часть_reshetchatyi_karkas_connectors` — разъёмы (IEC 60603 / MIL-DTL-38999), 106×94×45 мм;
-- `часть_reshetchatyi_karkas_mounting` — кронштейны (EN 1090-2 / ISO 898-1), 150×150×12 мм.
-
-Габаритный баланс (F15g): ΣV(детей) = 86 982 560 мм³ × 1.15 = 100 029 944 ≤ V(родителя) = 530×500×500 = 132 500 000 мм³ (коэффициент 1.52); по осям: 530 ≥ 518 (кожух + 12 мм торцевые монтажные узлы), 500 ≥ 437, 500 ≥ 230 ✓
+- `часть_reshetchatyi_karkas_core` — основной_элемент;
+- `часть_reshetchatyi_karkas_housing` — корпус;
+- `часть_reshetchatyi_karkas_connectors` — разъёмы;
+- `часть_reshetchatyi_karkas_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -146,7 +158,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -180,13 +194,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    reshetchatyi_karkas["izdelie_reshetchatyi_karkas"]
-    reshetchatyi_karkas_core["часть_reshetchatyi_karkas_core"]
-    reshetchatyi_karkas --> reshetchatyi_karkas_core
-    reshetchatyi_karkas_housi["часть_reshetchatyi_karkas_housing"]
-    reshetchatyi_karkas --> reshetchatyi_karkas_housi
-    reshetchatyi_karkas_conne["часть_reshetchatyi_karkas_connectors"]
-    reshetchatyi_karkas --> reshetchatyi_karkas_conne
-    reshetchatyi_karkas_mount["часть_reshetchatyi_karkas_mounting"]
-    reshetchatyi_karkas --> reshetchatyi_karkas_mount
+    izdelie_reshetchatyi_karkas["izdelie_reshetchatyi_karkas"]
+    n1["часть_reshetchatyi_karkas_core"]
+    izdelie_reshetchatyi_karkas --> n1
+    n2["часть_reshetchatyi_karkas_housing"]
+    izdelie_reshetchatyi_karkas --> n2
+    n3["часть_reshetchatyi_karkas_connectors"]
+    izdelie_reshetchatyi_karkas --> n3
+    n4["часть_reshetchatyi_karkas_mounting"]
+    izdelie_reshetchatyi_karkas --> n4
 ```

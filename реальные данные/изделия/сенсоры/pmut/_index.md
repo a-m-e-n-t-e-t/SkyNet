@@ -19,10 +19,33 @@ id: izdelie_pmut
 материалы_частей:
   - часть: часть_pmut_core
     материал: aln
-    доля_массы: 0.45
+    доля_массы: 0.25
   - часть: часть_pmut_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_pmut_connectors
+    материал: latun_c36000
+    доля_массы: 0.15
+  - часть: часть_pmut_mounting
+    материал: ss_aisi_304
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: aln
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_pmut_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_pmut_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_pmut_connectors
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_pmut_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +76,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +99,12 @@ pMUT — Piezoelectric Micromachined Ultrasonic Transducer
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_pmut_core` — основной_элемент;
+- `часть_pmut_housing` — корпус;
+- `часть_pmut_connectors` — разъёмы;
+- `часть_pmut_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +112,10 @@ pMUT — Piezoelectric Micromachined Ultrasonic Transducer
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `aln` → [`aln`](../../../материалы/aln.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -101,13 +132,13 @@ pMUT — Piezoelectric Micromachined Ultrasonic Transducer
 
 ```mermaid
 graph TD
-    pmut["izdelie_pmut"]
-    pmut_core["часть_pmut_core"]
-    pmut --> pmut_core
-    pmut_housing["часть_pmut_housing"]
-    pmut --> pmut_housing
-    pmut_connectors["часть_pmut_connectors"]
-    pmut --> pmut_connectors
-    pmut_mounting["часть_pmut_mounting"]
-    pmut --> pmut_mounting
+    izdelie_pmut["izdelie_pmut"]
+    n1["часть_pmut_core"]
+    izdelie_pmut --> n1
+    n2["часть_pmut_housing"]
+    izdelie_pmut --> n2
+    n3["часть_pmut_connectors"]
+    izdelie_pmut --> n3
+    n4["часть_pmut_mounting"]
+    izdelie_pmut --> n4
 ```

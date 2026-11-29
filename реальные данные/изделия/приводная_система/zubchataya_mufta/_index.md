@@ -20,52 +20,40 @@ id: izdelie_zubchataya_mufta
   - часть: часть_zubchataya_mufta_core
     материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    доля_массы: 0.476
+    доля_массы: 0.5
   - часть: часть_zubchataya_mufta_housing
     материал: al_6061-t6
     форма: силовые_элементы_конструкций
-    доля_массы: 0.429
+    доля_массы: 0.32
   - часть: часть_zubchataya_mufta_connectors
     материал: al_6061-t6
     форма: крепёж_и_монтажные_плиты
-    доля_массы: 0.042
+    доля_массы: 0.08
   - часть: часть_zubchataya_mufta_mounting
     материал: stal_st3
     форма: строительные_конструкции_и_крепёж
-    доля_массы: 0.053
-
-# F29 (B-BOM): агрегация материалов частей по паре (материал, форма)
-# (Σ масс частей = 1.89 кг: core 0.9 + housing 0.81 + connectors 0.08 +
-# mounting 0.1); формы — из варианты_по_применению материалов (валы/оси/
-# токарные детали и крепёж Ст3; силовые элементы/крепёж Al 6061-T6).
+    доля_массы: 0.1
 наследуемые_материалы:
   - материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    суммарная_доля_массы: 0.476
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_zubchataya_mufta_core
-  - материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    суммарная_доля_массы: 0.053
-    источники_частей:
-      - часть_zubchataya_mufta_mounting
   - материал: al_6061-t6
     форма: силовые_элементы_конструкций
-    суммарная_доля_массы: 0.429
+    суммарная_доля_массы: 0.32
     источники_частей:
       - часть_zubchataya_mufta_housing
   - материал: al_6061-t6
     форма: крепёж_и_монтажные_плиты
-    суммарная_доля_массы: 0.042
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_zubchataya_mufta_connectors
-
-# F27e/F27f: технологии обработки деталей муфты МЗ (issue #955): зубчатые
-# втулки — зубофрезерование эвольвентного венца (модуль 2.5, z=30, ГОСТ
-# 5006-83); корпус-обойма — фрезерование ЧПУ (лапы/фланец/болтовые
-# отверстия; внутренний венец — зубодолбление); корпус разъёма 38999 —
-# токарная ЧПУ (тело вращения Ø26.2 — прецедент #2046 MS3450); шпонки/
-# монтажные детали — фрезерование ЧПУ (шпоночные пазы).
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_zubchataya_mufta_mounting
 технологии_частей:
   - часть: часть_zubchataya_mufta_core
     технология: zubofrezerovanie
@@ -137,7 +125,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://files.stroyinf.ru/Data2/1/4294823/4294823655.pdf
@@ -179,10 +167,12 @@ scaling_type: количественный
 
 ## Состав
 
-- `часть_zubchataya_mufta_core` — зубчатые втулки (ведущая/ведомая), сталь Ст3
-- `часть_zubchataya_mufta_housing` — корпус-обойма, сплав Al 6061-T6
-- `часть_zubchataya_mufta_connectors` — соединители (болты/шпонки), Al 6061-T6
-- `часть_zubchataya_mufta_mounting` — монтажные элементы, сталь Ст3
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_zubchataya_mufta_core` — основной_элемент;
+- `часть_zubchataya_mufta_housing` — корпус;
+- `часть_zubchataya_mufta_connectors` — разъёмы;
+- `часть_zubchataya_mufta_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -190,8 +180,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `stal_st3` → [`stal_st3.md`](../../../материалы/stal_st3.md) — зубчатые втулки, монтажные элементы
-- `al_6061-t6` → [`al_6061-t6.md`](../../../материалы/al_6061-t6.md) — корпус-обойма, соединители
+- `stal_st3` (форма: валы_оси_и_токарные_детали) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -217,13 +209,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    zubchataya_mufta["izdelie_zubchataya_mufta"]
-    zubchataya_mufta_core["часть_zubchataya_mufta_core"]
-    zubchataya_mufta --> zubchataya_mufta_core
-    zubchataya_mufta_housing["часть_zubchataya_mufta_housing"]
-    zubchataya_mufta --> zubchataya_mufta_housing
-    zubchataya_mufta_connecto["часть_zubchataya_mufta_connectors"]
-    zubchataya_mufta --> zubchataya_mufta_connecto
-    zubchataya_mufta_mounting["часть_zubchataya_mufta_mounting"]
-    zubchataya_mufta --> zubchataya_mufta_mounting
+    izdelie_zubchataya_mufta["izdelie_zubchataya_mufta"]
+    n1["часть_zubchataya_mufta_core"]
+    izdelie_zubchataya_mufta --> n1
+    n2["часть_zubchataya_mufta_housing"]
+    izdelie_zubchataya_mufta --> n2
+    n3["часть_zubchataya_mufta_connectors"]
+    izdelie_zubchataya_mufta --> n3
+    n4["часть_zubchataya_mufta_mounting"]
+    izdelie_zubchataya_mufta --> n4
 ```

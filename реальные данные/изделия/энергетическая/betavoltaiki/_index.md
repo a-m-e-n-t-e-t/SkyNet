@@ -18,21 +18,25 @@ id: izdelie_betavoltaiki
   - часть_betavoltaiki_terminal
 материалы_частей:
   - часть: часть_betavoltaiki_isotope
-    материал: ni63_metal
+    материал: ni-63
     форма: бетавольтаические_батареи
-    доля_массы: 0.285
+    доля_массы: 0.08
   - часть: часть_betavoltaiki_semiconductor
-    материал: silicon_carbide
-    форма: бета_вольтаический_переход
-    доля_массы: 0.475
+    материал: monokristallicheskogo_sic
+    форма: силовая_электроника
+    доля_массы: 0.3
   - часть: часть_betavoltaiki_encapsulant
-    материал: epoxy
+    материал: epoksid_epon_828_teta
     форма: заливочная_композиция_без_наполнителя
-    доля_массы: 0.095
+    доля_массы: 0.14
   - часть: часть_betavoltaiki_case
-    материал: titanium_alloy
+    материал: ti-6al-4v
     форма: морские_и_химические_среды
-    доля_массы: 0.285
+    доля_массы: 0.42
+  - часть: часть_betavoltaiki_terminal
+    материал: becu
+    форма: разъёмы_и_контакты
+    доля_массы: 0.06
 технологии_частей:
   - часть: часть_betavoltaiki_isotope
     технология: galvanika
@@ -82,24 +86,29 @@ scaling_type: количественный
 наследуемые_материалы:
   - материал: ni-63
     форма: бетавольтаические_батареи
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_betavoltaiki_isotope
   - материал: monokristallicheskogo_sic
     форма: силовая_электроника
-    суммарная_доля_массы: 0.475
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_betavoltaiki_semiconductor
-  - материал: epoxy
+  - материал: epoksid_epon_828_teta
     форма: заливочная_композиция_без_наполнителя
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.14
     источники_частей:
       - часть_betavoltaiki_encapsulant
   - материал: ti-6al-4v
     форма: морские_и_химические_среды
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.42
     источники_частей:
       - часть_betavoltaiki_case
+  - материал: becu
+    форма: разъёмы_и_контакты
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_betavoltaiki_terminal
 дополнительные: 
   изотоп: Ni-63 / H-3
   T_жизни_лет: 50
@@ -109,7 +118,7 @@ scaling_type: количественный
   обоснование_габаритов: 'огибающая модуля CERDIP-28 (600 mil) — City Labs NanoTritium P200 series использует 28-pin CERDIP (citylabs.net/products): длина корпуса 36.83 мм, ширина по выводам 15.24 мм (Microchip packaging spec 00049w: 28-Lead Ceramic Dual In-line JJ 600 mil CERDIP; JEDEC MS-011 семейство DIP-28 600 mil: body 36.83×13.97×5.08 мм, span 600 mil=15.24 мм); высота = кейс части 4.5 мм + выводы BeCu DIP с шагом 2.54 мм, выступающие ~3 мм ниже посадочной плоскости → h 8 мм (verify #2143); V=36.83×15.24×8=4490.3 мм³ ≥ ΣV детей×1.15=4199.8 мм³ (ΣV=3652: isotope 20 + semiconductor 35 + encapsulant 1386 + case 2205 + terminal 6), запас ×1.23'
   обоснование_технологий: 'производственная цепочка бетавольтаика (web_search, verify #2143): гальваническое электроосаждение Ni-63 фольги — малогабаритное устройство гальванического осаждения для sealed source фольгного типа с высокой удельной активностью (JJ Kim et al. 2017, ~2.5–3.0 мкм слой, оптимум ~2 мкм по минимальному самопоглощению — Uhm 2016, ResearchGate); CVD-эпитаксия 4H-SiC p-i-n структуры на монокристаллической подложке (OSTI/DOE 2021: Ni-63 на текстурированном 4H-SiC); ЧПУ-фрезерование титанового корпуса (Ti-6Al-4V) с герметизацией; эпоксидная заливка Epon 828/TETA выполняется в составе сборки без отдельной технологии репозитория'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://arxiv.org/html/1903.09098v2
 источник_дата: 2026-11-08
@@ -129,20 +138,20 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | classify_subsystem |
 | категория | прочее | — | — |
-| масса | 0.01–0.1 (номинал 0.05) | kg | canon |
+| масса | 0.05 | kg | canon |
 | габариты (Д×Ш×В) | 36.83×15.24×8 | mm | CERDIP-28 600 mil (City Labs NanoTritium P200 = 28-pin CERDIP; Microchip packaging spec 00049w; verify #2143) |
 | выработка энергии | 1e-05–0.001 (номинал 0.0001) | W | canon |
 | выработка тепла | 0.0041–0.0058 (номинал 0.0058) | W | расчёт: 1 г Ni-63 × 5.8 мВт/г (A=2.1 ТБк/г × E̅β≈17.4 кэВ); EOL 50 лет → 4.1 мВт |
 
 ## Состав
 
-Изделие верхнего уровня, 5 дочерних частей уровня 2:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_betavoltaiki_isotope` — тонкоплёночный источник Ni-63 (10×10×0.2 мм, 1 г); единственный генератор тепла (5.8 мВт BOL);
-- `часть_betavoltaiki_semiconductor` — p-i-n преобразователь на 4H-SiC (10×10×0.35 мм);
-- `часть_betavoltaiki_encapsulant` — эпоксидная заливка Epon 828/TETA;
-- `часть_betavoltaiki_case` — герметичный титановый корпус (35×14×4.5 мм, Ti-6Al-4V);
-- `часть_betavoltaiki_terminal` — выводы BeCu C17200 (DIP 2.54 мм).
+- `часть_betavoltaiki_isotope` — Ni-63_источник;
+- `часть_betavoltaiki_semiconductor` — SiC_преобразователь;
+- `часть_betavoltaiki_encapsulant` — инкапсулянт;
+- `часть_betavoltaiki_case` — корпус_титан;
+- `часть_betavoltaiki_terminal` — вывод.
 
 ## Используемые технологии
 
@@ -150,7 +159,11 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-Материалы частей: ni-63 (изотоп), monokristallicheskogo_sic / 4H-SiC (преобразователь), epoksid_epon_828_teta (заливка), ti-6al-4v (корпус), becu (выводы) — см. `реальные данные/материалы/`.
+- `ni-63` (форма: бетавольтаические_батареи) → [`ni-63`](../../../материалы/ni-63.md)
+- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `epoksid_epon_828_teta` (форма: заливочная_композиция_без_наполнителя) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `ti-6al-4v` (форма: морские_и_химические_среды) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
+- `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)
 
 ## Принцип работы
 
@@ -172,15 +185,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    betavoltaiki["izdelie_betavoltaiki"]
-    betavoltaiki_isotope["часть_betavoltaiki_isotope"]
-    betavoltaiki --> betavoltaiki_isotope
-    betavoltaiki_semiconducto["часть_betavoltaiki_semiconductor"]
-    betavoltaiki --> betavoltaiki_semiconducto
-    betavoltaiki_encapsulant["часть_betavoltaiki_encapsulant"]
-    betavoltaiki --> betavoltaiki_encapsulant
-    betavoltaiki_case["часть_betavoltaiki_case"]
-    betavoltaiki --> betavoltaiki_case
-    betavoltaiki_terminal["часть_betavoltaiki_terminal"]
-    betavoltaiki --> betavoltaiki_terminal
+    izdelie_betavoltaiki["izdelie_betavoltaiki"]
+    n1["часть_betavoltaiki_isotope"]
+    izdelie_betavoltaiki --> n1
+    n2["часть_betavoltaiki_semiconductor"]
+    izdelie_betavoltaiki --> n2
+    n3["часть_betavoltaiki_encapsulant"]
+    izdelie_betavoltaiki --> n3
+    n4["часть_betavoltaiki_case"]
+    izdelie_betavoltaiki --> n4
+    n5["часть_betavoltaiki_terminal"]
+    izdelie_betavoltaiki --> n5
 ```

@@ -27,7 +27,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.02
+  масса_kg: 0.08
   доля_массы_родителя: 0.04
   габариты_mm:
     l: 150
@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.osti.gov/biblio/943397
@@ -56,7 +56,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | герметизация | — | canon |
-| масса | 0.02 | kg | PNNL BCAS glass-ceramic sealant G18 (Meinhardt/Weil 2008): OSTI 943397; Schott 394 CTE — MDPI Ceramics 2022 |
+| масса | 0.08 | kg | PNNL BCAS glass-ceramic sealant G18 (Meinhardt/Weil 2008): OSTI 943397; Schott 394 CTE — MDPI Ceramics 2022 |
 | доля массы родителя | 0.04 | — | оценка |
 | габариты (Д×Ш×В) | 150×150×0.8 | mm | PNNL BCAS glass-ceramic sealant G18 (Meinhardt/Weil 2008): OSTI 943397; Schott 394 CTE — MDPI Ceramics 2022 |
 | выработка энергии | 0 | W | canon |
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `glass_ceramic_bcas` → [`glass_ceramic_bcas.md`](../../../../материалы/glass_ceramic_bcas.md)
+- `glass_ceramic_bcas` → [`glass_ceramic_bcas`](../../../../материалы/glass_ceramic_bcas.md)
 
 ## Источники
 

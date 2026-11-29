@@ -17,14 +17,22 @@ id: izdelie_kaskadnyi_stirling-kriokuler
 - часть_kaskadnyi_stirling-kriokuler_connectors
 - часть_kaskadnyi_stirling-kriokuler_mounting
 материалы_частей:
-- часть: часть_kaskadnyi_stirling-kriokuler_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_kaskadnyi_stirling-kriokuler_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_kaskadnyi_stirling-kriokuler_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.5
+  - часть: часть_kaskadnyi_stirling-kriokuler_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.41
+  - часть: часть_kaskadnyi_stirling-kriokuler_connectors
+    материал: becu
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.03
+  - часть: часть_kaskadnyi_stirling-kriokuler_mounting
+    материал: stal_st3
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.06
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +80,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_kaskadnyi_stirling-kriokuler_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_kaskadnyi_stirling-kriokuler_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_kaskadnyi_stirling-kriokuler_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.41
+    источники_частей:
+      - часть_kaskadnyi_stirling-kriokuler_housing
+  - материал: becu
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_kaskadnyi_stirling-kriokuler_connectors
+  - материал: stal_st3
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_kaskadnyi_stirling-kriokuler_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -146,7 +164,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_kaskadnyi_stirling-kriokuler_core` — основной_элемент;
+- `часть_kaskadnyi_stirling-kriokuler_housing` — корпус;
+- `часть_kaskadnyi_stirling-kriokuler_connectors` — разъёмы;
+- `часть_kaskadnyi_stirling-kriokuler_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -154,7 +177,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `becu` (форма: пруток_автоматный_ASTM_B16) → [`becu`](../../../материалы/becu.md)
+- `stal_st3` (форма: крепёж_и_монтажные_плиты) → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -171,13 +197,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    kaskadnyi_stirling-k["izdelie_kaskadnyi_stirling-kriokuler"]
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_core"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_housing"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_connectors"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_mounting"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
+    izdelie_kaskadnyi_stirling-kriokuler["izdelie_kaskadnyi_stirling-kriokuler"]
+    n1["часть_kaskadnyi_stirling-kriokuler_core"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n1
+    n2["часть_kaskadnyi_stirling-kriokuler_housing"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n2
+    n3["часть_kaskadnyi_stirling-kriokuler_connectors"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n3
+    n4["часть_kaskadnyi_stirling-kriokuler_mounting"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n4
 ```

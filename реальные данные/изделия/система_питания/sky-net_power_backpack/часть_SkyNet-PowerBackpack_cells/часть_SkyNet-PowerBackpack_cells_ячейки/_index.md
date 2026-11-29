@@ -28,7 +28,7 @@ scaling_type: количественный
   верификация: []
 основные:
   масса_kg: 4.83
-  доля_массы_родителя: 0.991
+  доля_массы_родителя: 0.9907
   габариты_mm:
     l: 250
     w: 150
@@ -50,7 +50,7 @@ scaling_type: количественный
   закон_масштабирования: фиксированный — leaf node в составе PowerBackpack cells (часть_SkyNet-PowerBackpack_cells_ячейки)
   ограничивающие_части: []
 дата_создания: 2026-11-07
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://batteryservice.bg/wp-content/uploads/2018/12/INR21700-50E.pdf
 источник_дата: 2026-11-07
@@ -88,3 +88,7 @@ NMC-катод (Ni-rich, класс NMC811) / графитовый анод; э�
 ## Источники
 
 - Samsung SDI INR21700-50E datasheet: https://batteryservice.bg/wp-content/uploads/2018/12/INR21700-50E.pdf (проверено 2026-11-05/07)
+
+## Используемые материалы
+
+- `nmc_graphite` (форма: nmc811_graphite_baseline) → [`nmc_graphite`](../../../../../материалы/nmc_graphite.md)

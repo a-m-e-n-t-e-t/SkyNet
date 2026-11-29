@@ -19,10 +19,30 @@ id: izdelie_metalinza
 материалы_частей:
   - часть: часть_metalinza_core
     материал: metapoverhnost
-    доля_массы: 0.45
+    доля_массы: 0.3
   - часть: часть_metalinza_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_metalinza_connectors
+    материал: poliimid
+    доля_массы: 0.1
+  - часть: часть_metalinza_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: metapoverhnost
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_metalinza_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_metalinza_housing
+      - часть_metalinza_mounting
+  - материал: poliimid
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_metalinza_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_metalinza_core` — основной_элемент;
+- `часть_metalinza_housing` — корпус;
+- `часть_metalinza_connectors` — разъёмы;
+- `часть_metalinza_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `metapoverhnost` → [`metapoverhnost`](../../../материалы/metapoverhnost.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    metalinza["izdelie_metalinza"]
-    metalinza_core["часть_metalinza_core"]
-    metalinza --> metalinza_core
-    metalinza_housing["часть_metalinza_housing"]
-    metalinza --> metalinza_housing
-    metalinza_connectors["часть_metalinza_connectors"]
-    metalinza --> metalinza_connectors
-    metalinza_mounting["часть_metalinza_mounting"]
-    metalinza --> metalinza_mounting
+    izdelie_metalinza["izdelie_metalinza"]
+    n1["часть_metalinza_core"]
+    izdelie_metalinza --> n1
+    n2["часть_metalinza_housing"]
+    izdelie_metalinza --> n2
+    n3["часть_metalinza_connectors"]
+    izdelie_metalinza --> n3
+    n4["часть_metalinza_mounting"]
+    izdelie_metalinza --> n4
 ```

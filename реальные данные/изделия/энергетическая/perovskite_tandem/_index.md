@@ -20,44 +20,46 @@ id: izdelie_perovskite_tandem
   - часть_perovskite_tandem_encapsulant
 материалы_частей:
   - часть: часть_perovskite_tandem_cells
-    материал: monocrystalline_si
-    форма: monocrystalline_wafer
-    доля_массы: 0.38
+    материал: si
+    доля_массы: 0.06
   - часть: часть_perovskite_tandem_front_glass
     материал: low_iron_glass
-    форма: ар_покрытие_высокоэффективное
-    доля_массы: 0.285
+    доля_массы: 0.55
   - часть: часть_perovskite_tandem_backsheet
     материал: tedlar_pet
-    форма: tpt_классическая_двусторонняя
-    доля_массы: 0.095
+    доля_массы: 0.09
   - часть: часть_perovskite_tandem_frame
-    материал: al_6063-t5
-    форма: T5_стенка_до_13мм
-    доля_массы: 0.19
+    материал: aluminum_6063
+    доля_массы: 0.2
+  - часть: часть_perovskite_tandem_junction_box
+    материал: peek
+    доля_массы: 0.02
   - часть: часть_perovskite_tandem_encapsulant
     материал: etfe
-    форма: film
-    доля_массы: 0.095
+    доля_массы: 0.08
 наследуемые_материалы:
   - материал: si
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.06
     источники_частей:
       - часть_perovskite_tandem_cells
-  - материал: sio2_amorphous
-    суммарная_доля_массы: 0.285
+  - материал: low_iron_glass
+    суммарная_доля_массы: 0.55
     источники_частей:
       - часть_perovskite_tandem_front_glass
-  - материал: pet
-    суммарная_доля_массы: 0.095
+  - материал: tedlar_pet
+    суммарная_доля_массы: 0.09
     источники_частей:
       - часть_perovskite_tandem_backsheet
   - материал: aluminum_6063
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_perovskite_tandem_frame
+  - материал: peek
+    суммарная_доля_массы: 0.02
+    источники_частей:
+      - часть_perovskite_tandem_junction_box
   - материал: etfe
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.08
     источники_частей:
       - часть_perovskite_tandem_encapsulant
 технологии_частей:
@@ -122,7 +124,7 @@ scaling_type: количественный
   КПД_процентов: 33
   источник: Oxford PV perovskite-on-silicon tandem
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -148,16 +150,14 @@ Perovskite tandem (солнечная ячейка)
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Дочерние части:
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-- `часть_perovskite_tandem_cells` — тандемный стек ячеек (перовскит + Si HJT), **генератор энергии 300 Вт**;
-- `часть_perovskite_tandem_front_glass` — фронтальное низкожелезистое стекло;
-- `часть_perovskite_tandem_backsheet` — тыльная подложка (Tedlar/PET);
-- `часть_perovskite_tandem_frame` — алюминиевая рама (Al 6063-T5 экструдированный профиль);
-- `часть_perovskite_tandem_junction_box` — соединительная коробка;
-- `часть_perovskite_tandem_encapsulant` — инкапсулянт (ETFE-плёнка, форма `film`).
-
-Энергобаланс (F15d): Σ(выработка_энергии детей) = 300 Вт (только стек ячеек) ≥ выработка_энергии родителя 300 Вт ✓; остальные части — пассивные (0 Вт).
+- `часть_perovskite_tandem_cells` — Si_ячейки;
+- `часть_perovskite_tandem_front_glass` — переднее_стекло;
+- `часть_perovskite_tandem_backsheet` — подложка;
+- `часть_perovskite_tandem_frame` — рама_алюминий;
+- `часть_perovskite_tandem_junction_box` — распредкоробка;
+- `часть_perovskite_tandem_encapsulant` — инкапсулянт_EVA.
 
 ## Используемые технологии
 
@@ -165,7 +165,12 @@ Perovskite tandem (солнечная ячейка)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `low_iron_glass` → [`low_iron_glass`](../../../материалы/low_iron_glass.md)
+- `tedlar_pet` → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
+- `aluminum_6063` → [`aluminum_6063`](../../../материалы/aluminum_6063.md)
+- `peek` → [`peek`](../../../материалы/peek.md)
+- `etfe` → [`etfe`](../../../материалы/etfe.md)
 
 ## Принцип работы
 
@@ -184,17 +189,17 @@ Perovskite tandem (солнечная ячейка)
 
 ```mermaid
 graph TD
-    perovskite_tandem["izdelie_perovskite_tandem"]
-    perovskite_tandem_cells["часть_perovskite_tandem_cells"]
-    perovskite_tandem --> perovskite_tandem_cells
-    perovskite_tandem_front_g["часть_perovskite_tandem_front_glass"]
-    perovskite_tandem --> perovskite_tandem_front_g
-    perovskite_tandem_backshe["часть_perovskite_tandem_backsheet"]
-    perovskite_tandem --> perovskite_tandem_backshe
-    perovskite_tandem_frame["часть_perovskite_tandem_frame"]
-    perovskite_tandem --> perovskite_tandem_frame
-    perovskite_tandem_junctio["часть_perovskite_tandem_junction_box"]
-    perovskite_tandem --> perovskite_tandem_junctio
-    perovskite_tandem_encapsu["часть_perovskite_tandem_encapsulant"]
-    perovskite_tandem --> perovskite_tandem_encapsu
+    izdelie_perovskite_tandem["izdelie_perovskite_tandem"]
+    n1["часть_perovskite_tandem_cells"]
+    izdelie_perovskite_tandem --> n1
+    n2["часть_perovskite_tandem_front_glass"]
+    izdelie_perovskite_tandem --> n2
+    n3["часть_perovskite_tandem_backsheet"]
+    izdelie_perovskite_tandem --> n3
+    n4["часть_perovskite_tandem_frame"]
+    izdelie_perovskite_tandem --> n4
+    n5["часть_perovskite_tandem_junction_box"]
+    izdelie_perovskite_tandem --> n5
+    n6["часть_perovskite_tandem_encapsulant"]
+    izdelie_perovskite_tandem --> n6
 ```

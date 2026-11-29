@@ -19,10 +19,30 @@ id: izdelie_pezo-sensor
 материалы_частей:
   - часть: часть_pezo-sensor_core
     материал: aln
-    доля_массы: 0.45
+    доля_массы: 0.3
   - часть: часть_pezo-sensor_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_pezo-sensor_connectors
+    материал: stal_st3
+    доля_массы: 0.1
+  - часть: часть_pezo-sensor_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: aln
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_pezo-sensor_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_pezo-sensor_housing
+      - часть_pezo-sensor_mounting
+  - материал: stal_st3
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_pezo-sensor_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_pezo-sensor_core` — основной_элемент;
+- `часть_pezo-sensor_housing` — корпус;
+- `часть_pezo-sensor_connectors` — разъёмы;
+- `часть_pezo-sensor_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `aln` → [`aln`](../../../материалы/aln.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    pezo-sensor["izdelie_pezo-sensor"]
-    pezo-sensor_core["часть_pezo-sensor_core"]
-    pezo-sensor --> pezo-sensor_core
-    pezo-sensor_housing["часть_pezo-sensor_housing"]
-    pezo-sensor --> pezo-sensor_housing
-    pezo-sensor_connectors["часть_pezo-sensor_connectors"]
-    pezo-sensor --> pezo-sensor_connectors
-    pezo-sensor_mounting["часть_pezo-sensor_mounting"]
-    pezo-sensor --> pezo-sensor_mounting
+    izdelie_pezo-sensor["izdelie_pezo-sensor"]
+    n1["часть_pezo-sensor_core"]
+    izdelie_pezo-sensor --> n1
+    n2["часть_pezo-sensor_housing"]
+    izdelie_pezo-sensor --> n2
+    n3["часть_pezo-sensor_connectors"]
+    izdelie_pezo-sensor --> n3
+    n4["часть_pezo-sensor_mounting"]
+    izdelie_pezo-sensor --> n4
 ```

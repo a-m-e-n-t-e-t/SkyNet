@@ -19,32 +19,38 @@ id: izdelie_loop_heat_pipe
   - часть: часть_loop_heat_pipe_core
     материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    доля_массы: 0.45
+    доля_массы: 0.25
   - часть: часть_loop_heat_pipe_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
-
-# F29 (B-BOM): агрегация материалов частей с долями родителя
-# (core 0.45×1.0, housing 0.27×1.0 — формат validate_decomposition.check_F29).
+    доля_массы: 0.2833
+  - часть: часть_loop_heat_pipe_connectors
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.3
+  - часть: часть_loop_heat_pipe_mounting
+    материал: ti-6al-4v
+    доля_массы: 0.1667
 наследуемые_материалы:
   - материал: stal_st3
     форма: валы_оси_и_токарные_детали
-    суммарная_доля_массы: 0.45
+    суммарная_доля_массы: 0.25
     источники_частей:
       - часть_loop_heat_pipe_core
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.2833
     источники_частей:
       - часть_loop_heat_pipe_housing
-
-# F27e: технологии обработки деталей — токарная ЧПУ (цилиндрический корпус
-# испарителя, штуцеры и транспортные линии — тела вращения из сортового
-# проката, прецедент — часть_minigun_m134_connectors / файл
-# tokarnaya_obrabotka_chpu) и фрезерование ЧПУ корпус-рамки al_6061-T6
-# (rivcut.com / ptsmake.com: CNC — доминирующий процесс для liquid cooling
-# components).
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_loop_heat_pipe_connectors
+  - материал: ti-6al-4v
+    суммарная_доля_массы: 0.1667
+    источники_частей:
+      - часть_loop_heat_pipe_mounting
 технологии_частей:
   - часть: часть_loop_heat_pipe_core
     технология: tokarnaya_obrabotka_chpu
@@ -104,12 +110,13 @@ scaling_type: количественный
   цена_usd: null
   источник_url_2: https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.researchgate.net/publication/4134331_Flat_plate_loop_heat_pipe_with_a_novel_evaporator_structure
 источник_дата: 2026-11-07
 ---
+
 ## Описание
 
 Loop Heat Pipe (LHP) — пассивное двухфазное устройство переноса тепла с капиллярным фитилём в испарителе: тепло от источника испаряет рабочую жидкость, пар движется по паровой линии к конденсатору, конденсат возвращается по жидкостной линии за счёт капиллярного давления фитиля. Плоский LHP (испаритель 150×80 мм, envelope 200×100×70 мм) переносит до ~130 Вт; масса ~0.6 кг (алюминиевый корпус ~500 г в аналогичных конструкциях, Ku et al. 2004).
@@ -122,7 +129,7 @@ Loop Heat Pipe (LHP) — пассивное двухфазное устройс�
 |---|---|---|---|
 | подсистема | система_охлаждения | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.4–1.2 (номинал 0.6) | kg | canon |
+| масса | 0.6 | kg | canon |
 | габариты (Д×Ш×В) | 200×100×70 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 20–200 | W | canon |
@@ -136,7 +143,12 @@ Loop Heat Pipe (LHP) — пассивное двухфазное устройс�
 
 ## Состав
 
-Изделие верхнего уровня, 4 дочерние части: [`часть_loop_heat_pipe_core`](часть_loop_heat_pipe_core/_index.md) — испаритель с капиллярным фитилём, [`часть_loop_heat_pipe_housing`](часть_loop_heat_pipe_housing/_index.md) — корпус, [`часть_loop_heat_pipe_connectors`](часть_loop_heat_pipe_connectors/_index.md) — разъёмы/штуцеры, [`часть_loop_heat_pipe_mounting`](часть_loop_heat_pipe_mounting/_index.md) — крепёж.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_loop_heat_pipe_core` — основной_элемент;
+- `часть_loop_heat_pipe_housing` — корпус;
+- `часть_loop_heat_pipe_connectors` — разъёмы;
+- `часть_loop_heat_pipe_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -148,7 +160,8 @@ Loop Heat Pipe (LHP) — пассивное двухфазное устройс�
 
 - `stal_st3` (форма: валы_оси_и_токарные_детали) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Источники
 
@@ -161,12 +174,12 @@ Loop Heat Pipe (LHP) — пассивное двухфазное устройс�
 ```mermaid
 graph TD
     izdelie_loop_heat_pipe["izdelie_loop_heat_pipe"]
-    ______loop_heat_pipe_core["часть_loop_heat_pipe_core"]
-    izdelie_loop_heat_pipe --> ______loop_heat_pipe_core
-    ______loop_heat_pipe_housing["часть_loop_heat_pipe_housing"]
-    izdelie_loop_heat_pipe --> ______loop_heat_pipe_housing
-    ______loop_heat_pipe_connectors["часть_loop_heat_pipe_connectors"]
-    izdelie_loop_heat_pipe --> ______loop_heat_pipe_connectors
-    ______loop_heat_pipe_mounting["часть_loop_heat_pipe_mounting"]
-    izdelie_loop_heat_pipe --> ______loop_heat_pipe_mounting
+    n1["часть_loop_heat_pipe_core"]
+    izdelie_loop_heat_pipe --> n1
+    n2["часть_loop_heat_pipe_housing"]
+    izdelie_loop_heat_pipe --> n2
+    n3["часть_loop_heat_pipe_connectors"]
+    izdelie_loop_heat_pipe --> n3
+    n4["часть_loop_heat_pipe_mounting"]
+    izdelie_loop_heat_pipe --> n4
 ```

@@ -27,8 +27,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.01
-  доля_массы_родителя: 0.02
+  масса_kg: 0.075
+  доля_массы_родителя: 0.15
   габариты_mm:
     l: 35
     w: 35
@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://softwareservices.flir.com/BFS-U3-51S5PC/latest/40-Installation/Mounting.htm
@@ -56,8 +56,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | сенсоры | — | canon |
 | подтип | крепёж | — | canon |
-| масса | 0.01 | kg | Teledyne FLIR — Mounting your Blackfly S BFS-U3-51S5 (4× M2×2 holes, tripod bracket) |
-| доля массы родителя | 0.02 | — | оценка |
+| масса | 0.075 | kg | Teledyne FLIR — Mounting your Blackfly S BFS-U3-51S5 (4× M2×2 holes, tripod bracket) |
+| доля массы родителя | 0.15 | — | оценка |
 | габариты (Д×Ш×В) | 35×35×4 | mm | Teledyne FLIR — Mounting your Blackfly S BFS-U3-51S5 (4× M2×2 holes, tripod bracket) |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0 | W | canon |
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `al_6061-t6` → [`al_6061-t6.md`](../../../../материалы/al_6061-t6.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../../материалы/al_6061-t6.md)
 
 ## Источники
 

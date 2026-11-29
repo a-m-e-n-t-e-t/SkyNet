@@ -21,8 +21,25 @@ id: izdelie_sensora_volnovogo_fronta
     материал: al_6061-t6
     доля_массы: 0.45
   - часть: часть_sensora_volnovogo_fronta_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.35
+  - часть: часть_sensora_volnovogo_fronta_connectors
+    материал: latun_c36000
+    доля_массы: 0.08
+  - часть: часть_sensora_volnovogo_fronta_mounting
+    материал: al_6061-t6
+    доля_массы: 0.12
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.92
+    источники_частей:
+      - часть_sensora_volnovogo_fronta_core
+      - часть_sensora_volnovogo_fronta_housing
+      - часть_sensora_volnovogo_fronta_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_sensora_volnovogo_fronta_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_sensora_volnovogo_fronta_core` — основной_элемент;
+- `часть_sensora_volnovogo_fronta_housing` — корпус;
+- `часть_sensora_volnovogo_fronta_connectors` — разъёмы;
+- `часть_sensora_volnovogo_fronta_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    sensora_volnovogo_fr["izdelie_sensora_volnovogo_fronta"]
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_core"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_housing"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_connectors"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_mounting"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
+    izdelie_sensora_volnovogo_fronta["izdelie_sensora_volnovogo_fronta"]
+    n1["часть_sensora_volnovogo_fronta_core"]
+    izdelie_sensora_volnovogo_fronta --> n1
+    n2["часть_sensora_volnovogo_fronta_housing"]
+    izdelie_sensora_volnovogo_fronta --> n2
+    n3["часть_sensora_volnovogo_fronta_connectors"]
+    izdelie_sensora_volnovogo_fronta --> n3
+    n4["часть_sensora_volnovogo_fronta_mounting"]
+    izdelie_sensora_volnovogo_fronta --> n4
 ```

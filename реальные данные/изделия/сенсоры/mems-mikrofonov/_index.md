@@ -19,10 +19,30 @@ id: izdelie_mems-mikrofonov
 материалы_частей:
   - часть: часть_mems-mikrofonov_core
     материал: si
-    доля_массы: 0.45
+    доля_массы: 0.25
   - часть: часть_mems-mikrofonov_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.45
+  - часть: часть_mems-mikrofonov_connectors
+    материал: poliimid
+    доля_массы: 0.15
+  - часть: часть_mems-mikrofonov_mounting
+    материал: al_6061-t6
+    доля_массы: 0.15
+наследуемые_материалы:
+  - материал: si
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_mems-mikrofonov_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.6
+    источники_частей:
+      - часть_mems-mikrofonov_housing
+      - часть_mems-mikrofonov_mounting
+  - материал: poliimid
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_mems-mikrofonov_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ MEMS-микрофонов
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_mems-mikrofonov_core` — основной_элемент;
+- `часть_mems-mikrofonov_housing` — корпус;
+- `часть_mems-mikrofonov_connectors` — разъёмы;
+- `часть_mems-mikrofonov_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ MEMS-микрофонов
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ MEMS-микрофонов
 
 ```mermaid
 graph TD
-    mems-mikrofonov["izdelie_mems-mikrofonov"]
-    mems-mikrofonov_core["часть_mems-mikrofonov_core"]
-    mems-mikrofonov --> mems-mikrofonov_core
-    mems-mikrofonov_housing["часть_mems-mikrofonov_housing"]
-    mems-mikrofonov --> mems-mikrofonov_housing
-    mems-mikrofonov_connector["часть_mems-mikrofonov_connectors"]
-    mems-mikrofonov --> mems-mikrofonov_connector
-    mems-mikrofonov_mounting["часть_mems-mikrofonov_mounting"]
-    mems-mikrofonov --> mems-mikrofonov_mounting
+    izdelie_mems-mikrofonov["izdelie_mems-mikrofonov"]
+    n1["часть_mems-mikrofonov_core"]
+    izdelie_mems-mikrofonov --> n1
+    n2["часть_mems-mikrofonov_housing"]
+    izdelie_mems-mikrofonov --> n2
+    n3["часть_mems-mikrofonov_connectors"]
+    izdelie_mems-mikrofonov --> n3
+    n4["часть_mems-mikrofonov_mounting"]
+    izdelie_mems-mikrofonov --> n4
 ```

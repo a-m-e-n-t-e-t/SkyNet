@@ -23,39 +23,67 @@ id: izdelie_gr801_noel-v_risc-v
   - часть_gr801_noel-v_risc-v_pcb
 материалы_частей:
   - часть: часть_gr801_noel-v_risc-v_die
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.1
+    материал: si
+    доля_массы: 0.015
   - часть: часть_gr801_noel-v_risc-v_package
-    материал: plastic_qfp
-    форма: корпус_qfp_tqfp_lqfp
-    доля_массы: 0.16
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.2
   - часть: часть_gr801_noel-v_risc-v_crystal_osc
     материал: quartz
-    форма: пьезоэлектрический_резонатор
-    доля_массы: 0.02
+    доля_массы: 0.01
   - часть: часть_gr801_noel-v_risc-v_flash
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.04
+    материал: si
+    доля_массы: 0.008
   - часть: часть_gr801_noel-v_risc-v_sram
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.04
+    материал: si
+    доля_массы: 0.008
+  - часть: часть_gr801_noel-v_risc-v_substrate
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.06
+  - часть: часть_gr801_noel-v_risc-v_thermal_pad
+    материал: silikon_40_50_shore_a
+    доля_массы: 0.03
+  - часть: часть_gr801_noel-v_risc-v_pins
+    материал: splav_sn-pb
+    доля_массы: 0.008
+  - часть: часть_gr801_noel-v_risc-v_capacitors
+    материал: batio3
+    доля_массы: 0.011
+  - часть: часть_gr801_noel-v_risc-v_pcb
+    материал: poliimid
+    доля_массы: 0.65
 наследуемые_материалы:
   - материал: si
-    суммарная_доля_массы: 0.18
+    суммарная_доля_массы: 0.031
     источники_частей:
       - часть_gr801_noel-v_risc-v_die
       - часть_gr801_noel-v_risc-v_flash
       - часть_gr801_noel-v_risc-v_sram
   - материал: epoksid_epon_828_teta
-    суммарная_доля_массы: 0.16
-    источники_частей: [часть_gr801_noel-v_risc-v_package]
+    суммарная_доля_массы: 0.26
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_package
+      - часть_gr801_noel-v_risc-v_substrate
   - материал: quartz
-    суммарная_доля_массы: 0.02
-    источники_частей: [часть_gr801_noel-v_risc-v_crystal_osc]
-
+    суммарная_доля_массы: 0.01
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_crystal_osc
+  - материал: silikon_40_50_shore_a
+    суммарная_доля_массы: 0.03
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_thermal_pad
+  - материал: splav_sn-pb
+    суммарная_доля_массы: 0.008
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_pins
+  - материал: batio3
+    суммарная_доля_массы: 0.011
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_capacitors
+  - материал: poliimid
+    суммарная_доля_массы: 0.65
+    источники_частей:
+      - часть_gr801_noel-v_risc-v_pcb
 технологии_частей:
   - часть: часть_gr801_noel-v_risc-v_die
     технология: ion_implantation_si
@@ -129,7 +157,7 @@ scaling_type: количественный
   форм_фактор: 'SoC-модуль: пакет FCTEBGA 23×23×1.5 мм (441 шар, шаг 1 мм) на несущей PCB 40×40×1.6 мм с обвязкой (кварц 3225, QSPI-flash, SRAM, MLCC-блокировка)'
   обоснование_габаритов: 'стек модуля = несущая PCB 40×40×1.6 мм (fanout FCTEBGA-441, 8 слоёв) + BGA-шары 0.4 мм + пакет 1.5 мм (FCTEBGA 23×23, 441 ball, шаг 1 мм — gaisler.com/products/gr801) = 3.5 мм; V = 40×40×3.5 = 5600 мм³ ≥ ΣV(детей)×1.15 = 4877 мм³ (F15g A), по осям 40≥40/40≥40/3.5≥1.6 (F15g B); земляной план кварца/flash/SRAM/конденсаторов на PCB ≤ 40×40 ✓'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: веб-верификация
 источник_url: https://www.gaisler.com/products/gr801
@@ -158,7 +186,18 @@ GR801 — радиационно-стойкий SoC Frontgrade Gaisler: одно
 
 ## Состав
 
-SoC-модуль GR801 (уровень 1), 10 частей (уровень 2): die (кристалл NOEL-V+Akida 8×8×0.5, 3 Вт — весь тепловой бюджет), package (FCTEBGA 23×23×1.5, 441 ball), substrate (23×23×1.0), pins (BGA-шары 21×21, шаг 1 мм), thermal_pad, pcb — несущая плата 40×40×1.6 (fanout BGA, 8 слоёв), flash (QSPI 8×6), sram (4×3), crystal_osc (3225: 3.2×2.5), capacitors (MLCC 0402). Тепловой баланс: 3 Вт выделяется в кристалле и отводится через термопрокладку/подложку/плату.
+Изделие верхнего уровня (уровень 1), состоит из 10 частей:
+
+- `часть_gr801_noel-v_risc-v_die` — risc_v_кристалл;
+- `часть_gr801_noel-v_risc-v_package` — корпус_FCTEBGA;
+- `часть_gr801_noel-v_risc-v_crystal_osc` — кварцевый_резонатор;
+- `часть_gr801_noel-v_risc-v_flash` — флеш_память;
+- `часть_gr801_noel-v_risc-v_sram` — SRAM_кэш;
+- `часть_gr801_noel-v_risc-v_substrate` — подложка;
+- `часть_gr801_noel-v_risc-v_thermal_pad` — термопрокладка;
+- `часть_gr801_noel-v_risc-v_pins` — пины;
+- `часть_gr801_noel-v_risc-v_capacitors` — конденсаторы;
+- `часть_gr801_noel-v_risc-v_pcb` — плата.
 
 ## Используемые технологии
 
@@ -166,7 +205,13 @@ SoC-модуль GR801 (уровень 1), 10 частей (уровень 2): d
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `quartz` → [`quartz`](../../../материалы/quartz.md)
+- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
+- `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
+- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
 
 ## Принцип работы
 
@@ -184,25 +229,25 @@ NOEL-V (RV64GC) исполняет ОС и конвейер данных; AI-н�
 
 ```mermaid
 graph TD
-    gr801_noel-v_risc-v["izdelie_gr801_noel-v_risc-v"]
-    gr801_noel-v_risc-v_die["часть_gr801_noel-v_risc-v_die"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_die
-    gr801_noel-v_risc-v_packa["часть_gr801_noel-v_risc-v_package"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_packa
-    gr801_noel-v_risc-v_cryst["часть_gr801_noel-v_risc-v_crystal_osc"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_cryst
-    gr801_noel-v_risc-v_flash["часть_gr801_noel-v_risc-v_flash"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_flash
-    gr801_noel-v_risc-v_sram["часть_gr801_noel-v_risc-v_sram"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_sram
-    gr801_noel-v_risc-v_subst["часть_gr801_noel-v_risc-v_substrate"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_subst
-    gr801_noel-v_risc-v_therm["часть_gr801_noel-v_risc-v_thermal_pad"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_therm
-    gr801_noel-v_risc-v_pins["часть_gr801_noel-v_risc-v_pins"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_pins
-    gr801_noel-v_risc-v_capac["часть_gr801_noel-v_risc-v_capacitors"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_capac
-    gr801_noel-v_risc-v_pcb["часть_gr801_noel-v_risc-v_pcb"]
-    gr801_noel-v_risc-v --> gr801_noel-v_risc-v_pcb
+    izdelie_gr801_noel-v_risc-v["izdelie_gr801_noel-v_risc-v"]
+    n1["часть_gr801_noel-v_risc-v_die"]
+    izdelie_gr801_noel-v_risc-v --> n1
+    n2["часть_gr801_noel-v_risc-v_package"]
+    izdelie_gr801_noel-v_risc-v --> n2
+    n3["часть_gr801_noel-v_risc-v_crystal_osc"]
+    izdelie_gr801_noel-v_risc-v --> n3
+    n4["часть_gr801_noel-v_risc-v_flash"]
+    izdelie_gr801_noel-v_risc-v --> n4
+    n5["часть_gr801_noel-v_risc-v_sram"]
+    izdelie_gr801_noel-v_risc-v --> n5
+    n6["часть_gr801_noel-v_risc-v_substrate"]
+    izdelie_gr801_noel-v_risc-v --> n6
+    n7["часть_gr801_noel-v_risc-v_thermal_pad"]
+    izdelie_gr801_noel-v_risc-v --> n7
+    n8["часть_gr801_noel-v_risc-v_pins"]
+    izdelie_gr801_noel-v_risc-v --> n8
+    n9["часть_gr801_noel-v_risc-v_capacitors"]
+    izdelie_gr801_noel-v_risc-v --> n9
+    n10["часть_gr801_noel-v_risc-v_pcb"]
+    izdelie_gr801_noel-v_risc-v --> n10
 ```

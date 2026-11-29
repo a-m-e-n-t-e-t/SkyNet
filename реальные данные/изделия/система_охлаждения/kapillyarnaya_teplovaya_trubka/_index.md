@@ -16,14 +16,22 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
 - часть_kapillyarnaya_teplovaya_trubka_connectors
 - часть_kapillyarnaya_teplovaya_trubka_mounting
 материалы_частей:
-- часть: часть_kapillyarnaya_teplovaya_trubka_core
-  материал: copper
-  доля_массы: 0.45
-  форма: шины_и_заземление
-- часть: часть_kapillyarnaya_teplovaya_trubka_housing
-  материал: aluminum
-  доля_массы: 0.27
-  форма: корпуса_электроники
+  - часть: часть_kapillyarnaya_teplovaya_trubka_core
+    материал: copper
+    форма: шины_и_заземление
+    доля_массы: 0.7
+  - часть: часть_kapillyarnaya_teplovaya_trubka_housing
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.1
+  - часть: часть_kapillyarnaya_teplovaya_trubka_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.08
+  - часть: часть_kapillyarnaya_teplovaya_trubka_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.12
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -54,7 +62,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -71,16 +79,22 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: copper
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_kapillyarnaya_teplovaya_trubka_core
-  форма: шины_и_заземление
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_kapillyarnaya_teplovaya_trubka_housing
-  форма: крепёж_и_монтажные_плиты
+  - материал: copper
+    форма: шины_и_заземление
+    суммарная_доля_массы: 0.7
+    источники_частей:
+      - часть_kapillyarnaya_teplovaya_trubka_core
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.22
+    источники_частей:
+      - часть_kapillyarnaya_teplovaya_trubka_housing
+      - часть_kapillyarnaya_teplovaya_trubka_mounting
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_kapillyarnaya_teplovaya_trubka_connectors
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -139,7 +153,7 @@ scaling_type: количественный
 | ядро (трубка) | Ø6×200 | mm | Boyd Copper Water Heat Pipes (round 3–6 мм), sintered Cu/water |
 | переносимая мощность Qmax | ~30 | W | стандартная медно-водяная трубка Ø6×200 (Celsius/Boyd класс) |
 | рабочий диапазон | −55…+180 | °C | Boyd Copper Water Heat Pipes datasheet |
-| масса | 0.05–5, номинал 0.5 | kg | canon (Σ детей ≈ 0.1 кг) |
+| масса | 0.5 | kg | canon (Σ детей ≈ 0.1 кг) |
 | выработка тепла | 0–0.2, номинал 0.1 | W | I²R контактов M12 (Lectromec) — см. Тепловой баланс (F15b) |
 | выработка энергии | 0 | W | пассивное устройство (ACT Heat Pipes 101) |
 
@@ -158,14 +172,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Четыре дочерних части:
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_kapillyarnaya_teplovaya_trubka_core` — ядро: медная трубка с фитилём и водой Ø6×200 мм (перенос ~30 Вт)
-- `часть_kapillyarnaya_teplovaya_trubka_housing` — защитный кожух ядра 9×9×230 мм (ядро + припуск 15 %)
-- `часть_kapillyarnaya_teplovaya_trubka_connectors` — разъём нагревателя M12 Power K-code 22×22×48 мм (4 контакта)
-- `часть_kapillyarnaya_teplovaya_trubka_mounting` — седловой прижим 60×20×3 мм (два седла Ø6.2 мм, винты M3)
-
-Конверт сборки 60×22×230 мм: V = 303 600 мм³ ≥ Σ V(детей) = 52 662 мм³ × 1.15 = 60 561 мм³ (запас ×5.8); по осям: 60 ≥ 60 (прижим), 22 ≥ 22 (M12), 230 ≥ 230 (кожух) — F15g выполнено.
+- `часть_kapillyarnaya_teplovaya_trubka_core` — основной_элемент;
+- `часть_kapillyarnaya_teplovaya_trubka_housing` — корпус;
+- `часть_kapillyarnaya_teplovaya_trubka_connectors` — разъёмы;
+- `часть_kapillyarnaya_teplovaya_trubka_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -173,9 +185,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper` — корпус ядра и фитиль (Cu-ETP C11000)
-- `al_6061-t6` — защитный кожух и седловой прижим
-- `latun_c36000` — корпус/контакты M12 (покрытие Au/Ni)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/copper.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -196,13 +208,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    kapillyarnaya_teplov["izdelie_kapillyarnaya_teplovaya_trubka"]
-    kapillyarnaya_teplovaya_t["часть_kapillyarnaya_teplovaya_trubka_core"]
-    kapillyarnaya_teplov --> kapillyarnaya_teplovaya_t
-    kapillyarnaya_teplovaya_t["часть_kapillyarnaya_teplovaya_trubka_housing"]
-    kapillyarnaya_teplov --> kapillyarnaya_teplovaya_t
-    kapillyarnaya_teplovaya_t["часть_kapillyarnaya_teplovaya_trubka_connectors"]
-    kapillyarnaya_teplov --> kapillyarnaya_teplovaya_t
-    kapillyarnaya_teplovaya_t["часть_kapillyarnaya_teplovaya_trubka_mounting"]
-    kapillyarnaya_teplov --> kapillyarnaya_teplovaya_t
+    izdelie_kapillyarnaya_teplovaya_trubka["izdelie_kapillyarnaya_teplovaya_trubka"]
+    n1["часть_kapillyarnaya_teplovaya_trubka_core"]
+    izdelie_kapillyarnaya_teplovaya_trubka --> n1
+    n2["часть_kapillyarnaya_teplovaya_trubka_housing"]
+    izdelie_kapillyarnaya_teplovaya_trubka --> n2
+    n3["часть_kapillyarnaya_teplovaya_trubka_connectors"]
+    izdelie_kapillyarnaya_teplovaya_trubka --> n3
+    n4["часть_kapillyarnaya_teplovaya_trubka_mounting"]
+    izdelie_kapillyarnaya_teplovaya_trubka --> n4
 ```

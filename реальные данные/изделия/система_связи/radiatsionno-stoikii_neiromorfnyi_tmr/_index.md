@@ -17,14 +17,20 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 - часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors
 - часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting
 материалы_частей:
-- часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_core
-  материал: si
-  форма: кремниевые_пластины_интегральных_схем
-  доля_массы: 0.45
-- часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_core
+    материал: si
+    форма: кремниевые_пластины_интегральных_схем
+    доля_массы: 0.4
+  - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.3
+  - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors
+    материал: becu
+    доля_массы: 0.15
+  - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting
+    материал: ss_aisi_304
+    доля_массы: 0.15
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -61,7 +67,7 @@ scaling_type: количественный
     класс-прецедент радиационно-стойких бортовых вычислителей GR740 LEON4FT — менее
     3 Вт (core typical); Σ детей = 1.0 ≤ 1.5 — баланс сходится с запасом ×1.5
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -78,16 +84,24 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: si
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_core
-  форма: кремниевые_пластины_интегральных_схем
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing
-  форма: корпуса_электроники
+  - материал: si
+    форма: кремниевые_пластины_интегральных_схем
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_radiatsionno-stoikii_neiromorfnyi_tmr_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing
+  - материал: becu
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -143,19 +157,19 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_связи | — | classify_subsystem |
 | категория | электроника | — | синхронизировано с YAML |
-| масса | 0.1 (0.005–5) | kg | номинал изделия (ядро 20 г + корпус 18 г + жгут 80 г + рамка 25 г + плата) |
+| масса | 0.1 | kg | номинал изделия (ядро 20 г + корпус 18 г + жгут 80 г + рамка 25 г + плата) |
 | габариты (Д×Ш×В) | 50×30×5 | mm | канон изделия |
 | выработка тепла | 1.5 (0.01–5) | W | системный тепловой поток — класс Loihi 2 (Intel brief, arXiv 2408.16096) + GR740 LEON4FT (rad-hard класс < 3 Вт) |
 | выработка энергии | 0 | W | canon |
 
 ## Состав
 
-Изделие верхнего уровня, 4 дочерних части:
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_core` — радиационно-стойкий нейроморфный вычислитель (TMR, CCGA 42×42×5, 20 г, ~1 Вт — единственный источник тепла)
-- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing` — алюминиевый корпус-оболочка с ЭМИ-экранированием (49×49×8, 18 г, пассивная)
-- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors` — Micro-D жгут 79 контактов (MIL-DTL-83513, 80 г, пассивный)
-- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting` — стальная рамка-экран с пружинным контактом (32×32×8, 25 г, пассивная)
+- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_core` — основной_элемент;
+- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing` — корпус;
+- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors` — разъёмы;
+- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -163,7 +177,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` (форма: кремниевые_пластины_интегральных_схем) → [`si`](../../../материалы/si.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -183,13 +200,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    radiatsionno-stoikii["izdelie_radiatsionno-stoikii_neiromorfnyi_tmr"]
-    radiatsionno-stoikii_neir["часть_radiatsionno-stoikii_neiromorfnyi_tmr_core"]
-    radiatsionno-stoikii --> radiatsionno-stoikii_neir
-    radiatsionno-stoikii_neir["часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing"]
-    radiatsionno-stoikii --> radiatsionno-stoikii_neir
-    radiatsionno-stoikii_neir["часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors"]
-    radiatsionno-stoikii --> radiatsionno-stoikii_neir
-    radiatsionno-stoikii_neir["часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting"]
-    radiatsionno-stoikii --> radiatsionno-stoikii_neir
+    izdelie_radiatsionno-stoikii_neiromorfnyi_tmr["izdelie_radiatsionno-stoikii_neiromorfnyi_tmr"]
+    n1["часть_radiatsionno-stoikii_neiromorfnyi_tmr_core"]
+    izdelie_radiatsionno-stoikii_neiromorfnyi_tmr --> n1
+    n2["часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing"]
+    izdelie_radiatsionno-stoikii_neiromorfnyi_tmr --> n2
+    n3["часть_radiatsionno-stoikii_neiromorfnyi_tmr_connectors"]
+    izdelie_radiatsionno-stoikii_neiromorfnyi_tmr --> n3
+    n4["часть_radiatsionno-stoikii_neiromorfnyi_tmr_mounting"]
+    izdelie_radiatsionno-stoikii_neiromorfnyi_tmr --> n4
 ```

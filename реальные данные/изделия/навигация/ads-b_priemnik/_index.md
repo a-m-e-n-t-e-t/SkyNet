@@ -19,10 +19,27 @@ id: izdelie_ads-b_priemnik
 материалы_частей:
   - часть: часть_ads-b_priemnik_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_ads-b_priemnik_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.395
+  - часть: часть_ads-b_priemnik_connectors
+    материал: latun_c36000
+    доля_массы: 0.005
+  - часть: часть_ads-b_priemnik_mounting
+    материал: al_6061-t6
+    доля_массы: 0.1
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.995
+    источники_частей:
+      - часть_ads-b_priemnik_core
+      - часть_ads-b_priemnik_housing
+      - часть_ads-b_priemnik_mounting
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.005
+    источники_частей:
+      - часть_ads-b_priemnik_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -54,7 +71,7 @@ scaling_type: количественный
   цена_usd: null
   тепловой_баланс_обоснование: родитель — приёмное устройство (ADS-B In) без полезной энергетической отдачи — вся потребляемая электрическая мощность переходит в тепло внутри прибора — Q = Pэл (принятая РЧ-мощность порядка нВт пренебрежимо мала) — реальный диапазон приборов 0.75–1.4 Вт (pingRX Pro 4–6 В / 150 мА → 0.75 Вт — uAvionix; RTL-SDR Blog V3 270–280 мА × 5 В → ~1.4 Вт) — номинал 2.0 Вт соответствует бортовому приёмнику с интерфейсной обработкой (промежуточное значение между USB-донглом и сертифицированными приборами с пиковой нагрузкой до 4 Вт) — Σ собственных тепловыделений детей = 1.0 Вт (приёмный тракт core) ≤ 2.0 Вт — баланс сходится с запасом ×2
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -72,13 +89,18 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | сенсоры | — | classify_subsystem |
 | категория | оптика | — | canon (YAML) |
-| масса | 0.05–5 (номинал 0.5) | kg | канон изделия |
+| масса | 0.5 | kg | канон изделия |
 | выработка тепла | 0.1–10 (номинал 2.0) | W | Q = Pэл приём-only прибора — см. обоснование теплового баланса |
 | питание | 4–6 / 11–33 | В DC | uAvionix pingRX Pro (4–6 В / 150 мА); ping200X FAQ (11–33 В) |
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1) из 4 частей уровня 2 — приёмный тракт `часть_ads-b_priemnik_core`, корпус `часть_ads-b_priemnik_housing`, комплект разъёмов `часть_ads-b_priemnik_connectors`, монтажная траверса `часть_ads-b_priemnik_mounting`.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_ads-b_priemnik_core` — основной_элемент;
+- `часть_ads-b_priemnik_housing` — корпус;
+- `часть_ads-b_priemnik_connectors` — разъёмы;
+- `часть_ads-b_priemnik_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -86,7 +108,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
@@ -106,13 +129,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    ads-b_priemnik["izdelie_ads-b_priemnik"]
-    ads-b_priemnik_core["часть_ads-b_priemnik_core"]
-    ads-b_priemnik --> ads-b_priemnik_core
-    ads-b_priemnik_housing["часть_ads-b_priemnik_housing"]
-    ads-b_priemnik --> ads-b_priemnik_housing
-    ads-b_priemnik_connectors["часть_ads-b_priemnik_connectors"]
-    ads-b_priemnik --> ads-b_priemnik_connectors
-    ads-b_priemnik_mounting["часть_ads-b_priemnik_mounting"]
-    ads-b_priemnik --> ads-b_priemnik_mounting
+    izdelie_ads-b_priemnik["izdelie_ads-b_priemnik"]
+    n1["часть_ads-b_priemnik_core"]
+    izdelie_ads-b_priemnik --> n1
+    n2["часть_ads-b_priemnik_housing"]
+    izdelie_ads-b_priemnik --> n2
+    n3["часть_ads-b_priemnik_connectors"]
+    izdelie_ads-b_priemnik --> n3
+    n4["часть_ads-b_priemnik_mounting"]
+    izdelie_ads-b_priemnik --> n4
 ```

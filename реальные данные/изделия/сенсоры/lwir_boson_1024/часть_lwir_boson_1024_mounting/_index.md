@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.militarysystems-tech.com/sites/militarysystems/files/supplier_docs/Boson%2B%20Datasheet%20-%20Teledyne%20FLIR.pdf
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../материалы/ti-6al-4v.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../../материалы/ti-6al-4v.md)
 
 ## Источники
 

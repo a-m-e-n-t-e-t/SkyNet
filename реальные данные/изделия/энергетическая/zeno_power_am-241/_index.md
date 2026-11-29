@@ -18,20 +18,16 @@ id: izdelie_zeno_power_am-241
 материалы_частей:
   - часть: часть_zeno_power_am-241_isotope
     материал: am-241
-    форма: европейский_ртэг_esa
-    доля_массы: 0.38
+    доля_массы: 0.1
   - часть: часть_zeno_power_am-241_thermocouples
     материал: bi2te3
-    форма: ртг_низкотемпературная_ступень
-    доля_массы: 0.27
+    доля_массы: 0.2
   - часть: часть_zeno_power_am-241_shielding
-    материал: tungsten_alloy
-    форма: heavy_alloy_W_Ni_Fe_Cu
-    доля_массы: 0.475
+    материал: w-ni-fe
+    доля_массы: 0.5
   - часть: часть_zeno_power_am-241_housing
-    материал: stainless_steel_316
-    форма: поликристаллический_прокат
-    доля_массы: 0.285
+    материал: al_6061-t6
+    доля_массы: 0.2
 технологии_частей:
   - часть: часть_zeno_power_am-241_isotope
     технология: vakuumnoe_spekanie
@@ -59,23 +55,19 @@ id: izdelie_zeno_power_am-241
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: am-241
-    форма: европейский_ртэг_esa
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_zeno_power_am-241_isotope
   - материал: bi2te3
-    форма: ртг_низкотемпературная_ступень
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_zeno_power_am-241_thermocouples
-  - материал: tungsten
-    форма: heavy_alloy_W_Ni_Fe_Cu
-    суммарная_доля_массы: 0.475
+  - материал: w-ni-fe
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_zeno_power_am-241_shielding
-  - материал: ss_316l
-    форма: поликристаллический_прокат
-    суммарная_доля_массы: 0.285
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_zeno_power_am-241_housing
 scaling_type: количественный
@@ -110,7 +102,7 @@ scaling_type: количественный
   T_жизни_лет: 432.2
   источник: Zeno Power Am-241 RRG
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-04
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -133,7 +125,12 @@ Zeno Power Am-241 — коммерческий РИТЭГ
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_zeno_power_am-241_isotope` — Am-241_источник;
+- `часть_zeno_power_am-241_thermocouples` — термопары;
+- `часть_zeno_power_am-241_shielding` — экранирование;
+- `часть_zeno_power_am-241_housing` — корпус.
 
 ## Используемые технологии
 
@@ -141,7 +138,10 @@ Zeno Power Am-241 — коммерческий РИТЭГ
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `am-241` → [`am-241`](../../../материалы/am-241.md)
+- `bi2te3` → [`bi2te3`](../../../материалы/bi2te3.md)
+- `w-ni-fe` → [`w-ni-fe`](../../../материалы/w-ni-fe.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -158,13 +158,13 @@ Zeno Power Am-241 — коммерческий РИТЭГ
 
 ```mermaid
 graph TD
-    zeno_power_am-241["izdelie_zeno_power_am-241"]
-    zeno_power_am-241_isotope["часть_zeno_power_am-241_isotope"]
-    zeno_power_am-241 --> zeno_power_am-241_isotope
-    zeno_power_am-241_thermoc["часть_zeno_power_am-241_thermocouples"]
-    zeno_power_am-241 --> zeno_power_am-241_thermoc
-    zeno_power_am-241_shieldi["часть_zeno_power_am-241_shielding"]
-    zeno_power_am-241 --> zeno_power_am-241_shieldi
-    zeno_power_am-241_housing["часть_zeno_power_am-241_housing"]
-    zeno_power_am-241 --> zeno_power_am-241_housing
+    izdelie_zeno_power_am-241["izdelie_zeno_power_am-241"]
+    n1["часть_zeno_power_am-241_isotope"]
+    izdelie_zeno_power_am-241 --> n1
+    n2["часть_zeno_power_am-241_thermocouples"]
+    izdelie_zeno_power_am-241 --> n2
+    n3["часть_zeno_power_am-241_shielding"]
+    izdelie_zeno_power_am-241 --> n3
+    n4["часть_zeno_power_am-241_housing"]
+    izdelie_zeno_power_am-241 --> n4
 ```

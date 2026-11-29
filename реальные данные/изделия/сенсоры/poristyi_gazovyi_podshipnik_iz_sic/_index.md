@@ -19,10 +19,30 @@ id: izdelie_poristyi_gazovyi_podshipnik_iz_sic
 материалы_частей:
   - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_core
     материал: monokristallicheskogo_sic
-    доля_массы: 0.45
+    доля_массы: 0.4
   - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.48
+  - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_connectors
+    материал: al_6061-t6
+    доля_массы: 0.08
+  - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_mounting
+    материал: ss_aisi_304
+    доля_массы: 0.04
+наследуемые_материалы:
+  - материал: monokristallicheskogo_sic
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_poristyi_gazovyi_podshipnik_iz_sic_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.56
+    источники_частей:
+      - часть_poristyi_gazovyi_podshipnik_iz_sic_housing
+      - часть_poristyi_gazovyi_podshipnik_iz_sic_connectors
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.04
+    источники_частей:
+      - часть_poristyi_gazovyi_podshipnik_iz_sic_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +73,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +96,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_core` — основной_элемент;
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_housing` — корпус;
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_connectors` — разъёмы;
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +109,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -101,13 +128,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    poristyi_gazovyi_pod["izdelie_poristyi_gazovyi_podshipnik_iz_sic"]
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_core"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_housing"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_connectors"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_mounting"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic["izdelie_poristyi_gazovyi_podshipnik_iz_sic"]
+    n1["часть_poristyi_gazovyi_podshipnik_iz_sic_core"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n1
+    n2["часть_poristyi_gazovyi_podshipnik_iz_sic_housing"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n2
+    n3["часть_poristyi_gazovyi_podshipnik_iz_sic_connectors"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n3
+    n4["часть_poristyi_gazovyi_podshipnik_iz_sic_mounting"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n4
 ```

@@ -19,41 +19,45 @@ id: izdelie_ibm_northpole
   - часть_ibm_northpole_capacitors
 материалы_частей:
   - часть: часть_ibm_northpole_die
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.15
+    материал: si
+    доля_массы: 0.13
   - часть: часть_ibm_northpole_package
-    материал: bt_resin
-    форма: подложки_процессорных_модулей
-    доля_массы: 0.18
+    материал: emc_underfill
+    доля_массы: 0.3
   - часть: часть_ibm_northpole_hbm
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.15
+    материал: si
+    доля_массы: 0.1
   - часть: часть_ibm_northpole_substrate
-    материал: bt_resin
-    форма: подложки_bga_csp_нейроморфов
-    доля_массы: 0.154
+    материал: bt_abf_substrate
+    доля_массы: 0.22
   - часть: часть_ibm_northpole_thermal_spreader
     материал: copper
-    форма: теплосъём_и_экранирование
-    доля_массы: 0.135
+    доля_массы: 0.24
+  - часть: часть_ibm_northpole_capacitors
+    материал: batio3
+    доля_массы: 0.01
 наследуемые_материалы:
   - материал: si
-    суммарная_доля_массы: 0.3
+    суммарная_доля_массы: 0.23
     источники_частей:
       - часть_ibm_northpole_die
       - часть_ibm_northpole_hbm
   - материал: emc_underfill
-    суммарная_доля_массы: 0.18
-    источники_частей: [часть_ibm_northpole_package]
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_ibm_northpole_package
   - материал: bt_abf_substrate
-    суммарная_доля_массы: 0.154
-    источники_частей: [часть_ibm_northpole_substrate]
+    суммарная_доля_массы: 0.22
+    источники_частей:
+      - часть_ibm_northpole_substrate
   - материал: copper
-    суммарная_доля_массы: 0.135
-    источники_частей: [часть_ibm_northpole_thermal_spreader]
-
+    суммарная_доля_массы: 0.24
+    источники_частей:
+      - часть_ibm_northpole_thermal_spreader
+  - материал: batio3
+    суммарная_доля_массы: 0.01
+    источники_частей:
+      - часть_ibm_northpole_capacitors
 технологии_частей:
   - часть: часть_ibm_northpole_die
     технология: ion_implantation_si
@@ -119,7 +123,7 @@ scaling_type: количественный
   габариты_метод: envelope_FCBGA_сборки_по_стеку_детей
   обоснование_габаритов: родитель = реальный envelope модуля NorthPole в FCBGA-исполнении — след от пайки BGA до верхней плоскости прижимного теплоотвода; высота = стек 0.6 мм (BGA standoff) + 1.2 (подложка) + 3.0 (корпус FCBGA) + 1.0 (тепловой распределитель) + 0.1 (TIM) + 0.6 (зазор крепежа) = 6.5 мм; план 55×55 мм = посадочный контур подложки/корпуса (максимальные оси детей); проверка F15g — V(parent) = 55×55×6.5 = 19662.5 мм³ ≥ ΣV(детей)×1.15 = 16394.4 мм³ (запас ×1.20) и по осям 55≥55 / 55≥55 / 6.5≥3.0; кристалл 28.2×28.2 мм (795 мм²) корроборирован IBM Research (12 нм, 22 млрд транзисторов в 795–800 мм²) — die-ребёнок подтверждён реальными данными, дети не тронуты
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -144,7 +148,14 @@ IBM NorthPole
 
 ## Состав
 
-Изделие верхнего уровня (вычислительная подсистема, AI-инференс). 6 дочерних частей: кристалл (`часть_ibm_northpole_die`, 28.2×28.2×0.775 мм — 795 мм², 12 нм, 22 млрд транзисторов), корпус FCBGA (`часть_ibm_northpole_package`, 55×55×3), память HBM (`часть_ibm_northpole_hbm`, 11×10×1.2), органическая подложка (`часть_ibm_northpole_substrate`, 55×55×1.2), тепловой распределитель (`часть_ibm_northpole_thermal_spreader`, 28.3×28.3×1.0, медь), конденсаторный блок (`часть_ibm_northpole_capacitors`, MLCC 2×1.25×0.9).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_ibm_northpole_die` — инференс_кристалл;
+- `часть_ibm_northpole_package` — корпус_FCBGA;
+- `часть_ibm_northpole_hbm` — память_HBM;
+- `часть_ibm_northpole_substrate` — органическая_подложка;
+- `часть_ibm_northpole_thermal_spreader` — теплораспределитель;
+- `часть_ibm_northpole_capacitors` — MLCC_блок.
 
 ## Используемые технологии
 
@@ -152,7 +163,11 @@ IBM NorthPole
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `emc_underfill` → [`emc_underfill`](../../../материалы/emc_underfill.md)
+- `bt_abf_substrate` → [`bt_abf_substrate`](../../../материалы/bt_abf_substrate.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `batio3` → [`batio3`](../../../материалы/batio3.md)
 
 ## Принцип работы
 
@@ -171,17 +186,17 @@ IBM NorthPole
 
 ```mermaid
 graph TD
-    ibm_northpole["izdelie_ibm_northpole"]
-    ibm_northpole_die["часть_ibm_northpole_die"]
-    ibm_northpole --> ibm_northpole_die
-    ibm_northpole_package["часть_ibm_northpole_package"]
-    ibm_northpole --> ibm_northpole_package
-    ibm_northpole_hbm["часть_ibm_northpole_hbm"]
-    ibm_northpole --> ibm_northpole_hbm
-    ibm_northpole_substrate["часть_ibm_northpole_substrate"]
-    ibm_northpole --> ibm_northpole_substrate
-    ibm_northpole_thermal_spr["часть_ibm_northpole_thermal_spreader"]
-    ibm_northpole --> ibm_northpole_thermal_spr
-    ibm_northpole_capacitors["часть_ibm_northpole_capacitors"]
-    ibm_northpole --> ibm_northpole_capacitors
+    izdelie_ibm_northpole["izdelie_ibm_northpole"]
+    n1["часть_ibm_northpole_die"]
+    izdelie_ibm_northpole --> n1
+    n2["часть_ibm_northpole_package"]
+    izdelie_ibm_northpole --> n2
+    n3["часть_ibm_northpole_hbm"]
+    izdelie_ibm_northpole --> n3
+    n4["часть_ibm_northpole_substrate"]
+    izdelie_ibm_northpole --> n4
+    n5["часть_ibm_northpole_thermal_spreader"]
+    izdelie_ibm_northpole --> n5
+    n6["часть_ibm_northpole_capacitors"]
+    izdelie_ibm_northpole --> n6
 ```

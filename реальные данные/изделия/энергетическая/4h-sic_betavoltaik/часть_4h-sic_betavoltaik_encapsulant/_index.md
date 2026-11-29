@@ -41,7 +41,7 @@ scaling_type: количественный
   эффективная_плотность_г_см3: 1.51
 
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-06
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.westlakeepoxy.com/sites/default/files/downloads/gfqy40X24W.pdf
@@ -83,7 +83,7 @@ Cast resin (заливка): EPON 828 смешивается с TETA в стех
 
 ## Используемые материалы
 
-- `epoksid_epon_828_teta` → [`epoxy.md`](../../../../материалы/epoxy.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../../материалы/epoksid_epon_828_teta.md)
 
 ## Источники
 

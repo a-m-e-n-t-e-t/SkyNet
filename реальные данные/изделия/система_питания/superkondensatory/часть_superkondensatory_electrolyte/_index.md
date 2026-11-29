@@ -27,8 +27,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.05
-  доля_массы_родителя: 0.15
+  масса_kg: 0.09
+  доля_массы_родителя: 0.18
   габариты_mm:
     l: 40
     w: 40
@@ -38,7 +38,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.ascent-petrochem.com/products/specialty-chemicals/conventional-electrolyte-for-edlc-cas-429-06-1.html
@@ -56,8 +56,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | электролит | — | canon |
-| масса | 0.05 | kg | canon |
-| доля массы родителя | 0.15 | — | canon |
+| масса | 0.09 | kg | canon |
+| доля массы родителя | 0.18 | — | canon |
 | габариты (Д×Ш×В) | 40×40×3 | mm | 1M TEABF4 in acetonitrile EDLC electrolyte, 55–60 mS/cm: Ascent Petrochem (CAS 429-06-1) |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 2.0 | W | омический нагрев при IMAX=130 A_RMS (ΔT=15°C): ионная проводимость электролита — доминирующий вклад в ESR 0.29 мОм (Maxwell BCAP3000 P270 datasheet) |
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `acetonitrile_teabf4` → [`acetonitrile_teabf4.md`](../../../../материалы/acetonitrile_teabf4.md)
+- `acetonitrile_teabf4` (форма: электролит_суперконденсаторов) → [`acetonitrile_teabf4`](../../../../материалы/acetonitrile_teabf4.md)
 
 ## Источники
 

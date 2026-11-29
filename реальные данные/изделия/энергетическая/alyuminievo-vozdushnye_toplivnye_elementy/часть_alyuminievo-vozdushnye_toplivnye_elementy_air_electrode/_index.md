@@ -42,7 +42,7 @@ scaling_type: количественный
   токосъёмник: никелевая сетка
   плотность_тока_ОРР: 200 mA/cm² @ 0.75 V vs RHE
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-04
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://gaskatel.com/shop/gas-diffusion-electrodes/moc-air-electrode-manganese-dioxide/
@@ -85,7 +85,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `carbon_ptfe` → [`ptfe.md`](../../../../материалы/ptfe.md) — углеродная сажа + PTFE 20% + MnO₂ + никелевая сетка (Gaskatel MOC-тип)
+- `carbon_ptfe` → [`carbon_ptfe`](../../../../материалы/carbon_ptfe.md)
 
 ## Источники
 

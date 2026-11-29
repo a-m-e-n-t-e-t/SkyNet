@@ -19,10 +19,27 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
 материалы_частей:
   - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_core
     материал: al_6061-t6
-    доля_массы: 0.45
+    доля_массы: 0.4
   - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.38
+  - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_connectors
+    материал: poliimid
+    доля_массы: 0.08
+  - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_mounting
+    материал: al_6061-t6
+    доля_массы: 0.14
+наследуемые_материалы:
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.92
+    источники_частей:
+      - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_core
+      - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_housing
+      - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_mounting
+  - материал: poliimid
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_connectors
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,7 +70,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -76,7 +93,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_core` — основной_элемент;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_housing` — корпус;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_connectors` — разъёмы;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -84,7 +106,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
 
 ## Принцип работы
 
@@ -101,13 +124,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    multispektralnye_cmo["izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom"]
-    multispektralnye_cmos-mat["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_core"]
-    multispektralnye_cmo --> multispektralnye_cmos-mat
-    multispektralnye_cmos-mat["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_housing"]
-    multispektralnye_cmo --> multispektralnye_cmos-mat
-    multispektralnye_cmos-mat["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_connectors"]
-    multispektralnye_cmo --> multispektralnye_cmos-mat
-    multispektralnye_cmos-mat["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_mounting"]
-    multispektralnye_cmo --> multispektralnye_cmos-mat
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom["izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom"]
+    n1["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_core"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n1
+    n2["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_housing"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n2
+    n3["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_connectors"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n3
+    n4["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_mounting"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n4
 ```

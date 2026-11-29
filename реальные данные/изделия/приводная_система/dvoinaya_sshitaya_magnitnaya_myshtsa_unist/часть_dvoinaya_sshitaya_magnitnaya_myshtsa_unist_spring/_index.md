@@ -43,7 +43,7 @@ scaling_type: количественный
   ход_родителя_mm: 30
 
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.fushunspecialsteel.com/astm-a228-music-wire
@@ -83,7 +83,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `spring_steel` (ASTM A228 music wire) → [`spring_steel.md`](../../../../материалы/spring_steel.md)
+- `spring_steel` → [`spring_steel`](../../../../материалы/spring_steel.md)
 
 ## Источники
 

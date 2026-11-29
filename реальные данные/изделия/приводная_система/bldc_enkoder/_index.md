@@ -17,21 +17,43 @@ id: izdelie_bldc_enkoder
 - часть_bldc_enkoder_connectors
 - часть_bldc_enkoder_mounting
 материалы_частей:
-- часть: часть_bldc_enkoder_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_bldc_enkoder_housing
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.27
+  - часть: часть_bldc_enkoder_core
+    материал: copper
+    форма: обмотки_электрических_машин
+    доля_массы: 0.42
+  - часть: часть_bldc_enkoder_housing
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.46
+  - часть: часть_bldc_enkoder_connectors
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.06
+  - часть: часть_bldc_enkoder_mounting
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.06
 наследуемые_материалы:
-- материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  суммарная_доля_массы: 0.72
-  источники_частей:
-  - часть_bldc_enkoder_core
-  - часть_bldc_enkoder_housing
+  - материал: copper
+    форма: обмотки_электрических_машин
+    суммарная_доля_массы: 0.42
+    источники_частей:
+      - часть_bldc_enkoder_core
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.46
+    источники_частей:
+      - часть_bldc_enkoder_housing
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_bldc_enkoder_connectors
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_bldc_enkoder_mounting
 технологии_частей:
 - часть: часть_bldc_enkoder_core
   технология: frezervanie_chpu
@@ -87,7 +109,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://www.maxongroup.com/maxon/view/product/488607
 источник_url_2: https://us.aspina-group.com/en/learning-zone/columns/what-is/034
@@ -139,7 +161,7 @@ BLDC + энкодер — безщёточный двигатель постоя
 |---|---|---|---|
 | подсистема | приводная_система | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.6–2.0 (номинал 1) | kg | canon |
+| масса | 1 | kg | canon |
 | габариты (Д×Ш×В) | 70×70×160 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.2–30 | W | canon |
@@ -153,7 +175,12 @@ BLDC + энкодер — безщёточный двигатель постоя
 
 ## Состав
 
-Изделие верхнего уровня, 4 дочерние части: [`часть_bldc_enkoder_core`](часть_bldc_enkoder_core/_index.md) — статорный пакет с ротором, [`часть_bldc_enkoder_housing`](часть_bldc_enkoder_housing/_index.md) — корпус 52×52×127, [`часть_bldc_enkoder_mounting`](часть_bldc_enkoder_mounting/_index.md) — фланец/кронштейн, [`часть_bldc_enkoder_connectors`](часть_bldc_enkoder_connectors/_index.md) — разъёмы M38999.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_bldc_enkoder_core` — основной_элемент;
+- `часть_bldc_enkoder_housing` — корпус;
+- `часть_bldc_enkoder_connectors` — разъёмы;
+- `часть_bldc_enkoder_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -165,9 +192,10 @@ BLDC + энкодер — безщёточный двигатель постоя
 
 ## Используемые материалы
 
+- `copper` (форма: обмотки_электрических_машин) → [`copper`](../../../материалы/copper.md)
 - `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Источники
 
@@ -180,12 +208,12 @@ BLDC + энкодер — безщёточный двигатель постоя
 ```mermaid
 graph TD
     izdelie_bldc_enkoder["izdelie_bldc_enkoder"]
-    ______bldc_enkoder_core["часть_bldc_enkoder_core"]
-    izdelie_bldc_enkoder --> ______bldc_enkoder_core
-    ______bldc_enkoder_housing["часть_bldc_enkoder_housing"]
-    izdelie_bldc_enkoder --> ______bldc_enkoder_housing
-    ______bldc_enkoder_connectors["часть_bldc_enkoder_connectors"]
-    izdelie_bldc_enkoder --> ______bldc_enkoder_connectors
-    ______bldc_enkoder_mounting["часть_bldc_enkoder_mounting"]
-    izdelie_bldc_enkoder --> ______bldc_enkoder_mounting
+    n1["часть_bldc_enkoder_core"]
+    izdelie_bldc_enkoder --> n1
+    n2["часть_bldc_enkoder_housing"]
+    izdelie_bldc_enkoder --> n2
+    n3["часть_bldc_enkoder_connectors"]
+    izdelie_bldc_enkoder --> n3
+    n4["часть_bldc_enkoder_mounting"]
+    izdelie_bldc_enkoder --> n4
 ```

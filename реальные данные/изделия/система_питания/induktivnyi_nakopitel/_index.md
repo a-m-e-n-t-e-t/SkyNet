@@ -19,23 +19,18 @@ id: izdelie_induktivnyi_nakopitel
 материалы_частей:
   - часть: часть_induktivnyi_nakopitel_coil
     материал: ybco
-    форма: coil_smes_2g_лента
-    доля_массы: 0.475
+    доля_массы: 0.5
   - часть: часть_induktivnyi_nakopitel_core
     материал: electrical_steel
-    форма: laminated_stack
-    доля_массы: 0.285
+    доля_массы: 0.3
   - часть: часть_induktivnyi_nakopitel_housing
     материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    доля_массы: 0.095
+    доля_массы: 0.123
   - часть: часть_induktivnyi_nakopitel_switch
     материал: copper
-    форма: шины_и_заземление
     доля_массы: 0.005
   - часть: часть_induktivnyi_nakopitel_cooling
     материал: copper
-    форма: теплосъём_и_экранирование
     доля_массы: 0.072
 технологии_частей:
   - часть: часть_induktivnyi_nakopitel_coil
@@ -64,15 +59,15 @@ id: izdelie_induktivnyi_nakopitel
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: ybco
-    суммарная_доля_массы: 0.475
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_induktivnyi_nakopitel_coil
   - материал: electrical_steel
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_induktivnyi_nakopitel_core
   - материал: stal_st3
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.123
     источники_частей:
       - часть_induktivnyi_nakopitel_housing
   - материал: copper
@@ -136,7 +131,7 @@ scaling_type: количественный
   I_max_kA: 50
   источник: GE pulsed power
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -159,7 +154,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части: `часть_induktivnyi_nakopitel_coil` (сверхпроводящая REBCO-катушка), `часть_induktivnyi_nakopitel_core` (ламинированный магнитопровод), `часть_induktivnyi_nakopitel_housing` (несущий корпус), `часть_induktivnyi_nakopitel_switch` (коммутатор заряда/разряда), `часть_induktivnyi_nakopitel_cooling` (GM-криоохладитель).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_induktivnyi_nakopitel_coil` — индуктивность;
+- `часть_induktivnyi_nakopitel_core` — магнитопровод;
+- `часть_induktivnyi_nakopitel_housing` — корпус;
+- `часть_induktivnyi_nakopitel_switch` — коммутатор;
+- `часть_induktivnyi_nakopitel_cooling` — охлаждение.
 
 ## Используемые технологии
 
@@ -167,7 +168,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ybco` → [`ybco`](../../../материалы/ybco.md)
+- `electrical_steel` → [`electrical_steel`](../../../материалы/electrical_steel.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
 
 ## Принцип работы
 
@@ -186,15 +190,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    induktivnyi_nakopite["izdelie_induktivnyi_nakopitel"]
-    induktivnyi_nakopitel_coi["часть_induktivnyi_nakopitel_coil"]
-    induktivnyi_nakopite --> induktivnyi_nakopitel_coi
-    induktivnyi_nakopitel_cor["часть_induktivnyi_nakopitel_core"]
-    induktivnyi_nakopite --> induktivnyi_nakopitel_cor
-    induktivnyi_nakopitel_hou["часть_induktivnyi_nakopitel_housing"]
-    induktivnyi_nakopite --> induktivnyi_nakopitel_hou
-    induktivnyi_nakopitel_swi["часть_induktivnyi_nakopitel_switch"]
-    induktivnyi_nakopite --> induktivnyi_nakopitel_swi
-    induktivnyi_nakopitel_coo["часть_induktivnyi_nakopitel_cooling"]
-    induktivnyi_nakopite --> induktivnyi_nakopitel_coo
+    izdelie_induktivnyi_nakopitel["izdelie_induktivnyi_nakopitel"]
+    n1["часть_induktivnyi_nakopitel_coil"]
+    izdelie_induktivnyi_nakopitel --> n1
+    n2["часть_induktivnyi_nakopitel_core"]
+    izdelie_induktivnyi_nakopitel --> n2
+    n3["часть_induktivnyi_nakopitel_housing"]
+    izdelie_induktivnyi_nakopitel --> n3
+    n4["часть_induktivnyi_nakopitel_switch"]
+    izdelie_induktivnyi_nakopitel --> n4
+    n5["часть_induktivnyi_nakopitel_cooling"]
+    izdelie_induktivnyi_nakopitel --> n5
 ```

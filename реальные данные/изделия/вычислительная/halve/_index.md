@@ -19,56 +19,55 @@ id: izdelie_halve
   - часть_halve_pcb
 материалы_частей:
   - часть: часть_halve_die
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.1
+    материал: si
+    доля_массы: 0.0019
   - часть: часть_halve_substrate
-    материал: bt_resin
-    форма: подложки_bga_csp_нейроморфов
-    доля_массы: 0.14
+    материал: ptfe
+    доля_массы: 0.019
   - часть: часть_halve_pins_balls
-    материал: copper_alloy
-    форма: штырьки_и_шарики_разъёмов
-    доля_массы: 0.1
+    материал: splav_sn-pb
+    доля_массы: 0.0048
   - часть: часть_halve_thermal_spreader
     материал: copper
-    форма: теплосъём_и_экранирование
-    доля_массы: 0.18
+    доля_массы: 0.064
   - часть: часть_halve_encapsulant
-    материал: epoxy_molding
-    форма: encapsulant_нейроморфов_bga
-    доля_массы: 0.1
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.15
   - часть: часть_halve_capacitors
-    материал: ceramic_mlcc
-    форма: развязка_и_фильтрация_нейроморфов
+    материал: batio3
     доля_массы: 0.1
   - часть: часть_halve_pcb
     материал: fr4
-    форма: несущая_плата_PCB
-    доля_массы: 0.16
+    доля_массы: 0.6603
 наследуемые_материалы:
-  - материал: copper
-    суммарная_доля_массы: 0.18
-    источники_частей: [часть_halve_thermal_spreader]
-  - материал: fr4
-    суммарная_доля_массы: 0.16
-    источники_частей: [часть_halve_pcb]
-  - материал: ptfe
-    суммарная_доля_массы: 0.14
-    источники_частей: [часть_halve_substrate]
   - материал: si
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_halve_die]
+    суммарная_доля_массы: 0.0019
+    источники_частей:
+      - часть_halve_die
+  - материал: ptfe
+    суммарная_доля_массы: 0.019
+    источники_частей:
+      - часть_halve_substrate
   - материал: splav_sn-pb
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_halve_pins_balls]
+    суммарная_доля_массы: 0.0048
+    источники_частей:
+      - часть_halve_pins_balls
+  - материал: copper
+    суммарная_доля_массы: 0.064
+    источники_частей:
+      - часть_halve_thermal_spreader
   - материал: epoksid_epon_828_teta
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_halve_encapsulant]
+    суммарная_доля_массы: 0.15
+    источники_частей:
+      - часть_halve_encapsulant
   - материал: batio3
     суммарная_доля_массы: 0.1
-    источники_частей: [часть_halve_capacitors]
-
+    источники_частей:
+      - часть_halve_capacitors
+  - материал: fr4
+    суммарная_доля_массы: 0.6603
+    источники_частей:
+      - часть_halve_pcb
 технологии_частей:
   - часть: часть_halve_die
     технология: ion_implantation_si
@@ -144,7 +143,7 @@ scaling_type: количественный
   форм_фактор: 'M.2-модуль 2280: плата-носитель FR-4 80×22×0.8 мм с BGA-пакетом процессора 12×12 мм на верхней стороне'
   обоснование_габаритов: 'PCB 0.8±0.08 мм (M.2: компоненты ≤1.5 мм/сторону — Wikipedia M.2) + BGA-пакет ≈2.0 мм (IC-подложка 0.6 + полость кристалла/glob-top ≈0.9 + IHS 0.5) = 2.8 мм; реальный форм-фактор нейроморфных процессоров: BrainChip AKD1000 выпускается в виде M.2-карт (B+M Key / E Key), Intel Loihi 2 — на add-in-картах (Oheo Gulch — одночиповая с Arria 10 FPGA, Kapoho Point — 8-чиповая ~4×4″); V = 80×22×2.8 = 4928 мм³ ≥ ΣV(детей)×1.15 = 1916 мм³ (F15g A), все части помещаются по осям (F15g B)'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -168,15 +167,15 @@ HALVE — нейроморфный процессор в форм-факторе
 
 ## Состав
 
-M.2-модуль нейроморфного процессора (уровень 1), 7 дочерних частей:
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
 
-- `часть_halve_die` — кремниевый кристалл 4×4×0.5 мм (Intel 4, 7 нм)
-- `часть_halve_substrate` — корпусная IC-подложка BGA 12×12×0.6 мм
-- `часть_halve_pins_balls` — шары BGA Sn63/Pb37 Ø0.4 мм
-- `часть_halve_thermal_spreader` — медный теплораспределитель (IHS) 12×12×0.5 мм
-- `часть_halve_encapsulant` — эпоксидный glob-top 10×10×0.5 мм
-- `часть_halve_capacitors` — MLCC развязки питания 0805 (2×1.25×0.8 мм)
-- `часть_halve_pcb` — плата-носитель FR-4, M.2 2280 (80×22×0.8 мм)
+- `часть_halve_die` — кремниевый_кристалл;
+- `часть_halve_substrate` — подложка_FR5_BT;
+- `часть_halve_pins_balls` — пины_BGA;
+- `часть_halve_thermal_spreader` — теплораспределитель;
+- `часть_halve_encapsulant` — инкапсулянт;
+- `часть_halve_capacitors` — блокировка_питания;
+- `часть_halve_pcb` — плата_носитель.
 
 ## Используемые технологии
 
@@ -184,7 +183,13 @@ M.2-модуль нейроморфного процессора (уровень
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `ptfe` → [`ptfe`](../../../материалы/ptfe.md)
+- `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `fr4` → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы
 
@@ -204,19 +209,19 @@ M.2-модуль нейроморфного процессора (уровень
 
 ```mermaid
 graph TD
-    halve["izdelie_halve"]
-    halve_die["часть_halve_die"]
-    halve --> halve_die
-    halve_substrate["часть_halve_substrate"]
-    halve --> halve_substrate
-    halve_pins_balls["часть_halve_pins_balls"]
-    halve --> halve_pins_balls
-    halve_thermal_spreader["часть_halve_thermal_spreader"]
-    halve --> halve_thermal_spreader
-    halve_encapsulant["часть_halve_encapsulant"]
-    halve --> halve_encapsulant
-    halve_capacitors["часть_halve_capacitors"]
-    halve --> halve_capacitors
-    halve_pcb["часть_halve_pcb"]
-    halve --> halve_pcb
+    izdelie_halve["izdelie_halve"]
+    n1["часть_halve_die"]
+    izdelie_halve --> n1
+    n2["часть_halve_substrate"]
+    izdelie_halve --> n2
+    n3["часть_halve_pins_balls"]
+    izdelie_halve --> n3
+    n4["часть_halve_thermal_spreader"]
+    izdelie_halve --> n4
+    n5["часть_halve_encapsulant"]
+    izdelie_halve --> n5
+    n6["часть_halve_capacitors"]
+    izdelie_halve --> n6
+    n7["часть_halve_pcb"]
+    izdelie_halve --> n7
 ```

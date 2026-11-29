@@ -19,33 +19,40 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
   - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
     материал: copper
     форма: теплосъём_и_экранирование
-    доля_массы: 0.45
+    доля_массы: 0.5
   - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
     материал: al_6061-t6
     форма: корпуса_электроники
-    доля_массы: 0.27
-
-# F29 (B-BOM): агрегация материалов частей с долями родителя
-# (формат validate_decomposition.check_F29: материал+форма+суммарная_доля_массы
-# + источники_частей; core 0.45×1.0, housing 0.27×1.0).
+    доля_массы: 0.34
+  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.06
+  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting
+    материал: ti-6al-4v
+    форма: планер_и_космические_изделия
+    доля_массы: 0.1
 наследуемые_материалы:
   - материал: copper
     форма: теплосъём_и_экранирование
-    суммарная_доля_массы: 0.45
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
   - материал: al_6061-t6
     форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
+    суммарная_доля_массы: 0.34
     источники_частей:
       - часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-
-# F27e: технологии обработки деталей — фрезерование ЧПУ обеих деталей:
-# медная пластина с микроканалами (multi-blade milling) и корпус-рамка
-# al_6061-T6 — CNC-фрезерование (rivcut.com: «Aluminum 6061-T6 is the
-# default choice for 80% of cold plates… machines fast»; ptsmake.com:
-# «CNC machining is the dominant process for making liquid cooling
-# components»).
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors
+  - материал: ti-6al-4v
+    форма: планер_и_космические_изделия
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting
 технологии_частей:
   - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
     технология: frezervanie_chpu
@@ -105,12 +112,13 @@ scaling_type: количественный
   габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant micromachined cold plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP) на верхней поверхности + крепёжные скобы 95×55×12 мм в пределах высоты разъёма; корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000 мм³ ≥ ΣV(детей) 181179×1.15=208356 (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
   толщина_пластины_mm: 5
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.thermavant.com/thermavant-products/cold-plates
 источник_дата: 2026-11-07
 ---
+
 ## Описание
 
 Микроканальная охлаждающая пластина (liquid cold plate) — пассивный теплообменник для отвода высоких тепловых потоков от силовой электроники/батарей: пластина 200×100×5 мм с внутренними микроканалами (0.3–0.5 мм), по которым прокачивается теплоноситель (деионизированная вода, EGW, PAO). Съём теплового потока до 50 Вт/см² (ThermAvant, micromachined/brazed cold plates). Корпус-рамка — алюминий al_6061-T6 — CNC-фрезерование (6061-T6 — базовый материал ~80 % cold plates: лёгкий, коррозионно-стойкий, анодируемый, k ≈ 167 Вт/(м·К), rivcut.com); тепловая зона (core) выполнена из меди Cu-ETP с микроканалами (ThermAvant micromachined). Масса пластины ~0.5 кг (оценка по плотности меди/алюминия и толщине стенок каналов).
@@ -125,7 +133,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_охлаждения | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.05–5 (номинал 0.5) | kg | canon |
+| масса | 0.5 | kg | canon |
 | габариты (Д×Ш×В) | 200×100×24 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0–0.15 | W | canon |
@@ -147,7 +155,8 @@ scaling_type: количественный
 
 - `copper` (форма: теплосъём_и_экранирование) → [`copper`](../../../материалы/copper.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Источники
 
@@ -165,12 +174,21 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_mikrokanalnye_ohlazhdayuschie_plastiny["izdelie_mikrokanalnye_ohlazhdayuschie_plastiny"]
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_core["часть_mikrokanalnye_ohlazhdayuschie_plastiny_core"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_core
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_housing["часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_connectors["часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_connectors
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_mounting["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_mounting
+    n1["часть_mikrokanalnye_ohlazhdayuschie_plastiny_core"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n1
+    n2["часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n2
+    n3["часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n3
+    n4["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n4
 ```
+
+## Состав
+
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_core` — основной_элемент;
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing` — корпус;
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors` — разъёмы;
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting` — крепёж.

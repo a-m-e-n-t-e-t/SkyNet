@@ -17,14 +17,22 @@ id: izdelie_lidar_robosense_ac1
 - часть_lidar_robosense_ac1_connectors
 - часть_lidar_robosense_ac1_mounting
 материалы_частей:
-- часть: часть_lidar_robosense_ac1_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_lidar_robosense_ac1_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_lidar_robosense_ac1_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.45
+  - часть: часть_lidar_robosense_ac1_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.35
+  - часть: часть_lidar_robosense_ac1_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.08
+  - часть: часть_lidar_robosense_ac1_mounting
+    материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.12
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +80,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_lidar_robosense_ac1_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_lidar_robosense_ac1_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_lidar_robosense_ac1_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_lidar_robosense_ac1_housing
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_lidar_robosense_ac1_connectors
+  - материал: al_6061-t6
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.12
+    источники_частей:
+      - часть_lidar_robosense_ac1_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -145,7 +163,12 @@ LIDAR RoboSense AC1
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_lidar_robosense_ac1_core` — основной_элемент;
+- `часть_lidar_robosense_ac1_housing` — корпус;
+- `часть_lidar_robosense_ac1_connectors` — разъёмы;
+- `часть_lidar_robosense_ac1_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -153,7 +176,10 @@ LIDAR RoboSense AC1
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -170,13 +196,13 @@ LIDAR RoboSense AC1
 
 ```mermaid
 graph TD
-    lidar_robosense_ac1["izdelie_lidar_robosense_ac1"]
-    lidar_robosense_ac1_core["часть_lidar_robosense_ac1_core"]
-    lidar_robosense_ac1 --> lidar_robosense_ac1_core
-    lidar_robosense_ac1_housi["часть_lidar_robosense_ac1_housing"]
-    lidar_robosense_ac1 --> lidar_robosense_ac1_housi
-    lidar_robosense_ac1_conne["часть_lidar_robosense_ac1_connectors"]
-    lidar_robosense_ac1 --> lidar_robosense_ac1_conne
-    lidar_robosense_ac1_mount["часть_lidar_robosense_ac1_mounting"]
-    lidar_robosense_ac1 --> lidar_robosense_ac1_mount
+    izdelie_lidar_robosense_ac1["izdelie_lidar_robosense_ac1"]
+    n1["часть_lidar_robosense_ac1_core"]
+    izdelie_lidar_robosense_ac1 --> n1
+    n2["часть_lidar_robosense_ac1_housing"]
+    izdelie_lidar_robosense_ac1 --> n2
+    n3["часть_lidar_robosense_ac1_connectors"]
+    izdelie_lidar_robosense_ac1 --> n3
+    n4["часть_lidar_robosense_ac1_mounting"]
+    izdelie_lidar_robosense_ac1 --> n4
 ```

@@ -17,14 +17,20 @@ id: izdelie_eo_ir_kamera
 - часть_eo_ir_kamera_connectors
 - часть_eo_ir_kamera_mounting
 материалы_частей:
-- часть: часть_eo_ir_kamera_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_eo_ir_kamera_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_eo_ir_kamera_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.45
+  - часть: часть_eo_ir_kamera_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.35
+  - часть: часть_eo_ir_kamera_connectors
+    материал: latun_c36000
+    доля_массы: 0.08
+  - часть: часть_eo_ir_kamera_mounting
+    материал: al_6061-t6
+    доля_массы: 0.12
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +61,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +78,24 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_eo_ir_kamera_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_eo_ir_kamera_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.45
+    источники_частей:
+      - часть_eo_ir_kamera_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_eo_ir_kamera_housing
+  - материал: latun_c36000
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_eo_ir_kamera_connectors
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.12
+    источники_частей:
+      - часть_eo_ir_kamera_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -133,7 +147,12 @@ EO/IR камера (двойная)
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_eo_ir_kamera_core` — основной_элемент;
+- `часть_eo_ir_kamera_housing` — корпус;
+- `часть_eo_ir_kamera_connectors` — разъёмы;
+- `часть_eo_ir_kamera_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -141,7 +160,10 @@ EO/IR камера (двойная)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `latun_c36000` → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -158,13 +180,13 @@ EO/IR камера (двойная)
 
 ```mermaid
 graph TD
-    eo_ir_kamera["izdelie_eo_ir_kamera"]
-    eo_ir_kamera_core["часть_eo_ir_kamera_core"]
-    eo_ir_kamera --> eo_ir_kamera_core
-    eo_ir_kamera_housing["часть_eo_ir_kamera_housing"]
-    eo_ir_kamera --> eo_ir_kamera_housing
-    eo_ir_kamera_connectors["часть_eo_ir_kamera_connectors"]
-    eo_ir_kamera --> eo_ir_kamera_connectors
-    eo_ir_kamera_mounting["часть_eo_ir_kamera_mounting"]
-    eo_ir_kamera --> eo_ir_kamera_mounting
+    izdelie_eo_ir_kamera["izdelie_eo_ir_kamera"]
+    n1["часть_eo_ir_kamera_core"]
+    izdelie_eo_ir_kamera --> n1
+    n2["часть_eo_ir_kamera_housing"]
+    izdelie_eo_ir_kamera --> n2
+    n3["часть_eo_ir_kamera_connectors"]
+    izdelie_eo_ir_kamera --> n3
+    n4["часть_eo_ir_kamera_mounting"]
+    izdelie_eo_ir_kamera --> n4
 ```

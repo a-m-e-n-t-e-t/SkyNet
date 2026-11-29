@@ -17,16 +17,16 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
 материалы_частей:
   - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets
     материал: ndfeb
-    форма: магнитные_актуаторы_и_мышцы
     доля_массы: 0.475
   - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil
     материал: copper
-    форма: обмотки_электрических_машин
     доля_массы: 0.18
   - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
     материал: spring_steel
-    форма: a228_музыкальная_проволока
     доля_массы: 0.19
+  - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing
+    материал: al_6061-t6
+    доля_массы: 0.155
 технологии_частей:
   - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets
     технология: vakuumnoe_spekanie
@@ -61,6 +61,10 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
     суммарная_доля_массы: 0.19
     источники_частей:
       - часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.155
+    источники_частей:
+      - часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -117,7 +121,7 @@ scaling_type: количественный
   ход_мм: 30
   источник: BYU UNIST magnetic muscle research
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -143,14 +147,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1). Дочерние части:
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets` — магнитоактивный композитный слой (NdFeB/полимер с двойной сшивкой), 100×20×5 мм, доля массы 0.475;
-- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil` — катушка Joule-подогрева (эмалированная медь), 100×20×8 мм, доля массы 0.18;
-- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring` — возвратная пружина (spring_steel), 48×12×12 мм, доля массы 0.19;
-- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing` — корпус (неделимый), 200×150×100 мм.
-
-Тепловой баланс: Σ(выработка_тепла детей) = 1.0 Вт (только катушка — единственный источник тепла; магнитный слой, пружина и корпус пассивны) ≤ выработка_тепла родителя 1.0 Вт.
+- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets` — постоянные_магниты;
+- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil` — катушка;
+- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring` — пружина;
+- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing` — корпус.
 
 ## Используемые технологии
 
@@ -160,10 +162,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ndfeb` (форма: магнитные_актуаторы_и_мышцы) — NdFeB-композит магнитоактивного слоя (ключ из ndfeb.md варианты_по_применению)
-- `copper` (форма: обмотки_электрических_машин) — обмоточный провод катушки (ключ из copper.md)
-- `spring_steel` (форма: a228_музыкальная_проволока) — возвратная пружина (ASTM A228, ключ из spring_steel.md)
-- `al_6061-t6` — корпус (дочерний файл)
+- `ndfeb` → [`ndfeb`](../../../материалы/ndfeb.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `spring_steel` → [`spring_steel`](../../../материалы/spring_steel.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
@@ -183,13 +185,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    dvoinaya_sshitaya_ma["izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist"]
-    dvoinaya_sshitaya_magnitn["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets"]
-    dvoinaya_sshitaya_ma --> dvoinaya_sshitaya_magnitn
-    dvoinaya_sshitaya_magnitn["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil"]
-    dvoinaya_sshitaya_ma --> dvoinaya_sshitaya_magnitn
-    dvoinaya_sshitaya_magnitn["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring"]
-    dvoinaya_sshitaya_ma --> dvoinaya_sshitaya_magnitn
-    dvoinaya_sshitaya_magnitn["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing"]
-    dvoinaya_sshitaya_ma --> dvoinaya_sshitaya_magnitn
+    izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist["izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist"]
+    n1["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets"]
+    izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist --> n1
+    n2["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil"]
+    izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist --> n2
+    n3["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring"]
+    izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist --> n3
+    n4["часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_housing"]
+    izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist --> n4
 ```

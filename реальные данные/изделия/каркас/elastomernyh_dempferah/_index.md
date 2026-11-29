@@ -18,10 +18,33 @@ id: izdelie_elastomernyh_dempferah
 материалы_частей:
   - часть: часть_elastomernyh_dempferah_core
     материал: silikon_40_50_shore_a
-    доля_массы: 0.45
+    доля_массы: 0.55
   - часть: часть_elastomernyh_dempferah_housing
-    материал: aluminum
-    доля_массы: 0.27
+    материал: al_6061-t6
+    доля_массы: 0.25
+  - часть: часть_elastomernyh_dempferah_connectors
+    материал: becu
+    доля_массы: 0.02
+  - часть: часть_elastomernyh_dempferah_mounting
+    материал: stal_st3
+    доля_массы: 0.18
+наследуемые_материалы:
+  - материал: silikon_40_50_shore_a
+    суммарная_доля_массы: 0.55
+    источники_частей:
+      - часть_elastomernyh_dempferah_core
+  - материал: al_6061-t6
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_elastomernyh_dempferah_housing
+  - материал: becu
+    суммарная_доля_массы: 0.02
+    источники_частей:
+      - часть_elastomernyh_dempferah_connectors
+  - материал: stal_st3
+    суммарная_доля_массы: 0.18
+    источники_частей:
+      - часть_elastomernyh_dempferah_mounting
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,7 +75,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -75,7 +98,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_elastomernyh_dempferah_core` — основной_элемент;
+- `часть_elastomernyh_dempferah_housing` — корпус;
+- `часть_elastomernyh_dempferah_connectors` — разъёмы;
+- `часть_elastomernyh_dempferah_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -83,7 +111,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
+- `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `becu` → [`becu`](../../../материалы/becu.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -100,13 +131,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    elastomernyh_dempfer["izdelie_elastomernyh_dempferah"]
-    elastomernyh_dempferah_co["часть_elastomernyh_dempferah_core"]
-    elastomernyh_dempfer --> elastomernyh_dempferah_co
-    elastomernyh_dempferah_ho["часть_elastomernyh_dempferah_housing"]
-    elastomernyh_dempfer --> elastomernyh_dempferah_ho
-    elastomernyh_dempferah_co["часть_elastomernyh_dempferah_connectors"]
-    elastomernyh_dempfer --> elastomernyh_dempferah_co
-    elastomernyh_dempferah_mo["часть_elastomernyh_dempferah_mounting"]
-    elastomernyh_dempfer --> elastomernyh_dempferah_mo
+    izdelie_elastomernyh_dempferah["izdelie_elastomernyh_dempferah"]
+    n1["часть_elastomernyh_dempferah_core"]
+    izdelie_elastomernyh_dempferah --> n1
+    n2["часть_elastomernyh_dempferah_housing"]
+    izdelie_elastomernyh_dempferah --> n2
+    n3["часть_elastomernyh_dempferah_connectors"]
+    izdelie_elastomernyh_dempferah --> n3
+    n4["часть_elastomernyh_dempferah_mounting"]
+    izdelie_elastomernyh_dempferah --> n4
 ```

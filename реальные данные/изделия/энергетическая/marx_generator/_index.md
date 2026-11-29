@@ -22,57 +22,53 @@ id: izdelie_marx_generator
     материал: batio3
     форма: HV_керамика_N4700_класс_I
     доля_массы: 0.2
-  - часть: часть_marx_generator_housing
-    материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    доля_массы: 0.24
   - часть: часть_marx_generator_spark_gaps
     материал: oksid_alyuminiya
     форма: высоковольтные_изоляторы
     доля_массы: 0.1
-  - часть: часть_marx_generator_insulator
-    материал: oksid_alyuminiya
-    форма: высоковольтные_изоляторы
-    доля_массы: 0.037
-  - часть: часть_marx_generator_output_terminal
-    материал: copper
-    форма: шины_и_заземление
-    доля_массы: 0.0202
   - часть: часть_marx_generator_resistors
     материал: nichrome
     форма: nikrothal_80_wire_heating
     доля_массы: 0.04
-# F29 B-BOM: агрегация (материал, форма) по частям; доли = масса_части/500 кг
-# (100→0.2; 120→0.24; 50→0.1; 18.5→0.037; 10.1→0.0202; 20→0.04);
-# oksid_alyuminiya объединяет spark_gaps+insulator (0.137)
+  - часть: часть_marx_generator_housing
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.6028
+  - часть: часть_marx_generator_output_terminal
+    материал: copper
+    форма: шины_и_заземление
+    доля_массы: 0.0202
+  - часть: часть_marx_generator_insulator
+    материал: oksid_alyuminiya
+    форма: высоковольтные_изоляторы
+    доля_массы: 0.037
 наследуемые_материалы:
   - материал: batio3
     форма: HV_керамика_N4700_класс_I
     суммарная_доля_массы: 0.2
     источники_частей:
       - часть_marx_generator_capacitors
-  - материал: stal_st3
-    форма: строительные_конструкции_и_крепёж
-    суммарная_доля_массы: 0.24
-    источники_частей:
-      - часть_marx_generator_housing
   - материал: oksid_alyuminiya
     форма: высоковольтные_изоляторы
     суммарная_доля_массы: 0.137
     источники_частей:
       - часть_marx_generator_spark_gaps
       - часть_marx_generator_insulator
-  - материал: copper
-    форма: шины_и_заземление
-    суммарная_доля_массы: 0.0202
-    источники_частей:
-      - часть_marx_generator_output_terminal
   - материал: nichrome
     форма: nikrothal_80_wire_heating
     суммарная_доля_массы: 0.04
     источники_частей:
       - часть_marx_generator_resistors
-# F27e: технология обработки каждой части (файлы технологии/ существуют — F27c)
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.6028
+    источники_частей:
+      - часть_marx_generator_housing
+  - материал: copper
+    форма: шины_и_заземление
+    суммарная_доля_массы: 0.0202
+    источники_частей:
+      - часть_marx_generator_output_terminal
 технологии_частей:
   - часть: часть_marx_generator_capacitors
     технология: tape_casting
@@ -157,10 +153,11 @@ scaling_type: количественный
   I_импульс_kA: 100
   источник: Marx generator heritage
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
+
 ## Описание
 
 Marx generator
@@ -173,7 +170,7 @@ Marx generator
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | импульсный_генератор_Маркса | — | canon |
-| масса | 50–5000 (номинал 500) | kg | canon |
+| масса | 500 | kg | canon |
 | габариты (Д×Ш×В) | 1000×800×1650 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 10–1000 | W | canon |
@@ -187,14 +184,22 @@ Marx generator
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_marx_generator_capacitors` — конденсаторы;
+- `часть_marx_generator_spark_gaps` — искровые_промежутки;
+- `часть_marx_generator_resistors` — зарядные_резисторы;
+- `часть_marx_generator_housing` — корпус;
+- `часть_marx_generator_output_terminal` — выходной_вывод;
+- `часть_marx_generator_insulator` — изоляторы_SF6.
 
 ## Используемые материалы
 
 - `batio3` (форма: HV_керамика_N4700_класс_I) → [`batio3`](../../../материалы/batio3.md)
-- `tungsten` (форма: электроды_искровых_промежутков) → [`tungsten`](../../../материалы/tungsten.md)
-- `aluminum` → [`aluminum`](../../../материалы/aluminum.md)
-
+- `oksid_alyuminiya` (форма: высоковольтные_изоляторы) → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
+- `nichrome` (форма: nikrothal_80_wire_heating) → [`nichrome`](../../../материалы/nichrome.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/copper.md)
 
 ## Источники
 
@@ -207,16 +212,16 @@ Marx generator
 ```mermaid
 graph TD
     izdelie_marx_generator["izdelie_marx_generator"]
-    ______marx_generator_capacitors["часть_marx_generator_capacitors"]
-    izdelie_marx_generator --> ______marx_generator_capacitors
-    ______marx_generator_spark_gaps["часть_marx_generator_spark_gaps"]
-    izdelie_marx_generator --> ______marx_generator_spark_gaps
-    ______marx_generator_resistors["часть_marx_generator_resistors"]
-    izdelie_marx_generator --> ______marx_generator_resistors
-    ______marx_generator_housing["часть_marx_generator_housing"]
-    izdelie_marx_generator --> ______marx_generator_housing
-    ______marx_generator_output_terminal["часть_marx_generator_output_terminal"]
-    izdelie_marx_generator --> ______marx_generator_output_terminal
-    ______marx_generator_insulator["часть_marx_generator_insulator"]
-    izdelie_marx_generator --> ______marx_generator_insulator
+    n1["часть_marx_generator_capacitors"]
+    izdelie_marx_generator --> n1
+    n2["часть_marx_generator_spark_gaps"]
+    izdelie_marx_generator --> n2
+    n3["часть_marx_generator_resistors"]
+    izdelie_marx_generator --> n3
+    n4["часть_marx_generator_housing"]
+    izdelie_marx_generator --> n4
+    n5["часть_marx_generator_output_terminal"]
+    izdelie_marx_generator --> n5
+    n6["часть_marx_generator_insulator"]
+    izdelie_marx_generator --> n6
 ```

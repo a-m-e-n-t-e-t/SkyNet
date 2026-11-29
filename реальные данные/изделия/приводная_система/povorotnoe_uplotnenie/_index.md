@@ -17,14 +17,22 @@ id: izdelie_povorotnoe_uplotnenie
 - часть_povorotnoe_uplotnenie_connectors
 - часть_povorotnoe_uplotnenie_mounting
 материалы_частей:
-- часть: часть_povorotnoe_uplotnenie_core
-  материал: ptfe
-  форма: уплотнения_и_скользящие_узлы
-  доля_массы: 0.45
-- часть: часть_povorotnoe_uplotnenie_housing
-  материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_povorotnoe_uplotnenie_core
+    материал: ptfe
+    форма: уплотнения_и_скользящие_узлы
+    доля_массы: 0.5
+  - часть: часть_povorotnoe_uplotnenie_housing
+    материал: al_6061-t6
+    форма: корпуса_электроники
+    доля_массы: 0.335
+  - часть: часть_povorotnoe_uplotnenie_connectors
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.09
+  - часть: часть_povorotnoe_uplotnenie_mounting
+    материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    доля_массы: 0.075
 технологии_частей:
 - часть: часть_povorotnoe_uplotnenie_core
   технология: tokarnaya_obrabotka_chpu
@@ -80,22 +88,32 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://advanced-emc.com/when-to-use-a-ptfe-rotary-shaft-seal
 источник_дата: '2026-11-11'
 наследуемые_материалы:
-- материал: ptfe
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_povorotnoe_uplotnenie_core
-  форма: уплотнения_и_скользящие_узлы
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_povorotnoe_uplotnenie_housing
-  форма: корпуса_электроники
+  - материал: ptfe
+    форма: уплотнения_и_скользящие_узлы
+    суммарная_доля_массы: 0.5
+    источники_частей:
+      - часть_povorotnoe_uplotnenie_core
+  - материал: al_6061-t6
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.335
+    источники_частей:
+      - часть_povorotnoe_uplotnenie_housing
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.09
+    источники_частей:
+      - часть_povorotnoe_uplotnenie_connectors
+  - материал: stal_st3
+    форма: строительные_конструкции_и_крепёж
+    суммарная_доля_массы: 0.075
+    источники_частей:
+      - часть_povorotnoe_uplotnenie_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -129,6 +147,7 @@ scaling_type: количественный
   - часть_povorotnoe_uplotnenie_housing (aluminum housing + anodizing — стандартное
     производство)
 ---
+
 ## Описание
 
 Поворотное уплотнение (rotary union)
@@ -141,7 +160,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | приводная_система | — | canon |
 | подтип | прочее | — | canon |
-| масса | 0.05–50 (номинал 1) | kg | canon |
+| масса | 1 | kg | canon |
 | габариты (Д×Ш×В) | 120×107.95×107.95 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.1–50 | W | canon |
@@ -161,11 +180,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (rotary union / поворотное соединение). Дочерние части:
-- часть_povorotnoe_uplotnenie_core — уплотнительный узел (механическое торцевое уплотнение, балансированное)
-- часть_povorotnoe_uplotnenie_housing — корпус с монтажным фланцем
-- часть_povorotnoe_uplotnenie_connectors — резьбовые присоединения среды (1/4"-18 NPT класс)
-- часть_povorotnoe_uplotnenie_mounting — фиксация корпуса против вращения
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_povorotnoe_uplotnenie_core` — уплотнение;
+- `часть_povorotnoe_uplotnenie_housing` — корпус;
+- `часть_povorotnoe_uplotnenie_connectors` — разъёмы;
+- `часть_povorotnoe_uplotnenie_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -179,7 +199,8 @@ scaling_type: количественный
 
 - `ptfe` (форма: уплотнения_и_скользящие_узлы) → [`ptfe`](../../../материалы/ptfe.md)
 - `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `stal_st3` (форма: строительные_конструкции_и_крепёж) → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Источники
 
@@ -194,12 +215,12 @@ scaling_type: количественный
 ```mermaid
 graph TD
     izdelie_povorotnoe_uplotnenie["izdelie_povorotnoe_uplotnenie"]
-    ______povorotnoe_uplotnenie_core["часть_povorotnoe_uplotnenie_core"]
-    izdelie_povorotnoe_uplotnenie --> ______povorotnoe_uplotnenie_core
-    ______povorotnoe_uplotnenie_housing["часть_povorotnoe_uplotnenie_housing"]
-    izdelie_povorotnoe_uplotnenie --> ______povorotnoe_uplotnenie_housing
-    ______povorotnoe_uplotnenie_connectors["часть_povorotnoe_uplotnenie_connectors"]
-    izdelie_povorotnoe_uplotnenie --> ______povorotnoe_uplotnenie_connectors
-    ______povorotnoe_uplotnenie_mounting["часть_povorotnoe_uplotnenie_mounting"]
-    izdelie_povorotnoe_uplotnenie --> ______povorotnoe_uplotnenie_mounting
+    n1["часть_povorotnoe_uplotnenie_core"]
+    izdelie_povorotnoe_uplotnenie --> n1
+    n2["часть_povorotnoe_uplotnenie_housing"]
+    izdelie_povorotnoe_uplotnenie --> n2
+    n3["часть_povorotnoe_uplotnenie_connectors"]
+    izdelie_povorotnoe_uplotnenie --> n3
+    n4["часть_povorotnoe_uplotnenie_mounting"]
+    izdelie_povorotnoe_uplotnenie --> n4
 ```

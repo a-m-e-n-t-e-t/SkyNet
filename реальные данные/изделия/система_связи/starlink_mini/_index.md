@@ -17,14 +17,22 @@ id: izdelie_starlink_mini
 - часть_starlink_mini_connectors
 - часть_starlink_mini_mounting
 материалы_частей:
-- часть: часть_starlink_mini_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_starlink_mini_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  - часть: часть_starlink_mini_core
+    материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    доля_массы: 0.4
+  - часть: часть_starlink_mini_housing
+    материал: aluminum
+    форма: корпуса_электроники
+    доля_массы: 0.35
+  - часть: часть_starlink_mini_connectors
+    материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    доля_массы: 0.08
+  - часть: часть_starlink_mini_mounting
+    материал: ss_aisi_304
+    форма: крепёж_и_монтажные_плиты
+    доля_массы: 0.17
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +63,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -72,16 +80,26 @@ scaling_type: количественный
   - материал: aluminum
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_starlink_mini_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_starlink_mini_housing
-  форма: корпуса_электроники
+  - материал: al_6061-t6
+    форма: силовые_элементы_конструкций
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_starlink_mini_core
+  - материал: aluminum
+    форма: корпуса_электроники
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_starlink_mini_housing
+  - материал: latun_c36000
+    форма: пруток_автоматный_ASTM_B16
+    суммарная_доля_массы: 0.08
+    источники_частей:
+      - часть_starlink_mini_connectors
+  - материал: ss_aisi_304
+    форма: крепёж_и_монтажные_плиты
+    суммарная_доля_массы: 0.17
+    источники_частей:
+      - часть_starlink_mini_mounting
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -136,7 +154,12 @@ Starlink Mini
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_starlink_mini_core` — основной_элемент;
+- `часть_starlink_mini_housing` — корпус;
+- `часть_starlink_mini_connectors` — разъёмы;
+- `часть_starlink_mini_mounting` — крепёж.
 
 ## Используемые технологии
 
@@ -144,7 +167,10 @@ Starlink Mini
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: силовые_элементы_конструкций) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum` (форма: корпуса_электроники) → [`aluminum`](../../../материалы/aluminum.md)
+- `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
+- `ss_aisi_304` (форма: крепёж_и_монтажные_плиты) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -161,13 +187,13 @@ Starlink Mini
 
 ```mermaid
 graph TD
-    starlink_mini["izdelie_starlink_mini"]
-    starlink_mini_core["часть_starlink_mini_core"]
-    starlink_mini --> starlink_mini_core
-    starlink_mini_housing["часть_starlink_mini_housing"]
-    starlink_mini --> starlink_mini_housing
-    starlink_mini_connectors["часть_starlink_mini_connectors"]
-    starlink_mini --> starlink_mini_connectors
-    starlink_mini_mounting["часть_starlink_mini_mounting"]
-    starlink_mini --> starlink_mini_mounting
+    izdelie_starlink_mini["izdelie_starlink_mini"]
+    n1["часть_starlink_mini_core"]
+    izdelie_starlink_mini --> n1
+    n2["часть_starlink_mini_housing"]
+    izdelie_starlink_mini --> n2
+    n3["часть_starlink_mini_connectors"]
+    izdelie_starlink_mini --> n3
+    n4["часть_starlink_mini_mounting"]
+    izdelie_starlink_mini --> n4
 ```
