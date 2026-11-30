@@ -20,14 +20,26 @@ id: izdelie_ipmc
   материал: nafion
   форма: плёнка
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: nafion-аморфный
+    обоснование_выбора: основной вариант материала nafion
+    источник_обоснования: web_search
 - часть: часть_ipmc_elektrody_pt
   материал: pt
   форма: нанодиспергированный слой
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: pt-ototzhzhennyi
+    обоснование_выбора: основной вариант материала pt
+    источник_обоснования: web_search
 - часть: часть_ipmc_kontakty_kreplenie
   материал: al_6061-t6
   форма: фрезерованные детали
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_ipmc_membrana_nafion
   технология: aktivnaya_matritsa
@@ -115,13 +127,14 @@ scaling_type: количественный
     max_массы: 0.01
     min_напряжения: 1
     max_напряжения: 5
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (IPMC soft actuator); типовая установка:
-    Ionic Polymer-Metal Composite (10-50 mm × 2-5 mm × 0.2 mm, 0.1-1 g, 1-5V low-voltage actuation)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (IPMC soft
+    actuator); типовая установка: Ionic Polymer-Metal Composite (10-50 mm × 2-5 mm
+    × 0.2 mm, 0.1-1 g, 1-5V low-voltage actuation)'
   ограничивающие_части:
   - часть_ipmc_core (Nafion membrane + Pt electrodes — критическая точность производства)
   - часть_ipmc_housing (al_6061-t6 + anodizing — стандартное производство)
-источник_url: https://www.sciencedirect.com/topics/engineering/ionic-polymer-metal-composite; https://pubs.acs.org/doi/10.1021/am405090d;
-  https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202206135
+источник_url: https://www.sciencedirect.com/topics/engineering/ionic-polymer-metal-composite;
+  https://pubs.acs.org/doi/10.1021/am405090d; https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202206135
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -130,8 +143,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.sciencedirect.com/topics/engineering/ionic-polymer-metal-composite; https://pubs.acs.org/doi/10.1021/am405090d;
-      https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202206135
+    url: https://www.sciencedirect.com/topics/engineering/ionic-polymer-metal-composite;
+      https://pubs.acs.org/doi/10.1021/am405090d; https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202206135
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

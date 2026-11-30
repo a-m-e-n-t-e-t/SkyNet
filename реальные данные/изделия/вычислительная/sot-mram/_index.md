@@ -17,26 +17,46 @@ id: izdelie_sot-mram
 - часть_sot-mram_row_decoders
 - часть_sot-mram_io_interface
 материалы_частей:
-  - часть: часть_sot-mram_cell_array
-    материал: coefeb_mgo
-    форма: stt_mram
-    доля_массы: 0.35
-  - часть: часть_sot-mram_periphery
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.2
-  - часть: часть_sot-mram_sense_amplifiers
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.12
-  - часть: часть_sot-mram_row_decoders
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.13
-  - часть: часть_sot-mram_io_interface
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.2
+- часть: часть_sot-mram_cell_array
+  материал: coefeb_mgo
+  форма: stt_mram
+  доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: coefeb_mgo-композиц
+    обоснование_выбора: основной вариант материала coefeb_mgo
+    источник_обоснования: web_search
+- часть: часть_sot-mram_periphery
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_sot-mram_sense_amplifiers
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_sot-mram_row_decoders
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.13
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_sot-mram_io_interface
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -119,19 +139,19 @@ scaling_type: количественный
   - материал: si
     роль: обрабатываемый
 наследуемые_материалы:
-  - материал: coefeb_mgo
-    форма: stt_mram
-    суммарная_доля_массы: 0.35
-    источники_частей:
-      - часть_sot-mram_cell_array
-  - материал: si
-    форма: подложки_ис_и_мэмс
-    суммарная_доля_массы: 0.65
-    источники_частей:
-      - часть_sot-mram_periphery
-      - часть_sot-mram_sense_amplifiers
-      - часть_sot-mram_row_decoders
-      - часть_sot-mram_io_interface
+- материал: coefeb_mgo
+  форма: stt_mram
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_sot-mram_cell_array
+- материал: si
+  форма: подложки_ис_и_мэмс
+  суммарная_доля_массы: 0.65
+  источники_частей:
+  - часть_sot-mram_periphery
+  - часть_sot-mram_sense_amplifiers
+  - часть_sot-mram_row_decoders
+  - часть_sot-mram_io_interface
 источник_url: https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory
 источник_дата: '2026-11-11'
 ---

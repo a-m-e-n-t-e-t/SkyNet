@@ -20,14 +20,26 @@ id: izdelie_elektroflyuidnye_volokna_mit
   материал: silikon_40_50_shore_a
   форма: экструзионное волокно
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: silikon-40-50-shore-a
+    обоснование_выбора: основной вариант материала silikon_40_50_shore_a
+    источник_обоснования: web_search
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
   материал: copper
   форма: тонкие проводники
   доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
   материал: aramid
   форма: плетёная оплётка
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: aramid-volokno-kevlar
+    обоснование_выбора: основной вариант материала aramid
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -120,13 +132,14 @@ scaling_type: количественный
     max_массы: 0.1
     min_напряжения: 1
     max_напряжения: 10
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator, no overhead); типовая
-    установка: MIT electrofluidic fibers (EMIM-TFSI ionic liquid + silicone microfibers, 1-10V, low-voltage
-    actuation)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator,
+    no overhead); типовая установка: MIT electrofluidic fibers (EMIM-TFSI ionic liquid
+    + silicone microfibers, 1-10V, low-voltage actuation)'
   ограничивающие_части:
-  - часть_elektroflyuidnye_volokna_mit_core (EMIM-TFSI ionic liquid + electrospun microfibers — критическая
-    точность производства)
-  - часть_elektroflyuidnye_volokna_mit_housing (aluminum + anodizing — стандартное производство)
+  - часть_elektroflyuidnye_volokna_mit_core (EMIM-TFSI ionic liquid + electrospun
+    microfibers — критическая точность производства)
+  - часть_elektroflyuidnye_volokna_mit_housing (aluminum + anodizing — стандартное
+    производство)
 метаданные:
   версия_схемы: 11.0
   версия: реальная

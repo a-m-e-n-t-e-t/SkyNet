@@ -19,14 +19,26 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
   материал: copper
   форма: труба со спечённым фитилём
   доля_массы: 0.75
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_rabochee_telo
   материал: demineralizovannaya_voda
   форма: дозированный заряд
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: demineralizovannaya_voda_жидкость
+    обоснование_выбора: основной вариант материала demineralizovannaya_voda
+    источник_обоснования: web_search
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
   материал: copper
   форма: штампованные заглушки
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -109,12 +121,16 @@ scaling_type: количественный
     max_массы: 0.5
     min_диаметра: 3
     max_диаметра: 12
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: copper/water
-    heat pipe (ACT/Boyd, 3-12mm OD, 80-600mm length, 20-150°C, sintered wick)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    copper/water heat pipe (ACT/Boyd, 3-12mm OD, 80-600mm length, 20-150°C, sintered
+    wick)'
   ограничивающие_части:
-  - часть_kapillyarnaya_teplovaya_trubka_core (copper tube + sintered wick + water — критическая герметизация)
-  - часть_kapillyarnaya_teplovaya_trubka_housing (aluminum + anodizing — стандартное производство)
-источник_url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
+  - часть_kapillyarnaya_teplovaya_trubka_core (copper tube + sintered wick + water
+    — критическая герметизация)
+  - часть_kapillyarnaya_teplovaya_trubka_housing (aluminum + anodizing — стандартное
+    производство)
+источник_url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/;
+  https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -123,7 +139,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
+    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/;
+      https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

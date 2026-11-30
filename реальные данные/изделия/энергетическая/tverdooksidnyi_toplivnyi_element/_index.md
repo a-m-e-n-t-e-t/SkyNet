@@ -6,88 +6,110 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 уровень_номер: 1
 подсистема: энергетическая
 подтип: твердооксидный_топливный_элемент
-стандарты: 
-  - IEC 62282
+стандарты:
+- IEC 62282
 исследовательская_группа: bloom_energy
 родитель: null
 дочерние_части:
-  - часть_tverdooksidnyi_toplivnyi_element_anode
-  - часть_tverdooksidnyi_toplivnyi_element_electrolyte
-  - часть_tverdooksidnyi_toplivnyi_element_cathode
-  - часть_tverdooksidnyi_toplivnyi_element_interconnect
-  - часть_tverdooksidnyi_toplivnyi_element_seal
-  - часть_tverdooksidnyi_toplivnyi_element_manifold
+- часть_tverdooksidnyi_toplivnyi_element_anode
+- часть_tverdooksidnyi_toplivnyi_element_electrolyte
+- часть_tverdooksidnyi_toplivnyi_element_cathode
+- часть_tverdooksidnyi_toplivnyi_element_interconnect
+- часть_tverdooksidnyi_toplivnyi_element_seal
+- часть_tverdooksidnyi_toplivnyi_element_manifold
 материалы_частей:
-  - часть: часть_tverdooksidnyi_toplivnyi_element_anode
-    материал: ni-ysz
-    доля_массы: 0.22
-  - часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
-    материал: 8ysz
-    доля_массы: 0.03
-  - часть: часть_tverdooksidnyi_toplivnyi_element_cathode
-    материал: lsm_cathode
-    доля_массы: 0.1
-  - часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
-    материал: crofer_22_apu
-    доля_массы: 0.25
-  - часть: часть_tverdooksidnyi_toplivnyi_element_seal
-    материал: glass_ceramic_bcas
-    доля_массы: 0.04
-  - часть: часть_tverdooksidnyi_toplivnyi_element_manifold
-    материал: ss_aisi_304
-    доля_массы: 0.36
+- часть: часть_tverdooksidnyi_toplivnyi_element_anode
+  материал: ni-ysz
+  доля_массы: 0.22
+  оптимальная_структура:
+    вариант_id: ni_ysz-композиц
+    обоснование_выбора: основной вариант материала ni-ysz
+    источник_обоснования: web_search
+- часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
+  материал: 8ysz
+  доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: 8ysz-поликрис
+    обоснование_выбора: основной вариант материала 8ysz
+    источник_обоснования: web_search
+- часть: часть_tverdooksidnyi_toplivnyi_element_cathode
+  материал: lsm_cathode
+  доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: lsm_cathode-поликрис
+    обоснование_выбора: основной вариант материала lsm_cathode
+    источник_обоснования: web_search
+- часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
+  материал: crofer_22_apu
+  доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: crofer_22_apu-поликрис
+    обоснование_выбора: основной вариант материала crofer_22_apu
+    источник_обоснования: web_search
+- часть: часть_tverdooksidnyi_toplivnyi_element_seal
+  материал: glass_ceramic_bcas
+  доля_массы: 0.04
+  оптимальная_структура:
+    вариант_id: glass_ceramic_bcas-поликрис
+    обоснование_выбора: основной вариант материала glass_ceramic_bcas
+    источник_обоснования: web_search
+- часть: часть_tverdooksidnyi_toplivnyi_element_manifold
+  материал: ss_aisi_304
+  доля_массы: 0.36
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 наследуемые_материалы:
-  - материал: ni-ysz
-    суммарная_доля_массы: 0.22
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_anode
-  - материал: 8ysz
-    суммарная_доля_массы: 0.03
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_electrolyte
-  - материал: lsm_cathode
-    суммарная_доля_массы: 0.1
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_cathode
-  - материал: crofer_22_apu
-    суммарная_доля_массы: 0.25
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_interconnect
-  - материал: glass_ceramic_bcas
-    суммарная_доля_массы: 0.04
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_seal
-  - материал: ss_aisi_304
-    суммарная_доля_массы: 0.36
-    источники_частей:
-      - часть_tverdooksidnyi_toplivnyi_element_manifold
+- материал: ni-ysz
+  суммарная_доля_массы: 0.22
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_anode
+- материал: 8ysz
+  суммарная_доля_массы: 0.03
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_electrolyte
+- материал: lsm_cathode
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_cathode
+- материал: crofer_22_apu
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_interconnect
+- материал: glass_ceramic_bcas
+  суммарная_доля_массы: 0.04
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_seal
+- материал: ss_aisi_304
+  суммарная_доля_массы: 0.36
+  источники_частей:
+  - часть_tverdooksidnyi_toplivnyi_element_manifold
 технологии_частей:
-  - часть: часть_tverdooksidnyi_toplivnyi_element_anode
-    технология: tape_casting
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ni-ysz
-        роль: обрабатываемый
-  - часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
-    технология: tape_casting
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: 8ysz
-        роль: обрабатываемый
-  - часть: часть_tverdooksidnyi_toplivnyi_element_cathode
-    технология: molding_pad_casting
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: lsm_cathode
-        роль: обрабатываемый
-  - часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
-    технология: shtampovka_listovaya
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: crofer_22_apu
-        роль: обрабатываемый
-
-
+- часть: часть_tverdooksidnyi_toplivnyi_element_anode
+  технология: tape_casting
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ni-ysz
+    роль: обрабатываемый
+- часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
+  технология: tape_casting
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 8ysz
+    роль: обрабатываемый
+- часть: часть_tverdooksidnyi_toplivnyi_element_cathode
+  технология: molding_pad_casting
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: lsm_cathode
+    роль: обрабатываемый
+- часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: crofer_22_apu
+    роль: обрабатываемый
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -97,25 +119,25 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
+основные:
   масса_kg:
-          min: 1
-          max: 10
-          nominal: 5
+    min: 1
+    max: 10
+    nominal: 5
   габариты_mm:
-          l: 200
-          w: 200
-          h: 150
+    l: 200
+    w: 200
+    h: 150
   выработка_энергии_W:
-          min: 100
-          max: 1000
-          nominal: 500
+    min: 100
+    max: 1000
+    nominal: 500
   выработка_тепла_W:
-          min: 100
-          max: 1000
-          nominal: 500
+    min: 100
+    max: 1000
+    nominal: 500
 наследуемые: {}
-дополнительные: 
+дополнительные:
   T_рабочая_C: 800
   КПД_процентов: 55
   источник: Bloom Energy Energy Server

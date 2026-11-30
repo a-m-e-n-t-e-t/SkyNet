@@ -24,34 +24,60 @@ id: izdelie_lidar_robosense_ac1
   материал: algaas
   форма: полупроводниковые лазерные кристаллы
   доля_массы: 0.09
+  оптимальная_структура:
+    вариант_id: algaas_монокристаллический
+    обоснование_выбора: основной вариант материала algaas
+    источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_priemnik_glubiny
   материал: si
   форма: полупроводниковые кристаллы
   доля_массы: 0.11
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_rgb_kamera
   материал: si
   форма: полупроводниковые кристаллы
   доля_массы: 0.07
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_imu
   материал: si
   форма: полупроводниковые кристаллы
   доля_массы: 0.02
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_plata_fuzii
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.34
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_korpus
   материал: al_6061-t6
   форма: фрезерованные корпусные детали
   доля_массы: 0.33
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_lidar_robosense_ac1_kreplenie
   материал: al_6061-t6
   форма: фрезерованные монтажные детали
   доля_массы: 0.04
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -203,15 +229,17 @@ scaling_type: количественный
     max_массы: 1.5
     min_дальности: 150
     max_дальности: 200
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mounting+cables);
-    типовая установка: RoboSense RS-LiDAR-16 (109 mm dia × 80.7 mm, 0.87 kg, IP67, 905 nm, 150 m range,
-    16W); RS-Bpearl (111×100 mm, 90° FoV)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на mounting+cables); типовая установка: RoboSense RS-LiDAR-16 (109 mm
+    dia × 80.7 mm, 0.87 kg, IP67, 905 nm, 150 m range, 16W); RS-Bpearl (111×100 mm,
+    90° FoV)'
   ограничивающие_части:
-  - часть_lidar_robosense_ac1_core (905 nm laser diode + APD array — критическая зависимость от RoboSense
-    поставок)
-  - часть_lidar_robosense_ac1_housing (aluminum + anodizing MIL-A-8625, IP67 — стандартное производство)
-источник_url: https://robosense-wiki-en.readthedocs.io/en/latest/product/sensor.html; https://www.robosense.ai/en/news-show-1884;
-  https://store.robosense.ai/products/ac1
+  - часть_lidar_robosense_ac1_core (905 nm laser diode + APD array — критическая зависимость
+    от RoboSense поставок)
+  - часть_lidar_robosense_ac1_housing (aluminum + anodizing MIL-A-8625, IP67 — стандартное
+    производство)
+источник_url: https://robosense-wiki-en.readthedocs.io/en/latest/product/sensor.html;
+  https://www.robosense.ai/en/news-show-1884; https://store.robosense.ai/products/ac1
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

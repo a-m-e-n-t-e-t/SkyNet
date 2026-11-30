@@ -19,14 +19,26 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
   материал: copper_alloy
   форма: точёная втулка
   доля_массы: 0.5
+  оптимальная_структура:
+    вариант_id: copper-alloy-cw106c
+    обоснование_выбора: основной вариант материала copper_alloy
+    источник_обоснования: web_search
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
   материал: stainless_steel_440c
   форма: точёный вал
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: 440c-martensitnyi
+    обоснование_выбора: основной вариант материала stainless_steel_440c
+    источник_обоснования: web_search
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
   материал: ss_316l
   форма: обвязка
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: copper_alloy
   форма: точёная втулка
@@ -67,8 +79,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.sciencedirect.com/topics/engineering/aerostatic-bearing; https://bentlybearings.com/restriction-and-compensation;
-  https://en.wikipedia.org/wiki/Air_bearing
+источник_url: https://www.sciencedirect.com/topics/engineering/aerostatic-bearing;
+  https://bentlybearings.com/restriction-and-compensation; https://en.wikipedia.org/wiki/Air_bearing
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

@@ -19,14 +19,26 @@ id: izdelie_elastomernyh_dempferah
   материал: epdm-kevlar
   форма: формованный массив
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: epdm_kevlar-поликрис
+    обоснование_выбора: основной вариант материала epdm-kevlar
+    источник_обоснования: web_search
 - часть: часть_elastomernyh_dempferah_metallicheskie_armatury
   материал: stal_st3
   форма: штампованные/точёные детали
   доля_массы: 0.5
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_elastomernyh_dempferah_krepiozh_i_regulirovki
   материал: steel_1045
   форма: крепёж
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: steel1045-ototzhzhennyi
+    обоснование_выбора: основной вариант материала steel_1045
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: epdm-kevlar
   форма: формованный массив
@@ -67,8 +79,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators; https://www.elastoproxy.com/center-bonded-rubber-mounts;
-  https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
+источник_url: https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators;
+  https://www.elastoproxy.com/center-bonded-rubber-mounts; https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

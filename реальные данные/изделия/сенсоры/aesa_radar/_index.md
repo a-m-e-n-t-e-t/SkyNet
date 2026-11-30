@@ -23,30 +23,52 @@ id: izdelie_aesa_radar
   материал: copper
   форма: плёночные проводники
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_aesa_radar_aesa_tr_moduli
   материал: gan_hemt
   форма: полупроводниковые кристаллы
   доля_массы: 0.38
+  оптимальная_структура:
+    вариант_id: gan_hemt_монокристаллический
+    обоснование_выбора: основной вариант материала gan_hemt
+    источник_обоснования: web_search
 - часть: часть_aesa_radar_aesa_svch_trakt
   материал: copper
   форма: гальваническая медь
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_aesa_radar_aesa_cifrovaya_plata
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.18
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_aesa_radar_aesa_korpus_ohlazhdenie
   материал: al_6061-t6
   форма: фрезерованные корпусные детали
   доля_массы: 0.14
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_aesa_radar_aesa_montazhnyi_uzel
   материал: al_6061-t6
   форма: фрезерованные монтажные детали
   доля_массы: 0.06
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -192,12 +214,13 @@ scaling_type: количественный
     max_массы: 200.0
     min_дальности: 150
     max_дальности: 200
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mount+power
-    supply); типовая установка: AN/APG-79 (Raytheon, F/A-18E/F Super Hornet, ~200 kg, 150 km range, GaAs
-    T/R modules); PhantomStrike compact AESA (Raytheon 2021, 45 kg, 100% APG-79 capability)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на mount+power supply); типовая установка: AN/APG-79 (Raytheon, F/A-18E/F
+    Super Hornet, ~200 kg, 150 km range, GaAs T/R modules); PhantomStrike compact
+    AESA (Raytheon 2021, 45 kg, 100% APG-79 capability)'
   ограничивающие_части:
-  - часть_aesa_radar_core (GaAs/GaN T/R modules — критическая зависимость от Raytheon/RTX поставок; GaN
-    (V)4 variant for USMC F/A-18C/D)
+  - часть_aesa_radar_core (GaAs/GaN T/R modules — критическая зависимость от Raytheon/RTX
+    поставок; GaN (V)4 variant for USMC F/A-18C/D)
   - часть_aesa_radar_housing (al_6061-t6 + anodizing MIL-A-8625 — стандартное производство)
 источник_url: https://rfessentials.com/resources/rf-glossary/aesa-radar; https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture;
   https://www.qorvo.com/products/p/QPM1002

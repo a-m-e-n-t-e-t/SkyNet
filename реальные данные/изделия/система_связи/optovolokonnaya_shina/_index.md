@@ -21,18 +21,34 @@ id: izdelie_optovolokonnaya_shina
   материал: gaas
   форма: лазерные чипы
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: gaas_монокристаллический
+    обоснование_выбора: основной вариант материала gaas
+    источник_обоснования: web_search
 - часть: часть_optovolokonnaya_shina_fotopriemniki
   материал: ingaas
   форма: чипы
   доля_массы: 0.13
+  оптимальная_структура:
+    вариант_id: ingaas_монокристаллический
+    обоснование_выбора: основной вариант материала ingaas
+    источник_обоснования: web_search
 - часть: часть_optovolokonnaya_shina_ekranirovannye_moduli
   материал: stal_st3
   форма: штампованные корпуса
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_optovolokonnaya_shina_volokonnyi_trakt
   материал: quartz
   форма: оптическое волокно
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: kvarc-amorfnyi-fused
+    обоснование_выбора: основной вариант материала quartz
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,10 +69,11 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-  обоснование_теплового_баланса: номинал 1.2 W >= СУММ(дочерних) 1.10 W (core 1 W — активные трансиверы
-    коммутационного блока; connectors 0.1 W; housing/mounting 0 W) + собственные пассивные потери волоконных
-    трактов ~0.1 W (вставочные потери, микропоглощение). Оптические трансиверы рассеивают <=1 W (LINK-PP
-    10GBASE-T SFP power/heat guide; SFP+ Thermal and EMI Considerations 2013), максимум 5 W — верхняя
+  обоснование_теплового_баланса: номинал 1.2 W >= СУММ(дочерних) 1.10 W (core 1 W
+    — активные трансиверы коммутационного блока; connectors 0.1 W; housing/mounting
+    0 W) + собственные пассивные потери волоконных трактов ~0.1 W (вставочные потери,
+    микропоглощение). Оптические трансиверы рассеивают <=1 W (LINK-PP 10GBASE-T SFP
+    power/heat guide; SFP+ Thermal and EMI Considerations 2013), максимум 5 W — верхняя
     граница многотерминальной конфигурации
   источник_url_тепла: https://www.link-pp.com/resources/technical-specs/10gbase-t-sfp-power-heat-management-guide
   источник_url_2_тепла: https://core.ac.uk/download/pdf/42812227.pdf
@@ -151,13 +168,15 @@ scaling_type: количественный
     max_массы: 5.0
     min_дальности: 30
     max_дальности: 2000
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на terminators+couplers);
-    типовая установка: MIL-STD-1553 FOE (fiber optic extender, 200×100×30 mm, 0.5 kg, 1 Mbps, 1+ km range);
-    FO-1553 1.0625 Gbps (Avionics Interface Technologies, 1+ mile range)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на terminators+couplers); типовая установка: MIL-STD-1553 FOE (fiber
+    optic extender, 200×100×30 mm, 0.5 kg, 1 Mbps, 1+ km range); FO-1553 1.0625 Gbps
+    (Avionics Interface Technologies, 1+ mile range)'
   ограничивающие_части:
-  - часть_optovolokonnaya_shina_core (fiber optic transceiver + 1553 protocol chip — критическая зависимость
-    от avionics suppliers)
-  - часть_optovolokonnaya_shina_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
+  - часть_optovolokonnaya_shina_core (fiber optic transceiver + 1553 protocol chip
+    — критическая зависимость от avionics suppliers)
+  - часть_optovolokonnaya_shina_housing (aluminum + anodizing MIL-A-8625 — стандартное
+    производство)
 источник_url: https://corporate.murata.com/en-us/technology/techmag/metamorphosis20/productsmarket/module;
   https://www.weunionfiber.com/optical-module-working-principle-a-complete-technical-guide-for-sfp-transceivers;
   https://agiltron.com/category/fiber-optic-transceiver/

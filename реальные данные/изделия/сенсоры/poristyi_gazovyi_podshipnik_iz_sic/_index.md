@@ -20,14 +20,26 @@ id: izdelie_poristyi_gazovyi_podshipnik_iz_sic
   материал: sic_b4c_nanostrukturirovannyi_gibrid
   форма: спечённая пластина
   доля_массы: 0.5
+  оптимальная_структура:
+    вариант_id: sic_b4c_nanostrukturirovannyi_gibrid-поликрис
+    обоснование_выбора: основной вариант материала sic_b4c_nanostrukturirovannyi_gibrid
+    источник_обоснования: web_search
 - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
   материал: ss_316l
   форма: точёный корпус
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
 - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
   материал: ss_316l
   форма: стандартные детали
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: sic_b4c_nanostrukturirovannyi_gibrid
   форма: спечённая пластина
@@ -68,8 +80,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media; https://bentlybearings.com/restriction-and-compensation;
-  https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
+источник_url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media;
+  https://bentlybearings.com/restriction-and-compensation; https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -78,8 +90,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media; https://bentlybearings.com/restriction-and-compensation;
-      https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
+    url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media;
+      https://bentlybearings.com/restriction-and-compensation; https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

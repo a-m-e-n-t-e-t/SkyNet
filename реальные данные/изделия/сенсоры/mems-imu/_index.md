@@ -22,26 +22,44 @@ id: izdelie_mems-imu
   материал: si
   форма: кремниевые кристаллы
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_mems-imu_mems_imu_akselerometr_kristall
   материал: si
   форма: кремниевые кристаллы
   доля_массы: 0.08
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_mems-imu_mems_imu_asic
   материал: si
   форма: кремниевые кристаллы
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_mems-imu_mems_imu_podlozhka_lga
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.2
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_mems-imu_mems_imu_korpus
   материал: kovar
   форма: штампованная крышка
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: kovar_поликристаллический
+    обоснование_выбора: основной вариант материала kovar
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: si
   форма: кремниевые кристаллы
@@ -84,7 +102,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
+источник_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf;
+  https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
   https://www.eetimes.com/teardown-compares-combo-sensors/
 источник_дата: '2026-11-29'
 метаданные:
@@ -94,7 +113,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
+    url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf;
+      https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
       https://www.eetimes.com/teardown-compares-combo-sensors/
     дата: '2026-11-29'
   создано: *id001

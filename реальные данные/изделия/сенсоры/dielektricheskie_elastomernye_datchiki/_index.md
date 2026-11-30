@@ -19,14 +19,26 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
   материал: elastomernaya_matritsa
   форма: предрастянутая плёнка
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: elastomer-silicone
+    обоснование_выбора: основной вариант материала elastomernaya_matritsa
+    источник_обоснования: web_search
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
   материал: carbon_black
   форма: паста/композит
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: acetylene-black
+    обоснование_выбора: основной вариант материала carbon_black
+    источник_обоснования: web_search
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
   материал: al_6061-t6
   форма: фрезерованная рама
   доля_массы: 0.55
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: elastomernaya_matritsa
   форма: предрастянутая плёнка
@@ -67,7 +79,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182;
+  https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

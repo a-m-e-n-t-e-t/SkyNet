@@ -19,10 +19,18 @@ id: izdelie_ferritovye_klinya_na_kabelyah_sensorov
   материал: nizn_ferrit
   форма: спечённое кольцо
   доля_массы: 0.82
+  оптимальная_структура:
+    вариант_id: nizn_ferrit_поликристаллический
+    обоснование_выбора: основной вариант материала nizn_ferrit
+    источник_обоснования: web_search
 - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_korpus_zashchelka
   материал: neilon_6_66
   форма: литьё под давлением
   доля_массы: 0.18
+  оптимальная_структура:
+    вариант_id: pa66-polikristallichesnyi
+    обоснование_выбора: основной вариант материала neilon_6_66
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: nizn_ferrit
   форма: спечённое кольцо
@@ -58,8 +66,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.kgs-ind.com/products/emc/ferrite-core/round-cable-clamp; https://www.emc-directory.com/community/what-is-the-ferrite-clamp;
-  https://uk.rs-online.com/web/p/ferrite-beads/2651681
+источник_url: https://www.kgs-ind.com/products/emc/ferrite-core/round-cable-clamp;
+  https://www.emc-directory.com/community/what-is-the-ferrite-clamp; https://uk.rs-online.com/web/p/ferrite-beads/2651681
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

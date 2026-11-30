@@ -20,17 +20,26 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   материал: nife_gdc
   форма: нанослои
   доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: nife_gdc-поликрис
+    обоснование_выбора: основной вариант материала nife_gdc
+    источник_обоснования: web_search
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
   материал: si
   форма: кремниевые пластины
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
   материал: alumina
   форма: керамический корпус
   доля_массы: 0.6
   оптимальная_структура:
     вариант_id: alumina-96-спечённая
-    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая
+      спечённая керамика отводит тепло при сохранении изоляции'
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
@@ -52,11 +61,12 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-  тепловой_баланс_обоснование: вычислительный модуль не генерирует энергию — вся электрическая мощность
-    переходит в тепло (КПД вычислений ≈ 0); системный номинал 1.5 Вт = ядро-процессор нейроморфного класса
-    ~1 Вт (Intel Loihi 2 — измеренно 1.55 Вт при 103.94 GOP/s/W, arXiv 2408.16096) + интерфейсная логика
-    и DC-DC конвертеры платы модуля ~0.5 Вт; класс-прецедент радиационно-стойких бортовых вычислителей
-    GR740 LEON4FT — менее 3 Вт (core typical); Σ детей = 1.0 ≤ 1.5 — баланс сходится с запасом ×1.5
+  тепловой_баланс_обоснование: вычислительный модуль не генерирует энергию — вся электрическая
+    мощность переходит в тепло (КПД вычислений ≈ 0); системный номинал 1.5 Вт = ядро-процессор
+    нейроморфного класса ~1 Вт (Intel Loihi 2 — измеренно 1.55 Вт при 103.94 GOP/s/W,
+    arXiv 2408.16096) + интерфейсная логика и DC-DC конвертеры платы модуля ~0.5 Вт;
+    класс-прецедент радиационно-стойких бортовых вычислителей GR740 LEON4FT — менее
+    3 Вт (core typical); Σ детей = 1.0 ≤ 1.5 — баланс сходится с запасом ×1.5
 дата_создания: &id001 2026-11-03
 дата_обновления: 2026-11-30
 источник: web_search
@@ -132,15 +142,15 @@ scaling_type: количественный
     min_мощности: 0.5
     max_мощности: 5.0
     min_радиационная_стойкость_krad: 100
-  закон_масштабирования: 'нелинейный — при N<10: масса = N × масса_единицы × 1.0 (board-level scaling);
-    при N≥10: масса × 0.85 (базовая плата разделяется); радиационная стойкость TMR ≤ 100 Krad (MRAM-based,
-    NASA TechPort 2026); типовая единица: Intel Loihi 2 (60 mm² die, 1M neurons, 128M synapses, ~1W, 4
-    GHz spike rate)'
+  закон_масштабирования: 'нелинейный — при N<10: масса = N × масса_единицы × 1.0 (board-level
+    scaling); при N≥10: масса × 0.85 (базовая плата разделяется); радиационная стойкость
+    TMR ≤ 100 Krad (MRAM-based, NASA TechPort 2026); типовая единица: Intel Loihi
+    2 (60 mm² die, 1M neurons, 128M synapses, ~1W, 4 GHz spike rate)'
   ограничивающие_части:
-  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_core (Intel Loihi 2 die — критическая зависимость, не
-    space-qualified; TMR via NASA Schumann 2022 architecture)
-  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing (aluminum + anodizing MIL-A-8625, FCC Part 15
-    + ETSI EN 301 489 — стандартное производство)
+  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_core (Intel Loihi 2 die — критическая
+    зависимость, не space-qualified; TMR via NASA Schumann 2022 architecture)
+  - часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing (aluminum + anodizing MIL-A-8625,
+    FCC Part 15 + ETSI EN 301 489 — стандартное производство)
 источник_url: https://en.wikipedia.org/wiki/Tunnel_magnetoresistance; https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2023SEI0001/_f;
   https://www.nature.com/articles/srep42001
 источник_дата: '2026-11-29'

@@ -22,26 +22,50 @@ id: izdelie_emi-generator
   материал: stal_st3
   форма: листовая штамповка и сварной каркас
   доля_массы: 0.435
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_emi-generator_capacitor_bank
   материал: ss_aisi_304
   форма: сварной корпус
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 - часть: часть_emi-generator_antenna
   материал: al_6061-t6
   форма: листовая сборка
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_emi-generator_switch
   материал: tungsten
   форма: вольфрам-медные вставки
   доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: w-splavlennyi
+    обоснование_выбора: основной вариант материала tungsten
+    источник_обоснования: web_search
 - часть: часть_emi-generator_source
   материал: copper
   форма: трубчатая арматура и спираль
   доля_массы: 0.015
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_emi-generator_waveguide
   материал: copper
   форма: вытянутые профили
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: stal_st3
   форма: листовая штамповка и сварной каркас
@@ -94,10 +118,11 @@ scaling_type: количественный
 дополнительные:
   E_field_V_m: 50000
   источник: HPM weapon systems
-  обоснование_габаритов: 'Промышленный напольный шкаф 19'' 800 мм (ширина) × 1200 мм (глубина) × 27U ≈
-    1200 мм (высота; 1U=44.45 мм по EIA-310/IEC 60297): вмещает рупорную антенну ETS-Lindgren 3162-01
-    1062.7×647.7×746.8 мм (по глубине 1200 мм), корпус Ti-6Al-4V 600×500×1200 мм (полная высота шкафа),
-    банк конденсаторов CDE WL 279×337×572 мм, коммутатор 350×160×160 мм, источник 70×70×300 мм и волновод
+  обоснование_габаритов: 'Промышленный напольный шкаф 19'' 800 мм (ширина) × 1200
+    мм (глубина) × 27U ≈ 1200 мм (высота; 1U=44.45 мм по EIA-310/IEC 60297): вмещает
+    рупорную антенну ETS-Lindgren 3162-01 1062.7×647.7×746.8 мм (по глубине 1200 мм),
+    корпус Ti-6Al-4V 600×500×1200 мм (полная высота шкафа), банк конденсаторов CDE
+    WL 279×337×572 мм, коммутатор 350×160×160 мм, источник 70×70×300 мм и волновод
     WR-284; V(шкафа)=1.152 м³ ≥ Σ V(детей)×1.15=1.079 м³'
   источник_url: https://www.upcom.com.tr/products/server-rack-cabinet-19/
   источник_дата: 2026-11-10
@@ -105,8 +130,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder; https://www.epirusinc.com/platforms/hpm-leonidas;
-  https://en.wikipedia.org/wiki/Faraday_cage
+источник_url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder;
+  https://www.epirusinc.com/platforms/hpm-leonidas; https://en.wikipedia.org/wiki/Faraday_cage
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -115,8 +140,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder; https://www.epirusinc.com/platforms/hpm-leonidas;
-      https://en.wikipedia.org/wiki/Faraday_cage
+    url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder;
+      https://www.epirusinc.com/platforms/hpm-leonidas; https://en.wikipedia.org/wiki/Faraday_cage
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

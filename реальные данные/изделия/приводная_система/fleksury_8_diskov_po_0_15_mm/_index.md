@@ -20,14 +20,26 @@ id: izdelie_fleksury_8_diskov_po_0_15_mm
   материал: spring_steel
   форма: штампованные мембраны
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: spring-steel-ototzhzhennyi
+    обоснование_выбора: основной вариант материала spring_steel
+    источник_обоснования: web_search
 - часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
   материал: al_6061-t6
   форма: точёные ступицы
   доля_массы: 0.55
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
   материал: steel_1045
   форма: крепёж
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: steel1045-ototzhzhennyi
+    обоснование_выбора: основной вариант материала steel_1045
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
   технология: shtampovka_listovaya
@@ -118,12 +130,14 @@ scaling_type: количественный
     max_массы: 0.5
     min_дисков: 3
     max_дисков: 12
-  закон_масштабирования: 'линейный — масса_сборки = N × масса_диска (без overhead); типовая установка:
-    Oxford-like flexure bearing (8 дисков × 0.15 мм BeCu, 5mm stroke linear compressor/cryocooler, ResearchGate
-    2026)'
+  закон_масштабирования: 'линейный — масса_сборки = N × масса_диска (без overhead);
+    типовая установка: Oxford-like flexure bearing (8 дисков × 0.15 мм BeCu, 5mm stroke
+    linear compressor/cryocooler, ResearchGate 2026)'
   ограничивающие_части:
-  - часть_fleksury_8_diskov_po_0_15_mm_core (BeCu flexure discs 0.15mm — критическая точность штамповки)
-  - часть_fleksury_8_diskov_po_0_15_mm_housing (aluminum + anodizing — стандартное производство)
+  - часть_fleksury_8_diskov_po_0_15_mm_core (BeCu flexure discs 0.15mm — критическая
+    точность штамповки)
+  - часть_fleksury_8_diskov_po_0_15_mm_housing (aluminum + anodizing — стандартное
+    производство)
 источник_url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050;
   https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
 источник_дата: '2026-11-29'
@@ -134,7 +148,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050; https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
+    url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050;
+      https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

@@ -22,26 +22,44 @@ id: izdelie_tverdotelnyi_mmwave_radar
   материал: ptfe_microwave_substrate
   форма: микрополосковые платы
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: ptfe_microwave_substrate_композиционный
+    обоснование_выбора: основной вариант материала ptfe_microwave_substrate
+    источник_обоснования: web_search
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.24
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
   материал: pbt_gf30
   форма: детали литья под давлением
   доля_массы: 0.24
+  оптимальная_структура:
+    вариант_id: pbt_gf30_полукристаллический
+    обоснование_выбора: основной вариант материала pbt_gf30
+    источник_обоснования: web_search
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
   материал: pbt_gf30
   форма: детали литья под давлением
   доля_массы: 0.16
+  оптимальная_структура:
+    вариант_id: pbt_gf30_полукристаллический
+    обоснование_выбора: основной вариант материала pbt_gf30
+    источник_обоснования: web_search
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_kreplenie
   материал: al_6061-t6
   форма: штампованные монтажные детали
   доля_массы: 0.06
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: ptfe_microwave_substrate
   форма: микрополосковые платы
@@ -89,7 +107,8 @@ scaling_type: количественный
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf;
-  http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
+  http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf;
+  https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -99,7 +118,8 @@ scaling_type: количественный
   источник:
     тип: web_search
     url: https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf;
-      http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
+      http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf;
+      https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
     дата: '2026-11-29'
   создано: *id001
   обновлено: 2026-11-30

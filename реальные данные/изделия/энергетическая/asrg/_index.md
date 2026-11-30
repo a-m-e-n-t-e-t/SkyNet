@@ -23,31 +23,57 @@ id: izdelie_asrg
   материал: inconel_625
   форма: точёные узлы
   доля_массы: 0.245
+  оптимальная_структура:
+    вариант_id: in625-tverdonapovyi
+    обоснование_выбора: основной вариант материала inconel_625
+    источник_обоснования: web_search
 - часть: часть_asrg_heater_head
   материал: pu-238
   форма: капсулированные таблетки
   доля_массы: 0.14
+  оптимальная_структура:
+    вариант_id: pu_238-поликрис
+    обоснование_выбора: основной вариант материала pu-238
+    источник_обоснования: web_search
 - часть: часть_asrg_korpus_izolyaciya
   материал: al_6061-t6
   форма: панельный радиатор
   доля_массы: 0.21
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_asrg_uzly_upravleniya
   материал: fr4
   форма: плата
   доля_массы: 0.105
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_asrg_regenerator
   материал: ss_aisi_304
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 - часть: часть_asrg_piston
   материал: inconel_718
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: in718-tverdonapovyi
+    обоснование_выбора: основной вариант материала inconel_718
+    источник_обоснования: web_search
 - часть: часть_asrg_alternator
   материал: smco
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: smco-поликрис
+    обоснование_выбора: основной вариант материала smco
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_asrg_isotope
   технология: frezervanie_chpu
@@ -154,8 +180,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf; https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf;
-  http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
+источник_url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf;
+  https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf; http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -164,7 +190,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf; https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf;
+    url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf;
+      https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf;
       http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
     дата: '2026-11-29'
   создано: *id001
