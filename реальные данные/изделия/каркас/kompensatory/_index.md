@@ -6,44 +6,65 @@ id: izdelie_kompensatory
 уровень_номер: 1
 подсистема: каркас
 подтип: прочее
-стандарты: 
-  - ASTM A36
-  - ISO 630
+стандарты:
+- ASTM A36
+- ISO 630
 исследовательская_группа: boeing_lockheed
 родитель: null
 дочерние_части:
-  - часть_kompensatory_core
-  - часть_kompensatory_housing
-  - часть_kompensatory_connectors
-  - часть_kompensatory_mounting
+- часть_kompensatory_silfonnyi_paket
+- часть_kompensatory_koncevye_fittingi
+- часть_kompensatory_zashchitnyi_kozhuh
 материалы_частей:
-  - часть: часть_kompensatory_core
-    материал: inconel_718
-    форма: криогенная_техника
-    доля_массы: 0.45
-  - часть: часть_kompensatory_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.27
+- часть: часть_kompensatory_silfonnyi_paket
+  материал: ss_aisi_304
+  форма: сварные тонкостенные диафрагмы
+  доля_массы: 0.45
+- часть: часть_kompensatory_koncevye_fittingi
+  материал: ss_316l
+  форма: фланцы/патрубки
+  доля_массы: 0.3
+- часть: часть_kompensatory_zashchitnyi_kozhuh
+  материал: ss_aisi_304
+  форма: обечайка
+  доля_массы: 0.25
+наследуемые_материалы:
+- материал: ss_aisi_304
+  форма: сварные тонкостенные диафрагмы
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_kompensatory_silfonnyi_paket
+- материал: ss_316l
+  форма: фланцы/патрубки
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_kompensatory_koncevye_fittingi
+- материал: ss_aisi_304
+  форма: обечайка
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_kompensatory_zashchitnyi_kozhuh
 технологии_частей:
-  - часть: часть_kompensatory_core
-    технология: ebw
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: inconel_718
-        роль: обрабатываемый
-  - часть: часть_kompensatory_housing
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: al_6061-t6
-        роль: обрабатываемый
-  - часть: часть_kompensatory_housing
-    технология: anodirovanie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: al_6061-t6
-        роль: обрабатываемый
+- часть: часть_kompensatory_silfonnyi_paket
+  технология: lbw
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: гофры
+- часть: часть_kompensatory_koncevye_fittingi
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: фитинги
+- часть: часть_kompensatory_zashchitnyi_kozhuh
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: кожух
+  - материал: stal_st3
+    роль: направляющие элементы
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -53,111 +74,89 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 1
-          max: 1000
-          nominal: 50
+основные:
+  масса_kg: 50
   габариты_mm:
-          l: 500
-          w: 500
-          h: 500
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0
-          max: 0.2
-          nominal: 0.1
+    l: 500
+    w: 500
+    h: 500
+  выработка_энергии_W: 0
+  выработка_тепла_W: 0.1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
-источник: user_input
-источник_разбора: пользовательский ввод
-источник_url: https://lectromec.com/blog/connector-contact-resistance
-источник_дата: 2026-11-07
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.sypipeline.com/bellow-expansion-joint-2; https://www.flexexpansionjoint.com/metal-bellows/metal-expansion-bellow/metal-stainless-steel-bellows-compensator.html;
+  https://www.flexcomonline.com/products/metal-bellows-expanion-joints/flexcoms-custom-metal-bellows-carefully-compensate-for-movement
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.sypipeline.com/bellow-expansion-joint-2; https://www.flexexpansionjoint.com/metal-bellows/metal-expansion-bellow/metal-stainless-steel-bellows-compensator.html;
+      https://www.flexcomonline.com/products/metal-bellows-expanion-joints/flexcoms-custom-metal-bellows-carefully-compensate-for-movement
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
-# Изделие: Компенсаторы
+
+# Изделие: Сильфонный (диафрагменный) компенсатор — bellows expansion joint
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Компенсаторы (compliant interposers)
-
-Полное наименование (как в CSV): `Компенсаторы (compliant interposers)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | каркас | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Сильфонный (диафрагменный) компенсатор — bellows expansion joint. Реальная конструкция подтверждена: сильфонный компенсатор (expansion joint) — упругая компенсирующая деформация гофрированного пакета (sypipeline: elastic elements of the bellows); состав: сильфонный пакет, концевые фланцы/патрубки, направляющие и защитные элементы (flexexpansionjoint: bellows, end flange, pipeline accessories). Диафрагменный (диафрагмы) и фитинговый (фиттинги) узлы из внуков заглушки — реальные части конструкции.
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1, подсистема «каркас»). Дочерние части (4): `часть_kompensatory_core` (сильфон Inconel 718), `часть_kompensatory_housing` (корпус 6061-T6), `часть_kompensatory_connectors` (разъёмы), `часть_kompensatory_mounting` (фланцевый крепёж).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-- `ebw` → [`ebw.md`](../../../технологии/ebw.md) — `часть_kompensatory_core`: электронно-лучевая сварка в вакууме гофр сильфона (edge-welded технология: штампованные диафрагмы из тонкого листа свариваются по внутренним кромкам в пары → сильфонные гофры; EBW Inconel 718 — глубокое проплавление и качественный шов)
-- `frezervanie_chpu` → [`frezervanie_chpu.md`](../../../технологии/frezervanie_chpu.md) — `часть_kompensatory_housing`: фрезерование на ЧПУ торцевых фланцев и корпуса из 6061-T6
-- `anodirovanie` → [`anodirovanie.md`](../../../технологии/anodirovanie.md) — `часть_kompensatory_housing`: анодирование корпуса — коррозионная стойкость и износостойкие посадочные поверхности
+- `часть_kompensatory_silfonnyi_paket` — сильфон;
+- `часть_kompensatory_koncevye_fittingi` — фитинг;
+- `часть_kompensatory_zashchitnyi_kozhuh` — кожух;
 
 ## Используемые материалы
 
-- `inconel_718` → [`inconel_718.md`](../../../материалы/inconel_718.md) — форма: `криогенная_техника` (часть_kompensatory_core, доля 0.45)
-- `al_6061-t6` → [`al_6061-t6.md`](../../../материалы/al_6061-t6.md) — форма: `корпуса_электроники` (часть_kompensatory_housing, доля 0.27)
-
-Обоснование вариантов материала: core — `криогенная_техника` (стандартное деформируемое состояние 718: закалка 1066 °C 1–2 ч + двойное старение 718/621 °C, рабочий диапазон −253…+704 °C): edge-welded сильфон собирается из тонколистовых штампованных диафрагм, свариваемых в отожжённом состоянии; Inconel 718 — штатный материал edge-welded сильфонов наряду с Inconel 625, Hastelloy C-276 и AM-350 (Metal Bellows Bellows 101), сильфоны expansion joints применяются в автоматике/контрольно-измерительных приборах, вакуумной технике, машиностроении и энергетике (Hy Nickel Alloy). housing — `корпуса_электроники`: фрезерованный корпус прибора из 6061-T6 (отраслевой стандарт корпусных деталей, анодирование).
+- `ss_aisi_304` (форма: сварные тонкостенные диафрагмы) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `ss_316l` (форма: фланцы/патрубки) → [`ss_316l`](../../../материалы/ss_316l.md)
+- `ss_aisi_304` (форма: обечайка) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
-
-## Тепловой баланс
-
-Сборка — пассивный сильфонный компенсатор (compliant interposer): собственное тепловыделение конструкции равно нулю, тепло генерируют только электрически нагруженные контакты разъёмов (часть_kompensatory_connectors, подтип «разъёмы»).
-
-Расчёт Σ детей (F15b):
-- core — 0 Вт (пассивная гофрированная оболочка Inconel 718, источников тепла нет; ранее — шаблонные 1 Вт, сняты 2026-11-07; Bellows Systems/FlexCom — пассивность сильфонных компенсаторов);
-- housing — 0 Вт (пассивный корпус);
-- connectors — 0.1 Вт: ohmic-нагрев контактов, P = I²R (силовой контакт ~7.3 мОм @ 7.5 А → 0.41 Вт/контакт — Lectromec; для маломощного набора разъёмов с частично нагруженным силовым контактом Σ ≈ 0.1 Вт);
-- mounting — 0 Вт (фланцевый крепёж).
-
-Σ(детей) = 0.1 Вт ≤ номинал родителя 0.1 Вт → F15b PASS (собственное тепловыделение компенсатора 0, максимум 0.2 Вт — резерв на деградацию контактов ×2).
-
-Ранее родитель имел 0 Вт при Σ детей 1.10 Вт (шаблонная 1 Вт у core + 0.1 Вт разъёмы) — нарушение F15b (issue #770).
+Сильфонный (диафрагменный) компенсатор — bellows expansion joint: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции сильфонного компенсатора: доминирует гофрированный пакет, остальное — концевые фитинги и направляющие; внуки заглушки _core (диафрагмы, фиттинги) покрыты частями).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Metal Bellows: Bellows 101 — How are Edge-Welded Metal Bellows Manufactured? (штамповка диафрагм из тонкого листа, сварка пар в гофры precision laser/micro-TIG; материалы edge-welded сильфонов — Inconel 625/718, Hastelloy C-276, AM-350): http://www.metalbellows.com/bellows-101 (обращение 2026-11-08)
-- Flexaseal: What are Edge Welded metal bellows? — микросварка внутренних кромок штампованных диафрагм в двухгофровые пары: https://www.flexaseal.com/what-are-edge-welded-metal-bellows (обращение 2026-11-08)
-- Coupling Tips: The Technology behind Edge Welded Metal Bellows — сварка штампованных диафрагм в длинную гибкую сборку, ключ к характеристикам — параллельность гофр: http://www.couplingtips.com/bellows-couplings/the-technology-behind-edge-welded-metal-bellows (обращение 2026-11-08)
-- ResearchGate: Electron Beam Welding of Inconel 718 (EBW IN718 — глубокое проплавление и высокое качество шва, aerospace): https://www.researchgate.net/publication/342401170_Electron_Beam_Welding_of_Inconel_718 (обращение 2026-11-08)
-- Hy Nickel Alloy: Summary of commonly used metal materials for bellows expansion joints — материалы сильфонных компенсаторов, области применения (автоматика и КИП, вакуумная техника, машиностроение, энергетика): https://hynickelalloy.com/blog/summary-of-commonly-used-metal-materials-for-bellows-expansion-jointshy-technic (обращение 2026-11-08)
-- Материал-вариант криогенной техники 718 (закалка 1066 °C + двойное старение, −253…+704 °C): High Temp Metals Inconel 718 data — https://www.hightempmetals.com/techdata/hitempInconel718data.php (см. реальные данные/материалы/inconel_718.md)
-- Контактное сопротивление разъёмов и ohmic-нагрев (7.3 мОм @ 7.5 А → 0.41 Вт/контакт) — https://lectromec.com/blog/connector-contact-resistance (обращение 2026-11-07)
-- Пассивность сильфонных компенсаторов — https://www.bellows-systems.com/metal-expansion-joints (обращение 2026-11-07)
-
----
-
+- Sypipeline — Bellows expansion joint (elastic deformation compensation) — https://www.sypipeline.com/bellow-expansion-joint-2
+- FlexExpansionJoint — Metal bellows compensator (bellows + end flange + accessories) — https://www.flexexpansionjoint.com/metal-bellows/metal-expansion-bellow/metal-stainless-steel-bellows-compensator.html
+- FlexCom — Custom Metal Bellows Expansion Joints (compensate movement/heat) — https://www.flexcomonline.com/products/metal-bellows-expanion-joints/flexcoms-custom-metal-bellows-carefully-compensate-for-movement
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    kompensatory["izdelie_kompensatory"]
-    kompensatory_core["часть_kompensatory_core"]
-    kompensatory --> kompensatory_core
-    kompensatory_housing["часть_kompensatory_housing"]
-    kompensatory --> kompensatory_housing
-    kompensatory_connectors["часть_kompensatory_connectors"]
-    kompensatory --> kompensatory_connectors
-    kompensatory_mounting["часть_kompensatory_mounting"]
-    kompensatory --> kompensatory_mounting
+    izdelie_kompensatory["izdelie_kompensatory"]
+    n1["часть_kompensatory_silfonnyi_paket"]
+    izdelie_kompensatory --> n1
+    n2["часть_kompensatory_koncevye_fittingi"]
+    izdelie_kompensatory --> n2
+    n3["часть_kompensatory_zashchitnyi_kozhuh"]
+    izdelie_kompensatory --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

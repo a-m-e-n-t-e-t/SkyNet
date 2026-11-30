@@ -20,42 +20,48 @@ id: izdelie_litii-tionilhloridnye_batarei
   - часть_litii-tionilhloridnye_batarei_terminal
 материалы_частей:
   - часть: часть_litii-tionilhloridnye_batarei_anode
-    материал: lithium_metal
-    форма: bobbin_anode_lisocl2
-    доля_массы: 0.19
+    материал: lithium
+    доля_массы: 0.2
   - часть: часть_litii-tionilhloridnye_batarei_cathode
-    материал: carbon_black
-    форма: li_socl2_cathode_conductive_net
-    доля_массы: 0.18
+    материал: carbon_ptfe
+    доля_массы: 0.2
   - часть: часть_litii-tionilhloridnye_batarei_electrolyte
-    материал: socl2
-    форма: католит_и_жидкий_катод_lisocl2
-    доля_массы: 0.38
+    материал: socl2_lialcl4_electrolit
+    доля_массы: 0.4
   - часть: часть_litii-tionilhloridnye_batarei_separator
-    материал: pp_membrane
-    форма: сепаратор_lisocl2_bobbin
-    доля_массы: 0.019
+    материал: agm_steklovolokno
+    доля_массы: 0.0009
   - часть: часть_litii-tionilhloridnye_batarei_case
-    материал: stainless_steel_304
-    форма: корпус_lisocl2_bobbin
-    доля_массы: 0.19
+    материал: ss_aisi_304
+    доля_массы: 0.1958
+  - часть: часть_litii-tionilhloridnye_batarei_terminal
+    материал: stal_st3
+    доля_массы: 0.0033
 наследуемые_материалы:
-  - материал: socl2_lialcl4_electrolit
-    суммарная_доля_массы: 0.38
-    источники_частей: [часть_litii-tionilhloridnye_batarei_electrolyte]
   - материал: lithium
-    суммарная_доля_массы: 0.19
-    источники_частей: [часть_litii-tionilhloridnye_batarei_anode]
-  - материал: ss_aisi_304
-    суммарная_доля_массы: 0.19
-    источники_частей: [часть_litii-tionilhloridnye_batarei_case]
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_anode
   - материал: carbon_ptfe
-    суммарная_доля_массы: 0.18
-    источники_частей: [часть_litii-tionilhloridnye_batarei_cathode]
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_cathode
+  - материал: socl2_lialcl4_electrolit
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_electrolyte
   - материал: agm_steklovolokno
-    суммарная_доля_массы: 0.019
-    источники_частей: [часть_litii-tionilhloridnye_batarei_separator]
-
+    суммарная_доля_массы: 0.0009
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_separator
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.1958
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_case
+  - материал: stal_st3
+    суммарная_доля_массы: 0.0033
+    источники_частей:
+      - часть_litii-tionilhloridnye_batarei_terminal
 технологии_частей:
   - часть: часть_litii-tionilhloridnye_batarei_anode
     технология: spiralnaya_navivka
@@ -123,7 +129,7 @@ scaling_type: количественный
   габариты_метод: расчёт упаковки 3 элементов D + держатель (см. обоснование_габаритов)
   обоснование_габаритов: огибающая батареи из 3 элементов D в держателе — длина 3×34.2 + межэлементные зазоры и никелевые шины ≈ 110 мм; ширина 34.2 + рёбра держателя ≈ 40 мм; высота 61.5 + изолятор основания и выводы ≈ 66 мм; размеры элемента подтверждены datasheets (Tadiran TL-5903 Ø34.0×61.5 99 г; EVE ER34615 Ø33.1×61.5 100 г); проверка F15g — Σ V детей 208983 мм³ ≤ 290400/1.15 = 252522 (запас 21 %), оси 110≥34, 40≥34, 66≥62
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.evlithium.com/li-socl2-battery/eve-er34615-19000mah-li-thionyl-chloride-d-cell.html
@@ -163,13 +169,14 @@ bobbin-элемента ≈ 3.3–3.4 В против ЭДС 3.6 В (пасси�
 
 ## Состав
 
-Изделие верхнего уровня — батарея 3S1P из трёх bobbin-элементов Li-SOCl2 (референс EVE ER34615 / Tadiran TL-5903). Дочерние части — внутренние компоненты элемента (в батарее 3 комплекта):
-- часть_litii-tionilhloridnye_batarei_anode — Li-анод (поляризация растворения Li)
-- часть_litii-tionilhloridnye_batarei_cathode — bobbin-катод (углерод + PTFE, восстановление SOCl2)
-- часть_litii-tionilhloridnye_batarei_electrolyte — электролит SOCl2 + LiAlCl4
-- часть_litii-tionilhloridnye_batarei_separator — сепаратор (микропористая мембрана)
-- часть_litii-tionilhloridnye_batarei_case — стальной корпус (стенка — проводник тепла)
-- часть_litii-tionilhloridnye_batarei_terminal — выводы (контактное сопротивление)
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_litii-tionilhloridnye_batarei_anode` — литий_анод;
+- `часть_litii-tionilhloridnye_batarei_cathode` — угольный_катод;
+- `часть_litii-tionilhloridnye_batarei_electrolyte` — thionyl_chloride;
+- `часть_litii-tionilhloridnye_batarei_separator` — сепаратор;
+- `часть_litii-tionilhloridnye_batarei_case` — корпус_нерж;
+- `часть_litii-tionilhloridnye_batarei_terminal` — вывод.
 
 ## Используемые технологии
 
@@ -177,7 +184,12 @@ bobbin-элемента ≈ 3.3–3.4 В против ЭДС 3.6 В (пасси�
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `lithium` → [`lithium`](../../../материалы/lithium.md)
+- `carbon_ptfe` → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)
+- `socl2_lialcl4_electrolit` → [`socl2_lialcl4_electrolit`](../../../материалы/socl2_lialcl4_electrolit.md)
+- `agm_steklovolokno` → [`agm_steklovolokno`](../../../материалы/agm_steklovolokno.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 
 ## Принцип работы
 
@@ -203,17 +215,17 @@ bobbin-элемента ≈ 3.3–3.4 В против ЭДС 3.6 В (пасси�
 
 ```mermaid
 graph TD
-    litii-tionilhloridny["izdelie_litii-tionilhloridnye_batarei"]
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_anode"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_cathode"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_electrolyte"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_separator"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_case"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
-    litii-tionilhloridnye_bat["часть_litii-tionilhloridnye_batarei_terminal"]
-    litii-tionilhloridny --> litii-tionilhloridnye_bat
+    izdelie_litii-tionilhloridnye_batarei["izdelie_litii-tionilhloridnye_batarei"]
+    n1["часть_litii-tionilhloridnye_batarei_anode"]
+    izdelie_litii-tionilhloridnye_batarei --> n1
+    n2["часть_litii-tionilhloridnye_batarei_cathode"]
+    izdelie_litii-tionilhloridnye_batarei --> n2
+    n3["часть_litii-tionilhloridnye_batarei_electrolyte"]
+    izdelie_litii-tionilhloridnye_batarei --> n3
+    n4["часть_litii-tionilhloridnye_batarei_separator"]
+    izdelie_litii-tionilhloridnye_batarei --> n4
+    n5["часть_litii-tionilhloridnye_batarei_case"]
+    izdelie_litii-tionilhloridnye_batarei --> n5
+    n6["часть_litii-tionilhloridnye_batarei_terminal"]
+    izdelie_litii-tionilhloridnye_batarei --> n6
 ```

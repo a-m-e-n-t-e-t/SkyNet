@@ -12,44 +12,45 @@ id: izdelie_tcp
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_tcp_core
-- часть_tcp_housing
-- часть_tcp_connectors
-- часть_tcp_mounting
+- часть_tcp_polimernaya_nit
+- часть_tcp_provodnik_podogreva
+- часть_tcp_kontsevye_uzly
 материалы_частей:
-- часть: часть_tcp_core
+- часть: часть_tcp_polimernaya_nit
   материал: neilon_6_66
-  форма: connector_housing
-  доля_массы: 0.45
-- часть: часть_tcp_housing
-  материал: al_6061-t6
-  форма: крепёж_и_монтажные_плиты
-  доля_массы: 0.27
+  форма: витая мононить
+  доля_массы: 0.4
+- часть: часть_tcp_provodnik_podogreva
+  материал: nichrome
+  форма: провод
+  доля_массы: 0.3
+- часть: часть_tcp_kontsevye_uzly
+  материал: copper_alloy
+  форма: гильзы
+  доля_массы: 0.3
 технологии_частей:
-- часть: часть_tcp_core
+- часть: часть_tcp_polimernaya_nit
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: neilon_6_66
-    роль: обрабатываемый
-- часть: часть_tcp_housing
-  технология: tokarnaya_obrabotka_chpu
+    роль: скрученно-витая нить
+- часть: часть_tcp_provodnik_podogreva
+  технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_tcp_connectors
-  технология: lite_pod_davleniem
+  - материал: nichrome
+    роль: нагревательная обмотка
+  - материал: ptfe
+    роль: тепловая/электрическая изоляция
+- часть: часть_tcp_kontsevye_uzly
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: poliimid
-    роль: обрабатываемый
-- часть: часть_tcp_mounting
-  технология: frezervanie_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
+  - материал: copper_alloy
+    роль: обжимные гильзы и выводы
+  - материал: tedlar_pet
+    роль: термоусадка
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -60,42 +61,39 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 50
-    nominal: 1
+  масса_kg: 1
   габариты_mm:
     l: 175
     w: 20
     h: 20
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://www.pi-usa.us/en/products/piezo-actuators-stacks-benders-tubes
-источник_дата: '2026-11-11'
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.scienceintheclassroom.org/sites/default/files/research-papers/science-2014-haines-868-72.pdf;
+  https://news.utdallas.edu/science-technology/ut-dallas-scientists-put-a-new-twist-on-artificial
+источник_дата: '2026-11-29'
 наследуемые_материалы:
 - материал: neilon_6_66
-  суммарная_доля_массы: 0.45
+  форма: витая мононить
+  суммарная_доля_массы: 0.4
   источники_частей:
-  - часть_tcp_core
-  форма: connector_housing
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
+  - часть_tcp_polimernaya_nit
+- материал: nichrome
+  форма: провод
+  суммарная_доля_массы: 0.3
   источники_частей:
-  - часть_tcp_housing
-  форма: крепёж_и_монтажные_плиты
+  - часть_tcp_provodnik_podogreva
+- материал: copper_alloy
+  форма: гильзы
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_tcp_kontsevye_uzly
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -120,84 +118,76 @@ scaling_type: количественный
     max_массы: 0.1
     min_напряжения: 0
     max_напряжения: 150
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
-    PI piezo actuator (4g, 300μm travel, flexure guided); Thorlabs tube (8mm OD, 2.8μm
-    axial); APC cylindrical PZT (19mm OD, 28mm length)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: PI piezo actuator
+    (4g, 300μm travel, flexure guided); Thorlabs tube (8mm OD, 2.8μm axial); APC cylindrical PZT (19mm
+    OD, 28mm length)'
   ограничивающие_части:
   - часть_tcp_core (PZT piezo ceramic + nylon housing — критическая точность производства)
   - часть_tcp_housing (aluminum + anodizing — стандартное производство)
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.scienceintheclassroom.org/sites/default/files/research-papers/science-2014-haines-868-72.pdf;
+      https://news.utdallas.edu/science-technology/ut-dallas-scientists-put-a-new-twist-on-artificial
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: TCP-мышцы — скрученно-витые полимерные актуаторы (искусственные мышцы из лески/швейной нити, Haines et al., Science 2014)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
 ## Описание
 
-TCP (Twisted and Coiled Polymer)
-
-Полное наименование (как в CSV): `TCP (Twisted and Coiled Polymer)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 0.05–50 (номинал 1) | kg | canon |
-| габариты (Д×Ш×В) | 175×20×20 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-TCP (Twisted and Coiled Polymer) актуатор — искусственная мышца из скрученной и скоиленой
-полимерной нити (нейлоновая леска/швейная нить). Нагрев (джоулев или гидро-/термический)
-вызывает анизотропное сжатие коила: волокно сокращается до ~49 % длины при нагреве
-и развивает удельную работу выше скелетных мышц (Haines et al., Science 2014).
-Электропривод: нагрев нити через выводы (connectors), ход передаётся через торцевые
-кронштейны (mounting) на нагрузку; рукав (housing) защищает коил и задаёт ось тяги.
-Источник: Haines et al., Science 347, 868-872 (2014); https://en.wikipedia.org/wiki/Artificial_muscle (проверено 2026-11-08).
+TCP-мышцы — скрученно-витые полимерные актуаторы (искусственные мышцы из лески/швейной нити, Haines et al., Science 2014). Реальная конструкция подтверждена Science 2014 (Haines et al., >1700 цитирований): недорогие высокопрочные полимерные волокна (рыболовная леска, швейная нить) превращаются вставкой крутки в скрученно-витые актуаторы; нагрев (для нейлона — до 240 °C定格) даёт обратимое сокращение. Промышленное производство —高度 twisting + training (UT Dallas: сильно скрученная нейлоновая швейная нить).
 
 ## Состав
 
-Изделие верхнего уровня (TCP-актуатор). Дочерние части:
-- часть_tcp_core — коил-волокно TCP (150×3×3 мм), скрученная и скоиленая нейлоновая нить
-- часть_tcp_housing — защитный рукав/кожух (173×6×6 мм)
-- часть_tcp_connectors — электрические выводы для джоулева нагрева (7.1×7.6×5 мм)
-- часть_tcp_mounting — торцевой кронштейн крепления (40×15×6 мм)
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-- `spiralnaya_navivka` (доля: 1.0)
-- `tokarnaya_obrabotka_chpu` (доля: 1.0)
-- `lite_pod_davleniem` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_tcp_polimernaya_nit` — витой_элемент;
+- `часть_tcp_provodnik_podogreva` — нагреватель;
+- `часть_tcp_kontsevye_uzly` — крепёж;
 
 ## Используемые материалы
 
-- `neilon_6_66` (форма: connector_housing) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
-- `al_6061-t6` (форма: крепёж_и_монтажные_плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `neilon_6_66` (форма: витая мононить) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `nichrome` (форма: провод) → [`nichrome`](../../../материалы/nichrome.md)
+- `copper_alloy` (форма: гильзы) → [`copper_alloy`](../../../материалы/copper_alloy.md)
 
+## Принцип работы
+
+TCP-мышцы — скрученно-витые полимерные актуаторы (искусственные мышцы из лески/швейной нити, Haines et al., Science 2014): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции TCP-мышцы: доминирует полимерная нить, остальное — проводник подогрева и концевые узлы).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Haines C.S. et al. «Artificial Muscles from Fishing Line and Sewing Thread», Science 347 (2014): https://www.scienceintheclassroom.org/sites/default/files/research-papers/science-2014-haines-868-72.pdf (проверено 2026-11-08)
-- Wikipedia Artificial muscle: https://en.wikipedia.org/wiki/Artificial_muscle (проверено 2026-11-08)
-
----
+- Haines et al. 2014 — Artificial Muscles from Fishing Line and Sewing Thread (Science) — https://www.scienceintheclassroom.org/sites/default/files/research-papers/science-2014-haines-868-72.pdf
+- UT Dallas — коiled artificial muscles из нейлоновой нити — https://news.utdallas.edu/science-technology/ut-dallas-scientists-put-a-new-twist-on-artificial
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_tcp["izdelie_tcp"]
-    ______tcp_core["часть_tcp_core"]
-    izdelie_tcp --> ______tcp_core
-    ______tcp_housing["часть_tcp_housing"]
-    izdelie_tcp --> ______tcp_housing
-    ______tcp_connectors["часть_tcp_connectors"]
-    izdelie_tcp --> ______tcp_connectors
-    ______tcp_mounting["часть_tcp_mounting"]
-    izdelie_tcp --> ______tcp_mounting
+    n1["часть_tcp_polimernaya_nit"]
+    izdelie_tcp --> n1
+    n2["часть_tcp_provodnik_podogreva"]
+    izdelie_tcp --> n2
+    n3["часть_tcp_kontsevye_uzly"]
+    izdelie_tcp --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

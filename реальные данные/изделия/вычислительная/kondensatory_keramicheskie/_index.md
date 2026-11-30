@@ -21,24 +21,23 @@ id: izdelie_kondensatory_keramicheskie
   - часть: часть_kondensatory_keramicheskie_ceramic_layers
     материал: batio3
     форма: X7R_MLCC_класс_II_EIA
-    доля_массы: 0.475
+    доля_массы: 0.5208
   - часть: часть_kondensatory_keramicheskie_inner_electrodes
     материал: nickel
     форма: внутренние_электроды_MLCC_BME
-    доля_массы: 0.19
+    доля_массы: 0.2083
   - часть: часть_kondensatory_keramicheskie_outer_electrodes
     материал: copper
     форма: внешние_электроды_и_терминация_MLCC
-    доля_массы: 0.08
+    доля_массы: 0.0833
   - часть: часть_kondensatory_keramicheskie_termination
     материал: copper
     форма: внешние_электроды_и_терминация_MLCC
-    доля_массы: 0.09
+    доля_массы: 0.0938
   - часть: часть_kondensatory_keramicheskie_plating
     материал: tin
     форма: matte_sn_покрытие_MLCC
-    доля_массы: 0.09
-
+    доля_массы: 0.0938
 технологии_частей:
   - часть: часть_kondensatory_keramicheskie_ceramic_layers
     технология: vakuumnoe_spekanie
@@ -74,26 +73,25 @@ id: izdelie_kondensatory_keramicheskie
 наследуемые_материалы:
   - материал: batio3
     форма: X7R_MLCC_класс_II_EIA
-    суммарная_доля_массы: 0.475
+    суммарная_доля_массы: 0.5208
     источники_частей:
       - часть_kondensatory_keramicheskie_ceramic_layers
   - материал: nickel
     форма: внутренние_электроды_MLCC_BME
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.2083
     источники_частей:
       - часть_kondensatory_keramicheskie_inner_electrodes
   - материал: copper
     форма: внешние_электроды_и_терминация_MLCC
-    суммарная_доля_массы: 0.17
+    суммарная_доля_массы: 0.1771
     источники_частей:
       - часть_kondensatory_keramicheskie_outer_electrodes
       - часть_kondensatory_keramicheskie_termination
   - материал: tin
     форма: matte_sn_покрытие_MLCC
-    суммарная_доля_массы: 0.09
+    суммарная_доля_массы: 0.0938
     источники_частей:
       - часть_kondensatory_keramicheskie_plating
-
 масштабируемость:
   режим: квантуемая
   параметры: [масса_kg, ёмкость_мкФ, выработка_тепла_W]
@@ -146,7 +144,7 @@ scaling_type: количественный
   габариты_метод: предельные размеры корпуса по datasheet (2.0±0.3 × 1.25±0.2 × 1.25±0.2 → максимум 2.3×1.45×1.45)
   обоснование_габаритов: огибающая при максимальном материале по Murata GCJ21BR71H105MA01K (0805, 2012M — длина 2.0±0.3, ширина 1.25±0.2, толщина 1.25±0.2 мм, внешний терминал 0.2–0.7 мм); проверка F15g — Σ V детей 2.944 мм³ ≤ 4.833/1.15 = 4.202 (запас 30 %), оси 2.3≥1.5 / 1.45≥1.25 / 1.45≥1.25
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.tme.eu/rs/en/details/gcg21br71h105ma01k/mlcc-smd-capacitors/murata
@@ -176,13 +174,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня — MLCC 0805 (BME-конструкция), 5 дочерних частей:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_kondensatory_keramicheskie_ceramic_layers` — X7R-диэлектрик на BaTiO3 (керамический чип 1.5×1.25×1.25 мм между зонами терминации)
-- `часть_kondensatory_keramicheskie_inner_electrodes` — Ni-стек внутренних электродов (~150 слоёв, footprint 1.3×1.0×0.15 мм)
-- `часть_kondensatory_keramicheskie_outer_electrodes` — Cu-торцевой электрод (0.25×1.25×1.25 мм на торце)
-- `часть_kondensatory_keramicheskie_termination` — Cu-плёнка терминации (~20 мкм, глубина 0.4 мм)
-- `часть_kondensatory_keramicheskie_plating` — Ni-барьер + matte Sn финиш (~8 мкм)
+- `часть_kondensatory_keramicheskie_ceramic_layers` — керамические_слои;
+- `часть_kondensatory_keramicheskie_inner_electrodes` — внутренние_электроды;
+- `часть_kondensatory_keramicheskie_outer_electrodes` — внешние_электроды;
+- `часть_kondensatory_keramicheskie_termination` — терминалы;
+- `часть_kondensatory_keramicheskie_plating` — гальваническое_покрытие.
 
 ## Используемые технологии
 
@@ -190,7 +188,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `batio3` (форма: X7R_MLCC_класс_II_EIA) → [`batio3`](../../../материалы/batio3.md)
+- `nickel` (форма: внутренние_электроды_MLCC_BME) → [`nickel`](../../../материалы/nickel.md)
+- `copper` (форма: внешние_электроды_и_терминация_MLCC) → [`copper`](../../../материалы/copper.md)
+- `tin` (форма: matte_sn_покрытие_MLCC) → [`tin`](../../../материалы/tin.md)
 
 ## Принцип работы
 
@@ -209,15 +210,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    kondensatory_keramic["izdelie_kondensatory_keramicheskie"]
-    kondensatory_keramicheski["часть_kondensatory_keramicheskie_ceramic_layers"]
-    kondensatory_keramic --> kondensatory_keramicheski
-    kondensatory_keramicheski["часть_kondensatory_keramicheskie_inner_electrodes"]
-    kondensatory_keramic --> kondensatory_keramicheski
-    kondensatory_keramicheski["часть_kondensatory_keramicheskie_outer_electrodes"]
-    kondensatory_keramic --> kondensatory_keramicheski
-    kondensatory_keramicheski["часть_kondensatory_keramicheskie_termination"]
-    kondensatory_keramic --> kondensatory_keramicheski
-    kondensatory_keramicheski["часть_kondensatory_keramicheskie_plating"]
-    kondensatory_keramic --> kondensatory_keramicheski
+    izdelie_kondensatory_keramicheskie["izdelie_kondensatory_keramicheskie"]
+    n1["часть_kondensatory_keramicheskie_ceramic_layers"]
+    izdelie_kondensatory_keramicheskie --> n1
+    n2["часть_kondensatory_keramicheskie_inner_electrodes"]
+    izdelie_kondensatory_keramicheskie --> n2
+    n3["часть_kondensatory_keramicheskie_outer_electrodes"]
+    izdelie_kondensatory_keramicheskie --> n3
+    n4["часть_kondensatory_keramicheskie_termination"]
+    izdelie_kondensatory_keramicheskie --> n4
+    n5["часть_kondensatory_keramicheskie_plating"]
+    izdelie_kondensatory_keramicheskie --> n5
 ```

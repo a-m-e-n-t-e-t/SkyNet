@@ -44,7 +44,7 @@ scaling_type: количественный
   источник_url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13066639'
   источник_дата: 2026-11-05
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13066639
@@ -86,7 +86,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` (монокристаллический 4H-SiC, ρ 3.21 г/см³, Eg 3.26 эВ) → [`monokristallicheskogo_sic.md`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
 
 ## Источники
 

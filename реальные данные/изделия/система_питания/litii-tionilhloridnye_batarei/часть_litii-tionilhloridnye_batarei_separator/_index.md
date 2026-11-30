@@ -43,7 +43,7 @@ scaling_type: количественный
   источник_url: 'https://www.evlithium.com/li-socl2-battery/eve-er34615-19000mah-li-thionyl-chloride-d-cell.html'
   источник_дата: '2026-11-05'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://www.evlithium.com/li-socl2-battery/eve-er34615-19000mah-li-thionyl-chloride-d-cell.html
 источник_дата: '2026-11-06'
@@ -78,7 +78,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `agm_steklovolokno` (боросиликатное стекловолокно, AGM) → [`sio2_amorphous.md`](../../../../материалы/sio2_amorphous.md)
+- `agm_steklovolokno` → [`agm_steklovolokno`](../../../../материалы/agm_steklovolokno.md)
 
 ## Источники
 

@@ -25,31 +25,31 @@ id: izdelie_svintsovo-kislotnye_akb
   - часть: часть_svintsovo-kislotnye_akb_anode
     материал: pbo2
     форма: положительная_пластина_свинцовой_акб
-    доля_массы: 0.19
+    доля_массы: 0.18
   - часть: часть_svintsovo-kislotnye_akb_cathode
     материал: spongy_lead
     форма: sli_стартерные_акб
-    доля_массы: 0.19
+    доля_массы: 0.17
   - часть: часть_svintsovo-kislotnye_akb_electrolyte
     материал: h2so4_aqueous
     форма: vrla_agm_иммобилизованный
-    доля_массы: 0.285
+    доля_массы: 0.2
   - часть: часть_svintsovo-kislotnye_akb_separator
     материал: sio2_amorphous
     форма: hybrid_agm
-    доля_массы: 0.019
+    доля_массы: 0.02
   - часть: часть_svintsovo-kislotnye_akb_grid_pos
     материал: pb_sb_alloy
     форма: стартерные_SLI_решётки
-    доля_массы: 0.095
+    доля_массы: 0.25
   - часть: часть_svintsovo-kislotnye_akb_case
     материал: polypropylene
     форма: литьевой_моноблок_ppcp
-    доля_массы: 0.095
+    доля_массы: 0.16
   - часть: часть_svintsovo-kislotnye_akb_terminal
     материал: latun_c36000
     форма: пруток_автоматный_ASTM_B16
-    доля_массы: 0.0013
+    доля_массы: 0.02
 технологии_частей:
   - часть: часть_svintsovo-kislotnye_akb_anode
     технология: pogruzhenie_v_mo-shliker
@@ -91,40 +91,39 @@ id: izdelie_svintsovo-kislotnye_akb
 наследуемые_материалы:
   - материал: pbo2
     форма: положительная_пластина_свинцовой_акб
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.18
     источники_частей:
       - часть_svintsovo-kislotnye_akb_anode
   - материал: spongy_lead
     форма: sli_стартерные_акб
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.17
     источники_частей:
       - часть_svintsovo-kislotnye_akb_cathode
   - материал: h2so4_aqueous
     форма: vrla_agm_иммобилизованный
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.2
     источники_частей:
       - часть_svintsovo-kislotnye_akb_electrolyte
   - материал: sio2_amorphous
     форма: hybrid_agm
-    суммарная_доля_массы: 0.019
+    суммарная_доля_массы: 0.02
     источники_частей:
       - часть_svintsovo-kislotnye_akb_separator
   - материал: pb_sb_alloy
     форма: стартерные_SLI_решётки
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.25
     источники_частей:
       - часть_svintsovo-kislotnye_akb_grid_pos
   - материал: polypropylene
     форма: литьевой_моноблок_ppcp
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.16
     источники_частей:
       - часть_svintsovo-kislotnye_akb_case
   - материал: latun_c36000
     форма: пруток_автоматный_ASTM_B16
-    суммарная_доля_массы: 0.0013
+    суммарная_доля_массы: 0.02
     источники_частей:
       - часть_svintsovo-kislotnye_akb_terminal
-
 масштабируемость:
   режим: квантуемая
   параметры: [масса_kg, ёмкость_Ач, выработка_энергии_W]
@@ -176,10 +175,11 @@ scaling_type: количественный
   T_жизни_циклы: 500
   источник: Exide lead-acid battery
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
+
 ## Описание
 
 свинцово-кислотные АКБ
@@ -192,7 +192,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | система_питания | — | canon |
 | подтип | свинцово-кислотная_батарея | — | canon |
-| масса | 5–50 (номинал 15) | kg | canon |
+| масса | 15 | kg | canon |
 | габариты (Д×Ш×В) | 350×175×190 | mm | canon |
 | выработка энергии | 50–1000 | W | canon |
 | выработка тепла | 1–50 | W | canon |
@@ -206,7 +206,15 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня, 7 дочерних частей: анод (PbO₂-пластина), катод (губчатый Pb), электролит (H₂SO₄, VRLA AGM), сепаратор (AGM, hybrid), решётка положительная (Pb-Sb), корпус (PP-моноблок), клемма (латунь C36000).
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
+
+- `часть_svintsovo-kislotnye_akb_anode` — PbO2_анод;
+- `часть_svintsovo-kislotnye_akb_cathode` — Pb_катод;
+- `часть_svintsovo-kislotnye_akb_electrolyte` — H2SO4_электролит;
+- `часть_svintsovo-kislotnye_akb_separator` — сепаратор;
+- `часть_svintsovo-kislotnye_akb_grid_pos` — решётка_PbSb;
+- `часть_svintsovo-kislotnye_akb_case` — корпус_PP;
+- `часть_svintsovo-kislotnye_akb_terminal` — вывод.
 
 ## Используемые технологии
 
@@ -228,7 +236,6 @@ scaling_type: количественный
 - `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../материалы/polypropylene.md)
 - `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
-
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
@@ -242,23 +249,22 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    izdelie_svintsovo_kislotnye_akb["izdelie_svintsovo-kislotnye_akb"]
-    ______svintsovo_kislotnye_akb_anode["часть_svintsovo-kislotnye_akb_anode"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_anode
-    ______svintsovo_kislotnye_akb_cathode["часть_svintsovo-kislotnye_akb_cathode"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_cathode
-    ______svintsovo_kislotnye_akb_electrolyte["часть_svintsovo-kislotnye_akb_electrolyte"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_electrolyte
-    ______svintsovo_kislotnye_akb_separator["часть_svintsovo-kislotnye_akb_separator"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_separator
-    ______svintsovo_kislotnye_akb_grid_pos["часть_svintsovo-kislotnye_akb_grid_pos"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_grid_pos
-    ______svintsovo_kislotnye_akb_case["часть_svintsovo-kislotnye_akb_case"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_case
-    ______svintsovo_kislotnye_akb_terminal["часть_svintsovo-kislotnye_akb_terminal"]
-    izdelie_svintsovo_kislotnye_akb --> ______svintsovo_kislotnye_akb_terminal
+    izdelie_svintsovo-kislotnye_akb["izdelie_svintsovo-kislotnye_akb"]
+    n1["часть_svintsovo-kislotnye_akb_anode"]
+    izdelie_svintsovo-kislotnye_akb --> n1
+    n2["часть_svintsovo-kislotnye_akb_cathode"]
+    izdelie_svintsovo-kislotnye_akb --> n2
+    n3["часть_svintsovo-kislotnye_akb_electrolyte"]
+    izdelie_svintsovo-kislotnye_akb --> n3
+    n4["часть_svintsovo-kislotnye_akb_separator"]
+    izdelie_svintsovo-kislotnye_akb --> n4
+    n5["часть_svintsovo-kislotnye_akb_grid_pos"]
+    izdelie_svintsovo-kislotnye_akb --> n5
+    n6["часть_svintsovo-kislotnye_akb_case"]
+    izdelie_svintsovo-kislotnye_akb --> n6
+    n7["часть_svintsovo-kislotnye_akb_terminal"]
+    izdelie_svintsovo-kislotnye_akb --> n7
 ```
-
 
 ## Энергетический баланс (F15d)
 

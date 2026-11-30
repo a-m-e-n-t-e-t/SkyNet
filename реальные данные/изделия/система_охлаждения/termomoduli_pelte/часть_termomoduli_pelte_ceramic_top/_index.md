@@ -36,7 +36,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.0058
+  масса_kg: 0.01165
   доля_массы_родителя: 0.233
   габариты_mm:
     l: 39.7
@@ -52,7 +52,7 @@ scaling_type: количественный
   металлизация: 'медные токопроводящие слои для пайки межсоединений'
 
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://thermal.ferrotec.com/products/peltier-thermoelectric-cooler-modules/9500_127_060-b
 источник_разбора: канон
@@ -91,7 +91,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `oksid_alyuminiya` (96% Al₂O₃) → [`oksid_alyuminiya.md`](../../../../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../../../../материалы/oksid_alyuminiya.md)
 
 ## Источники
 

@@ -18,11 +18,32 @@ id: izdelie_pcm
   - часть_pcm_controller
 материалы_частей:
   - часть: часть_pcm_cell_array
-    материал: gst_chalcogenide
-    доля_массы: 0.24
+    материал: gst
+    доля_массы: 0.5
   - часть: часть_pcm_selector
-    материал: silicon_wafer
-    доля_массы: 0.09
+    материал: gst
+    доля_массы: 0.03
+  - часть: часть_pcm_periphery
+    материал: si
+    доля_массы: 0.2
+  - часть: часть_pcm_io_interface
+    материал: si
+    доля_массы: 0.2
+  - часть: часть_pcm_controller
+    материал: si
+    доля_массы: 0.07
+наследуемые_материалы:
+  - материал: gst
+    суммарная_доля_массы: 0.53
+    источники_частей:
+      - часть_pcm_cell_array
+      - часть_pcm_selector
+  - материал: si
+    суммарная_доля_массы: 0.47
+    источники_частей:
+      - часть_pcm_periphery
+      - часть_pcm_io_interface
+      - часть_pcm_controller
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -55,7 +76,7 @@ scaling_type: количественный
   технология: phase change memory (GST)
   источник: Intel/Micron 3D XPoint
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -78,7 +99,13 @@ PCM (Phase Change Memory, радиационно-стойкая)
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_pcm_cell_array` — массив_PCM_ячеек;
+- `часть_pcm_selector` — селектор_устройство;
+- `часть_pcm_periphery` — периферия;
+- `часть_pcm_io_interface` — I/O;
+- `часть_pcm_controller` — контроллер.
 
 ## Используемые технологии
 
@@ -86,7 +113,8 @@ PCM (Phase Change Memory, радиационно-стойкая)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `gst` → [`gst`](../../../материалы/gst.md)
+- `si` → [`si`](../../../материалы/si.md)
 
 ## Принцип работы
 
@@ -103,15 +131,15 @@ PCM (Phase Change Memory, радиационно-стойкая)
 
 ```mermaid
 graph TD
-    pcm["izdelie_pcm"]
-    pcm_cell_array["часть_pcm_cell_array"]
-    pcm --> pcm_cell_array
-    pcm_selector["часть_pcm_selector"]
-    pcm --> pcm_selector
-    pcm_periphery["часть_pcm_periphery"]
-    pcm --> pcm_periphery
-    pcm_io_interface["часть_pcm_io_interface"]
-    pcm --> pcm_io_interface
-    pcm_controller["часть_pcm_controller"]
-    pcm --> pcm_controller
+    izdelie_pcm["izdelie_pcm"]
+    n1["часть_pcm_cell_array"]
+    izdelie_pcm --> n1
+    n2["часть_pcm_selector"]
+    izdelie_pcm --> n2
+    n3["часть_pcm_periphery"]
+    izdelie_pcm --> n3
+    n4["часть_pcm_io_interface"]
+    izdelie_pcm --> n4
+    n5["часть_pcm_controller"]
+    izdelie_pcm --> n5
 ```

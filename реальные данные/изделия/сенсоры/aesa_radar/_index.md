@@ -12,19 +12,37 @@ id: izdelie_aesa_radar
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_aesa_radar_core
-- часть_aesa_radar_housing
-- часть_aesa_radar_connectors
-- часть_aesa_radar_mounting
+- часть_aesa_radar_aesa_antennaya_reshetka
+- часть_aesa_radar_aesa_tr_moduli
+- часть_aesa_radar_aesa_svch_trakt
+- часть_aesa_radar_aesa_cifrovaya_plata
+- часть_aesa_radar_aesa_korpus_ohlazhdenie
+- часть_aesa_radar_aesa_montazhnyi_uzel
 материалы_частей:
-- часть: часть_aesa_radar_core
+- часть: часть_aesa_radar_aesa_antennaya_reshetka
+  материал: copper
+  форма: плёночные проводники
+  доля_массы: 0.12
+- часть: часть_aesa_radar_aesa_tr_moduli
+  материал: gan_hemt
+  форма: полупроводниковые кристаллы
+  доля_массы: 0.38
+- часть: часть_aesa_radar_aesa_svch_trakt
+  материал: copper
+  форма: гальваническая медь
+  доля_массы: 0.12
+- часть: часть_aesa_radar_aesa_cifrovaya_plata
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.18
+- часть: часть_aesa_radar_aesa_korpus_ohlazhdenie
   материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_aesa_radar_housing
+  форма: фрезерованные корпусные детали
+  доля_массы: 0.14
+- часть: часть_aesa_radar_aesa_montazhnyi_uzel
   материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  форма: фрезерованные монтажные детали
+  доля_массы: 0.06
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -35,53 +53,112 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 5
-    nominal: 0.5
+  масса_kg: 0.5
   габариты_mm:
     l: 840
     w: 840
     h: 200
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_aesa_radar_core
-  технология: gaas_t_r_module_assembly
+- часть: часть_aesa_radar_aesa_antennaya_reshetka
+  технология: fotolitografiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: патч-излучатели и фидерные линии
+  - материал: ptfe_microwave_substrate
+    роль: СВЧ-подложка
+  - материал: stekloplastik
+    роль: радиопрозрачный радом (оценка)
+- часть: часть_aesa_radar_aesa_tr_moduli
+  технология: mocvd_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: gan_hemt
+    роль: GaN-МИС усилителей мощности
+  - материал: ltcc_substrate
+    роль: LTCC-подложки и корпуса модулей
+  - материал: aln
+    роль: керамические теплоотводы кристаллов
+- часть: часть_aesa_radar_aesa_tr_moduli
+  технология: bare-die_integration
+  доля_использования: 1.0
+- часть: часть_aesa_radar_aesa_svch_trakt
+  технология: fotolitografiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: толстые слои СВЧ-линий
+  - материал: ptfe_microwave_substrate
+    роль: СВЧ-подложка тракта
+- часть: часть_aesa_radar_aesa_svch_trakt
+  технология: galvanika
+  доля_использования: 1.0
+- часть: часть_aesa_radar_aesa_cifrovaya_plata
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: si
+    роль: ПЛИС/SoC, АЦП/ЦАП
+  - материал: copper
+    роль: проводящие слои, пайка, контакты разъёмов
+- часть: часть_aesa_radar_aesa_korpus_ohlazhdenie
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_aesa_radar_housing
-  технология: anodirovanie
+    роль: корпус-холодная плата
+  - материал: ss_aisi_304
+    роль: крепёж и уплотнения
+- часть: часть_aesa_radar_aesa_montazhnyi_uzel
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
+    роль: фланец/кронштейн
+  - материал: ss_aisi_304
+    роль: крепёж
 наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
+- материал: copper
+  форма: плёночные проводники
+  суммарная_доля_массы: 0.12
   источники_частей:
-  - часть_aesa_radar_core
-  форма: силовые_элементы_конструкций
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.27
+  - часть_aesa_radar_aesa_antennaya_reshetka
+- материал: gan_hemt
+  форма: полупроводниковые кристаллы
+  суммарная_доля_массы: 0.38
   источники_частей:
-  - часть_aesa_radar_housing
-  форма: корпуса_электроники
+  - часть_aesa_radar_aesa_tr_moduli
+- материал: copper
+  форма: гальваническая медь
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_aesa_radar_aesa_svch_trakt
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.18
+  источники_частей:
+  - часть_aesa_radar_aesa_cifrovaya_plata
+- материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  суммарная_доля_массы: 0.14
+  источники_частей:
+  - часть_aesa_radar_aesa_korpus_ohlazhdenie
+- материал: al_6061-t6
+  форма: фрезерованные монтажные детали
+  суммарная_доля_массы: 0.06
+  источники_частей:
+  - часть_aesa_radar_aesa_montazhnyi_uzel
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -111,71 +188,100 @@ scaling_type: количественный
     max_массы: 200.0
     min_дальности: 150
     max_дальности: 200
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на mount+power supply); типовая установка: AN/APG-79 (Raytheon, F/A-18E/F
-    Super Hornet, ~200 kg, 150 km range, GaAs T/R modules); PhantomStrike compact
-    AESA (Raytheon 2021, 45 kg, 100% APG-79 capability)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mount+power
+    supply); типовая установка: AN/APG-79 (Raytheon, F/A-18E/F Super Hornet, ~200 kg, 150 km range, GaAs
+    T/R modules); PhantomStrike compact AESA (Raytheon 2021, 45 kg, 100% APG-79 capability)'
   ограничивающие_части:
-  - часть_aesa_radar_core (GaAs/GaN T/R modules — критическая зависимость от Raytheon/RTX
-    поставок; GaN (V)4 variant for USMC F/A-18C/D)
+  - часть_aesa_radar_core (GaAs/GaN T/R modules — критическая зависимость от Raytheon/RTX поставок; GaN
+    (V)4 variant for USMC F/A-18C/D)
   - часть_aesa_radar_housing (al_6061-t6 + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://en.wikipedia.org/wiki/AN/APG-79
-источник_дата: '2026-11-11'
+источник_url: https://rfessentials.com/resources/rf-glossary/aesa-radar; https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture;
+  https://www.qorvo.com/products/p/QPM1002
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://rfessentials.com/resources/rf-glossary/aesa-radar; https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture;
+      https://www.qorvo.com/products/p/QPM1002
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
+# Изделие: Компактная РЛС с АФАР X-диапазона — класс малых радаров с активной фазированной решёткой на GaAs/GaN T/R-модулях (компонентная база: Qorvo QPM1002, LTCC-модули)
 
-
-# Изделие: AESA радар
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-AESA радар
-
-Полное наименование (как в CSV): `AESA радар`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Компактная РЛС с АФАР X-диапазона — класс малых радаров с активной фазированной решёткой на GaAs/GaN T/R-модулях (компонентная база: Qorvo QPM1002, LTCC-модули). Изделие обезличено («AESA радар»), канонические 0,5 кг соответствуют классу компактных радаров с активными решётками для БАС (реальные ориентиры из поиска: антенна XY-SAR-AESA 6,9 кг; T.Radar XCalar 5 кг с 1024 элементами на канал; Echodyne EchoFlight 817 г). Декомпозиция выполнена для типовой компактной АФАР X-диапазона на серийной компонентной базе (GaN T/R-модули класса Qorvo QPM1002, четырёхканальные T/R-модули на LTCC); все доли — оценка с опорой на данные RF Essentials о ~40 % массы на T/R-модули.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_aesa_radar_aesa_antennaya_reshetka` — антенная_решётка;
+- `часть_aesa_radar_aesa_tr_moduli` — приемопередающий_модуль;
+- `часть_aesa_radar_aesa_svch_trakt` — свч_тракт;
+- `часть_aesa_radar_aesa_cifrovaya_plata` — электронная_плата;
+- `часть_aesa_radar_aesa_korpus_ohlazhdenie` — корпус;
+- `часть_aesa_radar_aesa_montazhnyi_uzel` — крепление;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `copper` (форма: плёночные проводники) → [`copper`](../../../материалы/copper.md)
+- `gan_hemt` (форма: полупроводниковые кристаллы) → [`gan_hemt`](../../../материалы/gan_hemt.md)
+- `copper` (форма: гальваническая медь) → [`copper`](../../../материалы/copper.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: фрезерованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Компактная РЛС с АФАР X-диапазона — класс малых радаров с активной фазированной решёткой на GaAs/GaN T/R-модулях (компонентная база: Qorvo QPM1002, LTCC-модули): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (доля T/R-модулей ≈40 % массы радиоподсистемы AESA (RF Essentials), мощность 5–20 Вт на элемент, масса отдельного T/R-модуля — десятки граммов (32 г, ResearchGate); остальные доли — инженерная оценка от канонических 0,5 кг; структура узлов — блок-схема бортовой РЛС APAR (Zenodo): РЧ-фронтенд решётки, квад-T/R-модули, антенный бекплейн, цифровой бэкенд).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- RF Essentials — AESA Radar (T/R 5–10 Вт, ~40 % массы подсистемы) — https://rfessentials.com/resources/rf-glossary/aesa-radar
+- RF Essentials — AESA TR Module Architecture (5–20 Вт на элемент) — https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture
+- Qorvo QPM1002 — GaN МИС X-диапазона 8,5–10,5 ГГц — https://www.qorvo.com/products/p/QPM1002
+- MDPI — Design of an X-Band TR Module Based on LTCC — https://www.mdpi.com/2673-4591/118/1/29
+- Zenodo — Design Trade-Offs for Airborne Phased Array Radar (блок-схема APAR) — https://zenodo.org/record/1264998/files/article.pdf
+- ResearchGate — T/R module development for L-band phased array (32 г) — https://www.researchgate.net/publication/4204305_TR_module_development_for_large_aperture_L-band_phased_array
+- Tron Future T.Radar XCalar — X-band software-defined AESA — https://www.tronfuture.com/products/t-radar-xcalar
+- XY-Sensing XY-SAR-AESA (антенный блок 6,9 кг) — https://xysensing.com/en/products/XY-SAR-AESA
+- Spectrum Control — X-Band Quad Beamforming TR Module — https://www.spectrumcontrol.com/asset/x-band-quad-beamforming-tr-module.pdf
+- Echodyne EchoFlight — компактный радар БАС 817 г — https://www.echodyne.com/radar-systems/echoflight
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    aesa_radar["izdelie_aesa_radar"]
-    aesa_radar_core["часть_aesa_radar_core"]
-    aesa_radar --> aesa_radar_core
-    aesa_radar_housing["часть_aesa_radar_housing"]
-    aesa_radar --> aesa_radar_housing
-    aesa_radar_connectors["часть_aesa_radar_connectors"]
-    aesa_radar --> aesa_radar_connectors
-    aesa_radar_mounting["часть_aesa_radar_mounting"]
-    aesa_radar --> aesa_radar_mounting
+    izdelie_aesa_radar["izdelie_aesa_radar"]
+    n1["часть_aesa_radar_aesa_antennaya_reshetka"]
+    izdelie_aesa_radar --> n1
+    n2["часть_aesa_radar_aesa_tr_moduli"]
+    izdelie_aesa_radar --> n2
+    n3["часть_aesa_radar_aesa_svch_trakt"]
+    izdelie_aesa_radar --> n3
+    n4["часть_aesa_radar_aesa_cifrovaya_plata"]
+    izdelie_aesa_radar --> n4
+    n5["часть_aesa_radar_aesa_korpus_ohlazhdenie"]
+    izdelie_aesa_radar --> n5
+    n6["часть_aesa_radar_aesa_montazhnyi_uzel"]
+    izdelie_aesa_radar --> n6
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

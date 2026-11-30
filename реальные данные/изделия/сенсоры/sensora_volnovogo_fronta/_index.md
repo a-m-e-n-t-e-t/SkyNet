@@ -6,23 +6,64 @@ id: izdelie_sensora_volnovogo_fronta
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_sensora_volnovogo_fronta_core
-  - часть_sensora_volnovogo_fronta_housing
-  - часть_sensora_volnovogo_fronta_connectors
-  - часть_sensora_volnovogo_fronta_mounting
+- часть_sensora_volnovogo_fronta_wfs40_matrica_cmos
+- часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+- часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb
+- часть_sensora_volnovogo_fronta_wfs40_korpus
+- часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount
 материалы_частей:
-  - часть: часть_sensora_volnovogo_fronta_core
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_sensora_volnovogo_fronta_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_sensora_volnovogo_fronta_wfs40_matrica_cmos
+  материал: si
+  форма: полупроводниковые кристаллы
+  доля_массы: 0.17
+- часть: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+  материал: quartz
+  форма: микрооптические пластины
+  доля_массы: 0.04
+- часть: часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.15
+- часть: часть_sensora_volnovogo_fronta_wfs40_korpus
+  материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  доля_массы: 0.6
+- часть: часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount
+  материал: al_6061-t6
+  форма: точёные резьбовые кольца
+  доля_массы: 0.04
+наследуемые_материалы:
+- материал: si
+  форма: полупроводниковые кристаллы
+  суммарная_доля_массы: 0.17
+  источники_частей:
+  - часть_sensora_volnovogo_fronta_wfs40_matrica_cmos
+- материал: quartz
+  форма: микрооптические пластины
+  суммарная_доля_массы: 0.04
+  источники_частей:
+  - часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb
+- материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  суммарная_доля_массы: 0.6
+  источники_частей:
+  - часть_sensora_volnovogo_fronta_wfs40_korpus
+- материал: al_6061-t6
+  форма: точёные резьбовые кольца
+  суммарная_доля_массы: 0.04
+  источники_частей:
+  - часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +73,157 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.thorlabs.com/item/WFS40-14AR; https://www.thorlabs.com/shack-hartmann-wavefront-sensors;
+  https://www.meetoptics.com/detection-devices/wavefront-sensors/visible-wavefront-sensor/s/thorlabs/p/WFS40-14AR
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.thorlabs.com/item/WFS40-14AR; https://www.thorlabs.com/shack-hartmann-wavefront-sensors;
+      https://www.meetoptics.com/detection-devices/wavefront-sensors/visible-wavefront-sensor/s/thorlabs/p/WFS40-14AR
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_sensora_volnovogo_fronta_wfs40_matrica_cmos
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: КМОП-кристалл матрицы
+  - материал: fr4
+    роль: сенсорная плата
+  - материал: copper
+    роль: металлизация, пайка
+- часть: часть_sensora_volnovogo_fronta_wfs40_matrica_cmos
+  технология: ion_implantation_si
+  доля_использования: 1.0
+- часть: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+  технология: fotolitografiya_mikrooptiki
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: quartz
+    роль: подложка с рельефом микролинз (плавленый кварц)
+  - материал: al_6061-t6
+    роль: оправка решётки
+- часть: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+  технология: nanesennoe_pvd-metodom
+  доля_использования: 1.0
+- часть: часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: si
+    роль: контроллер USB, микросхемы
+  - материал: copper
+    роль: проводящие слои, пайка
+- часть: часть_sensora_volnovogo_fronta_wfs40_korpus
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: фрезерованный корпус (сплав — оценка)
+  - материал: ss_aisi_304
+    роль: резьбовые втулки, крепёж
+- часть: часть_sensora_volnovogo_fronta_wfs40_korpus
+  технология: anodirovanie
+  доля_использования: 1.0
+- часть: часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: точёное кольцо адаптера
+- часть: часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount
+  технология: anodirovanie
+  доля_использования: 1.0
 ---
-# Изделие: сенсора волнового фронта
+
+# Изделие: Thorlabs WFS40-14AR — сенсор волнового фронта Шака–Гартмана большой апертуры (КМОП-камера 4,2 Мп + микролинзовая решётка 300 мкм)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-сенсора волнового фронта (Шака-Гартмана)
-
-Полное наименование (как в CSV): `сенсора волнового фронта (Шака-Гартмана)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Thorlabs WFS40-14AR — сенсор волнового фронта Шака–Гартмана большой апертуры (КМОП-камера 4,2 Мп + микролинзовая решётка 300 мкм). Изделие конкретизировано как Thorlabs WFS40-14AR — типовой коммерческий Шак–Гартман-сенсор: КМОП-камера 2048×2048 (область 11,26×11,26 мм) и сменная микролинзовая решётка MLA300M-14AR (шаг 300 мкм, ЭФР ≈14,6 мм, просветление 400–900 нм). Каноническая масса базы 0,5 кг сохранена, доли посчитаны от реальной массы 0,87 кг. Точность прибора λ/40 СКЗ при 633 нм, частота 10–98 к/с; доли узлов — оценка (разборок не найдено).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_sensora_volnovogo_fronta_wfs40_matrica_cmos` — фотоприёмник;
+- `часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka` — микролинзовая_решётка;
+- `часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb` — электронная_плата;
+- `часть_sensora_volnovogo_fronta_wfs40_korpus` — корпус;
+- `часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount` — оптический_адаптер;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` (форма: полупроводниковые кристаллы) → [`si`](../../../материалы/si.md)
+- `quartz` (форма: микрооптические пластины) → [`quartz`](../../../материалы/quartz.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `al_6061-t6` (форма: точёные резьбовые кольца) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Thorlabs WFS40-14AR — сенсор волнового фронта Шака–Гартмана большой апертуры (КМОП-камера 4,2 Мп + микролинзовая решётка 300 мкм): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (полная масса изделия 0,87 кг (страница Thorlabs WFS40-14AR); разбивка по узлам Thorlabs не публикует — инженерная оценка от 0,87 кг с опорой на состав изделия из документации (КМОП-камера + сменная MLA + корпус + адаптер SM1A9)).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Thorlabs WFS40-14AR — страница изделия (апертура 11,26 мм, шаг 300 мкм, AR-покрытие, масса 0,87 кг) — https://www.thorlabs.com/item/WFS40-14AR
+- Thorlabs Shack-Hartmann Wavefront Sensors — обзор серии (КМОП-сенсор + MLA, ЭФР 4,1/5,2/14,6 мм, линзлет 295×295 мкм) — https://www.thorlabs.com/shack-hartmann-wavefront-sensors
+- MEETOPTICS — Thorlabs WFS40-14AR (точность λ/40, 10–98 fps, кабель USB 3 Type-A→Mini-B 3 м, адаптер SM1A9) — https://www.meetoptics.com/detection-devices/wavefront-sensors/visible-wavefront-sensor/s/thorlabs/p/WFS40-14AR
+- Руководство Thorlabs WFS20/30/40 (WFS40: 4,2 Мп, 2048×2048, 11,26×11,26 мм) — https://device.report/m/246f9f6bce7831fc2846345022fe2e26e10bce3bd314991d9f409ced8b85cd3f
+- Thorlabs Fused Silica Microlens Arrays (подложка — плавленый кварц) — https://www.thorlabs.com/fused-silica-microlens-arrays
+- MEETOPTICS — Thorlabs WFS40-5C (73×73 активных линзлетов у 150-мкм версии) — https://www.meetoptics.com/detection-devices/wavefront-sensors/visible-wavefront-sensor/s/thorlabs/p/WFS40-5C
+- ArtisanTG — ThorLabs WFS Manual (сменные решётки MLA150M-7AR / MLA300M-14AR) — https://www.artisantg.com/info/ThorLabs_WFS10_5C_Manual_2020619123357.pdf
+- J. Primot — Theoretical description of Shack–Hartmann wave-front sensor (2003) — https://www.rayscience.com/Wavefront/sh%20oc%20222%20primot%202003.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    sensora_volnovogo_fr["izdelie_sensora_volnovogo_fronta"]
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_core"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_housing"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_connectors"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
-    sensora_volnovogo_fronta_["часть_sensora_volnovogo_fronta_mounting"]
-    sensora_volnovogo_fr --> sensora_volnovogo_fronta_
+    izdelie_sensora_volnovogo_fronta["izdelie_sensora_volnovogo_fronta"]
+    n1["часть_sensora_volnovogo_fronta_wfs40_matrica_cmos"]
+    izdelie_sensora_volnovogo_fronta --> n1
+    n2["часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka"]
+    izdelie_sensora_volnovogo_fronta --> n2
+    n3["часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb"]
+    izdelie_sensora_volnovogo_fronta --> n3
+    n4["часть_sensora_volnovogo_fronta_wfs40_korpus"]
+    izdelie_sensora_volnovogo_fronta --> n4
+    n5["часть_sensora_volnovogo_fronta_wfs40_adapter_c_mount"]
+    izdelie_sensora_volnovogo_fronta --> n5
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

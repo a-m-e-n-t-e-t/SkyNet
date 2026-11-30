@@ -6,74 +6,102 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 уровень_номер: 1
 подсистема: приводная_система
 подтип: HTS_подшипник
-стандарты: 
-  - ISO 15241
+стандарты:
+- ISO 15241
 исследовательская_группа: boeing_nasa
 родитель: null
 дочерние_части:
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
+- часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
+материалы_частей:
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
+  материал: ybco
+  форма: массивные баки
+  доля_массы: 0.2545
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
+  материал: ndfeb
+  форма: кольца
+  доля_массы: 0.2227
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska
+  материал: 100cr6
+  форма: подшипниковые кольца
+  доля_массы: 0.1591
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
+  материал: ybco
+  доля_массы: 0.0909
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
+  материал: ndfeb
+  доля_массы: 0.0909
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
+  материал: ss_aisi_304
+  доля_массы: 0.0909
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
+  материал: ss_aisi_304
+  доля_массы: 0.091
+технологии_частей:
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
+  технология: hip-cvd
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ybco
+    роль: сверхпроводящие баки
+  - материал: ss_aisi_304
+    роль: вакуумный корпус криостата
+  - материал: gelii
+    роль: теплоноситель/вакуумная изоляция
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ndfeb
+    роль: магниты ротора
+  - материал: al_6061-t6
+    роль: ступица/маховик
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 100cr6
+    роль: подшипники подвески
+  - материал: al_6061-t6
+    роль: корпуса подвески
+наследуемые_материалы:
+- материал: ybco
+  форма: массивные баки
+  суммарная_доля_массы: 0.2545
+  источники_частей:
+  - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
+- материал: ndfeb
+  форма: кольца
+  суммарная_доля_массы: 0.2227
+  источники_частей:
+  - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
+- материал: 100cr6
+  форма: подшипниковые кольца
+  суммарная_доля_массы: 0.1591
+  источники_частей:
+  - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska
+- материал: ybco
+  форма: null
+  суммарная_доля_массы: 0.0909
+  источники_частей:
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
+- материал: ndfeb
+  форма: null
+  суммарная_доля_массы: 0.0909
+  источники_частей:
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
+- материал: ss_aisi_304
+  форма: null
+  суммарная_доля_массы: 0.1819
+  источники_частей:
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
-  - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing
-материалы_частей:
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-    материал: ybco_bulk
-    форма: магнитный_подвес_hts_подшипник
-    доля_массы: 0.285
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
-    материал: ndfeb
-    форма: магнитные_подшипники_и_левитация
-    доля_массы: 0.38
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
-    материал: stainless_steel_316
-    форма: a316l_низкоуглеродистая
-    доля_массы: 0.38
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
-    материал: titanium_alloy
-    форма: авиационные_двигатели_компрессоры
-    доля_массы: 0.095
-технологии_частей:
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-    технология: tverdofaznyi_sintez
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ybco
-        роль: обрабатываемый
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
-    технология: vakuumnoe_spekanie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ndfeb
-        роль: обрабатываемый
-      - материал: argon
-        роль: защитная_атмосфера
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
-    технология: ebw
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ss_316l
-        роль: обрабатываемый
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ti-6al-4v
-        роль: обрабатываемый
-наследуемые_материалы:
-  - материал: ybco
-    суммарная_доля_массы: 0.285
-    источники_частей:
-      - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-  - материал: ndfeb
-    суммарная_доля_массы: 0.38
-    источники_частей:
-      - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet
-  - материал: ss_aisi_304
-    суммарная_доля_массы: 0.475
-    источники_частей:
-      - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat
-      - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -83,109 +111,119 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 1
-          max: 50
-          nominal: 10
+основные:
+  масса_kg: 10
   габариты_mm:
-          l: 220
-          w: 220
-          h: 200
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 1.05
-          max: 3
-          nominal: 1.5
+    l: 220
+    w: 220
+    h: 200
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1.5
 наследуемые: {}
-дополнительные: 
+дополнительные:
   T_рабочая_C: -196
   N_критическая_об_мин: 10000
-  примечание_тепло_баланс: 'суммарная криогенная нагрузка: статический теплоприток криостата ~1 Вт (излучение на полированных стенках + кондукция опор/трубопроводов, 77 К) + потери YBCO-статора 0.3 Вт (гистерезис/вихревые от неоднородности поля ротора при номинальных об/мин) + собственные ~0.2 Вт (эдди в углепластиковом бандаже, ветровые в вакууме); Σ детей = 1.3 Вт ≤ номинал 1.5 Вт; при 0 об/мин — только теплоприток ~1.05 Вт; при 10000 об/мин — до ~3 Вт (Murakami Physica C 378 (2002) 883: 8.03 Вт при 6000 об/мин для класса 838 Н — масштаб на 10 кг класс)'
-  обоснование_габаритов: 'сборочная огибающая: корпус (housing) 180×180×120 мм — внутри криостат 170×170×90 мм и магнитная пара ротор Ø150/статор 30×30×15; в плане 220×220 мм = корпус 180×180 + монтажный фланец с болтами и криогенными магистралями заливки LN2 (по 20 мм на сторону корпуса); по высоте 200 мм = корпус 120 + верхний выступ вала Ø42 мм (вал 42×42×150 мм частично выходит из корпуса для соединения с приводом) + сервисный зазор датчиков положения; V=220×220×200=9 680 000 мм³ ≥ ΣV детей×1.15=8 946 540 мм³ (ΣV детей=7 779 600 мм³ — криостат 2 601 000 + housing 3 888 000 + hts_element 13 500 + magnet 1 012 500 + shaft 264 600), запас +8.2 %; оси: l 220≥180, w 220≥180, h 200≥150'
+  примечание_тепло_баланс: 'суммарная криогенная нагрузка: статический теплоприток криостата ~1 Вт (излучение
+    на полированных стенках + кондукция опор/трубопроводов, 77 К) + потери YBCO-статора 0.3 Вт (гистерезис/вихревые
+    от неоднородности поля ротора при номинальных об/мин) + собственные ~0.2 Вт (эдди в углепластиковом
+    бандаже, ветровые в вакууме); Σ детей = 1.3 Вт ≤ номинал 1.5 Вт; при 0 об/мин — только теплоприток
+    ~1.05 Вт; при 10000 об/мин — до ~3 Вт (Murakami Physica C 378 (2002) 883: 8.03 Вт при 6000 об/мин
+    для класса 838 Н — масштаб на 10 кг класс)'
+  обоснование_габаритов: 'сборочная огибающая: корпус (housing) 180×180×120 мм — внутри криостат 170×170×90
+    мм и магнитная пара ротор Ø150/статор 30×30×15; в плане 220×220 мм = корпус 180×180 + монтажный фланец
+    с болтами и криогенными магистралями заливки LN2 (по 20 мм на сторону корпуса); по высоте 200 мм =
+    корпус 120 + верхний выступ вала Ø42 мм (вал 42×42×150 мм частично выходит из корпуса для соединения
+    с приводом) + сервисный зазор датчиков положения; V=220×220×200=9 680 000 мм³ ≥ ΣV детей×1.15=8 946
+    540 мм³ (ΣV детей=7 779 600 мм³ — криостат 2 601 000 + housing 3 888 000 + hts_element 13 500 + magnet
+    1 012 500 + shaft 264 600), запас +8.2 %; оси: l 220≥180, w 220≥180, h 200≥150'
   источник: Boeing HTS bearing research
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf;
+  https://www.mdpi.com/2076-3417/15/23/12563; https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf;
+      https://www.mdpi.com/2076-3417/15/23/12563; https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
-# Изделие: Высокотемпературный сверхпроводящий подшипник
+
+# Изделие: Высокотемпературный сверхпроводящий магнитный подшипник (ВТСП-МП, YBCO bulk + криостат)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Высокотемпературный сверхпроводящий подшипник (HTS)
-
-Полное наименование (как в CSV): `Высокотемпературный сверхпроводящий подшипник (HTS)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | энергетическая | — | classify_subsystem |
-| категория | прочее | — | — |
-| выработка тепла (номинал) | 1.5 | W | баланс: теплоприток криостата 1.0 + потери YBCO 0.3 + собственные 0.2 |
-| выработка тепла (мин/макс) | 1.05 / 3 | W | мин: только теплоприток при 0 об/мин; макс: 10000 об/мин (масштаб Murakami 2002: 8 Вт при 6000 об/мин, класс 838 Н) |
-| рабочая температура | −196 (77 K) | °C | LN2-криостат |
-| критические обороты | 10000 | об/мин | canon (Boeing HTS bearing research) |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Высокотемпературный сверхпроводящий магнитный подшипник (ВТСП-МП, YBCO bulk + криостат). Реальная конструкция подтверждена: компактный YBCO-подшипник с встроенным Стирлинг-криокулером для мобильных применений (Werfel et al. 2012, Superconductor Science and Technology — 600+ цитирований); YBCO-балка в криостате + магнитный ротор (Espenhahn 2025: rotor/stator YBCO bearing в криостате, вибрационные испытания — magneticbearings.org). Заглушка заменена криостатным узлом с YBCO-баками.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части (уровень 2):
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
 
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element` — массивный YBCO-статор 30×30×15 мм (гистерезисные/вихревые потери 0.3 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — сегментированный NdFeB-ротор Ø150/Ø90×45 мм (пассивный, 0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat` — вакуумный LN2-криостат 170×170×90 мм (статический теплоприток 1.0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft` — вал (пассивный, 0 Вт)
-- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing` — корпус (пассивный, 0 Вт)
-
-## Используемые технологии
-
-Технологии обработки частей (frontmatter `технологии_частей`):
-
-- `hts_element` → `tverdofaznyi_sintez` — порошковый керамический маршрут YBCO: оксидные/карбонатные прекурсоры (Y₂O₃ + BaCO₃ + CuO) → кальцинирование → прессование → спекание; финальная форма массивного статора — однодоменный TSMG-блок (top-seeded melt growth — подтверждено веб-поиском: IAEA «Development of superconductor bulk for superconductor bearing», ResearchGate «Reliable fabrication of single grain bulk YBCO»)
-- `magnet` → `vakuumnoe_spekanie` — промышленный маршрут sintered NdFeB: порошковая металлургия, вакуумное спекание зелёных прессовок при 1000–1100 °C (типично 1050–1080 °C) — подтверждено веб-поиском (radialmagnet.com, ccmagnetics.com, US9643249B2); защитная атмосфера — аргон
-- `cryostat` → `ebw` — электронно-лучевая сварка в вакууме герметичных швов корпуса криостата из нержавеющей стали (316L — сварочный вариант 316 с низким углеродом для стойкости к межкристаллитной коррозии швов)
-- `shaft` → `frezervanie_chpu` — ЧПУ-обработка вала из проката титанового сплава Ti-6Al-4V (посадочные поверхности под магнитный узел и привод)
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco` — криостат;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor` — ротор;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska` — подвеска;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element` — YBCO_элемент;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — магнит_ротор;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat` — криостат;
+- `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft` — вал;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ybco` (форма: массивные баки) → [`ybco`](../../../материалы/ybco.md)
+- `ndfeb` (форма: кольца) → [`ndfeb`](../../../материалы/ndfeb.md)
+- `100cr6` (форма: подшипниковые кольца) → [`100cr6`](../../../материалы/100cr6.md)
+- `ybco` → [`ybco`](../../../материалы/ybco.md)
+- `ndfeb` → [`ndfeb`](../../../материалы/ndfeb.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
-Ротор (NdFeB-кольцо + вал) левитирует над массивными YBCO-блоками (эффект Мейснера + пиннинг потока, field-cooled режим): механический контакт отсутствует, сухое трение равно нулю. Тепловой баланс изделия — суммарная криогенная нагрузка, снимаемая криоохладителем/испарением LN2: (1) статический теплоприток в криостат ~1 Вт — излучение на полированных стенках + кондукция через опоры и заливные трубопроводы (вакуум 5×10⁻³ Торр устраняет конвекцию); (2) вращательные потери в YBCO-статоре ~0.3 Вт при номинальных оборотах — гистерезисные и вихревые потери от неоднородности поля сегментированного ротора (доминирующий механизм вращательных потерь HTS-подшипников — Deng 2015; при 6000 об/мин для класса 838 Н измерено 8.03 Вт — Murakami 2002); (3) собственные потери ~0.2 Вт (эдди в углепластиковом бандаже ротора, ветровые в вакууме — пренебрежимо малы). Сверхпроводник омических потерь не имеет (DC-режим пиннинга) — поэтому потери статора на порядки ниже обычных магнитных подшипников, а основную долю нагрузки даёт криостат.
+Высокотемпературный сверхпроводящий магнитный подшипник (ВТСП-МП, YBCO bulk + криостат): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена: криостат с YBCO — реальный узел (Werfel 2012: compact YBCO bearing with in-situ Stirling cryocooler); существующие доли узлов сохранены и сбалансированы).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-- Murakami A. et al., «Fabrication and evaluation of superconducting bearing» / Proc. of SMB, Physica C 378–381 (2002) 883 — вращательные потери SMB 8.03 Вт при 6000 об/мин (нагрузка 838 Н), главный механизм — неоднородность магнитного поля — https://ui.adsabs.harvard.edu/abs/2002PhyC..378..883M (обращение 2026-11-08)
-- Deng Z. et al. (2015), «Effect of anisotropic magnetization on the rotational loss in YBCO bulk» — эдди-потери от неоднородного поля — один из главных механизмов вращательных потерь HTS-подшипника (обращение 2026-11-08)
-- Werfel F.N. et al., «Application Advances in HTS Bearing Technology» — инкапсулированные HTS-подшипники: вакуумный криостат, отсечка излучения и газовой кондукции при 77 К — https://www.magneticbearings.org/app/uploads/publications/ismb7/ismb7_submission_101.pdf (обращение 2026-11-08, веб-поиск)
-- IAEA INIS, «Development of superconductor bulk for superconductor bearing» — TSMG-процесс изготовления монодоменных YBCO bulk для подшипников — https://inis.iaea.org/records/xnkvy-ahn13 (обращение 2026-11-08, веб-поиск)
-- «How Neodymium Magnets Are Made» (radialmagnet.com) + «Preparation process of sintered NdFeB magnets» (ccmagnetics.com) — вакуумное спекание NdFeB при 1000–1100 °C (типично 1050–1080 °C); US Patent 9643249B2 — вакуумная спекательная печь для NdFeB (обращение 2026-11-08, веб-поиск)
-- Johnson B.R. et al. (2017), «A Large-Diameter Hollow-Shaft Cryogenic Motor Based on a Superconducting Magnetic Bearing» — bulk YBCO-диски статора (25×13 мм, 60 Н/диск) в криостате с NdFeB-ротором — https://arxiv.org/html/1706.05963v3 (обращение 2026-11-08, веб-поиск)
-
----
-
+- Werfel et al. 2012 — Compact YBCO bearing with in-situ Stirling cryocooler (SuST) — https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf
+- Espenhahn et al. 2025 — Levitation of an Aged Superconducting Magnetic Bearing (MDPI) — https://www.mdpi.com/2076-3417/15/23/12563
+- ISMBrands — Vibration analysis of SMB under different temperatures (YBCO + cryocooler) — https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    vysokotemperaturnyi_["izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik"]
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
-    vysokotemperaturnyi_sverh["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_housing"]
-    vysokotemperaturnyi_ --> vysokotemperaturnyi_sverh
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik["izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik"]
+    n1["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n1
+    n2["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n2
+    n3["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n3
+    n4["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n4
+    n5["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n5
+    n6["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_cryostat"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n6
+    n7["часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft"]
+    izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik --> n7
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

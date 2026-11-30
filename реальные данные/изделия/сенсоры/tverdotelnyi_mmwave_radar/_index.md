@@ -6,23 +6,60 @@ id: izdelie_tverdotelnyi_mmwave_radar
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_tverdotelnyi_mmwave_radar_core
-  - часть_tverdotelnyi_mmwave_radar_housing
-  - часть_tverdotelnyi_mmwave_radar_connectors
-  - часть_tverdotelnyi_mmwave_radar_mounting
+- часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+- часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki
+- часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
+- часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+- часть_tverdotelnyi_mmwave_radar_ars408_kreplenie
 материалы_частей:
-  - часть: часть_tverdotelnyi_mmwave_radar_core
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_tverdotelnyi_mmwave_radar_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+  материал: ptfe_microwave_substrate
+  форма: микрополосковые платы
+  доля_массы: 0.3
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.24
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
+  материал: pbt_gf30
+  форма: детали литья под давлением
+  доля_массы: 0.24
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+  материал: pbt_gf30
+  форма: детали литья под давлением
+  доля_массы: 0.16
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_kreplenie
+  материал: al_6061-t6
+  форма: штампованные монтажные детали
+  доля_массы: 0.06
+наследуемые_материалы:
+- материал: ptfe_microwave_substrate
+  форма: микрополосковые платы
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.24
+  источники_частей:
+  - часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki
+- материал: pbt_gf30
+  форма: детали литья под давлением
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
+  - часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+- материал: al_6061-t6
+  форма: штампованные монтажные детали
+  суммарная_доля_массы: 0.06
+  источники_частей:
+  - часть_tverdotelnyi_mmwave_radar_ars408_kreplenie
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +69,150 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf;
+  http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf;
+      http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+  технология: fotolitografiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ptfe_microwave_substrate
+    роль: РЧ-подложка с антеннами
+  - материал: copper
+    роль: патч-антенны и СВЧ-линии
+  - материал: si
+    роль: MMIC-трансиверы 77 ГГц (SiGe/RFCMOS)
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: si
+    роль: микроконтроллер, базовый диапазон
+  - материал: copper
+    роль: проводящие слои, пайка
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: pbt_gf30
+    роль: крышка-обтекатель
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: pbt_gf30
+    роль: крышка
+  - материал: latun_c36000
+    роль: контакты CAN-разъёма
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+  технология: obzhim_kontaktov
+  доля_использования: 1.0
+- часть: часть_tverdotelnyi_mmwave_radar_ars408_kreplenie
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: кронштейн-адаптер (оценка)
+  - материал: ss_aisi_304
+    роль: крепёж
 ---
-# Изделие: Твёрдотельный mmWave радар
+
+# Изделие: Continental ARS408-21 — твердотельный радар большой дальности 77 ГГц (типовой представитель класса automotive 77–79 ГГц; класс электроники — однокристальные FMCW-чипсеты типа TI AWR1843)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Твёрдотельный mmWave радар (77 ГГц)
-
-Полное наименование (как в CSV): `Твёрдотельный mmWave радар (77 ГГц)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Continental ARS408-21 — твердотельный радар большой дальности 77 ГГц (типовой представитель класса automotive 77–79 ГГц; класс электроники — однокристальные FMCW-чипсеты типа TI AWR1843). Типовой представитель 77-ГГц автомобильных радаров — Continental ARS408-21: дальность до 250 м, 320 г, корпус PBT GF30 (BASF Ultradur), интерфейс CAN 500 кбит/с. Конструкция класса подтверждена teardown TechInsights ARS408-21XX (плоская патч-решётка) и Yole/System Plus (ARS4-A); электроника класса — однокристальные FMCW-чипсеты типа TI AWR1843 (76–81 ГГц, 3 TX/4 RX, 45-нм RFCMOS, ARM Cortex-R4F). Доли массы узлов — оценка от реальных 320 г (канонические 0,5 кг базы превышают массу датчика).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami` — радиочастотная_плата;
+- `часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki` — электронная_плата;
+- `часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom` — радиопрозрачная_крышка;
+- `часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom` — крышка_с_разъёмом;
+- `часть_tverdotelnyi_mmwave_radar_ars408_kreplenie` — крепление;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ptfe_microwave_substrate` (форма: микрополосковые платы) → [`ptfe_microwave_substrate`](../../../материалы/ptfe_microwave_substrate.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `pbt_gf30` (форма: детали литья под давлением) → [`pbt_gf30`](../../../материалы/pbt_gf30.md)
+- `al_6061-t6` (форма: штампованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Continental ARS408-21 — твердотельный радар большой дальности 77 ГГц (типовой представитель класса automotive 77–79 ГГц; класс электроники — однокристальные FMCW-чипсеты типа TI AWR1843): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (масса датчика 320 г, корпус PBT GF 30 (datasheet ARS408-21); двухплатная конструкция с алюминиевым экраном, серийно-запитанные патч-антенны 2 TX/3 RX на PTFE — teardown ARS 4-B (Advanced Structures); разбивка 320 г по узлам — инженерная оценка).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- ARS 408-21 Long Range Radar Sensor 77 GHz — Data Sheet (Hexagon/Autonomoustuff) — https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf
+- ARS 408-21 datasheet (320 г, PBT GF 30, CAN 500 кбит/с) — http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf
+- Continental ARS 4-B Radar Sensor Teardown & Cost Analysis (Advanced Structures) — https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
+- TechInsights — Deep Dive Teardown of the Continental ARS408-21XX — https://www.techinsights.com/products/ddt-2006-813
+- Yole Développement — Continental ARS4-A 77 GHz teardown report — https://www.slideshare.net/slideshow/continental-ars4a-77ghz-radar-2017-teardown-reverse-costing-report-published-by-yole-developpement/73218795
+- TI AWR1843 — Single-Chip 77–79 GHz FMCW Radar Sensor — https://www.ti.com/product/AWR1843
+- AUMOVIO (Continental Engineering Solutions) — ARS 408 — https://engineering-solutions.aumovio.com/components/ars-408
+- ResearchGate — Automotive Radar in a UAV (ARS-408: 60 мс, 256 кластеров) — https://www.researchgate.net/publication/343558360_Automotive_Radar_in_a_UAV_to_Assess_Earth_Surface_Processes_and_Land_Responses
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    tverdotelnyi_mmwave_["izdelie_tverdotelnyi_mmwave_radar"]
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_core"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_housing"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_connectors"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
-    tverdotelnyi_mmwave_radar["часть_tverdotelnyi_mmwave_radar_mounting"]
-    tverdotelnyi_mmwave_ --> tverdotelnyi_mmwave_radar
+    izdelie_tverdotelnyi_mmwave_radar["izdelie_tverdotelnyi_mmwave_radar"]
+    n1["часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami"]
+    izdelie_tverdotelnyi_mmwave_radar --> n1
+    n2["часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki"]
+    izdelie_tverdotelnyi_mmwave_radar --> n2
+    n3["часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom"]
+    izdelie_tverdotelnyi_mmwave_radar --> n3
+    n4["часть_tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom"]
+    izdelie_tverdotelnyi_mmwave_radar --> n4
+    n5["часть_tverdotelnyi_mmwave_radar_ars408_kreplenie"]
+    izdelie_tverdotelnyi_mmwave_radar --> n5
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

@@ -6,23 +6,44 @@ id: izdelie_metalinza
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_metalinza_core
-  - часть_metalinza_housing
-  - часть_metalinza_connectors
-  - часть_metalinza_mounting
+- часть_metalinza_metapoverhnostnyi_sloy
+- часть_metalinza_steklyannaya_podlozhka
+- часть_metalinza_prosvetlyayushchee_pokrytie
 материалы_частей:
-  - часть: часть_metalinza_core
-    материал: metapoverhnost
-    доля_массы: 0.45
-  - часть: часть_metalinza_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_metalinza_metapoverhnostnyi_sloy
+  материал: metapoverhnost
+  форма: плёночная наноструктура
+  доля_массы: 0.02
+- часть: часть_metalinza_steklyannaya_podlozhka
+  материал: borosilikatnoe_steklo
+  форма: стеклянная пластина
+  доля_массы: 0.97
+- часть: часть_metalinza_prosvetlyayushchee_pokrytie
+  материал: sio2_amorphous
+  форма: тонкая плёнка
+  доля_массы: 0.01
+наследуемые_материалы:
+- материал: metapoverhnost
+  форма: плёночная наноструктура
+  суммарная_доля_массы: 0.02
+  источники_частей:
+  - часть_metalinza_metapoverhnostnyi_sloy
+- материал: borosilikatnoe_steklo
+  форма: стеклянная пластина
+  суммарная_доля_массы: 0.97
+  источники_частей:
+  - часть_metalinza_steklyannaya_podlozhka
+- материал: sio2_amorphous
+  форма: тонкая плёнка
+  суммарная_доля_массы: 0.01
+  источники_частей:
+  - часть_metalinza_prosvetlyayushchee_pokrytie
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +53,117 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://onlinelibrary.wiley.com/doi/10.1515/nanoph-2019-0470; https://arxiv.org/pdf/1906.11764;
+  https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://onlinelibrary.wiley.com/doi/10.1515/nanoph-2019-0470; https://arxiv.org/pdf/1906.11764;
+      https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_metalinza_metapoverhnostnyi_sloy
+  технология: duv_fotolitografiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: metapoverhnost
+    роль: фазовая метаповерхность — функциональный метаматериальный слой
+  - материал: si
+    роль: аморфный кремний (a-Si) — материал наностолбиков
+- часть: часть_metalinza_metapoverhnostnyi_sloy
+  технология: reaktivnoe_ionnoe_travlenie
+  доля_использования: 1.0
+- часть: часть_metalinza_steklyannaya_podlozhka
+  технология: cmp
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: borosilikatnoe_steklo
+    роль: оптическая подложка, прозрачная в видимом и ближнем ИК
+- часть: часть_metalinza_prosvetlyayushchee_pokrytie
+  технология: nanesennoe_pvd-metodom
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: sio2_amorphous
+    роль: низкопреломляющие слои просветляющего стопа
+  - материал: si3n4
+    роль: высокопреломляющие слои, барьер от влаги
 ---
-# Изделие: Металинза
+
+# Изделие: ИК-металинза на стеклянной пластине — a-Si-метаповерхность 940 нм (класс изделий Metalenz; серийное производство на фабах UMC/STMicroelectronics)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Металинза (метаповерхность, инфракрасная оптика)
-
-Полное наименование (как в CSV): `Металинза (метаповерхность, инфракрасная оптика)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+ИК-металинза на стеклянной пластине — a-Si-метаповерхность 940 нм (класс изделий Metalenz; серийное производство на фабах UMC/STMicroelectronics). Металинза — планарный дифракционный объектив: фокусировку создаёт массив субволновых наностолбиков (метаповерхность) на стекле, а не кривизна шлифованной поверхности. Серийный выпуск налажен полупроводниковыми техпроцессами (Metalenz/UMC, 300-мм пластины, более 300 млн метаоптик в устройствах); конкретные параметры — демонстратор a-Si-металинзы на 940 нм диаметром 2 мм для дактилоскопии (Hu et al., 2019). Изделие монолитно-планарное, механических узлов нет, поэтому разложено на 3 функциональных слоя. Предложены новые id: материал borosilikatnoe_steklo, технологии duv_fotolitografiya и reaktivnoe_ionnoe_travlenie.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_metalinza_metapoverhnostnyi_sloy` — метаповерхность;
+- `часть_metalinza_steklyannaya_podlozhka` — оптическая_подложка;
+- `часть_metalinza_prosvetlyayushchee_pokrytie` — оптическое_покрытие;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `metapoverhnost` (форма: плёночная наноструктура) → [`metapoverhnost`](../../../материалы/metapoverhnost.md)
+- `borosilikatnoe_steklo` (форма: стеклянная пластина) → [`borosilikatnoe_steklo`](../../../материалы/borosilikatnoe_steklo.md)
+- `sio2_amorphous` (форма: тонкая плёнка) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+ИК-металинза на стеклянной пластине — a-Si-метаповерхность 940 нм (класс изделий Metalenz; серийное производство на фабах UMC/STMicroelectronics): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (все доли — инженерная оценка по геометрии из публикаций Hu et al. (слой a-Si 0,6 мкм на 12-дюймовой стеклянной пластине); взвешенных данных по слоям в открытых источниках нет).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Hu T. et al. CMOS-compatible a-Si metalenses on a 12-inch glass wafer for fingerprint imaging (Nanophotonics, 2019) — https://onlinelibrary.wiley.com/doi/10.1515/nanoph-2019-0470
+- Hu T. et al. Demonstration of a-Si metalenses on a 12-inch glass wafer by CMOS-compatible technology (arXiv, 2019) — https://arxiv.org/pdf/1906.11764
+- Metalenz Launches its Metasurface Optics on the Open Market in Partnership with UMC (12-дюймовая фабрика UMC) — https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
+- Metalenz and STMicroelectronics deliver world's first optical metasurface technology for consumer electronics devices — https://newsroom.st.com/media-center/press-item.html/t4458.html
+- Hu Z. et al. Review for optical metalens based on metasurfaces: fabrication and applications (Microsystems & Nanoengineering, 2025) — https://www.nature.com/articles/s41378-025-01064-5
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    metalinza["izdelie_metalinza"]
-    metalinza_core["часть_metalinza_core"]
-    metalinza --> metalinza_core
-    metalinza_housing["часть_metalinza_housing"]
-    metalinza --> metalinza_housing
-    metalinza_connectors["часть_metalinza_connectors"]
-    metalinza --> metalinza_connectors
-    metalinza_mounting["часть_metalinza_mounting"]
-    metalinza --> metalinza_mounting
+    izdelie_metalinza["izdelie_metalinza"]
+    n1["часть_metalinza_metapoverhnostnyi_sloy"]
+    izdelie_metalinza --> n1
+    n2["часть_metalinza_steklyannaya_podlozhka"]
+    izdelie_metalinza --> n2
+    n3["часть_metalinza_prosvetlyayushchee_pokrytie"]
+    izdelie_metalinza --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

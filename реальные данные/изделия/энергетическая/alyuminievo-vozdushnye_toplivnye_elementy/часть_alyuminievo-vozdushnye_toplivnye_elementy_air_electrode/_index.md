@@ -7,16 +7,15 @@ id: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
 подсистема: энергетическая
 подтип: газодиффузионный_электрод
 стандарты:
-  - IEC 62282
-  - ASTM D4894
+- IEC 62282
+- ASTM D4894
 исследовательская_группа: null
 родитель: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
 дочерние_части: []
 материалы_частей:
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
-    материал: carbon_ptfe
-    доля_массы: 1.0
-
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+  материал: carbon_ptfe
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -27,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.01
-  доля_массы_родителя: 0.002
+  масса_kg: 1.25
+  доля_массы_родителя: 0.25
   габариты_mm:
     l: 200
     w: 150
@@ -42,12 +41,13 @@ scaling_type: количественный
   токосъёмник: никелевая сетка
   плотность_тока_ОРР: 200 mA/cm² @ 0.75 V vs RHE
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-04
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://gaskatel.com/shop/gas-diffusion-electrodes/moc-air-electrode-manganese-dioxide/
 источник_дата: 2026-11-04
 ---
+
 
 # Часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
 
@@ -85,7 +85,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `carbon_ptfe` → [`ptfe.md`](../../../../материалы/ptfe.md) — углеродная сажа + PTFE 20% + MnO₂ + никелевая сетка (Gaskatel MOC-тип)
+- `carbon_ptfe` → [`carbon_ptfe`](../../../../материалы/carbon_ptfe.md)
 
 ## Источники
 

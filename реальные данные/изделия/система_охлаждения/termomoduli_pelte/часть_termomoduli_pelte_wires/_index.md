@@ -35,7 +35,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
+  масса_kg: 0.0025
   доля_массы_родителя: 0.05
   габариты_mm:
     l: 50
@@ -46,7 +46,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.ferrotec-global.com/download/10Tebrochure.pdf
@@ -64,7 +64,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | canon |
 | подтип | провода | — | canon |
-| масса | 0.001 | kg | Ferrotec thermoelectric module brochure — Teflon insulated multistrand wire leads, tinned |
+| масса | 0.0025 | kg | Ferrotec thermoelectric module brochure — Teflon insulated multistrand wire leads, tinned |
 | доля массы родителя | 0.05 | — | canon |
 | габариты (Д×Ш×В) | 50×10×2 | mm | Ferrotec thermoelectric module brochure — Teflon insulated multistrand wire leads, tinned |
 | выработка энергии | 0 | W | canon |
@@ -81,7 +81,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper` → [`copper.md`](../../../../материалы/copper.md)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../../материалы/copper.md)
 
 ## Источники
 

@@ -2,7 +2,7 @@
 id: izdelie_akusticheskaya_linza
 тип: изделие
 категория: оптика
-уровень_иерархии: верхний
+уровень_иерархии: неделимый
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
@@ -11,20 +11,7 @@ id: izdelie_akusticheskaya_linza
 - IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
-дочерние_части:
-- часть_akusticheskaya_linza_core
-- часть_akusticheskaya_linza_housing
-- часть_akusticheskaya_linza_connectors
-- часть_akusticheskaya_linza_mounting
-материалы_частей:
-- часть: часть_akusticheskaya_linza_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_akusticheskaya_linza_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+дочерние_части: []
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -35,53 +22,20 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 5
-    nominal: 0.5
+  масса_kg: 0.5
   габариты_mm:
     l: 200
     w: 200
     h: 150
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-технологии_частей:
-- часть: часть_akusticheskaya_linza_core
-  технология: frezervanie_chpu
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_akusticheskaya_linza_housing
-  технология: anodirovanie
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
-наследуемые_материалы:
-- материал: al_6061-t6
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_akusticheskaya_linza_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_akusticheskaya_linza_housing
-  форма: корпуса_электроники
+источник_разбора: веб-ресёрч декомпозиции
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -106,71 +60,59 @@ scaling_type: количественный
     max_массы: 5.0
     min_частоты: 80
     max_частоты: 1000
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на mounting+electronics); типовая установка: KRISS detachable acoustic
-    lens (25 μm resolution); Luneburg metamaterial lens (80 kHz, 3D spherical); HIFU
-    trapezoidal-groove metasurface (250-1000 kHz)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mounting+electronics);
+    типовая установка: KRISS detachable acoustic lens (25 μm resolution); Luneburg metamaterial lens (80
+    kHz, 3D spherical); HIFU trapezoidal-groove metasurface (250-1000 kHz)'
   ограничивающие_части:
-  - часть_akusticheskaya_linza_core (metamaterial meta-atoms ~2mm unit cell — критическая
-    точность производства)
-  - часть_akusticheskaya_linza_housing (aluminum + anodizing MIL-A-8625 — стандартное
-    производство)
-источник_url: https://www.nature.com/articles/s41598-018-34581-7
-источник_дата: '2026-11-11'
+  - часть_akusticheskaya_linza_core (metamaterial meta-atoms ~2mm unit cell — критическая точность производства)
+  - часть_akusticheskaya_linza_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
+источник_url: https://www.yamauchi-rubber.com/products/medical-probe; https://pubmed.ncbi.nlm.nih.gov/19406717;
+  https://patents.google.com/patent/US4651850A/en
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.yamauchi-rubber.com/products/medical-probe; https://pubmed.ncbi.nlm.nih.gov/19406717;
+      https://patents.google.com/patent/US4651850A/en
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
+# Изделие: akusticheskaya_linza
 
-# Изделие: Акустическая линза
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter. Тело — повествование и ссылки (F26).
 
 ## Описание
 
-Акустическая линза
-
-Полное наименование (как в CSV): `Акустическая линза`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Акустическая линза ультразвукового датчика/сонара (классы изделий: линзы УЗИ-датчиков Yamauchi Acoustic Lens Rubber, силикон; линзы имидж-сонаров DIDSON/ARIS — Sound Metrics/APL-UW, полиметилпентен TPX). Акустическая линза — монолитная формованная или точёная деталь из одного материала: фокусировка обеспечивается профилем поверхности (сферической, ступенчатой или градиентной), а не сборкой узлов, поэтому вердикт «неделимый». Реальные материалы по классам изделий: линзы медицинских УЗИ-датчиков — силиконовая резина HTV/RTV твёрдостью по Шору 40–50А (серийный производитель Yamauchi, Япония; HTV-силикон с затуханием 0,73 дБ/мм·МГц — Itsumi, 2009; для согласования акустического импеданса в силикон вводят частицы TiO2 — патент US4651850 — или нанопорошки ZnO/Pt — Yamashita); линзы имидж-сонаров DIDSON/ARIS — набор тонких линз из полиметилпентена (TPX) перед 1-3 композитной решёткой; линзы для НКТ и высокочастотной фокусировки (~20 МГц) — ПММА (скорость звука ~2750 м/с), PDMS. Для базы подходят: существующий материал silikon_40_50_shore_a; новые карточки — polimetilpenten_tpx, pmma.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
-
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
-
-## Используемые материалы
-
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+Неделимый компонент (уровень 1): функциональные подузлы отсутствуют —
+декомпозиция выполняется на уровне материалов.
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Акустическая линза — монолитная формованная или точёная деталь из одного материала: фокусировка обеспечивается профилем поверхности (сферической, ступенчатой или градиентной), а не сборкой узлов, поэтому вердикт «неделимый». Реальные материалы по классам изделий: линзы медицинских УЗИ-датчиков — силиконовая резина HTV/RTV твёрдостью по Шору 40–50А (серийный производитель Yamauchi, Япония; HTV-силикон с затуханием 0,73 дБ/мм·МГц — Itsumi, 2009; для согласования акустического импеданса в силикон вводят частицы TiO2 — патент US4651850 — или нанопорошки ZnO/Pt — Yamashita); линзы имидж-сонаров DIDSON/ARIS — набор тонких линз из полиметилпентена (TPX) перед 1-3 композитной решёткой; линзы для НКТ и высокочастотной фокусировки (~20 МГц) — ПММА (скорость звука ~2750 м/с), PDMS. Для базы подходят: существующий материал silikon_40_50_shore_a; новые карточки — polimetilpenten_tpx, pmma.
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
+- Yamauchi — Acoustic Lens Rubber for Ultrasound Probes — https://www.yamauchi-rubber.com/products/medical-probe
+- Itsumi K. et al. Low acoustic attenuation silicone rubber lens for medical ultrasonic array probe (2009) — https://pubmed.ncbi.nlm.nih.gov/19406717
+- Патент US4651850A — Acoustic lens (силиконовая резина с частицами диоксида титана) — https://patents.google.com/patent/US4651850A/en
+- Belcher E.O. et al. Beamforming and imaging with acoustic lenses in small, high-frequency sonars (APL-UW; линзы из полиметилпентена TPX, сонары DIDSON) — https://apl.uw.edu/programs/z_DIDSON/Media/acoustic_lenses.pdf
+- Ghasemishabankareh M. et al. High-Frequency Ultrasound Focusing Using Low-Cost PMMA and PDMS Acoustic Lenses (Micromachines) — https://www.mdpi.com/2072-666x/17/4/414
+- Патент WO2017103172A1 — An acoustic lens for an ultrasound array (TPX) — https://patents.google.com/patent/WO2017103172A1/en
+- Yamashita Y.J. Low-Acoustic Attenuation and High-Mechanical Strength Silicone Rubber Lens Doped with ZnO Nanopowder (IEEE IUS 2008) — https://engineering.purdue.edu/oxidemems/conferences/ultrasonics2008/files/IUS2008-000177.pdf
+- Shinpoly — Silicone Acoustic Lenses for Ultrasound Probes — https://shinpoly.com/acoustic-lens-for-ultrasound
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
----
-
-
-## Декомпозиция
-
-```mermaid
-graph TD
-    akusticheskaya_linza["izdelie_akusticheskaya_linza"]
-    akusticheskaya_linza_core["часть_akusticheskaya_linza_core"]
-    akusticheskaya_linza --> akusticheskaya_linza_core
-    akusticheskaya_linza_hous["часть_akusticheskaya_linza_housing"]
-    akusticheskaya_linza --> akusticheskaya_linza_hous
-    akusticheskaya_linza_conn["часть_akusticheskaya_linza_connectors"]
-    akusticheskaya_linza --> akusticheskaya_linza_conn
-    akusticheskaya_linza_moun["часть_akusticheskaya_linza_mounting"]
-    akusticheskaya_linza --> akusticheskaya_linza_moun
-```
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

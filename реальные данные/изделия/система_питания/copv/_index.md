@@ -11,19 +11,22 @@ id: izdelie_copv
 исследовательская_группа: various
 родитель: null
 дочерние_части:
-- часть_copv_core
-- часть_copv_housing
-- часть_copv_connectors
-- часть_copv_mounting
+- часть_copv_lainer_6061
+- часть_copv_uglevolokonnaya_namotka
+- часть_copv_gorlovina_shutcer
 материалы_частей:
-- часть: часть_copv_core
-  материал: carbon_fiber_composite
-  форма: несущий_эндоскелет
-  доля_массы: 0.45
-- часть: часть_copv_housing
+- часть: часть_copv_lainer_6061
   материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  форма: кованая обечайка с горловиной
+  доля_массы: 0.25
+- часть: часть_copv_uglevolokonnaya_namotka
+  материал: carbon_fiber_composite
+  форма: намотка по программе
+  доля_массы: 0.65
+- часть: часть_copv_gorlovina_shutcer
+  материал: ss_316l
+  форма: точёный фитинг
+  доля_массы: 0.1
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -34,53 +37,57 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.1
-    max: 100
-    nominal: 5
+  масса_kg: 5
   габариты_mm:
     l: 500
     w: 500
     h: 692
-  выработка_энергии_W:
-    min: 0
-    max: 100
-    nominal: 0
-  выработка_тепла_W:
-    min: 0
-    max: 100
-    nominal: 1
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_copv_core
+- часть: часть_copv_lainer_6061
+  технология: goryachaya_shtampovka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: лайнер
+- часть: часть_copv_uglevolokonnaya_namotka
   технология: autoclave_composite_curing
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: carbon_fiber_composite
-    роль: обрабатываемый
-- часть: часть_copv_housing
-  технология: anodirovanie
+    роль: несущая обмотка
+- часть: часть_copv_gorlovina_shutcer
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
+  - материал: ss_316l
+    роль: штуцер
+  - материал: epoksid_epon_828_teta
+    роль: защитное покрытие
 наследуемые_материалы:
-- материал: carbon_fiber_composite
-  суммарная_доля_массы: 0.45
-  источники_частей:
-  - часть_copv_core
-  форма: несущий_эндоскелет
 - материал: al_6061-t6
-  суммарная_доля_массы: 0.27
+  форма: кованая обечайка с горловиной
+  суммарная_доля_массы: 0.25
   источники_частей:
-  - часть_copv_housing
-  форма: корпуса_электроники
+  - часть_copv_lainer_6061
+- материал: carbon_fiber_composite
+  форма: намотка по программе
+  суммарная_доля_массы: 0.65
+  источники_частей:
+  - часть_copv_uglevolokonnaya_namotka
+- материал: ss_316l
+  форма: точёный фитинг
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_copv_gorlovina_shutcer
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -110,69 +117,80 @@ scaling_type: количественный
     max_массы: 200.0
     min_давления: 350
     max_давления: 700
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на mounting+valves+regulator); типовой COPV: Type IV 350 bar H2 tank
-    (450 mm dia × 600 mm, 80 L, 35 kg, gravimetric 5.5 wt% H2)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mounting+valves+regulator);
+    типовой COPV: Type IV 350 bar H2 tank (450 mm dia × 600 mm, 80 L, 35 kg, gravimetric 5.5 wt% H2)'
   ограничивающие_части:
-  - часть_copv_core (Toray T1000/T700 carbon fiber + epoxy matrix — критическая зависимость
-    от поставщика, аэрокосмический grade)
-  - часть_copv_housing (6061-T6 aluminum liner ASTM B209 + anodizing MIL-A-8625 —
-    стандартное производство)
-источник_url: https://en.wikipedia.org/wiki/Composite_overwrapped_pressure_vessel
-источник_дата: '2026-11-11'
+  - часть_copv_core (Toray T1000/T700 carbon fiber + epoxy matrix — критическая зависимость от поставщика,
+    аэрокосмический grade)
+  - часть_copv_housing (6061-T6 aluminum liner ASTM B209 + anodizing MIL-A-8625 — стандартное производство)
+источник_url: https://www.sciencedirect.com/science/article/pii/S2666682020300451; https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
+  https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.sciencedirect.com/science/article/pii/S2666682020300451; https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
+      https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
-# Изделие: COPV
+# Изделие: COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-COPV (Composite Overwrapped Pressure Vessel)
-
-Полное наименование (как в CSV): `COPV (Composite Overwrapped Pressure Vessel)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | прочее | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна). Реальная конструкция подтверждена: COPV Type III — металлический лайнер (обычно кованая 6061-обечайка) как барьер проницаемости + намотка волокном (filament winding — ScienceDirect); лайнер частично воспринимает нагрузку (Type III), в Type IV полимерный лайнер нагрузку не несёт; алюминиевые кованые лайнеры 6061 — типовое исполнение (astforgetech; Steelhead aerospace).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_copv_lainer_6061` — лайнер;
+- `часть_copv_uglevolokonnaya_namotka` — композитная_обмотка;
+- `часть_copv_gorlovina_shutcer` — фитинг;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `al_6061-t6` (форма: кованая обечайка с горловиной) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `carbon_fiber_composite` (форма: намотка по программе) → [`carbon_fiber_composite`](../../../материалы/carbon_fiber_composite.md)
+- `ss_316l` (форма: точёный фитинг) → [`ss_316l`](../../../материалы/ss_316l.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции Type 3 COPV (ScienceDirect Alam 2020; astforgetech: 6061 forged liner): доминирует композитная намотка).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- ScienceDirect — filament wound COPV design (liner, Alam 2020) — https://www.sciencedirect.com/science/article/pii/S2666682020300451
+- Astforgetech — COPV guide (Type 3 = 6061 forged liners) — https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/
+- Steelhead Composites — Type III aerospace COPV — https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    copv["izdelie_copv"]
-    copv_core["часть_copv_core"]
-    copv --> copv_core
-    copv_housing["часть_copv_housing"]
-    copv --> copv_housing
-    copv_connectors["часть_copv_connectors"]
-    copv --> copv_connectors
-    copv_mounting["часть_copv_mounting"]
-    copv --> copv_mounting
+    izdelie_copv["izdelie_copv"]
+    n1["часть_copv_lainer_6061"]
+    izdelie_copv --> n1
+    n2["часть_copv_uglevolokonnaya_namotka"]
+    izdelie_copv --> n2
+    n3["часть_copv_gorlovina_shutcer"]
+    izdelie_copv --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

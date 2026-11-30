@@ -6,73 +6,80 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 уровень_номер: 1
 подсистема: система_охлаждения
 подтип: прочее
-стандарты: 
-  - ASHRAE 15
+стандарты:
+- ASHRAE 15
 исследовательская_группа: boyd_corp
 родитель: null
 дочерние_части:
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting
+- часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
+- часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
+- часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
 материалы_частей:
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-    материал: copper
-    форма: теплосъём_и_экранирование
-    доля_массы: 0.45
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.27
-
-# F29 (B-BOM): агрегация материалов частей с долями родителя
-# (формат validate_decomposition.check_F29: материал+форма+суммарная_доля_массы
-# + источники_частей; core 0.45×1.0, housing 0.27×1.0).
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
+  материал: copper
+  форма: плита с каналами
+  доля_массы: 0.6
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
+  материал: copper
+  форма: штампованная крышка
+  доля_массы: 0.3
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
+  материал: ss_aisi_304
+  форма: точёные фитинги
+  доля_массы: 0.1
 наследуемые_материалы:
-  - материал: copper
-    форма: теплосъём_и_экранирование
-    суммарная_доля_массы: 0.45
-    источники_частей:
-      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
-    источники_частей:
-      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-
-# F27e: технологии обработки деталей — фрезерование ЧПУ обеих деталей:
-# медная пластина с микроканалами (multi-blade milling) и корпус-рамка
-# al_6061-T6 — CNC-фрезерование (rivcut.com: «Aluminum 6061-T6 is the
-# default choice for 80% of cold plates… machines fast»; ptsmake.com:
-# «CNC machining is the dominant process for making liquid cooling
-# components»).
+- материал: copper
+  форма: плита с каналами
+  суммарная_доля_массы: 0.6
+  источники_частей:
+  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
+- материал: copper
+  форма: штампованная крышка
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
+- материал: ss_aisi_304
+  форма: точёные фитинги
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
 технологии_частей:
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: copper
-        роль: обрабатываемый
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: al_6061-t6
-        роль: обрабатываемый
-
-# F-scal (P087 §12.6): изделие квантуемое — N модульных пластин
-# (core 0.1 кг + корпус 0.09 кг + разъём/крепёж); масштабирование —
-# количественное (число пластин), пределы совпадают с основными.
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
+  технология: himicheskoe_travlenie_mikrokanalov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: медные плиты
+  - материал: al_6061-t6
+    роль: алюминиевые исполнения
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
+  технология: germetichnaya_pajka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: медная крышка
+  - материал: al_6061-t6
+    роль: алюминиевые исполнения
+- часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: штуцеры
+  - материал: fkm-silikon
+    роль: уплотнения
 масштабируемость:
   режим: квантуемая
-  параметры: [масса_kg]
+  параметры:
+  - масса_kg
   пределы:
-    min: {масса_kg: 0.05}
-    max: {масса_kg: 5}
+    min:
+      масса_kg: 0.05
+    max:
+      масса_kg: 5
   закон_масштабирования:
     масса: 'линейный (N × модульная пластина: core 0.1 кг + корпус 0.09 кг + разъём/крепёж)'
   ограничивающие_части: []
-
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -82,95 +89,91 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 200
-          w: 100
-          h: 24
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0
-          max: 0.15
-          nominal: 0.1
+    l: 200
+    w: 100
+    h: 24
+  выработка_энергии_W: 0
+  выработка_тепла_W: 0.1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-  габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant micromachined cold plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP) на верхней поверхности + крепёжные скобы 95×55×12 мм в пределах высоты разъёма; корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000 мм³ ≥ ΣV(детей) 181179×1.15=208356 (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
+  габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant micromachined cold
+    plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP) на верхней поверхности + крепёжные скобы
+    95×55×12 мм в пределах высоты разъёма; корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000
+    мм³ ≥ ΣV(детей) 181179×1.15=208356 (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
   толщина_пластины_mm: 5
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://www.thermavant.com/thermavant-products/cold-plates
-источник_дата: 2026-11-07
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Микроканальные охлаждающие пластины (cold plate с травлеными/фрезерованными микроканалами)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
 ## Описание
 
-Микроканальная охлаждающая пластина (liquid cold plate) — пассивный теплообменник для отвода высоких тепловых потоков от силовой электроники/батарей: пластина 200×100×5 мм с внутренними микроканалами (0.3–0.5 мм), по которым прокачивается теплоноситель (деионизированная вода, EGW, PAO). Съём теплового потока до 50 Вт/см² (ThermAvant, micromachined/brazed cold plates). Корпус-рамка — алюминий al_6061-T6 — CNC-фрезерование (6061-T6 — базовый материал ~80 % cold plates: лёгкий, коррозионно-стойкий, анодируемый, k ≈ 167 Вт/(м·К), rivcut.com); тепловая зона (core) выполнена из меди Cu-ETP с микроканалами (ThermAvant micromachined). Масса пластины ~0.5 кг (оценка по плотности меди/алюминия и толщине стенок каналов).
+Микроканальные охлаждающие пластины (cold plate с травлеными/фрезерованными микроканалами). Реальная конструкция холодных пластин: плита с микроканалами под теплонагруженные компоненты (CPU/PA), крышка с коллекторами и штуцеры; технологии микроканалов (травление/фрезерование) и конструкции тепловых труб/пластин — класс решений Celsia; фитильные структуры холодных пластин — спечённые (класс heat pipe wick — Celsia/Purdue).
 
-Габарит изделия — конверт сборки **200×100×24 мм**: сама пластина 5 мм толщиной; разъём питания насоса Anderson SB50 (47.5×27.7×19 мм по datasheet Anderson Power Products) установлен на верхней поверхности; крепёжные скобы (95×55×12 мм) размещаются на верхней же поверхности в пределах высоты разъёма; корпус-рамка (115×69×8 мм) охватывает тепловую зону в основании. Объём конверта 480000 мм³ ≥ ΣV(детей)×1.15 = 208356 мм³ (запас ×2.3) — все 4 части физически помещаются в изделие (оси: 200≥115 / 100≥69 / 24≥19).
+## Состав
 
-Родитель — верхний уровень подсистемы система_охлаждения. Состав: core (медная пластина с каналами), housing (фрезерованный корпус-рамка al_6061-T6), connectors (разъём Anderson SB50 50 А для насоса), mounting (крепёж 8×M4).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | система_охлаждения | — | canon |
-| подтип | прочее | — | canon |
-| масса | 0.05–5 (номинал 0.5) | kg | canon |
-| габариты (Д×Ш×В) | 200×100×24 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0–0.15 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Чип/источник тепла передаёт тепловой поток через контактную поверхность к медному core, где микроканалы заполняются теплоносителем. Прокачка теплоносителя насосом переносит тепло к радиатору/чиллеру за пределами пластины. Пластина пассивна: собственное тепловыделение определяется только джоулевыми потерями в разъёме питания насоса (Anderson SB50, 50 А, ~0.1 Вт) — именно это значение фигурирует в балансе F15b (parent 0.1 Вт ≥ Σ детей 0.1 Вт).
-
-## Используемые технологии
-
-- `frezervanie_chpu` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami` — плита;
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory` — крышка;
+- `часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery` — штуцеры;
 
 ## Используемые материалы
 
-- `copper` (форма: теплосъём_и_экранирование) → [`copper`](../../../материалы/copper.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `copper` (форма: плита с каналами) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: штампованная крышка) → [`copper`](../../../материалы/copper.md)
+- `ss_aisi_304` (форма: точёные фитинги) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Принцип работы
+
+Микроканальные охлаждающие пластины (cold plate с травлеными/фрезерованными микроканалами): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции cold plate: доминирует несущая плита с каналами, остальное — крышка и штуцеры).
 
 ## Источники
 
-- ThermAvant Technologies — Cold Plates, High Heat Flux Thermal Management (heat flux до 50 W/cm², материалы Al/Cu/Cu-Mo/stainless, рабочие жидкости DI water/EGW/PAO): https://www.thermavant.com/thermavant-products/cold-plates (обращение 2026-11-07)
-- Power-E — Жидкостная система охлаждения в современных корпусах (микроканальные охладители: тонкие медные листы, химическое травление каналов): https://power-e.ru/cooling/zhidkostnaya-sistema-ohlazhdeniya (обращение 2026-11-07)
-- RivCut — Cold Plate Machining (Aluminum 6061-T6 — базовый материал ~80 % cold plates, CNC-фрезерование пластин и корпусов): https://www.rivcut.com/blog/cold-plate-machining (обращение 2026-11-10)
-- PTSMAKE — CNC Machining for Liquid Cooling Components (CNC-обработка — доминирующий процесс изготовления cold plates, коллекторов и коннекторов): https://www.ptsmake.com/cnc-machining-for-liquid-cooling-components (обращение 2026-11-10)
-- ToneCooling — Liquid Cold Plate Design Process (процессы: CNC machining, vacuum brazing, diffusion bonding, FSW): https://tonecooling.com/about-us/liquid-cold-plate-design-process (обращение 2026-11-10)
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- Celsia — Heat Pipes/Cold Plates (wick structures, конструкции) — https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/
+- Purdue — Heat and Mass Transport in Heat Pipe Wick Structures (sintered copper) — https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_mikrokanalnye_ohlazhdayuschie_plastiny["izdelie_mikrokanalnye_ohlazhdayuschie_plastiny"]
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_core["часть_mikrokanalnye_ohlazhdayuschie_plastiny_core"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_core
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_housing["часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_connectors["часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_connectors
-    ______mikrokanalnye_ohlazhdayuschie_plastiny_mounting["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting"]
-    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> ______mikrokanalnye_ohlazhdayuschie_plastiny_mounting
+    n1["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n1
+    n2["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n2
+    n3["часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery"]
+    izdelie_mikrokanalnye_ohlazhdayuschie_plastiny --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

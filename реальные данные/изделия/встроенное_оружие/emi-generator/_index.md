@@ -6,31 +6,73 @@ id: izdelie_emi-generator
 уровень_номер: 1
 подсистема: встроенное_оружие
 подтип: ЭМИ_генератор
-стандарты: 
-  - MIL-STD-461
+стандарты:
+- MIL-STD-461
 исследовательская_группа: lockheed_martin
 родитель: null
 дочерние_части:
-  - часть_emi-generator_capacitor_bank
-  - часть_emi-generator_antenna
-  - часть_emi-generator_switch
-  - часть_emi-generator_source
-  - часть_emi-generator_waveguide
-  - часть_emi-generator_housing
+- часть_emi-generator_emi_generator_ekranirovannyy_korpus
+- часть_emi-generator_capacitor_bank
+- часть_emi-generator_antenna
+- часть_emi-generator_switch
+- часть_emi-generator_source
+- часть_emi-generator_waveguide
 материалы_частей:
-  - часть: часть_emi-generator_capacitor_bank
-    материал: polypropylene
-    форма: металлизированная_плёнка_импульсных_конденсаторов
-    доля_массы: 0.38
-  - часть: часть_emi-generator_antenna
-    материал: aluminum
-    доля_массы: 0.19
-  - часть: часть_emi-generator_waveguide
-    материал: aluminum
-    доля_массы: 0.285
-  - часть: часть_emi-generator_housing
-    материал: aluminum
-    доля_массы: 0.38
+- часть: часть_emi-generator_emi_generator_ekranirovannyy_korpus
+  материал: stal_st3
+  форма: листовая штамповка и сварной каркас
+  доля_массы: 0.435
+- часть: часть_emi-generator_capacitor_bank
+  материал: ss_aisi_304
+  форма: сварной корпус
+  доля_массы: 0.25
+- часть: часть_emi-generator_antenna
+  материал: al_6061-t6
+  форма: листовая сборка
+  доля_массы: 0.1
+- часть: часть_emi-generator_switch
+  материал: tungsten
+  форма: вольфрам-медные вставки
+  доля_массы: 0.05
+- часть: часть_emi-generator_source
+  материал: copper
+  форма: трубчатая арматура и спираль
+  доля_массы: 0.015
+- часть: часть_emi-generator_waveguide
+  материал: copper
+  форма: вытянутые профили
+  доля_массы: 0.15
+наследуемые_материалы:
+- материал: stal_st3
+  форма: листовая штамповка и сварной каркас
+  суммарная_доля_массы: 0.435
+  источники_частей:
+  - часть_emi-generator_emi_generator_ekranirovannyy_korpus
+- материал: ss_aisi_304
+  форма: сварной корпус
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_emi-generator_capacitor_bank
+- материал: al_6061-t6
+  форма: листовая сборка
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_emi-generator_antenna
+- материал: tungsten
+  форма: вольфрам-медные вставки
+  суммарная_доля_массы: 0.05
+  источники_частей:
+  - часть_emi-generator_switch
+- материал: copper
+  форма: трубчатая арматура и спираль
+  суммарная_доля_массы: 0.015
+  источники_частей:
+  - часть_emi-generator_source
+- материал: copper
+  форма: вытянутые профили
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_emi-generator_waveguide
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -40,92 +82,151 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 50
-          max: 1000
-          nominal: 200
+основные:
+  масса_kg: 200
   габариты_mm:
-          l: 1200
-          w: 800
-          h: 1200
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 100
-          max: 2000
-          nominal: 500
+    l: 1200
+    w: 800
+    h: 1200
+  выработка_энергии_W: 0
+  выработка_тепла_W: 500
 наследуемые: {}
-дополнительные: 
+дополнительные:
   E_field_V_m: 50000
   источник: HPM weapon systems
-  обоснование_габаритов: 'Промышленный напольный шкаф 19'' 800 мм (ширина) × 1200 мм (глубина) × 27U ≈ 1200 мм (высота; 1U=44.45 мм по EIA-310/IEC 60297): вмещает рупорную антенну ETS-Lindgren 3162-01 1062.7×647.7×746.8 мм (по глубине 1200 мм), корпус Ti-6Al-4V 600×500×1200 мм (полная высота шкафа), банк конденсаторов CDE WL 279×337×572 мм, коммутатор 350×160×160 мм, источник 70×70×300 мм и волновод WR-284; V(шкафа)=1.152 м³ ≥ Σ V(детей)×1.15=1.079 м³'
+  обоснование_габаритов: 'Промышленный напольный шкаф 19'' 800 мм (ширина) × 1200 мм (глубина) × 27U ≈
+    1200 мм (высота; 1U=44.45 мм по EIA-310/IEC 60297): вмещает рупорную антенну ETS-Lindgren 3162-01
+    1062.7×647.7×746.8 мм (по глубине 1200 мм), корпус Ti-6Al-4V 600×500×1200 мм (полная высота шкафа),
+    банк конденсаторов CDE WL 279×337×572 мм, коммутатор 350×160×160 мм, источник 70×70×300 мм и волновод
+    WR-284; V(шкафа)=1.152 м³ ≥ Σ V(детей)×1.15=1.079 м³'
   источник_url: https://www.upcom.com.tr/products/server-rack-cabinet-19/
   источник_дата: 2026-11-10
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder; https://www.epirusinc.com/platforms/hpm-leonidas;
+  https://en.wikipedia.org/wiki/Faraday_cage
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder; https://www.epirusinc.com/platforms/hpm-leonidas;
+      https://en.wikipedia.org/wiki/Faraday_cage
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_emi-generator_emi_generator_ekranirovannyy_korpus
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stal_st3
+    роль: обшивка, рама, рейки
+  - материал: copper
+    роль: ЭМС-уплотнения контактирующих поверхностей и шины заземления
+- часть: часть_emi-generator_emi_generator_ekranirovannyy_korpus
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+- часть: часть_emi-generator_capacitor_bank
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: корпус конденсаторного модуля
+- часть: часть_emi-generator_antenna
+  технология: shtampovka_listovaya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: стенки рупора и фланец
+- часть: часть_emi-generator_switch
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: tungsten
+    роль: электроды коммутатора
+- часть: часть_emi-generator_source
+  технология: spiralnaya_navivka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: арматура и статорная обмотка
+- часть: часть_emi-generator_waveguide
+  технология: volochenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: стенки волновода
 ---
+
+# Изделие: Лабораторный/мобильный ЭМИ-генератор класса HPM-систем (референсы: AFRL THOR, Epirus Leonidas/IFPC-HPM, ВМГ-источник + рупорный излучатель)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
 ## Описание
 
-ЭМИ-генератор (EMP — электромагнитный импульс) — оружие поражения электроники
-
-Полное наименование (как в CSV): `ЭМИ-генератор (EMP — электромагнитный импульс) — оружие поражения электроники`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | встроенное_оружие | — | canon |
-| подтип | ЭМИ_генератор | — | canon |
-| масса | 50–1000 (номинал 200) | kg | canon |
-| габариты (Д×Ш×В) | 1200×800×1200 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 100–2000 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Требует описания на основе инженерного анализа.
+Лабораторный/мобильный ЭМИ-генератор класса HPM-систем (референсы: AFRL THOR, Epirus Leonidas/IFPC-HPM, ВМГ-источник + рупорный излучатель). Заглушка «корпус» (Ti-6Al-4V, «radiation shielding» — шаблон) заменена реальным узлом — экранированным корпусом-стойкой (клетка Фарадея по MIL-STD-461): практика упаковки HPM-систем подтверждена реальными образцами — THOR (AFRL) в 20-футовом контейнере (перевозка C-130, развёртывание 2 человеком за 3 часа) и Epirus Leonidas (исполнения Conex/прицеп/салазки; 4 системы IFPC-HPM поставлены армии США). Масса 87 кг обоснована расчётом обшивки (6,7 м² × сталь 1,5–2 мм ≈ 80–105 кг). Существующие 5 частей сохранены, сумма долей 1,00.
 
 ## Состав
 
-Изделие верхнего уровня, 6 дочерних частей: capacitor_bank, antenna, switch, source, waveguide, housing — размещены в напольном шкафу 19'' 800×1200×1200 мм; V(шкафа)=1.152 м³ ≥ Σ V(детей)×1.15=1.079 м³ (упаковочный коэффициент 1.15 с зазорами на крепёж и кабельные каналы).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_emi-generator_emi_generator_ekranirovannyy_korpus` — экранированный_корпус;
+- `часть_emi-generator_capacitor_bank` — батарея_конденсаторов;
+- `часть_emi-generator_antenna` — антенна_рупор;
+- `часть_emi-generator_switch` — коммутатор;
+- `часть_emi-generator_source` — взрывной_источник;
+- `часть_emi-generator_waveguide` — волновод;
 
 ## Используемые материалы
 
-- `polypropylene` (форма: металлизированная_плёнка_импульсных_конденсаторов) → [`polypropylene`](../../../материалы/polypropylene.md)
-- `aluminum` → [`aluminum`](../../../материалы/aluminum.md)
-- `aluminum` → [`aluminum`](../../../материалы/aluminum.md)
-- `aluminum` → [`aluminum`](../../../материалы/aluminum.md)
+- `stal_st3` (форма: листовая штамповка и сварной каркас) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `ss_aisi_304` (форма: сварной корпус) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `al_6061-t6` (форма: листовая сборка) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `tungsten` (форма: вольфрам-медные вставки) → [`tungsten`](../../../материалы/tungsten.md)
+- `copper` (форма: трубчатая арматура и спираль) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: вытянутые профили) → [`copper`](../../../материалы/copper.md)
 
+## Принцип работы
+
+Лабораторный/мобильный ЭМИ-генератор класса HPM-систем (референсы: AFRL THOR, Epirus Leonidas/IFPC-HPM, ВМГ-источник + рупорный излучатель): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (существующие доли узлов — канон карточек (50+20+10+3+30=113 кг из 200 кг); доля нового экранированного корпуса 0,435 (87 кг) — расчёт по площади стальной обшивки шкафа 800×1200×1200 мм).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- Wikipedia — THOR, AFRL (HPM-система в 20-футовом контейнере, C-130, развёртывание за 3 часа) — https://en.wikipedia.org/wiki/Tactical_High_Power_Operational_Responder
+- Epirus — Leonidas HPM (твердотельный HPM; исполнения Conex/прицеп/салазки; IFPC-HPM армии США) — https://www.epirusinc.com/platforms/hpm-leonidas
+- Wikipedia — Faraday cage (принцип экранирования проводящей оболочкой) — https://en.wikipedia.org/wiki/Faraday_cage
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    izdelie_emi_generator["izdelie_emi-generator"]
-    ______emi_generator_capacitor_bank["часть_emi-generator_capacitor_bank"]
-    izdelie_emi_generator --> ______emi_generator_capacitor_bank
-    ______emi_generator_antenna["часть_emi-generator_antenna"]
-    izdelie_emi_generator --> ______emi_generator_antenna
-    ______emi_generator_switch["часть_emi-generator_switch"]
-    izdelie_emi_generator --> ______emi_generator_switch
-    ______emi_generator_source["часть_emi-generator_source"]
-    izdelie_emi_generator --> ______emi_generator_source
-    ______emi_generator_waveguide["часть_emi-generator_waveguide"]
-    izdelie_emi_generator --> ______emi_generator_waveguide
-    ______emi_generator_housing["часть_emi-generator_housing"]
-    izdelie_emi_generator --> ______emi_generator_housing
+    izdelie_emi-generator["izdelie_emi-generator"]
+    n1["часть_emi-generator_emi_generator_ekranirovannyy_korpus"]
+    izdelie_emi-generator --> n1
+    n2["часть_emi-generator_capacitor_bank"]
+    izdelie_emi-generator --> n2
+    n3["часть_emi-generator_antenna"]
+    izdelie_emi-generator --> n3
+    n4["часть_emi-generator_switch"]
+    izdelie_emi-generator --> n4
+    n5["часть_emi-generator_source"]
+    izdelie_emi-generator --> n5
+    n6["часть_emi-generator_waveguide"]
+    izdelie_emi-generator --> n6
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

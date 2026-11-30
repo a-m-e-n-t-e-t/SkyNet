@@ -22,29 +22,35 @@ id: izdelie_vodorodnye_toplivnye_elementy
   - часть_vodorodnye_toplivnye_elementy_end_plate
 материалы_частей:
   - часть: часть_vodorodnye_toplivnye_elementy_membrane
-    материал: nafion_117
+    материал: nafion
     форма: PEM_мембрана_топливных_элементов
-    доля_массы: 0.095
+    доля_массы: 0.025
   - часть: часть_vodorodnye_toplivnye_elementy_catalyst_anode
-    материал: pt_carbon
+    материал: pt
     форма: катализаторы_и_катализаторные_покрытия
-    доля_массы: 0.01
+    доля_массы: 0.004
   - часть: часть_vodorodnye_toplivnye_elementy_catalyst_cathode
-    материал: pt_carbon
+    материал: pt
     форма: катализаторы_и_катализаторные_покрытия
-    доля_массы: 0.01
+    доля_массы: 0.004
   - часть: часть_vodorodnye_toplivnye_elementy_gdl_anode
-    материал: carbon_paper
-    форма: газодиффузионные_слои_топливных_элементов
-    доля_массы: 0.095
+    материал: carbon_ptfe
+    форма: безкаталитический_углеродный_GDL
+    доля_массы: 0.025
+  - часть: часть_vodorodnye_toplivnye_elementy_gdl_cathode
+    материал: carbon_ptfe
+    доля_массы: 0.025
   - часть: часть_vodorodnye_toplivnye_elementy_bipolar_plate
-    материал: stainless_steel_316
+    материал: grafit_kompozit_bpp
     форма: пластина_PEM_стека
-    доля_массы: 0.38
+    доля_массы: 0.597
+  - часть: часть_vodorodnye_toplivnye_elementy_gasket
+    материал: fkm-silikon
+    доля_массы: 0.02
   - часть: часть_vodorodnye_toplivnye_elementy_end_plate
-    материал: aluminum
-    форма: поликристаллический_прокат
-    доля_массы: 0.285
+    материал: ti-6al-4v
+    форма: морские_и_химические_среды
+    доля_массы: 0.3
 технологии_частей:
   - часть: часть_vodorodnye_toplivnye_elementy_membrane
     технология: plazmennaya_aktivatsiya
@@ -85,28 +91,36 @@ id: izdelie_vodorodnye_toplivnye_elementy
 наследуемые_материалы:
   - материал: nafion
     форма: PEM_мембрана_топливных_элементов
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.025
     источники_частей:
       - часть_vodorodnye_toplivnye_elementy_membrane
   - материал: pt
     форма: катализаторы_и_катализаторные_покрытия
-    суммарная_доля_массы: 0.02
+    суммарная_доля_массы: 0.008
     источники_частей:
       - часть_vodorodnye_toplivnye_elementy_catalyst_anode
       - часть_vodorodnye_toplivnye_elementy_catalyst_cathode
-  - материал: ptfe
+  - материал: carbon_ptfe
     форма: безкаталитический_углеродный_GDL
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.025
     источники_частей:
       - часть_vodorodnye_toplivnye_elementy_gdl_anode
+  - материал: carbon_ptfe
+    суммарная_доля_массы: 0.025
+    источники_частей:
+      - часть_vodorodnye_toplivnye_elementy_gdl_cathode
   - материал: grafit_kompozit_bpp
     форма: пластина_PEM_стека
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.597
     источники_частей:
       - часть_vodorodnye_toplivnye_elementy_bipolar_plate
+  - материал: fkm-silikon
+    суммарная_доля_массы: 0.02
+    источники_частей:
+      - часть_vodorodnye_toplivnye_elementy_gasket
   - материал: ti-6al-4v
     форма: морские_и_химические_среды
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_vodorodnye_toplivnye_elementy_end_plate
 scaling_type: количественный
@@ -143,7 +157,7 @@ scaling_type: количественный
   обоснование_технологий: 'MEA-цепочка производства PEM ТЭ (web_search, verify #2140): plasma treatment/etching Nafion-мембраны — established стратегия улучшения межфазной адгезии и подавления поляризационных потерь (Ultra-low Mass Sputtered Catalyst, 2017; ANU Fuel Cell Research); магнетронное напыление Pt — ultra-low loading 0.1 мг/см² электроды (Villamayor et al. 2024; Cavarroc et al. 2009 — magnetron co-sputtering C+Pt, cited 154); гидрофобизация PTFE углеродной бумаги GDL (DOE Parts of a Fuel Cell; fuelcellstore GDL); фрезерование каналов ПЧ на графитовых биполярных пластинах — «graphite bipolar plates with machined grooves» (PEMFC schematics, academia.edu Next Generation Bipolar Plates); ЧПУ-фрезерование алюминиевых торцевых пластин с портами коллекторов'
   источник: Ballard PEM fuel cell
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -166,7 +180,16 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 8 частей:
+
+- `часть_vodorodnye_toplivnye_elementy_membrane` — PEM_мембрана;
+- `часть_vodorodnye_toplivnye_elementy_catalyst_anode` — Pt_анод;
+- `часть_vodorodnye_toplivnye_elementy_catalyst_cathode` — Pt_катод;
+- `часть_vodorodnye_toplivnye_elementy_gdl_anode` — GDL_анод;
+- `часть_vodorodnye_toplivnye_elementy_gdl_cathode` — GDL_катод;
+- `часть_vodorodnye_toplivnye_elementy_bipolar_plate` — биполярная_пластина;
+- `часть_vodorodnye_toplivnye_elementy_gasket` — уплотнение;
+- `часть_vodorodnye_toplivnye_elementy_end_plate` — торцевая_пластина.
 
 ## Используемые технологии
 
@@ -174,7 +197,13 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `nafion` (форма: PEM_мембрана_топливных_элементов) → [`nafion`](../../../материалы/nafion.md)
+- `pt` (форма: катализаторы_и_катализаторные_покрытия) → [`pt`](../../../материалы/pt.md)
+- `carbon_ptfe` (форма: безкаталитический_углеродный_GDL) → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)
+- `carbon_ptfe` → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)
+- `grafit_kompozit_bpp` (форма: пластина_PEM_стека) → [`grafit_kompozit_bpp`](../../../материалы/grafit_kompozit_bpp.md)
+- `fkm-silikon` → [`fkm-silikon`](../../../материалы/fkm-silikon.md)
+- `ti-6al-4v` (форма: морские_и_химические_среды) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы
 
@@ -191,21 +220,21 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    vodorodnye_toplivnye["izdelie_vodorodnye_toplivnye_elementy"]
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_membrane"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_catalyst_anode"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_catalyst_cathode"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_gdl_anode"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_gdl_cathode"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_bipolar_plate"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_gasket"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
-    vodorodnye_toplivnye_elem["часть_vodorodnye_toplivnye_elementy_end_plate"]
-    vodorodnye_toplivnye --> vodorodnye_toplivnye_elem
+    izdelie_vodorodnye_toplivnye_elementy["izdelie_vodorodnye_toplivnye_elementy"]
+    n1["часть_vodorodnye_toplivnye_elementy_membrane"]
+    izdelie_vodorodnye_toplivnye_elementy --> n1
+    n2["часть_vodorodnye_toplivnye_elementy_catalyst_anode"]
+    izdelie_vodorodnye_toplivnye_elementy --> n2
+    n3["часть_vodorodnye_toplivnye_elementy_catalyst_cathode"]
+    izdelie_vodorodnye_toplivnye_elementy --> n3
+    n4["часть_vodorodnye_toplivnye_elementy_gdl_anode"]
+    izdelie_vodorodnye_toplivnye_elementy --> n4
+    n5["часть_vodorodnye_toplivnye_elementy_gdl_cathode"]
+    izdelie_vodorodnye_toplivnye_elementy --> n5
+    n6["часть_vodorodnye_toplivnye_elementy_bipolar_plate"]
+    izdelie_vodorodnye_toplivnye_elementy --> n6
+    n7["часть_vodorodnye_toplivnye_elementy_gasket"]
+    izdelie_vodorodnye_toplivnye_elementy --> n7
+    n8["часть_vodorodnye_toplivnye_elementy_end_plate"]
+    izdelie_vodorodnye_toplivnye_elementy --> n8
 ```

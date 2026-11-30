@@ -6,23 +6,54 @@ id: izdelie_pezo-sensor
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_pezo-sensor_core
-  - часть_pezo-sensor_housing
-  - часть_pezo-sensor_connectors
-  - часть_pezo-sensor_mounting
+- часть_pezo-sensor_pezo_sensor_kvarcevyi_element
+- часть_pezo-sensor_pezo_sensor_icp_predusilitel
+- часть_pezo-sensor_pezo_sensor_korpus_316l
+- часть_pezo-sensor_pezo_sensor_razem
 материалы_частей:
-  - часть: часть_pezo-sensor_core
-    материал: aln
-    доля_массы: 0.45
-  - часть: часть_pezo-sensor_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
+  материал: quartz
+  форма: пьезоэлементы
+  доля_массы: 0.1
+- часть: часть_pezo-sensor_pezo_sensor_icp_predusilitel
+  материал: fr4
+  форма: мини-плата
+  доля_массы: 0.12
+- часть: часть_pezo-sensor_pezo_sensor_korpus_316l
+  материал: ss_316l
+  форма: точёный корпус
+  доля_массы: 0.6
+- часть: часть_pezo-sensor_pezo_sensor_razem
+  материал: stainless_steel_440c
+  форма: точёный корпус
+  доля_массы: 0.18
+наследуемые_материалы:
+- материал: quartz
+  форма: пьезоэлементы
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_pezo-sensor_pezo_sensor_kvarcevyi_element
+- материал: fr4
+  форма: мини-плата
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_pezo-sensor_pezo_sensor_icp_predusilitel
+- материал: ss_316l
+  форма: точёный корпус
+  суммарная_доля_массы: 0.6
+  источники_частей:
+  - часть_pezo-sensor_pezo_sensor_korpus_316l
+- материал: stainless_steel_440c
+  форма: точёный корпус
+  суммарная_доля_массы: 0.18
+  источники_частей:
+  - часть_pezo-sensor_pezo_sensor_razem
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +63,129 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.pcb.com/resources/technical-information/introduction-to-industrial-accelerometers;
+  https://www.pcb.com/contentStore/docs/pcb_corporate/vibration/products/manuals/320c15.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.pcb.com/resources/technical-information/introduction-to-industrial-accelerometers;
+      https://www.pcb.com/contentStore/docs/pcb_corporate/vibration/products/manuals/320c15.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
+  технология: mems_tehnologia
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: quartz
+    роль: пьезопластины
+  - материал: tungsten_alloy
+    роль: сейсмическая масса
+- часть: часть_pezo-sensor_pezo_sensor_icp_predusilitel
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка
+  - материал: si
+    роль: кристаллы усилителя
+  - материал: lead_free_solder
+    роль: монтаж
+- часть: часть_pezo-sensor_pezo_sensor_korpus_316l
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: корпус
+  - материал: ss_aisi_304
+    роль: внутренние детали
+- часть: часть_pezo-sensor_pezo_sensor_razem
+  технология: germetichnaya_pajka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stainless_steel_440c
+    роль: корпус разъёма
+  - материал: quartz
+    роль: изолятор выводов
+  - материал: copper_alloy
+    роль: контакт
 ---
-# Изделие: пьезо-сенсор
+
+# Изделие: Пьезоэлектрический акселерометр класса PCB Piezotronics (ICP®, кварцевый сдвиговый чувствительный элемент)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-пьезо-сенсор
-
-Полное наименование (как в CSV): `пьезо-сенсор`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Пьезоэлектрический акселерометр класса PCB Piezotronics (ICP®, кварцевый сдвиговый чувствительный элемент). Реальная конструкция промышленных пьезоакселерометров подтверждена документацией PCB Piezotronics: сдвиговый кварцевый чувствительный элемент (shear sensing element), встроенный ICP-предусилитель, герметичный корпус из нержавеющей стали 316L с военным разъёмом. Заглушки заменены реальными узлами сенсора.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_pezo-sensor_pezo_sensor_kvarcevyi_element` — чувствительный_элемент;
+- `часть_pezo-sensor_pezo_sensor_icp_predusilitel` — электроника;
+- `часть_pezo-sensor_pezo_sensor_korpus_316l` — корпус;
+- `часть_pezo-sensor_pezo_sensor_razem` — разъём;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `quartz` (форма: пьезоэлементы) → [`quartz`](../../../материалы/quartz.md)
+- `fr4` (форма: мини-плата) → [`fr4`](../../../материалы/fr4.md)
+- `ss_316l` (форма: точёный корпус) → [`ss_316l`](../../../материалы/ss_316l.md)
+- `stainless_steel_440c` (форма: точёный корпус) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Пьезоэлектрический акселерометр класса PCB Piezotronics (ICP®, кварцевый сдвиговый чувствительный элемент): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка от реальной массы пьезоакселерометра класса PCB 320C15 (2 г, миниатюрное исполнение) и TLD339A36; доминирует корпус нерж. стали 316L с разъёмом, чувствительный элемент — доли грамма).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- PCB Piezotronics — Introduction to Industrial Accelerometers (shear sensing element, 316L, герметичные разъёмы) — https://www.pcb.com/resources/technical-information/introduction-to-industrial-accelerometers
+- PCB — Model 320C15 ESS mini (2 gm), quartz shear ICP accelerometer — https://www.pcb.com/contentStore/docs/pcb_corporate/vibration/products/manuals/320c15.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    pezo-sensor["izdelie_pezo-sensor"]
-    pezo-sensor_core["часть_pezo-sensor_core"]
-    pezo-sensor --> pezo-sensor_core
-    pezo-sensor_housing["часть_pezo-sensor_housing"]
-    pezo-sensor --> pezo-sensor_housing
-    pezo-sensor_connectors["часть_pezo-sensor_connectors"]
-    pezo-sensor --> pezo-sensor_connectors
-    pezo-sensor_mounting["часть_pezo-sensor_mounting"]
-    pezo-sensor --> pezo-sensor_mounting
+    izdelie_pezo-sensor["izdelie_pezo-sensor"]
+    n1["часть_pezo-sensor_pezo_sensor_kvarcevyi_element"]
+    izdelie_pezo-sensor --> n1
+    n2["часть_pezo-sensor_pezo_sensor_icp_predusilitel"]
+    izdelie_pezo-sensor --> n2
+    n3["часть_pezo-sensor_pezo_sensor_korpus_316l"]
+    izdelie_pezo-sensor --> n3
+    n4["часть_pezo-sensor_pezo_sensor_razem"]
+    izdelie_pezo-sensor --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

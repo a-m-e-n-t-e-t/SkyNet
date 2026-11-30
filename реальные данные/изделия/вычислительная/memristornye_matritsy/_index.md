@@ -16,14 +16,26 @@ id: izdelie_memristornye_matritsy
 - часть_memristornye_matritsy_adc
 - часть_memristornye_matritsy_controller
 материалы_частей:
-- часть: часть_memristornye_matritsy_crossbar
-  материал: hfo2
-  форма: high_k_затворная_диэлектрика
-  доля_массы: 0.28
-- часть: часть_memristornye_matritsy_word_drivers
-  материал: si
-  форма: подложки_ис_и_мэмс
-  доля_массы: 0.18
+  - часть: часть_memristornye_matritsy_crossbar
+    материал: hfo2
+    форма: high_k_затворная_диэлектрика
+    доля_массы: 0.46
+  - часть: часть_memristornye_matritsy_word_drivers
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.2
+  - часть: часть_memristornye_matritsy_bit_sense
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.2
+  - часть: часть_memristornye_matritsy_adc
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.08
+  - часть: часть_memristornye_matritsy_controller
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.06
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -57,14 +69,14 @@ scaling_type: количественный
   источник_url: https://www.nature.com/articles/s41467-024-45670-9
   источник_url_2: https://www.frontiersin.org/journals/nanotechnology/articles/10.3389/fnano.2021.734121/full
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://knowm.com/products/w-sdc-memristor-crossbars
 источник_разбора: веб-верификация
 источник_дата: '2026-11-11'
 технологии_частей:
 - часть: часть_memristornye_matritsy_crossbar
-  технология: magnetron_sputtering_tio2
+  технология: dc_magnetron_sputtering
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: tio2_memristor
@@ -76,16 +88,19 @@ scaling_type: количественный
   - материал: si
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: hfo2
-  суммарная_доля_массы: 0.28
-  источники_частей:
-  - часть_memristornye_matritsy_crossbar
-  форма: high_k_затворная_диэлектрика
-- материал: si
-  суммарная_доля_массы: 0.18
-  источники_частей:
-  - часть_memristornye_matritsy_word_drivers
-  форма: подложки_ис_и_мэмс
+  - материал: hfo2
+    форма: high_k_затворная_диэлектрика
+    суммарная_доля_массы: 0.46
+    источники_частей:
+      - часть_memristornye_matritsy_crossbar
+  - материал: si
+    форма: подложки_ис_и_мэмс
+    суммарная_доля_массы: 0.54
+    источники_частей:
+      - часть_memristornye_matritsy_word_drivers
+      - часть_memristornye_matritsy_bit_sense
+      - часть_memristornye_matritsy_adc
+      - часть_memristornye_matritsy_controller
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -145,7 +160,13 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_memristornye_matritsy_crossbar` — кроссбар_матрица;
+- `часть_memristornye_matritsy_word_drivers` — драйверы_строк;
+- `часть_memristornye_matritsy_bit_sense` — sense_amplifiers;
+- `часть_memristornye_matritsy_adc` — АЦП;
+- `часть_memristornye_matritsy_controller` — контроллер.
 
 ## Используемые технологии
 
@@ -153,7 +174,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `hfo2` (форма: high_k_затворная_диэлектрика) → [`hfo2`](../../../материалы/hfo2.md)
+- `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../материалы/si.md)
 
 ## Принцип работы
 
@@ -170,15 +192,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    memristornye_matrits["izdelie_memristornye_matritsy"]
-    memristornye_matritsy_cro["часть_memristornye_matritsy_crossbar"]
-    memristornye_matrits --> memristornye_matritsy_cro
-    memristornye_matritsy_wor["часть_memristornye_matritsy_word_drivers"]
-    memristornye_matrits --> memristornye_matritsy_wor
-    memristornye_matritsy_bit["часть_memristornye_matritsy_bit_sense"]
-    memristornye_matrits --> memristornye_matritsy_bit
-    memristornye_matritsy_adc["часть_memristornye_matritsy_adc"]
-    memristornye_matrits --> memristornye_matritsy_adc
-    memristornye_matritsy_con["часть_memristornye_matritsy_controller"]
-    memristornye_matrits --> memristornye_matritsy_con
+    izdelie_memristornye_matritsy["izdelie_memristornye_matritsy"]
+    n1["часть_memristornye_matritsy_crossbar"]
+    izdelie_memristornye_matritsy --> n1
+    n2["часть_memristornye_matritsy_word_drivers"]
+    izdelie_memristornye_matritsy --> n2
+    n3["часть_memristornye_matritsy_bit_sense"]
+    izdelie_memristornye_matritsy --> n3
+    n4["часть_memristornye_matritsy_adc"]
+    izdelie_memristornye_matritsy --> n4
+    n5["часть_memristornye_matritsy_controller"]
+    izdelie_memristornye_matritsy --> n5
 ```

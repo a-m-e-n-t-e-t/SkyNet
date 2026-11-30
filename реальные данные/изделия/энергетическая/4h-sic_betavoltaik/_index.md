@@ -19,24 +19,19 @@ id: izdelie_4h-sic_betavoltaik
 материалы_частей:
   - часть: часть_4h-sic_betavoltaik_isotope
     материал: ni-63
-    форма: бетавольтаические_батареи
-    доля_массы: 0.2375
+    доля_массы: 0.1
   - часть: часть_4h-sic_betavoltaik_sic_diode
     материал: monokristallicheskogo_sic
-    форма: силовая_электроника
-    доля_массы: 0.475
+    доля_массы: 0.3
   - часть: часть_4h-sic_betavoltaik_substrate
     материал: monokristallicheskogo_sic
-    форма: подложки_и_оптические_функции
-    доля_массы: 0.198
+    доля_массы: 0.2
   - часть: часть_4h-sic_betavoltaik_encapsulant
     материал: epoksid_epon_828_teta
-    форма: заливочная_композиция_без_наполнителя
-    доля_массы: 0.095
+    доля_массы: 0.1
   - часть: часть_4h-sic_betavoltaik_case
     материал: ti-6al-4v
-    форма: морские_и_химические_среды
-    доля_массы: 0.285
+    доля_массы: 0.3
 технологии_частей:
   - часть: часть_4h-sic_betavoltaik_isotope
     технология: galvanika
@@ -70,20 +65,20 @@ id: izdelie_4h-sic_betavoltaik
         роль: обрабатываемый
 наследуемые_материалы:
   - материал: ni-63
-    суммарная_доля_массы: 0.2375
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_4h-sic_betavoltaik_isotope
   - материал: monokristallicheskogo_sic
-    суммарная_доля_массы: 0.673
+    суммарная_доля_массы: 0.5
     источники_частей:
       - часть_4h-sic_betavoltaik_sic_diode
       - часть_4h-sic_betavoltaik_substrate
-  - материал: epoxy
-    суммарная_доля_массы: 0.095
+  - материал: epoksid_epon_828_teta
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_4h-sic_betavoltaik_encapsulant
   - материал: ti-6al-4v
-    суммарная_доля_массы: 0.285
+    суммарная_доля_массы: 0.3
     источники_частей:
       - часть_4h-sic_betavoltaik_case
 scaling_type: количественный
@@ -144,7 +139,7 @@ scaling_type: количественный
   удельная_тепловая_мощность_ni63: '5.8 мВт/г = A·E̅β = 2.1e12 Бк/г × 17.4 кэВ (T½=100.1 лет, E̅β≈17.4 кэВ); Yakimov 2023: удельная активность чистого Ni-63 525 Ки/см³'
   кпд_преобразования: '1.2 % (демонстрация Qiao 2008, Chinese Physics Letters); 100 мкВт электрических / 5.8 мВт распада = 1.7 % — в диапазоне 1.2–4.3 %'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
+дата_обновления: 2026-11-29
 источник: web_search
 источник_url: https://cpl.iphy.ac.cn/en/article/pdf/preview/42654.pdf
 источник_дата: 2026-11-08
@@ -164,7 +159,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | энергетическая | — | classify_subsystem |
 | категория | прочее | — | — |
-| масса | 0.005–0.05 (номинал 0.01) | kg | canon |
+| масса | 0.01 | kg | canon |
 | габариты (Д×Ш×В) | 20×20×2 | mm | canon (пластина-класс) |
 | выработка энергии | 1e-05–0.001 (номинал 0.0001) | W | canon |
 | выработка тепла | 0.0029–0.0058 (номинал 0.0058) | W | расчёт: 1 г Ni-63 × 5.8 мВт/г (A=2.1 ТБк/г × E̅β≈17.4 кэВ); EOL 100 лет (1 T½) → 2.9 мВт |
@@ -172,12 +167,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня, 5 дочерних частей уровня 2:
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_4h-sic_betavoltaik_isotope` — источник Ni-63 (6×6×0.15 мм, 1 г); единственный генератор тепла (5.8 мВт BOL);
-- `часть_4h-sic_betavoltaik_sic_diode` — меш-структурированная p-i-n ячейка 4H-SiC (0.9×0.9 мм);
-- `часть_4h-sic_betavoltaik_substrate` — подложка 4H-SiC 20×20×0.5 мм;
-- `часть_4h-sic_betavoltaik_encapsulant` — защитная инкапсуляция;
+- `часть_4h-sic_betavoltaik_isotope` — Ni-63_источник;
+- `часть_4h-sic_betavoltaik_sic_diode` — SiC_pn_диод;
+- `часть_4h-sic_betavoltaik_substrate` — SiC_подложка;
+- `часть_4h-sic_betavoltaik_encapsulant` — инкапсулянт;
 - `часть_4h-sic_betavoltaik_case` — корпус.
 
 ## Используемые технологии
@@ -186,7 +181,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-Материалы частей: ni-63 (изотоп), monokristallicheskogo_sic / 4H-SiC (диод, подложка) — см. `реальные данные/материалы/`.
+- `ni-63` → [`ni-63`](../../../материалы/ni-63.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы
 
@@ -208,15 +206,15 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    4h-sic_betavoltaik["izdelie_4h-sic_betavoltaik"]
-    4h-sic_betavoltaik_isotop["часть_4h-sic_betavoltaik_isotope"]
-    4h-sic_betavoltaik --> 4h-sic_betavoltaik_isotop
-    4h-sic_betavoltaik_sic_di["часть_4h-sic_betavoltaik_sic_diode"]
-    4h-sic_betavoltaik --> 4h-sic_betavoltaik_sic_di
-    4h-sic_betavoltaik_substr["часть_4h-sic_betavoltaik_substrate"]
-    4h-sic_betavoltaik --> 4h-sic_betavoltaik_substr
-    4h-sic_betavoltaik_encaps["часть_4h-sic_betavoltaik_encapsulant"]
-    4h-sic_betavoltaik --> 4h-sic_betavoltaik_encaps
-    4h-sic_betavoltaik_case["часть_4h-sic_betavoltaik_case"]
-    4h-sic_betavoltaik --> 4h-sic_betavoltaik_case
+    izdelie_4h-sic_betavoltaik["izdelie_4h-sic_betavoltaik"]
+    n1["часть_4h-sic_betavoltaik_isotope"]
+    izdelie_4h-sic_betavoltaik --> n1
+    n2["часть_4h-sic_betavoltaik_sic_diode"]
+    izdelie_4h-sic_betavoltaik --> n2
+    n3["часть_4h-sic_betavoltaik_substrate"]
+    izdelie_4h-sic_betavoltaik --> n3
+    n4["часть_4h-sic_betavoltaik_encapsulant"]
+    izdelie_4h-sic_betavoltaik --> n4
+    n5["часть_4h-sic_betavoltaik_case"]
+    izdelie_4h-sic_betavoltaik --> n5
 ```

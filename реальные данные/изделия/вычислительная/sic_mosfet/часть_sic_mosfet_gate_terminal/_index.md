@@ -26,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
-  доля_массы_родителя: 0.04
+  масса_kg: 0.0006
+  доля_массы_родителя: 0.2
   габариты_mm:
     l: 1
     w: 0.6
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.infineon.com/products/power/mosfet/silicon-carbide/baredies
@@ -55,8 +55,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | затвор | — | canon |
-| масса | 0.001 | kg | CoolSiC bare die gate pad / Al wire bond terminal: Infineon bare dies |
-| доля массы родителя | 0.04 | — | canon |
+| масса | 0.0006 | kg | CoolSiC bare die gate pad / Al wire bond terminal: Infineon bare dies |
+| доля массы родителя | 0.2 | — | canon |
 | габариты (Д×Ш×В) | 1×0.6×0.05 | mm | CoolSiC bare die gate pad / Al wire bond terminal: Infineon bare dies |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.01 | W | омические потери gate-металлизации и Al-проволоки внутри корпуса; потери затворного драйвера QG·VGS·f рассеиваются вне корпуса (C3M0030170P: QG≈78 нКл @ +15/−4 В) |
@@ -72,7 +72,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `al_bondwire` → [`aluminum.md`](../../../../материалы/aluminum.md)
+- `al_bondwire` → [`al_bondwire`](../../../../материалы/al_bondwire.md)
 
 ## Источники
 

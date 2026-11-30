@@ -21,42 +21,46 @@ id: izdelie_nasa_asc-e_srsc
   - часть: часть_nasa_asc-e_srsc_heater_head
     материал: inconel_625
     форма: авиакосмические_двигатели
-    доля_массы: 0.19
+    доля_массы: 0.253
   - часть: часть_nasa_asc-e_srsc_regenerator
     материал: ss_316l
     форма: сетка_регенератора_стирлинга
-    доля_массы: 0.095
-  - часть: часть_nasa_asc-e_srsc_displacer_piston
-    материал: inconel_718
-    форма: газотурбинные_двигатели
-    доля_массы: 0.18
-  - часть: часть_nasa_asc-e_srsc_power_piston
-    материал: inconel_718
-    форма: газотурбинные_двигатели
-    доля_массы: 0.18
-  - часть: часть_nasa_asc-e_srsc_alternator
-    материал: copper
-    форма: обмотки_электрических_машин
-    доля_массы: 0.18
+    доля_массы: 0.1
   - часть: часть_nasa_asc-e_srsc_cooler
     материал: al_6061-t6
     форма: теплоотводящие_узлы
     доля_массы: 0.067
-
+  - часть: часть_nasa_asc-e_srsc_displacer_piston
+    материал: inconel_718
+    форма: газотурбинные_двигатели
+    доля_массы: 0.2
+  - часть: часть_nasa_asc-e_srsc_power_piston
+    материал: inconel_718
+    форма: газотурбинные_двигатели
+    доля_массы: 0.2
+  - часть: часть_nasa_asc-e_srsc_alternator
+    материал: copper
+    форма: обмотки_электрических_машин
+    доля_массы: 0.18
 наследуемые_материалы:
   - материал: inconel_625
     форма: авиакосмические_двигатели
-    суммарная_доля_массы: 0.19
+    суммарная_доля_массы: 0.253
     источники_частей:
       - часть_nasa_asc-e_srsc_heater_head
   - материал: ss_316l
     форма: сетка_регенератора_стирлинга
-    суммарная_доля_массы: 0.095
+    суммарная_доля_массы: 0.1
     источники_частей:
       - часть_nasa_asc-e_srsc_regenerator
+  - материал: al_6061-t6
+    форма: теплоотводящие_узлы
+    суммарная_доля_массы: 0.067
+    источники_частей:
+      - часть_nasa_asc-e_srsc_cooler
   - материал: inconel_718
     форма: газотурбинные_двигатели
-    суммарная_доля_массы: 0.36
+    суммарная_доля_массы: 0.4
     источники_частей:
       - часть_nasa_asc-e_srsc_displacer_piston
       - часть_nasa_asc-e_srsc_power_piston
@@ -65,12 +69,6 @@ id: izdelie_nasa_asc-e_srsc
     суммарная_доля_массы: 0.18
     источники_частей:
       - часть_nasa_asc-e_srsc_alternator
-  - материал: al_6061-t6
-    форма: теплоотводящие_узлы
-    суммарная_доля_массы: 0.067
-    источники_частей:
-      - часть_nasa_asc-e_srsc_cooler
-
 технологии_частей:
   - часть: часть_nasa_asc-e_srsc_heater_head
     технология: ebw
@@ -143,7 +141,7 @@ scaling_type: количественный
   габариты_метод: 'огибающая конвертора: осевая длина 9.3 in = 236.2 мм — размерная линия на CAD-изображении SRSC (Wilson NETS 2021, NTRS 20210014332: слайд SRSC Prototype и слайд SRSC Flight Design 64 W / 3.4 kg / 9.3 in); максимальный поперечный габарит 179 мм — монтажный фланец, измерен по тому же CAD-изображению пропорционально размерной линии (масштаб 9.3 in / 400 px = 0.5906 мм/px; ширина фланца 303 px × 0.5906 = 179.0 мм); bounding box 179×179×236'
   обоснование_габаритов: 'F15g выполнено по обоим условиям: (A) V(parent) = 179×179×236 = 7 561 676 мм³ ≥ Σ V(детей)×1.15 = 2 069 600×1.15 = 2 380 040 мм³ (запас ×3.18); (B) оси: 179 ≥ 90 (heater_head), 179 ≥ 100 (alternator), 236 ≥ 160 (power_piston) — все 6 детей помещаются внутри огибающей; прежний габарит 200×100×100 = 2 000 000 мм³ был заглушкой (V < ΣV×1.15 и ось h 100 < 160)'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://ntrs.nasa.gov/citations/20210014332
@@ -164,7 +162,7 @@ NASA ASC-e / SRSC — компактный свободнопоршневой д
 | подсистема | энергетическая | — | canon |
 | категория | энергетика | — | canon |
 | подтип | Стирлинг_конвертер | — | canon |
-| масса | 1–5 (номинал 3) | kg | Wong STAIF 2008 (ASC-E2 1.32 кг); Wilson NETS 2021 (SRSC 3.4 кг) |
+| масса | 3 | kg | Wong STAIF 2008 (ASC-E2 1.32 кг); Wilson NETS 2021 (SRSC 3.4 кг) |
 | габариты (Д×Ш×В) | 179×179×236 | mm | Wilson NETS 2021 (длина 9.3 in; поперечник по CAD) |
 | выработка энергии | 50–100 (номинал 80) | W | Wong STAIF 2008 (ASC-E2 84.5 Вт AC); Wilson NETS 2021 (SRSC 64 Вт) |
 | выработка тепла | 200–400 (номинал 250) | W | canon |
@@ -173,7 +171,14 @@ NASA ASC-e / SRSC — компактный свободнопоршневой д
 
 ## Состав
 
-Изделие верхнего уровня: 6 дочерних частей — heater_head (нагреватель, Inconel 625, доля массы 0.19), regenerator (рекуператор, сетка из нержавеющей стали, 0.095), displacer_piston (вытеснитель, Inconel 718, 0.18), power_piston (рабочий поршень, Inconel 718, 0.18), alternator (линейный генератор, медь, 0.18), cooler (охладитель, Al 6061-T6, 0.067).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_nasa_asc-e_srsc_heater_head` — нагреватель;
+- `часть_nasa_asc-e_srsc_regenerator` — регенератор;
+- `часть_nasa_asc-e_srsc_cooler` — охладитель;
+- `часть_nasa_asc-e_srsc_displacer_piston` — поршень_вытеснитель;
+- `часть_nasa_asc-e_srsc_power_piston` — рабочий_поршень;
+- `часть_nasa_asc-e_srsc_alternator` — линейный_генератор.
 
 ## Используемые технологии
 
@@ -181,11 +186,11 @@ NASA ASC-e / SRSC — компактный свободнопоршневой д
 
 ## Используемые материалы
 
-- `inconel_625` → [`материалы/inconel_625.md`](../../../материалы/inconel_625.md) — heater_head
-- `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md) — regenerator (форма: сетка_регенератора_стирлинга)
-- `inconel_718` → [`материалы/inconel_718.md`](../../../материалы/inconel_718.md) — displacer_piston, power_piston
-- `copper` → [`материалы/copper.md`](../../../материалы/copper.md) — alternator
-- `al_6061-t6` → [`материалы/al_6061-t6.md`](../../../материалы/al_6061-t6.md) — cooler
+- `inconel_625` (форма: авиакосмические_двигатели) → [`inconel_625`](../../../материалы/inconel_625.md)
+- `ss_316l` (форма: сетка_регенератора_стирлинга) → [`ss_316l`](../../../материалы/ss_316l.md)
+- `al_6061-t6` (форма: теплоотводящие_узлы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `inconel_718` (форма: газотурбинные_двигатели) → [`inconel_718`](../../../материалы/inconel_718.md)
+- `copper` (форма: обмотки_электрических_машин) → [`copper`](../../../материалы/copper.md)
 
 ## Принцип работы
 
@@ -205,17 +210,17 @@ NASA ASC-e / SRSC — компактный свободнопоршневой д
 
 ```mermaid
 graph TD
-    nasa_asc-e_srsc["izdelie_nasa_asc-e_srsc"]
-    nasa_asc-e_srsc_heater_he["часть_nasa_asc-e_srsc_heater_head"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_heater_he
-    nasa_asc-e_srsc_regenerat["часть_nasa_asc-e_srsc_regenerator"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_regenerat
-    nasa_asc-e_srsc_cooler["часть_nasa_asc-e_srsc_cooler"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_cooler
-    nasa_asc-e_srsc_displacer["часть_nasa_asc-e_srsc_displacer_piston"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_displacer
-    nasa_asc-e_srsc_power_pis["часть_nasa_asc-e_srsc_power_piston"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_power_pis
-    nasa_asc-e_srsc_alternato["часть_nasa_asc-e_srsc_alternator"]
-    nasa_asc-e_srsc --> nasa_asc-e_srsc_alternato
+    izdelie_nasa_asc-e_srsc["izdelie_nasa_asc-e_srsc"]
+    n1["часть_nasa_asc-e_srsc_heater_head"]
+    izdelie_nasa_asc-e_srsc --> n1
+    n2["часть_nasa_asc-e_srsc_regenerator"]
+    izdelie_nasa_asc-e_srsc --> n2
+    n3["часть_nasa_asc-e_srsc_cooler"]
+    izdelie_nasa_asc-e_srsc --> n3
+    n4["часть_nasa_asc-e_srsc_displacer_piston"]
+    izdelie_nasa_asc-e_srsc --> n4
+    n5["часть_nasa_asc-e_srsc_power_piston"]
+    izdelie_nasa_asc-e_srsc --> n5
+    n6["часть_nasa_asc-e_srsc_alternator"]
+    izdelie_nasa_asc-e_srsc --> n6
 ```

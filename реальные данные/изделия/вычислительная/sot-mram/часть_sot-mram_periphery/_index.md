@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
+  масса_kg: 0.0006
   доля_массы_родителя: 0.2
   габариты_mm:
     l: 2.8
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://ieeexplore.ieee.org/iel8/6570653/10879154/11202876.pdf
@@ -75,7 +75,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | периферия | — | canon |
-| масса | 0.001 | kg | SOT-MRAM peripherals: write drivers + sensing circuits + level shifters (IEEE 2025) |
+| масса | 0.0006 | kg | SOT-MRAM peripherals: write drivers + sensing circuits + level shifters (IEEE 2025) |
 | доля массы родителя | 0.2 | — | canon |
 | габариты (Д×Ш×В) | 2.8×2.2×0.4 | mm | SOT-MRAM peripherals: write drivers + sensing circuits + level shifters (IEEE 2025) |
 | выработка энергии | 0 | W | canon |
@@ -92,7 +92,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `si` → [`si.md`](../../../../материалы/si.md)
+- `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../../материалы/si.md)
 
 ## Источники
 

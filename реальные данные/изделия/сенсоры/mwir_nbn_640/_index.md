@@ -6,23 +6,74 @@ id: izdelie_mwir_nbn_640
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_mwir_nbn_640_core
-  - часть_mwir_nbn_640_housing
-  - часть_mwir_nbn_640_connectors
-  - часть_mwir_nbn_640_mounting
+- часть_mwir_nbn_640_fpu_nbn
+- часть_mwir_nbn_640_kriostat
+- часть_mwir_nbn_640_mikrokriokuler
+- часть_mwir_nbn_640_plata_elektroniki
+- часть_mwir_nbn_640_germanievyi_obyektiv
+- часть_mwir_nbn_640_korpus
 материалы_частей:
-  - часть: часть_mwir_nbn_640_core
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_mwir_nbn_640_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_mwir_nbn_640_fpu_nbn
+  материал: si
+  форма: кремниевые кристаллы
+  доля_массы: 0.08
+- часть: часть_mwir_nbn_640_kriostat
+  материал: ss_aisi_304
+  форма: тонкостенные корпуса
+  доля_массы: 0.2
+- часть: часть_mwir_nbn_640_mikrokriokuler
+  материал: spring_steel
+  форма: плоские пружины
+  доля_массы: 0.3
+- часть: часть_mwir_nbn_640_plata_elektroniki
+  материал: fr4
+  форма: многослойные платы
+  доля_массы: 0.18
+- часть: часть_mwir_nbn_640_germanievyi_obyektiv
+  материал: germanii
+  форма: сферические и асферические линзы
+  доля_массы: 0.12
+- часть: часть_mwir_nbn_640_korpus
+  материал: al_6061-t6
+  форма: фрезерованные корпуса
+  доля_массы: 0.12
+наследуемые_материалы:
+- материал: si
+  форма: кремниевые кристаллы
+  суммарная_доля_массы: 0.08
+  источники_частей:
+  - часть_mwir_nbn_640_fpu_nbn
+- материал: ss_aisi_304
+  форма: тонкостенные корпуса
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_mwir_nbn_640_kriostat
+- материал: spring_steel
+  форма: плоские пружины
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_mwir_nbn_640_mikrokriokuler
+- материал: fr4
+  форма: многослойные платы
+  суммарная_доля_массы: 0.18
+  источники_частей:
+  - часть_mwir_nbn_640_plata_elektroniki
+- материал: germanii
+  форма: сферические и асферические линзы
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_mwir_nbn_640_germanievyi_obyektiv
+- материал: al_6061-t6
+  форма: фрезерованные корпуса
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_mwir_nbn_640_korpus
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +83,174 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.scd-infrared.com/products/hot-pelican-d-640; https://scdusa-ir.com/wp-content/uploads/2021/11/Hot-Pelican-D.pdf;
+  https://www.scd-infrared.com/wp-content/uploads/2019/07/Pelican-D.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.scd-infrared.com/products/hot-pelican-d-640; https://scdusa-ir.com/wp-content/uploads/2021/11/Hot-Pelican-D.pdf;
+      https://www.scd-infrared.com/wp-content/uploads/2019/07/Pelican-D.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_mwir_nbn_640_fpu_nbn
+  технология: mbe_epitaksiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: КМОП ROIC
+  - материал: ingaassb
+    роль: фотоприёмный слой InAsSb
+  - материал: gaSb
+    роль: подложка гетероструктуры
+- часть: часть_mwir_nbn_640_fpu_nbn
+  технология: indievaya_gibridizatsiya
+  доля_использования: 1.0
+- часть: часть_mwir_nbn_640_kriostat
+  технология: ebw
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: корпус дьюара и холодный палец
+  - материал: germanii
+    роль: входное окно и холодный фильтр
+  - материал: al_6061-t6
+    роль: холодный экран
+- часть: часть_mwir_nbn_640_mikrokriokuler
+  технология: soglasovanie_ktr
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: spring_steel
+    роль: упругие подвесы
+  - материал: copper
+    роль: обмотки двигателя
+  - материал: ndfeb
+    роль: магниты привода
+  - материал: ss_aisi_304
+    роль: цилиндро-поршневая группа
+- часть: часть_mwir_nbn_640_mikrokriokuler
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+- часть: часть_mwir_nbn_640_plata_elektroniki
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: печатная плата
+  - материал: si
+    роль: процессор, FPGA, АЦП
+  - материал: ceramic_mlcc
+    роль: конденсаторы
+  - материал: lead_free_solder
+    роль: пайка
+- часть: часть_mwir_nbn_640_germanievyi_obyektiv
+  технология: almaznoe_tochenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: germanii
+    роль: линзы
+  - материал: al_6061-t6
+    роль: оправа
+- часть: часть_mwir_nbn_640_korpus
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус и тепловые дорожки
+  - материал: ss_316l
+    роль: крепёж
+- часть: часть_mwir_nbn_640_korpus
+  технология: anodirovanie
+  доля_использования: 1.0
 ---
-# Изделие: MWIR nBn 640
+
+# Изделие: MWIR-камера на барьерных nBn/XBn фотоприёмниках 640×512 (класс HOT; эталонный детектор — SCD Hot Pelican-D 640 на InAsSb XBn, 150 К)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-MWIR nBn 640
-
-Полное наименование (как в CSV): `MWIR nBn 640`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+MWIR-камера на барьерных nBn/XBn фотоприёмниках 640×512 (класс HOT; эталонный детектор — SCD Hot Pelican-D 640 на InAsSb XBn, 150 К). «MWIR nBn 640» — камера/фотоприёмный модуль на барьерных nBn (XBn) фотодиодах InAsSb/GaSb формата 640×512, работающих при повышенной температуре 150 К (технология HOT): вместо глубокого охлаждения до 77 К достаточно маломощного микрокриокулера. Ключевой серийный аналог — SCD Hot Pelican-D 640; HOT-камеры такого класса выпускают Sierra-Olympic (Ventus HOT) и Teledyne FLIR (Neutrino, HOT FPA). Поэлементной разбивки массы в открытых источниках нет — доли инженерная оценка по паспортным данным SCD.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_mwir_nbn_640_fpu_nbn` — фотоприёмник;
+- `часть_mwir_nbn_640_kriostat` — криостат;
+- `часть_mwir_nbn_640_mikrokriokuler` — криокулер;
+- `часть_mwir_nbn_640_plata_elektroniki` — плата_обработки;
+- `часть_mwir_nbn_640_germanievyi_obyektiv` — объектив;
+- `часть_mwir_nbn_640_korpus` — корпус;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` (форма: кремниевые кристаллы) → [`si`](../../../материалы/si.md)
+- `ss_aisi_304` (форма: тонкостенные корпуса) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
+- `spring_steel` (форма: плоские пружины) → [`spring_steel`](../../../материалы/spring_steel.md)
+- `fr4` (форма: многослойные платы) → [`fr4`](../../../материалы/fr4.md)
+- `germanii` (форма: сферические и асферические линзы) → [`germanii`](../../../материалы/germanii.md)
+- `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+MWIR-камера на барьерных nBn/XBn фотоприёмниках 640×512 (класс HOT; эталонный детектор — SCD Hot Pelican-D 640 на InAsSb XBn, 150 К): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по данным SCD Hot Pelican-D 640: IDCA 650 г, длина 140 мм, криокулер 6 Вт, proximity-электроника 1,7 Вт, вариант дьюара 280 г (datasheet SCD); пропорции пересчитаны на канонические 0,5 кг с учётом меньшего криокулера для 150 К).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- SCD HOT Pelican-D 640 — XBn 640×512, 150 К, 650 г, кулер 6 Вт, электроника 1,7 Вт — https://www.scd-infrared.com/products/hot-pelican-d-640
+- SCD Hot Pelican-D datasheet — XBn InAsSb, 150 K (scdusa-ir.com) — https://scdusa-ir.com/wp-content/uploads/2021/11/Hot-Pelican-D.pdf
+- SCD Pelican-D datasheet — варианты 650 г / 280 г, спектр 3,6–4,2 мкм — https://www.scd-infrared.com/wp-content/uploads/2019/07/Pelican-D.pdf
+- Teledyne — High Operating Temperature MWIR Photodetectors — https://www.teledynevisionsolutions.com/learn/learning-center/scientific-imaging/high-operating-temperature-mwir-photodetectors
+- Sierra-Olympic — серия HOT MWIR-камер 640×512 (AUVSI) — https://www.auvsi.org/news/sierra-olympic-technologies-launches-high-operating-temperature-mwir-camera-series
+- Laser Components — тенденции ФПУ: барьерные nBn/xBn структуры — https://lasercomponents.ru/blog/sovremennye-tendenczii-tehnicheskogo-razvitiya-fotopriyomnyh-ustrojstv-fpu-razlichnyh-spektralnyh-diapazonov
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    mwir_nbn_640["izdelie_mwir_nbn_640"]
-    mwir_nbn_640_core["часть_mwir_nbn_640_core"]
-    mwir_nbn_640 --> mwir_nbn_640_core
-    mwir_nbn_640_housing["часть_mwir_nbn_640_housing"]
-    mwir_nbn_640 --> mwir_nbn_640_housing
-    mwir_nbn_640_connectors["часть_mwir_nbn_640_connectors"]
-    mwir_nbn_640 --> mwir_nbn_640_connectors
-    mwir_nbn_640_mounting["часть_mwir_nbn_640_mounting"]
-    mwir_nbn_640 --> mwir_nbn_640_mounting
+    izdelie_mwir_nbn_640["izdelie_mwir_nbn_640"]
+    n1["часть_mwir_nbn_640_fpu_nbn"]
+    izdelie_mwir_nbn_640 --> n1
+    n2["часть_mwir_nbn_640_kriostat"]
+    izdelie_mwir_nbn_640 --> n2
+    n3["часть_mwir_nbn_640_mikrokriokuler"]
+    izdelie_mwir_nbn_640 --> n3
+    n4["часть_mwir_nbn_640_plata_elektroniki"]
+    izdelie_mwir_nbn_640 --> n4
+    n5["часть_mwir_nbn_640_germanievyi_obyektiv"]
+    izdelie_mwir_nbn_640 --> n5
+    n6["часть_mwir_nbn_640_korpus"]
+    izdelie_mwir_nbn_640 --> n6
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

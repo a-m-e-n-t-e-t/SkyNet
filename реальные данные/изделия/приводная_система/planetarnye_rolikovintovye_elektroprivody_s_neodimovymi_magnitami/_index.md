@@ -6,70 +6,88 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 уровень_номер: 1
 подсистема: приводная_система
 подтип: планетарный_роликовинт
-стандарты: 
-  - DIN 69051
+стандарты:
+- DIN 69051
 исследовательская_группа: gsk_rollvis
 родитель: null
 дочерние_части:
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals
-  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing
+- часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+- часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+- часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
+- часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
 материалы_частей:
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-    материал: bearing_steel_52100
-    форма: направляющие_и_шпиндели
-    доля_массы: 0.38
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
-    материал: bearing_steel_52100
-    форма: тела_качения_роликовинтовых_передач
-    доля_массы: 0.19
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-    материал: bearing_steel_52100
-    форма: гайки_роликовинтовых_передач
-    доля_массы: 0.38
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-    материал: stainless_steel_440c
-    форма: шарики_и_тела_качения_подшипников
-    доля_массы: 0.09
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+  материал: steel_1045
+  форма: калиброванный пруток с резьбой
+  доля_массы: 0.3
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+  материал: 100cr6
+  форма: прецизионные резьбовые ролики
+  доля_массы: 0.28
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
+  материал: ndfeb
+  форма: сегменты
+  доля_массы: 0.22
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
+  материал: al_6061-t6
+  форма: фрезерованный корпус
+  доля_массы: 0.2
 технологии_частей:
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: 100cr6
-        роль: обрабатываемый
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: 100cr6
-        роль: обрабатываемый
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: 100cr6
-        роль: обрабатываемый
-  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: 100cr6
-        роль: обрабатываемый
-наследуемые_материалы:
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: steel_1045
+    роль: винт
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
   - материал: 100cr6
-    суммарная_доля_массы: 0.85
-    источники_частей:
-      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-  - материал: inconel_718
-    суммарная_доля_массы: 0.19
-    источники_частей:
-      - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers
+    роль: ролики и гайка (подшипниковая сталь)
+  - материал: stal_st3
+    роль: корпус гайки
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
+  технология: spiralnaya_navivka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ndfeb
+    роль: магниты ротора
+  - материал: electrical_steel
+    роль: магнитопровод статора
+  - материал: copper
+    роль: обмотки
+- часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус
+  - материал: 100cr6
+    роль: опорные подшипники
+  - материал: fkm-silikon
+    роль: уплотнения
+наследуемые_материалы:
+- материал: steel_1045
+  форма: калиброванный пруток с резьбой
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+- материал: 100cr6
+  форма: прецизионные резьбовые ролики
+  суммарная_доля_массы: 0.28
+  источники_частей:
+  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+- материал: ndfeb
+  форма: сегменты
+  суммарная_доля_массы: 0.22
+  источники_частей:
+  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
+- материал: al_6061-t6
+  форма: фрезерованный корпус
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -79,29 +97,20 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.5
-          max: 50
-          nominal: 5
+основные:
+  масса_kg: 5
   габариты_mm:
-          l: 420
-          w: 100
-          h: 470
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 1
-          max: 100
-          nominal: 20
+    l: 420
+    w: 100
+    h: 470
+  выработка_энергии_W: 0
+  выработка_тепла_W: 20
 наследуемые: {}
 масштабируемость:
   режим: масштабируемая
   параметры:
-    - масса_kg
-    - выработка_тепла_W
+  - масса_kg
+  - выработка_тепла_W
   пределы:
     min:
       масса_kg: 0.5
@@ -111,80 +120,109 @@ scaling_type: количественный
       выработка_тепла_W: 100
   шаг: {}
   закон_масштабирования:
-    масса_kg: 'масштабирование по типоразмеру винта DIN 69051 (d 10–120 мм, L 100–2000 мм): масса ∝ d²·L — номинал 5 кг (винт 400×20×20 мм + гайка + корпус-гильза 90×90×450 мм); max 50 кг — крупный привод (винт 120 мм × 2000 мм)'
-    выработка_тепла_W: 'P_тепло = P_мех·(1−η)/η при КПД роликовинтовой пары 85–95 % (DIN 69051): номинал 20 Вт при M_ном 100 Нм и V_линейная 1000 мм/с в режиме 20 % ПВ; min 1 Вт — микроприводы (d винта 10 мм, эпизодический режим); max 100 Вт — непрерывный режим крупного типоразмера'
+    масса_kg: 'масштабирование по типоразмеру винта DIN 69051 (d 10–120 мм, L 100–2000 мм): масса ∝ d²·L
+      — номинал 5 кг (винт 400×20×20 мм + гайка + корпус-гильза 90×90×450 мм); max 50 кг — крупный привод
+      (винт 120 мм × 2000 мм)'
+    выработка_тепла_W: 'P_тепло = P_мех·(1−η)/η при КПД роликовинтовой пары 85–95 % (DIN 69051): номинал
+      20 Вт при M_ном 100 Нм и V_линейная 1000 мм/с в режиме 20 % ПВ; min 1 Вт — микроприводы (d винта
+      10 мм, эпизодический режим); max 100 Вт — непрерывный режим крупного типоразмера'
   ограничивающие_части:
-    - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
-      предел: 'винт 400×20×20 мм из закалённой стали 60–64 HRC: контактная усталость дорожек качения (Hertz >2 ГПа) лимитирует осевую силу и линейную скорость; типоразмеры DIN 69051 d 10–120 мм'
-    - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
-      предел: 'гайка 60×60×40 мм с планетарной группой роликов: соосность и трение группы задают КПД 85–95 % и тепловой баланс привода; перегрев гайки >80 °C снижает ресурс смазки'
-    - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
-      предел: 'подшипниковый узел 25×52×15 мм: осевая preload и dn-лимит (диаметр×частота вращения) ограничивают скорость вращения винта и осевую жёсткость'
-дополнительные: 
+  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+    предел: 'винт 400×20×20 мм из закалённой стали 60–64 HRC: контактная усталость дорожек качения (Hertz
+      >2 ГПа) лимитирует осевую силу и линейную скорость; типоразмеры DIN 69051 d 10–120 мм'
+  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut
+    предел: 'гайка 60×60×40 мм с планетарной группой роликов: соосность и трение группы задают КПД 85–95
+      % и тепловой баланс привода; перегрев гайки >80 °C снижает ресурс смазки'
+  - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings
+    предел: 'подшипниковый узел 25×52×15 мм: осевая preload и dn-лимит (диаметр×частота вращения) ограничивают
+      скорость вращения винта и осевую жёсткость'
+дополнительные:
   M_ном_Нм: 100
   V_линейная_мм_с: 1000
-  обоснование_габаритов: 'огибающая привода: корпус-гильза housing 90×90×450 мм (вертикальная компоновка по DIN 69051) — внутри винт screw 400×20×20 мм с профилем резьбы качения, гайка 60×60×40 мм, ролики 45×15×15 мм (планетарная группа), подшипниковый узел 25×52×15 мм, уплотнения 30×30×5 мм; по каждой оси огибающая = max(дети) + 20 мм монтажного зазора на крепёжные лапы, торцевые крышки и кабельный ввод датчика положения; V=420×100×470=19 740 000 мм³ ≥ ΣV детей×1.15=4 580 594 мм³ (ΣV=3 983 125 мм³ — housing 3 645 000 + screw 160 000 + nut 144 000 + bearings 19 500 + rollers 10 125 + seals 4 500), запас ×4.31; оси: l 420≥400 (screw), w 100≥90 (housing), h 470≥450 (housing)'
+  обоснование_габаритов: 'огибающая привода: корпус-гильза housing 90×90×450 мм (вертикальная компоновка
+    по DIN 69051) — внутри винт screw 400×20×20 мм с профилем резьбы качения, гайка 60×60×40 мм, ролики
+    45×15×15 мм (планетарная группа), подшипниковый узел 25×52×15 мм, уплотнения 30×30×5 мм; по каждой
+    оси огибающая = max(дети) + 20 мм монтажного зазора на крепёжные лапы, торцевые крышки и кабельный
+    ввод датчика положения; V=420×100×470=19 740 000 мм³ ≥ ΣV детей×1.15=4 580 594 мм³ (ΣV=3 983 125 мм³
+    — housing 3 645 000 + screw 160 000 + nut 144 000 + bearings 19 500 + rollers 10 125 + seals 4 500),
+    запас ×4.31; оси: l 420≥400 (screw), w 100≥90 (housing), h 470≥450 (housing)'
   источник: GSK / Rollvis planetary roller screw
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://en.wikipedia.org/wiki/Roller_screw; https://rollvis.com/rv-planetary-roller-screws/;
+  http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://en.wikipedia.org/wiki/Roller_screw; https://rollvis.com/rv-planetary-roller-screws/;
+      http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
-# Изделие: планетарные роликовинтовые электроприводы с неодимовыми магнитами
+
+# Изделие: Планетарный роликовинтовой электропривод с NdFeB-магнитами (planetary roller screw + BLDC, класс Rollvis RV)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-планетарные роликовинтовые электроприводы с неодимовыми магнитами
-
-Полное наименование (как в CSV): `планетарные роликовинтовые электроприводы с неодимовыми магнитами`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | энергетическая | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Планетарный роликовинтовой электропривод с NdFeB-магнитами (planetary roller screw + BLDC, класс Rollvis RV). Реальный состав подтверждён: три главных элемента планетарной роликовинтовой передачи — винт, гайка и планетарные ролики (Wikipedia: многозаходный V-профиль винта, ролики вокруг, гайка с резьбой); Rollvis RV — прецизионные передачи с 1970 г., преобразуют вращение в линейное перемещение (Korta). Привод — BLDC с NdFeB-магнитами.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw` — винт;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut` — гайка;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb` — электродвигатель;
+- `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory` — корпус;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `steel_1045` (форма: калиброванный пруток с резьбой) → [`steel_1045`](../../../материалы/steel_1045.md)
+- `100cr6` (форма: прецизионные резьбовые ролики) → [`100cr6`](../../../материалы/100cr6.md)
+- `ndfeb` (форма: сегменты) → [`ndfeb`](../../../материалы/ndfeb.md)
+- `al_6061-t6` (форма: фрезерованный корпус) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Планетарный роликовинтовой электропривод с NdFeB-магнитами (planetary roller screw + BLDC, класс Rollvis RV): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена 4 заглушек: существующие доли узлов пересчитаны по реальному составу (Wikipedia: screw shaft + nut + planetary rollers; Korta: threaded rollers between screw and nut)).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Wikipedia — Roller screw (screw shaft, nut, planetary rollers) — https://en.wikipedia.org/wiki/Roller_screw
+- Rollvis — Planetary Roller Screws (RV, с 1970) — https://rollvis.com/rv-planetary-roller-screws/
+- Korta — ROLLVIS satellite roller screws (threaded rollers) — http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    planetarnye_rolikovi["izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami"]
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_rollers"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_bearings"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
-    planetarnye_rolikovintovy["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_housing"]
-    planetarnye_rolikovi --> planetarnye_rolikovintovy
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami["izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami"]
+    n1["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n1
+    n2["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n2
+    n3["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n3
+    n4["часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory"]
+    izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

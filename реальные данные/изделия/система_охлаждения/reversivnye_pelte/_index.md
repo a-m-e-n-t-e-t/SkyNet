@@ -18,16 +18,33 @@ id: izdelie_reversivnye_pelte
 материалы_частей:
   - часть: часть_reversivnye_pelte_peltier_couples
     материал: bi2te3
-    доля_массы: 0.137
+    доля_массы: 0.4
   - часть: часть_reversivnye_pelte_ceramic_top
     материал: oksid_alyuminiya
-    доля_массы: 0.149
+    доля_массы: 0.28
   - часть: часть_reversivnye_pelte_electrodes
     материал: copper
-    доля_массы: 0.06
+    доля_массы: 0.16
   - часть: часть_reversivnye_pelte_solder
     материал: splav_sn-pb
-    доля_массы: 0.054
+    доля_массы: 0.16
+наследуемые_материалы:
+  - материал: bi2te3
+    суммарная_доля_массы: 0.4
+    источники_частей:
+      - часть_reversivnye_pelte_peltier_couples
+  - материал: oksid_alyuminiya
+    суммарная_доля_массы: 0.28
+    источники_частей:
+      - часть_reversivnye_pelte_ceramic_top
+  - материал: copper
+    суммарная_доля_массы: 0.16
+    источники_частей:
+      - часть_reversivnye_pelte_electrodes
+  - материал: splav_sn-pb
+    суммарная_доля_массы: 0.16
+    источники_частей:
+      - часть_reversivnye_pelte_solder
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -59,7 +76,7 @@ scaling_type: количественный
   Qmax_W: 100
   источник: Ferrotec 9500 series
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -82,7 +99,12 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_reversivnye_pelte_peltier_couples` — термоэлементы;
+- `часть_reversivnye_pelte_ceramic_top` — керамика_верх;
+- `часть_reversivnye_pelte_electrodes` — электроды;
+- `часть_reversivnye_pelte_solder` — припой.
 
 ## Используемые технологии
 
@@ -90,7 +112,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `bi2te3` → [`bi2te3`](../../../материалы/bi2te3.md)
+- `oksid_alyuminiya` → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 
 ## Принцип работы
 
@@ -107,14 +132,13 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    reversivnye_pelte["izdelie_reversivnye_pelte"]
-    reversivnye_pelte_peltier["часть_reversivnye_pelte_peltier_couples"]
-    reversivnye_pelte --> reversivnye_pelte_peltier
-    reversivnye_pelte_ceramic["часть_reversivnye_pelte_ceramic_top"]
-    reversivnye_pelte --> reversivnye_pelte_ceramic
-    reversivnye_pelte --> reversivnye_pelte_ceramic
-    reversivnye_pelte_electro["часть_reversivnye_pelte_electrodes"]
-    reversivnye_pelte --> reversivnye_pelte_electro
-    reversivnye_pelte_solder["часть_reversivnye_pelte_solder"]
-    reversivnye_pelte --> reversivnye_pelte_solder
+    izdelie_reversivnye_pelte["izdelie_reversivnye_pelte"]
+    n1["часть_reversivnye_pelte_peltier_couples"]
+    izdelie_reversivnye_pelte --> n1
+    n2["часть_reversivnye_pelte_ceramic_top"]
+    izdelie_reversivnye_pelte --> n2
+    n3["часть_reversivnye_pelte_electrodes"]
+    izdelie_reversivnye_pelte --> n3
+    n4["часть_reversivnye_pelte_solder"]
+    izdelie_reversivnye_pelte --> n4
 ```

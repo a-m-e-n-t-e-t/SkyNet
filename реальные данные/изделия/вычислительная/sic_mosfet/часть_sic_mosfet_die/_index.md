@@ -26,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
-  доля_массы_родителя: 0.2
+  масса_kg: 0.00018
+  доля_массы_родителя: 0.06
   габариты_mm:
     l: 5.5
     w: 4.5
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.infineon.com/products/power/mosfet/silicon-carbide/baredies
@@ -55,8 +55,8 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | sic_кристалл | — | canon |
-| масса | 0.001 | kg | Infineon CoolSiC MOSFET bare dies: 750/1200 V, chip sizes 7–11 mΩ RDS(on) |
-| доля массы родителя | 0.2 | — | canon |
+| масса | 0.00018 | kg | Infineon CoolSiC MOSFET bare dies: 750/1200 V, chip sizes 7–11 mΩ RDS(on) |
+| доля массы родителя | 0.06 | — | canon |
 | габариты (Д×Ш×В) | 5.5×4.5×0.18 | mm | Infineon CoolSiC MOSFET bare dies: 750/1200 V, chip sizes 7–11 mΩ RDS(on) |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 4.95 | W | conduction+switching losses: I_rms≈10 A, RDS(on)=25 мОм → 2.5 Вт джоулевых + ~2.4 Вт переключательных (20–50 кГц); Wolfspeed C3M0030170P / MDPI Energies 18(23):6264 |
@@ -72,7 +72,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic.md`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
 
 ## Источники
 

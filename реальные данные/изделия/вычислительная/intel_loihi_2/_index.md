@@ -20,56 +20,55 @@ id: izdelie_intel_loihi_2
   - часть_intel_loihi_2_pcb
 материалы_частей:
   - часть: часть_intel_loihi_2_die
-    материал: silicon_wafer
-    форма: подложки_нейроморфных_процессоров
-    доля_массы: 0.1
+    материал: si
+    доля_массы: 0.0036
   - часть: часть_intel_loihi_2_substrate
-    материал: bt_resin
-    форма: подложки_bga_csp_нейроморфов
-    доля_массы: 0.14
+    материал: ptfe
+    доля_массы: 0.0132
   - часть: часть_intel_loihi_2_pins_balls
-    материал: copper_alloy
-    форма: штырьки_и_шарики_разъёмов
-    доля_массы: 0.1
+    материал: splav_sn-pb
+    доля_массы: 0.0034
   - часть: часть_intel_loihi_2_thermal_spreader
     материал: copper
-    форма: теплосъём_и_экранирование
-    доля_массы: 0.18
+    доля_массы: 0.0145
   - часть: часть_intel_loihi_2_encapsulant
-    материал: epoxy_molding
-    форма: encapsulant_нейроморфов_bga
-    доля_массы: 0.1
+    материал: epoksid_epon_828_teta
+    доля_массы: 0.25
   - часть: часть_intel_loihi_2_capacitors
-    материал: ceramic_mlcc
-    форма: развязка_и_фильтрация_нейроморфов
-    доля_массы: 0.1
+    материал: batio3
+    доля_массы: 0.05
   - часть: часть_intel_loihi_2_pcb
     материал: fr4
-    форма: несущая_плата_PCB
-    доля_массы: 0.16
+    доля_массы: 0.6653
 наследуемые_материалы:
-  - материал: copper
-    суммарная_доля_массы: 0.18
-    источники_частей: [часть_intel_loihi_2_thermal_spreader]
-  - материал: fr4
-    суммарная_доля_массы: 0.16
-    источники_частей: [часть_intel_loihi_2_pcb]
-  - материал: ptfe
-    суммарная_доля_массы: 0.14
-    источники_частей: [часть_intel_loihi_2_substrate]
   - материал: si
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_intel_loihi_2_die]
+    суммарная_доля_массы: 0.0036
+    источники_частей:
+      - часть_intel_loihi_2_die
+  - материал: ptfe
+    суммарная_доля_массы: 0.0132
+    источники_частей:
+      - часть_intel_loihi_2_substrate
   - материал: splav_sn-pb
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_intel_loihi_2_pins_balls]
+    суммарная_доля_массы: 0.0034
+    источники_частей:
+      - часть_intel_loihi_2_pins_balls
+  - материал: copper
+    суммарная_доля_массы: 0.0145
+    источники_частей:
+      - часть_intel_loihi_2_thermal_spreader
   - материал: epoksid_epon_828_teta
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_intel_loihi_2_encapsulant]
+    суммарная_доля_массы: 0.25
+    источники_частей:
+      - часть_intel_loihi_2_encapsulant
   - материал: batio3
-    суммарная_доля_массы: 0.1
-    источники_частей: [часть_intel_loihi_2_capacitors]
-
+    суммарная_доля_массы: 0.05
+    источники_частей:
+      - часть_intel_loihi_2_capacitors
+  - материал: fr4
+    суммарная_доля_массы: 0.6653
+    источники_частей:
+      - часть_intel_loihi_2_pcb
 технологии_частей:
   - часть: часть_intel_loihi_2_die
     технология: ion_implantation_si
@@ -140,7 +139,7 @@ scaling_type: количественный
   процесс: Intel 4 (7nm EUV)
   источник: open-neuromorphic.org/hardware/loihi-2-intel
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.intel.com/content/www/us/en/research/neuromorphic-computing-loihi-2-technology
@@ -162,20 +161,20 @@ Intel Loihi 2 — нейроморфный исследовательский п
 | нейроны | до 1 000 000 | шт | Intel Loihi 2 / open-neuromorphic.org |
 | синапсы | 120 000 000 | шт | open-neuromorphic.org |
 | техпроцесс | Intel 4 (EUV) | — | Intel Loihi 2 brief |
-| масса | 0.01 (0.005–0.05) | kg | канон |
+| масса | 0.01 | kg | канон |
 | выработка тепла | 1.0 (0.5–1.5) | W | канон |
 
 ## Состав
 
-Изделие верхнего уровня — BGA-пакет нейроморфного процессора, 7 дочерних частей:
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
 
-- `часть_intel_loihi_2_die` — кристалл Intel 4 (128 ядер, ~31 мм²)
-- `часть_intel_loihi_2_substrate` — BT-подложка (bismaleimide triazine) с переразводкой
-- `часть_intel_loihi_2_pins_balls` — BGA-выводы (шарики припоя на выводной рамке)
-- `часть_intel_loihi_2_thermal_spreader` — Cu-теплосъёмник (lid)
-- `часть_intel_loihi_2_encapsulant` — эпоксидная капсуляция пакета
-- `часть_intel_loihi_2_capacitors` — MLCC-развязка питания
-- `часть_intel_loihi_2_pcb` — несущая печатная плата
+- `часть_intel_loihi_2_die` — кремниевый_кристалл;
+- `часть_intel_loihi_2_substrate` — подложка_FR5_BT;
+- `часть_intel_loihi_2_pins_balls` — пины_BGA;
+- `часть_intel_loihi_2_thermal_spreader` — теплораспределитель;
+- `часть_intel_loihi_2_encapsulant` — инкапсулянт;
+- `часть_intel_loihi_2_capacitors` — блокировка_питания;
+- `часть_intel_loihi_2_pcb` — плата_носитель.
 
 ## Используемые технологии
 
@@ -183,7 +182,13 @@ Intel Loihi 2 — нейроморфный исследовательский п
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` → [`si`](../../../материалы/si.md)
+- `ptfe` → [`ptfe`](../../../материалы/ptfe.md)
+- `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
+- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `fr4` → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы
 
@@ -202,19 +207,19 @@ Intel Loihi 2 — нейроморфный исследовательский п
 
 ```mermaid
 graph TD
-    intel_loihi_2["izdelie_intel_loihi_2"]
-    intel_loihi_2_die["часть_intel_loihi_2_die"]
-    intel_loihi_2 --> intel_loihi_2_die
-    intel_loihi_2_substrate["часть_intel_loihi_2_substrate"]
-    intel_loihi_2 --> intel_loihi_2_substrate
-    intel_loihi_2_pins_balls["часть_intel_loihi_2_pins_balls"]
-    intel_loihi_2 --> intel_loihi_2_pins_balls
-    intel_loihi_2_thermal_spr["часть_intel_loihi_2_thermal_spreader"]
-    intel_loihi_2 --> intel_loihi_2_thermal_spr
-    intel_loihi_2_encapsulant["часть_intel_loihi_2_encapsulant"]
-    intel_loihi_2 --> intel_loihi_2_encapsulant
-    intel_loihi_2_capacitors["часть_intel_loihi_2_capacitors"]
-    intel_loihi_2 --> intel_loihi_2_capacitors
-    intel_loihi_2_pcb["часть_intel_loihi_2_pcb"]
-    intel_loihi_2 --> intel_loihi_2_pcb
+    izdelie_intel_loihi_2["izdelie_intel_loihi_2"]
+    n1["часть_intel_loihi_2_die"]
+    izdelie_intel_loihi_2 --> n1
+    n2["часть_intel_loihi_2_substrate"]
+    izdelie_intel_loihi_2 --> n2
+    n3["часть_intel_loihi_2_pins_balls"]
+    izdelie_intel_loihi_2 --> n3
+    n4["часть_intel_loihi_2_thermal_spreader"]
+    izdelie_intel_loihi_2 --> n4
+    n5["часть_intel_loihi_2_encapsulant"]
+    izdelie_intel_loihi_2 --> n5
+    n6["часть_intel_loihi_2_capacitors"]
+    izdelie_intel_loihi_2 --> n6
+    n7["часть_intel_loihi_2_pcb"]
+    izdelie_intel_loihi_2 --> n7
 ```

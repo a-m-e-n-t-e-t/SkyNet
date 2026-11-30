@@ -6,23 +6,54 @@ id: izdelie_event_cameras
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_event_cameras_core
-  - часть_event_cameras_housing
-  - часть_event_cameras_connectors
-  - часть_event_cameras_mounting
+- часть_event_cameras_evk4_sensornyi_modul_imx636
+- часть_event_cameras_evk4_plata_interfeisa_usb
+- часть_event_cameras_evk4_korpus_alyuminievogo_splava
+- часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta
 материалы_частей:
-  - часть: часть_event_cameras_core
-    материал: al_6061-t6
-    доля_массы: 0.45
-  - часть: часть_event_cameras_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_event_cameras_evk4_sensornyi_modul_imx636
+  материал: si
+  форма: полупроводниковые кристаллы
+  доля_массы: 0.1
+- часть: часть_event_cameras_evk4_plata_interfeisa_usb
+  материал: fr4
+  форма: многослойные печатные платы
+  доля_массы: 0.22
+- часть: часть_event_cameras_evk4_korpus_alyuminievogo_splava
+  материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  доля_массы: 0.55
+- часть: часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta
+  материал: latun_c36000
+  форма: точёные кольца
+  доля_массы: 0.13
+наследуемые_материалы:
+- материал: si
+  форма: полупроводниковые кристаллы
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_event_cameras_evk4_sensornyi_modul_imx636
+- материал: fr4
+  форма: многослойные печатные платы
+  суммарная_доля_массы: 0.22
+  источники_частей:
+  - часть_event_cameras_evk4_plata_interfeisa_usb
+- материал: al_6061-t6
+  форма: фрезерованные корпусные детали
+  суммарная_доля_массы: 0.55
+  источники_частей:
+  - часть_event_cameras_evk4_korpus_alyuminievogo_splava
+- материал: latun_c36000
+  форма: точёные кольца
+  суммарная_доля_массы: 0.13
+  источники_частей:
+  - часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +63,141 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.prophesee.ai/event-camera-evk4; https://www.prophesee.ai/wp-content/uploads/2026/03/EVK4-HD-Prophesee-Evaluation-Kit-Brief-2026.pdf;
+  https://www.prophesee.ai/wp-content/uploads/2024/05/IMX636-Product-Brief-2024-v3.0.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.prophesee.ai/event-camera-evk4; https://www.prophesee.ai/wp-content/uploads/2026/03/EVK4-HD-Prophesee-Evaluation-Kit-Brief-2026.pdf;
+      https://www.prophesee.ai/wp-content/uploads/2024/05/IMX636-Product-Brief-2024-v3.0.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_event_cameras_evk4_sensornyi_modul_imx636
+  технология: event-driven_arhitektura
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: si
+    роль: кристаллы пиксельной матрицы и логики
+  - материал: bt_resin
+    роль: подложка корпуса сенсора
+  - материал: copper
+    роль: металлизация, выводы
+- часть: часть_event_cameras_evk4_sensornyi_modul_imx636
+  технология: 3d-stacking_tsv
+  доля_использования: 1.0
+- часть: часть_event_cameras_evk4_plata_interfeisa_usb
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: copper
+    роль: проводящие слои, пайка
+  - материал: si
+    роль: контроллер USB, микросхемы
+- часть: часть_event_cameras_evk4_korpus_alyuminievogo_splava
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: фрезерованный корпус (марка сплава — оценка)
+  - материал: ss_aisi_304
+    роль: крепёж
+- часть: часть_event_cameras_evk4_korpus_alyuminievogo_splava
+  технология: anodirovanie
+  доля_использования: 1.0
+- часть: часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: latun_c36000
+    роль: кольцо байонета
+  - материал: al_6061-t6
+    роль: адаптационные детали узла
 ---
-# Изделие: event cameras
+
+# Изделие: Prophesee Metavision EVK4 HD — событийная USB-камера на стековом сенсоре Sony IMX636
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-event cameras, DVS
-
-Полное наименование (как в CSV): `event cameras, DVS`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Prophesee Metavision EVK4 HD — событийная USB-камера на стековом сенсоре Sony IMX636. Изделие в CSV обезличено («event cameras, DVS»); в качестве типового представителя взят Prophesee EVK4 HD. Каноническая масса базы 0,5 кг не менялась, доли посчитаны от реальной массы 40 г. Состав узлов: стековый сенсор Sony IMX636 (1280×720, пиксель 4,86 мкм — минимальный в отрасли на момент выпуска), плата USB 3.0, фрезерованный алюминиевый корпус 30×30×36 мм, байонет C/CS-mount; массовые доли узлов — оценка (разборок не найдено).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_event_cameras_evk4_sensornyi_modul_imx636` — фотоприёмник;
+- `часть_event_cameras_evk4_plata_interfeisa_usb` — электронная_плата;
+- `часть_event_cameras_evk4_korpus_alyuminievogo_splava` — корпус;
+- `часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta` — оптический_байонет;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `si` (форма: полупроводниковые кристаллы) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `latun_c36000` (форма: точёные кольца) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Prophesee Metavision EVK4 HD — событийная USB-камера на стековом сенсоре Sony IMX636: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (полная масса EVK4 HD — 40 г без объектива, корпус из алюминиевого сплава (бриф Prophesee EVK4 2026); разбивку по узлам производитель не публикует — инженерная оценка от 40 г; сенсорный модуль для сравнения: модуль CenturyArks на IMX636 целиком весит ≈12 г).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Prophesee EVK4 HD — страница продукта (40 г, алюминиевый корпус, C/CS-mount) — https://www.prophesee.ai/event-camera-evk4
+- PROPHESEE EVALUATION KIT 4 — HD, бриф 2026 (30×30×36 мм, 40 г, IMX636, aluminum alloy casing) — https://www.prophesee.ai/wp-content/uploads/2026/03/EVK4-HD-Prophesee-Evaluation-Kit-Brief-2026.pdf
+- Sony IMX636-AAMR-C Product Brief (1280×720, 1/2,5", 3,0 В) — https://www.prophesee.ai/wp-content/uploads/2024/05/IMX636-Product-Brief-2024-v3.0.pdf
+- Sony Semiconductor — выпуск стековых событийных сенсоров с пикселем 4,86 мкм — https://www.sony-semicon.com/en/news/2021/2021090901.html
+- Prophesee/Sony — разработка стекового событийного сенсора — https://www.prophesee.ai/2020/02/19/prophesee-sony-stacked-event-based-vision-sensor
+- EVK4 HD Evaluation Kit Camera Manual 1.1 (USB Type-C, USB 3.0) — https://www.prophesee.ai/wp-content/uploads/2023/01/EVK4-HD-Prophesee-Evaluation-Kit-Camera-Manual-1.1.pdf
+- 1st Vision — Prophesee Metavision EVK4 HD (40 г, алюминиевый корпус, варианты крепления) — https://www.1stvision.com/cameras/EVK4-HD-USB-event-camera-evaluation-kit
+- CenturyArks — первый коммерческий MIPI-модуль на IMX636 (28,5×31×35 мм, ≈12 г без объектива) — https://www.prophesee.ai/2025/10/28/centuryarks-launches-first-commercial-event-based-vision-camera-module-with-mipi-interface
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    event_cameras["izdelie_event_cameras"]
-    event_cameras_core["часть_event_cameras_core"]
-    event_cameras --> event_cameras_core
-    event_cameras_housing["часть_event_cameras_housing"]
-    event_cameras --> event_cameras_housing
-    event_cameras_connectors["часть_event_cameras_connectors"]
-    event_cameras --> event_cameras_connectors
-    event_cameras_mounting["часть_event_cameras_mounting"]
-    event_cameras --> event_cameras_mounting
+    izdelie_event_cameras["izdelie_event_cameras"]
+    n1["часть_event_cameras_evk4_sensornyi_modul_imx636"]
+    izdelie_event_cameras --> n1
+    n2["часть_event_cameras_evk4_plata_interfeisa_usb"]
+    izdelie_event_cameras --> n2
+    n3["часть_event_cameras_evk4_korpus_alyuminievogo_splava"]
+    izdelie_event_cameras --> n3
+    n4["часть_event_cameras_evk4_uzel_krepleniya_i_bayoneta"]
+    izdelie_event_cameras --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

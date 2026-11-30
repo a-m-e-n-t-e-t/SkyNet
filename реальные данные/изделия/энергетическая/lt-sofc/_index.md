@@ -20,16 +20,47 @@ id: izdelie_lt-sofc
 материалы_частей:
   - часть: часть_lt-sofc_anode
     материал: ni-ysz
-    доля_массы: 0.18
+    доля_массы: 0.2
   - часть: часть_lt-sofc_electrolyte
-    материал: ysz_electrolyte
-    доля_массы: 0.095
+    материал: 8ysz
+    доля_массы: 0.1
   - часть: часть_lt-sofc_cathode
     материал: lsm_cathode
-    доля_массы: 0.18
+    доля_массы: 0.2
   - часть: часть_lt-sofc_interconnect
     материал: crofer_22_apu
-    доля_массы: 0.285
+    доля_массы: 0.3
+  - часть: часть_lt-sofc_seal
+    материал: glass_ceramic_bcas
+    доля_массы: 0.04
+  - часть: часть_lt-sofc_manifold
+    материал: ss_aisi_304
+    доля_массы: 0.16
+наследуемые_материалы:
+  - материал: ni-ysz
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_lt-sofc_anode
+  - материал: 8ysz
+    суммарная_доля_массы: 0.1
+    источники_частей:
+      - часть_lt-sofc_electrolyte
+  - материал: lsm_cathode
+    суммарная_доля_массы: 0.2
+    источники_частей:
+      - часть_lt-sofc_cathode
+  - материал: crofer_22_apu
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_lt-sofc_interconnect
+  - материал: glass_ceramic_bcas
+    суммарная_доля_массы: 0.04
+    источники_частей:
+      - часть_lt-sofc_seal
+  - материал: ss_aisi_304
+    суммарная_доля_массы: 0.16
+    источники_частей:
+      - часть_lt-sofc_manifold
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -63,7 +94,7 @@ scaling_type: количественный
   топливо: H2 + CO
   источник: Ceres Power steel-cell SOFC
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -86,7 +117,14 @@ LT-SOFC (low-temperature SOFC, 300 °C)
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
+
+- `часть_lt-sofc_anode` — анод_Ni_Cermet;
+- `часть_lt-sofc_electrolyte` — YSZ_электролит;
+- `часть_lt-sofc_cathode` — катод_LSM;
+- `часть_lt-sofc_interconnect` — интерконнект;
+- `часть_lt-sofc_seal` — герметизация;
+- `часть_lt-sofc_manifold` — коллектор_газа.
 
 ## Используемые технологии
 
@@ -94,7 +132,12 @@ LT-SOFC (low-temperature SOFC, 300 °C)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `ni-ysz` → [`ni-ysz`](../../../материалы/ni-ysz.md)
+- `8ysz` → [`8ysz`](../../../материалы/8ysz.md)
+- `lsm_cathode` → [`lsm_cathode`](../../../материалы/lsm_cathode.md)
+- `crofer_22_apu` → [`crofer_22_apu`](../../../материалы/crofer_22_apu.md)
+- `glass_ceramic_bcas` → [`glass_ceramic_bcas`](../../../материалы/glass_ceramic_bcas.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
 ## Принцип работы
 
@@ -121,17 +164,17 @@ F15d: Σ генераторов внутри = анод 100 Вт + катод 10
 
 ```mermaid
 graph TD
-    lt-sofc["izdelie_lt-sofc"]
-    lt-sofc_anode["часть_lt-sofc_anode"]
-    lt-sofc --> lt-sofc_anode
-    lt-sofc_electrolyte["часть_lt-sofc_electrolyte"]
-    lt-sofc --> lt-sofc_electrolyte
-    lt-sofc_cathode["часть_lt-sofc_cathode"]
-    lt-sofc --> lt-sofc_cathode
-    lt-sofc_interconnect["часть_lt-sofc_interconnect"]
-    lt-sofc --> lt-sofc_interconnect
-    lt-sofc_seal["часть_lt-sofc_seal"]
-    lt-sofc --> lt-sofc_seal
-    lt-sofc_manifold["часть_lt-sofc_manifold"]
-    lt-sofc --> lt-sofc_manifold
+    izdelie_lt-sofc["izdelie_lt-sofc"]
+    n1["часть_lt-sofc_anode"]
+    izdelie_lt-sofc --> n1
+    n2["часть_lt-sofc_electrolyte"]
+    izdelie_lt-sofc --> n2
+    n3["часть_lt-sofc_cathode"]
+    izdelie_lt-sofc --> n3
+    n4["часть_lt-sofc_interconnect"]
+    izdelie_lt-sofc --> n4
+    n5["часть_lt-sofc_seal"]
+    izdelie_lt-sofc --> n5
+    n6["часть_lt-sofc_manifold"]
+    izdelie_lt-sofc --> n6
 ```

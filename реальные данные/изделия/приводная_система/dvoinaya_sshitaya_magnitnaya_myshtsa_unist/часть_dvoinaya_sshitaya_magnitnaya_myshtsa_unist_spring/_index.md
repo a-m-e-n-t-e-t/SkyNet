@@ -7,15 +7,14 @@ id: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
 подсистема: приводная_система
 подтип: пружина
 стандарты:
-  - ISO 9001
+- ISO 9001
 исследовательская_группа: null
 родитель: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
 дочерние_части: []
 материалы_частей:
-  - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
-    материал: spring_steel
-    доля_массы: 1.0
-
+- часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
+  материал: spring_steel
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -26,8 +25,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.019
-  доля_массы_родителя: 0.19
+  масса_kg: 0.015
+  доля_массы_родителя: 0.15
   габариты_mm:
     l: 48
     w: 12
@@ -36,19 +35,19 @@ scaling_type: количественный
   выработка_тепла_W: 0
 наследуемые: {}
 дополнительные:
-  тип_пружины: 'витая пружина сжатия (возвратная)'
+  тип_пружины: витая пружина сжатия (возвратная)
   проволока_mm: 2.2
   витков: 20
   свободная_длина_mm: 48
   ход_родителя_mm: 30
-
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-05
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-верификация
 источник_url: https://www.fushunspecialsteel.com/astm-a228-music-wire
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
 
 ## Описание
@@ -83,7 +82,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `spring_steel` (ASTM A228 music wire) → [`spring_steel.md`](../../../../материалы/spring_steel.md)
+- `spring_steel` → [`spring_steel`](../../../../материалы/spring_steel.md)
 
 ## Источники
 

@@ -6,22 +6,43 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
 уровень_номер: 1
 подсистема: приводная_система
 подтип: прочее
-стандарты: 
-  - ISO 9001
+стандарты:
+- ISO 9001
 исследовательская_группа: various
 родитель: null
 дочерние_части:
-  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core
-  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing
-  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors
-  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting
+- часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
+- часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
+- часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
 материалы_частей:
-  - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core
-    материал: stal_st3
-    доля_массы: 0.45
-  - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
+  материал: copper_alloy
+  форма: точёная втулка
+  доля_массы: 0.5
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
+  материал: stainless_steel_440c
+  форма: точёный вал
+  доля_массы: 0.25
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
+  материал: ss_316l
+  форма: обвязка
+  доля_массы: 0.25
+наследуемые_материалы:
+- материал: copper_alloy
+  форма: точёная втулка
+  суммарная_доля_массы: 0.5
+  источники_частей:
+  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
+- материал: stainless_steel_440c
+  форма: точёный вал
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
+- материал: ss_316l
+  форма: обвязка
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -31,82 +52,112 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.1
-          max: 100
-          nominal: 5
+основные:
+  масса_kg: 5
   габариты_mm:
-          l: 200
-          w: 200
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 100
-          nominal: 0
-  выработка_тепла_W:
-          min: 0
-          max: 100
-          nominal: 1
+    l: 200
+    w: 200
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.sciencedirect.com/topics/engineering/aerostatic-bearing; https://bentlybearings.com/restriction-and-compensation;
+  https://en.wikipedia.org/wiki/Air_bearing
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.sciencedirect.com/topics/engineering/aerostatic-bearing; https://bentlybearings.com/restriction-and-compensation;
+      https://en.wikipedia.org/wiki/Air_bearing
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper_alloy
+    роль: бронзовая втулка
+  - материал: ss_aisi_304
+    роль: корпус и каналы
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stainless_steel_440c
+    роль: вал
+- часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
+  технология: lbw
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: трубки и арматура
+  - материал: gelii
+    роль: рабочее тело (запас)
 ---
-# Изделие: Гидростатические газовые подшипники на гелии
+
+# Изделие: Газостатические подшипники на гелии (externally pressurized gas bearings)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Гидростатические газовые подшипники на гелии
-
-Полное наименование (как в CSV): `Гидростатические газовые подшипники на гелии`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | прочее | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Газостатические подшипники на гелии (externally pressurized gas bearings). Реальная конструкция подтверждена: аэростатические подшипники требуют внешнего источника высокого давления (ScienceDirect: external source of high pressure gas); дросселирование (restriction) управляет потоком в зазор (Bently: Externally Pressurized Porous Gas Bearings require restriction to control the flow of air into the gap). Рабочее тело — гелий (инертность, низкая вязкость, криосовместимость).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami` — подшипниковая_втулка;
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val` — вал;
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi` — система_подачи;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `copper_alloy` (форма: точёная втулка) → [`copper_alloy`](../../../материалы/copper_alloy.md)
+- `stainless_steel_440c` (форма: точёный вал) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
+- `ss_316l` (форма: обвязка) → [`ss_316l`](../../../материалы/ss_316l.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Газостатические подшипники на гелии (externally pressurized gas bearings): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции аэростатических подшипников с внешним наддувом: втулка с дросселями — доминанта, остальное — система подачи и уплотнения).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- ScienceDirect — Aerostatic Bearing overview (external high pressure gas) — https://www.sciencedirect.com/topics/engineering/aerostatic-bearing
+- Bently Bearings — Restriction and Compensation of Gas Bearings — https://bentlybearings.com/restriction-and-compensation
+- Wikipedia — Air bearing (aerostatic thin film) — https://en.wikipedia.org/wiki/Air_bearing
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    gidrostaticheskie_ga["izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii"]
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_core"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_housing"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_connectors"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
-    gidrostaticheskie_gazovye["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_mounting"]
-    gidrostaticheskie_ga --> gidrostaticheskie_gazovye
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii["izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii"]
+    n1["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n1
+    n2["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n2
+    n3["часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi"]
+    izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

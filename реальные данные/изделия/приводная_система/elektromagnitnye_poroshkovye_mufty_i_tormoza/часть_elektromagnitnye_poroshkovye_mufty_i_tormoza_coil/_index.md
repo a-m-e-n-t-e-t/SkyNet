@@ -7,16 +7,15 @@ id: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
 подсистема: приводная_система
 подтип: электромагнит
 стандарты:
-  - Mitsubishi SH-170030ENG
-  - IEC 60317 (обмоточный провод)
+- Mitsubishi SH-170030ENG
+- IEC 60317 (обмоточный провод)
 исследовательская_группа: null
 родитель: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
 дочерние_части: []
 материалы_частей:
-  - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
-    материал: copper
-    доля_массы: 1.0
-
+- часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
+  материал: copper
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -27,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.8
-  доля_массы_родителя: 0.16
+  масса_kg: 0.75
+  доля_массы_родителя: 0.15
   габариты_mm:
     l: 120
     w: 40
@@ -38,12 +37,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/clutch/sh-170030eng/sh170030eng-a.pdf
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
 
 ## Описание
@@ -76,7 +76,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper` → [`copper.md`](../../../../материалы/copper.md)
+- `copper` → [`copper`](../../../../материалы/copper.md)
 
 ## Источники
 

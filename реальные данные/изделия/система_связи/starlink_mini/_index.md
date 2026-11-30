@@ -12,19 +12,27 @@ id: izdelie_starlink_mini
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_starlink_mini_core
-- часть_starlink_mini_housing
-- часть_starlink_mini_connectors
-- часть_starlink_mini_mounting
+- часть_starlink_mini_fazirovannaya_reshetka
+- часть_starlink_mini_sbc_catapult
+- часть_starlink_mini_modul_wifi_i_bpp
+- часть_starlink_mini_korpus_radiator
 материалы_частей:
-- часть: часть_starlink_mini_core
+- часть: часть_starlink_mini_fazirovannaya_reshetka
+  материал: fr4
+  форма: многослойная антенна
+  доля_массы: 0.4
+- часть: часть_starlink_mini_sbc_catapult
+  материал: si
+  форма: корпусированные БИС
+  доля_массы: 0.15
+- часть: часть_starlink_mini_modul_wifi_i_bpp
+  материал: fr4
+  форма: модульные платы
+  доля_массы: 0.12
+- часть: часть_starlink_mini_korpus_radiator
   материал: al_6061-t6
-  форма: силовые_элементы_конструкций
-  доля_массы: 0.45
-- часть: часть_starlink_mini_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  форма: литой корпус с оребрением
+  доля_массы: 0.33
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -35,53 +43,80 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.5
-    max: 2.0
-    nominal: 1.16
+  масса_kg: 1.16
   габариты_mm:
     l: 300
     w: 260
     h: 50
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_starlink_mini_core
-  технология: frezervanie_chpu
+- часть: часть_starlink_mini_fazirovannaya_reshetka
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: многослойная плата решётки
+  - материал: copper
+    роль: патч-элементы и шины
+  - материал: ptfe_microwave_substrate
+    роль: СВЧ-слои
+- часть: часть_starlink_mini_sbc_catapult
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: плата
+  - материал: si
+    роль: SoC и память
+  - материал: copper
+    роль: проводники
+- часть: часть_starlink_mini_modul_wifi_i_bpp
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы
+  - материал: si
+    роль: чипы Wi-Fi и ШИМ
+  - материал: silikon_40_50_shore_a
+    роль: термопрокладки
+- часть: часть_starlink_mini_korpus_radiator
+  технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_starlink_mini_housing
-  технология: anodirovanie
-  доля_использования: 1.0
-  материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+    роль: корпус с рёбрами
+  - материал: neilon_6_66
+    роль: подставка и уплотнения
 наследуемые_материалы:
+- материал: fr4
+  форма: многослойная антенна
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_starlink_mini_fazirovannaya_reshetka
+- материал: si
+  форма: корпусированные БИС
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_starlink_mini_sbc_catapult
+- материал: fr4
+  форма: модульные платы
+  суммарная_доля_массы: 0.12
+  источники_частей:
+  - часть_starlink_mini_modul_wifi_i_bpp
 - материал: al_6061-t6
-  суммарная_доля_массы: 0.45
+  форма: литой корпус с оребрением
+  суммарная_доля_массы: 0.33
   источники_частей:
-  - часть_starlink_mini_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_starlink_mini_housing
-  форма: корпуса_электроники
+  - часть_starlink_mini_korpus_radiator
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -104,70 +139,84 @@ scaling_type: количественный
     max_единиц_в_системе: 100
     min_массы: 0.5
     max_массы: 2.0
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на cables+mount); типовая установка: Starlink Mini (SpaceX, 298×259×40
-    mm, 1.16 kg, IP67, built-in Wi-Fi 6 router, 50-250 Mbps, ~3.8W power)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на cables+mount);
+    типовая установка: Starlink Mini (SpaceX, 298×259×40 mm, 1.16 kg, IP67, built-in Wi-Fi 6 router, 50-250
+    Mbps, ~3.8W power)'
   ограничивающие_части:
-  - часть_starlink_mini_core (Ku-band phased-array antenna — критическая зависимость
-    от SpaceX поставок)
-  - часть_starlink_mini_housing (aluminum + anodizing + IP67 sealing — стандартное
-    производство)
-источник_url: https://starlink.com/specifications/5
-источник_дата: '2026-11-11'
+  - часть_starlink_mini_core (Ku-band phased-array antenna — критическая зависимость от SpaceX поставок)
+  - часть_starlink_mini_housing (aluminum + anodizing + IP67 sealing — стандартное производство)
+источник_url: https://x.com/olegkutkov/status/1817929594902585421; https://starlink.com/public-files/specification_sheet_mini.pdf;
+  https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://x.com/olegkutkov/status/1817929594902585421; https://starlink.com/public-files/specification_sheet_mini.pdf;
+      https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
+# Изделие: Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS)
 
-# Изделие: Starlink Mini
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Starlink Mini
-
-Полное наименование (как в CSV): `Starlink Mini`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS). Реальная архитектура подтверждена teardown (Oleg Kutkov): новый SoC Catapult со встроенным secure core, однокристальная память 8 Гб, 2 цифровых формирователя луча (beamformer), GNSS-приёмник с внешним LNA и патч-антенной; официальный спецификат: 1,10 кг (1,16 кг с подставкой), размер ~12×10 дюймов (Payload). Антенная решётка + SoC-плата + Wi-Fi роутер + БП в корпусе-радиаторе.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_starlink_mini_fazirovannaya_reshetka` — антенна;
+- `часть_starlink_mini_sbc_catapult` — вычислительная_плата;
+- `часть_starlink_mini_modul_wifi_i_bpp` — связь_питание;
+- `часть_starlink_mini_korpus_radiator` — корпус;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `fr4` (форма: многослойная антенна) → [`fr4`](../../../материалы/fr4.md)
+- `si` (форма: корпусированные БИС) → [`si`](../../../материалы/si.md)
+- `fr4` (форма: модульные платы) → [`fr4`](../../../материалы/fr4.md)
+- `al_6061-t6` (форма: литой корпус с оребрением) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена 2 заглушек; общий вес из официального спецификата 1,10 кг (2,43 lb), доли узлов — оценка по teardown Oleg Kutkov).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Oleg Kutkov — Starlink Mini teardown (SoC Catapult, 8 Gb, 2 beamformer, GNSS) — https://x.com/olegkutkov/status/1817929594902585421
+- Starlink — Mini Specifications (1,10 kg; 1,16 kg with kickstand) — https://starlink.com/public-files/specification_sheet_mini.pdf
+- Payload — Starlink Mini impact (12×10 in, 2.5 lb) — https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    starlink_mini["izdelie_starlink_mini"]
-    starlink_mini_core["часть_starlink_mini_core"]
-    starlink_mini --> starlink_mini_core
-    starlink_mini_housing["часть_starlink_mini_housing"]
-    starlink_mini --> starlink_mini_housing
-    starlink_mini_connectors["часть_starlink_mini_connectors"]
-    starlink_mini --> starlink_mini_connectors
-    starlink_mini_mounting["часть_starlink_mini_mounting"]
-    starlink_mini --> starlink_mini_mounting
+    izdelie_starlink_mini["izdelie_starlink_mini"]
+    n1["часть_starlink_mini_fazirovannaya_reshetka"]
+    izdelie_starlink_mini --> n1
+    n2["часть_starlink_mini_sbc_catapult"]
+    izdelie_starlink_mini --> n2
+    n3["часть_starlink_mini_modul_wifi_i_bpp"]
+    izdelie_starlink_mini --> n3
+    n4["часть_starlink_mini_korpus_radiator"]
+    izdelie_starlink_mini --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

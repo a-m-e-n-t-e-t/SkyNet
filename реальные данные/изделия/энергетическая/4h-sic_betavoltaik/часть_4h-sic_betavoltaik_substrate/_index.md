@@ -38,7 +38,7 @@ scaling_type: количественный
 дополнительные:
   тепловыделение: 'пассивная подложка — тепла не выделяет; проводит тепло распада Ni-63 (5.8 мВт) от изотопа через диод к корпусу'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.sciencedirect.com/topics/engineering/betavoltaic-battery
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic.md`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
 
 ## Источники
 

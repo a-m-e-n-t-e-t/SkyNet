@@ -12,32 +12,52 @@ id: izdelie_dea
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
-- часть_dea_core
-- часть_dea_housing
-- часть_dea_connectors
-- часть_dea_mounting
+- часть_dea_elastomernaya_membrana
+- часть_dea_podatlivye_elektrody
+- часть_dea_zhestkaya_rama
+- часть_dea_vysokovoltnye_vyvody
 материалы_частей:
-- часть: часть_dea_core
+- часть: часть_dea_elastomernaya_membrana
   материал: elastomernaya_matritsa
-  форма: плёнка_DEA_core
-  доля_массы: 0.45
-- часть: часть_dea_housing
+  форма: предрастянутая плёнка
+  доля_массы: 0.35
+- часть: часть_dea_podatlivye_elektrody
+  материал: carbon_black
+  форма: паста
+  доля_массы: 0.08
+- часть: часть_dea_zhestkaya_rama
   материал: al_6061-t6
-  форма: корпуса_электроники
-  доля_массы: 0.27
+  форма: фрезерованные профильные детали
+  доля_массы: 0.5
+- часть: часть_dea_vysokovoltnye_vyvody
+  материал: copper
+  форма: гибкий провод
+  доля_массы: 0.07
 технологии_частей:
-- часть: часть_dea_core
-  технология: vyrubka_listovyh_elastomerov
+- часть: часть_dea_podatlivye_elektrody
+  технология: gidrofobnoe_pokrytie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: elastomernaya_matritsa
-    роль: обрабатываемый
-- часть: часть_dea_housing
+  - материал: carbon_black
+    роль: проводящая фаза смазки
+  - материал: silikon_80_shore_a_steklyannye_mikrosfery
+    роль: связующее смазки
+- часть: часть_dea_zhestkaya_rama
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: al_6061-t6
+    роль: рама
+  - материал: tedlar_pet
+    роль: акриловый аналог рамы (PMMA)
+- часть: часть_dea_vysokovoltnye_vyvody
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: жилы выводов
+  - материал: silikon_80_shore_a_steklyannye_mikrosfery
+    роль: силиконовая изоляция ВН
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -48,42 +68,44 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 0.05
-    max: 0.15
-    nominal: 0.08
+  масса_kg: 0.08
   габариты_mm:
     l: 93
     w: 93
     h: 51
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 50
-    nominal: 5
+  выработка_энергии_W: 0
+  выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9656233
-источник_разбора: веб-верификация
-источник_дата: '2026-11-11'
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.672154/full;
+  https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+источник_разбора: веб-ресёрч декомпозиции
+источник_дата: '2026-11-29'
 наследуемые_материалы:
 - материал: elastomernaya_matritsa
-  суммарная_доля_массы: 0.45
+  форма: предрастянутая плёнка
+  суммарная_доля_массы: 0.35
   источники_частей:
-  - часть_dea_core
-  форма: плёнка_DEA_core
+  - часть_dea_elastomernaya_membrana
+- материал: carbon_black
+  форма: паста
+  суммарная_доля_массы: 0.08
+  источники_частей:
+  - часть_dea_podatlivye_elektrody
 - материал: al_6061-t6
-  суммарная_доля_массы: 0.27
+  форма: фрезерованные профильные детали
+  суммарная_доля_массы: 0.5
   источники_частей:
-  - часть_dea_housing
-  форма: корпуса_электроники
+  - часть_dea_zhestkaya_rama
+- материал: copper
+  форма: гибкий провод
+  суммарная_доля_массы: 0.07
+  источники_частей:
+  - часть_dea_vysokovoltnye_vyvody
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -108,72 +130,82 @@ scaling_type: количественный
     max_массы: 0.5
     min_напряжения: 1500
     max_напряжения: 5000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator,
-    no overhead); типовая установка: rolled DEA (6 mm dia × 21 mm, 1.7 g, 2.5 kV,
-    PMC9656233); planar DEA 85×85×45 mm 80g (Danfoss PolyPower 80μm ELASTOSIL Film
-    2030); prototype 43×37×27 mm 2.7 g (ScienceDirect 2024)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator, no overhead); типовая
+    установка: rolled DEA (6 mm dia × 21 mm, 1.7 g, 2.5 kV, PMC9656233); planar DEA 85×85×45 mm 80g (Danfoss
+    PolyPower 80μm ELASTOSIL Film 2030); prototype 43×37×27 mm 2.7 g (ScienceDirect 2024)'
   ограничивающие_части:
-  - часть_dea_core (DE membrane VHB/ELASTOSIL Film 2030 + complying electrodes — критическая
-    точность производства)
+  - часть_dea_core (DE membrane VHB/ELASTOSIL Film 2030 + complying electrodes — критическая точность
+    производства)
   - часть_dea_housing (aluminum frame 80×80 mm + anodizing — стандартное производство)
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.672154/full;
+      https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
+
+# Изделие: Диэлектрический эластомерный актуатор (DEA): предрастянутая мембрана VHB 4910 в раме
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
 ## Описание
 
-DEA — диэлектрический эластомерный актуатор (Dielectric Elastomer Actuator): предрастянутая диэлектрическая мембрана (VHB/ELASTOSIL Film 2030) с complying-электродами, зажатая в жёсткой рамке 80×80 мм; при 2,5–5 кВ мембрана сжимается по Максвеллову давлению, создавая перемещение активной зоны. Envelope устройства 85×85×45 мм, масса ~80 г.
-
-Полное наименование (как в CSV): `DEA`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | приводная_система | — | canon |
-| подтип | прочее | — | canon |
-| масса | 0.05–0.15 (номинал 0.08) | kg | canon |
-| габариты (Д×Ш×В) | 93×93×51 | mm | canon |
-| выработка энергии | 0 | W | canon |
-| выработка тепла | 0.1–50 | W | canon |
-| тип узла | изделие | — | canon |
-| уровень_номер | 1 | — | canon |
-
-
-## Принцип работы
-
-Требует описания на основе инженерного анализа.
+Диэлектрический эластомерный актуатор (DEA): предрастянутая мембрана VHB 4910 в раме. Реальная конструкция подтверждена: идеальная DEA-система — предрастянутая эластомерная плёнка на жёсткой раме, обе поверхности покрыты податливыми электродами (SPE/ Wiley); VHB 4910 с углеродной смазкой на обеих сторонах, активная область Ø12 мм (ResearchGate); мембрана равномерно биаксиально предрастягивается между парой поддерживающих кольцевых рам Ø60 мм (Liu 2021, Frontiers).
 
 ## Состав
 
-Изделие верхнего уровня, 4 дочерние части: [`часть_dea_core`](часть_dea_core/_index.md) — мембрана с электродами, [`часть_dea_housing`](часть_dea_housing/_index.md) — корпус, [`часть_dea_connectors`](часть_dea_connectors/_index.md) — HV-разъёмы, [`часть_dea_mounting`](часть_dea_mounting/_index.md) — опорная рамка 80×80×8 мм.
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-## Используемые технологии
-
-- `vyrubka_listovyh_elastomerov` (доля: 1.0)
-- `frezervanie_chpu` (доля: 1.0)
-
+- `часть_dea_elastomernaya_membrana` — эластомерная_мембрана;
+- `часть_dea_podatlivye_elektrody` — электроды;
+- `часть_dea_zhestkaya_rama` — рама;
+- `часть_dea_vysokovoltnye_vyvody` — выводы;
 
 ## Используемые материалы
 
-- `elastomernaya_matritsa` (форма: плёнка_DEA_core) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
-- `al_6061-t6` (форма: корпуса_электроники) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
+- `carbon_black` (форма: паста) → [`carbon_black`](../../../материалы/carbon_black.md)
+- `al_6061-t6` (форма: фрезерованные профильные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `copper` (форма: гибкий провод) → [`copper`](../../../материалы/copper.md)
 
+## Принцип работы
+
+Диэлектрический эластомерный актуатор (DEA): предрастянутая мембрана VHB 4910 в раме: назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции рамочного DEA 80×80 мм (VHB-мембрана с обкладками в зажимной раме): мембрана и рама — доминанты, электроды и выводы — малые доли).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
+- SPE Wiley — DEA: pre-strained film on rigid frame, compliant electrodes — https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182
+- Frontiers — DEA VHB 4910 (bi-axial prestretch между рамами Ø60 мм) — https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.672154/full
+- Kofod 2001 — VHB 4910 actuators (Riso report) — https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
     izdelie_dea["izdelie_dea"]
-    ______dea_core["часть_dea_core"]
-    izdelie_dea --> ______dea_core
-    ______dea_housing["часть_dea_housing"]
-    izdelie_dea --> ______dea_housing
-    ______dea_connectors["часть_dea_connectors"]
-    izdelie_dea --> ______dea_connectors
-    ______dea_mounting["часть_dea_mounting"]
-    izdelie_dea --> ______dea_mounting
+    n1["часть_dea_elastomernaya_membrana"]
+    izdelie_dea --> n1
+    n2["часть_dea_podatlivye_elektrody"]
+    izdelie_dea --> n2
+    n3["часть_dea_zhestkaya_rama"]
+    izdelie_dea --> n3
+    n4["часть_dea_vysokovoltnye_vyvody"]
+    izdelie_dea --> n4
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

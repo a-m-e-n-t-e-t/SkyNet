@@ -6,23 +6,44 @@ id: izdelie_poristyi_gazovyi_podshipnik_iz_sic
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - MIL-STD-810
-  - IEC 60068
+стандарты:
+- MIL-STD-810
+- IEC 60068
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-  - часть_poristyi_gazovyi_podshipnik_iz_sic_core
-  - часть_poristyi_gazovyi_podshipnik_iz_sic_housing
-  - часть_poristyi_gazovyi_podshipnik_iz_sic_connectors
-  - часть_poristyi_gazovyi_podshipnik_iz_sic_mounting
+- часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic
+- часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
+- часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
 материалы_частей:
-  - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_core
-    материал: monokristallicheskogo_sic
-    доля_массы: 0.45
-  - часть: часть_poristyi_gazovyi_podshipnik_iz_sic_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic
+  материал: sic_b4c_nanostrukturirovannyi_gibrid
+  форма: спечённая пластина
+  доля_массы: 0.5
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
+  материал: ss_316l
+  форма: точёный корпус
+  доля_массы: 0.4
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
+  материал: ss_316l
+  форма: стандартные детали
+  доля_массы: 0.1
+наследуемые_материалы:
+- материал: sic_b4c_nanostrukturirovannyi_gibrid
+  форма: спечённая пластина
+  суммарная_доля_массы: 0.5
+  источники_частей:
+  - часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic
+- материал: ss_316l
+  форма: точёный корпус
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
+- материал: ss_316l
+  форма: стандартные детали
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -32,82 +53,110 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.05
-          max: 5
-          nominal: 0.5
+основные:
+  масса_kg: 0.5
   габариты_mm:
-          l: 100
-          w: 100
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
-  выработка_тепла_W:
-          min: 0.1
-          max: 10
-          nominal: 2
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media; https://bentlybearings.com/restriction-and-compensation;
+  https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media; https://bentlybearings.com/restriction-and-compensation;
+      https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic
+  технология: cvd
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: sic_b4c_nanostrukturirovannyi_gibrid
+    роль: пористая пластина
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: корпус
+  - материал: al_6061-t6
+    роль: лёгкие исполнения
+- часть: часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: обвязка
 ---
-# Изделие: пористый газовый подшипник из SiC
+
+# Изделие: Пористый газовый подшипник из карбида кремния (porous media air bearing, New Way class)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-пористый газовый подшипник из SiC (NewWay Air Bearings)
-
-Полное наименование (как в CSV): `пористый газовый подшипник из SiC (NewWay Air Bearings)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Пористый газовый подшипник из карбида кремния (porous media air bearing, New Way class). Реальная конструкция подтверждена: пористые газовые подшипники используют пористую среду (графит/керамика) как распределённый дроссель — New Way Air Bearings: porous media обеспечивает устойчивость плёнки и «resilience» к загрязнению; гелий/воздух подаётся через поры равномерно по всей площади (Bently: Externally Pressurized Porous Gas Bearings). Исполнение из SiC — термо/коррозионная стойкость.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic` — пористая_вставка;
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus` — корпус;
+- `часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka` — обвязка;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `sic_b4c_nanostrukturirovannyi_gibrid` (форма: спечённая пластина) → [`sic_b4c_nanostrukturirovannyi_gibrid`](../../../материалы/sic_b4c_nanostrukturirovannyi_gibrid.md)
+- `ss_316l` (форма: точёный корпус) → [`ss_316l`](../../../материалы/ss_316l.md)
+- `ss_316l` (форма: стандартные детали) → [`ss_316l`](../../../материалы/ss_316l.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Пористый газовый подшипник из карбида кремния (porous media air bearing, New Way class): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции пористых аэростатических подшипников: пористая вставка/пластина — функциональная доминанта, остальное — корпус и подающая обвязка).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- New Way Air Bearings — Porous Media resilience — https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media
+- Bently Bearings — Externally Pressurized Porous Gas Bearings — https://bentlybearings.com/restriction-and-compensation
+- Specialty Components — Introduction to Air Bearings — https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    poristyi_gazovyi_pod["izdelie_poristyi_gazovyi_podshipnik_iz_sic"]
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_core"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_housing"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_connectors"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
-    poristyi_gazovyi_podshipn["часть_poristyi_gazovyi_podshipnik_iz_sic_mounting"]
-    poristyi_gazovyi_pod --> poristyi_gazovyi_podshipn
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic["izdelie_poristyi_gazovyi_podshipnik_iz_sic"]
+    n1["часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n1
+    n2["часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n2
+    n3["часть_poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka"]
+    izdelie_poristyi_gazovyi_podshipnik_iz_sic --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

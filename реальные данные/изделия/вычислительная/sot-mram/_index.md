@@ -17,18 +17,26 @@ id: izdelie_sot-mram
 - часть_sot-mram_row_decoders
 - часть_sot-mram_io_interface
 материалы_частей:
-- часть: часть_sot-mram_cell_array
-  материал: si
-  доля_массы: 0.36
-  форма: подложки_ис_и_мэмс
-- часть: часть_sot-mram_periphery
-  материал: si
-  доля_массы: 0.18
-  форма: подложки_ис_и_мэмс
-- часть: часть_sot-mram_sense_amplifiers
-  материал: si
-  доля_массы: 0.09
-  форма: подложки_ис_и_мэмс
+  - часть: часть_sot-mram_cell_array
+    материал: coefeb_mgo
+    форма: stt_mram
+    доля_массы: 0.35
+  - часть: часть_sot-mram_periphery
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.2
+  - часть: часть_sot-mram_sense_amplifiers
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.12
+  - часть: часть_sot-mram_row_decoders
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.13
+  - часть: часть_sot-mram_io_interface
+    материал: si
+    форма: подложки_ис_и_мэмс
+    доля_массы: 0.2
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -88,7 +96,7 @@ scaling_type: количественный
   время_доступа_ns: 2
   источник: IMEC SOT-MRAM
 дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: веб-верификация
 технологии_частей:
@@ -111,20 +119,23 @@ scaling_type: количественный
   - материал: si
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: coefeb_mgo
-  суммарная_доля_массы: 0.36
-  источники_частей:
-  - часть_sot-mram_cell_array
-  форма: stt_mram
-- материал: si
-  суммарная_доля_массы: 0.27
-  источники_частей:
-  - часть_sot-mram_periphery
-  - часть_sot-mram_sense_amplifiers
-  форма: подложки_ис_и_мэмс
+  - материал: coefeb_mgo
+    форма: stt_mram
+    суммарная_доля_массы: 0.35
+    источники_частей:
+      - часть_sot-mram_cell_array
+  - материал: si
+    форма: подложки_ис_и_мэмс
+    суммарная_доля_массы: 0.65
+    источники_частей:
+      - часть_sot-mram_periphery
+      - часть_sot-mram_sense_amplifiers
+      - часть_sot-mram_row_decoders
+      - часть_sot-mram_io_interface
 источник_url: https://en.wikipedia.org/wiki/Magnetoresistive_random-access_memory
 источник_дата: '2026-11-11'
 ---
+
 ## Описание
 
 SOT-MRAM
@@ -137,7 +148,7 @@ SOT-MRAM
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | память_MRAM | — | canon |
-| масса | 0.001–0.01 (номинал 0.003) | kg | canon |
+| масса | 0.003 | kg | canon |
 | габариты (Д×Ш×В) | 8×8×1 | mm | canon |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 0.01–0.1 | W | canon |
@@ -151,7 +162,13 @@ SOT-MRAM
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_sot-mram_cell_array` — массив_ячеек;
+- `часть_sot-mram_periphery` — периферия;
+- `часть_sot-mram_sense_amplifiers` — sense_amplifiers;
+- `часть_sot-mram_row_decoders` — дешифраторы_строк;
+- `часть_sot-mram_io_interface` — I/O_интерфейс.
 
 ## Используемые технологии
 
@@ -162,10 +179,8 @@ SOT-MRAM
 
 ## Используемые материалы
 
+- `coefeb_mgo` (форма: stt_mram) → [`coefeb_mgo`](../../../материалы/coefeb_mgo.md)
 - `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../материалы/si.md)
-- `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../материалы/si.md)
-- `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../материалы/si.md)
-
 
 ## Источники
 
@@ -177,15 +192,15 @@ SOT-MRAM
 
 ```mermaid
 graph TD
-    izdelie_sot_mram["izdelie_sot-mram"]
-    ______sot_mram_cell_array["часть_sot-mram_cell_array"]
-    izdelie_sot_mram --> ______sot_mram_cell_array
-    ______sot_mram_periphery["часть_sot-mram_periphery"]
-    izdelie_sot_mram --> ______sot_mram_periphery
-    ______sot_mram_sense_amplifiers["часть_sot-mram_sense_amplifiers"]
-    izdelie_sot_mram --> ______sot_mram_sense_amplifiers
-    ______sot_mram_row_decoders["часть_sot-mram_row_decoders"]
-    izdelie_sot_mram --> ______sot_mram_row_decoders
-    ______sot_mram_io_interface["часть_sot-mram_io_interface"]
-    izdelie_sot_mram --> ______sot_mram_io_interface
+    izdelie_sot-mram["izdelie_sot-mram"]
+    n1["часть_sot-mram_cell_array"]
+    izdelie_sot-mram --> n1
+    n2["часть_sot-mram_periphery"]
+    izdelie_sot-mram --> n2
+    n3["часть_sot-mram_sense_amplifiers"]
+    izdelie_sot-mram --> n3
+    n4["часть_sot-mram_row_decoders"]
+    izdelie_sot-mram --> n4
+    n5["часть_sot-mram_io_interface"]
+    izdelie_sot-mram --> n5
 ```

@@ -20,42 +20,45 @@ id: izdelie_sic_mosfet
   - часть_sic_mosfet_gate_terminal
 материалы_частей:
   - часть: часть_sic_mosfet_die
-    материал: silicon_carbide
-    форма: sic_mosfet_die
-    доля_массы: 0.19
+    материал: monokristallicheskogo_sic
+    доля_массы: 0.06
   - часть: часть_sic_mosfet_lead_frame
-    материал: copper_alloy
-    форма: выводные_рамки_силовой_электроники
-    доля_массы: 0.475
+    материал: copper
+    доля_массы: 0.3
   - часть: часть_sic_mosfet_wire_bonds
-    материал: aluminum
-    форма: электротехнические_проводники
-    доля_массы: 0.0095
+    материал: al_bondwire
+    доля_массы: 0.01
   - часть: часть_sic_mosfet_encapsulant
-    материал: epoxy_molding
-    форма: encapsulant_с_mc_силоых_ключей
-    доля_массы: 0.19
+    материал: epotek_301-2
+    доля_массы: 0.42
   - часть: часть_sic_mosfet_solder
-    материал: lead_free_solder
-    форма: силовой_модуль_sic_die_substrate_attach
-    доля_массы: 0.045
+    материал: splav_sn-pb
+    доля_массы: 0.01
+  - часть: часть_sic_mosfet_gate_terminal
+    материал: al_bondwire
+    доля_массы: 0.2
 наследуемые_материалы:
-  - материал: copper
-    суммарная_доля_массы: 0.475
-    источники_частей: [часть_sic_mosfet_lead_frame]
   - материал: monokristallicheskogo_sic
-    суммарная_доля_массы: 0.19
-    источники_частей: [часть_sic_mosfet_die]
-  - материал: epotek_301-2
-    суммарная_доля_массы: 0.19
-    источники_частей: [часть_sic_mosfet_encapsulant]
-  - материал: splav_sn-pb
-    суммарная_доля_массы: 0.045
-    источники_частей: [часть_sic_mosfet_solder]
+    суммарная_доля_массы: 0.06
+    источники_частей:
+      - часть_sic_mosfet_die
+  - материал: copper
+    суммарная_доля_массы: 0.3
+    источники_частей:
+      - часть_sic_mosfet_lead_frame
   - материал: al_bondwire
-    суммарная_доля_массы: 0.0095
-    источники_частей: [часть_sic_mosfet_wire_bonds]
-
+    суммарная_доля_массы: 0.21
+    источники_частей:
+      - часть_sic_mosfet_wire_bonds
+      - часть_sic_mosfet_gate_terminal
+  - материал: epotek_301-2
+    суммарная_доля_массы: 0.42
+    источники_частей:
+      - часть_sic_mosfet_encapsulant
+  - материал: splav_sn-pb
+    суммарная_доля_массы: 0.01
+    источники_частей:
+      - часть_sic_mosfet_solder
 технологии_частей:
   - часть: часть_sic_mosfet_die
     технология: ion_implantation_si
@@ -122,7 +125,7 @@ scaling_type: количественный
   габариты_метод: 'корпусная спецификация TO-247 — envelope корпуса прибора (Toshiba package dimensions TO-247, 15.94×20.95×5.02 мм)'
   обоснование_габаритов: 'дискретный SiC MOSFET в корпусе TO-247 — габариты приняты по реальной корпусной спецификации Toshiba 15.94×20.95×5.02 мм (та же корпоративная спецификация, что у выводной рамки части_sic_mosfet_lead_frame — рамка 15.5×20.5×0.6 мм целиком внутри envelope, толщина рамки 0.6 в диапазоне 0.55–0.68 мм JEDEC TO-247AD по Vishay case outline 92825); корроборация Vishay TO-247AD (D 20.80–21.10 × E 15.75–16.13 × высота 4.83–5.21 мм) подтверждает порядок величин; V(parent)=15.94×20.95×5.02=1676.4 мм³ ≥ ΣV(детей)×1.15=301.3 мм³ (запас ×5.6) — die 5.5×4.5×0.18, solder 5.5×5.5×0.08, encapsulant 8×8×1, lead_frame 15.5×20.5×0.6, wire_bonds 5×0.3×0.3, gate_terminal 1×0.6×0.05; по осям 15.94≥15.5 / 20.95≥20.5 / 5.02≥1.0 — F15g оба условия выполнены'
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-10
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: пользовательский ввод
 ---
@@ -146,18 +149,14 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1), 6 дочерних частей уровня 2:
+Изделие верхнего уровня (уровень 1), состоит из 6 частей:
 
-| Часть | Роль | Габариты, мм |
-|---|---|---|
-| часть_sic_mosfet_die | SiC кристалл (4H-SiC, монокристалл) | 5.5×4.5×0.18 |
-| часть_sic_mosfet_solder | пайка кристалла к рамке (bondline 80 мкм) | 5.5×5.5×0.08 |
-| часть_sic_mosfet_lead_frame | выводная рамка TO-247 (die pad + 3 вывода) | 15.5×20.5×0.6 |
-| часть_sic_mosfet_wire_bonds | алюминиевые проводники затвора/истока | 5×0.3×0.3 |
-| часть_sic_mosfet_gate_terminal | затворный вывод | 1×0.6×0.05 |
-| часть_sic_mosfet_encapsulant | эпоксидный glob-top компаунд | 8×8×1 |
-
-Габаритный баланс (F15g): V(parent)=1676.4 мм³ ≥ ΣV(детей)×1.15=301.3 мм³; по осям 15.94≥15.5, 20.95≥20.5, 5.02≥1.0 — все части помещаются внутри envelope корпуса.
+- `часть_sic_mosfet_die` — sic_кристалл;
+- `часть_sic_mosfet_lead_frame` — силовые_выводы;
+- `часть_sic_mosfet_wire_bonds` — проволочные_соединения;
+- `часть_sic_mosfet_encapsulant` — эпоксидный_корпус;
+- `часть_sic_mosfet_solder` — пайка_кристалла;
+- `часть_sic_mosfet_gate_terminal` — затвор.
 
 ## Используемые технологии
 
@@ -165,7 +164,11 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `copper` → [`copper`](../../../материалы/copper.md)
+- `al_bondwire` → [`al_bondwire`](../../../материалы/al_bondwire.md)
+- `epotek_301-2` → [`epotek_301-2`](../../../материалы/epotek_301-2.md)
+- `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 
 ## Принцип работы
 
@@ -184,17 +187,17 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 
 ```mermaid
 graph TD
-    sic_mosfet["izdelie_sic_mosfet"]
-    sic_mosfet_die["часть_sic_mosfet_die"]
-    sic_mosfet --> sic_mosfet_die
-    sic_mosfet_lead_frame["часть_sic_mosfet_lead_frame"]
-    sic_mosfet --> sic_mosfet_lead_frame
-    sic_mosfet_wire_bonds["часть_sic_mosfet_wire_bonds"]
-    sic_mosfet --> sic_mosfet_wire_bonds
-    sic_mosfet_encapsulant["часть_sic_mosfet_encapsulant"]
-    sic_mosfet --> sic_mosfet_encapsulant
-    sic_mosfet_solder["часть_sic_mosfet_solder"]
-    sic_mosfet --> sic_mosfet_solder
-    sic_mosfet_gate_terminal["часть_sic_mosfet_gate_terminal"]
-    sic_mosfet --> sic_mosfet_gate_terminal
+    izdelie_sic_mosfet["izdelie_sic_mosfet"]
+    n1["часть_sic_mosfet_die"]
+    izdelie_sic_mosfet --> n1
+    n2["часть_sic_mosfet_lead_frame"]
+    izdelie_sic_mosfet --> n2
+    n3["часть_sic_mosfet_wire_bonds"]
+    izdelie_sic_mosfet --> n3
+    n4["часть_sic_mosfet_encapsulant"]
+    izdelie_sic_mosfet --> n4
+    n5["часть_sic_mosfet_solder"]
+    izdelie_sic_mosfet --> n5
+    n6["часть_sic_mosfet_gate_terminal"]
+    izdelie_sic_mosfet --> n6
 ```

@@ -6,22 +6,43 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
-стандарты: 
-  - ISO 9001
+стандарты:
+- ISO 9001
 исследовательская_группа: various
 родитель: null
 дочерние_части:
-  - часть_dielektricheskie_elastomernye_datchiki_core
-  - часть_dielektricheskie_elastomernye_datchiki_housing
-  - часть_dielektricheskie_elastomernye_datchiki_connectors
-  - часть_dielektricheskie_elastomernye_datchiki_mounting
+- часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
+- часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
+- часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
 материалы_частей:
-  - часть: часть_dielektricheskie_elastomernye_datchiki_core
-    материал: p_vdf-trfe-cfe
-    доля_массы: 0.45
-  - часть: часть_dielektricheskie_elastomernye_datchiki_housing
-    материал: aluminum
-    доля_массы: 0.27
+- часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
+  материал: elastomernaya_matritsa
+  форма: предрастянутая плёнка
+  доля_массы: 0.35
+- часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
+  материал: carbon_black
+  форма: паста/композит
+  доля_массы: 0.1
+- часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
+  материал: al_6061-t6
+  форма: фрезерованная рама
+  доля_массы: 0.55
+наследуемые_материалы:
+- материал: elastomernaya_matritsa
+  форма: предрастянутая плёнка
+  суммарная_доля_массы: 0.35
+  источники_частей:
+  - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
+- материал: carbon_black
+  форма: паста/композит
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
+- материал: al_6061-t6
+  форма: фрезерованная рама
+  суммарная_доля_массы: 0.55
+  источники_частей:
+  - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -31,82 +52,103 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.1
-          max: 100
-          nominal: 5
+основные:
+  масса_kg: 5
   габариты_mm:
-          l: 200
-          w: 200
-          h: 50
-  выработка_энергии_W:
-          min: 0
-          max: 100
-          nominal: 0
-  выработка_тепла_W:
-          min: 0
-          max: 100
-          nominal: 1
+    l: 200
+    w: 200
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 1
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
+технологии_частей:
+- часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
+  технология: gidrofobnoe_pokrytie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: carbon_black
+    роль: проводящая фаза
+- часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: рама
+  - материал: fr4
+    роль: плата схемы
+  - материал: copper_alloy
+    роль: контакты
 ---
-# Изделие: диэлектрические эластомерные датчики
+
+# Изделие: Диэлектрические эластомерные датчики (DE-сенсоры: ёмкостные датчики деформации на эластомерных мембранах)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-диэлектрические эластомерные датчики (DES)
-
-Полное наименование (как в CSV): `диэлектрические эластомерные датчики (DES)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | прочее | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Диэлектрические эластомерные датчики (DE-сенсоры: ёмкостные датчики деформации на эластомерных мембранах). Реальная конструкция класса DE-датчиков — обращённые DEA: эластомерная мембрана с податливыми электродами, деформация меняет ёмкость (обратный DEA-принцип — SPE/Wiley: предрастянутая плёнка на раме с обкладками). Чувствительность определяется диэлектрической проницаемостью и геометрией мембраны.
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana` — мембрана;
+- `часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody` — электроды;
+- `часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami` — рама;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
+- `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/carbon_black.md)
+- `al_6061-t6` (форма: фрезерованная рама) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Диэлектрические эластомерные датчики (DE-сенсоры: ёмкостные датчики деформации на эластомерных мембранах): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции DE-датчика (мембрана с электродами в раме — класс DEA-конструкций SPE/Kofod): мембрана и рама — доминанты).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- SPE Wiley — DEA system (membrane + compliant electrodes — базовая структура DE-датчика) — https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182
+- Kofod 2001 — VHB DEA (Riso) — https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    dielektricheskie_ela["izdelie_dielektricheskie_elastomernye_datchiki"]
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_core"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_housing"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_connectors"]
-    dielektricheskie_ela --> dielektricheskie_elastome
-    dielektricheskie_elastome["часть_dielektricheskie_elastomernye_datchiki_mounting"]
-    dielektricheskie_ela --> dielektricheskie_elastome
+    izdelie_dielektricheskie_elastomernye_datchiki["izdelie_dielektricheskie_elastomernye_datchiki"]
+    n1["часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n1
+    n2["часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n2
+    n3["часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami"]
+    izdelie_dielektricheskie_elastomernye_datchiki --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

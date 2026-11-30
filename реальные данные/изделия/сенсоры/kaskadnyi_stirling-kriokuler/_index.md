@@ -12,19 +12,22 @@ id: izdelie_kaskadnyi_stirling-kriokuler
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
-- часть_kaskadnyi_stirling-kriokuler_core
-- часть_kaskadnyi_stirling-kriokuler_housing
-- часть_kaskadnyi_stirling-kriokuler_connectors
-- часть_kaskadnyi_stirling-kriokuler_mounting
+- часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
+- часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
+- часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
 материалы_частей:
-- часть: часть_kaskadnyi_stirling-kriokuler_core
-  материал: al_6061-t6
-  форма: силовые_элементы_конструкций
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
+  материал: stal_st3
+  форма: точёные детали
   доля_массы: 0.45
-- часть: часть_kaskadnyi_stirling-kriokuler_housing
-  материал: aluminum
-  форма: корпуса_электроники
-  доля_массы: 0.27
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
+  материал: stal_st3
+  форма: точёный цилиндр
+  доля_массы: 0.3
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
+  материал: spring_steel
+  форма: пружинные элементы
+  доля_массы: 0.25
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -35,53 +38,65 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg:
-    min: 1.0
-    max: 10.0
-    nominal: 4.0
+  масса_kg: 4.0
   габариты_mm:
     l: 350
     w: 350
     h: 400
-  выработка_энергии_W:
-    min: 0
-    max: 0
-    nominal: 0
-  выработка_тепла_W:
-    min: 0.1
-    max: 10
-    nominal: 2
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: 2026-11-03
-дата_обновления: '2026-11-11'
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
 источник: web_search
-источник_разбора: веб-верификация
+источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_kaskadnyi_stirling-kriokuler_core
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: al_6061-t6
-    роль: обрабатываемый
-- часть: часть_kaskadnyi_stirling-kriokuler_housing
-  технология: anodirovanie
+  - материал: stal_st3
+    роль: цилиндр и корпус
+  - материал: ndfeb
+    роль: магниты линейного двигателя
+  - материал: copper
+    роль: катушки
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
+  технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
-    роль: обрабатываемый
+  - материал: stal_st3
+    роль: корпус дисплаcера
+  - материал: nickel
+    роль: сетка регенератора (Ni-сетка)
+- часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: spring_steel
+    роль: пружинные подвесы
+  - материал: fr4
+    роль: плата драйвера
+  - материал: silikon_40_50_shore_a
+    роль: виброизоляторы
 наследуемые_материалы:
-- материал: al_6061-t6
+- материал: stal_st3
+  форма: точёные детали
   суммарная_доля_массы: 0.45
   источники_частей:
-  - часть_kaskadnyi_stirling-kriokuler_core
-  форма: силовые_элементы_конструкций
-- материал: aluminum
-  суммарная_доля_массы: 0.27
+  - часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
+- материал: stal_st3
+  форма: точёный цилиндр
+  суммарная_доля_массы: 0.3
   источники_частей:
-  - часть_kaskadnyi_stirling-kriokuler_housing
-  форма: корпуса_электроники
+  - часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
+- материал: spring_steel
+  форма: пружинные элементы
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -111,73 +126,81 @@ scaling_type: количественный
     max_массы: 10.0
     min_темп: 50
     max_темп: 80
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
-    overhead на controller+power supply); типовая установка: Rigid Chill RS100+ cascade
-    (132×132×336 mm, 4 kg, 77K); Thales Cryogenics LSF9300 (5 mm cold finger, 600mW-9W
-    @ 80K); Stirling Cryogenics SPC-1 (550 kg, 1×0.7×1.65 m)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на controller+power
+    supply); типовая установка: Rigid Chill RS100+ cascade (132×132×336 mm, 4 kg, 77K); Thales Cryogenics
+    LSF9300 (5 mm cold finger, 600mW-9W @ 80K); Stirling Cryogenics SPC-1 (550 kg, 1×0.7×1.65 m)'
   ограничивающие_части:
-  - часть_kaskadnyi_stirling-kriokuler_core (helium compressor + cold head — критическая
-    точность производства, lifetime >50000h)
-  - часть_kaskadnyi_stirling-kriokuler_housing (aluminum + anodizing MIL-A-8625 —
-    стандартное производство)
-источник_url: https://rigidchill.com/stirling-cryocooler-buying-guide-types-temperature-range-and-pricing
-источник_дата: '2026-11-11'
+  - часть_kaskadnyi_stirling-kriokuler_core (helium compressor + cold head — критическая точность производства,
+    lifetime >50000h)
+  - часть_kaskadnyi_stirling-kriokuler_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
+источник_url: https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/; https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/;
+  https://ricor.com/innovation-category/swap-c-for-hot-detectors/
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/; https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/;
+      https://ricor.com/innovation-category/swap-c-for-hot-detectors/
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
 
+# Изделие: Каскадный Стирлинг-криокулер (класс Ricor K508: сплит-Стирлинг с линейным компрессором и дисплаcером)
 
-
-
-# Изделие: каскадный Стирлинг-криокулер
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-каскадный Стирлинг-криокулер (Stirling cooler)
-
-Полное наименование (как в CSV): `каскадный Стирлинг-криокулер (Stirling cooler)`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | сенсоры | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Каскадный Стирлинг-криокулер (класс Ricor K508: сплит-Стирлинг с линейным компрессором и дисплаcером). Реальная конструкция подтверждена: линейный сплит-Стирлинг — компрессорный поршень и дисплаcер с соединительной трубкой (AIP: compressor piston and displacer; техдиагностика Ricor K508); шатунные механизмы поршня и дисплаcера (eevblog teardown K508-подобных: compressor piston and displacer connecting rods); K508 использует новые шарикоподшипники и внутренние компоненты (Ricor).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor` — компрессор;
+- `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator` — дисплаcер;
+- `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya` — механизмы;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `stal_st3` (форма: точёные детали) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `stal_st3` (форма: точёный цилиндр) → [`stal_st3`](../../../материалы/stal_st3.md)
+- `spring_steel` (форма: пружинные элементы) → [`spring_steel`](../../../материалы/spring_steel.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Каскадный Стирлинг-криокулер (класс Ricor K508: сплит-Стирлинг с линейным компрессором и дисплаcером): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (оценка по конструкции сплит-Стирлинг-криокулера (Ricor K508): компрессор и дисплаcер-регенератор — доминанты; доли узлов — инженерная оценка).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- AIP — Linear split Stirling cryocooler (Ricor K508, compressor piston + displacer) — https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/
+- EEVblog — Micro Stirling cryo-cooler teardown (K508-класс: поршень, дисплаcер, шатуны) — https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/
+- Ricor — K508 (SWaP-C, ball bearings) — https://ricor.com/innovation-category/swap-c-for-hot-detectors/
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    kaskadnyi_stirling-k["izdelie_kaskadnyi_stirling-kriokuler"]
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_core"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_housing"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_connectors"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
-    kaskadnyi_stirling-krioku["часть_kaskadnyi_stirling-kriokuler_mounting"]
-    kaskadnyi_stirling-k --> kaskadnyi_stirling-krioku
+    izdelie_kaskadnyi_stirling-kriokuler["izdelie_kaskadnyi_stirling-kriokuler"]
+    n1["часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n1
+    n2["часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n2
+    n3["часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya"]
+    izdelie_kaskadnyi_stirling-kriokuler --> n3
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

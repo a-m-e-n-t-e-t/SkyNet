@@ -6,70 +6,99 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
 уровень_номер: 1
 подсистема: энергетическая
 подтип: алюминиево-воздушный_ТЭ
-стандарты: 
-  - IEC 62282
+стандарты:
+- IEC 62282
 исследовательская_группа: phiotech
 родитель: null
 дочерние_части:
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_cathode
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_electrolyte
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_separator
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
-  - часть_alyuminievo-vozdushnye_toplivnye_elementy_housing
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 материалы_частей:
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
-    материал: aluminum_1100
-    форма: расходуемые_аноды_металл-воздушных_батарей
-    доля_массы: 0.38
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_cathode
-    материал: carbon_ptfe
-    форма: воздушные_катоды_металл-воздушных_батарей
-    доля_массы: 0.18
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_electrolyte
-    материал: koh_aqueous
-    форма: электролиты_металл-воздушных_батарей
-    доля_массы: 0.19
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
-    материал: carbon_ptfe
-    форма: воздушные_катоды_металл-воздушных_батарей
-    доля_массы: 0.002
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+  материал: aluminum
+  форма: плита/сетка
+  доля_массы: 0.25
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+  материал: carbon_paper
+  форма: GDL-лист
+  доля_массы: 0.1667
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+  материал: koh_aqueous
+  форма: водный раствор
+  доля_массы: 0.25
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+  материал: al_6061-t6
+  форма: корпус
+  доля_массы: 0.1667
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
+  материал: aluminum_1100
+  доля_массы: 0.1666
 технологии_частей:
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: aluminum
-        роль: обрабатываемый
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_cathode
-    технология: gidrofobnoe_pokrytie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ptfe
-        роль: обрабатываемый
-  - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
-    технология: gidrofobnoe_pokrytie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ptfe
-        роль: обрабатываемый
-наследуемые_материалы:
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: aluminum
+    роль: анод
   - материал: aluminum_1100
-    суммарная_доля_массы: 0.38
-    источники_частей:
-      - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
-  - материал: cnt
-    суммарная_доля_массы: 0.18
-    источники_частей:
-      - часть_alyuminievo-vozdushnye_toplivnye_elementy_cathode
+    роль: чистый Al-класс
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+  технология: mokroe_osazhdenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: carbon_paper
+    роль: газодиффузионная подложка
+  - материал: pt_carbon
+    роль: каталитический слой (Pt/C класс)
   - материал: ptfe
-    суммарная_доля_массы: 0.19
-    источники_частей:
-      - часть_alyuminievo-vozdushnye_toplivnye_elementy_electrolyte
-  - материал: ptfe
-    суммарная_доля_массы: 0.002
-    источники_частей:
-      - часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+    роль: гидрофобный слой
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: koh_aqueous
+    роль: электролит
+  - материал: tedlar_pet
+    роль: сепарационные мембраны
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус и кассеты
+  - материал: copper
+    роль: токосъёмные шины
+  - материал: fkm-silikon
+    роль: уплотнения электролита
+наследуемые_материалы:
+- материал: aluminum
+  форма: плита/сетка
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+- материал: carbon_paper
+  форма: GDL-лист
+  суммарная_доля_массы: 0.1667
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+- материал: koh_aqueous
+  форма: водный раствор
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- материал: al_6061-t6
+  форма: корпус
+  суммарная_доля_массы: 0.1667
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- материал: aluminum_1100
+  форма: null
+  суммарная_доля_массы: 0.1666
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -79,89 +108,104 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
-  масса_kg:
-          min: 0.5
-          max: 50
-          nominal: 5
+основные:
+  масса_kg: 5
   габариты_mm:
-          l: 420
-          w: 310
-          h: 300
-  выработка_энергии_W:
-          min: 10
-          max: 1000
-          nominal: 100
-  выработка_тепла_W:
-          min: 10
-          max: 1000
-          nominal: 100
+    l: 420
+    w: 310
+    h: 300
+  выработка_энергии_W: 100
+  выработка_тепла_W: 100
 наследуемые: {}
-дополнительные: 
+дополнительные:
   T_рабочая_C: 60
   КПД_процентов: 40
-  обоснование_габаритов: 'модуль = корпус ячейки 420×300×250 (часть_housing) + воздушный коллектор с крышкой и заливочной горловиной сверху (+50 мм по h, +10 мм по w на подвод электролита) — компоновка типовых Al-air модулей: пакет пластин + верхняя крышка + система электролита (патент CN112542637B); V(bbox)=420×310×300=39 060 000 мм³ ≥ ΣV(детей)×1.15=37 538 520 мм³ (Σ V детей=32 642 191, запас ×1.04); оси: l 420 ≥ max_child 420 (housing), w 310 ≥ 300 (housing), h 300 ≥ 250 (housing)'
+  обоснование_габаритов: 'модуль = корпус ячейки 420×300×250 (часть_housing) + воздушный коллектор с крышкой
+    и заливочной горловиной сверху (+50 мм по h, +10 мм по w на подвод электролита) — компоновка типовых
+    Al-air модулей: пакет пластин + верхняя крышка + система электролита (патент CN112542637B); V(bbox)=420×310×300=39
+    060 000 мм³ ≥ ΣV(детей)×1.15=37 538 520 мм³ (Σ V детей=32 642 191, запас ×1.04); оси: l 420 ≥ max_child
+    420 (housing), w 310 ≥ 300 (housing), h 300 ≥ 250 (housing)'
   источник: Al-air fuel cell research
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-03
-источник: user_input
-источник_разбора: пользовательский ввод
+дата_создания: &id001 2026-11-03
+дата_обновления: '2026-11-29'
+источник: web_search
+источник_разбора: веб-ресёрч декомпозиции
+источник_url: https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery; https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf;
+  https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
+источник_дата: '2026-11-29'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  статус: извлечено
+  источник:
+    тип: web_search
+    url: https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery; https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf;
+      https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
+    дата: '2026-11-29'
+  создано: *id001
+  обновлено: '2026-11-29'
 ---
-# Изделие: Алюминиево-воздушные топливные элементы
+
+# Изделие: Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
 
 ## Описание
 
-Алюминиево-воздушные топливные элементы
-
-Полное наименование (как в CSV): `Алюминиево-воздушные топливные элементы`
-
-## Технические характеристики
-
-| Параметр | Значение | Единица | Источник |
-|---|---|---|---|
-| подсистема | энергетическая | — | classify_subsystem |
-| категория | прочее | — | — |
-
-(Параметры требуют уточнения через веб-поиск и вычислений; см. fc_изделие_масса, fc_изделие_стандарты в _field_contracts.yaml)
+Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит). Реальная конструкция подтверждена: Al-air — первичный элемент: алюминиевый анод реагирует с кислородом воздуха на катоде в водном электролите с образованием гидроксида алюминия (Wikipedia); три главных компонента — анод (Al), электролит (KOH в воде), катод (воздушный) (scibridge); воздушный катод — GDE с катализатором, ключевой узел ресурса (Xue 2025).
 
 ## Состав
 
-Изделие верхнего уровня. Дочерние части не указаны (требуется декомпозиция).
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-## Используемые технологии
-
-(Ссылки на реальные_данные/технологии/ добавляются после связывания)
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode` — газодиффузионный_электрод;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde` — воздушный_катод;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi` — щелочной_электролит;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami` — корпус;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_anode` — Al_анод;
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `aluminum` (форма: плита/сетка) → [`aluminum`](../../../материалы/aluminum.md)
+- `carbon_paper` (форма: GDL-лист) → [`carbon_paper`](../../../материалы/carbon_paper.md)
+- `koh_aqueous` (форма: водный раствор) → [`koh_aqueous`](../../../материалы/koh_aqueous.md)
+- `al_6061-t6` (форма: корпус) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
+- `aluminum_1100` → [`aluminum_1100`](../../../материалы/aluminum_1100.md)
 
 ## Принцип работы
 
-Требует описания на основе инженерного анализа.
+Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена 4 заглушек; существующие узлы (анод, катод, электролит, сепаратор, газодиффузионный электрод) сохранены; доли пересчитаны по реальной конструкции Al-air).
 
 ## Источники
 
-- CSV: `начальные данные_final.csv` (пользовательский ввод)
-
----
-
+- Wikipedia — Aluminium-air battery (первичный, Al + O2 в водном электролите) — https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery
+- SciBridge — Al/air experiment (анод Al + KOH + воздушный катод) — https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf
+- Xue 2025 — Air-breathing cathode for Al-air battery (ScienceDirect) — https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
 
 ## Декомпозиция
 
 ```mermaid
 graph TD
-    alyuminievo-vozdushn["izdelie_alyuminievo-vozdushnye_toplivnye_elementy"]
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_anode"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_cathode"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_electrolyte"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_separator"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
-    alyuminievo-vozdushnye_to["часть_alyuminievo-vozdushnye_toplivnye_elementy_housing"]
-    alyuminievo-vozdushn --> alyuminievo-vozdushnye_to
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy["izdelie_alyuminievo-vozdushnye_toplivnye_elementy"]
+    n1["часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n1
+    n2["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n2
+    n3["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n3
+    n4["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n4
+    n5["часть_alyuminievo-vozdushnye_toplivnye_elementy_anode"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n5
 ```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).

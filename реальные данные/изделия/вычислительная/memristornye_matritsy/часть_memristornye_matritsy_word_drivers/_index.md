@@ -26,7 +26,7 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 0.001
+  масса_kg: 0.002
   доля_массы_родителя: 0.2
   габариты_mm:
     l: 2
@@ -37,7 +37,7 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.mpflynngroup.com/rram-crossbar-computing.html
@@ -77,7 +77,7 @@ scaling_type: количественный
 |---|---|---|---|
 | подсистема | вычислительная | — | canon |
 | подтип | драйверы_строк | — | canon |
-| масса | 0.001 | kg | Hybrid memristor–CMOS chip with mixed-signal interface blocks: Flynn/Lu groups (Nature Electronics 2019) |
+| масса | 0.002 | kg | Hybrid memristor–CMOS chip with mixed-signal interface blocks: Flynn/Lu groups (Nature Electronics 2019) |
 | доля массы родителя | 0.2 | — | canon |
 | габариты (Д×Ш×В) | 2×1.2×0.4 | mm | Hybrid memristor–CMOS chip with mixed-signal interface blocks: Flynn/Lu groups (Nature Electronics 2019) |
 | выработка энергии | 0 | W | canon |
@@ -94,7 +94,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `si` → [`si.md`](../../../../материалы/si.md)
+- `si` (форма: подложки_ис_и_мэмс) → [`si`](../../../../материалы/si.md)
 
 ## Источники
 

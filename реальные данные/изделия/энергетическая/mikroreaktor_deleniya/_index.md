@@ -21,29 +21,26 @@ id: izdelie_mikroreaktor_deleniya
   - часть_mikroreaktor_deleniya_coolant
 материалы_частей:
   - часть: часть_mikroreaktor_deleniya_fuel
-    материал: uo2_pellets
-    форма: топливные_пебблы_triso
-    доля_массы: 0.095
+    материал: karbon
+    доля_массы: 0.0053
   - часть: часть_mikroreaktor_deleniya_moderator
     материал: graphite
-    форма: монолитный_замедлитель_микрореактора
-    доля_массы: 0.38
+    доля_массы: 0.025
   - часть: часть_mikroreaktor_deleniya_heat_exchanger
-    материал: inconel_625
-    форма: химическая_промышленность
-    доля_массы: 0.15
+    материал: ss_316l
+    доля_массы: 0.06
+  - часть: часть_mikroreaktor_deleniya_control_rods
+    материал: b4c
+    доля_массы: 0.012
   - часть: часть_mikroreaktor_deleniya_shielding
     материал: concrete_barite
-    форма: боковая_защита_микрореактора
-    доля_массы: 0.38
+    доля_массы: 0.6277
   - часть: часть_mikroreaktor_deleniya_vessel
-    материал: stainless_steel_316
-    форма: поликристаллический_прокат
-    доля_массы: 0.19
+    материал: ss_316l
+    доля_массы: 0.22
   - часть: часть_mikroreaktor_deleniya_coolant
     материал: sodium
-    форма: натриевые_heat_pipes_микрореактора
-    доля_массы: 0.0475
+    доля_массы: 0.05
 технологии_частей:
   - часть: часть_mikroreaktor_deleniya_fuel
     технология: vakuumnoe_spekanie
@@ -83,34 +80,29 @@ id: izdelie_mikroreaktor_deleniya
         роль: обрабатываемый
 
 наследуемые_материалы:
-  - материал: uo2
-    форма: топливные_пебблы_triso
-    суммарная_доля_массы: 0.095
+  - материал: karbon
+    суммарная_доля_массы: 0.0053
     источники_частей:
       - часть_mikroreaktor_deleniya_fuel
   - материал: graphite
-    форма: монолитный_замедлитель_микрореактора
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.025
     источники_частей:
       - часть_mikroreaktor_deleniya_moderator
-  - материал: inconel_625
-    форма: химическая_промышленность
-    суммарная_доля_массы: 0.15
+  - материал: ss_316l
+    суммарная_доля_массы: 0.28
     источники_частей:
       - часть_mikroreaktor_deleniya_heat_exchanger
+      - часть_mikroreaktor_deleniya_vessel
+  - материал: b4c
+    суммарная_доля_массы: 0.012
+    источники_частей:
+      - часть_mikroreaktor_deleniya_control_rods
   - материал: concrete_barite
-    форма: боковая_защита_микрореактора
-    суммарная_доля_массы: 0.38
+    суммарная_доля_массы: 0.6277
     источники_частей:
       - часть_mikroreaktor_deleniya_shielding
-  - материал: ss_316l
-    форма: поликристаллический_прокат
-    суммарная_доля_массы: 0.19
-    источники_частей:
-      - часть_mikroreaktor_deleniya_vessel
   - материал: sodium
-    форма: натриевые_heat_pipes_микрореактора
-    суммарная_доля_массы: 0.0475
+    суммарная_доля_массы: 0.05
     источники_частей:
       - часть_mikroreaktor_deleniya_coolant
 scaling_type: количественный
@@ -145,7 +137,7 @@ scaling_type: количественный
   мощность_MWe: 5
   источник: Westinghouse eVinci / Oklo Aurora
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-07
+дата_обновления: 2026-11-29
 источник: user_input
 источник_разбора: веб-верификация
 источник_url: https://www.nrc.gov/docs/ML2305/ML23053A351.pdf
@@ -172,7 +164,15 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня, 7 частей (уровень 2): fuel (TRISO HALEU, 15 МВт(т) — вся мощность деления), moderator (ядерный графит IG-110), heat_exchanger (PCHE 316L), control_rods (B₄C), shielding (баритобетон), vessel (SS 316L), coolant (натриевые тепловые трубы). Энергобаланс: 15 МВт(т) в топливе → 5 МВт(э) в замкнутом цикле Брайтона (КПД ~33 %).
+Изделие верхнего уровня (уровень 1), состоит из 7 частей:
+
+- `часть_mikroreaktor_deleniya_fuel` — U-235_топливо;
+- `часть_mikroreaktor_deleniya_moderator` — замедлитель;
+- `часть_mikroreaktor_deleniya_heat_exchanger` — теплообменник;
+- `часть_mikroreaktor_deleniya_control_rods` — стержни_управления;
+- `часть_mikroreaktor_deleniya_shielding` — экранирование;
+- `часть_mikroreaktor_deleniya_vessel` — корпус_реактора;
+- `часть_mikroreaktor_deleniya_coolant` — охладитель.
 
 ## Используемые технологии
 
@@ -180,7 +180,12 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-(Ссылки на реальные_данные/материалы/ добавляются после связывания)
+- `karbon` → [`karbon`](../../../материалы/karbon.md)
+- `graphite` → [`graphite`](../../../материалы/graphite.md)
+- `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
+- `b4c` → [`b4c`](../../../материалы/b4c.md)
+- `concrete_barite` → [`concrete_barite`](../../../материалы/concrete_barite.md)
+- `sodium` → [`sodium`](../../../материалы/sodium.md)
 
 ## Принцип работы
 
@@ -200,19 +205,19 @@ scaling_type: количественный
 
 ```mermaid
 graph TD
-    mikroreaktor_deleniy["izdelie_mikroreaktor_deleniya"]
-    mikroreaktor_deleniya_fue["часть_mikroreaktor_deleniya_fuel"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_fue
-    mikroreaktor_deleniya_mod["часть_mikroreaktor_deleniya_moderator"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_mod
-    mikroreaktor_deleniya_hea["часть_mikroreaktor_deleniya_heat_exchanger"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_hea
-    mikroreaktor_deleniya_con["часть_mikroreaktor_deleniya_control_rods"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_con
-    mikroreaktor_deleniya_shi["часть_mikroreaktor_deleniya_shielding"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_shi
-    mikroreaktor_deleniya_ves["часть_mikroreaktor_deleniya_vessel"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_ves
-    mikroreaktor_deleniya_coo["часть_mikroreaktor_deleniya_coolant"]
-    mikroreaktor_deleniy --> mikroreaktor_deleniya_coo
+    izdelie_mikroreaktor_deleniya["izdelie_mikroreaktor_deleniya"]
+    n1["часть_mikroreaktor_deleniya_fuel"]
+    izdelie_mikroreaktor_deleniya --> n1
+    n2["часть_mikroreaktor_deleniya_moderator"]
+    izdelie_mikroreaktor_deleniya --> n2
+    n3["часть_mikroreaktor_deleniya_heat_exchanger"]
+    izdelie_mikroreaktor_deleniya --> n3
+    n4["часть_mikroreaktor_deleniya_control_rods"]
+    izdelie_mikroreaktor_deleniya --> n4
+    n5["часть_mikroreaktor_deleniya_shielding"]
+    izdelie_mikroreaktor_deleniya --> n5
+    n6["часть_mikroreaktor_deleniya_vessel"]
+    izdelie_mikroreaktor_deleniya --> n6
+    n7["часть_mikroreaktor_deleniya_coolant"]
+    izdelie_mikroreaktor_deleniya --> n7
 ```

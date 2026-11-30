@@ -7,16 +7,15 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 подсистема: приводная_система
 подтип: вал
 стандарты:
-  - Werfel ISMB7
-  - ASTM A240 (AISI 304)
+- Werfel ISMB7
+- ASTM A240 (AISI 304)
 исследовательская_группа: null
 родитель: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 дочерние_части: []
 материалы_частей:
-  - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
-    материал: ss_aisi_304
-    доля_массы: 1.0
-
+- часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
+  материал: ss_aisi_304
+  доля_массы: 1.0
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -27,8 +26,8 @@ scaling_type: количественный
   статус: false
   верификация: []
 основные:
-  масса_kg: 1.2
-  доля_массы_родителя: 0.12
+  масса_kg: 0.91
+  доля_массы_родителя: 0.091
   габариты_mm:
     l: 42
     w: 42
@@ -38,12 +37,13 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные: {}
 дата_создания: 2026-11-03
-дата_обновления: 2026-11-08
+дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: канон
 источник_url: https://www.magneticbearings.org/app/uploads/publications/ismb7/ismb7_submission_101.pdf
 источник_дата: 2026-11-05
 ---
+
 # Часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 
 ## Описание
@@ -73,7 +73,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ss_aisi_304` → [`ss_aisi_304.md`](../../../../материалы/ss_aisi_304.md)
+- `ss_aisi_304` → [`ss_aisi_304`](../../../../материалы/ss_aisi_304.md)
 
 ## Источники
 
