@@ -9,7 +9,7 @@ id: izdelie_kondensatory_keramicheskie
 стандарты: 
   - EIA RS-198
   - AEC-Q200
-исследовательская_группа: Murata_TDK
+исследовательская_группа: murata
 родитель: null
 дочерние_части:
   - часть_kondensatory_keramicheskie_ceramic_layers
