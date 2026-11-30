@@ -258,9 +258,6 @@ scaling_type: количественный
 - Ni-63 thin-film source for 4H-SiC betavoltaic: arXiv:1903.09098: https://arxiv.org/html/1903.09098v2
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

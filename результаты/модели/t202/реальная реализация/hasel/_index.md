@@ -224,9 +224,6 @@ scaling_type: количественный
 - Max Planck ISM: Electromechanics of planar HASEL actuators — stretchable dielectric shell + compliant electrodes + liquid dielectric — https://is.mpg.de/rm/projects/electromechanics-of-planar-hasel-actuators (обращение 2026-11-08)
 - Kurt J. Lesker: Kapton (полиимид) insulated wire — HV-изоляция бортовых жгутов — https://www.lesker.com/newweb/feedthroughs/wire_kapton.cfm?pgid=0 (обращение 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

@@ -215,9 +215,6 @@ Perovskite tandem (солнечная ячейка)
 - PV-Tech, «Oxford PV unveils record 26.9% perovskite tandem module» (2024-06-19): https://www.pv-tech.org/oxford-pv-unveils-record-26-9-perovskite-tandem-module (обращение 2026-11-08)
 - CSV: `начальные данные_final.csv` (пользовательский ввод) — canon: КПД 33%, 300 Вт, Oxford PV perovskite-on-silicon tandem
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

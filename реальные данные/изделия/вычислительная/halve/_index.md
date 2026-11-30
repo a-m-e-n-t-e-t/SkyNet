@@ -240,9 +240,6 @@ HALVE — нейроморфный процессор в форм-факторе
 - https://brainchip.com/upgrade-the-raspberry-pi-for-ai-with-a-neuromorphic-processor — BrainChip AKD1000: нейроморфный процессор в виде M.2-карт (B+M Key / E Key)
 - https://www.intel.com/content/dam/www/central-libraries/us/en/documents/neuromorphic-computing-loihi-2-brief.pdf — Intel Loihi 2 brief: Oheo Gulch (одночиповая карта, Arria 10 FPGA), Kapoho Point (8 чипов, ~4×4″)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

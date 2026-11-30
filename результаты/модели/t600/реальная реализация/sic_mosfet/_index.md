@@ -177,9 +177,6 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 - Toshiba, TO-247 package dimensions (15.94×20.95×5.02 мм): https://toshiba.semicon-storage.com/us/semiconductor/design-development/package/detail.TO-247.html (проверено 2026-11-06)
 - Vishay, Case Outline for TO-247AD 3L (JEDEC TO-247AD — D 20.80–21.10, E 15.75–16.13, A 4.83–5.21 мм): https://www.vishay.com/docs/92825/packinfo_case_outline_to-247ad_3l.pdf (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

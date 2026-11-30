@@ -235,9 +235,6 @@ scaling_type: количественный
 - Yakimov E.B. et al., «Prediction of Betavoltaic Battery Parameters» (2023) — удельная активность чистого Ni-63 525 Ки/см³
 - OSTI/DOE, Ni-63 на текстурированном 4H-SiC (КПД ×2 против Si): https://science.osti.gov/Isotope-Research-Development-and-Production/Science-Highlights/2021/IP-2021-12-a
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

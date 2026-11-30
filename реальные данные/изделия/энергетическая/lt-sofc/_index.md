@@ -206,9 +206,6 @@ F15d: Σ генераторов внутри = анод 100 Вт + катод 10
 - Elcogen elcoCell (SOFC = электрохимическая генерация электричества + тепла; анод NiO/YSZ, электролит YSZ, катод LSC; η стека до 75% LHV): https://elcogen.com/product/elcocell (обращение 2026-11-07)
 - Ceres Power SteelCell (LT-SOFC, окно эксплуатации 450–630 °C) — ceres-endura brochure / Wikipedia Solid oxide fuel cell (обращение 2026-11-07)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

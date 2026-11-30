@@ -194,9 +194,6 @@ EDLC: спиральная намотка «электрод | сепарато�
 - Maxwell K2 Series 650–3000F datasheet — Maximum Continuous Current: 130 A_RMS (ΔT=15°C), 210 A_RMS (ΔT=40°C): https://media.pneda.com/datasheetfiles/130135.pdf (проверено 2026-11-08)
 - Maxwell BCAP3000 P270 K04/K05 — габариты ячейки Ø60.4 мм × 138 мм (2.390″ Dia × 5.433″ L), масса 0.51 кг (1.124 lbs): datasheet 3003279-EN.3 + дистрибьюторские листинги Mouser/DigiKey (проверено 2026-11-09)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

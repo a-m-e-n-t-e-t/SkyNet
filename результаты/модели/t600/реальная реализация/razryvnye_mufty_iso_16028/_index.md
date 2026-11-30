@@ -157,8 +157,6 @@ scaling_type: количественный
 - Davantech — Aluminum Enclosures (6061-T6 — типовой сплав CNC-корпусов, анодируемость): https://www.davantech.com/aluminum-enclosures
 - Rally Precision — Custom CNC Aluminum Enclosures for Electronics (ЭМИ-экранирование): https://www.rallyprecision.com/how-to-choose-the-right-cnc-aluminum-enclosure-for-electronics
 
----
-
 ## Декомпозиция
 
 ```mermaid

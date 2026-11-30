@@ -230,9 +230,6 @@ Intel Loihi 2 — нейроморфный исследовательский п
 - Intel Labs — Next-Level Neuromorphic Computing: Intel Lab's Loihi 2 Chip: https://www.intel.com/content/www/us/en/research/neuromorphic-computing-loihi-2-technology (проверено 2026-11-09)
 - Open Neuromorphic — A Look at Loihi 2 (128 ядер, 1 млн нейронов, 120 млн синапсов): https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel (проверено 2026-11-09)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

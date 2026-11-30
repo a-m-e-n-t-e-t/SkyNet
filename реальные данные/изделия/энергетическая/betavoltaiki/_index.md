@@ -216,9 +216,6 @@ scaling_type: количественный
 - Yakimov E.B. et al., «Prediction of Betavoltaic Battery Parameters» (2023) — удельная активность чистого Ni-63 525 Ки/см³
 - City Labs, NanoTritium™ P100 series (DIP, 0.8–2.4 В, 50–350 нА): https://citylabs.net/products
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

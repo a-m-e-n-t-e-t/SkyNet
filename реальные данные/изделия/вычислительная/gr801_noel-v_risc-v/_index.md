@@ -270,9 +270,6 @@ NOEL-V (RV64GC) исполняет ОС и конвейер данных; AI-н�
 - Frontgrade Gaisler, «GR801» — RV64GC (NOEL-V) + Akida 1.0, 28 нм FDSOI, FCTEBGA 23×23 мм, TID/SEL: https://www.gaisler.com/products/gr801 (проверено 2026-11-07)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

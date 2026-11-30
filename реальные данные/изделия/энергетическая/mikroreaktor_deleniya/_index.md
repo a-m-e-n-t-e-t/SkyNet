@@ -225,9 +225,6 @@ scaling_type: количественный
 - Westinghouse eVinci Microreactor (официальная страница): https://westinghousenuclear.com/innovation/evinci-microreactor (проверено 2026-11-07)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

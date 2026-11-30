@@ -211,9 +211,6 @@ IBM NorthPole
 - IBM Research — IBM's new NorthPole AI chip (12 нм, 22 млрд транзисторов в 800 мм², 256 ядер): https://research.ibm.com/blog/northpole-ibm-ai-chip (проверено 2026-11-08)
 - Modha D.S. et al. — Neural inference at the frontier of energy, space, and time, Science 382 (2023-10-20), DOI 10.1126/science.adh1174: https://www.science.org/doi/10.1126/science.adh1174 (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid
