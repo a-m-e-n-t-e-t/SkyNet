@@ -6,105 +6,132 @@ id: izdelie_mikroreaktor_deleniya
 уровень_номер: 1
 подсистема: энергетическая
 подтип: микро_реактор_деления
-стандарты: 
-  - IAEA SSR-4
-  - 10 CFR 50
+стандарты:
+- IAEA SSR-4
+- 10 CFR 50
 исследовательская_группа: westinghouse_oklo
 родитель: null
 дочерние_части:
-  - часть_mikroreaktor_deleniya_fuel
-  - часть_mikroreaktor_deleniya_moderator
-  - часть_mikroreaktor_deleniya_heat_exchanger
-  - часть_mikroreaktor_deleniya_control_rods
-  - часть_mikroreaktor_deleniya_shielding
-  - часть_mikroreaktor_deleniya_vessel
-  - часть_mikroreaktor_deleniya_coolant
+- часть_mikroreaktor_deleniya_fuel
+- часть_mikroreaktor_deleniya_moderator
+- часть_mikroreaktor_deleniya_heat_exchanger
+- часть_mikroreaktor_deleniya_control_rods
+- часть_mikroreaktor_deleniya_shielding
+- часть_mikroreaktor_deleniya_vessel
+- часть_mikroreaktor_deleniya_coolant
 материалы_частей:
-  - часть: часть_mikroreaktor_deleniya_fuel
-    материал: karbon
-    доля_массы: 0.0053
-  - часть: часть_mikroreaktor_deleniya_moderator
-    материал: graphite
-    доля_массы: 0.025
-  - часть: часть_mikroreaktor_deleniya_heat_exchanger
-    материал: ss_316l
-    доля_массы: 0.06
-  - часть: часть_mikroreaktor_deleniya_control_rods
-    материал: b4c
-    доля_массы: 0.012
-  - часть: часть_mikroreaktor_deleniya_shielding
-    материал: concrete_barite
-    доля_массы: 0.6277
-  - часть: часть_mikroreaktor_deleniya_vessel
-    материал: ss_316l
-    доля_массы: 0.22
-  - часть: часть_mikroreaktor_deleniya_coolant
-    материал: sodium
-    доля_массы: 0.05
+- часть: часть_mikroreaktor_deleniya_fuel
+  материал: karbon
+  доля_массы: 0.0053
+  оптимальная_структура:
+    вариант_id: t300-pan-volokno
+    обоснование_выбора: основной вариант материала karbon
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_moderator
+  материал: graphite
+  доля_массы: 0.025
+  оптимальная_структура:
+    вариант_id: graphite-iso-molded
+    обоснование_выбора: основной вариант материала graphite
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_heat_exchanger
+  материал: ss_316l
+  доля_массы: 0.06
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_control_rods
+  материал: b4c
+  доля_массы: 0.012
+  оптимальная_структура:
+    вариант_id: b4c-поликрис
+    обоснование_выбора: основной вариант материала b4c
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_shielding
+  материал: concrete_barite
+  доля_массы: 0.6277
+  оптимальная_структура:
+    вариант_id: concrete_barite-композиц
+    обоснование_выбора: основной вариант материала concrete_barite
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_vessel
+  материал: ss_316l
+  доля_массы: 0.22
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
+- часть: часть_mikroreaktor_deleniya_coolant
+  материал: sodium
+  доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: sodium-поликрис
+    обоснование_выбора: основной вариант материала sodium
+    источник_обоснования: web_search
 технологии_частей:
-  - часть: часть_mikroreaktor_deleniya_fuel
-    технология: vakuumnoe_spekanie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: uo2
-        роль: обрабатываемый
-  - часть: часть_mikroreaktor_deleniya_moderator
-    технология: otzhig
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: graphite
-        роль: обрабатываемый
-  - часть: часть_mikroreaktor_deleniya_heat_exchanger
-    технология: diffuzionnaya_svarka
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: inconel_625
-        роль: обрабатываемый
-  - часть: часть_mikroreaktor_deleniya_shielding
-    технология: betonirovanie_baritovyh_moduley
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: concrete_barite
-        роль: обрабатываемый
-  - часть: часть_mikroreaktor_deleniya_vessel
-    технология: ebw
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ss_316l
-        роль: обрабатываемый
-  - часть: часть_mikroreaktor_deleniya_coolant
-    технология: izgotovlenie_natrievyh_heat_trub
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: sodium
-        роль: обрабатываемый
-
-наследуемые_материалы:
-  - материал: karbon
-    суммарная_доля_массы: 0.0053
-    источники_частей:
-      - часть_mikroreaktor_deleniya_fuel
+- часть: часть_mikroreaktor_deleniya_fuel
+  технология: vakuumnoe_spekanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: uo2
+    роль: обрабатываемый
+- часть: часть_mikroreaktor_deleniya_moderator
+  технология: otzhig
+  доля_использования: 1.0
+  материалы_для_процесса:
   - материал: graphite
-    суммарная_доля_массы: 0.025
-    источники_частей:
-      - часть_mikroreaktor_deleniya_moderator
-  - материал: ss_316l
-    суммарная_доля_массы: 0.28
-    источники_частей:
-      - часть_mikroreaktor_deleniya_heat_exchanger
-      - часть_mikroreaktor_deleniya_vessel
-  - материал: b4c
-    суммарная_доля_массы: 0.012
-    источники_частей:
-      - часть_mikroreaktor_deleniya_control_rods
+    роль: обрабатываемый
+- часть: часть_mikroreaktor_deleniya_heat_exchanger
+  технология: diffuzionnaya_svarka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: inconel_625
+    роль: обрабатываемый
+- часть: часть_mikroreaktor_deleniya_shielding
+  технология: betonirovanie_baritovyh_moduley
+  доля_использования: 1.0
+  материалы_для_процесса:
   - материал: concrete_barite
-    суммарная_доля_массы: 0.6277
-    источники_частей:
-      - часть_mikroreaktor_deleniya_shielding
+    роль: обрабатываемый
+- часть: часть_mikroreaktor_deleniya_vessel
+  технология: ebw
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_316l
+    роль: обрабатываемый
+- часть: часть_mikroreaktor_deleniya_coolant
+  технология: izgotovlenie_natrievyh_heat_trub
+  доля_использования: 1.0
+  материалы_для_процесса:
   - материал: sodium
-    суммарная_доля_массы: 0.05
-    источники_частей:
-      - часть_mikroreaktor_deleniya_coolant
+    роль: обрабатываемый
+наследуемые_материалы:
+- материал: karbon
+  суммарная_доля_массы: 0.0053
+  источники_частей:
+  - часть_mikroreaktor_deleniya_fuel
+- материал: graphite
+  суммарная_доля_массы: 0.025
+  источники_частей:
+  - часть_mikroreaktor_deleniya_moderator
+- материал: ss_316l
+  суммарная_доля_массы: 0.28
+  источники_частей:
+  - часть_mikroreaktor_deleniya_heat_exchanger
+  - часть_mikroreaktor_deleniya_vessel
+- материал: b4c
+  суммарная_доля_массы: 0.012
+  источники_частей:
+  - часть_mikroreaktor_deleniya_control_rods
+- материал: concrete_barite
+  суммарная_доля_массы: 0.6277
+  источники_частей:
+  - часть_mikroreaktor_deleniya_shielding
+- материал: sodium
+  суммарная_доля_массы: 0.05
+  источники_частей:
+  - часть_mikroreaktor_deleniya_coolant
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -114,25 +141,25 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
+основные:
   масса_kg:
-          min: 1000
-          max: 50000
-          nominal: 10000
+    min: 1000
+    max: 50000
+    nominal: 10000
   габариты_mm:
-          l: 5000
-          w: 2000
-          h: 2500
+    l: 5000
+    w: 2000
+    h: 2500
   выработка_энергии_W:
-          min: 1000000
-          max: 50000000
-          nominal: 5000000
+    min: 1000000
+    max: 50000000
+    nominal: 5000000
   выработка_тепла_W:
-          min: 2000000
-          max: 100000000
-          nominal: 15000000
+    min: 2000000
+    max: 100000000
+    nominal: 15000000
 наследуемые: {}
-дополнительные: 
+дополнительные:
   T_жизни_лет: 20
   мощность_MWe: 5
   источник: Westinghouse eVinci / Oklo Aurora

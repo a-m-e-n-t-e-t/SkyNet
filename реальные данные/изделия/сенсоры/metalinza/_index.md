@@ -20,14 +20,26 @@ id: izdelie_metalinza
   материал: metapoverhnost
   форма: плёночная наноструктура
   доля_массы: 0.02
+  оптимальная_структура:
+    вариант_id: metapoverhnost-аморфный
+    обоснование_выбора: основной вариант материала metapoverhnost
+    источник_обоснования: web_search
 - часть: часть_metalinza_steklyannaya_podlozhka
   материал: borosilikatnoe_steklo
   форма: стеклянная пластина
   доля_массы: 0.97
+  оптимальная_структура:
+    вариант_id: borosilikatnoe_steklo_аморфный
+    обоснование_выбора: основной вариант материала borosilikatnoe_steklo
+    источник_обоснования: web_search
 - часть: часть_metalinza_prosvetlyayushchee_pokrytie
   материал: sio2_amorphous
   форма: тонкая плёнка
   доля_массы: 0.01
+  оптимальная_структура:
+    вариант_id: sio2-amorfnyi
+    обоснование_выбора: основной вариант материала sio2_amorphous
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: metapoverhnost
   форма: плёночная наноструктура

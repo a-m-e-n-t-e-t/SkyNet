@@ -16,26 +16,46 @@ id: izdelie_memristornye_matritsy
 - часть_memristornye_matritsy_adc
 - часть_memristornye_matritsy_controller
 материалы_частей:
-  - часть: часть_memristornye_matritsy_crossbar
-    материал: hfo2
-    форма: high_k_затворная_диэлектрика
-    доля_массы: 0.46
-  - часть: часть_memristornye_matritsy_word_drivers
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.2
-  - часть: часть_memristornye_matritsy_bit_sense
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.2
-  - часть: часть_memristornye_matritsy_adc
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.08
-  - часть: часть_memristornye_matritsy_controller
-    материал: si
-    форма: подложки_ис_и_мэмс
-    доля_массы: 0.06
+- часть: часть_memristornye_matritsy_crossbar
+  материал: hfo2
+  форма: high_k_затворная_диэлектрика
+  доля_массы: 0.46
+  оптимальная_структура:
+    вариант_id: hfo2-поликрис
+    обоснование_выбора: основной вариант материала hfo2
+    источник_обоснования: web_search
+- часть: часть_memristornye_matritsy_word_drivers
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_memristornye_matritsy_bit_sense
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_memristornye_matritsy_adc
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.08
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_memristornye_matritsy_controller
+  материал: si
+  форма: подложки_ис_и_мэмс
+  доля_массы: 0.06
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -88,19 +108,19 @@ scaling_type: количественный
   - материал: si
     роль: обрабатываемый
 наследуемые_материалы:
-  - материал: hfo2
-    форма: high_k_затворная_диэлектрика
-    суммарная_доля_массы: 0.46
-    источники_частей:
-      - часть_memristornye_matritsy_crossbar
-  - материал: si
-    форма: подложки_ис_и_мэмс
-    суммарная_доля_массы: 0.54
-    источники_частей:
-      - часть_memristornye_matritsy_word_drivers
-      - часть_memristornye_matritsy_bit_sense
-      - часть_memristornye_matritsy_adc
-      - часть_memristornye_matritsy_controller
+- материал: hfo2
+  форма: high_k_затворная_диэлектрика
+  суммарная_доля_массы: 0.46
+  источники_частей:
+  - часть_memristornye_matritsy_crossbar
+- материал: si
+  форма: подложки_ис_и_мэмс
+  суммарная_доля_массы: 0.54
+  источники_частей:
+  - часть_memristornye_matritsy_word_drivers
+  - часть_memristornye_matritsy_bit_sense
+  - часть_memristornye_matritsy_adc
+  - часть_memristornye_matritsy_controller
 масштабируемость:
   режим: масштабируемая
   параметры:

@@ -21,26 +21,50 @@ id: izdelie_coilgun
   материал: stal_st3
   форма: прокат и сварные узлы
   доля_массы: 0.27
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_coilgun_coil
   материал: copper
   форма: полый медный проводник
   доля_массы: 0.18
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_coilgun_capacitor_bank
   материал: aluminum_electrolytic
   форма: screw-terminal электролиты
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: screw-terminal-450v
+    обоснование_выбора: основной вариант материала aluminum_electrolytic
+    источник_обоснования: web_search
 - часть: часть_coilgun_barrel
   материал: becu
   форма: профили из бериллиевой меди
   доля_массы: 0.09
+  оптимальная_структура:
+    вариант_id: becu-tb-polikristallichesnyi
+    обоснование_выбора: основной вариант материала becu
+    источник_обоснования: web_search
 - часть: часть_coilgun_switch
   материал: copper
   форма: шинная сборка
   доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_coilgun_projectile
   материал: stal_st3
   форма: точёный цилиндр
   доля_массы: 0.01
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: stal_st3
   форма: прокат и сварные узлы
@@ -97,7 +121,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.osti.gov/biblio/809122; https://www.osti.gov/biblio/918254; https://en.wikipedia.org/wiki/Railgun
+источник_url: https://www.osti.gov/biblio/809122; https://www.osti.gov/biblio/918254;
+  https://en.wikipedia.org/wiki/Railgun
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

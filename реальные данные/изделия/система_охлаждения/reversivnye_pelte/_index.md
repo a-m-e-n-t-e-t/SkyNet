@@ -6,72 +6,86 @@ id: izdelie_reversivnye_pelte
 уровень_номер: 1
 подсистема: система_охлаждения
 подтип: реверсивный_модуль_Пельтье
-стандарты: 
-  - JEDEC JESD47
+стандарты:
+- JEDEC JESD47
 исследовательская_группа: group_ferrotec
 родитель: null
 дочерние_части:
-  - часть_reversivnye_pelte_peltier_couples
-  - часть_reversivnye_pelte_ceramic_top
-  - часть_reversivnye_pelte_electrodes
-  - часть_reversivnye_pelte_solder
+- часть_reversivnye_pelte_peltier_couples
+- часть_reversivnye_pelte_ceramic_top
+- часть_reversivnye_pelte_electrodes
+- часть_reversivnye_pelte_solder
 материалы_частей:
-  - часть: часть_reversivnye_pelte_peltier_couples
-    материал: bi2te3
-    доля_массы: 0.4
-  - часть: часть_reversivnye_pelte_ceramic_top
-    материал: oksid_alyuminiya
-    доля_массы: 0.28
-  - часть: часть_reversivnye_pelte_electrodes
-    материал: copper
-    доля_массы: 0.16
-  - часть: часть_reversivnye_pelte_solder
-    материал: splav_sn-pb
-    доля_массы: 0.16
+- часть: часть_reversivnye_pelte_peltier_couples
+  материал: bi2te3
+  доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: bi2te3-poli-kristallichesnyi
+    обоснование_выбора: основной вариант материала bi2te3
+    источник_обоснования: web_search
+- часть: часть_reversivnye_pelte_ceramic_top
+  материал: oksid_alyuminiya
+  доля_массы: 0.28
+  оптимальная_структура:
+    вариант_id: al2o3-spechennaya
+    обоснование_выбора: основной вариант материала oksid_alyuminiya
+    источник_обоснования: web_search
+- часть: часть_reversivnye_pelte_electrodes
+  материал: copper
+  доля_массы: 0.16
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
+- часть: часть_reversivnye_pelte_solder
+  материал: splav_sn-pb
+  доля_массы: 0.16
+  оптимальная_структура:
+    вариант_id: sn-pb-eutectichesnnyi
+    обоснование_выбора: основной вариант материала splav_sn-pb
+    источник_обоснования: web_search
 наследуемые_материалы:
-  - материал: bi2te3
-    суммарная_доля_массы: 0.4
-    источники_частей:
-      - часть_reversivnye_pelte_peltier_couples
-  - материал: oksid_alyuminiya
-    суммарная_доля_массы: 0.28
-    источники_частей:
-      - часть_reversivnye_pelte_ceramic_top
-  - материал: copper
-    суммарная_доля_массы: 0.16
-    источники_частей:
-      - часть_reversivnye_pelte_electrodes
-  - материал: splav_sn-pb
-    суммарная_доля_массы: 0.16
-    источники_частей:
-      - часть_reversivnye_pelte_solder
+- материал: bi2te3
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_reversivnye_pelte_peltier_couples
+- материал: oksid_alyuminiya
+  суммарная_доля_массы: 0.28
+  источники_частей:
+  - часть_reversivnye_pelte_ceramic_top
+- материал: copper
+  суммарная_доля_массы: 0.16
+  источники_частей:
+  - часть_reversivnye_pelte_electrodes
+- материал: splav_sn-pb
+  суммарная_доля_массы: 0.16
+  источники_частей:
+  - часть_reversivnye_pelte_solder
 технологии_частей:
-  - часть: часть_reversivnye_pelte_peltier_couples
-    технология: vakuumnoe_spekanie
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: bi2te3
-        роль: обрабатываемый
-  - часть: часть_reversivnye_pelte_ceramic_top
-    технология: tape_casting
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: oksid_alyuminiya
-        роль: обрабатываемый
-  - часть: часть_reversivnye_pelte_electrodes
-    технология: galvanika
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: copper
-        роль: обрабатываемый
-  - часть: часть_reversivnye_pelte_solder
-    технология: payka_silovyh_kontaktov
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: splav_sn-pb
-        роль: соединяемый
-
-
+- часть: часть_reversivnye_pelte_peltier_couples
+  технология: vakuumnoe_spekanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: bi2te3
+    роль: обрабатываемый
+- часть: часть_reversivnye_pelte_ceramic_top
+  технология: tape_casting
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: oksid_alyuminiya
+    роль: обрабатываемый
+- часть: часть_reversivnye_pelte_electrodes
+  технология: galvanika
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: copper
+    роль: обрабатываемый
+- часть: часть_reversivnye_pelte_solder
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: splav_sn-pb
+    роль: соединяемый
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -81,25 +95,25 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
+основные:
   масса_kg:
-          min: 0.005
-          max: 0.5
-          nominal: 0.05
+    min: 0.005
+    max: 0.5
+    nominal: 0.05
   габариты_mm:
-          l: 40
-          w: 40
-          h: 4
+    l: 40
+    w: 40
+    h: 4
   выработка_энергии_W:
-          min: 0
-          max: 0
-          nominal: 0
+    min: 0
+    max: 0
+    nominal: 0
   выработка_тепла_W:
-          min: 1
-          max: 100
-          nominal: 10
+    min: 1
+    max: 100
+    nominal: 10
 наследуемые: {}
-дополнительные: 
+дополнительные:
   Qmax_W: 100
   источник: Ferrotec 9500 series
 дата_создания: 2026-11-03

@@ -20,14 +20,26 @@ id: izdelie_3d-pechatnye_dea
   материал: silikon_20_30_shore_a
   форма: напечатанная мембрана
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: silikon_20_30_shore_a_аморфный
+    обоснование_выбора: основной вариант материала silikon_20_30_shore_a
+    источник_обоснования: web_search
 - часть: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
   материал: carbon_black
   форма: паста для печати
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: acetylene-black
+    обоснование_выбора: основной вариант материала carbon_black
+    источник_обоснования: web_search
 - часть: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
   материал: neilon_6_66
   форма: FDM-деталь
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: pa66-polikristallichesnyi
+    обоснование_выбора: основной вариант материала neilon_6_66
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana
   технология: 3d_pechat_silikona
@@ -115,13 +127,15 @@ scaling_type: количественный
     max_массы: 0.5
     min_напряжения: 1000
     max_напряжения: 5000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (3D-printed DEA soft actuator);
-    типовая установка: 3D-printed DEA (silicone 40-50 Shore A + nylon 6/66 housing, 1-5 kV, 3D printing
-    manufacturing)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (3D-printed
+    DEA soft actuator); типовая установка: 3D-printed DEA (silicone 40-50 Shore A
+    + nylon 6/66 housing, 1-5 kV, 3D printing manufacturing)'
   ограничивающие_части:
-  - часть_3d-pechatnye_dea_core (3D-printed silicone DEA membrane — критическая точность производства)
+  - часть_3d-pechatnye_dea_core (3D-printed silicone DEA membrane — критическая точность
+    производства)
   - часть_3d-pechatnye_dea_housing (nylon 6/66 housing — стандартное производство)
-источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182;
+  https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

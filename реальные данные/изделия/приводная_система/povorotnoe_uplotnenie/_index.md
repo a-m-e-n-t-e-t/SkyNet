@@ -21,18 +21,34 @@ id: izdelie_povorotnoe_uplotnenie
   материал: ss_316l
   форма: точёный корпус
   доля_массы: 0.42
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
 - часть: часть_povorotnoe_uplotnenie_val
   материал: steel_1045
   форма: калиброванный пруток
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: steel1045-ototzhzhennyi
+    обоснование_выбора: основной вариант материала steel_1045
+    источник_обоснования: web_search
 - часть: часть_povorotnoe_uplotnenie_mehanicheskie_uplotneniya
   материал: sic_b4c_nanostrukturirovannyi_gibrid
   форма: шлифованные кольца
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: sic_b4c_nanostrukturirovannyi_gibrid-поликрис
+    обоснование_выбора: основной вариант материала sic_b4c_nanostrukturirovannyi_gibrid
+    источник_обоснования: web_search
 - часть: часть_povorotnoe_uplotnenie_podshipniki
   материал: 100cr6
   форма: подшипниковые кольца
   доля_массы: 0.16
+  оптимальная_структура:
+    вариант_id: 100cr6-ototzhzhennyi
+    обоснование_выбора: основной вариант материала 100cr6
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_povorotnoe_uplotnenie_korpus
   технология: frezervanie_chpu
@@ -88,7 +104,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248; https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
+источник_url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248;
+  https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
 источник_дата: '2026-11-29'
 наследуемые_материалы:
 - материал: ss_316l
@@ -135,11 +152,14 @@ scaling_type: количественный
     max_массы: 0.5
     min_диаметра: 5
     max_диаметра: 100
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: PTFE rotary
-    shaft seal (Advanced EMC Technologies, 20-100 mm dia, PTFE lip + spring, -200 до +250 °C)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    PTFE rotary shaft seal (Advanced EMC Technologies, 20-100 mm dia, PTFE lip + spring,
+    -200 до +250 °C)'
   ограничивающие_части:
-  - часть_povorotnoe_uplotnenie_core (PTFE sealing lip + spring — критическая точность производства)
-  - часть_povorotnoe_uplotnenie_housing (aluminum housing + anodizing — стандартное производство)
+  - часть_povorotnoe_uplotnenie_core (PTFE sealing lip + spring — критическая точность
+    производства)
+  - часть_povorotnoe_uplotnenie_housing (aluminum housing + anodizing — стандартное
+    производство)
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -147,7 +167,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248; https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
+    url: https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248;
+      https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

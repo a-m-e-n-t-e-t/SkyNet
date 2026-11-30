@@ -21,18 +21,34 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
   материал: batio3
   форма: керамический диск
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: batio3-poli-ortonnnyi
+    обоснование_выбора: основной вариант материала batio3
+    источник_обоснования: web_search
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
   материал: latun_c36000
   форма: штампованный диск
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: c36000-free-cutting
+    обоснование_выбора: основной вариант материала latun_c36000
+    источник_обоснования: web_search
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
   материал: neilon_6_66
   форма: литьё под давлением
   доля_массы: 0.38
+  оптимальная_структура:
+    вариант_id: pa66-polikristallichesnyi
+    обоснование_выбора: основной вариант материала neilon_6_66
+    источник_обоснования: web_search
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
   материал: copper
   форма: проволока
   доля_массы: 0.07
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
   технология: goryachaya_shtampovka
@@ -133,12 +149,14 @@ scaling_type: количественный
     max_массы: 0.1
     min_частоты: 1
     max_частоты: 20
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead); типовая установка:
-    Murata 7BB-35-3L0 (35mm dia, 2.8kHz, 30nF); KSN1090A (33g, 50W, 450Hz-20kHz)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead);
+    типовая установка: Murata 7BB-35-3L0 (35mm dia, 2.8kHz, 30nF); KSN1090A (33g,
+    50W, 450Hz-20kHz)'
   ограничивающие_части:
-  - часть_pezoelektricheskii_gromkogovoritel_core (piezo ceramic disc + brass diaphragm — критическая
-    точность производства)
-  - часть_pezoelektricheskii_gromkogovoritel_housing (al_6061-t6 + anodizing — стандартное производство)
+  - часть_pezoelektricheskii_gromkogovoritel_core (piezo ceramic disc + brass diaphragm
+    — критическая точность производства)
+  - часть_pezoelektricheskii_gromkogovoritel_housing (al_6061-t6 + anodizing — стандартное
+    производство)
 источник_url: https://www.bestartech.com/product-category/piezo-elements/; https://www.americanpiezo.com/products-services/buzzers;
   http://m.piezoelements.com/piezo-ceramic/piezo-disc/piezo-disk.html
 источник_дата: '2026-11-29'

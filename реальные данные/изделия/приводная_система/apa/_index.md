@@ -20,14 +20,26 @@ id: izdelie_apa
   материал: pzt_keramika
   форма: спечённый пакет
   доля_массы: 0.55
+  оптимальная_структура:
+    вариант_id: pzt_keramika_поликристаллический
+    обоснование_выбора: основной вариант материала pzt_keramika
+    источник_обоснования: web_search
 - часть: часть_apa_deformiruemaya_obolochka
   материал: spring_steel
   форма: фрезерованная/эрозионная деталь
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: spring-steel-ototzhzhennyi
+    обоснование_выбора: основной вариант материала spring_steel
+    источник_обоснования: web_search
 - часть: часть_apa_vyvody_krepezh
   материал: copper
   форма: гибкие петли
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_apa_piezostek_mla
   технология: goryachaya_shtampovka
@@ -115,8 +127,9 @@ scaling_type: количественный
     max_массы: 0.5
     min_напряжения: 50
     max_напряжения: 500
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: Active Piezoelectric
-    Actuator (BaTiO3, тетрагональная P4mm фаза, 50-500V, stack/диск actuator)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    Active Piezoelectric Actuator (BaTiO3, тетрагональная P4mm фаза, 50-500V, stack/диск
+    actuator)'
   ограничивающие_части:
   - часть_apa_core (BaTiO3 piezo ceramic — критическая точность производства)
   - часть_apa_housing (aluminum + anodizing — стандартное производство)
@@ -130,8 +143,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators; https://www.mmech.com/cedrat-actuators/selection-guide-apas;
-      https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
+    url: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators;
+      https://www.mmech.com/cedrat-actuators/selection-guide-apas; https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

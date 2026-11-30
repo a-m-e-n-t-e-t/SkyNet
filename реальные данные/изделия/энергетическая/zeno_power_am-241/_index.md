@@ -20,18 +20,34 @@ id: izdelie_zeno_power_am-241
   материал: al_6061-t6
   форма: несущие панели
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_zeno_power_am-241_isotope
   материал: pt
   форма: сварная капсула
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: pt-ototzhzhennyi
+    обоснование_выбора: основной вариант материала pt
+    источник_обоснования: web_search
 - часть: часть_zeno_power_am-241_thermocouples
   материал: tungsten
   форма: прессованные блоки
   доля_массы: 0.28
+  оптимальная_структура:
+    вариант_id: w-splavlennyi
+    обоснование_выбора: основной вариант материала tungsten
+    источник_обоснования: web_search
 - часть: часть_zeno_power_am-241_shielding
   материал: bi2te3
   форма: термоэлементы
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: bi2te3-poli-kristallichesnyi
+    обоснование_выбора: основной вариант материала bi2te3
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_zeno_power_am-241_zeno_power_konstrukciya_s_teplootvodom
   технология: lbw
@@ -128,8 +144,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://spacenews.com/zeno-power-secures-americium-241-supply-for-space-nuclear-batteries/; https://www.tricitiesbusinessnews.com/articles/4795-zeno-power;
-      https://www.academia.edu/129839444/AMERICIUM_241_Radioisotope_Thermoelectric_Generator_Development_for_Space_Applications
+    url: https://spacenews.com/zeno-power-secures-americium-241-supply-for-space-nuclear-batteries/;
+      https://www.tricitiesbusinessnews.com/articles/4795-zeno-power; https://www.academia.edu/129839444/AMERICIUM_241_Radioisotope_Thermoelectric_Generator_Development_for_Space_Applications
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

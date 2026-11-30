@@ -21,21 +21,41 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   материал: karbonilnoe_zhelezo
   форма: мелкодисперсный порошок
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: karbonilnoe_zhelezo-поликрис
+    обоснование_выбора: основной вариант материала karbonilnoe_zhelezo
+    источник_обоснования: web_search
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor
   материал: stal_st3
   форма: точёные барабаны
   доля_массы: 0.375
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
   материал: copper
   форма: обмоточный провод
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_korpus_magnitoprovod
   материал: stal_st3
   форма: точёный корпус
   доля_массы: 0.2083
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator
   материал: stal_st3
   доля_массы: 0.1667
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
   технология: karbonilnyi_sintez_poroshka_zheleza
@@ -116,12 +136,13 @@ scaling_type: количественный
 дополнительные:
   M_ном_Нм: 50
   источник: Kendrion / Mayr electromagnetic clutches
-  обоснование_габаритов: 'реальный габаритный бокс муфты 50 Нм класса FL50K (magnetic particle clutch):
-    наружный диаметр D0 = 220 мм, полная длина L0 = 150 мм, вал Ø30 со шпонкой B8, фланец Ø110 M6; ориентация:
-    l = осевая длина 150, w/h = диаметр 220; F15g: (A) V(parent) = 150×220×220 = 7 260 000 мм³ ≥ ΣV(детей)×1.15
-    = 4 010 850×1.15 = 4 612 478 мм³ (запас ×1.93); (B) оси: 150 ≥ 122 (дети l ≤ 120), 220 ≥ 122, 220
-    ≥ 162 (housing h = 160); референс kids: housing 120×120×160 — внутренний монтажный объём корпуса в
-    Ø220 габарите'
+  обоснование_габаритов: 'реальный габаритный бокс муфты 50 Нм класса FL50K (magnetic
+    particle clutch): наружный диаметр D0 = 220 мм, полная длина L0 = 150 мм, вал
+    Ø30 со шпонкой B8, фланец Ø110 M6; ориентация: l = осевая длина 150, w/h = диаметр
+    220; F15g: (A) V(parent) = 150×220×220 = 7 260 000 мм³ ≥ ΣV(детей)×1.15 = 4 010
+    850×1.15 = 4 612 478 мм³ (запас ×1.93); (B) оси: 150 ≥ 122 (дети l ≤ 120), 220
+    ≥ 122, 220 ≥ 162 (housing h = 160); референс kids: housing 120×120×160 — внутренний
+    монтажный объём корпуса в Ø220 габарите'
   источник_url: https://www.scribd.com/doc/317064781/Clutch-Fl50k-Powder-Magnetic-Particle
   источник_url_2: https://www.kendrion.com/en/products/clutches-and-brakes
 дата_создания: &id001 2026-11-03
@@ -138,8 +159,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work; https://en.wikipedia.org/wiki/Magnetic_particle_clutch;
-      https://placidindustries.com/products/clutches/magnetic-particle-clutches
+    url: https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work;
+      https://en.wikipedia.org/wiki/Magnetic_particle_clutch; https://placidindustries.com/products/clutches/magnetic-particle-clutches
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

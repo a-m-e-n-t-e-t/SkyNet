@@ -20,14 +20,26 @@ id: izdelie_tcp
   материал: neilon_6_66
   форма: витая мононить
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: pa66-polikristallichesnyi
+    обоснование_выбора: основной вариант материала neilon_6_66
+    источник_обоснования: web_search
 - часть: часть_tcp_provodnik_podogreva
   материал: nichrome
   форма: провод
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: nichrome-поликрис
+    обоснование_выбора: основной вариант материала nichrome
+    источник_обоснования: web_search
 - часть: часть_tcp_kontsevye_uzly
   материал: copper_alloy
   форма: гильзы
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: copper-alloy-cw106c
+    обоснование_выбора: основной вариант материала copper_alloy
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_tcp_polimernaya_nit
   технология: spiralnaya_navivka
@@ -118,9 +130,9 @@ scaling_type: количественный
     max_массы: 0.1
     min_напряжения: 0
     max_напряжения: 150
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: PI piezo actuator
-    (4g, 300μm travel, flexure guided); Thorlabs tube (8mm OD, 2.8μm axial); APC cylindrical PZT (19mm
-    OD, 28mm length)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    PI piezo actuator (4g, 300μm travel, flexure guided); Thorlabs tube (8mm OD, 2.8μm
+    axial); APC cylindrical PZT (19mm OD, 28mm length)'
   ограничивающие_части:
   - часть_tcp_core (PZT piezo ceramic + nylon housing — критическая точность производства)
   - часть_tcp_housing (aluminum + anodizing — стандартное производство)

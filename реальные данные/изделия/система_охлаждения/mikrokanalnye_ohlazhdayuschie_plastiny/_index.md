@@ -19,14 +19,26 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
   материал: copper
   форма: плита с каналами
   доля_массы: 0.6
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
   материал: copper
   форма: штампованная крышка
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
   материал: ss_aisi_304
   форма: точёные фитинги
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: copper
   форма: плита с каналами
@@ -100,16 +112,18 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-  габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant micromachined cold
-    plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP) на верхней поверхности + крепёжные скобы
-    95×55×12 мм в пределах высоты разъёма; корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000
-    мм³ ≥ ΣV(детей) 181179×1.15=208356 (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
+  габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant
+    micromachined cold plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP)
+    на верхней поверхности + крепёжные скобы 95×55×12 мм в пределах высоты разъёма;
+    корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000 мм³ ≥ ΣV(детей) 181179×1.15=208356
+    (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
   толщина_пластины_mm: 5
 дата_создания: &id001 2026-11-03
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
+источник_url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/;
+  https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -118,7 +132,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
+    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/;
+      https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1281&context=coolingpubs
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

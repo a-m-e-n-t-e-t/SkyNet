@@ -19,14 +19,26 @@ id: izdelie_copv
   материал: al_6061-t6
   форма: кованая обечайка с горловиной
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_copv_uglevolokonnaya_namotka
   материал: carbon_fiber_composite
   форма: намотка по программе
   доля_массы: 0.65
+  оптимальная_структура:
+    вариант_id: carbon_fiber_composite-композиц
+    обоснование_выбора: основной вариант материала carbon_fiber_composite
+    источник_обоснования: web_search
 - часть: часть_copv_gorlovina_shutcer
   материал: ss_316l
   форма: точёный фитинг
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: aisi316l-austenitnyi
+    обоснование_выбора: основной вариант материала ss_316l
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -117,13 +129,16 @@ scaling_type: количественный
     max_массы: 200.0
     min_давления: 350
     max_давления: 700
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на mounting+valves+regulator);
-    типовой COPV: Type IV 350 bar H2 tank (450 mm dia × 600 mm, 80 L, 35 kg, gravimetric 5.5 wt% H2)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на mounting+valves+regulator); типовой COPV: Type IV 350 bar H2 tank
+    (450 mm dia × 600 mm, 80 L, 35 kg, gravimetric 5.5 wt% H2)'
   ограничивающие_части:
-  - часть_copv_core (Toray T1000/T700 carbon fiber + epoxy matrix — критическая зависимость от поставщика,
-    аэрокосмический grade)
-  - часть_copv_housing (6061-T6 aluminum liner ASTM B209 + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://www.sciencedirect.com/science/article/pii/S2666682020300451; https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
+  - часть_copv_core (Toray T1000/T700 carbon fiber + epoxy matrix — критическая зависимость
+    от поставщика, аэрокосмический grade)
+  - часть_copv_housing (6061-T6 aluminum liner ASTM B209 + anodizing MIL-A-8625 —
+    стандартное производство)
+источник_url: https://www.sciencedirect.com/science/article/pii/S2666682020300451;
+  https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
   https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
 источник_дата: '2026-11-29'
 метаданные:

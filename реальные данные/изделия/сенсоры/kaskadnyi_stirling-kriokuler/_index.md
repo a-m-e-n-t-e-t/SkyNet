@@ -20,14 +20,26 @@ id: izdelie_kaskadnyi_stirling-kriokuler
   материал: stal_st3
   форма: точёные детали
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
   материал: stal_st3
   форма: точёный цилиндр
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
   материал: spring_steel
   форма: пружинные элементы
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: spring-steel-ototzhzhennyi
+    обоснование_выбора: основной вариант материала spring_steel
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -126,13 +138,15 @@ scaling_type: количественный
     max_массы: 10.0
     min_темп: 50
     max_темп: 80
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на controller+power
-    supply); типовая установка: Rigid Chill RS100+ cascade (132×132×336 mm, 4 kg, 77K); Thales Cryogenics
-    LSF9300 (5 mm cold finger, 600mW-9W @ 80K); Stirling Cryogenics SPC-1 (550 kg, 1×0.7×1.65 m)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на controller+power supply); типовая установка: Rigid Chill RS100+ cascade
+    (132×132×336 mm, 4 kg, 77K); Thales Cryogenics LSF9300 (5 mm cold finger, 600mW-9W
+    @ 80K); Stirling Cryogenics SPC-1 (550 kg, 1×0.7×1.65 m)'
   ограничивающие_части:
-  - часть_kaskadnyi_stirling-kriokuler_core (helium compressor + cold head — критическая точность производства,
-    lifetime >50000h)
-  - часть_kaskadnyi_stirling-kriokuler_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
+  - часть_kaskadnyi_stirling-kriokuler_core (helium compressor + cold head — критическая
+    точность производства, lifetime >50000h)
+  - часть_kaskadnyi_stirling-kriokuler_housing (aluminum + anodizing MIL-A-8625 —
+    стандартное производство)
 источник_url: https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/; https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/;
   https://ricor.com/innovation-category/swap-c-for-hot-detectors/
 источник_дата: '2026-11-29'

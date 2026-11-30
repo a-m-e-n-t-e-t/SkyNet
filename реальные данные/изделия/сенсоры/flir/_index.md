@@ -24,34 +24,60 @@ id: izdelie_flir
   материал: si
   форма: полупроводниковые кристаллы
   доля_массы: 0.17
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_flir_tau2_obektiv
   материал: germanii
   форма: ИК-оптика из германия
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: germanii_монокристаллический
+    обоснование_выбора: основной вариант материала germanii
+    источник_обоснования: web_search
 - часть: часть_flir_tau2_plata_elektroniki
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.22
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_flir_tau2_zatvor_ffc
   материал: al_6061-t6
   форма: тонколистовая деталь
   доля_массы: 0.04
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_flir_tau2_korpus
   материал: al_6061-t6
   форма: фрезерованные корпусные детали
   доля_массы: 0.36
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_flir_tau2_montazhnyi_flanec
   материал: al_6061-t6
   форма: точёные фланцы
   доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_flir_tau2_razemy
   материал: becu
   форма: штампованные контакты
   доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: becu-tb-polikristallichesnyi
+    обоснование_выбора: основной вариант материала becu
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: si
   форма: полупроводниковые кристаллы
@@ -113,7 +139,8 @@ scaling_type: количественный
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.unmannedsystemstechnology.com/wp-content/uploads/2012/04/FLIR-Tau2-Brochure.pdf;
-  https://www.apliter.com/wp-content/uploads/2020/09/01-flir-tau-2-Datasheet.pdf; https://oem.flir.com/en-150/products/tau-2?model=46640001X
+  https://www.apliter.com/wp-content/uploads/2020/09/01-flir-tau-2-Datasheet.pdf;
+  https://oem.flir.com/en-150/products/tau-2?model=46640001X
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -123,7 +150,8 @@ scaling_type: количественный
   источник:
     тип: web_search
     url: https://www.unmannedsystemstechnology.com/wp-content/uploads/2012/04/FLIR-Tau2-Brochure.pdf;
-      https://www.apliter.com/wp-content/uploads/2020/09/01-flir-tau-2-Datasheet.pdf; https://oem.flir.com/en-150/products/tau-2?model=46640001X
+      https://www.apliter.com/wp-content/uploads/2020/09/01-flir-tau-2-Datasheet.pdf;
+      https://oem.flir.com/en-150/products/tau-2?model=46640001X
     дата: '2026-11-29'
   создано: *id001
   обновлено: 2026-11-30

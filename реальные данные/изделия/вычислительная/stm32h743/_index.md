@@ -21,18 +21,34 @@ id: izdelie_stm32h743
   материал: si
   форма: кремниевые кристаллы
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_stm32h743_nositel_ledfreim_podlozhka
   материал: copper_alloy
   форма: штампованный лидфрейм
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: copper-alloy-cw106c
+    обоснование_выбора: основной вариант материала copper_alloy
+    источник_обоснования: web_search
 - часть: часть_stm32h743_bond_mezhsoedineniya
   материал: al_bondwire
   форма: бонд-проволока
   доля_массы: 0.02
+  оптимальная_структура:
+    вариант_id: al-bondwire-отожжённая
+    обоснование_выбора: основной вариант материала al_bondwire
+    источник_обоснования: web_search
 - часть: часть_stm32h743_kompauend_termo
   материал: epoxy_molding
   форма: литьё
   доля_массы: 0.56
+  оптимальная_структура:
+    вариант_id: emc-кварценоволачный-композит
+    обоснование_выбора: основной вариант материала epoxy_molding
+    источник_обоснования: web_search
 наследуемые_материалы:
 - материал: si
   форма: кремниевые кристаллы
@@ -88,7 +104,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://polymerinnovationblog.com/polymers-electronic-packaging/wire-bonded-packages-2; https://www.ti.com.cn/cn/lit/pdf/SNOA286
+    url: https://polymerinnovationblog.com/polymers-electronic-packaging/wire-bonded-packages-2;
+      https://www.ti.com.cn/cn/lit/pdf/SNOA286
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

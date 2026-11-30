@@ -21,18 +21,34 @@ id: izdelie_usb-c
   материал: stainless_steel_440c
   форма: штампованный корпус
   доля_массы: 0.5
+  оптимальная_структура:
+    вариант_id: 440c-martensitnyi
+    обоснование_выбора: основной вариант материала stainless_steel_440c
+    источник_обоснования: web_search
 - часть: часть_usb-c_usb_c_yazychok_s_kontaktami
   материал: copper_alloy
   форма: штампованные контакты
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: copper-alloy-cw106c
+    обоснование_выбора: основной вариант материала copper_alloy
+    источник_обоснования: web_search
 - часть: часть_usb-c_usb_c_nesushchaya_izolyaciya
   материал: tedlar_pet
   форма: литьё под давлением
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: tedlar-pet-laminate
+    обоснование_выбора: основной вариант материала tedlar_pet
+    источник_обоснования: web_search
 - часть: часть_usb-c_usb_c_krepiozh_lapy
   материал: stainless_steel_440c
   форма: штампованные элементы
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: 440c-martensitnyi
+    обоснование_выбора: основной вариант материала stainless_steel_440c
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -150,14 +166,14 @@ scaling_type: количественный
     max_массы: 0.5
     min_скорости: 480
     max_скорости: 40000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead, discrete component);
-    типовая установка: USB Type-C cable assembly (24-pin reversible, USB-IF spec R2.5, plug 8.4×2.6 mm,
-    1-4m cable, USB4 40 Gbps, USB PD 100W)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (без overhead,
+    discrete component); типовая установка: USB Type-C cable assembly (24-pin reversible,
+    USB-IF spec R2.5, plug 8.4×2.6 mm, 1-4m cable, USB4 40 Gbps, USB PD 100W)'
   ограничивающие_части:
   - часть_usb-c_core (becu contacts + 24-pin receptacle — критическая точность производства)
   - часть_usb-c_housing (aluminum shielding + anodizing — стандартное производство)
-источник_url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets; https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered;
-  https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
+источник_url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets;
+  https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered; https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0

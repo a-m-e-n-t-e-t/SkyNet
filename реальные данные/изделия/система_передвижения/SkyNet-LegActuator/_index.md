@@ -21,18 +21,34 @@ id: izdelie_SkyNet-LegActuator
   материал: steel_1045
   форма: зубчатые узлы
   доля_массы: 0.48
+  оптимальная_структура:
+    вариант_id: steel1045-ototzhzhennyi
+    обоснование_выбора: основной вариант материала steel_1045
+    источник_обоснования: web_search
 - часть: часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
   материал: al_6061-t6
   форма: фрезерованные корпуса
   доля_массы: 0.1867
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_SkyNet-LegActuator_knee
   материал: copper
   форма: обмотки_электрических_машин
   доля_массы: 0.1667
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_SkyNet-LegActuator_ankle
   материал: copper
   форма: обмотки_электрических_машин
   доля_массы: 0.1666
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -63,7 +79,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
+источник_url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots;
+  https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
   https://en.bonsystems.com/newsletter/qdd-actuator
 источник_дата: '2026-11-29'
 технологии_частей:
@@ -123,8 +140,8 @@ scaling_type: количественный
     max_единиц_в_системе: 4
     min_массы: 2.0
     max_массы: 10.0
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: LegActuator
-    для гуманоидного робота (hip+knee+ankle, Al/Ti/SS joints)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    LegActuator для гуманоидного робота (hip+knee+ankle, Al/Ti/SS joints)'
   ограничивающие_части:
   - часть_SkyNet-LegActuator_hip (al_6061-t6 hip joint — критическая механика)
   - часть_SkyNet-LegActuator_knee (ti-6al-4v knee joint — high-strength)

@@ -23,30 +23,52 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
   материал: gaas
   форма: полупроводниковые чипы
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: gaas_монокристаллический
+    обоснование_выбора: основной вариант материала gaas
+    источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
   материал: yb_kgw_kristall
   форма: оптические кристаллы
   доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: yb_kgw_kristall_монокристаллический
+    обоснование_выбора: основной вариант материала yb_kgw_kristall
+    источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
   материал: quartz
   форма: оптические детали
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: kvarc-amorfnyi-fused
+    обоснование_выбора: основной вариант материала quartz
+    источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
   материал: bi2te3
   форма: термоэлектрические столбики
   доля_массы: 0.18
+  оптимальная_структура:
+    вариант_id: bi2te3-poli-kristallichesnyi
+    обоснование_выбора: основной вариант материала bi2te3
+    источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
   материал: fr4
   форма: платы
   доля_массы: 0.2
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
   материал: al_6061-t6
   форма: фрезерованные корпуса
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -198,13 +220,15 @@ scaling_type: количественный
     max_единиц_в_системе: 50
     min_массы: 50.0
     max_массы: 300.0
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.05 (5% overhead на system
-    integration: chiller, power supply, control unit); типовая установка: Trumpf TruMicro 5000 (680×289×1060
-    mm, 200 kg) или Coherent Astrella (1247×792×262 mm, 280 kg)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.05 (5%
+    overhead на system integration: chiller, power supply, control unit); типовая
+    установка: Trumpf TruMicro 5000 (680×289×1060 mm, 200 kg) или Coherent Astrella
+    (1247×792×262 mm, 280 kg)'
   ограничивающие_части:
-  - часть_ultrakorotkoimpulsnye_lazery_core (Ti:Sa crystal + pump diodes — критическая зависимость от
-    Coherent/Trumpf)
-  - часть_ultrakorotkoimpulsnye_lazery_housing (aluminum extrusion + anodizing — стандартное производство)
+  - часть_ultrakorotkoimpulsnye_lazery_core (Ti:Sa crystal + pump diodes — критическая
+    зависимость от Coherent/Trumpf)
+  - часть_ultrakorotkoimpulsnye_lazery_housing (aluminum extrusion + anodizing — стандартное
+    производство)
 источник_url: https://www.laseratwork.com/products/hummingbird-1030; https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html;
   https://lightcon.com/products/flint-high-repetition-rate-lasers
 источник_дата: '2026-11-29'

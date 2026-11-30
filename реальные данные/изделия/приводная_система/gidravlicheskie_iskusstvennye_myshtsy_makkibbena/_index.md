@@ -20,14 +20,26 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
   материал: silikon_40_50_shore_a
   форма: экструзионная трубка
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: silikon-40-50-shore-a
+    обоснование_выбора: основной вариант материала silikon_40_50_shore_a
+    источник_обоснования: web_search
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
   материал: aramid
   форма: плетёный чулок
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: aramid-volokno-kevlar
+    обоснование_выбора: основной вариант материала aramid
+    источник_обоснования: web_search
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
   материал: al_6061-t6
   форма: точёные детали
   доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
   технология: aktivnaya_matritsa
@@ -93,11 +105,12 @@ scaling_type: количественный
     max_массы: 0.5
     min_силы: 10
     max_силы: 500
-  закон_масштабирования: 'линейный — масса_системы = N × масса_мышцы (soft actuator); типовая установка:
-    McKibben artificial muscle (silicone bladder + UHMWPE braid, 50-200g, contraction 20-30%, 10-500N
-    force, hydraulic/pneumatic)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_мышцы (soft actuator);
+    типовая установка: McKibben artificial muscle (silicone bladder + UHMWPE braid,
+    50-200g, contraction 20-30%, 10-500N force, hydraulic/pneumatic)'
   ограничивающие_части:
-  - часть_..._core (silicone-textile_composite + UHMWPE braid — критическая точность производства)
+  - часть_..._core (silicone-textile_composite + UHMWPE braid — критическая точность
+    производства)
   - часть_..._housing (aluminum + anodizing — стандартное производство)
 дополнительные:
   цена_usd: null
@@ -105,8 +118,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle; https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
-  https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
+источник_url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle;
+  https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf; https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
 источник_дата: '2026-11-29'
 наследуемые_материалы:
 - материал: silikon_40_50_shore_a
@@ -131,7 +144,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle; https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
+    url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle;
+      https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
       https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
     дата: '2026-11-29'
   создано: *id001

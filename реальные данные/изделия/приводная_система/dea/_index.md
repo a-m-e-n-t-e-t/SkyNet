@@ -21,18 +21,34 @@ id: izdelie_dea
   материал: elastomernaya_matritsa
   форма: предрастянутая плёнка
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: elastomer-silicone
+    обоснование_выбора: основной вариант материала elastomernaya_matritsa
+    источник_обоснования: web_search
 - часть: часть_dea_podatlivye_elektrody
   материал: carbon_black
   форма: паста
   доля_массы: 0.08
+  оптимальная_структура:
+    вариант_id: acetylene-black
+    обоснование_выбора: основной вариант материала carbon_black
+    источник_обоснования: web_search
 - часть: часть_dea_zhestkaya_rama
   материал: al_6061-t6
   форма: фрезерованные профильные детали
   доля_массы: 0.5
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_dea_vysokovoltnye_vyvody
   материал: copper
   форма: гибкий провод
   доля_массы: 0.07
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_dea_podatlivye_elektrody
   технология: gidrofobnoe_pokrytie
@@ -81,7 +97,8 @@ scaling_type: количественный
 дата_создания: &id001 2026-11-03
 дата_обновления: '2026-11-29'
 источник: web_search
-источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.672154/full;
+источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182;
+  https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.672154/full;
   https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
 источник_разбора: веб-ресёрч декомпозиции
 источник_дата: '2026-11-29'
@@ -130,12 +147,13 @@ scaling_type: количественный
     max_массы: 0.5
     min_напряжения: 1500
     max_напряжения: 5000
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator, no overhead); типовая
-    установка: rolled DEA (6 mm dia × 21 mm, 1.7 g, 2.5 kV, PMC9656233); planar DEA 85×85×45 mm 80g (Danfoss
-    PolyPower 80μm ELASTOSIL Film 2030); prototype 43×37×27 mm 2.7 g (ScienceDirect 2024)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы (soft actuator,
+    no overhead); типовая установка: rolled DEA (6 mm dia × 21 mm, 1.7 g, 2.5 kV,
+    PMC9656233); planar DEA 85×85×45 mm 80g (Danfoss PolyPower 80μm ELASTOSIL Film
+    2030); prototype 43×37×27 mm 2.7 g (ScienceDirect 2024)'
   ограничивающие_части:
-  - часть_dea_core (DE membrane VHB/ELASTOSIL Film 2030 + complying electrodes — критическая точность
-    производства)
+  - часть_dea_core (DE membrane VHB/ELASTOSIL Film 2030 + complying electrodes — критическая
+    точность производства)
   - часть_dea_housing (aluminum frame 80×80 mm + anodizing — стандартное производство)
 метаданные:
   версия_схемы: 11.0

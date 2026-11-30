@@ -20,21 +20,35 @@ id: izdelie_polyimide_fpc
   материал: poliimid
   форма: плёнка
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: pi-amorfnyi-plenka
+    обоснование_выбора: основной вариант материала poliimid
+    источник_обоснования: web_search
 - часть: часть_polyimide_fpc_mednye_sloi
   материал: copper
   форма: фольга
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_polyimide_fpc_coverlay
   материал: poliimid
   форма: плёнка
   доля_массы: 0.18
+  оптимальная_структура:
+    вариант_id: pi-amorfnyi-plenka
+    обоснование_выбора: основной вариант материала poliimid
+    источник_обоснования: web_search
 - часть: часть_polyimide_fpc_kontakty_usiliteli
   материал: fr4
   форма: листовые вставки
   доля_массы: 0.07
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 технологии_частей:
 - часть: часть_polyimide_fpc_base_filmy
@@ -97,12 +111,14 @@ id: izdelie_polyimide_fpc
       масса_kg: 100
       габариты_l_mm: 500
   закон_масштабирования:
-    масса: линейный по размеру платы и числу слоёв стека (контур платы + припуск корпуса ~15 %)
-    габариты: контур платы масштабируется, габарит корпуса = габарит ядра + припуск ~15 % на стенки и
-      крепёж
+    масса: линейный по размеру платы и числу слоёв стека (контур платы + припуск корпуса
+      ~15 %)
+    габариты: контур платы масштабируется, габарит корпуса = габарит ядра + припуск
+      ~15 % на стенки и крепёж
   ограничивающие_части:
   - часть: часть_polyimide_fpc_core
-    предел: 'размер и число слоёв гибкой платы: слой PI+Cu ≈ 0.15–0.35 мм, стек 2–4 слоя'
+    предел: 'размер и число слоёв гибкой платы: слой PI+Cu ≈ 0.15–0.35 мм, стек 2–4
+      слоя'
   - часть: часть_polyimide_fpc_housing
     предел: габарит корпуса = габарит ядра + припуск ~15 % на стенки и крепёж
 scaling_type: количественный
@@ -129,8 +145,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials; https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication;
-  https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
+источник_url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials;
+  https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication; https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -139,8 +155,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials; https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication;
-      https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
+    url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials;
+      https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication; https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
     дата: '2026-11-29'
   создано: *id001
   обновлено: 2026-11-30

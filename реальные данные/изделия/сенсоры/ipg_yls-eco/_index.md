@@ -24,34 +24,60 @@ id: izdelie_ipg_yls-eco
   материал: ss_aisi_304
   форма: листовые панели
   доля_массы: 0.29
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_blok_pitaniya
   материал: electrical_steel
   форма: шихтованные сердечники
   доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: m290-35a-teksturovannyi
+    обоснование_выбора: основной вариант материала electrical_steel
+    источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
   материал: copper
   форма: паяные пакеты пластин
   доля_массы: 0.18
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
   материал: copper
   форма: фрезерованные холодные плиты
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: основной вариант материала copper
+    источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
   материал: al_6061-t6
   форма: корпуса
   доля_массы: 0.07
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya
   материал: fr4
   форма: платы
   доля_массы: 0.04
   оптимальная_структура:
     вариант_id: fr4-ламинат
-    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань
+      E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица
+      держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
   материал: ss_aisi_304
   форма: оплётка и гильзы
   доля_массы: 0.02
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -226,13 +252,17 @@ scaling_type: количественный
     max_мощности: 10000
     min_массы: 50.0
     max_массы: 500.0
-  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10% overhead на chiller+power
-    supply); типовая установка: IPG YLS-2000-ECO (856×806×1206 mm, 380 kg, 2 kW, 1070 nm, wall-plug efficiency
-    >50%); YLS-10000-ECO (410-440 kg, 10 kW)'
+  закон_масштабирования: 'нелинейный — масса_системы = N × масса_единицы × 1.10 (10%
+    overhead на chiller+power supply); типовая установка: IPG YLS-2000-ECO (856×806×1206
+    mm, 380 kg, 2 kW, 1070 nm, wall-plug efficiency >50%); YLS-10000-ECO (410-440
+    kg, 10 kW)'
   ограничивающие_части:
-  - часть_ipg_yls-eco_core (Yb-doped fiber + pump diodes — критическая зависимость от IPG Photonics поставок)
-  - часть_ipg_yls-eco_housing (aluminum cabinet + air/water chiller — стандартное производство)
-источник_url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco; https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
+  - часть_ipg_yls-eco_core (Yb-doped fiber + pump diodes — критическая зависимость
+    от IPG Photonics поставок)
+  - часть_ipg_yls-eco_housing (aluminum cabinet + air/water chiller — стандартное
+    производство)
+источник_url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco;
+  https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
   https://pdf.directindustry.com/pdf/ipg-photonics-corporation/yls-eco-series/29249-1140218.html
 источник_дата: '2026-11-29'
 метаданные:
@@ -242,7 +272,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco; https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
+    url: https://www.gophotonics.com/products/lasers/ipg-photonics/29-152-yls-1000-eco;
+      https://www.ipgphotonics.com/resources/product-brochures/yls-eco-high-efficiency-lasers;
       https://pdf.directindustry.com/pdf/ipg-photonics-corporation/yls-eco-series/29249-1140218.html
     дата: '2026-11-29'
   создано: *id001

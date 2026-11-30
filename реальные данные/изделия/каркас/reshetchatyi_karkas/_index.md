@@ -20,14 +20,26 @@ id: izdelie_reshetchatyi_karkas
   материал: al_6061-t6
   форма: лист
   доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_reshetchatyi_karkas_reshetka_reber
   материал: al_6061-t6
   форма: фрезерованные рёбра из плиты
   доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 - часть: часть_reshetchatyi_karkas_uzly_soedineniya
   материал: al_6061-t6
   форма: фрезерованные вставки
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -52,7 +64,8 @@ scaling_type: количественный
 дата_обновления: '2026-11-29'
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/Isogrid; https://ntrs.nasa.gov/citations/19730011184; https://ntrs.nasa.gov/api/citations/19720025227/downloads/19720025227.pdf
+источник_url: https://en.wikipedia.org/wiki/Isogrid; https://ntrs.nasa.gov/citations/19730011184;
+  https://ntrs.nasa.gov/api/citations/19720025227/downloads/19720025227.pdf
 источник_дата: '2026-11-29'
 технологии_частей:
 - часть: часть_reshetchatyi_karkas_obshivka
@@ -110,10 +123,11 @@ scaling_type: количественный
     max_единиц_в_системе: 1000
     min_массы: 0.5
     max_массы: 50.0
-  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка: lattice frame
-    (stal_st3 + aluminum, промышленный каркас)'
+  закон_масштабирования: 'линейный — масса_системы = N × масса_единицы; типовая установка:
+    lattice frame (stal_st3 + aluminum, промышленный каркас)'
   ограничивающие_части:
-  - часть_reshetchatyi_karkas_core (stal_st3 lattice structure — критическая сварная конструкция)
+  - часть_reshetchatyi_karkas_core (stal_st3 lattice structure — критическая сварная
+    конструкция)
   - часть_reshetchatyi_karkas_housing (aluminum + anodizing — стандартное производство)
 метаданные:
   версия_схемы: 11.0
@@ -122,7 +136,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://en.wikipedia.org/wiki/Isogrid; https://ntrs.nasa.gov/citations/19730011184; https://ntrs.nasa.gov/api/citations/19720025227/downloads/19720025227.pdf
+    url: https://en.wikipedia.org/wiki/Isogrid; https://ntrs.nasa.gov/citations/19730011184;
+      https://ntrs.nasa.gov/api/citations/19720025227/downloads/19720025227.pdf
     дата: '2026-11-29'
   создано: *id001
   обновлено: '2026-11-29'

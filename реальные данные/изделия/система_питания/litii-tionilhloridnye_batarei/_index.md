@@ -6,93 +6,117 @@ id: izdelie_litii-tionilhloridnye_batarei
 уровень_номер: 1
 подсистема: система_питания
 подтип: литий-тионилхлоридная_батарея
-стандарты: 
-  - IEC 60086
-  - UN 3090
+стандарты:
+- IEC 60086
+- UN 3090
 исследовательская_группа: saft_tadiran
 родитель: null
 дочерние_части:
-  - часть_litii-tionilhloridnye_batarei_anode
-  - часть_litii-tionilhloridnye_batarei_cathode
-  - часть_litii-tionilhloridnye_batarei_electrolyte
-  - часть_litii-tionilhloridnye_batarei_separator
-  - часть_litii-tionilhloridnye_batarei_case
-  - часть_litii-tionilhloridnye_batarei_terminal
+- часть_litii-tionilhloridnye_batarei_anode
+- часть_litii-tionilhloridnye_batarei_cathode
+- часть_litii-tionilhloridnye_batarei_electrolyte
+- часть_litii-tionilhloridnye_batarei_separator
+- часть_litii-tionilhloridnye_batarei_case
+- часть_litii-tionilhloridnye_batarei_terminal
 материалы_частей:
-  - часть: часть_litii-tionilhloridnye_batarei_anode
-    материал: lithium
-    доля_массы: 0.2
-  - часть: часть_litii-tionilhloridnye_batarei_cathode
-    материал: carbon_ptfe
-    доля_массы: 0.2
-  - часть: часть_litii-tionilhloridnye_batarei_electrolyte
-    материал: socl2_lialcl4_electrolit
-    доля_массы: 0.4
-  - часть: часть_litii-tionilhloridnye_batarei_separator
-    материал: agm_steklovolokno
-    доля_массы: 0.0009
-  - часть: часть_litii-tionilhloridnye_batarei_case
-    материал: ss_aisi_304
-    доля_массы: 0.1958
-  - часть: часть_litii-tionilhloridnye_batarei_terminal
-    материал: stal_st3
-    доля_массы: 0.0033
+- часть: часть_litii-tionilhloridnye_batarei_anode
+  материал: lithium
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: lithium-поликрис
+    обоснование_выбора: основной вариант материала lithium
+    источник_обоснования: web_search
+- часть: часть_litii-tionilhloridnye_batarei_cathode
+  материал: carbon_ptfe
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: carbon-ptfe-пористый-gde
+    обоснование_выбора: основной вариант материала carbon_ptfe
+    источник_обоснования: web_search
+- часть: часть_litii-tionilhloridnye_batarei_electrolyte
+  материал: socl2_lialcl4_electrolit
+  доля_массы: 0.4
+  оптимальная_структура:
+    вариант_id: socl2_lialcl4_electrolit-аморфный
+    обоснование_выбора: основной вариант материала socl2_lialcl4_electrolit
+    источник_обоснования: web_search
+- часть: часть_litii-tionilhloridnye_batarei_separator
+  материал: agm_steklovolokno
+  доля_массы: 0.0009
+  оптимальная_структура:
+    вариант_id: agm-all-glass
+    обоснование_выбора: основной вариант материала agm_steklovolokno
+    источник_обоснования: web_search
+- часть: часть_litii-tionilhloridnye_batarei_case
+  материал: ss_aisi_304
+  доля_массы: 0.1958
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: основной вариант материала ss_aisi_304
+    источник_обоснования: web_search
+- часть: часть_litii-tionilhloridnye_batarei_terminal
+  материал: stal_st3
+  доля_массы: 0.0033
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: основной вариант материала stal_st3
+    источник_обоснования: web_search
 наследуемые_материалы:
-  - материал: lithium
-    суммарная_доля_массы: 0.2
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_anode
-  - материал: carbon_ptfe
-    суммарная_доля_массы: 0.2
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_cathode
-  - материал: socl2_lialcl4_electrolit
-    суммарная_доля_массы: 0.4
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_electrolyte
-  - материал: agm_steklovolokno
-    суммарная_доля_массы: 0.0009
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_separator
-  - материал: ss_aisi_304
-    суммарная_доля_массы: 0.1958
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_case
-  - материал: stal_st3
-    суммарная_доля_массы: 0.0033
-    источники_частей:
-      - часть_litii-tionilhloridnye_batarei_terminal
+- материал: lithium
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_anode
+- материал: carbon_ptfe
+  суммарная_доля_массы: 0.2
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_cathode
+- материал: socl2_lialcl4_electrolit
+  суммарная_доля_массы: 0.4
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_electrolyte
+- материал: agm_steklovolokno
+  суммарная_доля_массы: 0.0009
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_separator
+- материал: ss_aisi_304
+  суммарная_доля_массы: 0.1958
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_case
+- материал: stal_st3
+  суммарная_доля_массы: 0.0033
+  источники_частей:
+  - часть_litii-tionilhloridnye_batarei_terminal
 технологии_частей:
-  - часть: часть_litii-tionilhloridnye_batarei_anode
-    технология: spiralnaya_navivka
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: lithium
-        роль: обрабатываемый
-  - часть: часть_litii-tionilhloridnye_batarei_cathode
-    технология: pogruzhenie_v_mo-shliker
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: carbon_black
-        роль: обрабатываемый
-  - часть: часть_litii-tionilhloridnye_batarei_electrolyte
-    технология: pogruzhenie_v_mo-shliker
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: socl2_lialcl4_electrolit
-        роль: обрабатываемый
-  - часть: часть_litii-tionilhloridnye_batarei_separator
-    технология: plazmennaya_aktivatsiya
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: polypropylene
-        роль: обрабатываемый
-  - часть: часть_litii-tionilhloridnye_batarei_case
-    технология: ebw
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: ss_aisi_304
-        роль: обрабатываемый
+- часть: часть_litii-tionilhloridnye_batarei_anode
+  технология: spiralnaya_navivka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: lithium
+    роль: обрабатываемый
+- часть: часть_litii-tionilhloridnye_batarei_cathode
+  технология: pogruzhenie_v_mo-shliker
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: carbon_black
+    роль: обрабатываемый
+- часть: часть_litii-tionilhloridnye_batarei_electrolyte
+  технология: pogruzhenie_v_mo-shliker
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: socl2_lialcl4_electrolit
+    роль: обрабатываемый
+- часть: часть_litii-tionilhloridnye_batarei_separator
+  технология: plazmennaya_aktivatsiya
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: polypropylene
+    роль: обрабатываемый
+- часть: часть_litii-tionilhloridnye_batarei_case
+  технология: ebw
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: обрабатываемый
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -102,32 +126,38 @@ scaling_type: количественный
 ии_перепроектирован:
   статус: false
   верификация: []
-основные: 
+основные:
   масса_kg:
-          min: 0.05
-          max: 1.0
-          nominal: 0.3
+    min: 0.05
+    max: 1.0
+    nominal: 0.3
   габариты_mm:
-          l: 110
-          w: 40
-          h: 66
+    l: 110
+    w: 40
+    h: 66
   выработка_энергии_W:
-          min: 0.001
-          max: 1
-          nominal: 0.1
+    min: 0.001
+    max: 1
+    nominal: 0.1
   выработка_тепла_W:
-          min: 0.001
-          max: 0.1
-          nominal: 0.05
+    min: 0.001
+    max: 0.1
+    nominal: 0.05
 наследуемые: {}
-дополнительные: 
+дополнительные:
   ёмкость_Ач: 19
   V: 3.6
   T_хранения_лет: 20
   источник: Saft LSH20 datasheet
-  конфигурация: '3S1P — 3 элемента D последовательно (10.8 В), типовая заводская батарейная сборка Li-SOCl2'
+  конфигурация: 3S1P — 3 элемента D последовательно (10.8 В), типовая заводская батарейная
+    сборка Li-SOCl2
   габариты_метод: расчёт упаковки 3 элементов D + держатель (см. обоснование_габаритов)
-  обоснование_габаритов: огибающая батареи из 3 элементов D в держателе — длина 3×34.2 + межэлементные зазоры и никелевые шины ≈ 110 мм; ширина 34.2 + рёбра держателя ≈ 40 мм; высота 61.5 + изолятор основания и выводы ≈ 66 мм; размеры элемента подтверждены datasheets (Tadiran TL-5903 Ø34.0×61.5 99 г; EVE ER34615 Ø33.1×61.5 100 г); проверка F15g — Σ V детей 208983 мм³ ≤ 290400/1.15 = 252522 (запас 21 %), оси 110≥34, 40≥34, 66≥62
+  обоснование_габаритов: огибающая батареи из 3 элементов D в держателе — длина 3×34.2
+    + межэлементные зазоры и никелевые шины ≈ 110 мм; ширина 34.2 + рёбра держателя
+    ≈ 40 мм; высота 61.5 + изолятор основания и выводы ≈ 66 мм; размеры элемента подтверждены
+    datasheets (Tadiran TL-5903 Ø34.0×61.5 99 г; EVE ER34615 Ø33.1×61.5 100 г); проверка
+    F15g — Σ V детей 208983 мм³ ≤ 290400/1.15 = 252522 (запас 21 %), оси 110≥34, 40≥34,
+    66≥62
 дата_создания: 2026-11-03
 дата_обновления: 2026-11-29
 источник: web_search

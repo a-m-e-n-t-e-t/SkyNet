@@ -21,17 +21,26 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
   материал: inp
   форма: пластина
   доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: inp_монокристаллический
+    обоснование_выбора: основной вариант материала inp
+    источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
   материал: si
   форма: кристалл (die)
   доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
   материал: epoxy
   форма: микролинзовый рельеф
   доля_массы: 0.01
   оптимальная_структура:
     вариант_id: epoxy-dgeba-отверждённый
-    обоснование_выбора: 'аморфная DGEBA-сетка: заливка/пропитка/склейка при комнатной температуре, электроизоляция'
+    обоснование_выбора: 'аморфная DGEBA-сетка: заливка/пропитка/склейка при комнатной
+      температуре, электроизоляция'
     источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
   материал: alumina
@@ -39,7 +48,8 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
   доля_массы: 0.93
   оптимальная_структура:
     вариант_id: alumina-96-спечённая
-    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая
+      спечённая керамика отводит тепло при сохранении изоляции'
     источник_обоснования: web_search
 наследуемые_материалы:
 - материал: inp
@@ -86,8 +96,8 @@ scaling_type: количественный
 дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html; https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E;
-  https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
+источник_url: https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html;
+  https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E; https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
 источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
@@ -96,8 +106,8 @@ scaling_type: количественный
   статус: извлечено
   источник:
     тип: web_search
-    url: https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html; https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E;
-      https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
+    url: https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html;
+      https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E; https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
     дата: '2026-11-29'
   создано: *id001
   обновлено: 2026-11-30
