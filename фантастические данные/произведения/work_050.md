@@ -1,7 +1,7 @@
 ---
 id: SkyNet-Work-050
 тип: произведение
-категория: прочее
+категория: фильм
 название: "T2 3D: Battle Across Time"
 год: 1996
 режиссёр_или_автор: "Universal Studios / James Cameron"
