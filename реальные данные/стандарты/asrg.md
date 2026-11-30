@@ -2,6 +2,9 @@
 id: standart_asrg
 тип: стандарт
 категория: промышленный_стандарт
+обозначение: ASRG
+название: Advanced Stirling Radioisotope Generator — спецификация программы NASA Glenn / DOE
+статус_действия: отменён
 организация: NASA Glenn / DOE
 дата_обновления: 2026-11-03
 метаданные:

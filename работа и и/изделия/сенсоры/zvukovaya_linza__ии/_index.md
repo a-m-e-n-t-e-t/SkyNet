@@ -33,6 +33,7 @@ real_check:
   статус: проверен
   метод: веб-верификация 2026-11-28 (Acoustic metamaterial Liu 2000; NSR hydrogel metapad; Adv. Mater. 2025)
 предок: izdelie_akusticheskaya_linza
+предок_путь: реальные данные/изделия/компоненты/механические/akusticheskaya_linza
 основные:
   масса_kg: 0.5
   габариты_mm: {l: 200, w: 200, h: 150}

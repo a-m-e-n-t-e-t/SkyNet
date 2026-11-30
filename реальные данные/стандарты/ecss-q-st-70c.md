@@ -2,6 +2,9 @@
 id: standart_ecss-q-st-70c
 тип: стандарт
 категория: промышленный_стандарт
+обозначение: ECSS-Q-ST-70C
+название: Space product assurance — Materials, mechanical parts and processes
+статус_действия: действует
 организация: ESA (European Space Agency)
 дата_обновления: 2026-11-03
 метаданные:
