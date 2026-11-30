@@ -5,6 +5,7 @@ id: izdelie_plastic_qfp
 канонический_id: material_epoxy_molding
 алиас_обоснование: 'plastic_qfp — корпусной пластик QFP-семейства (PQFP/TQFP/LQFP): та же субстанция, что material_epoxy_molding (EMC, silica-filled novolac epoxy composite); алиас-связь по прецеденту silicon_wafer↔si (issue #899, commit 7d77e8a); в алиасе — QFP-специфичные данные: марки Resonac (Showa Denko) серии CEL для leadframe-формования DIP/SOP/TSOP/QFP/TQFP/LQFP, плотность перенесена от канонического EMC (SUMIKON EME-G700LA, SG 1.99 — та же субстанция)'
 тип: изделие
+категория: электроника
 уровень_иерархии: верхний
 уровень_номер: 1
 подсистема: компоненты
