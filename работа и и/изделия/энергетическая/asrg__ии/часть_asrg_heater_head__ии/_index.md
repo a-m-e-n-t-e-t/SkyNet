@@ -28,7 +28,7 @@ real_check:
 дочерние_части: []
 материалы_частей:
   - часть: часть_asrg_heater_head__ii
-    материал: ir_mosi2-tasi2_tab2_ii
+    материал: ir_mosi2-tasi2_tab2__ии
     доля_массы: 1.0
 scaling_type: количественный
 соединители: []

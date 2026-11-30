@@ -25,7 +25,7 @@ id: izdelie_asrg__ii
     форма: кермет_AmO2_в_графите__капсула_Ta_10W
     доля_массы: 0.533
   - часть: часть_asrg_heater_head__ii
-    материал: ir_mosi2-tasi2_tab2_ii
+    материал: ir_mosi2-tasi2_tab2__ии
     форма: термобарьерное_многослойное_покрытие
     доля_массы: 0.11
   - часть: часть_asrg_regenerator__ii
@@ -33,7 +33,7 @@ id: izdelie_asrg__ii
     форма: пена_Duocel_40_PPI
     доля_массы: 0.012
   - часть: часть_asrg_piston__ii
-    материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
+    материал: ti-6al-4v_legirovannyi_3_5_mas_tantala__ии
     форма: высокотемпературные_поршневые_узлы
     доля_массы: 0.11
   - часть: часть_asrg_alternator__ii
@@ -55,7 +55,7 @@ id: izdelie_asrg__ii
     технология: elektroosazhdenie_iridiya
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: ir_mosi2-tasi2_tab2_ii
+      - материал: ir_mosi2-tasi2_tab2__ии
         роль: обрабатываемый
   - часть: часть_asrg_regenerator__ii
     технология: vakuumnoe_spekanie
@@ -67,7 +67,7 @@ id: izdelie_asrg__ii
     технология: var_eb_prectrein_9_ии
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
+      - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala__ии
         роль: обрабатываемый
   - часть: часть_asrg_alternator__ii
     технология: vakuumnoe_spekanie
@@ -87,7 +87,7 @@ id: izdelie_asrg__ii
     суммарная_доля_массы: 0.533
     источники_частей:
       - часть_asrg_isotope__ii
-  - материал: ir_mosi2-tasi2_tab2_ii
+  - материал: ir_mosi2-tasi2_tab2__ии
     форма: термобарьерное_многослойное_покрытие
     суммарная_доля_массы: 0.11
     источники_частей:
@@ -97,7 +97,7 @@ id: izdelie_asrg__ii
     суммарная_доля_массы: 0.012
     источники_частей:
       - часть_asrg_regenerator__ii
-  - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
+  - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala__ии
     форма: высокотемпературные_поршневые_узлы
     суммарная_доля_массы: 0.11
     источники_частей:
@@ -256,8 +256,8 @@ real_check:
 ## Используемые материалы
 
 - `am241_oxide` — реальные данные/материалы/am241_oxide.md (канон Am-241)
-- `ir_mosi2-tasi2_tab2_ii` — работа и и/материалы/ir_mosi2-tasi2_tab2_ии.md (переработан, веб-верифицирован)
-- `ti-6al-4v_legirovannyi_3_5_mas_tantala_ii` — работа и и/материалы/ti-6al-4v_legirovannyi_3_5_mas_tantala_ии.md (переработан)
+- `ir_mosi2-tasi2_tab2__ии` — работа и и/материалы/ir_mosi2-tasi2_tab2_ии.md (переработан, веб-верифицирован)
+- `ti-6al-4v_legirovannyi_3_5_mas_tantala__ии` — работа и и/материалы/ti-6al-4v_legirovannyi_3_5_mas_tantala_ии.md (переработан)
 - `smco` — реальные данные/материалы/smco.md (веб-верифицирован: EEC-датасheet·ы)
 - `al_6061-t6` — реальные данные/материалы/al_6061-t6.md
 - `copper` — реальные данные/материалы/copper.md (регенератор Cu-пена Duocel)
