@@ -21,33 +21,53 @@
 # от постоянных трекеров (issue-trackers.yml) задачи ЗАКРЫВАЮТСЯ
 # автоматически при восстановлении взаимосвязи.
 #
+# Надёжность (инцидент 2026-11-30): метка «взаимосвязь» создавалась только
+# через `gh label create` с подавлением ошибок — при сбое gh метки не было,
+# каждый `gh issue create --label` валился, шаг падал, задачи не создавались.
+# Теперь: метка — scripts/lib_labels.sh ensure_label (gh → REST-резерв,
+# без метки скрипт не продолжается), отказы создания/закрытия задач —
+# ::error + счётчик, шаг падает в конце (остальные задачи обрабатываются).
+#
 # Использование: scripts/sync_dependency_issues.sh <каталог_с_task-*.md_и_manifest.json>
 # Окружение: GH_TOKEN, GITHUB_REPOSITORY (в Actions задаются автоматически).
 set -euo pipefail
 
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=lib_labels.sh
+source "$SCRIPT_DIR/lib_labels.sh"
+
 OUT_DIR="${1:?укажите каталог с task-*.md, manifest.json, keep_keys.json, resolved.txt}"
 REPO="${GITHUB_REPOSITORY:?нужен GITHUB_REPOSITORY}"
 LABEL="взаимосвязь"
-LABEL_DESC="Задачи по взаимосвязям файлов: изменён X — требуется изменить Y. Создаются и закрываются автоматически (file-dependencies.yml)"
+# ЛИМИТ GitHub: описание метки ≤ 100 символов (422 «description is too long» —
+# инцидент 2026-11-30: описание в 126 символов валило создание метки, а с ней
+# и создание всех задач «could not add label»).
+LABEL_DESC="Задачи соизменений файлов: изменён X — требуется изменить Y. Автоматика file-dependencies.yml"
 LABEL_COLOR="0E8A16"
+NEUDACHI=0
 
 echo "==> Репозиторий: $REPO; каталог задач: $OUT_DIR"
 
-# ── 1. метка «взаимосвязь» ──────────────────────────────────────────────
-if gh label create "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
-     --color "$LABEL_COLOR" 2>/dev/null; then
-  echo "==> Метка «$LABEL» создана"
-else
-  gh label edit "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
-    --color "$LABEL_COLOR" 2>/dev/null || true
-fi
+# ── 1. метка «взаимосвязь» (без неё создание задач гарантированно падает) ──
+ensure_label "$LABEL" "$LABEL_DESC" "$LABEL_COLOR"
 
-# ── 2. существующие issues с меткой (любого состояния) ────────────────────
+# ── 2. существующие issues: открытые (ВСЕ) + закрытые с меткой ─────────────
+# Гонка индекса метки 2026-11-30: свежесозданный task с меткой НЕ Виден в
+# листинге по метке первые секунды — повторный прогон (workflow_run-ы ложатся
+# вплотную) создавал дубли. Листинг открытых без фильтра по метке видит их
+# сразу; идентичность задачи — маркер skynet-dep: в теле, а не метка.
 : "${RUNNER_TEMP:=/tmp}"          # локальный запуск без Actions
 ISSUES_JSON="$RUNNER_TEMP/dep_issues.json"
-gh issue list --repo "$REPO" --label "$LABEL" --state all \
-  --json number,state,title,body --limit 500 > "$ISSUES_JSON"
-echo "==> Issues с меткой «$LABEL»: $(jq 'length' "$ISSUES_JSON")"
+OPEN_JSON="$RUNNER_TEMP/dep_open.json"
+CLOSED_JSON="$RUNNER_TEMP/dep_closed.json"
+gh issue list --repo "$REPO" --state open \
+  --json number,state,title,body,labels --limit 500 > "$OPEN_JSON"
+gh issue list --repo "$REPO" --label "$LABEL" --state closed \
+  --json number,state,title,body,labels --limit 500 > "$CLOSED_JSON" \
+  || echo '[]' > "$CLOSED_JSON"
+jq -s 'add | unique_by(.number) | sort_by(.number)' \
+  "$OPEN_JSON" "$CLOSED_JSON" > "$ISSUES_JSON"
+echo "==> Issues (открытые + закрытые с меткой «$LABEL»): $(jq 'length' "$ISSUES_JSON")"
 
 # ключ маркера из тела issue (scan не падает на теле без маркера)
 key_of_body() {
@@ -58,8 +78,9 @@ key_of_body() {
 }
 
 # ── 3. задачи из manifest.json: создать / переоткрыть / обновить ──────────
-# ключи могут содержать пробелы — итерируем построчно, без word-splitting
-jq -r 'keys[]' "$OUT_DIR/manifest.json" | while IFS= read -r KEY; do
+# ключи могут содержать пробелы — итерируем построчно, без word-splitting;
+# process substitution (не pipe): счётчик NEUDACHI остаётся в этом шелле
+while IFS= read -r KEY; do
   TITLE=$(jq -r --arg k "$KEY" '.[$k].title' "$OUT_DIR/manifest.json")
   BODY="$OUT_DIR/$(jq -r --arg k "$KEY" '.[$k].file' "$OUT_DIR/manifest.json")"
 
@@ -72,16 +93,28 @@ jq -r 'keys[]' "$OUT_DIR/manifest.json" | while IFS= read -r KEY; do
     NUMBER=$(jq -r --arg t "$TITLE" \
       '.[] | select(.title == $t) | .number' "$ISSUES_JSON" | head -1)
   fi
+  # последняя попытка: поиск по маркеру в теле любого issue
+  # (метку могли снять — идентичность задачи в маркере, не в метке)
+  if [[ -z "$NUMBER" ]]; then
+    NUMBER=$(gh issue list --repo "$REPO" --state all \
+      --search "\"skynet-dep:$KEY\" in:body" --json number --limit 20 2>/dev/null \
+      | jq -r '.[].number' | head -1) || true
+  fi
 
   if [[ -z "$NUMBER" ]]; then
     URL=$(gh issue create --repo "$REPO" --title "$TITLE" \
-      --body-file "$BODY" --label "$LABEL")
+      --body-file "$BODY" --label "$LABEL" 2>&1) || {
+      echo "::error::задача не создана «$TITLE»: ${URL:0:300}"
+      NEUDACHI=$((NEUDACHI + 1))
+      continue
+    }
     echo "==> Задача создана #${URL##*/}: $TITLE"
   else
     STATE=$(jq -r --arg n "$NUMBER" \
       '.[] | select(.number == ($n|tonumber)) | .state' "$ISSUES_JSON")
     if [[ "$STATE" == "CLOSED" ]]; then
-      gh issue reopen "$NUMBER" --repo "$REPO"
+      gh issue reopen "$NUMBER" --repo "$REPO" 2>&1 \
+        | head -1 || echo "::warning::не удалось переоткрыть #$NUMBER"
       echo "==> Задача #$NUMBER была закрыта — переоткрыта (взаимосвязь нарушена)"
     fi
     CURRENT=$(jq -r --arg n "$NUMBER" \
@@ -94,16 +127,15 @@ jq -r 'keys[]' "$OUT_DIR/manifest.json" | while IFS= read -r KEY; do
       fi
     fi
   fi
-done
+done < <(jq -r 'keys[]' "$OUT_DIR/manifest.json")
 
-# ── 4. решённые и снятые задачи: закрыть ────────────────────────────────
+# ── 4. решённые и снятые задачи: закрыть ────────────────────────────────────
 # Открытые issues с меткой, чьего ключа нет ни в manifest.json,
 # ни в keep_keys.json (перепроверка подтвердила нарушение — оставить).
 KEEP=$(cat "$OUT_DIR/keep_keys.json" 2>/dev/null || echo "[]")
 RESOLVED="$OUT_DIR/resolved.txt"
 
-jq -r '.[] | select(.state == "OPEN") | .number' "$ISSUES_JSON" \
-| while IFS= read -r NUMBER; do
+while IFS= read -r NUMBER; do
   KEY=$(key_of_body "$NUMBER" || true)
   KEY="${KEY:-}"
   IN_MANIFEST="false"; IN_KEEP="false"
@@ -116,18 +148,36 @@ jq -r '.[] | select(.state == "OPEN") | .number' "$ISSUES_JSON" \
   fi
 
   if [[ -n "$KEY" ]] && grep -Fxq -- "$KEY" "$RESOLVED" 2>/dev/null; then
-    gh issue close "$NUMBER" --repo "$REPO" \
-      --comment "Взаимосвязь восстановлена — обязательные соизменения выполнены. Задача закрыта автоматически (file-dependencies.yml)."
-    echo "==> Задача #$NUMBER закрыта: взаимосвязь восстановлена ($KEY)"
+    if gh issue close "$NUMBER" --repo "$REPO" \
+        --comment "Взаимосвязь восстановлена — обязательные соизменения выполнены. Задача закрыта автоматически (file-dependencies.yml)."; then
+      echo "==> Задача #$NUMBER закрыта: взаимосвязь восстановлена ($KEY)"
+    else
+      echo "::error::не удалось закрыть задачу #$NUMBER (восстановлена)"
+      NEUDACHI=$((NEUDACHI + 1))
+    fi
   elif [[ -z "$KEY" ]]; then
-    gh issue close "$NUMBER" --repo "$REPO" \
-      --comment "Метка «взаимосвязь» зарезервирована за автоматическими задачами воркфлоу file-dependencies.yml; маркер анализатора в теле отсутствует. Задача закрыта автоматически."
-    echo "==> Задача #$NUMBER закрыта: нет маркера анализатора"
+    if gh issue close "$NUMBER" --repo "$REPO" \
+        --comment "Метка «взаимосвязь» зарезервирована за автоматическими задачами воркфлоу file-dependencies.yml; маркер анализатора в теле отсутствует. Задача закрыта автоматически."; then
+      echo "==> Задача #$NUMBER закрыта: нет маркера анализатора"
+    else
+      echo "::error::не удалось закрыть задачу #$NUMBER (без маркера)"
+      NEUDACHI=$((NEUDACHI + 1))
+    fi
   else
-    gh issue close "$NUMBER" --repo "$REPO" \
-      --comment "Задача снята: анализатор взаимосвязей больше не обнаруживает это нарушение (правило изменено либо нарушение устранено вне перепроверки)."
-    echo "==> Задача #$NUMBER закрыта: снята анализатором ($KEY)"
+    if gh issue close "$NUMBER" --repo "$REPO" \
+        --comment "Задача снята: анализатор взаимосвязей больше не обнаруживает это нарушение (правило изменено либо нарушение устранено вне перепроверки)."; then
+      echo "==> Задача #$NUMBER закрыта: снята анализатором ($KEY)"
+    else
+      echo "::error::не удалось закрыть задачу #$NUMBER (снята анализатором)"
+      NEUDACHI=$((NEUDACHI + 1))
+    fi
   fi
-done
+done < <(jq -r --arg l "$LABEL" \
+  '.[] | select(.state == "OPEN"
+                and ([.labels[].name] | index($l))) | .number' "$ISSUES_JSON")
 
-echo "==> Синхронизация задач завершена."
+if [[ "$NEUDACHI" -gt 0 ]]; then
+  echo "::error::операций с отказами: $NEUDACHI — синхронизация завершена с ошибками"
+  exit 1
+fi
+echo "==> Синхронизация задач завершена без отказов."
