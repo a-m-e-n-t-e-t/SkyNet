@@ -212,9 +212,9 @@ T-X (T-Xa) — гибрид: эндоскелет T-900 покрыт мимет�
 
 ## Произведения, где появляется
 
-- ✅ `work_003` — «Terminator 3: Rise of the Machines» (2003) → [`work_003.md`](../произведения/work_003.md)
-- 📚 `work_043` — «Terminator 3: Rise of the Machines» (2003) → [`work_043.md`](../произведения/work_043.md)
-- 📚 `work_044` — «Terminator 3: The Redemption» (2004) → [`work_044.md`](../произведения/work_044.md)
+- ✅ `work_003` — «Terminator 3: Rise of the Machines» (2003) → [`work_003.md`](../../../../фантастические данные/произведения/work_003.md)
+- 📚 `work_043` — «Terminator 3: Rise of the Machines» (2003) → [`work_043.md`](../../../../фантастические данные/произведения/work_043.md)
+- 📚 `work_044` — «Terminator 3: The Redemption» (2004) → [`work_044.md`](../../../../фантастические данные/произведения/work_044.md)
 
 ## Источники
 

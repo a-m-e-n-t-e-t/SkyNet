@@ -28,7 +28,7 @@ id: izdelie_lithium_metal
   li_чипы_и_диски_research:
     описание: 'Li-чипы/диски Ø16 мм (coin cells) и полоски, чистота ≥99.9 %, толщина 0.2–0.6 мм (MTI, Sigma-Aldrich: фольга 0.6 мм 99.9 %, 25×300 мм): стандартный анод электрохимических тестов'
     применение: 'coin-cell тестирование электролитов/катодов, контроль качества Li-фольги'
-исследовательская_группа: 'Tadiran/Ultralife (white papers по пассивации Li-SOCl2 — саморазряд 0.7 %/год, voltage delay); MTI (tobmachine)/Sigma-Aldrich/MTI Corporation (спецификации battery-grade Li-фольги ≥99.9 %, 0.1–0.6 мм); Wu et al. 2023 Energy Storage Materials (Li-growth и SEI-инжиниринг anode-free); Qian et al. 2016 (anode-free концепция, 857 цитирований); S. Li 2025 sciopen Energy Material Advances (Li-metal progress/challenges)'
+исследовательская_группа: group_saft_tadiran
 стандарты:
   - ГОСТ 8774-75 (литий металлический, марки ЛЭ1/ЛЭ2 — канон)
   - UN 3090 (транспорт литий-металлических батарей — изделие_litii-tionilhloridnye_batarei)

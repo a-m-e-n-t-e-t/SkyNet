@@ -102,7 +102,7 @@ Half-structure (hollow chest+head). Polyallyo заполняет cavities. Extre
 
 ## Используемые материалы
 
-- `cfrp_t1100g` → [`cnt.md`](../../../../../реальные%20данные/материалы/cnt.md)
+- `cfrp_t1100g` → [`cnt.md`](../../../../../реальные данные/материалы/cnt.md)
 
 ## Источники
 

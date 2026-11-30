@@ -77,7 +77,7 @@ Cyberdyne tissue cloning: tissue выращивается в cryogenic storage. 
 
 ## Используемые материалы
 
-- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../../материалы/silicone-textile_composite.md)
+- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../../../реальные данные/материалы/silicone-textile_composite.md)
 
 
 ## Источники

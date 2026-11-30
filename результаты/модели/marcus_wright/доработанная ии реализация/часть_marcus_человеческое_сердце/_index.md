@@ -82,7 +82,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `poliuretan` → [`poliuretan.md`](../../../../../реальные%20данные/материалы/poliuretan.md)
+- `poliuretan` → [`poliuretan.md`](../../../../../реальные данные/материалы/poliuretan.md)
 
 ## Источники
 

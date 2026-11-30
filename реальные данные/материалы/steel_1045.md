@@ -42,7 +42,7 @@ id: material_steel_1045
     свойства: Rm 650–900+ МПа; твёрдость HRC 25–40 по режиму отпуска; потеря обрабатываемости резанием по сравнению с нормализацией.
     применение: высоконагруженные шестерни, износостойкие кулачки, ударные узлы.
     источник_url: https://www.cncmachiningshops.com/1045-steel
-исследовательская_группа: 'Стандарт AISI/SAE (J403), UNS G10450; справочные datasheets — Azom (Articles 6130/9153), solitaire-overseas, Elgin/MW Components, makeitfrom'
+исследовательская_группа: null
 стандарты:
   - AISI/SAE J403
   - UNS G10450

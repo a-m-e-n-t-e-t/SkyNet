@@ -171,4 +171,4 @@ graph TD
 
 ## Произведения, где появляется
 
-- ✅ `work_007` — «Terminator: The Sarah Connor Chronicles» (2008) → [`work_007.md`](../произведения/work_007.md)
+- ✅ `work_007` — «Terminator: The Sarah Connor Chronicles» (2008) → [`work_007.md`](../../../../фантастические данные/произведения/work_007.md)

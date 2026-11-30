@@ -74,7 +74,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 ## Источники
 
@@ -82,7 +82,7 @@ scaling_type: количественный
 - Канон (материал эндоскелета): https://terminatortheresistancefighterschronicles.fandom.com/wiki/Cameron_Phillips/Connor (колтан — термостойкий, продвинутее титана T-600)
 - Референс приводов: https://www.harmonicdrive.net (RH/RHS DC servo actuators, FHA-mini — компактные серводействторы)
 - Требование к удельному моменту: https://www.firgelli.com/pages/humanoid-robot-actuators (>10 Н·м/кг для ног гуманоидов)
-- Материалы: [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- Материалы: [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 
 ## Примечание о количестве

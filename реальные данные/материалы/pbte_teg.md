@@ -17,7 +17,7 @@ id: material_pbte_teg
   emmrtg_skutterudite:
     марка: 'eMMRTG: замена PbTe/TAGS на скаттерудиты — +25 % мощности на BOL при 600 °C горячей стороны'
     примечание: 'Woerner 2016 (J. Electron. Mater. 45:1278); требуется модифицированный GPHS-режим'
-исследовательская_группа: 'E.A. Skrabek и D.S. Trimmer (Teledyne Energy Systems) — изобретатели TAGS-85 ((GeTe)0.85(AgSbTe2)0.15; CRC Handbook of Thermoelectrics, гл. 22), впервые применён в РИТЭГ SNAP-19 (Viking/Pioneer); программа SNAP (США) — первый космический РИТЭГ SNAP-3 (1961) на парах PbTe; Teledyne Energy Systems — изготовитель PbTe/TAGS-пар MMRTG (Curiosity/Perseverance) по контракту с Aerojet Rocketdyne'
+исследовательская_группа: null
 стандарты: []
 версия: реальная
 статус_реальности: real

@@ -24,7 +24,7 @@ id: material_carbon_fiber_composite
   - 'T700S vs T800H: T800H на 20% прочнее, но в 1.5x дороже; T700S оптимален для серийного производства эндоскелетов'
   - 'CFRP vs Ti-6Al-4V: CFRP в 2.85x легче при той же прочности (1.55 vs 4.43 g/cm³), но Ti превосходит по ударной вязкости (17 vs 4.5 МПа·м^0.5)'
   - 'CFRP vs Al 6061-T6: CFRP в 5x легче при той же прочности, но Al превосходит по пластичности'
-исследовательская_группа: 'Toray Industries (T700S datasheet D4018); Huntsman Advanced Materials (Araldite LY 5052 datasheet TDS-118); Boeing 787 composite fuselage (Boeing Frontiers 2011); Ottobock prosthetic endoskeletons; NIJ Standard 0101.06 (armor); Hexcel M21 aerospace prepreg'
+исследовательская_группа: group_toray
 стандарты:
   - ASTM D4018 (углеродные волокна)
   - ASTM D7290 (структурные композиты)

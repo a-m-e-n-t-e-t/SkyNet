@@ -36,7 +36,7 @@ id: material_inconel_625
       теплопроводность_W_mK: '9–11 (Renishaw, AM)'
     применение: сложные теплообменники, коррозионностойкие узлы проточной части
     источник_url: https://www.renishaw.com/resourcecentre/download/data-sheet-renam-500-series-inconel-625-material-da
-исследовательская_группа: 'INCO Alloys International (разработка, 1962) → Special Metals Corporation (владелец марки INCONEL®)'
+исследовательская_группа: null
 стандарты: ['UNS N06625', 'W.Nr. 2.4856', 'AMS 5666 (прутки/поковки)', 'AMS 5599 (лист/плита)', 'ASTM B443 (лист/плита)', 'ASTM B446 (прутки/поковки)']
 версия: реальная
 статус_реальности: real

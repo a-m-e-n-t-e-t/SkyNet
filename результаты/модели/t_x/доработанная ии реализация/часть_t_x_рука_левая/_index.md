@@ -78,7 +78,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 ## Источники
 
@@ -87,7 +87,7 @@ scaling_type: количественный
 - Канон (правая рука — модуль вооружения): [Stan Winston School — Building the T-X for Terminator 3](https://www.stanwinstonschool.com/blog/building-the-t-x-for-terminator-3-rise-of-the-machines)
 - Референс привода: [Schilling ATLAS 7P/7R — гидравлический манипулятор 7 DoF, подъём 250 кг на полном вылете](https://www.innova.no/wp-content/uploads//2015/04/Data-Sheet_Schilling-ATLAS-7P-7R.pdf)
 - Референс привода: [Schilling TITAN 4 — титановая конструкция, 122 кг на вылете, 207 бар](https://www.technipfmc.com/media/pb4i4rfy/titan-4-manipulator.pdf)
-- Материалы: [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- Материалы: [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 
 ## Примечание о количестве

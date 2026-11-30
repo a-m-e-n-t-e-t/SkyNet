@@ -79,7 +79,7 @@ Heat from nuclear reactor → steam turbine → ducted fan thrust.
 
 ## Используемые материалы
 
-- `inconel_718` → [`inconel_718.md`](../../../../../реальные%20данные/материалы/inconel_718.md)
+- `inconel_718` → [`inconel_718.md`](../../../../../реальные данные/материалы/inconel_718.md)
 
 ## Источники
 

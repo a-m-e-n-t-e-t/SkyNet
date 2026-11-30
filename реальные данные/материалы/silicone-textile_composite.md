@@ -20,7 +20,7 @@ id: material_silicone-textile_composite
 сравнение_структур:
   - 'силикон+текстиль vs чистый силикон: текстильное армирование повышает прочность на разрыв и стойкость к многоразовым деформациям без потери эластичности (MDPI 2024)'
   - 'силикон RTV vs полиуретан: силикон химически инертен и термостабильнее (до 200 °C), полиуретан износостойче по истиранию'
-исследовательская_группа: 'справочные данные — MDPI Materials 17(6):1439 (Chan, 2024: knitted powernet fabric + silicone composite); PubMed 22256289 (Lacour, 2011: prosthetic skin components); Elkem Healthcare (medical-grade silicone RTV, prosthetics liners); Diatex (medical textile composites)'
+исследовательская_группа: null
 стандарты:
   - ISO 10993 (биосовместимость)
 версия: реальная
