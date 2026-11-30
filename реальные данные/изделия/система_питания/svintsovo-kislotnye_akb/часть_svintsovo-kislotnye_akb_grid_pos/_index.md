@@ -52,6 +52,7 @@ scaling_type: количественный
 источник_url: https://patents.google.com/patent/US3993480A/en
 источник_дата: 2026-11-06
 ---
+# часть_svintsovo-kislotnye_akb_grid_pos
 
 ## Описание
 
