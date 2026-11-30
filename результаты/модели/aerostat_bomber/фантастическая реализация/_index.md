@@ -153,7 +153,7 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
 
 ## Произведения, где появляется
 
-- ✅ `work_004` — «Terminator Salvation» (2009) → [`work_004.md`](../произведения/work_004.md)
+- ✅ `work_004` — «Terminator Salvation» (2009) → [`work_004.md`](../../../../фантастические данные/произведения/work_004.md)
 
 ## Источники
 

@@ -150,12 +150,12 @@ T-1000 — миметический полисплав (liquid metal); може�
 
 ## Произведения, где появляется
 
-- 📚 `work_026` — «Terminator/Robocop: Kill Your Machine» (1992) → [`work_026.md`](../произведения/work_026.md)
-- 📚 `work_027` — «Robocop vs. Terminator» (1993) → [`work_027.md`](../произведения/work_027.md)
-- 📚 `work_039` — «RoboCop versus The Terminator» (1993) → [`work_039.md`](../произведения/work_039.md)
-- 📚 `work_040` — «Terminator 2: Judgment Day (arcade)» (1991) → [`work_040.md`](../произведения/work_040.md)
-- 📚 `work_041` — «Terminator 2: Judgment Day - Chess Wars» (1993) → [`work_041.md`](../произведения/work_041.md)
-- 📚 `work_051` — «T2: Super Nintendo» (1993) → [`work_051.md`](../произведения/work_051.md)
+- 📚 `work_026` — «Terminator/Robocop: Kill Your Machine» (1992) → [`work_026.md`](../../../../фантастические данные/произведения/work_026.md)
+- 📚 `work_027` — «Robocop vs. Terminator» (1993) → [`work_027.md`](../../../../фантастические данные/произведения/work_027.md)
+- 📚 `work_039` — «RoboCop versus The Terminator» (1993) → [`work_039.md`](../../../../фантастические данные/произведения/work_039.md)
+- 📚 `work_040` — «Terminator 2: Judgment Day (arcade)» (1991) → [`work_040.md`](../../../../фантастические данные/произведения/work_040.md)
+- 📚 `work_041` — «Terminator 2: Judgment Day - Chess Wars» (1993) → [`work_041.md`](../../../../фантастические данные/произведения/work_041.md)
+- 📚 `work_051` — «T2: Super Nintendo» (1993) → [`work_051.md`](../../../../фантастические данные/произведения/work_051.md)
 
 ## Источники
 

@@ -36,7 +36,7 @@ id: izdelie_barium_titanate
     свойства: {пирокоэффициент: 'функция dPs/dT, максимум у Tc', охлаждение: 'не требуется (uncooled)'}
     применение: 'неохлаждаемые тепловизионные сенсоры, детекторы движения, ИК-камеры'
     источник_url: 'https://en.wikipedia.org/wiki/Barium_titanate'
-исследовательская_группа: 'Boulos et al. 2005 Materials Research Bulletin (гидротермальный синтез наноразмерного BaTiO3, 159 цитирований); Urek & Boštjančič 1998 Journal of the European Ceramic Society (гидротермальный синтез мелких порошков, 78 цитирований); Buscaglia (CNR-ITEC, обзор BaTiO3-based ceramics, 103 цитирований); Sahoo et al. (твердофазный синтез BaCO3+TiO2: кальцинация 800–1100 °C, спекание >1300 °C); Rani et al. 2022 (влияние температуры спекания 1350 °C на гексагональную фазу); Xing et al. 2016 Materials & Design (теплофизика монолитного BaTiO3 — канон)'
+исследовательская_группа: null
 стандарты:
   - EIA RS-198 (класс I/II керамических диэлектриков)
   - AEC-Q200 (пассивные компоненты — BaTiO3-MLCC automotive)

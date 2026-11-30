@@ -74,7 +74,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 ## Источники
 
@@ -83,7 +83,7 @@ scaling_type: количественный
 - Обзор приводов: [Wang et al., 2021 — Survey on Main Drive Methods Used in Humanoid Robotic (PMC9494694): манипуляторы применяют harmonic drive](https://pmc.ncbi.nlm.nih.gov/articles/PMC9494694)
 - [Harmonic-приводы — самый распространённый тип суставов верхних конечностей гуманоидов (EYOU Robotics)](https://eyoubot.com/en/blog/types-of-robot-joint-actuators)
 - Референс гуманоида: [ARMAR-4: A 63 DoF Torque Controlled Humanoid Robot (KIT) — суставные модули двигатель+волновая передача+датчики](https://h2t.iar.kit.edu/pdf/Asfour2013.pdf)
-- Материалы: [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- Материалы: [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 
 ## Примечание о количестве

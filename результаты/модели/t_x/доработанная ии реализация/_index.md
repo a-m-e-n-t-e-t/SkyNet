@@ -176,9 +176,9 @@ Wrapper-изделие для модели `SkyNet-TX` (тип: гуманоид
 
 ## Используемые материалы
 
-- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
-- `tungsten_alloy` (форма: высокотемпературные_узлы_плазменных_устройств) → [`tungsten_alloy`](../../../материалы/tungsten_alloy.md)
-- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../материалы/silicone-textile_composite.md)
+- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../../реальные данные/материалы/ti-6al-4v.md)
+- `tungsten_alloy` (форма: высокотемпературные_узлы_плазменных_устройств) → [`tungsten_alloy`](../../../../реальные данные/материалы/tungsten_alloy.md)
+- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../../реальные данные/материалы/silicone-textile_composite.md)
 
 
 ## Источники

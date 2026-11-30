@@ -159,9 +159,9 @@ Wrapper-изделие для модели `SkyNet-HKTank` (тип: наземн
 
 ## Используемые материалы
 
-- `rolled_homogeneous_armor` (форма: плита_катаная_броневая) → [`rolled_homogeneous_armor`](../../../материалы/rolled_homogeneous_armor.md)
-- `steel_track` (форма: трак_штампованный) → [`steel_track`](../../../материалы/steel_track.md)
-- `rolled_homogeneous_armor` (форма: плита_катаная_броневая) → [`rolled_homogeneous_armor`](../../../материалы/rolled_homogeneous_armor.md)
+- `rolled_homogeneous_armor` (форма: плита_катаная_броневая) → [`rolled_homogeneous_armor`](../../../../реальные данные/материалы/rolled_homogeneous_armor.md)
+- `steel_track` (форма: трак_штампованный) → [`steel_track`](../../../../реальные данные/материалы/steel_track.md)
+- `rolled_homogeneous_armor` (форма: плита_катаная_броневая) → [`rolled_homogeneous_armor`](../../../../реальные данные/материалы/rolled_homogeneous_armor.md)
 
 
 ## Источники

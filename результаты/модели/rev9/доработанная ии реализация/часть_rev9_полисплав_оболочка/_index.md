@@ -79,7 +79,7 @@ Liquid sheath содержит CPU. При разделении endoskeleton = d
 
 ## Используемые материалы
 
-- `gallinstan` → [`gallinstan.md`](../../../../../реальные%20данные/материалы/gallinstan.md)
+- `gallinstan` → [`gallinstan.md`](../../../../../реальные данные/материалы/gallinstan.md)
 
 ## Источники
 

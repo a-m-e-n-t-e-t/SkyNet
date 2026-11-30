@@ -141,7 +141,7 @@ T-1001 — вариант T-1000; Catherine Weaver — CEO ZeiraCorp; переп
 
 ## Произведения, где появляется
 
-- ✅ `work_007` — «Terminator: The Sarah Connor Chronicles» (2008) → [`work_007.md`](../произведения/work_007.md)
+- ✅ `work_007` — «Terminator: The Sarah Connor Chronicles» (2008) → [`work_007.md`](../../../../фантастические данные/произведения/work_007.md)
 
 ## Источники
 

@@ -24,7 +24,7 @@ id: material_tedlar_pet
       толщина_мкм: {min: 10, max: 50, nominal: 25}
       темп_диапазон_C: {min: -70, max: 150}
     применение: 'авиация, космос (MIL-W-22759 wire insulation), электротехника'
-исследовательская_группа: 'DuPont Tedlar SP product line (dupont.com); IEC 61730 (PV module safety); IEC 61215 (PV module design qualification)'
+исследовательская_группа: null
 стандарты:
   - IEC 61730 (PV module safety)
   - IEC 61215 (PV module design qualification)

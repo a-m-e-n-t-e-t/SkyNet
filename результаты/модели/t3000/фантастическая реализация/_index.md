@@ -172,5 +172,5 @@ graph TD
 
 ## Произведения, где появляется
 
-- ✅ `work_005` — «Terminator Genisys» (2015) → [`work_005.md`](../произведения/work_005.md)
-- 📚 `work_049` — «Terminator Genisys: Future War» (2017) → [`work_049.md`](../произведения/work_049.md)
+- ✅ `work_005` — «Terminator Genisys» (2015) → [`work_005.md`](../../../../фантастические данные/произведения/work_005.md)
+- 📚 `work_049` — «Terminator Genisys: Future War» (2017) → [`work_049.md`](../../../../фантастические данные/произведения/work_049.md)

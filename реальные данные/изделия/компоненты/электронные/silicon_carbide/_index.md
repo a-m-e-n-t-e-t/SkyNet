@@ -32,7 +32,7 @@ id: izdelie_silicon_carbide
     описание: 'та же подложка 4H-SiC (PVT, n-тип 0.012–0.028 Ом·см), на которой выращен эпи-переход конвертера; механическое основание чипа бета-вольтаика'
     свойства: {электропроводность_подложки: '0.012–0.028 Ом·см', теплопроводность: '490 Вт/(м·К)'}
     применение: 'часть_4h-sic_betavoltaik_substrate и substrate-ссылки betavoltaik-изделий'
-исследовательская_группа: 'Wolfspeed, Infineon, ROHM/SiCrystal, STMicroelectronics — серийные SiC-MOSFET die (планы 650 В–3.3 кВ); Godignon P. et al. 2024 (Surfaces and Interfaces, цит. 29 — дрифт-параметры по классам напряжения); Wang P. et al. 2025 (дрифт 9 мкм / 7×10¹⁵); Shokri A. et al. 2025 (цит. 6 — 4H-SiC бета-вольтаика 5.5%); Zhao Q. et al. 2025 (цит. 15 — 4H-SiC Ni-63 элемент 2.8%); Liu, Lu (Semantic Scholar — 4H-SiC ⁶³Ni p-n батарея); AIP Advances 14, 115024 (2024 — p-n бета-вольтаик 10.6%); Chen F. et al. 2022 (all-ceramic thermal emitter)'
+исследовательская_группа: group_wolfspeed
 стандарты:
   - JEDEC JEP180 (guideline for SiC power device qualification)
   - AQG 324 (автомобильная квалификация силовых модулей, включая SiC)

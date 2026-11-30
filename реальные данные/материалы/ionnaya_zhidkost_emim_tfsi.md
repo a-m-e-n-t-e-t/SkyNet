@@ -37,7 +37,7 @@ id: material_ionnaya_zhidkost_emim_tfsi
       предел_использования_C: '~280 (реактивная опасность выше)'
     применение: прецизионная электрохимия, тепловые и электрохимические системы с низким давлением паров
     источник_url: https://www.proionic.com/product/1-ethyl-3-methylimidazolium-bistrifluoromethylsulfonylimide-electro
-исследовательская_группа: 'Pierre Bonhôte и соавт. (EPFL, Швейцария) — синтез гидрофобных EMIM-имидных комнатнотемпературных расплавов, Inorg. Chem. 1996, 35(5), 1168–1178'
+исследовательская_группа: null
 стандарты: ['CAS 174899-82-2', 'battery grade >99.5 % (Rocolab)', 'electronic grade H₂O <20 ppmw (proionic)']
 версия: реальная
 статус_реальности: real

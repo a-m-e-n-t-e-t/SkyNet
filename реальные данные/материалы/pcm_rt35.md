@@ -24,7 +24,7 @@ id: material_pcm_rt35
       теплота_плавления_kJ_kg: 200
       темп_плавления_C: {min: 28, max: 36}
     применение: 'серверы, datacenters, power electronics'
-исследовательская_группа: 'Rubitherm Technologies GmbH (RT35 datasheet); NREL PCM database; NREL/TP-540-44007 (2024, EPCM for Li-ion)'
+исследовательская_группа: null
 стандарты:
   - ASTM E794 (DSC для phase transitions)
   - IEC 62619 (промышленные Li-ion)

@@ -197,8 +197,8 @@ Rev-9 — улучшенный T-X; эндоскелет углерод-алloy 
 
 ## Произведения, где появляется
 
-- ✅ `work_006` — «Terminator: Dark Fate» (2019) → [`work_006.md`](../произведения/work_006.md)
-- 📚 `work_047` — «Terminator: Dark Fate — Defiance» (2023) → [`work_047.md`](../произведения/work_047.md)
+- ✅ `work_006` — «Terminator: Dark Fate» (2019) → [`work_006.md`](../../../../фантастические данные/произведения/work_006.md)
+- 📚 `work_047` — «Terminator: Dark Fate — Defiance» (2023) → [`work_047.md`](../../../../фантастические данные/произведения/work_047.md)
 
 ## Источники
 

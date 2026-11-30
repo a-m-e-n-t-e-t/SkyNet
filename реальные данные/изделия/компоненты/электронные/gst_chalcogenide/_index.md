@@ -32,7 +32,7 @@ id: izdelie_gst_chalcogenide
     описание: 'встраиваемый ePCM в MCU automotive-квалификации: Ge-rich GST повышает температуру кристаллизации и термостабильность аморфной фазы (Wang 2025 — high thermal stability chalcogenide ePCM); заменяет flash-макроячейку в том же CMOS-процессе без дополнительных масок'
     свойства: {стехиометрия: 'Ge-rich GST', драйвер: 'термостабильность и endurance в automotive-термоциклах'}
     применение: 'автомобильные MCU, flash-замена в 28–40 нм CMOS'
-исследовательская_группа: 'Intel + Micron (совместная разработка 3D XPoint/Optane 2015–2022; teardown TechInsights — подтверждение GST-основы); STMicroelectronics (ePCM в automotive MCU); IBM Research (PCM-нейроморфные синапсы); академические группы: R.E. Simpson (Exeter — iPCM, 90 пДж переключение), K. Konstantinou / C.R. Elliott (происхождение радиационной стойкости аморфного GST, 2018), D. Zhou (протонная имплантация GST-PCM, 2013), A.L. Serra (heavy-ion 4kb PCM, 2020), K. Aryana (граничные тепловые сопротивления GST/W-подогревателя, 2021), K. Jiang (микроструктура и фазовые переходы GST, Sci. Technol. Adv. Mater. 2023), O. Abou El Kheir (декомпозиция GST-сплавов, high-throughput, 2021)'
+исследовательская_группа: group_intel_micron
 стандарты:
   - JEDEC JESD22 — методы надёжностных испытаний памяти (endurance/retention/TID-квалификация PCM)
   - AEC-Q100 — квалификация ePCM-компонентов automotive

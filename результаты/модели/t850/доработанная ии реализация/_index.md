@@ -185,8 +185,8 @@ Wrapper-изделие для модели `SkyNet-T850` (тип: гуманои
 
 ## Используемые материалы
 
-- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
-- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../материалы/silicone-textile_composite.md)
+- `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../../реальные данные/материалы/ti-6al-4v.md)
+- `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../../реальные данные/материалы/silicone-textile_composite.md)
 
 
 ## Источники

@@ -24,7 +24,7 @@ id: material_liquid_metal_polyalloy
   - 'Galinstan vs ртуть: Galinstan в 11x менее токсичен, T_плав ниже (-19 vs -38.8 °C), но в 1.5x менее плотный (6.44 vs 13.53 g/cm³)'
   - 'Galinstan+silicone vs Ga+Cu: галлий-медь интерметаллиды хрупкие (CuGa₂), в отличие от эластичной Galinstan+silicone комбинации'
   - 'Galinstan+silicone vs eGaIn (75.5% Ga, 24.5% In): eGaIn лучше для микро-электроники (ω=3.6×10⁶ S/m), Galinstan лучше для био-совместимости'
-исследовательская_группа: 'IEEE Sensors Journal 23(11):11234-11245 (2023, Liu — Galinstan-embedded liquid metal elastomer composites); Scientific Reports 9:12473 (Li 2019, stretchable liquid metal electronics); MDPI Materials 17(6):1439 (Chan 2024, knitted powernet fabric + silicone); Geratherm Medical (Galinstan thermometer); ASTM E2251 (liquid-in-glass thermometers)'
+исследовательская_группа: null
 стандарты:
   - ASTM E2251 (жидкостные термометры)
   - ISO 10993 (биосовместимость)

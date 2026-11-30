@@ -79,7 +79,7 @@ Limbs controlled by axial drive motors and clavicular trailing links. Frictionle
 
 ## Используемые материалы
 
-- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные%20данные/материалы/ti-6al-4v.md)
+- `ti-6al-4v` → [`ti-6al-4v.md`](../../../../../реальные данные/материалы/ti-6al-4v.md)
 
 ## Источники
 

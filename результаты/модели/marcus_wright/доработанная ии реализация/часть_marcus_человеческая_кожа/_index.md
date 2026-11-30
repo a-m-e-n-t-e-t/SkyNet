@@ -74,7 +74,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a.md`](../../../../../реальные%20данные/материалы/silikon_40_50_shore_a.md)
+- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a.md`](../../../../../реальные данные/материалы/silikon_40_50_shore_a.md)
 
 ## Источники
 
