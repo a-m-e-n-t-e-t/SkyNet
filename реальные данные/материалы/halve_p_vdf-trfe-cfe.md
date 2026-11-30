@@ -38,7 +38,7 @@ id: material_halve_p_vdf-trfe-cfe
       температура_плавления_C: 127
     применение: пьезо- и релаксорные сенсоры, energy harvesting, тонкоплёночные транзисторы, гибкая электроника
     источник_url: https://piezotech.arkema.com/en/Products/high-k-terpolymers
-исследовательская_группа: группа Q. M. Zhang (Penn State University); промышленная марка Piezotech (Arkema)
+исследовательская_группа: group_q_m_zhang
 стандарты: []
 версия: реальная
 статус_реальности: real
