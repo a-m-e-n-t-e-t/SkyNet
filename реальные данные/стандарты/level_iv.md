@@ -2,6 +2,9 @@
 id: standart_level_iv
 тип: стандарт
 категория: промышленный_стандарт
+обозначение: NIJ 0101.06 Level IV
+название: Ballistic Resistance of Body Armor — уровень IV (NIJ Standard-0101.06)
+статус_действия: заменён
 организация: NIJ (National Institute of Justice)
 дата_обновления: 2026-11-03
 метаданные:

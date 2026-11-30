@@ -1,5 +1,5 @@
 ---
-id: izdelie_asrg_v28_ии
+id: izdelie_asrg__ii
 канонический_id: izdelie_asrg
 тип: изделие
 категория: энергетика
@@ -13,69 +13,69 @@ id: izdelie_asrg_v28_ии
 исследовательская_группа: nasa_glenn
 родитель: null
 дочерние_части:
-  - часть_asrg_v28_ии_isotope
-  - часть_asrg_v28_ии_heater_head
-  - часть_asrg_v28_ии_regenerator
-  - часть_asrg_v28_ии_piston
-  - часть_asrg_v28_ии_alternator
-  - часть_asrg_v28_ии_housing
+  - часть_asrg_isotope__ii
+  - часть_asrg_heater_head__ii
+  - часть_asrg_regenerator__ii
+  - часть_asrg_piston__ii
+  - часть_asrg_alternator__ii
+  - часть_asrg_korpus_izolyaciya__ii
 материалы_частей:
-  - часть: часть_asrg_v28_ии_isotope
+  - часть: часть_asrg_isotope__ii
     материал: am241_oxide
     форма: кермет_AmO2_в_графите__капсула_Ta_10W
     доля_массы: 0.533
-  - часть: часть_asrg_v28_ии_heater_head
+  - часть: часть_asrg_heater_head__ii
     материал: ir_mosi2-tasi2_tab2_ii
     форма: термобарьерное_многослойное_покрытие
     доля_массы: 0.11
-  - часть: часть_asrg_v28_ии_regenerator
+  - часть: часть_asrg_regenerator__ii
     материал: copper
     форма: пена_Duocel_40_PPI
     доля_массы: 0.012
-  - часть: часть_asrg_v28_ии_piston
+  - часть: часть_asrg_piston__ii
     материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
     форма: высокотемпературные_поршневые_узлы
     доля_массы: 0.11
-  - часть: часть_asrg_v28_ии_alternator
+  - часть: часть_asrg_alternator__ii
     материал: smco
     форма: высокотемпературные_магниты_генератора
     доля_массы: 0.083
-  - часть: часть_asrg_v28_ии_housing
+  - часть: часть_asrg_korpus_izolyaciya__ii
     материал: al_6061-t6
     форма: корпуса_электроники
     доля_массы: 0.11
 технологии_частей:
-  - часть: часть_asrg_v28_ии_isotope
+  - часть: часть_asrg_isotope__ii
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: am241_oxide
         роль: обрабатываемый
-  - часть: часть_asrg_v28_ии_heater_head
+  - часть: часть_asrg_heater_head__ii
     технология: elektroosazhdenie_iridiya
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: ir_mosi2-tasi2_tab2_ii
         роль: обрабатываемый
-  - часть: часть_asrg_v28_ии_regenerator
+  - часть: часть_asrg_regenerator__ii
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: copper
         роль: обрабатываемый
-  - часть: часть_asrg_v28_ии_piston
+  - часть: часть_asrg_piston__ii
     технология: var_eb_prectrein_9_ии
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
         роль: обрабатываемый
-  - часть: часть_asrg_v28_ии_alternator
+  - часть: часть_asrg_alternator__ii
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: smco
         роль: обрабатываемый
-  - часть: часть_asrg_v28_ии_housing
+  - часть: часть_asrg_korpus_izolyaciya__ii
     технология: frezervanie_chpu
     доля_использования: 1.0
     материалы_для_процесса:
@@ -86,32 +86,32 @@ id: izdelie_asrg_v28_ии
     форма: кермет_AmO2_в_графите__капсула_Ta_10W
     суммарная_доля_массы: 0.533
     источники_частей:
-      - часть_asrg_v28_ии_isotope
+      - часть_asrg_isotope__ii
   - материал: ir_mosi2-tasi2_tab2_ii
     форма: термобарьерное_многослойное_покрытие
     суммарная_доля_массы: 0.11
     источники_частей:
-      - часть_asrg_v28_ии_heater_head
+      - часть_asrg_heater_head__ii
   - материал: copper
     форма: пена_Duocel_40_PPI
     суммарная_доля_массы: 0.012
     источники_частей:
-      - часть_asrg_v28_ии_regenerator
+      - часть_asrg_regenerator__ii
   - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
     форма: высокотемпературные_поршневые_узлы
     суммарная_доля_массы: 0.11
     источники_частей:
-      - часть_asrg_v28_ии_piston
+      - часть_asrg_piston__ii
   - материал: smco
     форма: высокотемпературные_магниты_генератора
     суммарная_доля_массы: 0.083
     источники_частей:
-      - часть_asrg_v28_ии_alternator
+      - часть_asrg_alternator__ii
   - материал: al_6061-t6
     форма: корпуса_электроники
     суммарная_доля_массы: 0.11
     источники_частей:
-      - часть_asrg_v28_ии_housing
+      - часть_asrg_korpus_izolyaciya__ii
 scaling_type: количественный
 соединители: []
 предок: izdelie_asrg
@@ -192,9 +192,9 @@ real_check:
     тепло_выделение: линейный (0,114 Вт/г)
     электрическая_мощность: линейный
   ограничивающие_части:
-    - часть: часть_asrg_v28_ии_alternator
+    - часть: часть_asrg_alternator__ii
       предел: SmCo магниты — Ø статора ≤ 200 мм (литейный предел)
-    - часть: часть_asrg_v28_ии_housing
+    - часть: часть_asrg_korpus_izolyaciya__ii
       предел: Al 6061-T6 габарит ≤ 800×500×500 мм (литейный предел)
 источник_разбора: веб-верификация
 метаданные:
@@ -242,12 +242,12 @@ real_check:
 
 ## Состав (6 дочерних частей)
 
-1. `часть_asrg_v28_ии_isotope` — Am-241 в Ta-10W капсуле (8,0 кг; 912 Вт тепл. — пересчёт)
-2. `часть_asrg_v28_ии_heater_head` — Ti-6Al-4V+Ta, покрытие Ir+MoSi₂-TaSi₂-TaB₂ (850 °C; 1,65 кг)
-3. `часть_asrg_v28_ии_regenerator` — Cu-пена Duocel 40 PPI (97 %; 0,18 кг)
-4. `часть_asrg_v28_ии_piston` — Ti-6Al-4V+Ta, пара трения Si₃N₄+TiN (1,65 кг)
-5. `часть_asrg_v28_ии_alternator` — линейный альтернатор, магниты SmCo (1,25 кг)
-6. `часть_asrg_v28_ии_housing` — Al 6061-T6 + CFRP T1100G (1,65 кг)
+1. `часть_asrg_isotope__ii` — Am-241 в Ta-10W капсуле (8,0 кг; 912 Вт тепл. — пересчёт)
+2. `часть_asrg_heater_head__ii` — Ti-6Al-4V+Ta, покрытие Ir+MoSi₂-TaSi₂-TaB₂ (850 °C; 1,65 кг)
+3. `часть_asrg_regenerator__ii` — Cu-пена Duocel 40 PPI (97 %; 0,18 кг)
+4. `часть_asrg_piston__ii` — Ti-6Al-4V+Ta, пара трения Si₃N₄+TiN (1,65 кг)
+5. `часть_asrg_alternator__ii` — линейный альтернатор, магниты SmCo (1,25 кг)
+6. `часть_asrg_korpus_izolyaciya__ii` — Al 6061-T6 + CFRP T1100G (1,65 кг)
 
 ## Сравнение с реальным аналогом
 

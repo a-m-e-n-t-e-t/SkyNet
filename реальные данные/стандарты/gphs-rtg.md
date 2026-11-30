@@ -2,6 +2,9 @@
 id: standart_gphs-rtg
 тип: стандарт
 категория: промышленный_стандарт
+обозначение: GPHS-RTG
+название: General Purpose Heat Source — Radioisotope Thermoelectric Generator
+статус_действия: действует
 организация: NASA / DOE
 дата_обновления: 2026-11-03
 метаданные:
