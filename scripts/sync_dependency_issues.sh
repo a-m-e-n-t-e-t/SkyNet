@@ -100,7 +100,7 @@ done
 # Открытые issues с меткой, чьего ключа нет ни в manifest.json,
 # ни в keep_keys.json (перепроверка подтвердила нарушение — оставить).
 KEEP=$(cat "$OUT_DIR/keep_keys.json" 2>/dev/null || echo "[]")
-RESOLVED=$(grep -v '^[[:space:]]*$' "$OUT_DIR/resolved.txt" 2>/dev/null || true)
+RESOLVED="$OUT_DIR/resolved.txt"
 
 jq -r '.[] | select(.state == "OPEN") | .number' "$ISSUES_JSON" \
 | while IFS= read -r NUMBER; do
@@ -115,7 +115,7 @@ jq -r '.[] | select(.state == "OPEN") | .number' "$ISSUES_JSON" \
     continue
   fi
 
-  if [[ -n "$KEY" && "$RESOLVED" == *"$KEY"* ]]; then
+  if [[ -n "$KEY" ]] && grep -Fxq -- "$KEY" "$RESOLVED" 2>/dev/null; then
     gh issue close "$NUMBER" --repo "$REPO" \
       --comment "Взаимосвязь восстановлена — обязательные соизменения выполнены. Задача закрыта автоматически (file-dependencies.yml)."
     echo "==> Задача #$NUMBER закрыта: взаимосвязь восстановлена ($KEY)"

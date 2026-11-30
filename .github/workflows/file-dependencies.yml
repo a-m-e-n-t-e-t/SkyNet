@@ -81,9 +81,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/deps"
-          gh issue list --repo "$GITHUB_REPOSITORY" \
-            --label "взаимосвязь" --state open \
-            --json body --limit 500 > "$RUNNER_TEMP/open_issues.json" || true
+          if ! gh issue list --repo "$GITHUB_REPOSITORY" \
+              --label "взаимосвязь" --state open \
+              --json body --limit 500 > "$RUNNER_TEMP/open_issues.json"; then
+            echo '[]' > "$RUNNER_TEMP/open_issues.json"    # сбой листинга — без перепроверки
+          fi
           # маркер <!-- skynet-dep:КЛЮЧ --> из тела каждой открытой задачи
           jq -r '.[].body // "" | scan("skynet-dep:(.+) -->") | .[0]' \
             "$RUNNER_TEMP/open_issues.json" | sort -u > "$RUNNER_TEMP/keys.txt"
