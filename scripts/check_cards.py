@@ -267,6 +267,15 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
     if lines and lines[-1] == "":
         lines = lines[:-1]
 
+    # 1.5 запись нормализованного формата — ДО структурных проверок с ранним
+    #     выходом: файл с битой структурой («---» ≠ 2) всё равно получает
+    #     канонический формат (BOM/CRLF/пробелы), иначе автоисправление
+    #     «висит» в отчёте (✓), а файл не записывается (445 карточек —
+    #     см. линт-долг, категория A: ранний выход отменял запись)
+    new_text = "\n".join(lines) + "\n"
+    if fix and new_text != raw_text:
+        path.write_text(new_text, encoding="utf-8", newline="\n")
+
     # 2. структура «---»
     sep_idx = [i for i, ln in enumerate(lines) if ln.strip() == "---"]
     if not lines or lines[0].strip() != "---":
@@ -313,6 +322,8 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
             except yaml.YAMLError:
                 pass  # вставка не могла сломать YAML (простая строка «ключ: значение»)
 
+    # 5.5 повторная запись: даты и «обновлено» могли дополнительно изменить строки
+    #     (первая запись — шаг 1.5, до структурных выходов)
     new_text = "\n".join(lines) + "\n"
     if fix and new_text != raw_text:
         path.write_text(new_text, encoding="utf-8", newline="\n")
@@ -538,6 +549,59 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
 
 # ─────────────────────────── main ───────────────────────────
 
+PREFIX_KOPII = "результаты/модели/"   # зона штатных копий реализаций (Трекер 0)
+
+
+def cross_check_errors(cards: list[dict], root: pathlib.Path) -> list[str]:
+    """Сквозные проверки всей базы (после check_card каждой карточки):
+
+    • id — уникальный (шаблоны «Состав 21»). Исключение — штатные копии
+      реализаций: карточка изделия копируется в
+      результаты/модели/<модель>/<тип> реализация/<имя>/_index.md с сохранением
+      id (заявленный дизайн ведомости реализаций, см. Трекер 0 в
+      issue_trackers.py — «Копии реализаций моделей (штатный механизм, не
+      ошибка)»): ошибка — только несколько оригиналов с одним id;
+    • §12.7: предок и предок_путь обёртки существуют в базе.
+    """
+    errors: list[str] = []
+
+    # id — уникальный (кроме штатных копий реализаций — см. docstring)
+    ids: dict[str, list[str]] = {}
+    for card in cards:
+        cid = card.get("id")
+        if cid:
+            ids.setdefault(cid, []).append(str(card["path"].relative_to(root)))
+    for cid, rels in ids.items():
+        if len(rels) < 2:
+            continue
+        orig = [r for r in rels if not r.startswith(PREFIX_KOPII)]
+        kopi = [r for r in rels if r.startswith(PREFIX_KOPII)]
+        if kopi and len(orig) <= 1:
+            continue  # штатные копии реализаций с единственным оригиналом (Трекер 0)
+        spisok = " и ".join(rels[:2]) + (f" (+{len(rels) - 2})" if len(rels) > 2 else "")
+        errors.append(f"id «{cid}» не уникален: {spisok} "
+                      "(id уникален в пределах базы знаний; копии реализаций — "
+                      "штатный механизм, см. Трекер 0)")
+
+    # §12.7: предок существует
+    for card in cards:
+        if card.get("kind") != "обёртка":
+            continue
+        rel = str(card["path"].relative_to(root))
+        predok = card.get("предок")
+        if predok and predok not in ids:
+            errors.append(f"{rel}: предок «{predok}» не найден среди карточек базы (§12.7)")
+        pput = card.get("предок_путь")
+        if pput:
+            f = root / (pput if pput.endswith(".md") else pput + ".md")
+            d = root / pput
+            # предок-изделие — папка <имя>/_index.md (шаблон изделия),
+            # остальные — <имя>.md
+            if not f.is_file() and not (d / "_index.md").is_file():
+                errors.append(f"{rel}: предок_путь «{pput}» — файл не существует (§12.7)")
+    return errors
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Проверка карточек базы знаний на соответствие "
                                              "шаблонам (+ автоисправление формата)")
@@ -566,32 +630,8 @@ def main() -> int:
         except OSError as exc:
             errors.append(f"{card['path']}: не прочитан: {exc}")
 
-    # сквозные проверки (шаблоны: «id — уникальный»; §12.7: предок существует)
-    by_id: dict[str, str] = {}
-    for card in cards:
-        cid = card.get("id")
-        if not cid:
-            continue
-        rel = str(card["path"].relative_to(root))
-        if cid in by_id:
-            errors.append(f"id «{cid}» не уникален: {by_id[cid]} и {rel} "
-                          "(id уникален в пределах базы знаний)")
-        else:
-            by_id[cid] = rel
-    for card in cards:
-        if card.get("kind") != "обёртка":
-            continue
-        rel = str(card["path"].relative_to(root))
-        predok = card.get("предок")
-        if predok and predok not in by_id:
-            errors.append(f"{rel}: предок «{predok}» не найден среди карточек базы (§12.7)")
-        pput = card.get("предок_путь")
-        if pput:
-            f = root / (pput if pput.endswith(".md") else pput + ".md")
-            d = root / pput
-            # предок-изделие — папка <имя>/_index.md (шаблон изделия), остальные — <имя>.md
-            if not f.is_file() and not (d / "_index.md").is_file():
-                errors.append(f"{rel}: предок_путь «{pput}» — файл не существует (§12.7)")
+    # сквозные проверки (уникальность id, §12.7: предок существует)
+    errors.extend(cross_check_errors(cards, root))
 
     if fixes:
         print(f"=== {'АВТОИСПРАВЛЕНО' if args.fix else 'ИСПРАВИМО (запустите с --fix)'}: "

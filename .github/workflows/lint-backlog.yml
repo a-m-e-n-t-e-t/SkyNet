@@ -1,0 +1,84 @@
+name: Линт-долг — полный реестр ошибок
+
+# Акционизирует отчёт линт-долга: scripts/lint_backlog.py прогоняет базу тем же
+# линтером (scripts/check_cards.py, БЕЗ --fix — ничего не исправляет),
+# раскладывает все ошибки по категориям A–H (структура файла, формат v10/v11,
+# физика v6 «одно свойство — одно значение», обязательные поля, ИИ-производные
+# §12.7, тип/enum ↔ зона, плейсхолдеры §24.2; моно↔поли — Трекер 1, вне
+# линт-долга) и записывает полный реестр результаты/_линт_долг.md:
+# все файлы по категориям с инструкциями + маркер счётчиков
+# <!-- lint-backlog:counts … --> (динамика «+новые/−исправлено» с прошлого
+# отчёта). Сводка (те же категории, топ файлов) — тело issue «Трекер 5 —
+# Линт-долг» (issue-trackers.yml). Коммит [skip ci]: push от GITHUB_TOKEN
+# не запускает воркфлоу повторно — циклов нет.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 7 * * 1"          # понедельник 07:30 UTC (после трекеров 06:00)
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/check_cards.py'
+      - 'scripts/lint_backlog.py'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/lint-backlog.yml'
+
+permissions:
+  contents: write
+
+# Не отменять идущий прогон: коммиты должны ложиться по порядку.
+concurrency:
+  group: lint-backlog
+  cancel-in-progress: false
+
+jobs:
+  report:
+    name: lint_backlog.py + коммит
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 + кэш pip
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Установка зависимостей
+        run: pip install --requirement scripts/requirements.txt
+
+      - name: Генерация полного реестра линт-долга
+        run: python3 scripts/lint_backlog.py --out "результаты/_линт_долг.md"
+
+      - name: Коммит и push (если есть изменения)
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # git add до проверки (первый запуск создаёт реестр как новый файл)
+          git add "результаты/_линт_долг.md"
+          if git diff --cached --quiet; then
+            echo "Реестр линт-долга актуален — коммит не нужен."
+            exit 0
+          fi
+
+          echo "::group::Изменения реестра линт-долга"
+          git diff --cached --stat
+          echo "::endgroup::"
+
+          git commit -m "chore(линт): полный реестр линт-долга по категориям A–H (lint_backlog.py) [skip ci]"
+
+          # push с одним ретраем через rebase (на случай гонки с прямым пушем)
+          if ! git push; then
+            echo "::warning::push отклонён — подтягиваю изменения и повторяю"
+            git pull --rebase --autostash
+            git push
+          fi
