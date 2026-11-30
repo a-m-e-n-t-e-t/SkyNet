@@ -9,7 +9,7 @@ id: izdelie_sic_mosfet
 стандарты: 
   - JEDEC JESD47
   - AEC-Q101
-исследовательская_группа: wolfspeed
+исследовательская_группа: group_wolfspeed
 родитель: null
 дочерние_части:
   - часть_sic_mosfet_die

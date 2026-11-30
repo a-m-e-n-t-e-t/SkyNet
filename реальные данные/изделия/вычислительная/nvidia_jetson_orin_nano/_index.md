@@ -9,7 +9,7 @@ id: izdelie_nvidia_jetson_orin_nano
 стандарты:
 - JEDEC JESD47
 - PCIe 3.0
-исследовательская_группа: nvidia
+исследовательская_группа: group_nvidia
 родитель: null
 дочерние_части:
 - часть_nvidia_jetson_orin_nano_memory

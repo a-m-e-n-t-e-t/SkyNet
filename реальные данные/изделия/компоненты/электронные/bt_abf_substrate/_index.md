@@ -22,7 +22,7 @@ id: izdelie_bt_abf_substrate
   build_up_ABF:
     марка: 'Ajinomoto ABF: GX-92 (стандарт), GX-T31 (низкая шероховатость/CTE), GZ-41 (низкая шероховатость, низкий CTE, высокая Tg), GL-102 (низкий Df)'
     примечание: '8–20+ build-up слоёв, L/S 8–15 мкм, трассы до 8/8 мкм; трёхслойная плёнка PET/ABF/защита; структура до 10-n-10, ленд вии от 85 мкм (Kyocera)'
-исследовательская_группа: 'BT-смола: Mitsubishi Gas Chemical (MGC) — разработана и запатентована в 1978 г., коммерциализирована в 1980-е (MGC: «MGC invented a revolutionary thermal-hardened bismaleimide triazine (BT) resin»); ABF: Ajinomoto (R&D на базе аминокислотной химии с 1970-х, первая адопция крупным производителем полупроводников в 1999 г., автор — Shigeo Nakamura, с 2025 г. CEO Ajinomoto Group)'
+исследовательская_группа: group_mitsubishi_gas_chemical
 стандарты:
   - IPC-4101 (ламинаты)
   - IPC-6012 (жёсткие платы)

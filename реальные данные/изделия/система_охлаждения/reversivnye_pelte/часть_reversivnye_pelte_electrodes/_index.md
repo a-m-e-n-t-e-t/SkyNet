@@ -8,7 +8,7 @@ id: часть_reversivnye_pelte_electrodes
 подтип: электроды
 стандарты:
   - ISO 9001
-исследовательская_группа: ferrotec
+исследовательская_группа: group_ferrotec
 родитель: izdelie_reversivnye_pelte
 дочерние_части: []
 материалы_частей:

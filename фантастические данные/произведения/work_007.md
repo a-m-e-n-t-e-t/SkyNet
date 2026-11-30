@@ -36,12 +36,12 @@ id: SkyNet-Work-007
 
 ## Модели SkyNet в произведении
 
-- `SkyNet-Core` → [`skynet_core.md`](../модели/skynet_core.md)
-- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../модели/skynet_defense_grid.md)
-- `SkyNet-Cameron` → [`cameron_phillips.md`](../модели/cameron_phillips.md)
-- `SkyNet-T1001` → [`t1001.md`](../модели/t1001.md)
-- `SkyNet-T20` → [`t20.md`](../модели/t20.md)
-- `SkyNet-T888` → [`t888.md`](../модели/t888.md)
+- `SkyNet-Core` → [`skynet_core.md`](../../результаты/модели/skynet_core/фантастическая реализация/_index.md)
+- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../../результаты/модели/skynet_defense_grid/фантастическая реализация/_index.md)
+- `SkyNet-Cameron` → [`cameron_phillips.md`](../../результаты/модели/cameron_phillips/фантастическая реализация/_index.md)
+- `SkyNet-T1001` → [`t1001.md`](../../результаты/модели/t1001/фантастическая реализация/_index.md)
+- `SkyNet-T20` → [`t20.md`](../../результаты/модели/t20/фантастическая реализация/_index.md)
+- `SkyNet-T888` → [`t888.md`](../../результаты/модели/t888/фантастическая реализация/_index.md)
 
 ## Источники
 
@@ -51,4 +51,4 @@ id: SkyNet-Work-007
 
 ## Связанные произведения
 
-- См. тематический указатель: [`_индекс_произведений.md`](../_индекс_произведений.md)
+- См. тематический указатель: [`_индекс_произведений.md`](_список_произведений.md)

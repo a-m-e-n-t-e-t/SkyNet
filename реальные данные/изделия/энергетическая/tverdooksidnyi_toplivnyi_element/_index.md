@@ -61,6 +61,33 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
     суммарная_доля_массы: 0.36
     источники_частей:
       - часть_tverdooksidnyi_toplivnyi_element_manifold
+технологии_частей:
+  - часть: часть_tverdooksidnyi_toplivnyi_element_anode
+    технология: tape_casting
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: ni-ysz
+        роль: обрабатываемый
+  - часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
+    технология: tape_casting
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: 8ysz
+        роль: обрабатываемый
+  - часть: часть_tverdooksidnyi_toplivnyi_element_cathode
+    технология: molding_pad_casting
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: lsm_cathode
+        роль: обрабатываемый
+  - часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
+    технология: shtampovka_listovaya
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: crofer_22_apu
+        роль: обрабатываемый
+
+
 scaling_type: количественный
 соединители: []
 версия: реальная

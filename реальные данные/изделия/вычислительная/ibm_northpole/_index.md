@@ -8,7 +8,7 @@ id: izdelie_ibm_northpole
 подтип: AI_инференс_чип
 стандарты: 
   - IBM 2nm
-исследовательская_группа: ibm_research
+исследовательская_группа: group_ibm_research
 родитель: null
 дочерние_части:
   - часть_ibm_northpole_die
