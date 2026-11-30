@@ -1,0 +1,115 @@
+name: Взаимосвязи файлов — задачи на соизменения
+
+# Карта взаимосвязей базы знаний (алгоритмы/12_алгоритм_взаимосвязей.md):
+# изменение определённых файлов обязывает изменять другие — скрипты, шаблоны,
+# карточки частей, ссылающиеся карточки, сводные списки. Воркфлоу находит
+# ПРОПУЩЕННЫЕ соизменения и создаёт по ним задачи-issues с меткой
+# «взаимосвязь» (scripts/dependency_map.py + scripts/sync_dependency_issues.sh).
+#
+# Цикл жизни задачи (в отличие от постоянных трекеров issue-trackers.yml):
+#   • нарушена взаимосвязь → задача создана/переоткрыта с требованием
+#     «изменить Y, потому что изменён X»;
+#   • взаимосвязь восстановлена → задача закрывается автоматически с
+#     комментарием при ближайшей перепроверке.
+#
+# Режимы (scripts/dependency_map.py):
+#   • push в main — диф-режим: github.event.before → github.sha; правила
+#     R2/R6 (BOM изменённых карточек), R7 (шаблоны), R8–R10 (скрипты,
+#     requirements, переименования и их ссылающиеся файлы);
+#   • после завершения «Сводных списков — автогенерация» и «Карточки —
+#     соответствие шаблонам и автоисправление», по расписанию и вручную —
+#     режим состояния: свежесть 14 сводных списков (R1), целостность BOM
+#     базы (R2), воркфлоу → несуществующие скрипты (R8), перепроверка и
+#     закрытие открытых задач.
+#
+# Push от github-actions[bot] содержит [skip ci] и не запускает воркфлоу —
+# циклов нет. Повторные прогоны не отменяют друг друга: закрытия/обновления
+# задач должны ложиться по порядку.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 7 * * 1"          # понедельник 07:00 UTC
+  workflow_run:
+    workflows:
+      - "Сводные списки — автогенерация"
+      - "Карточки — соответствие шаблонам и автоисправление"
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'шаблоны/**'
+      - 'scripts/**'
+      - '.github/workflows/**'
+
+permissions:
+  issues: write
+  contents: read
+
+concurrency:
+  group: file-dependencies
+  cancel-in-progress: false
+
+jobs:
+  tasks:
+    name: dependency_map.py + задачи-issues
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout (полная история для диф-режима)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 + кэш pip
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+
+      - name: Установка зависимостей
+        run: pip install --requirement scripts/requirements.txt
+
+      - name: Маркеры открытых задач (для перепроверки и закрытия)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/deps"
+          gh issue list --repo "$GITHUB_REPOSITORY" \
+            --label "взаимосвязь" --state open \
+            --json body --limit 500 > "$RUNNER_TEMP/open_issues.json" || true
+          # маркер <!-- skynet-dep:КЛЮЧ --> из тела каждой открытой задачи
+          jq -r '.[].body // "" | scan("skynet-dep:(.+) -->") | .[0]' \
+            "$RUNNER_TEMP/open_issues.json" | sort -u > "$RUNNER_TEMP/keys.txt"
+          echo "==> Открытых задач взаимосвязей: $(wc -l < "$RUNNER_TEMP/keys.txt")"
+
+      - name: Анализ взаимосвязей (диф-режим / режим состояния)
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          MODE_ARGS=(--state)
+          if [[ "$EVENT" == "push" && -n "$BEFORE" && "$BEFORE" != "0000000000000000000000000000000000000000" ]] \
+             && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            MODE_ARGS=(--push "$BEFORE" "$SHA")
+            echo "==> Диф-режим: $BEFORE..$SHA"
+          else
+            echo "==> Режим состояния (событие: $EVENT)"
+          fi
+          python3 scripts/dependency_map.py "${MODE_ARGS[@]}" \
+            --open-keys "$RUNNER_TEMP/keys.txt" \
+            --out "$RUNNER_TEMP/deps"
+
+      - name: Синхронизация задач-issues (создать/обновить/переоткрыть/закрыть)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: bash scripts/sync_dependency_issues.sh "$RUNNER_TEMP/deps"
