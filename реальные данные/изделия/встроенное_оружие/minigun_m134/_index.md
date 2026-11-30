@@ -8,7 +8,7 @@ id: izdelie_minigun_m134
 подтип: прочее
 стандарты:
 - MIL-STD-810
-исследовательская_группа: general_dynamics
+исследовательская_группа: group_general_dynamics
 родитель: null
 дочерние_части:
 - часть_minigun_m134_stvolnyy_blok

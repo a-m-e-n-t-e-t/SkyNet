@@ -8,7 +8,7 @@ id: izdelie_marx_generator
 подтип: импульсный_генератор_Маркса
 стандарты:
 - IEEE C57.12.00
-исследовательская_группа: general_electric
+исследовательская_группа: group_general_electric
 родитель: null
 дочерние_части:
 - часть_marx_generator_bak_sf6

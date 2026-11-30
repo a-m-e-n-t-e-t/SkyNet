@@ -8,7 +8,7 @@ id: izdelie_emi-generator
 подтип: ЭМИ_генератор
 стандарты:
 - MIL-STD-461
-исследовательская_группа: lockheed_martin
+исследовательская_группа: group_lockheed_martin
 родитель: null
 дочерние_части:
 - часть_emi-generator_emi_generator_ekranirovannyy_korpus

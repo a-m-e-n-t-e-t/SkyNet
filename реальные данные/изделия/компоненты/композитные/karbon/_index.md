@@ -41,7 +41,7 @@ id: izdelie_karbon
       укладка: '12 слоёв plain weave T300-3K'
     применение: прототипные и серийные ламинаты, ремонтные накладки, оболочки
     источник_url: https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1036&context=mae_stures
-исследовательская_группа: 'Toray Industries (Torayca™ T300 — первое серийное высокопрочное PAN-волокно, выпущено в 1971 г.; >93 % C, Na+K следы)'
+исследовательская_группа: group_toray
 стандарты: ['ASTM D4018', 'ISO 10618']
 версия: реальная
 статус_реальности: real

@@ -8,7 +8,7 @@ id: izdelie_induktivnyi_nakopitel
 подтип: индуктивный_накопитель
 стандарты:
 - IEEE C57.16
-исследовательская_группа: general_electric
+исследовательская_группа: group_general_electric
 родитель: null
 дочерние_части:
 - часть_induktivnyi_nakopitel_kriostat

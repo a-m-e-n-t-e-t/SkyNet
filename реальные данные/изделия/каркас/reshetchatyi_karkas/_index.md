@@ -9,7 +9,7 @@ id: izdelie_reshetchatyi_karkas
 стандарты:
 - ASTM A36
 - ISO 630
-исследовательская_группа: boeing_lockheed
+исследовательская_группа: group_boeing_lockheed
 родитель: null
 дочерние_части:
 - часть_reshetchatyi_karkas_obshivka

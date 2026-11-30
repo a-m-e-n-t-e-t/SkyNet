@@ -8,7 +8,7 @@ id: izdelie_reversivnye_pelte
 подтип: реверсивный_модуль_Пельтье
 стандарты: 
   - JEDEC JESD47
-исследовательская_группа: ferrotec
+исследовательская_группа: group_ferrotec
 родитель: null
 дочерние_части:
   - часть_reversivnye_pelte_peltier_couples
@@ -45,6 +45,33 @@ id: izdelie_reversivnye_pelte
     суммарная_доля_массы: 0.16
     источники_частей:
       - часть_reversivnye_pelte_solder
+технологии_частей:
+  - часть: часть_reversivnye_pelte_peltier_couples
+    технология: vakuumnoe_spekanie
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: bi2te3
+        роль: обрабатываемый
+  - часть: часть_reversivnye_pelte_ceramic_top
+    технология: tape_casting
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: oksid_alyuminiya
+        роль: обрабатываемый
+  - часть: часть_reversivnye_pelte_electrodes
+    технология: galvanika
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: copper
+        роль: обрабатываемый
+  - часть: часть_reversivnye_pelte_solder
+    технология: payka_silovyh_kontaktov
+    доля_использования: 1.0
+    материалы_для_процесса:
+      - материал: splav_sn-pb
+        роль: соединяемый
+
+
 scaling_type: количественный
 соединители: []
 версия: реальная

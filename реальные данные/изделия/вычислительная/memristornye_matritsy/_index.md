@@ -7,7 +7,7 @@ id: izdelie_memristornye_matritsy
 подсистема: вычислительная
 подтип: memristor_массив
 стандарты: []
-исследовательская_группа: hp_labs
+исследовательская_группа: group_hp_labs
 родитель: null
 дочерние_части:
 - часть_memristornye_matritsy_crossbar

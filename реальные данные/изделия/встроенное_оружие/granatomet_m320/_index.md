@@ -8,7 +8,7 @@ id: izdelie_granatomet_m320
 подтип: прочее
 стандарты:
 - MIL-STD-810
-исследовательская_группа: general_dynamics
+исследовательская_группа: group_general_dynamics
 родитель: null
 дочерние_части:
 - часть_granatomet_m320_stvolnaya_gruppa

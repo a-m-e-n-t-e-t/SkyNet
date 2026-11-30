@@ -8,7 +8,7 @@ id: izdelie_intel_loihi_2
 подтип: нейроморфный_процессор
 стандарты: 
   - Intel 4 process
-исследовательская_группа: intel_labs
+исследовательская_группа: group_intel_labs
 родитель: null
 дочерние_части:
   - часть_intel_loihi_2_die

@@ -10,7 +10,7 @@ id: izdelie_asrg_v28_ии
 стандарты:
   - NASA-STD-8729.1
   - IEEE 1159 (power quality monitoring)
-исследовательская_группа: 'nasa_glenn (канон izdelie_asrg); ИИ-перепроектирование: 28 итераций v1→v28 (51 ошибка исправлена)'
+исследовательская_группа: nasa_glenn
 родитель: null
 дочерние_части:
   - часть_asrg_v28_ии_isotope
