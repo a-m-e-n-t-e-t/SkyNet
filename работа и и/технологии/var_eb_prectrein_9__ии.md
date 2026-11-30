@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_var_eb_prectrein_9_ii
+id: tekhnologia_var_eb_prectrein_9__ii
 тип: технология
 категория: обработка
 область_применения:

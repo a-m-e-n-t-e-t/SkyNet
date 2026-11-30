@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_vnedrenie_bi2te3_chipov_ii
+id: tekhnologia_vnedrenie_bi2te3_chipov__ii
 тип: технология
 категория: сборка
 область_применения:
