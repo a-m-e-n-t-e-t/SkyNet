@@ -45,6 +45,7 @@ scaling_type: количественный
 источник_url: https://patents.google.com/patent/CN112103513A/en
 источник_дата: 2026-11-05
 ---
+# часть_svintsovo-kislotnye_akb_anode
 
 ## Описание
 

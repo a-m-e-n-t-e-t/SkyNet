@@ -45,6 +45,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Automotive_battery
 источник_дата: 2026-11-05
 ---
+# часть_svintsovo-kislotnye_akb_terminal
 
 ## Описание
 
