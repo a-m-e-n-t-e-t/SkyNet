@@ -235,9 +235,6 @@ NASA ASC-e / SRSC — компактный свободнопоршневой д
 - Wilson, S. — Stirling Power Conversion for Lunar Applications, CLPS 2022 (NTRS 20220018129): DRPS SRSC 60 Вт, КПД 26 %, 3.6 кг: https://ntrs.nasa.gov/citations/20220018129 (проверено 2026-11-08)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

@@ -202,9 +202,6 @@ scaling_type: количественный
 - Murata GCJ21BR71H105MA01K — MLCC 0805, 1 мкФ ±20 %, 50 В, X7R, размеры 2.0±0.3×1.25±0.2×1.25±0.2 мм, внешний терминал 0.2–0.7 мм: https://www.tme.eu/rs/en/details/gcg21br71h105ma01k/mlcc-smd-capacitors/murata (проверено 2026-11-08)
 - Murata GCM21BR71H105MA03K (0805, 2.00×1.25 мм, толщина макс 1.45 мм — подтверждение предельной огибающей): https://www.digikey.com.br/en/products/detail/murata-electronics/GCM21BR71H105MA03K/10695904 (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

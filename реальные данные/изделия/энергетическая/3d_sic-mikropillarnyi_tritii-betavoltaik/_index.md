@@ -208,9 +208,6 @@ scaling_type: количественный
 - OSTI 4120857 (Pillinger, калориметрия трития 0.3240 Вт/г) — https://www.osti.gov/biblio/4120857
 - Wikipedia Tritium (удельная активность 9650 Ки/г = 3.57×10¹⁴ Бк/г) — https://en.wikipedia.org/wiki/Tritium
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

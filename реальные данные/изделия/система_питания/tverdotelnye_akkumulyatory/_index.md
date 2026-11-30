@@ -293,9 +293,6 @@ F15b: Σ тепла детей = 1.0 Вт = номинал родителя 1.0 
 - Abdellattif et al., 2025 — Electrochemical-thermal modeling of NMC811 (ohmic + активационные + концентрационные + энтропные источники тепла): https://www.sciencedirect.com/science/article/pii/S1452398125002512 (обращение 2026-11-07)
 - Bock et al., 2020 — Thermal Gradients with Sintered Solid State Electrolytes (перенапряжения рассеиваются как тепло): https://www.mdpi.com/1996-1073/13/1/253 (обращение 2026-11-07)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

@@ -117,9 +117,6 @@ Flat-face couplings ISO 16028
 - Faster Couplings, серия FFH (ISO 16028): расход 12-25 л/мин при dP 0.2 МПа (муфты 1/8″-1/4″) — https://www.fastercouplings.com/product-detail/ffh-3 (обращение 2026-11-08)
 - Parker FEM/FEC (ISO 16028, non-spill): расход до 50 gal/min, давление до 5000 psi — https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series (обращение 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

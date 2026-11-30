@@ -267,9 +267,6 @@ scaling_type: количественный
 - J. Wood, NASA/CR—2010-216750 (Sunpower FSP convertor — поршень/регенератор): https://ntrs.nasa.gov/api/citations/20100031133/downloads/20100031133.pdf (обращение 2026-11-08)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

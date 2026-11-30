@@ -226,9 +226,6 @@ scaling_type: количественный
 - Nozariasbmarz A. et al. — Bismuth Telluride Thermoelectrics with 8% Module Efficiency for Waste Heat Recovery, iScience 23 (2020), DOI 10.1016/j.isci.2020.101340: https://www.sciencedirect.com/science/article/pii/S2589004220305277 (проверено 2026-11-08)
 - TXL-127-25Q TEG 40×40 мм — 127 пар Bi2Te3, VOC 1.5 В / ISC 311 мА / PML 119 мВт @ ΔT=30 °C, до 125 °C: https://customthermoelectric.com/txl-127-25qteg-40-x-40mm.html (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

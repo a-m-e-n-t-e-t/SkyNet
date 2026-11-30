@@ -176,9 +176,6 @@ scaling_type: количественный
 - Analyzing Energy Consumption of Loihi 2 (arXiv 2408.16096) — потребление 1.55 Вт при 103.94 GOP/s/W: https://arxiv.org/html/2408.16096v1 (проверено 2026-11-08)
 - Frontgrade Gaisler GR740 Quad-core LEON4FT — радиационно-стойкий бортовой процессор, «very low power, < 3 W (core typical)» — класс-прецедент мощности радиационно-стойких вычислителей: https://www.gaisler.com/products/gr740 (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid

@@ -158,8 +158,6 @@ scaling_type: количественный
 - ToneCooling — Liquid Cold Plate Design Process (процессы: CNC machining, vacuum brazing, diffusion bonding, FSW): https://tonecooling.com/about-us/liquid-cold-plate-design-process (обращение 2026-11-10)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
----
-
 ## Декомпозиция
 
 ```mermaid

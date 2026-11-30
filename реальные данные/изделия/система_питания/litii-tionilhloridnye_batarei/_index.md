@@ -238,9 +238,6 @@ bobbin-элемента ≈ 3.3–3.4 В против ЭДС 3.6 В (пасси�
 - Tadiran TL-5903/TL-5930 (D, bobbin): Ø34.0×61.5 мм, 99 г, 19 Ач, 230 мА max cont — подтверждение габаритов/массы D-элемента: https://www.crazell.com/product/er34615-3-6v-19ah-size-d-battery-replace-tadiran-tlh-5903tl-5903 (проверено 2026-11-08)
 - EVE ER34615 (simpower, 100 г): подтверждение массы элемента 0.1 кг: https://www.simpower.co.nz/product/individual-cells-batteries/lithium-batteries/lithium-thionyl-chloride-batt/3-6v-d-19ah-lithium-thionyl-chloride-er34615-eve/ (проверено 2026-11-08)
 
----
-
-
 ## Декомпозиция
 
 ```mermaid
