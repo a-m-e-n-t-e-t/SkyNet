@@ -26,7 +26,7 @@ id: material_p_vdf-trfe-cfe
   membrane_film_element:
     марка: 'Плёночный электроактивный элемент в мембранных узлах изделия (часть_vodorodnye_toplivnye_elementy_membrane): гибкая диэлектрическая/электрострикционная плёнка'
     примечание: 'в дереве изделий используется как электроактивная плёнка мембранного узла; классические PEM-ионообменники (Nafion) — отдельный материал, не терполимер'
-исследовательская_группа: 'F. Bauer, E. Fousson (ISL Saint-Louis) и Q.M. Zhang (Penn State, ONR) — открытие класса 2002–2006; Arkema-Piezotech (F. Domingues Dos Santos) — промышленная марка RT; Lei Zhu (Case Western), Xin Chen et al. — тетраполимеры FA'
+исследовательская_группа: group_q_m_zhang
 стандарты: []
 версия: реальная
 статус_реальности: real

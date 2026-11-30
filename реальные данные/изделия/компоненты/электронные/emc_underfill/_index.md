@@ -22,7 +22,7 @@ id: izdelie_emc_underfill
   формовочный_компаунд:
     марка: 'EMC (epoxy molding compound), наполнение SiO₂ до 80–90 мас.% для lidless-пакетов'
     примечание: 'прессовая формовка вокруг кристалла; та же эпоксид-SiO₂ химия, более высокая вязкость и наполнение'
-исследовательская_группа: 'Yutaka Tsukada (IBM Japan, 1992) — капиллярный underfill для надёжного монтажа flip-chip на органическую подложку (процесс SBB); C.P. Wong и S.H. Shi (Georgia Institute of Technology) — первый патент на no-flow underfill, US 6,180,696 (2001); Sumitomo Bakelite (SUMIKON EME) — пионер класса эпоксидных формовочных компаундов (EMC) для корпусирования ИС'
+исследовательская_группа: group_ibm_research
 стандарты:
   - JEDEC J-STD-020 (классификация MSL/reflow)
   - JEDEC JESD22-A104 (термоциклирование)
