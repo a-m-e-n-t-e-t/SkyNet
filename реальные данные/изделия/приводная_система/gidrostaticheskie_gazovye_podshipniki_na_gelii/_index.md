@@ -8,7 +8,7 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
 подтип: прочее
 стандарты:
 - ISO 9001
-исследовательская_группа: various
+исследовательская_группа: null
 родитель: null
 дочерние_части:
 - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
@@ -64,7 +64,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.sciencedirect.com/topics/engineering/aerostatic-bearing; https://bentlybearings.com/restriction-and-compensation;
@@ -81,7 +81,7 @@ scaling_type: количественный
       https://en.wikipedia.org/wiki/Air_bearing
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
   технология: honing_plateau_finish

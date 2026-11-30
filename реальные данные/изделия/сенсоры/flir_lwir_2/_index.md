@@ -34,6 +34,10 @@ id: izdelie_flir_lwir_2
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 - часть: часть_flir_lwir_2_vue_tz20_kreplenie
   материал: al_6061-t6
   форма: фрезерованные плиты
@@ -85,7 +89,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://oem.flir.com/about/news/flir-systems-introduces-vue-tz20-dual-thermal-camera-drone-payload;
@@ -102,7 +106,7 @@ scaling_type: количественный
       https://www.apliter.com/wp-content/uploads/2021/11/Vue-TZ20-R-Datasheet-APLITER.pdf; https://www.irmarinetech.com/en/products/documents//26375VueTZ20-UserManual-US.pdf
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_flir_lwir_2_vue_tz20_uzkougolnyi_kanal
   технология: almaznoe_tochenie

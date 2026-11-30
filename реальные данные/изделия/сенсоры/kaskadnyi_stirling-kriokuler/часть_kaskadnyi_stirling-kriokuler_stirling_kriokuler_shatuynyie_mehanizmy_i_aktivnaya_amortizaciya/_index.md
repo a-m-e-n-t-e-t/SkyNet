@@ -21,6 +21,10 @@ id: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehani
   материал: fr4
   форма: мини-плата
   доля_массы: 0.35
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
   материал: silikon_40_50_shore_a
   форма: опоры
@@ -45,7 +49,7 @@ scaling_type: количественный
   факт_1: шатуны, упругие подвесы, виброизоляция, драйвер
   факт_2: резонансная частота/амплитуда
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/

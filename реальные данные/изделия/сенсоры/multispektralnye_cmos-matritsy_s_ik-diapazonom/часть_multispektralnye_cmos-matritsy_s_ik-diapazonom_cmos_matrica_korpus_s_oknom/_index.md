@@ -17,6 +17,10 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpu
   материал: alumina
   форма: корпус LCC/LGA
   доля_массы: 0.8
+  оптимальная_структура:
+    вариант_id: alumina-96-спечённая
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
   материал: quartz
   форма: оптическое окно
@@ -43,7 +47,7 @@ scaling_type: количественный
   факт_2: прозрачное в диапазоне 0,4–1,7 мкм
   факт_3: оценочно более 90 % массы упакованного сенсора
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.techinsights.com/products/pkg-2104-802; https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html

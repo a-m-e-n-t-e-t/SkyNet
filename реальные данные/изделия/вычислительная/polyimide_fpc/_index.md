@@ -8,7 +8,7 @@ id: izdelie_polyimide_fpc
 подтип: прочее
 стандарты:
 - ISO 9001
-исследовательская_группа: various
+исследовательская_группа: null
 родитель: null
 дочерние_части:
 - часть_polyimide_fpc_base_filmy
@@ -32,6 +32,10 @@ id: izdelie_polyimide_fpc
   материал: fr4
   форма: листовые вставки
   доля_массы: 0.07
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 технологии_частей:
 - часть: часть_polyimide_fpc_base_filmy
   технология: aktivnaya_matritsa
@@ -122,7 +126,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials; https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication;
@@ -139,7 +143,7 @@ scaling_type: количественный
       https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 ---
 
 # Изделие: Полиимидный гибкий печатный кабель (polyimide FPC)

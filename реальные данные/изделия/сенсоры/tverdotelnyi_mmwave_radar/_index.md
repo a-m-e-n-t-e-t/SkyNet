@@ -26,6 +26,10 @@ id: izdelie_tverdotelnyi_mmwave_radar
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.24
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom
   материал: pbt_gf30
   форма: детали литья под давлением
@@ -81,7 +85,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf;
@@ -98,7 +102,7 @@ scaling_type: количественный
       http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
   технология: fotolitografiya

@@ -8,7 +8,7 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
 подтип: прочее
 стандарты:
 - ISO 9001
-исследовательская_группа: various
+исследовательская_группа: null
 родитель: null
 дочерние_части:
 - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
@@ -64,7 +64,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
@@ -79,7 +79,7 @@ scaling_type: количественный
     url: https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70182; https://orbit.dtu.dk/files/174579101/ris_r_1286.pdf
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
   технология: gidrofobnoe_pokrytie
