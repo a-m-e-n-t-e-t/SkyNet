@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_zalivka_pcm_rt35_ii
+id: tekhnologia_zalivka_pcm_rt35__ii
 тип: технология
 категория: обработка
 область_применения:

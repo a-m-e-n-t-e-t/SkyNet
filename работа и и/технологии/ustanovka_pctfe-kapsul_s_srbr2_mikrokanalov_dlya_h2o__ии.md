@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_ustanovka_pctfe_kapsul_s_srbr2_ii
+id: tekhnologia_ustanovka_pctfe_kapsul_s_srbr2__ii
 тип: технология
 категория: сборка
 область_применения:

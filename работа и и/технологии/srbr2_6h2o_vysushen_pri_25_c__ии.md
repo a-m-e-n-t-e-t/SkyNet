@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_srbr2_6h2o_vysushen_pri_25_c_ii
+id: tekhnologia_srbr2_6h2o_vysushen_pri_25_c__ii
 тип: технология
 категория: обработка
 область_применения:

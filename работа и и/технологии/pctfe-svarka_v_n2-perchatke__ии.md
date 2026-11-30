@@ -1,5 +1,5 @@
 ---
-id: tekhnologia_pctfe_svarka_v_n2_perchatke_ii
+id: tekhnologia_pctfe_svarka_v_n2_perchatke__ii
 тип: технология
 категория: сборка
 область_применения:
