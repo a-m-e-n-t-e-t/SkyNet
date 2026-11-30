@@ -27,7 +27,7 @@ real_check:
 дочерние_части: []
 материалы_частей:
   - часть: часть_asrg_piston__ii
-    материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
+    материал: ti-6al-4v_legirovannyi_3_5_mas_tantala__ии
     доля_массы: 1.0
 scaling_type: количественный
 соединители: []

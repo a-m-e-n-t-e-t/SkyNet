@@ -173,7 +173,7 @@ DOE Isotope Program (США), освоенное капсулирование. �
   (вариант: `amo2-spechennaya-keramika`, кермет с графитовой матрицей —
   [kompozit_amo2_v_grafitovoi_matritse_ии](../../работа и и/материалы/kompozit_amo2_v_grafitovoi_matritse_ии.md))
 - `izdelie_zeno_power_am-241` — радиоизотопная батарея на Am-241 (Zeno Power)
-- ИИ-материал `kompozit_amo2_v_grafitovoi_matritse_ii` — кермет AmO₂/графит
+- ИИ-материал `kompozit_amo2_v_grafitovoi_matritse__ии` — кермет AmO₂/графит
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
