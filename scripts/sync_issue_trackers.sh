@@ -12,7 +12,16 @@
 #
 # Использование: scripts/sync_issue_trackers.sh <каталог_с_tracker-N.md_и_manifest.json>
 # Окружение: GH_TOKEN, GITHUB_REPOSITORY (в Actions задаются автоматически).
+#
+# Надёжность метки (инцидент 2026-11-30 в sync_dependency_issues.sh): метка
+# «трекер» тоже создавалась с подавлением ошибок — при сбое gh label все
+# создания трекеров валились бы. Теперь — scripts/lib_labels.sh ensure_label
+# (gh → REST-резерв, без метки скрипт не продолжает).
 set -euo pipefail
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=lib_labels.sh
+source "$SCRIPT_DIR/lib_labels.sh"
 
 OUT_DIR="${1:?укажите каталог с tracker-N.md и manifest.json}"
 REPO="${GITHUB_REPOSITORY:?нужен GITHUB_REPOSITORY}"
@@ -22,14 +31,8 @@ LABEL_COLOR="5319E7"
 
 echo "==> Репозиторий: $REPO; отчёты: $OUT_DIR"
 
-# ── 1. метка «трекер» ────────────────────────────────────────────────────────
-if gh label create "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
-     --color "$LABEL_COLOR" 2>/dev/null; then
-  echo "==> Метка «$LABEL» создана"
-else
-  gh label edit "$LABEL" --repo "$REPO" --description "$LABEL_DESC" \
-    --color "$LABEL_COLOR" 2>/dev/null || true
-fi
+# ── 1. метка «трекер» (без неё создание трекеров гарантированно падает) ──
+ensure_label "$LABEL" "$LABEL_DESC" "$LABEL_COLOR"
 
 # ── 2. существующие issues с меткой (любого состояния) ──────────────────────
 : "${RUNNER_TEMP:=/tmp}"          # локальный запуск без Actions
@@ -61,7 +64,10 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
   # 3б. создать / переоткрыть / обновить
   if [[ -z "$NUMBER" ]]; then
     URL=$(gh issue create --repo "$REPO" --title "$TITLE" \
-      --body-file "$BODY" --label "$LABEL")
+      --body-file "$BODY" --label "$LABEL" 2>&1) || {
+      echo "::error::трекер $N ($MARKER) не создан: ${URL:0:300}"
+      continue
+    }
     NUMBER="${URL##*/}"
     echo "==> Трекер $N ($MARKER): создан issue #$NUMBER — $TITLE"
   else
