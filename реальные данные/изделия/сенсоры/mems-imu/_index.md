@@ -34,6 +34,10 @@ id: izdelie_mems-imu
   материал: fr4
   форма: многослойные печатные платы
   доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 - часть: часть_mems-imu_mems_imu_korpus
   материал: kovar
   форма: штампованная крышка
@@ -77,7 +81,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec;
@@ -94,7 +98,7 @@ scaling_type: количественный
       https://www.eetimes.com/teardown-compares-combo-sensors/
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_mems-imu_mems_imu_giroskop_kristall
   технология: mems_tehnologia

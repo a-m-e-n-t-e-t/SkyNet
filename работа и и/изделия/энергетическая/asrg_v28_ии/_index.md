@@ -64,7 +64,7 @@ id: izdelie_asrg_v28_ии
       - материал: copper
         роль: обрабатываемый
   - часть: часть_asrg_v28_ии_piston
-    технология: var_eb_prectrein_9
+    технология: var_eb_prectrein_9_ии
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala_ii
@@ -207,7 +207,7 @@ real_check:
     - часть: часть_asrg_v28_ии_housing
       предел: Al 6061-T6 габарит ≤ 800×500×500 мм (литейный предел)
 дата_создания: '2026-11-07'
-дата_обновления: '2026-11-28'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_url: https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf
 источник_дата: '2026-11-28'

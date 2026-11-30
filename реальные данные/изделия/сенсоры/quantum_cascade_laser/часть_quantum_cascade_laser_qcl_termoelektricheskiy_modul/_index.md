@@ -21,6 +21,10 @@ id: часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
   материал: alumina
   форма: керамика
   доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: alumina-96-спечённая
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    источник_обоснования: web_search
 - часть: часть_quantum_cascade_laser_qcl_termoelektricheskiy_modul
   материал: copper
   форма: пайка
@@ -46,7 +50,7 @@ scaling_type: количественный
   факт_2: '5'
   факт_3: температурная, ~0,1 нм/K
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.alpeslasers.ch/wp-content/uploads/2024/10/manual_v3.2.11.pdf

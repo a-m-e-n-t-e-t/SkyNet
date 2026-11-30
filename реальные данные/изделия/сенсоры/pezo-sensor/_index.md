@@ -25,6 +25,10 @@ id: izdelie_pezo-sensor
   материал: fr4
   форма: мини-плата
   доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
+    источник_обоснования: web_search
 - часть: часть_pezo-sensor_pezo_sensor_korpus_316l
   материал: ss_316l
   форма: точёный корпус
@@ -75,7 +79,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.pcb.com/resources/technical-information/introduction-to-industrial-accelerometers;
@@ -92,7 +96,7 @@ scaling_type: количественный
       https://www.pcb.com/contentStore/docs/pcb_corporate/vibration/products/manuals/320c15.pdf
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
   технология: mems_tehnologia

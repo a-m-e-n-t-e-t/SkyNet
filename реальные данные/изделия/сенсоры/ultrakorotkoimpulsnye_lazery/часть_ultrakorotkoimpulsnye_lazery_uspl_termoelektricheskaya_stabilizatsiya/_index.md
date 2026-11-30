@@ -21,6 +21,10 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizat
   материал: alumina
   форма: керамика
   доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: alumina-96-спечённая
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
   материал: copper
   форма: пайка
@@ -45,7 +49,7 @@ scaling_type: количественный
   факт_1: TEC + PID
   факт_2: стабилизация оптической длины резонатора
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.laseratwork.com/products/hummingbird-1030; https://mediphotonic.com/hummingbird-1030.html

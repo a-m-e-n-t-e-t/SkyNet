@@ -8,7 +8,7 @@ id: izdelie_elastomernyh_dempferah
 подтип: прочее
 стандарты:
 - ISO 9001
-исследовательская_группа: various
+исследовательская_группа: null
 родитель: null
 дочерние_части:
 - часть_elastomernyh_dempferah_elastomernyi_massiv
@@ -64,7 +64,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators; https://www.elastoproxy.com/center-bonded-rubber-mounts;
@@ -81,7 +81,7 @@ scaling_type: количественный
       https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
     дата: '2026-11-29'
   создано: *id001
-  обновлено: '2026-11-29'
+  обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_elastomernyh_dempferah_elastomernyi_massiv
   технология: lite_pod_davleniem

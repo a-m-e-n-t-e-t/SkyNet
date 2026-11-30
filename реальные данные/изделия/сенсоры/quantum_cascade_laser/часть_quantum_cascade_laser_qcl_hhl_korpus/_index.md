@@ -25,6 +25,10 @@ id: часть_quantum_cascade_laser_qcl_hhl_korpus
   материал: alumina
   форма: керамика
   доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: alumina-96-спечённая
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
+    источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
 версия: реальная
@@ -48,7 +52,7 @@ scaling_type: количественный
   факт_3: винты М3 к плоскому радиатору
   факт_4: hermetically sealed
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: 2026-11-30
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 источник_url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package
