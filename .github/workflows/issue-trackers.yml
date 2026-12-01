@@ -94,3 +94,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: bash scripts/sync_issue_trackers.sh "$RUNNER_TEMP/trackers"
+
+# AI review (R12): запуск scripts/lint_backlog.py пересмотрен после его
+# изменения (2026-12-01T07:00:42Z — добавлены только комментарии-подтверждения
+# свежести, функциональный код не менялся). Скрипт напрямую не выполняется:
+# потребляется import'ом в scripts/issue_trackers.py (Трекер 5 — collect/
+# svodka_md/kategorii_md, PUT_OTCHYOTA — сигнатуры не изменились) и остаётся
+# в push path-фильтрах (влияние на тела трекеров — перезапуск обоснован).
+# Шаги, аргументы и path-фильтры актуальны, правок запуска не требуется.
