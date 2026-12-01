@@ -48,7 +48,13 @@ import sync_materials as sm  # noqa: E402
 import lint_backlog  # noqa: E402 — категории линт-долга (Трекер 5)
 import check_cards as cc  # noqa: E402 — load_fm_dupes: дубли YAML-ключей в read_fm
 
-TODAY = _dt.date.today().isoformat()
+# дата-время последнего обновления трекера: в теле issue — полностью,
+# в имени GitHub-метки — короткий вариант (серия «трекер обновлён …»);
+# UTC — как и все расписания воркфлоу, разница с локальным временем не важна
+NOW = _dt.datetime.now(_dt.timezone.utc)
+TODAY = NOW.date().isoformat()
+METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
+METKA_LABEL = NOW.strftime("трекер обновлён %Y-%m-%d %H:%MZ")
 GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
 TOP = 25                      # строк в детальном списке по умолчанию
 
@@ -324,17 +330,18 @@ def table(headers: list[str], rows: list[list]) -> str:
 
 
 def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
-    """Шапка тела issue: маркер, назначение, правила ведения."""
+    """Шапка тела issue: маркер, назначение, метка обновления, правила ведения."""
     lines = [
         f"<!-- skynet-tracker:{nomer} -->",
         "",
         f"> **{opisanie}**",
         "> Постоянный трекер базы знаний: обновляется автоматически, вручную не закрывается.",
+        f"> **Последнее обновление:** {METKA_OTCHETA}",
         "",
         "**Правила ведения** (чтобы воркфлоу находил этот issue):",
         *["- " + p for p in pravila],
         "",
-        f"_Отчёт сформирован `scripts/issue_trackers.py` {TODAY}; "
+        f"_Отчёт сформирован `scripts/issue_trackers.py` {METKA_OTCHETA}; "
         f"обновляется воркфлоу «Трекеры базы — постоянные issues» "
         f"(пуш карточек в main, понедельник 06:00 UTC, ручной запуск)._",
         "",
@@ -345,6 +352,7 @@ def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
 PRAVILA = [
     "не закрывать и не переименовывать issue — воркфлоу пересоздаст его заново;",
     "не снимать метку «трекер» (защита от close-all-issues);",
+    "метка «трекер обновлён …» — дата-время последнего обновления, ставится автоматикой при каждом прогоне (сняли — вернётся при следующем);",
     "обсуждение — в комментариях; тело перезаписывается автоматически;",
     "починили карточку — изменения попадут в отчёт при следующем запуске воркфлоу.",
 ]
@@ -1262,6 +1270,7 @@ def main() -> int:
             (outdir / f"tracker-{n}.md").write_text(body, encoding="utf-8")
             manifest[str(n)] = {"id": n, "slug": t["slug"], "title": t["title"],
                                 "marker": f"skynet-tracker:{n}",
+                                "обновлено_метка": METKA_LABEL,
                                 "bytes": len(body.encode("utf-8"))}
             print(f"трекер {n} ({t['slug']}): {len(body)} символов", file=sys.stderr)
         (outdir / "manifest.json").write_text(

@@ -59,7 +59,13 @@ import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
 
-TODAY = _dt.date.today().isoformat()
+# дата-время последнего обновления задачи: в теле — полностью, в имени
+# GitHub-метки — короткий вариант (серия «задача обновлена …»; метку ставит
+# sync_dependency_issues.sh — см. updated.txt); UTC, как расписания воркфлоу
+NOW = _dt.datetime.now(_dt.timezone.utc)
+TODAY = NOW.date().isoformat()
+METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
+METKA_LABEL = NOW.strftime("задача обновлена %Y-%m-%d %H:%MZ")
 GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
 MAX_TASKS = 25                # задачи за один прогон (антифлуд; остальное — в след.)
 TOP_FILES = 15                # файлов в списке задачи
@@ -296,7 +302,7 @@ class Narushenie:
             f"## {self.kategoriya} — {self.title}",
             "",
             f"**Важность:** {self.vazhnost} · **Категория:** {self.kategoriya} "
-            f"· обновлено: {TODAY}",
+            f"· **последнее обновление:** {METKA_OTCHETA}",
             "",
             "### Почему задача возникла (взаимосвязь)",
             "",
@@ -942,6 +948,9 @@ def vgruzit(nar: list[Narushenie], out: pathlib.Path) -> None:
                            "file": f.name}
     (out / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    # метка даты-времени последнего обновления для sync_dependency_issues.sh
+    # (серия «задача обновлена …» — то же время, что в телах задач)
+    (out / "updated.txt").write_text(METKA_LABEL + "\n", encoding="utf-8")
     obrez = len(nar) - min(len(nar), MAX_TASKS)
     print(f"==> Задач сформировано: {len(nar)}"
           + (f" (выгружено {MAX_TASKS}, отложено {obrez} — в следующие прогоны)"

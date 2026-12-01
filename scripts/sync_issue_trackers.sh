@@ -6,6 +6,13 @@
 #   • issue закрыт        → переоткрыть и закрепить (трекеры незакрываемые);
 #   • issue открыт        → обновить тело (если изменилось), закрепить.
 #
+# Метка даты-времени последнего обновления: на каждом трекере — GitHub-метка
+# «трекер обновлён ГГГГ-ММ-ДД ЧЧ:ММZ» (UTC, из manifest.json «обновлено_метка»;
+# то же время — в теле «Последнее обновление: …»); у каждого прогона — своя
+# метка, устаревшие метки серии удаляются в конце (refresh_update_label/
+# cleanup_update_labels, lib_labels.sh). Дата-время обновления видно в
+# списке issues, не открывая трекер.
+#
 # Трекер ищется по маркеру <!-- skynet-tracker:N --> в теле (заголовок можно
 # менять), затем — по названию. Issues с меткой «трекер» исключены из
 # close-all-issues.yml.
@@ -33,6 +40,17 @@ echo "==> Репозиторий: $REPO; отчёты: $OUT_DIR"
 
 # ── 1. метка «трекер» (без неё создание трекеров гарантированно падает) ──
 ensure_label "$LABEL" "$LABEL_DESC" "$LABEL_COLOR"
+
+# ── 1а. метка даты-времени последнего обновления (серия «трекер обновлён …») ──
+UPD_LABEL="$(jq -r '[.[]."обновлено_метка"][0] // empty' "$OUT_DIR/manifest.json")"
+if [[ -n "$UPD_LABEL" ]]; then
+  ensure_label "$UPD_LABEL" \
+    "Дата-время последнего обновления трекера (автоматика issue-trackers.yml)" \
+    "1D76DB"
+  echo "==> Метка последнего обновления: $UPD_LABEL"
+else
+  echo "::warning::в manifest.json нет «обновлено_метка» — метка обновления не ставится"
+fi
 
 # ── 2. существующие issues с меткой (любого состояния) ──────────────────────
 : "${RUNNER_TEMP:=/tmp}"          # локальный запуск без Actions
@@ -70,6 +88,9 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
     }
     NUMBER="${URL##*/}"
     echo "==> Трекер $N ($MARKER): создан issue #$NUMBER — $TITLE"
+    if [[ -n "${UPD_LABEL:-}" ]]; then
+      refresh_update_label "$NUMBER" "$UPD_LABEL" "трекер обновлён"
+    fi
   else
     STATE=$(jq -r --arg n "$NUMBER" '.[] | select(.number == ($n|tonumber)) | .state' \
       "$ISSUES_JSON")
@@ -89,6 +110,10 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
     else
       echo "==> Трекер $N ($MARKER): issue #$NUMBER уже актуален"
     fi
+    # метка даты-времени последнего обновления — на каждом трекере, всегда
+    if [[ -n "${UPD_LABEL:-}" ]]; then
+      refresh_update_label "$NUMBER" "$UPD_LABEL" "трекер обновлён"
+    fi
   fi
 
   # 3в. закрепить через GraphQL pinIssue (REST-эндпоинта закрепления нет);
@@ -107,3 +132,8 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
 done
 
 echo "==> Готово: трекеров обработано — $(jq 'length' "$OUT_DIR/manifest.json")"
+
+# ── 4. устаревшие метки серии обновления — удалить из репозитория ──
+if [[ -n "${UPD_LABEL:-}" ]]; then
+  cleanup_update_labels "$UPD_LABEL" "трекер обновлён"
+fi
