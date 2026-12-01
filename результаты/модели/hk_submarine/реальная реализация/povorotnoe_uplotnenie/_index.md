@@ -32,21 +32,18 @@ id: izdelie_povorotnoe_uplotnenie
     материалы_для_процесса:
       - материал: ptfe
         роль: обрабатываемый
-технологии_частей:
   - часть: часть_povorotnoe_uplotnenie_housing
     технология: frezervanie_chpu
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: aluminum
         роль: обрабатываемый
-технологии_частей:
   - часть: часть_povorotnoe_uplotnenie_connectors
     технология: tokarnaya_obrabotka_chpu
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: al_6061-t6
         роль: обрабатываемый
-технологии_частей:
   - часть: часть_povorotnoe_uplotnenie_mounting
     технология: frezervanie_chpu
     доля_использования: 1.0

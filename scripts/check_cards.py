@@ -51,6 +51,43 @@ import sys
 
 import yaml
 
+
+# ── дубли YAML-ключей: safe_load молча берёт ПОСЛЕДНЕЕ вхождение —  
+#    значения первых теряются без следа (инцидент «замаскированных проблем»:
+#    108 дублей технологии_частей в копиях реализаций — 3/4 записей молча
+#    терялись). Загрузчик с подсчётом дублей на каждом уровне отображений.
+class _DupeKeyLoader(yaml.SafeLoader):
+    """SafeLoader, собирающий дубли ключей (данные — как у safe_load)."""
+    def __init__(self, *a, **kw):
+        self.dup_keys: list[str] = []
+        super().__init__(*a, **kw)
+
+
+def _construct_mapping_no_dupes(loader, node, deep=False):
+    seen: set = set()
+    for k_node, _ in node.value:
+        key = loader.construct_object(k_node, deep=deep)
+        if key in seen:
+            loader.dup_keys.append(str(key))
+        else:
+            seen.add(key)
+    return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+
+_DupeKeyLoader.add_constructor(
+    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_mapping_no_dupes)
+
+
+def load_fm_dupes(text: str):
+    """front matter → (данные, [дубли ключей]); данные — как у safe_load."""
+    loader = _DupeKeyLoader(text)
+    try:
+        data = loader.get_single_data()
+    finally:
+        loader.dispose()
+    return data, loader.dup_keys
+
+
 # ─────────────────────────── enum'ы (синхронизированы с шаблонами) ───────────────────────────
 
 KLASSY_MATERIALOV = ["металл", "сплав", "керамика", "полупроводник", "полимер",
@@ -301,15 +338,24 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
     date_fixes = frontmatter_date_fixes(lines, close_i)
     fixes.extend(f"{rel}: {d}" for d in date_fixes)
 
-    # 4. YAML front matter
+    # 4. YAML front matter (+ дубли ключей: парсер молча берёт последний —
+    #    значения первых теряются, это ошибка данных, а не формат)
     try:
-        data = yaml.safe_load("\n".join(lines[1:close_i]))
+        data, dup_keys = load_fm_dupes("\n".join(lines[1:close_i]))
     except yaml.YAMLError as exc:
         errors.append(f"{tag}: YAML front matter не парсится: {str(exc).splitlines()[0]}")
         return changed
     if not isinstance(data, dict):
         errors.append(f"{tag}: front matter — не словарь")
         return changed
+    if dup_keys:
+        po = {}
+        for k in dup_keys:
+            po[k] = po.get(k, 0) + 1
+        spisok = ", ".join(f"«{k}» × {n}" for k, n in sorted(po.items()))
+        errors.append(f"{tag}: дубликат YAML-ключа — {spisok} (парсер молча берёт "
+                      "последнее вхождение, значения остальных теряются; "
+                      "одноимённые блоки слить в один список/блок)")
 
     # 5. обновлено ← создано (в памяти всегда; если создано тоже нет — ошибка ниже)
     meta = data.get("метаданные")
@@ -319,7 +365,7 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
             fixes.append(f"{rel}: {ins}")
             # вставка внутри front matter сдвинула закрывающий «---» на строку вниз
             try:
-                data = yaml.safe_load("\n".join(lines[1:close_i + 1]))
+                data, _dup = load_fm_dupes("\n".join(lines[1:close_i + 1]))
                 meta = data.get("метаданные")
             except yaml.YAMLError:
                 pass  # вставка не могла сломать YAML (простая строка «ключ: значение»)
@@ -335,10 +381,25 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
     kind = card["kind"]
 
     cid = data.get("id")
-    # для сквозных проверок (уникальность id, ссылки обёрток §12.7)
+    # для сквозных проверок (уникальность id, ссылки обёрток §12.7, F62 вариант_id)
     card["id"] = str(cid) if cid else ""
     card["предок"] = str(data.get("предок") or "")
     card["предок_путь"] = str(data.get("предок_путь") or "")
+    # F62: варианты материала (для проверки ссылок оптимальная_структура.вариант_id)
+    if kind == "материал" and isinstance(data.get("структурные_варианты"), list):
+        card["варианты"] = {str(v.get("id")) for v in data["структурные_варианты"]
+                            if isinstance(v, dict) and v.get("id")}
+    # F62: ссылки BOM «материал + вариант_id» (резолвятся в cross_check_errors)
+    if data.get("материалы_частей") and isinstance(data["материалы_частей"], list):
+        refs = []
+        for x in data["материалы_частей"]:
+            if not isinstance(x, dict):
+                continue
+            opt = x.get("оптимальная_структура")
+            if isinstance(opt, dict) and opt.get("вариант_id") and x.get("материал"):
+                refs.append((str(x["материал"]), str(opt["вариант_id"])))
+        if refs:
+            card["_f62"] = refs
     if not cid or not str(cid).strip():
         errors.append(f"{tag}: нет поля id")
     elif re.search(r"[\s<>]", str(cid)):
@@ -404,10 +465,18 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
             if len(osn) != 1:
                 errors.append(f"{tag}: основных вариантов (основной: да) должно быть ровно 1, "
                               f"найдено {len(osn)}")
+            bad_variants = {str(v.get("вариант")) for v in sv
+                             if str(v.get("вариант")) not in VARIANTY_STRUKTUR}
+            for bv in sorted(bad_variants):
+                # все невалидные значения (не только первое — без «лукового
+                # подавления»: fix первого не должен вскрывать следующий)
+                errors.append(f"{tag}: вариант {bv!r} вне enum (14 значений, v10.1)")
             for v in sv:
-                if str(v.get("вариант")) not in VARIANTY_STRUKTUR:
-                    errors.append(f"{tag}: вариант {v.get('вариант')!r} вне enum (14 значений, v10.1)")
-                    break
+                eco = v.get("экономика")
+                if eco is not None and not isinstance(eco, dict):
+                    errors.append(f"{tag}: экономика варианта {v.get('id')!r} — блок "
+                                  "(цена_usd_kg/форма_поставки/условия_цены), "
+                                  f"а не значение: {str(eco)[:60]!r}")
             if len({str(v.get("id")) for v in sv}) != len(sv):
                 errors.append(f"{tag}: id вариантов структурных_вариантов не уникальны")
             # моно↔поли (алгоритм 01, Этап 2): пара ВЗАИМНАЯ — при любом из вариантов
@@ -562,8 +631,11 @@ def cross_check_errors(cards: list[dict], root: pathlib.Path) -> list[str]:
       результаты/модели/<модель>/<тип> реализация/<имя>/_index.md с сохранением
       id (заявленный дизайн ведомости реализаций, см. Трекер 0 в
       issue_trackers.py — «Копии реализаций моделей (штатный механизм, не
-      ошибка)»): ошибка — только несколько оригиналов с одним id;
-    • §12.7: предок и предок_путь обёртки существуют в базе.
+      ошибка)»: ошибка — только несколько оригиналов с одним id;
+    • §12.7: предок и предок_путь обёртки существуют в базе;
+    • F62: оптимальная_структура.вариант_id из материалы_частей указывает
+      на существующий вариант указанного материала (иначе ссылка гниёт
+      молча — при переименовании варианта в карточке материала).
     """
     errors: list[str] = []
 
@@ -601,6 +673,29 @@ def cross_check_errors(cards: list[dict], root: pathlib.Path) -> list[str]:
             # остальные — <имя>.md
             if not f.is_file() and not (d / "_index.md").is_file():
                 errors.append(f"{rel}: предок_путь «{pput}» — файл не существует (§12.7)")
+
+    # F62: вариант_id резолвится в варианты материала
+    def _stem(ref: str) -> str:
+        s = re.sub(r"^(material|tekhnologia|standart)_", "", str(ref or ""))
+        return s.replace("-", "_").lower()
+
+    po_stemu: dict[str, set[str]] = {}
+    for card in cards:
+        if card.get("kind") == "материал" and card.get("варианты"):
+            po_stemu[card["path"].stem] = card["варианты"]
+            cid = card.get("id") or ""
+            if cid:
+                po_stemu[_stem(cid)] = card["варианты"]
+    for card in cards:
+        for mat_ref, vid in card.get("_f62") or []:
+            vary = po_stemu.get(_stem(mat_ref))
+            if vary is None:
+                continue  # висячий материал — зона Трекера 3, не дубль ошибки
+            if vid not in vary:
+                rel = str(card["path"].relative_to(root))
+                errors.append(f"{rel}: оптимальная_структура.вариант_id «{vid}» "
+                              f"не найден в вариантах материала «{mat_ref}» "
+                              f"(доступны: {', '.join(sorted(vary)[:5])}…) (F62)")
     return errors
 
 
