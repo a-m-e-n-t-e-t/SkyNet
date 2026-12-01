@@ -1,7 +1,7 @@
 ---
 id: material_socl2_lialcl4_electrolit
 тип: материал
-класс: прочее                # уточнено (MP-6): раствор LiAlCl₄ в тионилхлориде — жидкий электролит, вне enum
+класс: электролит                # было: прочее; уточнено (MP-6): раствор LiAlCl₄ в тионилхлориде — жидкий электролит, вне enum
 химический_состав: 'Раствор LiAlCl₄ ~1.5 М в тионилхлориде SOCl₂'
 структурные_варианты:
 - id: socl2_lialcl4_electrolit-аморфный
@@ -124,7 +124,7 @@ id: material_socl2_lialcl4_electrolit
     url: 'https://tadiranbatteries.de/lithium-thionyl-chloride'
     проверено: '2026-11-05'
   создано: '2026-11-05'
-  обновлено: '2026-12-01'
+  обновлено: 2026-12-01
 ---
 # socl2_lialcl4_electrolit
 
