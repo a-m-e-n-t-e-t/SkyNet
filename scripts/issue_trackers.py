@@ -46,6 +46,7 @@ import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
 import lint_backlog  # noqa: E402 — категории линт-долга (Трекер 5)
+import check_cards as cc  # noqa: E402 — load_fm_dupes: дубли YAML-ключей в read_fm
 
 TODAY = _dt.date.today().isoformat()
 GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
@@ -73,7 +74,12 @@ STUB_STATUSES = {"пустой_шаблон", "заглушка"}  # незап�
 
 # ─────────────────────────── разбор базы ───────────────────────────
 def read_fm(path: pathlib.Path):
-    """front matter карточки; (None, причина) при повреждении."""
+    """front matter карточки; (None, причина) при повреждении.
+
+    Дубли YAML-ключей — повреждение (PyYAML молча берёт последнее вхождение,
+    значения первых теряются — см. категорию I линт-долга): такие файлы
+    попадают в broken и не индексируются, пока дубли не устранены.
+    """
     try:
         text = path.read_text(encoding="utf-8")
     except OSError as e:
@@ -84,7 +90,16 @@ def read_fm(path: pathlib.Path):
     for i in range(1, len(lines)):
         if lines[i].strip() == "---":
             try:
-                return yaml.safe_load("\n".join(lines[1:i])) or {}, None
+                fm, dups = cc.load_fm_dupes("\n".join(lines[1:i]))
+                if dups:
+                    po: dict[str, int] = {}
+                    for k in dups:
+                        po[k] = po.get(k, 0) + 1
+                    spisok = ", ".join(f"«{k}» × {n}" for k, n in sorted(po.items()))
+                    return None, (f"дубликат YAML-ключа — {spisok} (парсер молча "
+                                  "берёт последнее вхождение, значения остальных "
+                                  "теряются; категория I линт-долга)")
+                return fm or {}, None
             except yaml.YAMLError as e:
                 return None, f"YAML не парсится: {str(e).splitlines()[0]}"
     return None, "нет закрывающего «---»"
@@ -238,6 +253,57 @@ def mono_bez_poly(fm: dict) -> bool:
     poly = any(str(v.get("вариант")) == "поликристаллический"
                and str(v.get("существует")) in ("да", "нет") for v in sv)
     return mono and not poly
+
+
+# ── «замаскированные» проблемы данных вариантов (зонд 2026-12-01) ──
+# служебные ключи варианта — не данные (метка варианта, а не свойства)
+VARIANT_NAMED_KEYS = {"id", "вариант", "основной", "существует", "описание",
+                      "комментарий", "обоснование", "название",
+                      "сравнение_структур"}
+
+
+def variant_bez_dannyh(v: dict) -> bool:
+    """Вариант «существует: да» без блоков данных: авто-вариант из
+    кристаллическая_структура (batch F5) с описанием «поля варианта —
+    заполнить при верификации»; данные остались на уровне карточки,
+    миграция в вариант не выполнена."""
+    if str(v.get("существует")) != "да":
+        return False
+    return not any(k for k in v if k not in VARIANT_NAMED_KEYS)
+
+
+def variant_bez_ceny(v: dict) -> bool:
+    """Экономика варианта без цены (цена_usd_kg null/отсутствует)."""
+    eco = v.get("экономика")
+    return not (isinstance(eco, dict)
+                and str(eco.get("цена_usd_kg")) not in ("None", "null", ""))
+
+
+def schisla(v) -> int:
+    """Число числовых значений в структуре (рекурсивно; bool не в счёт)."""
+    n = 0
+    if isinstance(v, dict):
+        for x in v.values():
+            n += schisla(x)
+    elif isinstance(v, list):
+        for x in v:
+            n += schisla(x)
+    elif isinstance(v, (int, float)) and not isinstance(v, bool):
+        n += 1
+    return n
+
+
+def material_bez_chisel(fm: dict) -> bool:
+    """В карточке и всех вариантах нет ни одного числа — только качественные
+    данные («числа к следующему циклу», прецедент EPO-TEK 301-2)."""
+    if schisla(fm.get("основные") or {}):
+        return False
+    for v in fm.get("структурные_варианты") or []:
+        if not isinstance(v, dict):
+            continue
+        if schisla(v):
+            return False
+    return True
 
 
 def clip(rows: list, n: int = TOP, what: str = "позиций") -> list[str]:
@@ -443,6 +509,21 @@ def build_1(b: Baza) -> str:
     kl = Counter(str(c["fm"].get("класс") or "—") for c in real)
     bez_mono = [c for c in real if poly_bez_mono(c["fm"])]
     bez_poly = [c for c in real if mono_bez_poly(c["fm"])]
+    avto_var = sum(1 for c in real
+                   for v in c["fm"].get("структурные_варианты") or []
+                   if isinstance(v, dict) and variant_bez_dannyh(v))
+    kachestv = sum(1 for c in real
+                   if status_of(c["fm"]) not in STUB_STATUSES
+                   and status_of(c["fm"]) != "" and material_bez_chisel(c["fm"]))
+    bez_tseny = sum(1 for c in real
+                    for v in c["fm"].get("структурные_варианты") or []
+                    if isinstance(v, dict) and variant_bez_ceny(v))
+    vse_var = sum(1 for c in real
+                  for v in c["fm"].get("структурные_варианты") or []
+                  if isinstance(v, dict))
+    trev_gruppy = sum(1 for c in real
+                      if str(c["fm"].get("исследовательская_группа") or "")
+                      == "требует_верификации")
 
     parts.append("## Сводка\n")
     parts.append(table(
@@ -453,6 +534,11 @@ def build_1(b: Baza) -> str:
          ["Незаполненные (пустой_шаблон + заглушка)", len(nezapoln)],
          ["Пара моно↔поли без ответа (алгоритм 01)",
           f"поли без моно — {len(bez_mono)}; моно без поли — {len(bez_poly)}"],
+         ["Варианты без блоков данных (авто-варианты F5)", avto_var],
+         ["Только качественные данные (без чисел)", kachestv],
+         ["Варианты без цены (экономика.цена_usd_kg)",
+          f"{bez_tseny} из {vse_var}"],
+         ["исследовательская_группа: требует_верификации", trev_gruppy],
          ["Извлечено / верифицировано / оптимизировано",
           f"{st.get('извлечено', 0)} / {st.get('верифицировано', 0)} / "
           f"{st.get('оптимизировано', 0)}"]]))
@@ -513,6 +599,105 @@ def build_1(b: Baza) -> str:
     parts.append("## Заполненные без химического состава\n")
     parts.append("\n".join(clip(rows4, 15, "материалов")) if rows4
                  else "Состав указан у всех заполненных карточек.")
+    parts.append("")
+
+    # ── верификация статусов (извлечено → верифицировано) ──
+    izvlecheny = [c for c in real if status_of(c["fm"]) == "извлечено"]
+    parts.append("## Верификация: извлечено → верифицировано\n")
+    parts.append(
+        "Заполненные материалы со статусом `извлечено` — данные собраны из "
+        "первого источника, но не сверены со вторым независимым (источник ≠ "
+        "производитель/справочник). Верификация (`метаданные.статус` → "
+        "`верифицировано`) — смена статуса только после сверки; заодно "
+        "заполняются числа качественных карточек и цены вариантов (разделы "
+        "ниже). Выполнять по `алгоритмы/00_универсальный_алгоритм.md` (этапы "
+        "верификации) и `алгоритмы/01_алгоритм_материала.md`.\n")
+    parts.append(f"Ожидают верификации: **{len(izvlecheny)} из {len(real)}**.\n")
+    parts.append("\n".join(clip([f"- `{c['path'].stem}`" for c in izvlecheny],
+                                15, "материалов")))
+    parts.append("")
+
+    # ── варианты без блоков данных (авто-варианты) ──
+    avto = []
+    for c in real:
+        for v in c["fm"].get("структурные_варианты") or []:
+            if isinstance(v, dict) and variant_bez_dannyh(v):
+                avto.append((c["path"].stem, str(v.get("id") or v.get("вариант"))))
+                break
+    parts.append("## Варианты без блоков данных (авто-варианты — заполнить при верификации)\n")
+    parts.append(
+        "Вариант с `существует: да`, но без блоков свойств (описание вида "
+        "«поля варианта — заполнить при верификации»): авто-варианты, созданные "
+        "при закрытии F5 из `кристаллическая_структура`; данные остались на "
+        "уровне карточки (`основные` и др.), миграция в вариант не выполнена. "
+        "Заполнить блоки варианта по данным карточки и источникам — "
+        "`алгоритмы/01_алгоритм_материала.md` (структурные_варианты — Этап 2).\n")
+    parts.append(f"Материалов с такими вариантами: **{len(avto)}**.\n")
+    parts.append("\n".join(clip([f"- `{s}` → `{v}`" for s, v in avto],
+                                15, "материалов")))
+    parts.append("")
+
+    # ── только качественные данные (числа — к следующему циклу) ──
+    kach = [c for c in real
+            if status_of(c["fm"]) not in STUB_STATUSES
+            and status_of(c["fm"]) != ""
+            and material_bez_chisel(c["fm"])]
+    parts.append("## Только качественные данные — числа к следующему циклу\n")
+    parts.append(
+        "Заполненные карточки без единого числового значения (ни в `основных`, "
+        "ни в вариантах): качественные описания есть, числа (свойства, цены) "
+        "отложены — прецедент EPO-TEK 301-2. Заполнить числа по datasheet'ам "
+        "производителей — `алгоритмы/01_алгоритм_материала.md` (источники и "
+        "свойства; null только с обоснованием «нет в источнике»).\n")
+    parts.append(f"Карточек без чисел: **{len(kach)}**.\n")
+    parts.append("\n".join(clip([f"- `{c['path'].stem}`" for c in kach],
+                                15, "материалов")))
+    parts.append("")
+
+    # ── экономика: варианты без цены ──
+    bez_ceny, eco_str = [], []
+    vsego_var = 0
+    for c in real:
+        for v in c["fm"].get("структурные_варианты") or []:
+            if not isinstance(v, dict):
+                continue
+            vsego_var += 1
+            if variant_bez_ceny(v):
+                bez_ceny.append((c["path"].stem, str(v.get("id") or "")))
+            eco = v.get("экономика")
+            if eco is not None and not isinstance(eco, dict):
+                eco_str.append((c["path"].stem, str(eco)[:50]))
+    parts.append("## Экономика вариантов: без цены (цена_usd_kg = null)\n")
+    parts.append(
+        "Цена (`экономика.цена_usd_kg`) указывается для каждого структурного "
+        "варианта отдельно — моно и поли формы, волокно/плёнка/порошок стоят "
+        "по-разному (правило карточки материала). null допустим только с "
+        "обоснованием в `условия_цены` (розница/опт различаются на порядки — "
+        "прецедент alumina). Заполнять по прайсам производителей — "
+        "`алгоритмы/01_алгоритм_материала.md` (экономика варианта).\n")
+    parts.append(f"Вариантов без цены: **{len(bez_ceny)} из {vsego_var}**"
+                 + (f"; экономика не блоком (строка вместо полей): "
+                    f"**{len(eco_str)}** — ошибка check_cards (категория D)"
+                    if eco_str else "") + ".\n")
+    parts.append("\n".join(clip([f"- `{s}` → `{v}`" for s, v in bez_ceny],
+                                15, "вариантов")))
+    parts.append("")
+
+    # ── исследовательская_группа: требует_верификации ──
+    gruppy_trev = [c for c in real
+                   if str(c["fm"].get("исследовательская_группа") or "")
+                   == "требует_верификации"]
+    parts.append("## исследовательская_группа: требует_верификации\n")
+    parts.append(
+        "Материалы с группой-заглушкой `требует_верификации`: производитель "
+        "не установлен. Определить по источникам карточки (веб-поиск марки/"
+        "datasheet) и сослаться на существующую группу "
+        "(`реальные данные/исследовательские_группы/`), создать карточку группы "
+        "по `алгоритмы/07_алгоритм_исследовательской_группы.md` или заменить "
+        "на `null`, если источник — энциклопедический (Wikipedia и т.п.).\n")
+    parts.append(f"Карточек с заглушкой: **{len(gruppy_trev)}**.\n")
+    parts.append("\n".join(clip([f"- `{c['path'].stem}`" for c in gruppy_trev],
+                                15, "материалов")))
     parts.append("")
 
     # ── пара моно↔поли: вариант без ответа о втором (алгоритм 01, Этап 2) ──
@@ -636,7 +821,8 @@ def build_2(b: Baza) -> str:
 
     # оптимальная_структура (F62)
     bez_f62, f62_vsego = [], 0
-    for c in izd:
+    nechisl_doli = []
+    for c in izd + sborki:
         mf = c["fm"].get("материалы_частей") or []
         if not mf:
             continue
@@ -646,6 +832,16 @@ def build_2(b: Baza) -> str:
         f62_vsego += len(mf)
         if n_bad:
             bez_f62.append((c["id"], n_bad, len(mf)))
+        # доля_массы должна парситься числом — иначе сумма её молча
+        # пропускает и изделие выпадает из проверки «норма ≈ 1.0»
+        for x in mf:
+            d = x.get("доля_массы")
+            if d in (None, "", "null"):
+                continue
+            try:
+                float(d)
+            except (TypeError, ValueError):
+                nechisl_doli.append((c["id"], d))
     bez_f62.sort(key=lambda x: -x[1])
     n_bad_vsego = sum(x[1] for x in bez_f62)
     parts.append("## Связь «часть → структурный вариант материала» (F62)\n")
@@ -657,6 +853,56 @@ def build_2(b: Baza) -> str:
     parts.append("\n".join(clip(
         [f"- `{i}` — {nb} из {n} записей" for i, nb, n in bez_f62], 15,
         "изделий")) if bez_f62 else "Все записи ссылаются на вариант структуры.")
+    parts.append("")
+
+    # вариант_id резолвится в варианты материала (раньше не проверялось —
+    # переименование варианта гнило молча)
+    vary_po_stemu: dict[str, set[str]] = {}
+    for c in b.zone("реальные данные/материалы"):
+        ids_var = {str(v.get("id")) for v in c["fm"].get("структурные_варианты")
+                   or [] if isinstance(v, dict) and v.get("id")}
+        if ids_var:
+            vary_po_stemu[c["path"].stem] = ids_var
+    visyachie_f62 = []
+    for c in izd + sborki:
+        for x in c["fm"].get("материалы_частей") or []:
+            if not isinstance(x, dict):
+                continue
+            opt = x.get("оптимальная_структура")
+            mat = str(x.get("материал") or "")
+            vid = str((opt or {}).get("вариант_id") or "")
+            if not vid or not mat:
+                continue
+            stem = sm.ref_to_stem(mat)
+            vary = vary_po_stemu.get(sm.resolve_alias(stem))
+            if vary is not None and vid not in vary:
+                visyachie_f62.append((c["id"], mat, vid))
+    parts.append("## вариант_id резолвится в варианты материала (F62, висячие)\n")
+    parts.append(
+        "`оптимальная_структура.вариант_id` должна указывать на существующий "
+        "вариант из `структурные_варианты` карточки материала — иначе ссылка "
+        "гниёт молча (при переименовании варианта в карточке материала). "
+        "Проверяет `check_cards.py` (ошибка, категория D линт-долга); здесь — "
+        "список для контроля. Чинить по `алгоритмы/02_алгоритм_изделия.md` "
+        "(материалы_частей → оптимальная_структура).\n")
+    parts.append(f"Висячих вариант_id: **{len(visyachie_f62)}**.\n")
+    parts.append("\n".join(clip(
+        [f"- `{i}`: `{m}` → `{v}`" for i, m, v in visyachie_f62], 15, "ссылок"))
+        if visyachie_f62 else "Все вариант_id указывают на существующие варианты.")
+    parts.append("")
+
+    # доля_массы — числом (иначе молча выпадает из суммы)
+    parts.append("## доля_массы — числом (не молча выпадает из суммы)\n")
+    parts.append(
+        "Нечисловая `доля_массы` (строка с текстом/единицами) молча "
+        "пропускается суммой долей — изделие выпадает из проверки "
+        "«норма ≈ 1.0», недоучёт не виден. Значение — число (0.0–1.0), "
+        "пояснения — в соседние поля записи (`алгоритмы/02_алгоритм_изделия.md`, "
+        "BOM).\n")
+    parts.append(f"Нечисловых долей: **{len(nechisl_doli)}**.\n")
+    parts.append("\n".join(clip(
+        [f"- `{i}`: {d!r}" for i, d in nechisl_doli], 15, "записей"))
+        if nechisl_doli else "Все доли массы — числа.")
     parts.append("")
 
     # наследуемые материалы
