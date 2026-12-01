@@ -51,6 +51,20 @@ echo "==> Репозиторий: $REPO; каталог задач: $OUT_DIR"
 # ── 1. метка «взаимосвязь» (без неё создание задач гарантированно падает) ──
 ensure_label "$LABEL" "$LABEL_DESC" "$LABEL_COLOR"
 
+# ── 1а. метка даты-времени последнего обновления задач ────────────────────
+# серия «задача обновлена …» (updated.txt пишет scripts/dependency_map.py,
+# то же время — в телах задач «последнее обновление: …»); у каждого прогона —
+# своя метка, устаревшие серии удаляются в конце (lib_labels.sh).
+UPD_LABEL="$(head -n1 "$OUT_DIR/updated.txt" 2>/dev/null || true)"
+if [[ -n "$UPD_LABEL" ]]; then
+  ensure_label "$UPD_LABEL" \
+    "Дата-время последнего обновления задачи (автоматика file-dependencies.yml)" \
+    "1D76DB"
+  echo "==> Метка последнего обновления: $UPD_LABEL"
+else
+  echo "::warning::$OUT_DIR/updated.txt нет — метка обновления не ставится"
+fi
+
 # ── 2. существующие issues: открытые (ВСЕ) + закрытые с меткой ─────────────
 # Гонка индекса метки 2026-11-30: свежесозданный task с меткой НЕ Виден в
 # листинге по метке первые секунды — повторный прогон (workflow_run-ы ложатся
@@ -109,6 +123,9 @@ while IFS= read -r KEY; do
       continue
     }
     echo "==> Задача создана #${URL##*/}: $TITLE"
+    if [[ -n "${UPD_LABEL:-}" ]]; then
+      refresh_update_label "${URL##*/}" "$UPD_LABEL" "задача обновлена"
+    fi
   else
     STATE=$(jq -r --arg n "$NUMBER" \
       '.[] | select(.number == ($n|tonumber)) | .state' "$ISSUES_JSON")
@@ -125,6 +142,10 @@ while IFS= read -r KEY; do
       else
         echo "::warning::не удалось обновить тело задачи #$NUMBER"
       fi
+    fi
+    # метка даты-времени последнего обновления — на каждой задаче, всегда
+    if [[ -n "${UPD_LABEL:-}" ]]; then
+      refresh_update_label "$NUMBER" "$UPD_LABEL" "задача обновлена"
     fi
   fi
 done < <(jq -r 'keys[]' "$OUT_DIR/manifest.json")
@@ -180,4 +201,10 @@ if [[ "$NEUDACHI" -gt 0 ]]; then
   echo "::error::операций с отказами: $NEUDACHI — синхронизация завершена с ошибками"
   exit 1
 fi
+
+# ── 5. устаревшие метки серии обновления — удалить из репозитория ──
+if [[ -n "${UPD_LABEL:-}" ]]; then
+  cleanup_update_labels "$UPD_LABEL" "задача обновлена"
+fi
+
 echo "==> Синхронизация задач завершена без отказов."

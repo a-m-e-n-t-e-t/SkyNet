@@ -71,3 +71,46 @@ ensure_label() {
        "${out:0:300}; REST POST=$code; ответ REST: $(head -c 400 "$tmp")"
   return 1
 }
+
+# ── метка даты-времени последнего обновления ───────────────────────────────
+# Серии меток: «трекер обновлён …» (issue-trackers.yml) и «задача обновлена …»
+# (file-dependencies.yml) — раздельные префиксы, чтобы параллельные прогоны
+# двух воркфлоу не удаляли метки друг друга. Имя метки = серия + время UTC;
+# устаревшие метки серии удаляются из репозитория после прогона.
+
+# refresh_update_label <номер issue> <метка> <серия>
+#   Снять устаревшие метки серии с issue и поставить текущую.
+#   Метка должна быть создана заранее (ensure_label); отказы — ::warning,
+#   шаг синхронизации не валят (метка информационная, дата-время есть и в теле).
+refresh_update_label() {
+  local number="$1" label="$2" series="$3"
+  local old
+  while IFS= read -r old; do
+    [[ -z "$old" ]] && continue
+    gh issue edit "$number" --repo "$GITHUB_REPOSITORY" \
+      --remove-label "$old" >/dev/null 2>&1 \
+      || echo "::warning::не снята устаревшая метка «$old» с #$number"
+  done < <(gh issue view "$number" --repo "$GITHUB_REPOSITORY" \
+             --json labels -q '.labels[].name' 2>/dev/null \
+             | grep -F -- "$series" | grep -vF -- "$label" || true)
+  gh issue edit "$number" --repo "$GITHUB_REPOSITORY" \
+    --add-label "$label" >/dev/null 2>&1 \
+    || echo "::warning::не поставлена метка «$label» на #$number"
+}
+
+# cleanup_update_labels <текущая метка> <серия>
+#   Удалить из репозитория устаревшие метки серии (все, кроме текущей).
+cleanup_update_labels() {
+  local current="$1" series="$2"
+  local lb
+  while IFS= read -r lb; do
+    [[ -z "$lb" ]] && continue
+    if gh label delete "$lb" --repo "$GITHUB_REPOSITORY" --yes >/dev/null 2>&1; then
+      echo "==> Удалена устаревшая метка серии «$series»: $lb"
+    else
+      echo "::warning::не удалена устаревшая метка «$lb»"
+    fi
+  done < <(gh label list --repo "$GITHUB_REPOSITORY" --limit 500 \
+             --json name -q '.[].name' 2>/dev/null \
+             | grep -F -- "$series" | grep -vF -- "$current" || true)
+}
