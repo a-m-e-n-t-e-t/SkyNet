@@ -107,13 +107,14 @@ id: material_mgo_barier
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: null
-  статус: извлечено
+  статус: 'верифицировано'
   источник:
     тип: 'веб_поиск'
-    url: 'https://dspace.mit.edu/server/api/core/bitstreams/815cb4c2-7170-43fa-8145-42a0b1b5ac2e/content'
+    url: 'https://en.wikipedia.org/wiki/Magnesium_oxide'
+    проверено: '2026-12-02'
     дата: '2026-11-29'
   создано: '2026-11-29'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # mgo_barier
 

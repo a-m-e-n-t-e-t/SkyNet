@@ -123,15 +123,15 @@ id: material_ysz_electrolyte
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация (zz-zirconia, preciseceramic, wikipedia)'
-    url: 'https://en.zz-zirconia.com/8ysz-yttria-stabilized-zirconia-properties-applications-selection-guide'
-    проверено: '2026-11-10'
+    url: 'https://iris.unimore.it/retrieve/fa440ad2-e8c4-4040-85ff-8fd775780b9b/Thermal%20conductivity%20and%20micromechanical%20properties%20of%20plasma-sprayed%20yttria-stabilized%20zirconia%20thermal%20barrier%20coatings.pdf'
+    проверено: '2026-12-02'
   создано: '2026-11-09'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # ysz_electrolyte
 
