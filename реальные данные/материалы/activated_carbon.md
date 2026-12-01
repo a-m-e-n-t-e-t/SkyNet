@@ -73,9 +73,9 @@ id: material_activated_carbon
     биоповреждения: высокая
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
+    цена_usd_kg: 1.69
     форма_поставки: гранулы
-    условия_цены: null
+    условия_цены: 'угольный гранулят GAC: 1688 USD/т (Китай, Q2 2026, Tanke Chemical); кокосовый 2900–4500 USD/т'
   источник_url: 'https://en.wikipedia.org/wiki/Activated_carbon'
 - id: acf-uglerodnoe-volokno
   вариант: аморфный

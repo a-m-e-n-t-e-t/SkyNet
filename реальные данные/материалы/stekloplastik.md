@@ -47,9 +47,9 @@ id: material_stekloplastik
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 3.0
+    форма_поставки: профили/листы/обтекатели
+    условия_цены: 'FRP/GFRP: 3–6 USD/kg (GTOFRP, 2025)'
   источник_url: https://jivialcomposite.com/blog/gfrp-material-properties-uses
 исследовательская_группа: null
 метаданные:

@@ -47,9 +47,9 @@ id: material_silikon_20_30_shore_a
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 4.08
+    форма_поставки: компаунд/эластомер
+    условия_цены: 'глобальная средняя силиконовой резины: 4.08 USD/kg (Q4 2025, Expert Market Research)'
   источник_url: https://www.shinetsusilicones.com/elastomer.aspx?ID=KE-2090-30A/B
 исследовательская_группа: null
 метаданные:

@@ -47,9 +47,9 @@ id: material_gallinstan
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 350
+    форма_поставки: флаконы/капсулы
+    условия_цены: 'Galinstan: ~350 USD/kg (Китай, начало 2025, Custom Rare Metal); розница 1 кг ~499 USD (RotoMetals)'
   источник_url: 'https://en.wikipedia.org/wiki/Galinstan'
 
 вариант_структуры: liquid_eutectic

@@ -47,9 +47,9 @@ id: material_borosilikatnoe_steklo
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 3.2
+    форма_поставки: лист/трубы
+    условия_цены: 'высокоборосиликатное стекло: 3200 USD/т средняя (Grand Research Store, 2025)'
   источник_url: https://www.pgo-online.com/intl/borofloat.html
 исследовательская_группа: null
 метаданные:
