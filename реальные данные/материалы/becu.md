@@ -46,9 +46,9 @@ id: material_becu
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 18
+    форма_поставки: пруток/проволока C17200
+    условия_цены: 'пруток C17200: 18–30 USD/kg (Alibaba, MOQ 50 кг, 2026); 15–35 (Made-in-China, MOQ 5 кг)'
   источник_url: 'https://en.wikipedia.org/wiki/Beryllium_copper'
 
 - id: becu-монокристаллический

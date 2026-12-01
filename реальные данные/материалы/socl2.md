@@ -47,9 +47,9 @@ id: material_socl2
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 2.3
+    форма_поставки: бочки 300 кг (99.9 %)
+    условия_цены: 'промышленный 99.9 %: 2–2.6 USD/kg FOB (Echemi, КНР, 2026)'
   источник_url: 'https://en.wikipedia.org/wiki/Thionyl_chloride'
 
 вариант_структуры: liquid_molecular_socl2

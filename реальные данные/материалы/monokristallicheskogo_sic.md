@@ -48,8 +48,8 @@ id: material_monokristallicheskogo_sic
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: подложки (ваферы) 100–200 мм
+    условия_цены: 'полупроводниковые подложки: цена за ваферу (поштучная номенклатура), товарной цены за кг нет'
   источник_url: 'https://en.wikipedia.org/wiki/Silicon_carbide'
 
 - id: monokristallicheskogo_sic-поликристаллический

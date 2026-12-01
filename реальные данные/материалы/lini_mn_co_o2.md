@@ -47,9 +47,9 @@ id: material_lini_mn_co_o2
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 22.5
+    форма_поставки: катодный порошок (NMC)
+    условия_цены: 'Cathode Active Material NMC: 22.5 USD/kg (Argonne National Lab, GPRA 2025); исследовательские партии 85–381 (Fuel Cell Store / MSE Supplies)'
   источник_url: https://www.researchgate.net/figure/SEM-micrographs-of-hot-pressed-NMC-a-Polished-surface-and-b-freshly-fractured_fig2_325975791
 
 - id: lini_mn_co_o2-монокристаллический

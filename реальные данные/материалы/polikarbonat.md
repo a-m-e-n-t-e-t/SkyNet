@@ -47,9 +47,9 @@ id: material_polikarbonat
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 3.3
+    форма_поставки: гранулат/лист
+    условия_цены: 'Северная Америка: 3.3 USD/kg (IMARC, 2025); Индия Q4 2025: 1.89 (Expert Market Research)'
   источник_url: https://upmold.com/wp-content/uploads/data-sheet/PC-Makrolon-2407.pdf
 исследовательская_группа: null
 метаданные:

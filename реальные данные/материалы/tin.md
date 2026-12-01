@@ -46,9 +46,9 @@ id: material_tin
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 18.7
+    форма_поставки: слитки/пруток
+    условия_цены: 'Wikipedia, Prices of chemical elements: 18.7 USD/kg (Preismonitor, 2019)'
   источник_url: null
 
 - id: tin-монокристаллический

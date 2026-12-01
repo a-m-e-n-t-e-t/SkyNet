@@ -47,9 +47,9 @@ id: material_ysz_electrolyte
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 179
+    форма_поставки: порошок/подложки электролита
+    условия_цены: '8 mol% YSZ порошок superfine: 179 USD/kg за 1 кг (Inframat, 2026); fine grade 237 USD/kg (Fuel Cell Store)'
   источник_url: 'https://en.zz-zirconia.com/8ysz-yttria-stabilized-zirconia-properties-applications-selection-guide'
 
 вариант_структуры: кубический_флюорит_поликристалл_8mol_Y2O3

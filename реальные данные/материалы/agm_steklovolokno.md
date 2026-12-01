@@ -75,9 +75,9 @@ id: material_agm_steklovolokno
     биоповреждения: высокая
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
+    цена_usd_kg: 2.4
     форма_поставки: нетканое полотно (рулон)
-    условия_цены: null
+    условия_цены: 'AGM-сепаратор: 2.40–3.00 USD/kg (Made-in-China, MOQ 3 т, 2026)'
   источник_url: 'https://entek.com/wp-content/uploads/2022/04/ENTEK-AGM-Flyer-2022-A4.pdf'
 применения_структур:
   separator_vrla:

@@ -46,9 +46,9 @@ id: material_copper_alloy
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 15
+    форма_поставки: пруток/плита C18150
+    условия_цены: 'пруток C18150: 15 USD/kg при ≥1 т, 20 при 100–999 кг (Made-in-China, 2026)'
   источник_url: 'https://en.wikipedia.org/wiki/Copper_chromium_zirconium'
 
 - id: copper_alloy-монокристаллический

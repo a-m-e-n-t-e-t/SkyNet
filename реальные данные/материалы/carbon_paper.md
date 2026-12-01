@@ -75,7 +75,7 @@ id: material_carbon_paper
   экономика:
     цена_usd_kg: null
     форма_поставки: лист (GDL с MPL)
-    условия_цены: null
+    условия_цены: 'листовая номенклатура ГДС топливных элементов: цена за лист 10×10–20×20 см (упаковки 118–375 USD), товарной цены за кг нет'
   источник_url: 'http://en.scimaterials.cn/ProDetail.aspx?ProId=597'
 применения_структур:
   gdl_vozdushnogo_katoda:

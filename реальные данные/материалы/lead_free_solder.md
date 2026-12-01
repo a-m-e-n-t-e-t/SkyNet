@@ -47,9 +47,9 @@ id: material_lead_free_solder
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 201
+    форма_поставки: пруток/бар SAC305
+    условия_цены: 'SAC305, партия 25 фунтов: 201 USD/kg (Metal Shipper, 2026); проволока с флюсом ~264 (SMT Supplies)'
   источник_url: 'https://www.kester.com/downloads?Command=Core_Download&EntryId=45147'
 - id: lead_free_solder-монокристаллический
   вариант: монокристаллический

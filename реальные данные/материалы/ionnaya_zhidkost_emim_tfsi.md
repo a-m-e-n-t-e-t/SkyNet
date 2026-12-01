@@ -47,9 +47,9 @@ id: material_ionnaya_zhidkost_emim_tfsi
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 435
+    форма_поставки: 'флаконы/бочки (>98 %)'
+    условия_цены: '1720 PLN/кг ≈ 435 USD/kg (Sigma-Aldrich, фасовка 1 кг, 2026); промышленные объёмы (Proionic) ниже'
   источник_url: 'https://www.proionic.com/product/1-ethyl-3-methylimidazolium-bistrifluoromethylsulfonylimide-electro'
 
 вариант_структуры: room_temperature_ionic_liquid
