@@ -279,10 +279,23 @@ def variant_bez_dannyh(v: dict) -> bool:
 
 
 def variant_bez_ceny(v: dict) -> bool:
-    """Экономика варианта без цены (цена_usd_kg null/отсутствует)."""
+    """Экономика существующего варианта без цены и без обоснования null.
+
+    Справочные варианты «существует: нет» ценой не обязаны — форма не
+    производится (справочный ответ пары моно↔поли), требовать цену
+    бессмысленно. null у существующего варианта допустим только с
+    обоснованием в `условия_цены` — правило раздела «Экономика»
+    (прецедент alumina); безусловный null — долг."""
+    if v.get("существует") == "нет":
+        return False
     eco = v.get("экономика")
-    return not (isinstance(eco, dict)
-                and str(eco.get("цена_usd_kg")) not in ("None", "null", ""))
+    if isinstance(eco, dict):
+        if str(eco.get("цена_usd_kg")) not in ("None", "null", ""):
+            return False
+        usl = str(eco.get("условия_цены") or "").strip()
+        if usl and usl not in ("None", "null"):
+            return False
+    return True
 
 
 def schisla(v) -> int:
@@ -528,7 +541,7 @@ def build_1(b: Baza) -> str:
                     if isinstance(v, dict) and variant_bez_ceny(v))
     vse_var = sum(1 for c in real
                   for v in c["fm"].get("структурные_варианты") or []
-                  if isinstance(v, dict))
+                  if isinstance(v, dict) and v.get("существует") != "нет")
     trev_gruppy = sum(1 for c in real
                       if str(c["fm"].get("исследовательская_группа") or "")
                       == "требует_верификации")
@@ -544,7 +557,7 @@ def build_1(b: Baza) -> str:
           f"поли без моно — {len(bez_mono)}; моно без поли — {len(bez_poly)}"],
          ["Варианты без блоков данных (авто-варианты F5)", avto_var],
          ["Только качественные данные (без чисел)", kachestv],
-         ["Варианты без цены (экономика.цена_usd_kg)",
+         ["Варианты без цены без обоснования (существует: да)",
           f"{bez_tseny} из {vse_var}"],
          ["исследовательская_группа: требует_верификации", trev_gruppy],
          ["Извлечено / верифицировано / оптимизировано",
@@ -662,14 +675,18 @@ def build_1(b: Baza) -> str:
                                 15, "материалов")))
     parts.append("")
 
-    # ── экономика: варианты без цены ──
+    # ── экономика: варианты без цены (правило раздела: без цены И без
+    #    обоснования; справочные «существует: нет» не считаются) ──
     bez_ceny, eco_str = [], []
     vsego_var = 0
+    vsego_sush = 0
     for c in real:
         for v in c["fm"].get("структурные_варианты") or []:
             if not isinstance(v, dict):
                 continue
             vsego_var += 1
+            if v.get("существует") != "нет":
+                vsego_sush += 1
             if variant_bez_ceny(v):
                 bez_ceny.append((c["path"].stem, str(v.get("id") or "")))
             eco = v.get("экономика")
@@ -683,7 +700,11 @@ def build_1(b: Baza) -> str:
         "обоснованием в `условия_цены` (розница/опт различаются на порядки — "
         "прецедент alumina). Заполнять по прайсам производителей — "
         "`алгоритмы/01_алгоритм_материала.md` (экономика варианта).\n")
-    parts.append(f"Вариантов без цены: **{len(bez_ceny)} из {vsego_var}**"
+    parts.append(
+        "Считаются существующие варианты (`существует: да`) с null без "
+        "обоснования: справочные «существует: нет» ценой не обязаны (форма "
+        "не производится), обоснованный null — допустим.\n")
+    parts.append(f"Вариантов без цены: **{len(bez_ceny)} из {vsego_sush} существующих**"
                  + (f"; экономика не блоком (строка вместо полей): "
                     f"**{len(eco_str)}** — ошибка check_cards (категория D)"
                     if eco_str else "") + ".\n")
