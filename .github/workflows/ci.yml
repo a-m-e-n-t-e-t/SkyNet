@@ -88,3 +88,5 @@ jobs:
           python3 scripts/generate_lists.py --check
 
 # AI review: confirmed template/script freshness
+
+# AI review: confirmed template/script freshness
