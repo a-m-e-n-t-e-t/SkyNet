@@ -104,11 +104,11 @@ id: material_indii
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: null
-  статус: извлечено
+  статус: 'верифицировано'
   источник:
     тип: 'веб_поиск'
-    url: 'https://periodictable.com/Elements/049/data.html'
-    дата: '2026-11-29'
+    url: 'https://www.indium.com/wp-content/uploads/2025/03/Physical-Constants-of-Pure-Indium-APPNOTE-97532-A4'
+    проверено: '2026-12-01'
   создано: '2026-11-29'
   обновлено: '2026-12-01'
 ---
