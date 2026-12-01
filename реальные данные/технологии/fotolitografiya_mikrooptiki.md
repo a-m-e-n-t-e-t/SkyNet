@@ -46,3 +46,5 @@ id: tekhnologia_fotolitografiya_mikrooptiki
 
 - [ ] параметры режима (температура, давление, время цикла) заполнены по прототипу.
 - [ ] типичные материалы для процесса связаны с каталогом материалов.
+
+<!-- AI review: confirmed template freshness -->

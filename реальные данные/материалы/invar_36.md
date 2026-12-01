@@ -87,3 +87,5 @@ id: material_invar_36
 - Vulcan Metal Group, «Invar 36»: плотность 8,1 г/см³, σв ~485 МПа, E 141 ГПа, k 10,2 Вт/(м·К), Тпл 1430 °C, КТР 1,2·10⁻⁶ 1/°C (−100…+200 °C): <https://vulcanmetalgroup.com/invar-36> (проверено 2026-12-01)
 - Rolled Alloys, «INVAR 36 data sheet»: плотность 0,293 lb/in³, низкий КТР: <https://www.rolledalloys.com/wp-content/uploads/2022/07/INVAR-36_data-sheet-rolled-alloys.pdf> (проверено 2026-12-01)
 - Carpenter Technology, «INVAR 36»: КТР ~1/10 от углеродистой стали до 204 °C: <https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

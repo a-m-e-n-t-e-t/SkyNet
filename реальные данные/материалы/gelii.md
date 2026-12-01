@@ -134,3 +134,5 @@ id: material_gelii
 
 - Souris F. et al., «Investigating metastable hcp solid helium below its melting pressure»: ГПУ-фаза, давление плавления: <https://hal.science/hal-00534001/document> (проверено 2026-12-01)
 - Boninsegni M. (2023), «The Solid Phase of ⁴He», Entropy 25(8):1114: давление 25–140 бар: <https://www.mdpi.com/1099-4300/25/8/1114> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

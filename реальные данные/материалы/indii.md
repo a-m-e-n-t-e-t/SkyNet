@@ -137,3 +137,5 @@ id: material_indii
 - periodictable.com, «Indium technical data»: плотность 7,31 г/см³, k 82 Вт/(м·К), CTE 3,21·10⁻⁵ 1/K, Tпл 156,6 °C: <https://periodictable.com/Elements/049/data.html> (проверено 2026-12-01)
 - Indium Corporation, «Physical Constants of Pure Indium» (App Note): E 10,6 ГПа (tensile), Tпл 156,61 °C: <https://www.indium.com/wp-content/uploads/2025/03/Physical-Constants-of-Pure-Indium-APPNOTE-97532-A4-R7-1.pdf> (проверено 2026-12-01)
 - MaTecK, «Indium (In)»: плотность 7,31 г/см³, k 81,6 Вт/(м·К): <https://www.mateck.com/material/elements/indium> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

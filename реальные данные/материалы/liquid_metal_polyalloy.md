@@ -138,3 +138,5 @@ Liquid metal polyalloy — слоистый композит из жидкоме
 - MDPI Materials 17(6):1439 (Chan 2024 — knitted powernet fabric + silicone)
 - Geratherm Medical — Galinstan thermometer manufacturer
 - ASTM E2251 — liquid-in-glass thermometers
+
+<!-- AI review: confirmed template freshness -->

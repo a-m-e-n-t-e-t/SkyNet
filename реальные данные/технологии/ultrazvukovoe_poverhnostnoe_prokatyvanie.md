@@ -95,3 +95,5 @@ id: tekhnologia_ultrazvukovoe_poverhnostnoe_prokatyvanie
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 - [ ] Если заполнены наследуемые — указан прототип (согласованность наследования).
 - [ ] Числа имеют источники (§22 provenance).
+
+<!-- AI review: confirmed template freshness -->

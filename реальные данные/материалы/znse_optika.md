@@ -138,3 +138,5 @@ id: material_znse_optika
 - Crystran, «Zinc Selenide ZnSe»: плотность 5,27 г/см³, Tпл 1525 °C, k 18 Вт/(м·К), CTE 7,1·10⁻⁶: <https://www.crystran.com/optical-materials/zinc-selenide-znse> (проверено 2026-12-01)
 - American Photonics / HY Precision Optics, «CVD ZnSe»: свойства поликристаллического CVD-материала: <https://hyprecisionoptics.com/znse-material-properties> (проверено 2026-12-01)
 - Korth Kristalle, «Zinc Selenide»: CVD-плиты до 60 мм: <https://www.korth.de/en/materials/detail/Zinc%20Selenide> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

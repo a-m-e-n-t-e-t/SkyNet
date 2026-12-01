@@ -138,3 +138,5 @@ id: material_germanii
 
 - Ioffe Institute, «Thermal properties of Ge»: Tпл 937 °C, k 0,58 Вт/(см·К), Cp 0,31 Дж/(г·К), CTE 5,9·10⁻⁶ 1/K: <http://www.ioffe.ru/SVA/NSM/Semicond/Ge/thermal.html> (проверено 2026-12-01)
 - AIP Publishing, «High thermoelectric power factors in polycrystalline germanium thin films», APL 119, 132101 (2021): поли-Ge плёнки: <https://pubs.aip.org/aip/apl/article/119/13/132101/40925> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

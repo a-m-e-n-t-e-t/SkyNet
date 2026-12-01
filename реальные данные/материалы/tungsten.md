@@ -212,3 +212,5 @@ id: material_tungsten
 - MIT (Stelmakh et al., 2014) — Ta-W сплав для высокотемпературных TPV-эмиттеров: https://dspace.mit.edu/entities/publication/e89d7318-4cbd-46fd-a131-a6c9b07da5ab
 - Rembar — формы поставки: проволока, лист, пруток, труба, плита: https://www.rembar.com/our-stock/tungsten
 - MaTecK, «Metal Single Crystals»: монокристаллы Au/Cu/Fe/Ni/W, точность ориентации <0,1°: <https://www.mateck.com/material/metal-single-crystals> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

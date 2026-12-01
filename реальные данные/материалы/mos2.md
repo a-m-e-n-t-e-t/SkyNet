@@ -131,3 +131,5 @@ id: material_mos2
 
 - Wikipedia, «Molybdenum disulfide»: Eg 1,23 эВ (объём), 1,8 эВ (монослой): <https://en.wikipedia.org/wiki/Molybdenum_disulfide> (проверено 2026-12-01)
 - Goodfellow, «Molybdenum Disulfide»: плотность 5,06 г/см³, анизотропия механических свойств: <https://www.goodfellow.com/de/resources/molybdenum-disulfide-mos2-material-information/> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

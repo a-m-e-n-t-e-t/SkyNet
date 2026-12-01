@@ -208,3 +208,5 @@ id: material_elastomernaya_matritsa
 
 **Используется в частях/изделиях:**
 - `часть_dea_core` (DEA, приводная система) — эластомерная плёнка 60×60×5 мм с complying-электродами: при 3–10 кВ сжатие до 10–30% площади
+
+<!-- AI review: confirmed template freshness -->

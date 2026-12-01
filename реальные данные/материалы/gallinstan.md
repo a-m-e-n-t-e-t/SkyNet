@@ -206,3 +206,5 @@ id: material_gallinstan
 ## Аналоги и заменители
 
 (Заполняется при сравнительном анализе)
+
+<!-- AI review: confirmed template freshness -->

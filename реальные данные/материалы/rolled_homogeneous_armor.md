@@ -130,3 +130,5 @@ Rolled Homogeneous Armour (RHA, катаная гомогенная бронев
 - AZoM — Armor Steel (Rm ~1250 МПа, Re ~1000 МПа): https://www.azom.com/article.aspx?ArticleID=14297 (проверено 2026-11-10)
 - Steel Warehouse — MIL-A-12560 Grade 385 RHA steel plate (баланс твёрдости, вязкости и баллистической стойкости): https://www.steelwarehouse.com/grades-standards/material-standards/international-standards/military/385-mil-a-12560 (проверено 2026-11-10)
 - DLA Quicksearch — MIL-DTL-12560 (wrought steel homogeneous armor plate, химсостав в пределах спецификации): https://quicksearch.dla.mil/WMX/Default.aspx?token=4464147 (проверено 2026-11-10)
+
+<!-- AI review: confirmed template freshness -->

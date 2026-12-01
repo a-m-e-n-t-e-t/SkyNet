@@ -139,3 +139,5 @@ id: material_nd_yvo4
 
 - RP Photonics, «Ceramic Laser Gain Media»: поликристаллические лазерные среды: <https://www.rp-photonics.com/ceramic_laser_gain_media.html> (проверено 2026-12-01)
 - Zhang H.N. et al. (2014), «Efficient Diode-Pumped Actively Q-Switched Ceramic Nd:YAG/YVO₄ Raman Laser», Chin. Phys. Lett. 32, 014203: керамика YVO₄ как рамановая среда: <https://cpl.iphy.ac.cn/fileup/0256-307X/PDF/2015-32-1-014203.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

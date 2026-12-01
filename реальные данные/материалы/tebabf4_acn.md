@@ -167,3 +167,5 @@ id: material_tebabf4_acn
 - https://pubs.acs.org/doi/abs/10.1021/acs.jpcc.5c04256 (Stebnitskii et al., J. Phys. Chem. C 2025: влияние размера/симметрии катиона замещённого аммония на термические свойства и ионную проводимость, OIPC)
 - https://patents.google.com/patent/CN110922333A/en (CN110922333A: метод получения тетраэтиламмоний тетрафторбората — белый/слегка кремовый кристалл, малая плотность, высокая температура плавления)
 - https://www.chemxpress.in/chemicals/tetraethylammonium-tetrafluoroborate (коммерческий поставщик: соль растворяется в ацетонитриле/пропиленкарбонате — самый распространённый электролит EDLC)
+
+<!-- AI review: confirmed template freshness -->

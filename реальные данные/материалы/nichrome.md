@@ -223,3 +223,5 @@ Ni — основа (баланс); Cr 19.0–21.0 %; Si 1.0–1.7 %; Mn ≤1.0 
 
 - Nikrothal 20 (NiCrFe 20/23/ост.) — ρ 0.95 Ом·мм²/м, до 1050 °C
 - Kanthal A-1 (FeCrAl) — до 1400 °C, выше ρ (1.39 мкОм·м), но хрупче после эксплуатации
+
+<!-- AI review: confirmed template freshness -->

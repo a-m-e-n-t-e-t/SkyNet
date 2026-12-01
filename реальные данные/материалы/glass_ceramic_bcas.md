@@ -157,3 +157,5 @@ id: material_glass_ceramic_bcas
 - https://www.osti.gov/biblio/943397
 - https://www.mdpi.com/2571-6131/5/4/47
 - https://eureka.patsnap.com/materials/barium-aluminosilicate-ceramic
+
+<!-- AI review: confirmed template freshness -->

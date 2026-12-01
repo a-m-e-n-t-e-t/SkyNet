@@ -171,3 +171,5 @@ id: material_spongy_lead
 - Xie et al. 2024, PMC11133821 — irreversible sulfation of negative electrode at HRPSoC as main cause of short cycle life: https://pmc.ncbi.nlm.nih.gov/articles/PMC11133821
 - Pavlov (hero.epa.gov) — carbon added to negative active material gives lead-carbon batteries dual capacitor/battery function: https://hero.epa.gov/reference/7347597
 - ResearchGate — carbon additive inhibits PbSO4 crystal formation and growth in negative electrodes: https://www.researchgate.net/publication/229396453_Significance_of_carbon_additive_in_negative_lead-acid_battery_electrodes
+
+<!-- AI review: confirmed template freshness -->

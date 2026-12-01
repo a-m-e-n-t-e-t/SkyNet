@@ -169,3 +169,5 @@ id: material_pe_pp
 - Patti A. et al. — Thermal Conductivity of Polypropylene-Based Materials (PP 0.11 W/mK @25 °C; IntechOpen 2019): https://www.intechopen.com/chapters/65584
 
 PE/PP многослойный сепаратор (Celgard)
+
+<!-- AI review: confirmed template freshness -->

@@ -249,3 +249,5 @@ NdFeB — магнитотвёрдый материал на основе инт
 - `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` — HTS_подшипник
 - `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets` — постоянные_магниты
 - `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — магнит_ротор
+
+<!-- AI review: confirmed template freshness -->

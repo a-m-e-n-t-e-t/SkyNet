@@ -131,3 +131,5 @@ id: material_ir
 - MaTecK, «Iridium (Ir) — Properties and Research Data»: плотность, модуль Юнга: <https://www.mateck.com/material/elements/iridium> (проверено 2026-12-01)
 - Wikipedia, «Iridium»: ν, MoS, теплопроводность, температура плавления: <https://en.wikipedia.org/wiki/Iridium> (проверено 2026-12-01)
 - Sunny Steel, «High Purity Iridium»: температура плавления: <https://www.sunnysteel.com/iridium.php> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

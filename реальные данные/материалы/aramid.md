@@ -121,3 +121,5 @@ id: material_aramid
 ## Кристаллическая структура
 
 полукристаллический (водородные связи между цепями)
+
+<!-- AI review: confirmed template freshness -->

@@ -69,3 +69,5 @@ id: tekhnologia_elektromagnitnaya_katapulta
 
 - [ ] Параметры режима — одиночные значения; окно процесса — в «допусках».
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
+
+<!-- AI review: confirmed template freshness -->

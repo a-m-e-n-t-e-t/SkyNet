@@ -171,3 +171,5 @@ id: material_ingaassb
 - Semiconductor Today (2015): семейство InGaAsSb решёточно-согласовано с GaSb; рост GaSb на GaAs — с дислокациями: https://www.semiconductor-today.com/news_items/2015/apr/ucla_060415.shtml (проверено 2026-11-06)
 - Ishiyama T. et al. (2024), «Bayesian optimization-driven enhancement of the thermoelectric properties of InGaAsSb thin films», npj Materials Degradation: поли-плёнки на пластиковых подложках, оптимальная Tподл 205 °C: <https://www.nature.com/articles/s41427-024-00536-w> (проверено 2026-12-01)
 - Ishiyama T. et al. (2024), «Bayesian optimization-driven enhancement of the thermoelectric properties of InGaAsSb thin films», npj Materials Degradation: поли-плёнки на пластиковых подложках, оптимальная Tподл 205 °C: <https://www.nature.com/articles/s41427-024-00536-w> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

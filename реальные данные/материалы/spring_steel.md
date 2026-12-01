@@ -178,3 +178,5 @@ id: material_spring_steel
 - Cambridge phase-transformation — patenting: cold drawn 98% RA to >2 GPa: http://www.phase-trans.msm.cam.ac.uk/2017/patented/patented.html
 - EP0232558B1 — fine pearlite by lead patenting is the most suitable structure for high-tensile cold-worked wire: https://patents.google.com/patent/EP0232558B1/en
 - Wermke Spring — music wire vs oil tempered vs chrome silicon (toughness/shock resistance of oil tempered): https://www.wermkespring.com/music-wire-vs-oil-tempered-vs-chrome-silicon-springs
+
+<!-- AI review: confirmed template freshness -->

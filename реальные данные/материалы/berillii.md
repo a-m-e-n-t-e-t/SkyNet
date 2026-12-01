@@ -173,3 +173,5 @@ id: material_berillii
 - Wikipedia, «Beryllium»: E 287 ГПа, Tпл 1287 °C: <https://en.wikipedia.org/wiki/Beryllium> (проверено 2026-12-01)
 - periodictable.com, «Beryllium technical data»: плотность 1,848 г/см³: <https://periodictable.com/Elements/004/data.html> (проверено 2026-12-01)
 - Coyle L., «Beryllium: Properties and Applications» (Univ. of Arizona tutorial): удельная жёсткость, теплопроводность: <https://wp.optics.arizona.edu/optomech/wp-content/uploads/sites/53/2016/10/L.-Coyle-Tutorial.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

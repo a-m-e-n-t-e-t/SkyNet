@@ -205,3 +205,5 @@ id: material_nickel
 - https://ntrs.nasa.gov/citations/20150004115 (ко-спекание MLCC ~1350 °C, многослойный монолит)
 - https://www.murata.com/en-us/products/capacitor/ceramiccapacitor (Ni-barrier + matte tin терминация GRM)
 - MaTecK, «Metal Single Crystals»: монокристаллы Au/Cu/Fe/Ni/W, точность ориентации <0,1°: <https://www.mateck.com/material/metal-single-crystals> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

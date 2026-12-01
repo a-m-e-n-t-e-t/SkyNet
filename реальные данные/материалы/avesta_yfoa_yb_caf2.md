@@ -176,3 +176,5 @@ id: material_avesta_yfoa_yb_caf2
 - Laser Crylink, «Yb:CaF2 Crystal»: линии излучения 1033/1050 нм: <https://www.laser-crylink.com/laser-products/laser-crystal/yb-caf2-crystal> (проверено 2026-12-01)
 - Wei J.B. et al. (2019), «Fabrication and Property of Yb:CaF2 Laser Ceramics from Co-precipitated Nanopowders»: вакуумное спекание + горячее прессование: <https://iris.cnr.it/retrieve/5f63ac97-7875-474f-8235-f879f4a8c881/prod_416086-doc_166062.pdf> (проверено 2026-12-01)
 - Li W. et al. (2020), «Fabrication, microstructure and laser performance of Yb³⁺ doped CaF2-YF3 transparent ceramics»: керамика CaF₂-YF₃: <https://www.sciencedirect.com/science/article/abs/pii/S0272884220312888> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

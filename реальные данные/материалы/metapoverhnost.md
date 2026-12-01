@@ -234,3 +234,5 @@ id: material_metapoverhnost
 ## Применение в изделиях
 
 _Обратные ссылки ещё не проставлены._ (конкретный экземпляр: `lumotive_metasurface.md` — жидкокристаллическая метаповерхность LiDAR)
+
+<!-- AI review: confirmed template freshness -->

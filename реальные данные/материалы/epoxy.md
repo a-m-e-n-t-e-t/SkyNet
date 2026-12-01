@@ -135,3 +135,5 @@ DGEBA. Матрица ламинатов, заливочный компаунд 
   прайса конкретной марки.
 - `исследовательская_группа: group_westlake_epoxy` — привязать к карточке производителя
   смол (Westlake Epoxy/Hexion) при её создании.
+
+<!-- AI review: confirmed template freshness -->

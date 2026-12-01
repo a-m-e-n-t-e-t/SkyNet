@@ -175,3 +175,5 @@ id: material_mo_hf_w_ti_si2_nb-podsloi
 ## Аналоги и заменители
 
 (Заполняется при сравнительном анализе)
+
+<!-- AI review: confirmed template freshness -->

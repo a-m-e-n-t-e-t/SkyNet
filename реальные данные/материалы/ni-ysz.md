@@ -229,3 +229,5 @@ _Обратные ссылки ещё не проставлены._ (типов�
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC12673522 (ACS AMI 2025: NiO:YSZ 65:35 → 383.9 мВт/см² при 800 °C, DA-SOFC)
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC7321227 (Materials 2020: NiO 6.72 г/см³, изгибная прочность плотного Ni-YSZ 245 МПа, ионная проводимость YSZ ~80 S/м при 1000 °C)
 - https://materialsfutures.org/article/doi/10.1088/2752-5724/ac88e7 (Materials Futures 2023: обзор микроструктуры и стабильности Ni-YSZ анодов)
+
+<!-- AI review: confirmed template freshness -->

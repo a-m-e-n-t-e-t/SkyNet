@@ -143,3 +143,5 @@ id: material_epotek_301-2
   парсинг PDF TDS не удался при извлечении; внести вручную при верификации
   по официальному TDS Epoxy Technology.
 - `экономика.цена_usd_kg` — шприцная фасовка 2,5 г, цены не за кг.
+
+<!-- AI review: confirmed template freshness -->

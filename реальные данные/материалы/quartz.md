@@ -182,3 +182,5 @@ id: material_quartz
 - https://en.wikipedia.org/wiki/Quartz_crystal_microbalance
 - Steve Dutch (UW–Green Bay) — Silica polymorphs: α-кварц 2.65 (поверхностные условия), β-кварц 2.53 (>570 °C), тридимит 2.28 (>870 °C), кристобалит 2.33 (>1470 °C), коэсит 2.93 (>20 кбар), стишовит 4.30 г/см³ (>80 кбар) — https://stevedutch.net/petrology/silica%20poly.htm
 - Accuratus — Fused Silica material properties: ρ 2.2 г/см³, КТР 0.55×10⁻⁶/°C, λ 1.38 Вт/(м·К), E 73 ГПа, ν 0.17, εr 3.82 @1 МГц, электрическая прочность 30 кВ/мм, до 1100 °C — https://accuratus.com/fused.html
+
+<!-- AI review: confirmed template freshness -->

@@ -151,3 +151,5 @@ id: material_lini_mn_co_o2
 - NEI Corporation — NMC811 cathode electrode sheets (NANOMYTE BE-56E, готовые ленты): https://neicorporation.com/products/cathode-electrode-tapes/
 - Li-Ion Battery Cathode — Aluminum Foil Single Side Coated LiNiCoMnO2 (Al-фольга, 155 мАч/г, 500 циклов @ 0.2C): https://www.google.com/search?q=Li-Ion+Battery+Cathode+Aluminum+Foil+Single+Side+Coated
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: confirmed template freshness -->

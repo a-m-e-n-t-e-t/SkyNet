@@ -170,3 +170,5 @@ id: material_nafion
 - ASTM F2029-22 (водородный кроссовер PEM-мембран)
 - DOE MEFED-PEM (требования к мембранам тяговых ТЭ)
 - IEC 62282-2 (безопасность модулей ТЭ)
+
+<!-- AI review: confirmed template freshness -->

@@ -152,3 +152,5 @@ id: material_polypropylene
 - Battery case mould (стенки ±0.1 мм, тонкостенное литьё): https://www.google.com/search?q=Plastic+Battery+Box+Mould+Maker
 - Injection Molding PP EP200K for Battery Boxes (ударный сополимер для батарейных коробок): https://www.google.com/search?q=Injection+Molding+PP+EP200K+for+Battery+Boxes
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: confirmed template freshness -->

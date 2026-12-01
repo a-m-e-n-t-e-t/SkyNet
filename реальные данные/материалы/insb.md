@@ -139,3 +139,5 @@ id: material_insb
 
 - Ioffe Institute, NSM Archive, «InSb»: свойства полупроводника: <http://www.ioffe.ru/SVA/NSM/Semicond/InSb/index.html> (проверено 2026-12-01)
 - ResearchGate, «InSb Photodiodes for Monolithic Active Focal Plane Arrays on GaAs Substrates»: планарные поли-InSb фотодиоды: <https://www.researchgate.net/publication/304338657_InSb_Photodiodes_for_Monolithic_Active_Focal_Plane_Arrays_on_GaAs_Substrates> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

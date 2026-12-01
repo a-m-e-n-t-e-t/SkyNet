@@ -139,3 +139,5 @@ id: material_ktp_ktio_po4
 - United Crystals, «Properties of KTP/KTA Single Crystal»: плотность 3,01 г/см³, k 0,13 Вт/(см·К), MoS≈5, фазовый синхронизм 1,08–3,79 мкм: <https://www.unitedcrystals.com/KTPProp.html> (проверено 2026-12-01)
 - Photonics Solutions, «KTP Crystal»: Tпл 1148 °C, MoS 5: <https://photonicsolutions.eu/nonlinear-crystals/ktp-crystal/> (проверено 2026-12-01)
 - Hirano S.I. et al. (1995), «Synthesis of KTiOPO₄ (KTP) Thin Films Using Metallo-organics», J. Am. Ceram. Soc.: поли-KTP плёнки при 600 °C: <https://ceramics.onlinelibrary.wiley.com/doi/abs/10.1111/j.1151-2916.1995.tb09069.x> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

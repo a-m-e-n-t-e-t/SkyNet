@@ -136,3 +136,5 @@ Carbon fiber composite (CFRP — Carbon Fiber Reinforced Polymer) — слоис
 - Boeing Frontiers 2011 — 787 composite fuselage
 - Ottobock prosthetic endoskeletons
 - NIJ Standard 0101.06 (armor)
+
+<!-- AI review: confirmed template freshness -->

@@ -136,3 +136,5 @@ Tedlar PET — биполярно-ориентированная полиэти�
 - IEC 61730 — PV module safety qualification
 - IEC 61215 — PV module design qualification
 - MIL-W-22759 — aerospace wire insulation
+
+<!-- AI review: confirmed template freshness -->

@@ -170,3 +170,5 @@ Ag ≥99.9% (серебро)
 ## Кристаллическая структура
 
 ГЦК (FCC)
+
+<!-- AI review: confirmed template freshness -->

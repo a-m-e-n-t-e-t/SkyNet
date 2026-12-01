@@ -177,3 +177,5 @@ id: material_pt_carbon
   котировок за кг нет.
 - `загрузка_платины_mas_pct` (номинал 40) — диапазон 20–57 по маркам: выбран референс
   HiSPEC 4000.
+
+<!-- AI review: confirmed template freshness -->

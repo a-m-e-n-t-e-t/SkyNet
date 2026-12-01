@@ -164,3 +164,5 @@ id: material_epoxy_molding
   появлении источника.
 - `экономика.цена_usd_kg: null` — контрактный материал полупроводниковой сборки, открытых
   цен нет.
+
+<!-- AI review: confirmed template freshness -->

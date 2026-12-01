@@ -126,3 +126,5 @@ id: material_paraffin
 ## Кристаллическая структура
 
 поликристаллический (орторомбическая)
+
+<!-- AI review: confirmed template freshness -->

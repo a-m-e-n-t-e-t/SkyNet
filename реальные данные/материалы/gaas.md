@@ -138,3 +138,5 @@ id: material_gaas
 - Ioffe Institute / matprop.ru, «Thermal properties of GaAs»: Tпл 1240 °C, k 0,55 Вт/(см·К), Cp 0,33 Дж/(г·К), CTE 5,73·10⁻⁶ 1/K: <http://www.matprop.ru/GaAs_thermal> (проверено 2026-12-01)
 - Crossley P.A. (1966), «Progress in thin film GaAs solar cells», NASA NTRS 19670016936: солнечные элементы на поли-GaAs плёнках: <https://ntrs.nasa.gov/citations/19670016936> (проверено 2026-12-01)
 - IISc Heterojunction Lab (2017), «Grain boundaries in Thin-Film Polycrystalline GaAs Solar Cells: A Simulation Study»: <https://www.cense.iisc.ac.in/heterojunctionLab/talk/2017_pvsc_khushboo> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

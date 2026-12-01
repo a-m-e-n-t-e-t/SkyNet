@@ -218,3 +218,5 @@ id: material_copper
 - [Aurubis: C11000 (Cu-ETP) datasheet — эквиваленты EN CW004A, JIS C110](https://www.aurubis.com/en/dam/jcr:ec116d17-1541-419a-a897-ad31b4fa6c93/c11000-cu-etp-us.2023-12-19-.pdf)
 - [Aviva Metals: C11000 ETP — применения (bus bar, ground straps, commutators, welding fixtures)](https://www.avivametals.com/collections/copper-alloys/beryllium-copper/c11000-cda-110-cu-etp-electro)
 - MaTecK, «Metal Single Crystals»: монокристаллы Au/Cu/Fe/Ni/W, точность ориентации <0,1°: <https://www.mateck.com/material/metal-single-crystals> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

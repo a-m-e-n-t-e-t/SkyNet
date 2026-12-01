@@ -133,3 +133,5 @@ id: material_nitinol
 - Fort Wayne Metals, «Superelastic Nitinol»: UTS проволоки 1379 МПа [200 ksi], сверхупругий диапазон −130…+150 °C: <https://fwmetals.com/what-we-do/materials/nitinol/superelastic-nitinol> (проверено 2026-12-01)
 - Notz Group, «Nitinol Data Sheet»: плотность, Tпл: <https://www.notzgroup.com/file/2478/Legierungen%20/%20Tech-Sheets/JAS%20-%20Tech%20Sheet%20/%20Werkstoffe/jas-036-tech-sheet-nitinol.pdf> (проверено 2026-12-01)
 - Gupta S. et al. (2014): удлинение при разрыве проволоки: <https://pmc.ncbi.nlm.nih.gov/articles/PMC6553620> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

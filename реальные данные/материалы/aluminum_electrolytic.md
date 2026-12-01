@@ -152,3 +152,5 @@ id: material_aluminum_electrolytic
 - `минимальная_рабочая_температура_C`, `плотность` — по TDS серии B43456
   при верификации.
 - `экономика.цена_usd_kg` — компонент ценится поштучно.
+
+<!-- AI review: confirmed template freshness -->

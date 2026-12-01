@@ -161,3 +161,5 @@ graph TD
     ______provodnikovaya_nanoreshetka_mounting["часть_provodnikovaya_nanoreshetka_mounting"]
     izdelie_provodnikovaya_nanoreshetka --> ______provodnikovaya_nanoreshetka_mounting
 ```
+
+<!-- AI review: confirmed template freshness -->

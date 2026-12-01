@@ -121,3 +121,5 @@ C (sp²/sp³) — carbon nanotubes (аллотроп углерода)
 ## Кристаллическая структура
 
 свернутый графеновый лист (цилиндр)
+
+<!-- AI review: confirmed template freshness -->

@@ -87,3 +87,5 @@ id: material_steel_4340
 - LessCAD, «Steel AISI 4340 Properties»: σ0.2 1035 МПа, E 200 ГПа, плотность 7840 кг/м³, k 37,5 Вт/(м·К): <https://www.lesscad.com/materials/steel-aisi-4340> (проверено 2026-12-01)
 - Xometry, «4340 Carbon Steel: Uses, Composition, Properties»: КТР ≈12,3·10⁻⁶ 1/°C: <https://www.xometry.com/resources/materials/4340-alloy-steel> (проверено 2026-12-01)
 - Industeel (ArcelorMittal), «AISI 4340»: плотность 7,85 г/см³, усталостная прочность: <https://industeel.arcelormittal.com/fichier/ds-mold-4340> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

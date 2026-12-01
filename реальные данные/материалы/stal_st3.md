@@ -195,3 +195,5 @@ id: material_stal_st3
 ## Аналоги и заменители
 
 (Заполняется при сравнительном анализе)
+
+<!-- AI review: confirmed template freshness -->

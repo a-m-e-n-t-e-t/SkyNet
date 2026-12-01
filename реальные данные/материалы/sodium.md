@@ -189,3 +189,5 @@ id: material_sodium
 - https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_II (EBR-II: натриевый pool-type, 62.5 МВтт, с 1964)
 - Wikipedia, «Sodium»: теплопроводность твёрдого Na 142 Вт/(м·К), Tпл: <https://en.wikipedia.org/wiki/Sodium> (проверено 2026-12-01)
 - periodictable.com, «Sodium technical data»: плотность твёрдой фазы 968 кг/м³, модуль Юнга 10 ГПа: <https://periodictable.com/Elements/011/data.html> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

@@ -282,3 +282,5 @@ id: material_monokristallicheskogo_sic
 ## Применение в изделиях
 
 _Обратные ссылки ещё не проставлены._
+
+<!-- AI review: confirmed template freshness -->

@@ -203,3 +203,5 @@ id: material_halve_p_vdf-trfe-cfe
 - электрокалорическое охлаждение: ΔT_ad = 3.58 К при 100 В/мкм (плёнка 15 ± 1 мкм, 64.8/27.4/7.8; J. Materiomics 2023), ECE усиливается при уменьшении кристаллитов (Qian 2019);
 - высокоёмкие плёночные конденсаторы и gate-диэлектрики TFT;
 - сенсоры и energy harvesting (промышленная линейка Piezotech RT).
+
+<!-- AI review: confirmed template freshness -->

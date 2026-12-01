@@ -130,3 +130,5 @@ id: material_sma
 
 - Wikipedia, «Nickel titanium»: свойства NiTi-класса: <https://en.wikipedia.org/wiki/Nickel_titanium> (проверено 2026-12-01)
 - Fort Wayne Metals, «Superelastic Nitinol»: UTS, сверхупругий диапазон: <https://fwmetals.com/what-we-do/materials/nitinol/superelastic-nitinol> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

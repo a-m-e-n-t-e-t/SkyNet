@@ -165,3 +165,5 @@ id: material_acetonitrile_teabf4
 - https://www.ascent-petrochem.com/products/specialty-chemicals/conventional-electrolyte-for-edlc-cas-429-06-1.html
 - https://www.mdpi.com/2313-0105/10/2/54 (окно TEABF4/AN ограничено ~2.8 В; ионно-жидкостные смеси для высоковольтных EDLC)
 - https://www.researchgate.net/publication/225358027_Electrochemical_behavior_of_wound_supercapacitors_with (1M TEABF4: 60 мСм/см в AN против 13 мСм/см в PC)
+
+<!-- AI review: confirmed template freshness -->

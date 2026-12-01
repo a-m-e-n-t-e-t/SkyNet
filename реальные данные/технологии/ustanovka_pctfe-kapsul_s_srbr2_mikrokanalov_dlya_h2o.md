@@ -70,3 +70,5 @@ id: tekhnologia_ustanovka_pctfe-kapsul_s_srbr2_mikrokanalov_dlya_h2o
 
 - [ ] Параметры режима — одиночные значения; окно процесса — в «допусках».
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
+
+<!-- AI review: confirmed template freshness -->

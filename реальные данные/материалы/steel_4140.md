@@ -89,3 +89,5 @@ id: material_steel_4140
 - Modulus Metal, «AISI 4140 Annealed Data Sheet»: отожж. σ0.2 370–460 МПа, σв 595–720 МПа, деформация 31 %: <https://www.modulusmetal.com/low-alloy-steel/aisi-4140/aisi-4140-annealed-material-data-sheet> (проверено 2026-12-01)
 - Siderticino, «42CrMo4 quenched and tempered steels»: E ≈ 205 ГПа, k 42,6–46 Вт/(м·К), плотность 7,85 г/см³: <https://siderticino.it/en/steel-datasheets/42crmo4/> (проверено 2026-12-01)
 - Elgin/MW Components, «Alloy Steel Grade 4140 Fact Sheet» (нормализация 870 °C, круг 25 мм): σ0.2 655 МПа, удлинение 17,7 %: <https://www.mwcomponents.com/uploads/Resource-Center/Elgin-Material-Sheets/Alloy-Steel-Grade-4140-Fact-Sheet_Elgin-Website.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

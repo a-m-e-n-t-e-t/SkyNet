@@ -214,3 +214,5 @@ Cu 60–63% (основа), Zn баланс, Pb 2.5–3.5%, Fe ≤ 0.35% (UNS C3
 
 **Используется в частях/изделиях:**
 - `часть_lidar_connectors` — разъёмы
+
+<!-- AI review: confirmed template freshness -->

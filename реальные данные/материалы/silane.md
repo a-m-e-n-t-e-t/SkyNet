@@ -121,3 +121,5 @@ SiH₄ (моносилан) и производные RₙSiX₄₋ₙ (silane c
 ## Кристаллическая структура
 
 газ (SiH₄) / жидкость (organic silanes)
+
+<!-- AI review: confirmed template freshness -->

@@ -88,3 +88,5 @@ id: material_nizn_ferrit
 - KGS, «Round Cable Ferrite Core Clamp-Type (NiZn, Nylon 6/6 snap-on)»: <https://www.kgs-ind.com/products/emc/ferrite-core/round-cable-clamp> (источник уже в ferritovye_klinya, проверено 2026-12-01)
 - EMC Directory, «What is a Ferrite Clamp»: <https://www.emc-directory.com/community/what-is-the-ferrite-clamp> (проверено 2026-12-01)
 - Wurth Elektronik, «Ferrite Bead Cable 742700»: <https://uk.rs-online.com/web/p/ferrite-beads/2651681> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

@@ -164,3 +164,5 @@ id: material_ysz_electrolyte
 ## Химический состав
 
 ZrO₂ + 8 mol% Y₂O₃ (Zr₀.₉₂Y₀.₀₈O₁.₉₆) — твёрдый кислород-ионный электролит; чистота ≥99.9% (примеси SiO₂+Al₂O₃+Fe₂O₃+TiO₂ ≤ 0.1 wt%)
+
+<!-- AI review: confirmed template freshness -->

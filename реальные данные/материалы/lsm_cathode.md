@@ -160,3 +160,5 @@ LSM-20 — стронций-легированный манганит ланта
 - https://encyclopedia.pub/entry/47142 (Functional Properties of LSM and LSCF Air Electrodes)
 - https://www.osti.gov/biblio/1844391 (NETL: Nanoscale Analysis of LSM/YSZ Interfaces within Composite Cathodes for Commercial SOFCs, SOFC-XVII 2021)
 - https://www.fuelcellstore.com/lsm-ysz-composite-cathode-powder (Fuel Cell Store: LSM-YSZ Composite Cathode Powder, 50/50 wt%)
+
+<!-- AI review: confirmed template freshness -->

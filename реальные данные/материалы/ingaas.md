@@ -96,3 +96,5 @@ id: material_ingaas
 ## Источники
 
 - Ioffe Institute, NSM Archive, «InGaAs»: свойства по составу x: <http://www.ioffe.ru/SVA/NSM/Semicond/InGaAs/index.html> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

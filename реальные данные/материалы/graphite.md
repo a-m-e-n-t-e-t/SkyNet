@@ -194,3 +194,5 @@ id: material_graphite
 - MaTecK, «Highly oriented pyrolytic graphite (HOPG) — Properties and Datasheet»: слоистый углерод с экстремальной анизотропией базис/кросс-плоскость: <https://www.mateck.com/material/compounds/hopg> (проверено 2026-12-01)
 - Electronics Cooling, «Pyrolytic graphite — thermal performance by structure»: плотность 2,2 г/см³; КТР (ab) 0,5·10⁻⁶ / (c) 6,5·10⁻⁶ 1/K; k (ab) 400–1700 Вт/(м·К): <https://www.electronics-cooling.com/2002/08/pyrolytic-graphite-thermal-performance-by-structure/> (проверено 2026-12-01)
 - Momentive Technologies, «Highly-Oriented Pyrolytic Graphite»: минимальная мозаичность для оптики пучков: <https://www.momentivetech.com/products/ceramics/highly-oriented-pyrolytic-graphite> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

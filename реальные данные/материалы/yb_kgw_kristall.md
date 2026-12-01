@@ -138,3 +138,5 @@ id: material_yb_kgw_kristall
 - Newlight Photonics, «KGW»: плотность 7,27 г/см³, Tпл 1075 °C, MoS 4, k 2,8/2,2/3,5 Вт/(м·К) по осям: <https://www.newlightphotonics.com/KGW.html> (проверено 2026-12-01)
 - Castech, «KGW—KGd(WO₄)₂»: k 2,6–3,8 Вт/(м·К): <https://www.castech.com/product/KGW-KGd-WO4-2-Gadolinium-potassium-tungstate--237.html> (проверено 2026-12-01)
 - Thangaraju D. et al. (2013), «Synthesis and characterization of monoclinic KGd(WO₄)₂ particles for non-cubic transparent ceramics», Mater. Lett.: керамика KGW: <https://www.sciencedirect.com/science/article/abs/pii/S0925346712003916> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

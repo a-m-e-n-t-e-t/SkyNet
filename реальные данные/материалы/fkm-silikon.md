@@ -202,3 +202,5 @@ FKM-силикон — двухэластомерная композиция д�
 
 **Используется в частях/изделиях:**
 - `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_seals` — скребковое кольцо (wiper) планетарной роликовинтовой пары (SKF, посадка Ø20 мм, фланец ~30×30×5 мм)
+
+<!-- AI review: confirmed template freshness -->

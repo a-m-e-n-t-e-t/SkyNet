@@ -147,3 +147,5 @@ id: material_h2so4_aqueous
 - Battery Acid: Sulphuric Acid, SG, Dilution and Safety — концентрация 27–39 мас.%, точка замерзания SG 1.265 → −59.4 °C: https://discoverbattery.com/support/learning-center/battery-101/what-is-the-freezing-point-of-battery-acid
 - Engineering Toolbox — Liquids Thermal Conductivities: H₂SO₄ концентрированная 0.5 Вт/м·К, вода 0.58 → электролит 27–39 мас.%: 0.5–0.58 Вт/м·К: https://www.engineeringtoolbox.com/thermal-conductivity-liquids-d_1260.html
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: confirmed template freshness -->

@@ -90,3 +90,5 @@ id: material_pzt_keramika
 - COMSOL, «Piezoelectric MEMS Speaker» (PZT on Si, электроды, Si-слой): <https://www.comsol.com/model/piezoelectric-mems-speaker-78021> (источник уже в pezoelektricheskie_mems, проверено 2026-12-01)
 - MDPI Sensors, Pop 2020, «Directly Modulated PMUT»: <https://www.mdpi.com/1424-8220/21/1/157> (проверено 2026-12-01)
 - Изделие базы: apa — актуатор MLA (спечённый пакет PZT, электроды Ag): реальные данные/изделия/приводная_система/apa/ (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

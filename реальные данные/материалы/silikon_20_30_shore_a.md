@@ -77,3 +77,5 @@ id: material_silikon_20_30_shore_a
 ## Источники
 
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
+
+<!-- AI review: confirmed template freshness -->

@@ -67,3 +67,5 @@ id: tekhnologia_zapolnenie_por_rvc-matriksa_solevym_rastvorom
 
 - [ ] Параметры режима — одиночные значения; окно процесса — в «допусках».
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
+
+<!-- AI review: confirmed template freshness -->

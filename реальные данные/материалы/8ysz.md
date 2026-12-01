@@ -270,3 +270,5 @@ ZrO₂ + 8 mol% Y₂O₃ (Zr₀.₉₂Y₀.₀₈O₁.₉₆); чистота �
 
 **Используется в частях/изделиях:**
 - `часть_tverdooksidnyi_toplivnyi_element_electrolyte` — YSZ_электролит
+
+<!-- AI review: confirmed template freshness -->

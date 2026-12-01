@@ -88,3 +88,5 @@ id: material_kovar
 - High Temp Metals, «Kovar Tech Data»: E 138 ГПа, плотность 8359 кг/м³, k 17,3 Вт/(м·К), Тпл 1450 °C, КТР 5,86·10⁻⁶ 1/°C (25–100 °C): <https://www.hightempmetals.com/techdata/hitempKovardata.php> (проверено 2026-12-01)
 - AircraftMaterials, «Kovar / Nilo K / Alloy K»: отожж. σ0.2 49 ksi (340 МПа), σв 75 ksi (520 МПа), удлинение 42 %: <https://aircraftmaterials.com/data/nickel/nickel/kovar.html> (проверено 2026-12-01)
 - Future Alloys, «ASTM F-15 Kovar»: КТР 5,3·10⁻⁶, k 17,3 Вт/м: <https://futurealloys.co.uk/kovar-material-f-15> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

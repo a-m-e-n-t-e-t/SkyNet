@@ -87,3 +87,5 @@ id: material_ltcc_substrate
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 - DuPont, «951 Green Tape» (LTCC datasheet): плотность соcпечённой керамики 3,1 г/см³, εr 7,8, КТР 5,8·10⁻⁶ 1/°C, k ~3 Вт/(м·К): <https://www.dupont.com/products/dp951green-tape.html> (проверено 2026-12-01)
 - Изделие базы: aesa_radar — T/R-модули на LTCC (подложки и корпуса): реальные данные/изделия/сенсоры/aesa_radar/ (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

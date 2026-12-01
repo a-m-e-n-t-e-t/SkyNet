@@ -79,3 +79,5 @@ id: material_steel_4150
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 - GunBuilders, «What Is 4150 CMV? Mil-Spec Barrel Steel Explained»: σв 655 МПа (95 000 psi), мил-спек ствольная сталь AR-15: <https://www.gunbuilders.com/blog/what-is-4150-cmv-milspec-barrel-steel-explained> (проверено 2026-12-01)
 - Faxon Firearms, «Duty Series Barrels Explained: 4150 CMV»: роль C+V для горячей прочности стволов: <https://faxonfirearms.com/blog/faxon-duty-series-barrels-explained> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

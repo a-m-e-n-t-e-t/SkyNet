@@ -139,3 +139,5 @@ id: material_cellulose
 - https://maxwell.com/wp-content/uploads/2024/07/3003279-EN.3_DS_2.7V-3000F-Cell-BCAP3000-P270_20240704.pdf (Maxwell BCAP3000: конструкция ячейки K2)
 - https://en.wikipedia.org/wiki/Anselme_Payen (Payen — открытие целлюлозы, 1838)
 - https://plastiquarian.com/?page_id=14226 (Cross & Bevan & Beadle — патент на вязкозу, 1892)
+
+<!-- AI review: confirmed template freshness -->

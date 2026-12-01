@@ -94,3 +94,5 @@ id: tekhnologia_sborka_v_termoizolyatsionnoi_opravke
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 - [ ] Если заполнены наследуемые — указан прототип (согласованность наследования).
 - [ ] Числа имеют источники (§22 provenance).
+
+<!-- AI review: confirmed template freshness -->

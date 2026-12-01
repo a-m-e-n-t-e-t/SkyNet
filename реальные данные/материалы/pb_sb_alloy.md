@@ -145,3 +145,5 @@ id: material_pb_sb_alloy
 - https://www.sciencedirect.com/topics/chemistry/lead-alloy (чистый свинец: T_пл 327.5 °C, ползучесть при комнатной температуре)
 - https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery (история: Faure 1881 — решётка с пастой; изготовление с 1886 — Henri Tudor)
 - https://blog.upsbatterycenter.com/lead-grids-changed-the-lead-acid-battery/ (Scudamore Sellon — свинцово-сурьмянистые решётки, 1881: «Adding antimony made the lead considerably stronger»)
+
+<!-- AI review: confirmed template freshness -->

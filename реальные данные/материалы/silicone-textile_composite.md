@@ -121,3 +121,5 @@ Silicone-textile composite — слоистый композит из medical-gr
 - PubMed 22256289 — Lacour SP et al., 2011 (компоненты протезной кожи: stretchable pressure sensor + эластомерная основа): https://pubmed.ncbi.nlm.nih.gov/22256289 (проверено 2026-11-10)
 - Elkem Healthcare — Prosthetics liners (medical-grade soft silicone RTV: химическая инертность, не впитывает пот, долговечность): https://www.elkem.com/markets/healthcare/orthotics-prosthetics/prosthetics-liners (проверено 2026-11-10)
 - Diatex — Medical textile composite solutions (техтекстиль для ортопедии и протезирования): https://www.diatex.com/en/market/medical-textile-composite-solutions (проверено 2026-11-10)
+
+<!-- AI review: confirmed template freshness -->

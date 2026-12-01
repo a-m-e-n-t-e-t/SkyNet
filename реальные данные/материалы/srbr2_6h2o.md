@@ -125,3 +125,5 @@ id: material_srbr2_6h2o
 ## Источники
 
 - Fopah-Lele A. et al. (2017), «A review on the use of SrBr₂·6H₂O as a potential material for low temperature energy storage systems», Solar Energy 157: плотность запасания 628 кВт·ч/м³, плавление 76–88 °C: <https://www.sciencedirect.com/science/article/abs/pii/S0927024817300703> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

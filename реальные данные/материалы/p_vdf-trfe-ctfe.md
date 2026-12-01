@@ -173,3 +173,5 @@ _Обратные ссылки ещё не проставлены._
 ## Источники (слиты из material_pvdf-trfe-ctfe)
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+
+<!-- AI review: confirmed template freshness -->

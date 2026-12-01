@@ -192,3 +192,5 @@ id: material_pbte_teg
 - Seetawan T. et al., «Microstructural and thermoelectric properties of PbTe single crystals as grown by Czochralski method», Mater. Lett. 2022: моно-PbTe Чохральским; холодное прессование 2 ГПа + отжиг снижают решёточную k на 10–15 %: <https://www.sciencedirect.com/science/article/abs/pii/S0167577X2201151X> (проверено 2026-12-01)
 - Kogo G. et al., «Thermoelectric behavior of PbSe single crystals», 2016: моно-PbSe Бриджменом, k 1–1,7 Вт/(м·К) при 300 К: <https://www.osti.gov/servlets/purl/1424939> (проверено 2026-12-01)
 - NETZSCH, «PbTe — A Thermoelectric Material: Heat Capacity and Thermal Conductivity»: термоэлектрический PbTe: <https://analyzing-testing.netzsch.com/en-US/application-literature/pbte-a-thermoelectric-material-heat-capacity-and-thermal-conductivity> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

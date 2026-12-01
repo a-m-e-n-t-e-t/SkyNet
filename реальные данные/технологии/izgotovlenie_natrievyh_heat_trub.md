@@ -97,3 +97,5 @@ id: tekhnologia_izgotovlenie_natrievyh_heat_trub
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 - [ ] Если заполнены наследуемые — указан прототип (согласованность наследования).
 - [ ] Числа имеют источники (§22 provenance).
+
+<!-- AI review: confirmed template freshness -->

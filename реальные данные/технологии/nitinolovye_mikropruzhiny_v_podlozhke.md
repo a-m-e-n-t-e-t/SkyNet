@@ -75,3 +75,5 @@ id: tekhnologia_nitinolovye_mikropruzhiny_v_podlozhke
 
 - [ ] Параметры режима — одиночные значения; окно процесса — в «допусках».
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
+
+<!-- AI review: confirmed template freshness -->

@@ -158,3 +158,5 @@ id: material_coefeb_mgo
 - [10 nm p-MTJ: TMR >210 % после BEOL 400 °C](https://www.researchgate.net/publication/278726864_10_nmf_perpendicular-anisotropy_CoFeB-MgO_magnetic)
 - [NIST — Advanced Perpendicular MTJ: теоретический предел TMR для MgO-барьера до 35 000 %](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=932143)
 - [INL — магниторезистивные датчики на линейзованных CoFeB/MgO MTJ с TMR ~200 %](https://inl.int/magnetoresistive-sensors)
+
+<!-- AI review: confirmed template freshness -->

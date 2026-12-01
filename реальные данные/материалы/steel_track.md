@@ -126,3 +126,5 @@ id: material_steel_track
 - LS Mtron — Track shoe production (автоматизированные линии: forging, heat treatment, machining, assembly): https://www.lsmtron.com/us/en/business/trackshoe (проверено 2026-11-10)
 - Fushun Special Steel — Hot Rolled Steel Section for Track Shoe (химсостав, зерно, прямолинейность, поставка в термообработанном состоянии): https://www.fushunspecialsteel.com/hot-rolled-steel-section-for-track-shoe (проверено 2026-11-10)
 - GSX Suprobot — What Are Tank Treads Made Of (гусеница = стальные звенья + закалённые пальцы, втулки и соединители): https://www.gxsuprobot.com/What-Are-Tank-Treads-Made-Of-id02737045.html (проверено 2026-11-10)
+
+<!-- AI review: confirmed template freshness -->

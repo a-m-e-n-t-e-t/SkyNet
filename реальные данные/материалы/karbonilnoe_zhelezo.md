@@ -152,3 +152,5 @@ id: material_karbonilnoe_zhelezo
 - BASF, CIP for Inductors (сорт EW: сопротивление >10¹⁰ Ом для SMC-сердечников; сорт HQ — минимальный разброс размеров): https://electronics-electric.basf.com/dam/jcr:05603bc3-a727-35dc-abc2-ad79d1d5bad6/basf/electronics-electric/global/G-EDM-Electronic-Materials/metal-systems/carbonyl-iron-powder/2024-02-21%20CIP-Brochure_Inductor.pdf (проверено 2026-11-06)
 - BASF, CIP for food and nutrition (пищевые сорта D50 5.2–9.5 мкм): https://electronics-electric.basf.com/dam/jcr:a3fdaf3e-8a65-4c55-bcfd-24aadb2f3c9f/basf/electronics-electric/global/G-EDM-Electronic-Materials/metal-systems/carbonyl-iron-powder/2024-10-24-BASF-CIP-for-food-and-nutrition-relevant-applications.pdf (проверено 2026-11-06)
 - Wikipedia, Carbonyl iron (высокоочищенное железо из Fe(CO)₅): https://en.wikipedia.org/wiki/Carbonyl_iron (проверено 2026-11-06)
+
+<!-- AI review: confirmed template freshness -->

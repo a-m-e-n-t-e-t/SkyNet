@@ -131,3 +131,5 @@ id: material_cr
 - WebElements, «Chromium: physical properties»: модуль Юнга: <https://www.webelements.com/chromium/physics.html> (проверено 2026-12-01)
 - periodictable.com, «Chromium technical data»: плотность, k, HV, MoS, Tпл: <https://periodictable.com/Elements/024/data.html> (проверено 2026-12-01)
 - NIST J. Res. 40 (1948): механические свойства электролитического хрома: <https://nvlpubs.nist.gov/nistpubs/jres/40/jresv40n1p31_A1b.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

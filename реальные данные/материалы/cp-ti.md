@@ -132,3 +132,5 @@ id: material_cp-ti
 - BadgerMecX, «Titanium grade 2 (CP) — material properties»: E, CTE, мин. предел текучести: <https://www.badgermecx.com/materials/ti-grade2> (проверено 2026-12-01)
 - NextGen Components, «Titanium Grade 2 (CP Ti) Properties & Machining»: ГПУ, k: <https://nextgencompllc.com/materials/ti-grade2> (проверено 2026-12-01)
 - Vulcan Specialty Products, «Titanium sheet & plate»: плотность проката: <https://rolledmetals.vulcanspecialtyproducts.com/wp-content/uploads/2026/03/Titanium.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

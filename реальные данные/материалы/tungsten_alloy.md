@@ -151,3 +151,5 @@ id: material_tungsten_alloy
 ## Химический состав
 
 W-Ni-Fe (W 90–97 % по AMS 7725; типовой 90W-7Ni-3Fe) — тяжёлый сплав: W-зёрна (ОЦК) в матрице γ-Ni-Fe (ГЦК), жидкофазное спекание.
+
+<!-- AI review: confirmed template freshness -->

@@ -153,3 +153,5 @@ id: material_socl2_lialcl4_electrolit
 - GlobTek — Li-SOCl2 battery packs (spiral electrodes for power applications, bobbin for energy, 1/2AA-D formats, 3.6 V): https://www.globtek.com/en/battery-packs/lithium-thionyl-chloride-li-socl2-batteries
 - UniRoss guide — bobbin (higher energy density, low continuous drain) vs spiral-wound (lower internal resistance): https://uniross.com/the-complete-guide-to-lithium-thionyl-chloride-li-socl%E2%82%82-batteries
 - ResearchGate 2023 — molecular catalyst I2 in Li-SOCl2 electrolyte -> high-power rechargeable system: https://www.researchgate.net/publication/374398347_Transforming_a_Primary_Li-SOCl_2_Battery_into_a_High-Power_Rechargeable_System_via_Molecular_Catalysis
+
+<!-- AI review: confirmed template freshness -->

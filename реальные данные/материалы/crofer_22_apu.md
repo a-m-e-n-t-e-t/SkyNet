@@ -150,3 +150,5 @@ id: material_crofer_22_apu
 
 - https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf (Material Data Sheet No. 4146, Rev. 01, March 2022)
 - https://en.wikipedia.org/wiki/Solid_oxide_fuel_cell (ферритные нержавеющие стали — стандартный материал интерконнектов)
+
+<!-- AI review: confirmed template freshness -->

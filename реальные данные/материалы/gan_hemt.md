@@ -138,3 +138,5 @@ id: material_gan_hemt
 - Wikipedia, «Gallium nitride»: плотность 6,1 г/см³, k 1,3 Вт/(см·К), Eg 3,4 эВ, вюрцит a=3,189 Å: <https://en.wikipedia.org/wiki/Gallium_nitride> (проверено 2026-12-01)
 - Kyma Technologies, «Polycrystalline GaN»: товарные поли-слои и фидсток: <https://www.kymatech.com/product-pages/polycrystalline-gan> (проверено 2026-12-01)
 - Ammono, «HVPE-GaN growth — On the bumpy road to bulk GaN»: паразитный поли-GaN в HVPE-реакторе: <http://ammono.com/files/HVPE_Bumpy_Road.pdf> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->

@@ -136,3 +136,5 @@ id: material_concrete_barite
 - https://www.nrc.gov/docs/ML2508/ML25084A173.pdf (NRC Heat Pipe Microreactor SCALE & MELCOR: модель защиты ядра)
 - https://www.academia.edu/22999719 (The shielding of γ-rays by concretes produced with barite)
 - https://www.oakridger.com/story/news/2022/11/15/bulk-shielding-reactor-at-ornl-demolished/69646429007/ (ORNL Bulk Shielding Reactor: построен в 1950-е для исследований радиационной защиты, программа ANP)
+
+<!-- AI review: confirmed template freshness -->

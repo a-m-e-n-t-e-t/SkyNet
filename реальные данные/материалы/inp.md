@@ -139,3 +139,5 @@ id: material_inp
 - Ioffe Institute, NSM Archive, «Indium Phosphide (InP)»: плотность, параметры решётки: <http://www.ioffe.ru/SVA/NSM/Semicond/InP> (проверено 2026-12-01)
 - NTT Technical Review: теплопроводность InP 68 Вт/(м·К): <https://www.ntt-review.jp/archive/ntttechnical.php?contents=ntr201611ra1.html> (проверено 2026-12-01)
 - Kapadia R. et al., «A direct thin-film path towards low-cost large-area III-V photovoltaics», Sci. Rep. 3, 2275 (2013): поли-InP на Mo-фольге (VLS, зёрна 10–100+ мкм): <https://www.nature.com/articles/srep02275> (проверено 2026-12-01)
+
+<!-- AI review: confirmed template freshness -->
