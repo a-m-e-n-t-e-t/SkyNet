@@ -47,6 +47,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
 import lint_backlog  # noqa: E402 — категории линт-долга (Трекер 5)
 import check_cards as cc  # noqa: E402 — load_fm_dupes: дубли YAML-ключей в read_fm
+import dependency_map as dm  # noqa: E402 — карта взаимосвязей R1–R12 и даты
+                                  # файлов (протокол свежести, Трекер 6)
 
 # дата-время последнего обновления трекера: в теле issue — полностью,
 # в имени GitHub-метки — короткий вариант (серия «трекер обновлён …»);
@@ -1229,6 +1231,170 @@ def build_5(b: Baza, root: pathlib.Path) -> str:
     return "\n".join(parts)[:GITHUB_LIMIT]
 
 
+# ═════════════════════════ ТРЕКЕР 6 — свежесть ═════════════════════════
+
+# enum-соответствия «шаблон/поле → переменная check_cards.py» (§4):
+# прямая сверка enum'ов шаблона и линтера — снятие маскировки (если шаблон
+# расширен, а скрипт — нет, check_cards молча пропускает/отклоняет значения)
+ENUM_SOOTVETSTVIYA = [
+    ("шаблоны/шаблон_материала.md", "класс", "KLASSY_MATERIALOV"),
+    ("шаблоны/шаблон_материала.md", "вариант", "VARIANTY_STRUKTUR"),
+    ("шаблоны/шаблон_материала.md", "сингония", "SINGONII"),
+    ("шаблоны/шаблон_технологии.md", "категория", "KATEGORII_TEHNOLOGII"),
+    ("шаблоны/шаблон_изделия.md", "категория", "KATEGORII_IZDELI"),
+    ("шаблоны/шаблон_модели.md", "тип_модели", "TIPY_MODELEI"),
+    ("шаблоны/шаблон_модели.md", "категория", "KATEGORII_MODELEI"),
+    ("шаблоны/шаблон_стандарта.md", "категория", "KATEGORII_STANDARTOV"),
+    ("шаблоны/шаблон_произведения.md", "категория", "KATEGORII_PROIZVEDENII"),
+]
+
+
+def enum_iz_shablona(root: pathlib.Path, sh: str,
+                     pole: str) -> list[str] | None:
+    """Enum поля шаблона: <a|b|c> в значении либо «# a | b» в комментарии."""
+    try:
+        txt = (root / sh).read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return None
+    for ln in txt.splitlines():
+        if not re.match(rf"^\s*{re.escape(pole)}\s*:", ln):
+            continue
+        ugol = re.search(r"<([^<>]*)>", ln)
+        if ugol:
+            vals = [v.strip().strip("'\"") for v in ugol.group(1).split("|")]
+            return [v for v in vals if v and v != "…"]
+        komment = re.search(r"#\s*(.+)$", ln)
+        if komment:
+            vals = [v.strip().strip("'\"") for v in komment.group(1).split("|")]
+            return [v for v in vals if v and not v.startswith("→")]
+    return None
+
+
+def build_6(b: Baza, root: pathlib.Path) -> str:
+    """Тело Трекера 6: свежесть по датам файлов —
+    шаблоны → скрипты-потребители → воркфлоу → карточки (R7/R11/R12)."""
+    zagolovok = ("Трекер 6 — свежесть взаимосвязей по датам файлов: шаблоны → "
+                 "скрипты-потребители → воркфлоу → карточки")
+    parts = [shapka(6, "svezhost", zagolovok, PRAVILA)]
+    daty = dm.daty_failov(root)
+
+    def d(rel: str) -> str:
+        return daty.get(rel, "")[:10] or "—"
+
+    # ── 6.1 шаблоны → скрипты-потребители (R11) ──
+    rows = []
+    for sh in sorted(dm.SHABLON_SKRIPTY):
+        potreb = dm.SHABLON_SKRIPTY[sh]
+        starye = [skr for skr in potreb
+                  if daty.get(sh, "") and daty.get(skr, "")
+                  and daty[skr] < daty[sh]]
+        rows.append([f"`{sh}`", d(sh), str(len(potreb)), str(len(starye)),
+                     ", ".join(f"`{s.split('/')[-1]}`" for s in starye) or "—"])
+    parts.append("## 1. Шаблоны → скрипты-потребители (правило R11)\n")
+    parts.append("Дата файла = дата последнего коммита, изменившего путь. "
+                 "Скрипт-потребитель старее шаблона = не пересматривался после "
+                 "его изменения — создаётся задача «шаблон изменён — "
+                 "пересмотреть скрипты-потребители» (file-dependencies.yml). "
+                 "Карта «что именно зашито в скрипт» — SKRIPTY_SHABLONOV в "
+                 "dependency_map.py.\n")
+    parts.append(table(["шаблон", "изменён", "потребителей",
+                       "старее шаблона", "какие"], rows))
+    parts.append("")
+
+    # ── 6.2 воркфлоу → запускаемые скрипты (R12) ──
+    wf_na_skripty: dict[str, set[str]] = {}
+    for skr, gde in dm.wf_skripty(root).items():
+        for wf in gde:
+            wf_na_skripty.setdefault(wf, set()).add(skr)
+    rows = []
+    for wf in sorted(wf_na_skripty):
+        skripty = sorted(wf_na_skripty[wf])
+        noveye = [s for s in skripty
+                  if daty.get(wf, "") and daty.get(s, "")
+                  and daty[s] > daty[wf]]
+        rows.append([f"`{wf}`", d(wf), str(len(skripty)), str(len(noveye)),
+                     ", ".join(f"`{s.split('/')[-1]}`" for s in noveye) or "—"])
+    parts.append("## 2. Воркфлоу → запускаемые скрипты (правило R12)\n")
+    parts.append("Воркфлоу старее запускаемого скрипта = запуск не пересмотрен "
+                 "после изменения скрипта — создаётся задача «скрипты новее "
+                 "воркфлоу». Упоминания скриптов в комментариях воркфлоу "
+                 "запусками не считаются.\n")
+    parts.append(table(["воркфлоу", "изменён", "запускает скриптов",
+                       "новее воркфлоу", "какие"], rows))
+    parts.append("")
+
+    # ── 6.3 шаблоны → карточки зоны (R7) ──
+    rows = []
+    spisok_ust: list[tuple[str, str]] = []
+    for sh, zony in sorted(dm.TEMPLATY_ZONY.items()):
+        kart = sorted({r for z in zony for r in dm.kartochki_zony(root, z)})
+        d_sh = daty.get(sh, "")
+        stalevshie = sorted(r for r in kart
+                           if d_sh and daty.get(r, "") and daty[r] < d_sh)
+        podtverzhdeno = len(kart) - len(stalevshie) \
+            - sum(1 for r in kart if not daty.get(r, ""))
+        spisok_ust.extend((sh, r) for r in stalevshie)
+        rows.append([f"`{sh.split('/')[-1]}`", d(sh), str(len(kart)),
+                     str(podtverzhdeno), str(len(stalevshie))])
+    parts.append("## 3. Шаблоны → карточки зоны (правило R7)\n")
+    parts.append("Карточка старее шаблона = не пересматривалась после его "
+                 "изменения — соответствие новой структуре не подтверждено "
+                 "(check_cards.py ловит только то, что знает сам скрипт; "
+                 "протокол дат закрывает эту маскировку — инцидент #3224: "
+                 "задача создана с «0 ошибок» и закрыта через 2 минуты при "
+                 "216 непересмотренных карточках). Задачи R7 не закрываются, "
+                 "пока есть непересмотренные карточки. Карточки без git-даты "
+                 "(не запушены) в подсчёте не участвуют.\n")
+    parts.append(table(["шаблон", "изменён", "карточек", "подтверждено",
+                       "не пересматривалось"], rows))
+    if spisok_ust:
+        spisok_ust.sort(key=lambda x: daty.get(x[1], ""))
+        stroki = [f"- `{r}` ({d(r)}) — шаблон `{sh.split('/')[-1]}` ({d(sh)})"
+                  for sh, r in spisok_ust]
+        parts.append("\nСамые старые непересмотренные карточки "
+                     f"(всего {len(spisok_ust)}):\n")
+        parts.append("\n".join(clip(stroki, TOP, "карточек")))
+    parts.append("")
+
+    # ── 6.4 enum-синхронизация шаблоны ↔ check_cards.py (маскировка) ──
+    rows = []
+    rassinhronov = 0
+    for sh, pole, perem in ENUM_SOOTVETSTVIYA:
+        t = enum_iz_shablona(root, sh, pole)
+        s = set(getattr(cc, perem, []))
+        if t is None:
+            rassinhronov += 1
+            rows.append([f"`{sh.split('/')[-1]}` · {pole}", "—",
+                         str(len(s)), "поле не найдено в шаблоне"])
+            continue
+        ts = set(t)
+        if ts == s:
+            status = "синхронизировано"
+        else:
+            rassinhronov += 1
+            status = (f"РАССИНХРОН: только в шаблоне — "
+                      f"{', '.join(sorted(ts - s)) or '—'}; только в скрипте — "
+                      f"{', '.join(sorted(s - ts)) or '—'}")
+        rows.append([f"`{sh.split('/')[-1]}` · {pole}", str(len(ts)),
+                     str(len(s)), status])
+    parts.append("## 4. Enum-синхронизация: шаблоны ↔ check_cards.py "
+                 "(снятие маскировки)\n")
+    parts.append("Прямая сверка enum'ов (множествами, порядок не важен): если "
+                 "шаблон расширен, а линтер — нет, валидные значения "
+                 "отклоняются или старые принимаются молча — ни одна задача "
+                 "R7 этого не видит. Инцидент-пример: заглушки sync_materials.py "
+                 "создавались со старым enum классов после расширения 8→14.\n")
+    parts.append(table(["шаблон · поле", "значений в шаблоне",
+                       "значений в скрипте", "статус"], rows))
+    parts.append("\nРассинхронов: "
+                 + ("**нет** — enum'ы шаблонов и линтера совпадают"
+                    if rassinhronov == 0
+                    else f"**{rassinhronov}** — расширить check_cards.py "
+                         f"(или шаблон) и подтвердить по правилу R11"))
+    parts.append("")
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
 # ═════════════════════════ реестр и CLI ═════════════════════════
 TRACKERY = {
     0: {"slug": "konflikty",
@@ -1249,6 +1415,9 @@ TRACKERY = {
     5: {"slug": "lint-dolg",
         "title": "Трекер 5 — Линт-долг: формат и данные карточек",
         "build": build_5},
+    6: {"slug": "svezhost",
+        "title": "Трекер 6 — Свежесть: шаблоны → скрипты → воркфлоу → карточки",
+        "build": build_6},
 }
 
 

@@ -15,11 +15,30 @@
   R5  карточки → исследовательские группы, произведения → модели;
   R6  родитель ↔ ребёнок: доли массы (доля_массы ↔ доля_массы_родителя,
       сумма долей);
-  R7  шаблон → карточки типа (соответствие проверяет check_cards.py);
+  R7  шаблон → карточки типа: соответствие (check_cards.py) И подтверждение
+      после изменения шаблона — свежесть по датам файлов: карточка старее
+      шаблона = не пересматривалась (задача не закрывается, пока есть такие
+      карточки; задача не дублируется трекером 6 — он сводный);
   R8  скрипт → воркфлоу (пути scripts/… в .github/workflows/*.yml);
   R9  скрипт → scripts/requirements.txt (импорты сторонних пакетов);
   R10 переименование/удаление файла → все файлы с md-ссылками на старый путь
-      и все карточки с id/stem-ссылками на старый id.
+      и все карточки с id/stem-ссылками на старый id;
+  R11 шаблон → скрипты-потребители: скрипты, в которые зашита структура
+      шаблона (enum'ы, структурные правила check_cards.py, правила
+      validate_templates.py, формат заглушек sync_materials.py, разделы
+      трекеров issue_trackers.py, категории lint_backlog.py, карта
+      dependency_map.py, структура списков generate_lists.py), обязаны быть
+      пересмотрены после изменения шаблона; подтверждение пересмотра —
+      соизменение: дата файла скрипта не старее даты шаблона;
+  R12 скрипт → воркфлоу, запускающие скрипт: шаги, аргументы и path-фильтры
+      воркфлоу обязаны быть пересмотрены после изменения запускаемых
+      скриптов; подтверждение пересмотра — дата файла воркфлоу не старее
+      дат запускаемых скриптов.
+
+Протокол дат (R7/R11/R12): дата файла = дата последнего коммита, изменившего
+путь (один проход git log, UTC). Соизменение подтверждается датой файла:
+«X изменён → Y обязан быть не старее X», иначе — задача. Даты и сводные
+счётчики свежести — Трекер 6 (issue_trackers.py).
 
 Режимы (взаимоисключающие):
   --push BEFORE AFTER   диф-режим: коммит-рэндж → изменённые файлы × правила →
@@ -128,8 +147,9 @@ PRAVILA = [
      "встречная доля и сумма долей = 1 (допуск 0.02)",
      "диф-режим dependency_map.py; сводно — трекер 2"),
     ("R7", "шаблоны/шаблон_*.md",
-     "карточки типа соответствуют новому шаблону (check_cards.py)",
-     "диф-режим: подсчёт ошибок зоны после изменения шаблона"),
+     "карточки типа соответствуют шаблону И подтверждены после его "
+     "изменения (свежесть по датам файлов)",
+     "диф- и state-режим: check_cards.py + даты; сводка — трекер 6 §3"),
     ("R8", "удаление/переименование scripts/*.py",
      "пути в .github/workflows/*.yml, запускающих скрипт",
      "диф-режим dependency_map.py"),
@@ -140,6 +160,15 @@ PRAVILA = [
      "файлы с md-ссылками на старый путь; карточки с id/stem-ссылками "
      "на старый id",
      "диф-режим dependency_map.py"),
+    ("R11", "шаблоны/** (карточные и списковые)",
+     "скрипты-потребители пересмотрены после изменения шаблона "
+     "(даты файлов; enum'ы, структурные правила, формат заглушек, "
+     "разделы трекеров, структура списков)",
+     "диф- и state-режим dependency_map.py; сводка — трекер 6 §1"),
+    ("R12", "scripts/*.py и scripts/*.sh",
+     "воркфлоу, запускающие скрипт, пересмотрены после его изменения "
+     "(шаги, аргументы, path-фильтры; даты файлов)",
+     "диф- и state-режим dependency_map.py; сводка — трекер 6 §2"),
 ]
 
 
@@ -579,7 +608,7 @@ ALGORITMY = {
     "10_алгоритм_ии_улучшения.md": "ии-обёртки карточек (работа и и/)",
     "11_алгоритм_списков.md": "сводные списки и реестр (generate_lists.py)",
     "12_алгоритм_взаимосвязей.md":
-        "карта взаимосвязей R1–R10: правила соизменений и задачи",
+        "карта взаимосвязей R1–R12: правила соизменений, протокол дат и задачи",
 }
 
 # шаблон → алгоритм, по которому приводятся карточки типа в соответствие
@@ -598,6 +627,54 @@ TEMPLATY_ALGORITMY = {
     "шаблоны/шаблон_реализации_модели.md":
         "05_алгоритм_реализации_модели.md",
 }
+
+# ── R11: шаблон → скрипты-потребители (куда зашита структура шаблона) ──
+# Списковые шаблоны: структура генерируемых сводных списков (R1).
+SPISKOVYE_SHABLONY = tuple(
+    f"шаблоны/{imya}"
+    for imya in (
+        "шаблон_списка_материалов.md", "шаблон_списка_технологий.md",
+        "шаблон_списка_стандартов.md",
+        "шаблон_списка_исследовательских_групп.md",
+        "шаблон_списка_изделий.md", "шаблон_списка_частей.md",
+        "шаблон_списка_моделей.md", "шаблон_списка_произведений.md",
+        "шаблон_списка_фантастических_материалов.md",
+        "шаблон_списка_реализаций.md", "шаблон_сводного_реестра.md"))
+
+# скрипт → (шаблоны, что именно зашито): изменение шаблона обязывает
+# пересмотреть скрипт-потребитель (правило R11). Карточные шаблоны —
+# TEMPLATY_ZONY; списковые — SPISKOVYE_SHABLONY.
+SKRIPTY_SHABLONOV = {
+    "scripts/check_cards.py": (
+        tuple(TEMPLATY_ZONY),
+        "enum'ы полей (класс/вариант/сингония/категории…) и структурные "
+        "правила зон"),
+    "scripts/validate_templates.py": (
+        tuple(TEMPLATY_ZONY) + SPISKOVYE_SHABLONY,
+        "правила валидации шаблонов v10/v11 (состав, чек-лист, метаданные, "
+        "структурные правила)"),
+    "scripts/sync_materials.py": (
+        ("шаблоны/шаблон_материала.md",),
+        "формат пустых заглушек материалов (класс-enum в чек-листе, поля)"),
+    "scripts/issue_trackers.py": (
+        tuple(TEMPLATY_ZONY),
+        "разделы трекеров 1–5 по полям карточных шаблонов"),
+    "scripts/lint_backlog.py": (
+        tuple(TEMPLATY_ZONY),
+        "категории линт-долга по разделам карточных шаблонов"),
+    "scripts/dependency_map.py": (
+        tuple(TEMPLATY_ZONY),
+        "карта шаблон → зоны (TEMPLATY_ZONY) и алгоритмы (TEMPLATY_ALGORITMY)"),
+    "scripts/generate_lists.py": (
+        SPISKOVYE_SHABLONY,
+        "структура генерируемых сводных списков и реестра"),
+}
+
+# обратная карта: шаблон → скрипты-потребители (для R11/Трекера 6)
+SHABLON_SKRIPTY: dict[str, list[str]] = {}
+for _skr, (_shb, _poc) in SKRIPTY_SHABLONOV.items():
+    for _s in _shb:
+        SHABLON_SKRIPTY.setdefault(_s, []).append(_skr)
 
 
 def algo_ssylka(imya: str) -> str:
@@ -619,7 +696,12 @@ def algo_blok(imena: list[str]) -> list[str]:
 
 
 def check_cards_oshibki(root: pathlib.Path) -> dict[str, int]:
-    """Прогон check_cards.py (без --fix): зона → число строк с ошибками."""
+    """Прогон check_cards.py (без --fix): зона → число строк с ошибками.
+
+    Результат кэшируется на уровне модуля: диф- и state-режимы и перепроверка
+    зовут прогон по нескольку раз — второго запуска не нужно."""
+    if root in _OSH_KESH:
+        return _OSH_KESH[root]
     try:
         r = subprocess.run(
             [sys.executable, str(root / "scripts" / "check_cards.py")],
@@ -637,57 +719,184 @@ def check_cards_oshibki(root: pathlib.Path) -> dict[str, int]:
             if put.startswith(zona[0] + "/"):
                 zony[zona[0]] = zony.get(zona[0], 0) + 1
                 break
+    _OSH_KESH[root] = zony
     return zony
 
 
+_OSH_KESH: dict[pathlib.Path, dict[str, int]] = {}
+
+
+# ─────────────── R7/R11/R12: протокол дат (даты последних коммитов) ───────────────
+
+def daty_failov(root: pathlib.Path) -> dict[str, str]:
+    """Пути → дата последнего коммита, изменившего путь (UTC, ISO 8601).
+
+    Протокол свежести R7/R11/R12: дата файла = дата последнего коммита,
+    касавшегося пути (один проход git log по всей истории; коммиты идут от
+    свежих к старым — первое вхождение пути и есть его дата). Времена зон
+    коммиттеров нормализуются в UTC. Нет коммитов — пути нет в карте: такие
+    файлы в сравнениях свежести не участвуют."""
+    if root in _DATY_KESH:
+        return _DATY_KESH[root]
+    try:
+        r = subprocess.run(
+            ["git", "-c", "core.quotepath=false", "-C", str(root), "log",
+             "--format=%x01%cI", "--name-only", "--no-renames"],
+            capture_output=True, text=True, timeout=300)
+        if r.returncode != 0:
+            return {}
+    except (OSError, subprocess.SubprocessError):
+        return {}
+    daty: dict[str, str] = {}
+    tek = ""
+    for ln in (r.stdout or "").splitlines():
+        if not ln:
+            continue
+        if ln.startswith("\x01"):
+            try:
+                tek = _dt.datetime.fromisoformat(
+                    ln[1:].strip().replace("Z", "+00:00")
+                ).astimezone(_dt.timezone.utc).isoformat()
+            except ValueError:
+                tek = ""
+            continue
+        if tek and ln not in daty:
+            daty[ln] = tek
+    _DATY_KESH[root] = daty
+    return daty
+
+
+_DATY_KESH: dict[pathlib.Path, dict[str, str]] = {}
+
+
+def kartochki_zony(root: pathlib.Path, zona: str) -> list[str]:
+    """Карточки зоны (repo-относительные пути).
+
+    Как Baza: сводные списки _*.md — не карточки, но _index.md — карточка
+    (изделия и реализации моделей хранятся в _index.md)."""
+    zp = root / zona
+    if not zp.is_dir():
+        return []
+    rec = dict(ZONY).get(zona, False)
+    it = zp.rglob("*.md") if rec else zp.glob("*.md")
+    return [p.relative_to(root).as_posix() for p in sorted(it)
+            if not (p.name.startswith("_") and p.name != "_index.md")]
+
+
+def ustarevshie_kartochki(root: pathlib.Path, sh: str) -> list[str]:
+    """Карточки зон шаблона, не обновлявшиеся после его изменения (R7).
+
+    Сравнение по датам файлов: карточка старее шаблона = не пересматривалась
+    после изменения шаблона — её соответствие новой структуре не подтверждено
+    (check_cards.py ловит только то, что знает сам скрипт — это и есть
+    замаскированная проблема, которую закрывает протокол дат)."""
+    daty = daty_failov(root)
+    d_sh = daty.get(sh)
+    if not d_sh:
+        return []
+    out = []
+    for zona in TEMPLATY_ZONY.get(sh, ()):
+        for rel in kartochki_zony(root, zona):
+            d = daty.get(rel)
+            if d and d < d_sh:
+                out.append(rel)
+    return sorted(out)
+
+
+def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
+    """Задача R7 по шаблону: несоответствие карточек (check_cards) и/или
+    неподтверждённая свежесть (даты файлов). Общий конструктор для диф- и
+    state-режимов — текст различается только причиной."""
+    zony = TEMPLATY_ZONY[sh]
+    osh = check_cards_oshibki(root)
+    ochibok = sum(osh.get(z, 0) for z in zony)
+    ustarevshie = ustarevshie_kartochki(root, sh)
+    if diff:
+        prichina = (f"Изменён `{sh}` (правило R7): карточки зон "
+                    f"{', '.join(f'`{z}`' for z in zony)} обязаны "
+                    f"соответствовать шаблону И быть пересмотренными после "
+                    f"его изменения; форматные дефекты чинит автоматически "
+                    f"lint-cards.yml, структурные — вручную.")
+    else:
+        prichina = (f"Шаблон `{sh}` (правило R7): {len(ustarevshie)} карточек "
+                    f"зон {', '.join(f'`{z}`' for z in zony)} не обновлялись "
+                    f"после его изменения (сравнение по датам файлов) — их "
+                    f"соответствие структуре шаблона не подтверждено"
+                    + ("; есть и ошибки check_cards.py"
+                       if ochibok else "") + ".")
+    return Narushenie(
+        key=f"shablon:{sh}",
+        title="шаблон изменён — привести карточки типа в соответствие",
+        kategoriya="Шаблон → карточки",
+        prichina=prichina,
+        trebuetsya=[
+            "прогнать `python3 scripts/check_cards.py` и убрать "
+            "структурные ошибки (обязательные поля, enum, разделы)",
+            f"ошибок в карточках зон сейчас: {ochibok} "
+            f"(после автоисправлений см. CI)",
+            f"карточек, не обновлявшихся после изменения шаблона "
+            f"(по датам файлов): {len(ustarevshie)} — пересмотреть их по "
+            f"новому шаблону (сводка и список — Трекер 6 §3)",
+            "задача закрывается автоматически, когда и ошибки check_cards, "
+            "и непересмотренные карточки обнулятся (сравнение по датам)"],
+        files=ustarevshie[:TOP_FILES],
+        kak="Изменение шаблона обязывает все карточки типа следовать новой "
+            "структуре. Проверьте прогон CI «Карточки — соответствие "
+            "шаблонам» и правьте карточки зоны; подтверждение пересмотра "
+            "карточки — её соизменение (дата файла не старее даты шаблона).",
+        vazhnost="средняя",
+        algoritmy=["00_универсальный_алгоритм.md",
+                   TEMPLATY_ALGORITMY[sh]])
+
+
 def pravilo_shablon(root: pathlib.Path, izmenennye: set) -> list:
-    """Изменён шаблон → карточки зоны должны соответствовать (check_cards)."""
+    """Изменён шаблон → карточки зоны должны соответствовать (check_cards)
+    и быть пересмотренными после изменения (свежесть по датам, R7)."""
     shablony = sorted(
         rel for rel in izmenennye
         if rel in TEMPLATY_ZONY)
-    if not shablony:
-        return []
-    # сколько ошибок сейчас в карточках (автоисправимые уйдут lint-cards)
-    osh = check_cards_oshibki(root)
+    return [shablon_narushenie(root, sh, diff=True) for sh in shablony]
+
+
+def pravilo_shablon_sostoyanie(root: pathlib.Path) -> list:
+    """R7 (состояние): шаблон новее части карточек зоны или есть ошибки —
+    задача существует/переоткрывается, пока не подтверждены все карточки.
+
+    Снимает маскировку: раньше задача закрывалась по нулям ошибок check_cards
+    (скрипт знает только свои правила), хотя карточки со старой структурой
+    никто не пересматривал (инцидент #3224/#3225: созданы с «0 ошибок» и
+    закрыты через 2 минуты при 216 непересмотренных карточках)."""
     n = []
-    for sh in shablony:
-        zony = TEMPLATY_ZONY[sh]
-        ochibok = sum(osh.get(z, 0) for z in zony)
-        n.append(Narushenie(
-            key=f"shablon:{sh}",
-            title="шаблон изменён — привести карточки типа в соответствие",
-            kategoriya="Шаблон → карточки",
-            prichina=(f"Изменён `{sh}` (правило R7): карточки зон "
-                      f"{', '.join(f'`{z}`' for z in zony)} обязаны "
-                      f"соответствовать шаблону; форматные дефекты чинит "
-                      f"автоматически lint-cards.yml, структурные — вручную."),
-            trebuetsya=["прогнать `python3 scripts/check_cards.py` и убрать "
-                        "структурные ошибки (обязательные поля, enum, разделы)",
-                        f"ошибок в карточках зон сейчас: {ochibok} "
-                        f"(после автоисправлений см. CI)"],
-            files=[],
-            kak="Изменение шаблона обязывает все карточки типа следовать "
-                "новой структуре. Проверьте прогон CI «Карточки — "
-                "соответствие шаблонам» и правьте карточки зоны.",
-            vazhnost="средняя",
-            algoritmy=["00_универсальный_алгоритм.md",
-                       TEMPLATY_ALGORITMY[sh]]))
+    for sh in sorted(TEMPLATY_ZONY):
+        osh = check_cards_oshibki(root)
+        ochibok = sum(osh.get(z, 0) for z in TEMPLATY_ZONY[sh])
+        if ochibok == 0 and not ustarevshie_kartochki(root, sh):
+            continue
+        n.append(shablon_narushenie(root, sh, diff=False))
     return n
 
 
 # ─────────────────── R8+R9: скрипты → воркфлоу/зависимости ───────────────────
 
 def wf_skripty(root: pathlib.Path) -> dict[str, set[str]]:
-    """Карта «скрипт → воркфлоу, где путь упомянут» (текущее дерево)."""
+    """Карта «скрипт → воркфлоу, где путь упомянут» (текущее дерево).
+
+    Только рабочие строки YAML: строки-комментарии пропускаются — упоминание
+    скрипта в комментарии (например, в close-all-issues.yml) запуском не
+    является. .py и .sh (lib_labels.sh, sync_*.sh)."""
     upominaniya: dict[str, set[str]] = {}
     wf_dir = root / ".github" / "workflows"
     if not wf_dir.is_dir():
         return upominaniya
     for wf in sorted(wf_dir.glob("*.yml")):
         txt = wf.read_text(encoding="utf-8", errors="replace")
-        for m in re.finditer(r"scripts/([A-Za-z0-9_.-]+\.py)", txt):
-            upominaniya.setdefault(f"scripts/{m.group(1)}", set()).add(
-                f".github/workflows/{wf.name}")
+        for ln in txt.splitlines():
+            if ln.lstrip().startswith("#"):
+                continue
+            for m in re.finditer(r"scripts/([A-Za-z0-9_.-]+\.(?:py|sh))",
+                                 ln):
+                upominaniya.setdefault(f"scripts/{m.group(1)}", set()).add(
+                    f".github/workflows/{wf.name}")
     return upominaniya
 
 
@@ -765,6 +974,141 @@ def pravilo_skripty(root: pathlib.Path, izmenennye: set,
                     "из него (кэш pip зависит от файла).",
                 vazhnost="средняя",
                 algoritmy=["12_алгоритм_взаимосвязей.md"]))
+    return n
+
+
+# ─────────────────── R11: шаблон → скрипты-потребители ───────────────────
+
+def shablon_skripty_narushenie(sh: str, starye: list[str],
+                               daty: dict[str, str]) -> Narushenie:
+    """Задача R11: шаблон изменён, а скрипты-потребители не пересмотрены."""
+    starye_str = []
+    for skr in starye:
+        d = daty.get(skr, "нет коммитов")
+        poc = SKRIPTY_SHABLONOV[skr][1]
+        starye_str.append(f"`{skr}` ({d}) — {poc}")
+    return Narushenie(
+        key=f"shablon-skripty:{sh}",
+        title=f"шаблон изменён — пересмотреть {len(starye)} "
+              f"скриптов-потребителей",
+        kategoriya="Шаблон → скрипты",
+        prichina=(f"Изменён `{sh}` (правило R11): в перечисленные скрипты "
+                  f"зашита структура шаблона (enum'ы, структурные правила, "
+                  f"формат заглушек, разделы трекеров, структура списков) — "
+                  f"они обязаны быть пересмотрены после его изменения, "
+                  f"соизменений нет. Подтверждение пересмотра — дата файла "
+                  f"скрипта не старее даты шаблона (сравнение по датам "
+                  f"файлов; сводно — Трекер 6 §1)."),
+        trebuetsya=["пересмотреть каждый скрипт ниже против новой структуры "
+                    "шаблона и при необходимости обновить:",
+                    *starye_str,
+                    "если изменений не требуется — подтвердить пересмотр "
+                    "соизменением (коммит после изменения шаблона, пусть "
+                    "даже с комментарием о пересмотре); задача закроется, "
+                    "когда даты всех скриптов-потребителей станут не старее "
+                    "даты шаблона",
+                    f"также сверить алгоритм типа — "
+                    f"`{TEMPLATY_ALGORITMY.get(sh, 'алгоритмы/README.md')}` "
+                    f"(описание структуры карточек)"],
+        files=starye,
+        kak="Найти в скриптах места, где зашита структура шаблона "
+            "(SKRIPTY_SHABLONOV в dependency_map.py — карта «что именно "
+            "зашито»), обновить их под новую структуру; изменение скрипта "
+            "потребует пересмотра запускающих его воркфлоу (правило R12).",
+        vazhnost="высокая",
+        algoritmy=["12_алгоритм_взаимосвязей.md",
+                   "00_универсальный_алгоритм.md"])
+
+
+def pravilo_shablon_skripty(root: pathlib.Path, izmenennye: set) -> list:
+    """R11 (диф): изменён шаблон → скрипты-потребители не соизменены."""
+    daty = daty_failov(root)
+    n = []
+    for sh in sorted(izmenennye):
+        if sh not in SHABLON_SKRIPTY:
+            continue
+        starye = [skr for skr in SHABLON_SKRIPTY[sh]
+                  if skr not in izmenennye]
+        if not starye:
+            continue
+        n.append(shablon_skripty_narushenie(sh, starye, daty))
+    return n
+
+
+# ─────────────────── R12: скрипт → запускающие воркфлоу ───────────────────
+
+def vorkflou_narushenie(wf: str, skripty: list[str],
+                        daty: dict[str, str]) -> Narushenie:
+    """Задача R12: скрипты новее запускающего их воркфлоу."""
+    spisok = [f"`{skr}` ({daty.get(skr, 'нет коммитов')})"
+              for skr in skripty]
+    return Narushenie(
+        key=f"vorkflou:{wf}",
+        title=f"скрипты новее воркфлоу — пересмотреть запуск "
+              f"({len(skripty)} скриптов)",
+        kategoriya="Скрипт → воркфлоу",
+        prichina=(f"Изменены скрипты, которые запускает `{wf}` "
+                  f"(правило R12): шаги, аргументы и path-фильтры воркфлоу "
+                  f"обязаны быть пересмотрены после изменения запускаемых "
+                  f"скриптов, соизменения нет. Подтверждение пересмотра — "
+                  f"дата файла воркфлоу не старее дат скриптов (сравнение "
+                  f"по датам файлов; сводно — Трекер 6 §2)."),
+        trebuetsya=["пересмотреть в воркфлоу запуск каждого скрипта ниже "
+                    "(шаги, аргументы, path-фильтры):",
+                    *spisok,
+                    "если изменений не требуется — подтвердить пересмотр "
+                    "соизменением (коммит после изменения скрипта, пусть "
+                    "даже с комментарием о пересмотре)"],
+        files=[wf],
+        kak="Сверить вызовы скриптов в воркфлоу с их текущими аргументами "
+            "и режимами (dependency_map.py --help и заголовки скриптов); "
+            "подтверждение пересмотра фиксируется датой файла воркфлоу.",
+        vazhnost="средняя",
+        algoritmy=["12_алгоритм_взаимосвязей.md"])
+
+
+def pravilo_skripty_vorkflou(root: pathlib.Path, izmenennye: set) -> list:
+    """R12 (диф): изменён скрипт → запускающие воркфлоу не соизменены."""
+    daty = daty_failov(root)
+    upominaniya = wf_skripty(root)
+    zatryonutye: dict[str, list[str]] = {}
+    for skr in sorted(izmenennye):
+        for wf in sorted(upominaniya.get(skr, set()) - izmenennye):
+            zatryonutye.setdefault(wf, []).append(skr)
+    return [vorkflou_narushenie(wf, skrs, daty)
+            for wf, skrs in sorted(zatryonutye.items())]
+
+
+def pravilo_svezhest_sostoyanie(root: pathlib.Path) -> list:
+    """R11/R12 (состояние): соизменения, не подтверждённые датами файлов.
+
+    Шаблон новее скрипта-потребителя → пересмотр не подтверждён (R11);
+    скрипт новее запускающего воркфлоу → пересмотр не подтверждён (R12).
+    Возвращает задачи — они переоткрываются, пока даты не догонят."""
+    daty = daty_failov(root)
+    n = []
+    # R11: шаблон → скрипты-потребители
+    for sh in sorted(SHABLON_SKRIPTY):
+        d_sh = daty.get(sh)
+        if not d_sh:
+            continue
+        starye = [skr for skr in SHABLON_SKRIPTY[sh]
+                  if daty.get(skr, "") and daty[skr] < d_sh]
+        if starye:
+            n.append(shablon_skripty_narushenie(sh, starye, daty))
+    # R12: скрипт → запускающие воркфлоу (обратная карта воркфлоу → скрипты)
+    wf_na_skripty: dict[str, set[str]] = {}
+    for skr, gde in wf_skripty(root).items():
+        for wf in gde:
+            wf_na_skripty.setdefault(wf, set()).add(skr)
+    for wf, skripty in sorted(wf_na_skripty.items()):
+        d_wf = daty.get(wf)
+        if not d_wf:
+            continue
+        noveye = [skr for skr in sorted(skripty)
+                  if daty.get(skr, "") and daty[skr] > d_wf]
+        if noveye:
+            n.append(vorkflou_narushenie(wf, noveye, daty))
     return n
 
 
@@ -901,11 +1245,44 @@ def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
             else:
                 otkrytye_vse.append(key)
         elif key.startswith("shablon:"):
+            # R7: закрытие = нет ошибок check_cards И нет карточек старее
+            # шаблона (протокол дат: соответствие каждой карточки
+            # подтверждено её соизменением)
             sh = key[8:]
             zony = TEMPLATY_ZONY.get(sh, ())
+            if not zony:
+                resheny.append(key)
+                continue
             if osh_kesh is None:
                 osh_kesh = check_cards_oshibki(root)
-            if not zony or sum(osh_kesh.get(z, 0) for z in zony) == 0:
+            ochibok = sum(osh_kesh.get(z, 0) for z in zony)
+            if not ochibok and not ustarevshie_kartochki(root, sh):
+                resheny.append(key)
+            else:
+                otkrytye_vse.append(key)
+        elif key.startswith("shablon-skripty:"):
+            # R11: закрытие = все скрипты-потребители шаблона не старее его
+            sh = key[len("shablon-skripty:"):]
+            daty = daty_failov(root)
+            d_sh = daty.get(sh, "")
+            potreb = SHABLON_SKRIPTY.get(sh, [])
+            if d_sh and all(daty.get(skr, "") >= d_sh for skr in potreb):
+                resheny.append(key)
+            else:
+                otkrytye_vse.append(key)
+        elif key.startswith("vorkflou:"):
+            # R12: закрытие = все запускаемые скрипты не новее воркфлоу
+            # (воркфлоу удалён из дерева — задач больше нет)
+            wf_key = key[9:]
+            wf_na_skripty: dict[str, set[str]] = {}
+            for skr, gde in wf_skripty(root).items():
+                for wf_rel in gde:
+                    wf_na_skripty.setdefault(wf_rel, set()).add(skr)
+            daty = daty_failov(root)
+            d_wf = daty.get(wf_key, "")
+            noveye = sorted(skr for skr in wf_na_skripty.get(wf_key, ())
+                            if d_wf and daty.get(skr, "") > d_wf)
+            if not noveye:
                 resheny.append(key)
             else:
                 otkrytye_vse.append(key)
@@ -1068,6 +1445,8 @@ def main() -> int:
                 shutil.rmtree(tmp, ignore_errors=True)
         nar += pravilo_bom(after, izmenennye | udalennye)
         nar += pravilo_shablon(root, izmenennye)
+        nar += pravilo_shablon_skripty(root, izmenennye)      # R11
+        nar += pravilo_skripty_vorkflou(root, izmenennye)     # R12
         spiski_ok: bool | None = None          # в диф-режиме списки не сверяем
     else:  # --state
         spiski = pravilo_spiski(root)
@@ -1075,6 +1454,8 @@ def main() -> int:
         spiski_ok = not spiski
         nar += pravilo_bom_sostoyanie(after)
         nar += pravilo_skripty_sostoyanie(root)
+        nar += pravilo_shablon_sostoyanie(root)              # R7 (даты)
+        nar += pravilo_svezhest_sostoyanie(root)             # R11/R12 (даты)
 
     # дедуп по ключу (диф- и state-находки могут пересекаться)
     dedup: dict[str, Narushenie] = {}
