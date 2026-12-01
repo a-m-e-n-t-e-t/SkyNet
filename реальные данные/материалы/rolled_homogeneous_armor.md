@@ -48,8 +48,8 @@ id: material_rolled_homogeneous_armor
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'лист'
+    условия_цены: 'броневая сталь MIL-DTL-12560 — оборонная номенклатура, цена по запросу прокатчиков (Chapel Steel, Clifton Steel); гражданских прайсов нет'
   источник_url: 'https://en.wikipedia.org/wiki/Rolled_homogeneous_armour'
 - id: rolled_homogeneous_armor-монокристаллический
   вариант: монокристаллический

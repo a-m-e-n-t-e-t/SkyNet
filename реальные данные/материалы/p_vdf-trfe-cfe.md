@@ -48,8 +48,8 @@ id: material_p_vdf-trfe-cfe
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'порошок/плёнка'
+    условия_цены: 'релаксорный терполимер — исследовательская номенклатура (Piezotech/Arkema); граммовые фасовки'
   источник_url: 'https://pure.psu.edu/en/publications/recent-advances-in-highly-electrostrictive-pvdf-trfe-cfe-terpolym'
 
 вариант_структуры: полукристаллический_релаксорный_терполимер

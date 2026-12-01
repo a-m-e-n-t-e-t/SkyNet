@@ -47,9 +47,9 @@ id: material_lsm_cathode
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 139
+    форма_поставки: 'порошок (бутыль 0,1–1 кг)'
+    условия_цены: 'LSM-порошок SOFC: 109–139 USD за бутыль (Echemsupplies, 2026); Nexceris 350–5490 USD по фасовке'
   источник_url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8779859'
 
 - id: lsm_cathode-монокристаллический

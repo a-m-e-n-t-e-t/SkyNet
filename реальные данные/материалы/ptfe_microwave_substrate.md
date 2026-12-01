@@ -48,8 +48,8 @@ id: material_ptfe_microwave_substrate
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'ламинат (лист)'
+    условия_цены: 'СВЧ-ламинаты — цена за лист (RT/duroid 5880 и аналоги — у дистрибьюторов по запросу); кг-цена в отрасли не используется'
   источник_url: https://www.rogerscorp.com/advanced-electronics-solutions/rt-duroid-laminates/rt-duroid-5880-laminates
 исследовательская_группа: group_rogers_corp
 метаданные:

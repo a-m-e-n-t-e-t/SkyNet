@@ -52,9 +52,9 @@ id: material_splav_sn-pb
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 64
+    форма_поставки: 'пруток (паяльный)'
+    условия_цены: 'Sn63Pb37 килобар: 64 USD/кг (Alpha HI-FLO, дистрибьютор Stellar Technical, 2026); металлы по бирже ≈ 9 USD/кг'
   источник_url: 'https://en.wikipedia.org/wiki/Tin-lead_solder'
 
 - id: splav_sn-pb-монокристаллический
