@@ -117,15 +117,15 @@ id: material_crofer_22_apu
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf'
-    проверено: '2026-11-05'
+    url: 'https://www.researchgate.net/publication/369310356_Thermal_expansion_of_Crofer_22_APU_steel_used_for_SOFC_interconnect_using_in-situ_high_temperature_X-ray_diffraction'
+    проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-11-05'
+  обновлено: '2026-12-02'
 ---
 # crofer_22_apu
 

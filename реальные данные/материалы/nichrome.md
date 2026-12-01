@@ -138,15 +138,15 @@ id: material_nichrome
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.kanthal.com/en/products/datasheets/material-datasheets/wire/resistance-heating-wire-and-resistance-wire/nikrothal-80'
-    проверено: '2026-11-05'
+    url: 'https://evek.biz/reference/plotnost-i-udelnaya-teploemkost-nihroma.html'
+    проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # nichrome
 

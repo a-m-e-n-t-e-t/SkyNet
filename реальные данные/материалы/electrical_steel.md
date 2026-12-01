@@ -97,15 +97,15 @@ id: material_electrical_steel
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.transformerstrip.com/m19-silicon-steel-material-properties'
-    проверено: '2026-11-09'
+    url: 'https://ocw.mit.edu/courses/6-685-electric-machines-fall-2013/64bf1faf0a973d9607334321dd252794_MIT6_685F13_ps03data.pdf'
+    проверено: '2026-12-02'
   создано: '2026-11-09'
-  обновлено: '2026-11-09'
+  обновлено: '2026-12-02'
 ---
 # electrical_steel
 

@@ -164,15 +164,15 @@ id: material_smco
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.arnoldmagnetics.com/wp-content/uploads/2017/10/Recoma-Combined-160301.pdf'
-    проверено: '2026-11-06'
+    url: 'https://www.armsmag.com/magnet-materials-samarium-cobalt-magnets-properties.html'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # smco
 
