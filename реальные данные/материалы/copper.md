@@ -46,9 +46,9 @@ id: material_copper
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 6.0
+    форма_поставки: проволока/катод/пруток
+    условия_цены: 'Wikipedia, Prices of chemical elements: 6.00 USD/kg (LME-среднее, 2019)'
   источник_url: 'https://en.wikipedia.org/wiki/Copper'
 
 - id: copper-монокристаллический
