@@ -114,15 +114,15 @@ id: material_karbonilnoe_zhelezo
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.researchgate.net/publication/381533557_A_review_of_the_fabrication_of_enhanced-performance_magnetorheological_fluids_using_carbonyl_iron_powder'
-    проверено: '2026-11-05'
+    url: 'https://www.goodfellow.com/global/technical_data/pdf/download?sku=1000042079'
+    проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-11-05'
+  обновлено: '2026-12-02'
 ---
 # karbonilnoe_zhelezo
 
