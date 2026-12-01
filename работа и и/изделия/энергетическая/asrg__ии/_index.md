@@ -64,7 +64,7 @@ id: izdelie_asrg__ii
       - материал: copper
         роль: обрабатываемый
   - часть: часть_asrg_piston__ii
-    технология: var_eb_prectrein_9_ии
+    технология: var_eb_prectrein_9__ии
     доля_использования: 1.0
     материалы_для_процесса:
       - материал: ti-6al-4v_legirovannyi_3_5_mas_tantala__ии
@@ -264,7 +264,7 @@ real_check:
 
 ## Используемые технологии
 
-- `var_eb_prectrein_9` — работа и и/технологии/var_eb_prectrein_9_ии.md (VAR/EB + престрейн 9 %)
+- `var_eb_prectrein_9` — работа и и/технологии/var_eb_prectrein_9__ии.md (VAR/EB + престрейн 9 %)
 - `pctfe-svarka_v_n2-perchatke` — работа и и/технологии/pctfe-svarka_v_n2-perchatke_ии.md (герметизация)
 - `elektroosazhdenie_iridiya` — реальные данные/технологии/ (осаждение иридия)
 - `ecap` — реальные данные/технологии/ecap.md (РКУП-упрочнение Ti+Ta)
