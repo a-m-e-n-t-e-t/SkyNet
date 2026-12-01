@@ -48,8 +48,8 @@ id: material_bt_resin
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'смола/препрег'
+    условия_цены: 'смола — промышленная номенклатура Mitsubishi Gas Chemical (цена по запросу); товарная форма — ламинаты CCL, цена за лист/панель'
   источник_url: 'https://www.mgc.co.jp/eng/rd/technology/bt.html'
 
 вариант_структуры: amorphous_crosslinked_thermoset_bmi_cyanate

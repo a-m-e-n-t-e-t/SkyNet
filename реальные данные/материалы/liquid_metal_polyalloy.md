@@ -48,8 +48,8 @@ id: material_liquid_metal_polyalloy
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'композитная структура'
+    условия_цены: 'Galinstan на эластомере — лабораторная технология; чистый Galinstan 350 USD/кг (Custom Rare Metal, 2025 — прецедент базы)'
   источник_url: 'https://ieeexplore.ieee.org/document/10071031'
 
 вариант_структуры: liquid_metal_elastomer_laminate

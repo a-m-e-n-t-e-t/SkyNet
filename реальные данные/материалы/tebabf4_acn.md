@@ -47,9 +47,9 @@ id: material_tebabf4_acn
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 12
+    форма_поставки: 'соль (мешок 25 кг)'
+    условия_цены: 'TEABF4 промышленный: ~1000 INR/кг ≈ 12 USD/кг (IndiaMART, Мумбаи, 2026); батарейный сорт — по запросу поставщиков'
   источник_url: 'https://www.chemicalbook.com/ProductChemicalPropertiesCB6380371_EN.htm'
 
 вариант_структуры: polycrystalline

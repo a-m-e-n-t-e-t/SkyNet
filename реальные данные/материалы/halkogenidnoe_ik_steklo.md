@@ -48,8 +48,8 @@ id: material_halkogenidnoe_ik_steklo
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'прессованная линза'
+    условия_цены: 'серийные прессованные линзы — цена за изделие; сырьё IRG26/IG6 — котируемая номенклатура (SCHOTT/VITRON); окно IRG26 Ø20 мм — 345 USD (Edmund Optics, 2026), справочно'
   источник_url: https://syntecoptics.com/wp-content/uploads/2018/12/Material-Properties-of-Chalcogenide-Glass.pdf
 исследовательская_группа: null
 метаданные:

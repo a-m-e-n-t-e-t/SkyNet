@@ -47,9 +47,9 @@ id: material_dcpd
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 1.5
+    форма_поставки: 'мономер (жидкость)'
+    условия_цены: 'DCPD: 1,53 USD/кг Индия, II кв. 2026 (Expert Market Research); Китай 1,09 USD/кг (Procurement Resource, август 2026)'
   источник_url: 'https://en.wikipedia.org/wiki/Dicyclopentadiene'
 
 вариант_структуры: ''

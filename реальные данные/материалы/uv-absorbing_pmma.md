@@ -47,9 +47,9 @@ id: material_uv-absorbing_pmma
     биоповреждения: не_определён
     скорость_коррозии_мм_год: null
   экономика:
-    цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    цена_usd_kg: 3.2
+    форма_поставки: 'гранулят/лист'
+    условия_цены: 'ПММА: 3,23 USD/кг Северная Америка (IMARC, ноябрь 2026); Европа 3,98; марки с УФ-абсорбером — с премией'
   источник_url: 'https://www.acrylite.co/files/content/acrylite.co/documents/product-information/ACRYLITE-Gallery-UV-filtering-OP3-technical-information.pdf'
 
 вариант_структуры: amorphous

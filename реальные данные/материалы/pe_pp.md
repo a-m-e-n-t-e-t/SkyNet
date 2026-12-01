@@ -48,8 +48,8 @@ id: material_pe_pp
     скорость_коррозии_мм_год: null
   экономика:
     цена_usd_kg: null
-    форма_поставки: null
-    условия_цены: null
+    форма_поставки: 'мембрана (рулон)'
+    условия_цены: 'цена за кв. м: 3,1 USD/м² опт (Gelon, MOQ 50 м², 2026), 17–18 USD/м² розница (Alibaba); кг-цена зависит от толщины и пористости'
   источник_url: 'https://www.celgard.com/product-data'
 
 вариант_структуры: layered_microporous_membrane

@@ -98,8 +98,8 @@ id: material_insb
     биоповреждения: не_определён
   экономика:
     цена_usd_kg: null
-    форма_поставки: плёнки на больших подложках (сенсорные массивы)
-    условия_цены: null
+    форма_поставки: 'тонкие плёнки'
+    условия_цены: 'поли-InSb плёнки — исследовательская технология; товарный InSb — подложки, цена за пластину'
   источник_url: https://www.researchgate.net/publication/304338657_InSb_Photodiodes_for_Monolithic_Active_Focal_Plane_Arrays_on_GaAs_Substrates
 исследовательская_группа: null
 метаданные:
