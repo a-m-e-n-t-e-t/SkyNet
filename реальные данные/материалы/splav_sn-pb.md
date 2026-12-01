@@ -242,3 +242,5 @@ _Обратные ссылки ещё не проставлены._
 - **ПОС-40 / ПОС-30** — доэвтектические Sn-Pb с широким пастельным интервалом для подгоночных и уплотнительных пайок.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -187,3 +187,5 @@ AA 6063 / EN AW-6063 (UNS A96063): Al 97.5–99.35 %, Mg 0.45–0.90 %, Si 0.20�
 Все структурные свойства и варианты по применению — в каноническом файле [`al_6063-t5.md`](al_6063-t5.md).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -227,3 +227,5 @@ MXene — семейство двумерных (2D) карбидов и нит�
 _Обратные ссылки ещё не проставлены._
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

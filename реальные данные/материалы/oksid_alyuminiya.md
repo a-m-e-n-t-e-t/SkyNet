@@ -276,3 +276,5 @@ _Обратные ссылки ещё не проставлены._ (типов�
 - Сапфир: когда нужна прозрачность или чистота поверхности без пор.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

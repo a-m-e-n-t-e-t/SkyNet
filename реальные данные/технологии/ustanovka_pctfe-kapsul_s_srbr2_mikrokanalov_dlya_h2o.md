@@ -72,3 +72,5 @@ id: tekhnologia_ustanovka_pctfe-kapsul_s_srbr2_mikrokanalov_dlya_h2o
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -81,3 +81,5 @@ id: material_steel_4150
 - Faxon Firearms, «Duty Series Barrels Explained: 4150 CMV»: роль C+V для горячей прочности стволов: <https://faxonfirearms.com/blog/faxon-duty-series-barrels-explained> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

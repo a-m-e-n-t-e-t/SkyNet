@@ -220,3 +220,5 @@ id: material_copper
 - MaTecK, «Metal Single Crystals»: монокристаллы Au/Cu/Fe/Ni/W, точность ориентации <0,1°: <https://www.mateck.com/material/metal-single-crystals> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

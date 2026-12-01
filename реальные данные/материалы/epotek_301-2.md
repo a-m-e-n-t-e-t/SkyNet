@@ -145,3 +145,5 @@ id: material_epotek_301-2
 - `экономика.цена_usd_kg` — шприцная фасовка 2,5 г, цены не за кг.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

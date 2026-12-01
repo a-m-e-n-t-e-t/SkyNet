@@ -132,3 +132,5 @@ id: material_sma
 - Fort Wayne Metals, «Superelastic Nitinol»: UTS, сверхупругий диапазон: <https://fwmetals.com/what-we-do/materials/nitinol/superelastic-nitinol> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

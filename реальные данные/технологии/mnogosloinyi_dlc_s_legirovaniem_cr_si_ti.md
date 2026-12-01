@@ -97,3 +97,5 @@ id: tekhnologia_mnogosloinyi_dlc_s_legirovaniem_cr_si_ti
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

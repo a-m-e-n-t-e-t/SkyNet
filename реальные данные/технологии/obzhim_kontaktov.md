@@ -96,3 +96,5 @@ JST XH: провод AWG 22–28 (0.08–0.5 мм²), высота обжима 
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -90,3 +90,5 @@ id: material_kovar
 - Future Alloys, «ASTM F-15 Kovar»: КТР 5,3·10⁻⁶, k 17,3 Вт/м: <https://futurealloys.co.uk/kovar-material-f-15> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

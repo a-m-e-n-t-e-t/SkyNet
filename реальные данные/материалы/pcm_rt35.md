@@ -132,3 +132,5 @@ PCM RT35 — фазопереходный материал (Phase Change Materia
 - IEC 62619 — промышленные Li-ion батареи
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -89,3 +89,5 @@ id: material_ltcc_substrate
 - Изделие базы: aesa_radar — T/R-модули на LTCC (подложки и корпуса): реальные данные/изделия/сенсоры/aesa_radar/ (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

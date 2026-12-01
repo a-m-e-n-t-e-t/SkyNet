@@ -172,3 +172,5 @@ id: material_nafion
 - IEC 62282-2 (безопасность модулей ТЭ)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

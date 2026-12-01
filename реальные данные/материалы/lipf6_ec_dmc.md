@@ -145,3 +145,5 @@ id: material_lipf6_ec_dmc
   верификации.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

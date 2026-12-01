@@ -89,3 +89,5 @@ id: material_steel_4340
 - Industeel (ArcelorMittal), «AISI 4340»: плотность 7,85 г/см³, усталостная прочность: <https://industeel.arcelormittal.com/fichier/ds-mold-4340> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

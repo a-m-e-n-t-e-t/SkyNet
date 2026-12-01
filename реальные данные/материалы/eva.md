@@ -144,3 +144,5 @@ id: material_eva
 - `экономика.цена_usd_kg` — рынок м² плёнки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

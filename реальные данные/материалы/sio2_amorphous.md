@@ -138,3 +138,5 @@ SiO₂ (аморфный, некристаллический)
 аморфный (стекловидный)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

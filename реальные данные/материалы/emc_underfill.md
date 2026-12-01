@@ -151,3 +151,5 @@ Tsukada, процесс SBB, 1992). Сильные стороны: низкие 
 - `экономика.цена_usd_kg` — картриджная логика цен.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

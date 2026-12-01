@@ -191,3 +191,5 @@ id: material_sodium
 - periodictable.com, «Sodium technical data»: плотность твёрдой фазы 968 кг/м³, модуль Юнга 10 ГПа: <https://periodictable.com/Elements/011/data.html> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

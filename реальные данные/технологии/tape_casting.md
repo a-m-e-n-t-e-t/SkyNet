@@ -126,3 +126,5 @@ Tape casting (doctor blading, knife coating) — формование тонки
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

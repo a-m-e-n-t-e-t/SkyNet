@@ -154,3 +154,5 @@ id: material_polypropylene
 - Материалы: реальные данные/материалы/
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

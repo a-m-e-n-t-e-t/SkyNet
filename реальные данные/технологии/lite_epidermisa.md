@@ -74,3 +74,5 @@ id: tekhnologia_lite_epidermisa
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

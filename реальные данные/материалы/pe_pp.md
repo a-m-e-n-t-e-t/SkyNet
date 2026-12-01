@@ -171,3 +171,5 @@ id: material_pe_pp
 PE/PP многослойный сепаратор (Celgard)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

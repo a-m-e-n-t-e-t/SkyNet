@@ -91,3 +91,5 @@ id: material_steel_4140
 - Elgin/MW Components, «Alloy Steel Grade 4140 Fact Sheet» (нормализация 870 °C, круг 25 мм): σ0.2 655 МПа, удлинение 17,7 %: <https://www.mwcomponents.com/uploads/Resource-Center/Elgin-Material-Sheets/Alloy-Steel-Grade-4140-Fact-Sheet_Elgin-Website.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

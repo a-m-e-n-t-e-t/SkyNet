@@ -133,3 +133,5 @@ id: material_mos2
 - Goodfellow, «Molybdenum Disulfide»: плотность 5,06 г/см³, анизотропия механических свойств: <https://www.goodfellow.com/de/resources/molybdenum-disulfide-mos2-material-information/> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

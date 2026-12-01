@@ -141,3 +141,5 @@ id: material_inp
 - Kapadia R. et al., «A direct thin-film path towards low-cost large-area III-V photovoltaics», Sci. Rep. 3, 2275 (2013): поли-InP на Mo-фольге (VLS, зёрна 10–100+ мкм): <https://www.nature.com/articles/srep02275> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

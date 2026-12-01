@@ -228,3 +228,5 @@ id: material_lithium
 Изотопные варианты состава: природный (7.5% Li-6), обогащённый Li-7 (>99.99% — LiOH для PWR, расплавносолевые реакторы, World Nuclear), обогащённый Li-6 (60–95% — тритиевое воспроизводство, TBR 1.30 при 65%).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

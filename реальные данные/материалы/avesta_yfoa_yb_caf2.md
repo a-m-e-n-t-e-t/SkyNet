@@ -178,3 +178,5 @@ id: material_avesta_yfoa_yb_caf2
 - Li W. et al. (2020), «Fabrication, microstructure and laser performance of Yb³⁺ doped CaF2-YF3 transparent ceramics»: керамика CaF₂-YF₃: <https://www.sciencedirect.com/science/article/abs/pii/S0272884220312888> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

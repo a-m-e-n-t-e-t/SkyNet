@@ -205,3 +205,5 @@ id: material_pbo2
 - Минеральный платтнерит — окисленные зоны гидротермальных свинцовых месторождений.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

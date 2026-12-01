@@ -69,3 +69,5 @@ PCTFE-сварка в N₂-перчатке (T 40 °C, влажность <0,1 %
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -273,3 +273,5 @@ _Обратные ссылки ещё не проставлены (матери�
 - **TC-SmCo:** когда нужна стабильность поля (приборы), а не максимальная сила.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

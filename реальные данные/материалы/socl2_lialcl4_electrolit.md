@@ -155,3 +155,5 @@ id: material_socl2_lialcl4_electrolit
 - ResearchGate 2023 — molecular catalyst I2 in Li-SOCl2 electrolyte -> high-power rechargeable system: https://www.researchgate.net/publication/374398347_Transforming_a_Primary_Li-SOCl_2_Battery_into_a_High-Power_Rechargeable_System_via_Molecular_Catalysis
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

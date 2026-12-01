@@ -244,3 +244,5 @@ _Обратные ссылки проставляются через graphs/ (с
 - Наполненный PEEK CF30/GF30 — когда нужна жёсткость/размеростабильность.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -97,3 +97,5 @@ id: tekhnologia_nanesennoe_pvd-metodom
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

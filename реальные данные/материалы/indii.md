@@ -139,3 +139,5 @@ id: material_indii
 - MaTecK, «Indium (In)»: плотность 7,31 г/см³, k 81,6 Вт/(м·К): <https://www.mateck.com/material/elements/indium> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

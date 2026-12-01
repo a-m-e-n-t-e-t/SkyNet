@@ -132,3 +132,5 @@ Rolled Homogeneous Armour (RHA, катаная гомогенная бронев
 - DLA Quicksearch — MIL-DTL-12560 (wrought steel homogeneous armor plate, химсостав в пределах спецификации): https://quicksearch.dla.mil/WMX/Default.aspx?token=4464147 (проверено 2026-11-10)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

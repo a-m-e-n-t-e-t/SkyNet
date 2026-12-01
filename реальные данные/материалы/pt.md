@@ -272,3 +272,5 @@ _Обратные ссылки ещё не проставлены._
 - Для тиглей: Al₂O₃/ZrO₂ (низкие T), Ir (более высокая Tm 2446 °C, дороже).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

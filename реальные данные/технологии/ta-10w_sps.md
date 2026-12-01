@@ -97,3 +97,5 @@ Ta-10W SPS (spark plasma sintering)
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

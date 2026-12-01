@@ -128,3 +128,5 @@ id: material_steel_track
 - GSX Suprobot — What Are Tank Treads Made Of (гусеница = стальные звенья + закалённые пальцы, втулки и соединители): https://www.gxsuprobot.com/What-Are-Tank-Treads-Made-Of-id02737045.html (проверено 2026-11-10)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

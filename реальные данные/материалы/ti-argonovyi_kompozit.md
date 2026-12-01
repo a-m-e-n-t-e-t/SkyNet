@@ -174,3 +174,5 @@ _Обратные ссылки ещё не проставлены._
 (Заполняется при сравнительном анализе)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

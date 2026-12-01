@@ -141,3 +141,5 @@ id: material_cellulose
 - https://plastiquarian.com/?page_id=14226 (Cross & Bevan & Beadle — патент на вязкозу, 1892)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

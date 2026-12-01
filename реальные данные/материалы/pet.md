@@ -123,3 +123,5 @@ PET — полиэтилентерефталат, термопластичный
 полукристаллический (триклинная ячейка)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

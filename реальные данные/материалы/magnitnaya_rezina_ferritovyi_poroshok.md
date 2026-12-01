@@ -211,3 +211,5 @@ Fe₃O₄ (магнетит) 1–20 wt% + силиконовый каучук (E
 _Обратные ссылки ещё не проставлены._
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

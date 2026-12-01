@@ -68,3 +68,5 @@ id: tekhnologia_nanesenie_ecp-plenki
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

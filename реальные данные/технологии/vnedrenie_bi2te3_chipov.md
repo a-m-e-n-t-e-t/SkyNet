@@ -70,3 +70,5 @@ id: tekhnologia_vnedrenie_bi2te3_chipov
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

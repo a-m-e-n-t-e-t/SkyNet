@@ -205,3 +205,5 @@ id: material_halve_p_vdf-trfe-cfe
 - сенсоры и energy harvesting (промышленная линейка Piezotech RT).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

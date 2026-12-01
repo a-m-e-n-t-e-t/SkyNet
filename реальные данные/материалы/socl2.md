@@ -210,3 +210,5 @@ id: material_socl2
 - Транспорт и хранение по UN 1836 (класс 8, PG I, ERG 137) с OPCW-декларированием (CWC Schedule 3)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -204,3 +204,5 @@ Ge2Sb2Te5 (GST-225) — халькогенидный стеклообразны�
 Стехиометрии псевдобинарной системы GeTe–Sb2Te3: GST-326 (Ge3Sb2Te6, GeTe-обогащённая — термостабильность), GST-225 (базовая), GST-124 (GeSb2Te4), GST-147 (GeSb4Te7, Sb2Te3-обогащённая — быстрое переключение); родственный AgInSbTe (AIST) для оптических носителей.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

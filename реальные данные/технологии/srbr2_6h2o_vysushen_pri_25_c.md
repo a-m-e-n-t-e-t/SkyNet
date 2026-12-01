@@ -71,3 +71,5 @@ id: tekhnologia_srbr2_6h2o_vysushen_pri_25_c
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

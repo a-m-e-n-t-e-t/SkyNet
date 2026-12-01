@@ -231,3 +231,5 @@ _Обратные ссылки ещё не проставлены._ (типов�
 - https://materialsfutures.org/article/doi/10.1088/2752-5724/ac88e7 (Materials Futures 2023: обзор микроструктуры и стабильности Ni-YSZ анодов)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

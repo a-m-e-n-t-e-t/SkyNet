@@ -137,3 +137,5 @@ DGEBA. Матрица ламинатов, заливочный компаунд 
   смол (Westlake Epoxy/Hexion) при её создании.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

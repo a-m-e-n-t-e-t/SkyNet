@@ -154,3 +154,5 @@ id: material_karbonilnoe_zhelezo
 - Wikipedia, Carbonyl iron (высокоочищенное железо из Fe(CO)₅): https://en.wikipedia.org/wiki/Carbonyl_iron (проверено 2026-11-06)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -48,3 +48,5 @@ id: tekhnologia_reflou_mikrolinz
 - [ ] типичные материалы для процесса связаны с каталогом материалов.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -90,3 +90,5 @@ id: material_nizn_ferrit
 - Wurth Elektronik, «Ferrite Bead Cable 742700»: <https://uk.rs-online.com/web/p/ferrite-beads/2651681> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

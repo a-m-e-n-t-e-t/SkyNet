@@ -173,3 +173,5 @@ id: material_ingaassb
 - Ishiyama T. et al. (2024), «Bayesian optimization-driven enhancement of the thermoelectric properties of InGaAsSb thin films», npj Materials Degradation: поли-плёнки на пластиковых подложках, оптимальная Tподл 205 °C: <https://www.nature.com/articles/s41427-024-00536-w> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

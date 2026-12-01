@@ -215,3 +215,5 @@ id: material_hfo2
 - высокотемпературная керамика: тигли, теплоизоляция, защитные покрытия.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

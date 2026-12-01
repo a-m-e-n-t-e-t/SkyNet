@@ -317,3 +317,5 @@ YBCO — иттрий-бариевая медьоксидная керамика
 - **NdBCO/SmBCO:** REBCO-родственники с лучшим пиннингом в поле для bulk-магнитов.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

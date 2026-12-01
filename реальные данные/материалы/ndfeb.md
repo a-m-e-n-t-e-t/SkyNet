@@ -251,3 +251,5 @@ NdFeB — магнитотвёрдый материал на основе инт
 - `часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_magnet` — магнит_ротор
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

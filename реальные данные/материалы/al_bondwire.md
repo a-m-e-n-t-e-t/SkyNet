@@ -185,3 +185,5 @@ Al-CR, Sc-легированный AlX); тонкая проволока для 
   нормируется в открытых datasheets; рост зерна в петле — объект исследований power-cycling.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

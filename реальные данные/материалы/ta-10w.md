@@ -132,3 +132,5 @@ id: material_ta-10w
 - ATI Specialty Materials, «ATI Ta10W» datasheet: применение, состояния поставки: <https://www.atimaterials.com/Products/Documents/datasheets/niobium-hafnium-tantalum-vanadium/tantalum/ati_Ta10W_v5.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

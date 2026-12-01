@@ -138,3 +138,5 @@ Carbon fiber composite (CFRP — Carbon Fiber Reinforced Polymer) — слоис
 - NIJ Standard 0101.06 (armor)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

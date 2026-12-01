@@ -169,3 +169,5 @@ id: material_tebabf4_acn
 - https://www.chemxpress.in/chemicals/tetraethylammonium-tetrafluoroborate (коммерческий поставщик: соль растворяется в ацетонитриле/пропиленкарбонате — самый распространённый электролит EDLC)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

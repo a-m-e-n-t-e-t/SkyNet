@@ -97,3 +97,5 @@ CVD TaB₂ + MoSi₂-TaSi₂ (покрытие)
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

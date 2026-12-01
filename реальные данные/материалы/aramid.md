@@ -123,3 +123,5 @@ id: material_aramid
 полукристаллический (водородные связи между цепями)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

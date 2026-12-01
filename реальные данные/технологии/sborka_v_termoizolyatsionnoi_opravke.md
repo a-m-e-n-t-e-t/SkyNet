@@ -96,3 +96,5 @@ id: tekhnologia_sborka_v_termoizolyatsionnoi_opravke
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

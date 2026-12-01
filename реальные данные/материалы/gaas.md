@@ -140,3 +140,5 @@ id: material_gaas
 - IISc Heterojunction Lab (2017), «Grain boundaries in Thin-Film Polycrystalline GaAs Solar Cells: A Simulation Study»: <https://www.cense.iisc.ac.in/heterojunctionLab/talk/2017_pvsc_khushboo> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -256,3 +256,5 @@ id: material_karbon
   (SiC), не голым углеродом.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

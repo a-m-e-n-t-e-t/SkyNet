@@ -270,3 +270,5 @@ _Обратные ссылки ещё не проставлены._
 BeO (выше k, но токсичен), Al₂O₃ (дешевле, k ≈ 24–28 Вт/(м·К)), Si₃N₄ (прочнее, k ≈ 90).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

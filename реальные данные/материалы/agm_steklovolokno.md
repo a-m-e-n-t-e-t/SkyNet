@@ -180,3 +180,5 @@ AGM (Absorbent Glass Mat) — нетканое полотно из ультра�
 - `экономика.цена_usd_kg` — рынок торгует м² при заданной плотности (г/м²).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

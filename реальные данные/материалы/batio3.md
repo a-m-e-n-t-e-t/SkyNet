@@ -246,3 +246,5 @@ id: material_batio3
 - MaTecK, «Metal Single Crystals» (страница каталога, перечни категорий): «Oxide Single Crystals: BaTiO₃, Cr₂O₃, FeₓO, NiO, ZnO…»: <https://www.mateck.com/material/metal-single-crystals> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

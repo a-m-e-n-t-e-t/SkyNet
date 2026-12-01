@@ -175,3 +175,5 @@ _Обратные ссылки ещё не проставлены._
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

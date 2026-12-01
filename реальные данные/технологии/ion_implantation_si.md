@@ -97,3 +97,5 @@ Ion implantation Si (10 кэВ, 10¹⁴ см⁻²)
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

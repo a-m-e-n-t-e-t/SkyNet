@@ -123,3 +123,5 @@ C (sp²/sp³) — carbon nanotubes (аллотроп углерода)
 свернутый графеновый лист (цилиндр)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

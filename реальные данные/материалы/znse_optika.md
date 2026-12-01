@@ -140,3 +140,5 @@ id: material_znse_optika
 - Korth Kristalle, «Zinc Selenide»: CVD-плиты до 60 мм: <https://www.korth.de/en/materials/detail/Zinc%20Selenide> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

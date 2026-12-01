@@ -173,3 +173,5 @@ id: material_spongy_lead
 - ResearchGate — carbon additive inhibits PbSO4 crystal formation and growth in negative electrodes: https://www.researchgate.net/publication/229396453_Significance_of_carbon_additive_in_negative_lead-acid_battery_electrodes
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

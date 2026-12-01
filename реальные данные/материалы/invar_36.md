@@ -89,3 +89,5 @@ id: material_invar_36
 - Carpenter Technology, «INVAR 36»: КТР ~1/10 от углеродистой стали до 204 °C: <https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Invar%2036.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

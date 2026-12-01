@@ -179,3 +179,5 @@ id: material_grafit_kompozit_bpp
 5. **Смолопропитанный плотный** — вакуумная пропитка для газонепроницаемости от 0.3 мм; базовая герметизирующая модификация файла.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

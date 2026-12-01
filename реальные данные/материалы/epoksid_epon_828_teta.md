@@ -149,3 +149,5 @@ EPON 828) + аминный отвердитель TETA. Заливается п�
   смол (Westlake Epoxy/Hexion) при её создании.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

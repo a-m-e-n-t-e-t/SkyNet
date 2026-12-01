@@ -214,3 +214,5 @@ id: material_aluminum_1100
 - `экономика.цена_usd_kg` — товарный металл, цена привязана к LME.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

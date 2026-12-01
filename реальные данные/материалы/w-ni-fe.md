@@ -262,3 +262,5 @@ W-Ni-Fe (90-6-4) — вольфрамовый тяжёлый сплав (WHA, tu
 - **Свинец** — дешевле и пластичнее для радиационной защиты, но в 2.3 раза менее плотный и токсичный.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

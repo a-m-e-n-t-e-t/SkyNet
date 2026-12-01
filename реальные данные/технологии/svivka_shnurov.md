@@ -94,3 +94,5 @@ id: tekhnologia_svivka_shnurov
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

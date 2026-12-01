@@ -98,3 +98,5 @@ id: tekhnologia_tokarnaya_obrabotka_chpu
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

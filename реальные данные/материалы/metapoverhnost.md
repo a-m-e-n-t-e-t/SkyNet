@@ -236,3 +236,5 @@ id: material_metapoverhnost
 _Обратные ссылки ещё не проставлены._ (конкретный экземпляр: `lumotive_metasurface.md` — жидкокристаллическая метаповерхность LiDAR)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -154,3 +154,5 @@ id: material_aluminum_electrolytic
 - `экономика.цена_usd_kg` — компонент ценится поштучно.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

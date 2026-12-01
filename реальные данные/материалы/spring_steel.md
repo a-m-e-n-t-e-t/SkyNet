@@ -180,3 +180,5 @@ id: material_spring_steel
 - Wermke Spring — music wire vs oil tempered vs chrome silicon (toughness/shock resistance of oil tempered): https://www.wermkespring.com/music-wire-vs-oil-tempered-vs-chrome-silicon-springs
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

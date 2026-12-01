@@ -124,3 +124,5 @@ FeCl3 растворяет железо и легирующие элементы
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

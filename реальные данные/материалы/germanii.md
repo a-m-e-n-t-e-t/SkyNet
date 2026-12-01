@@ -140,3 +140,5 @@ id: material_germanii
 - AIP Publishing, «High thermoelectric power factors in polycrystalline germanium thin films», APL 119, 132101 (2021): поли-Ge плёнки: <https://pubs.aip.org/aip/apl/article/119/13/132101/40925> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

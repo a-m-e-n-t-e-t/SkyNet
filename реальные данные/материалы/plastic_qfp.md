@@ -146,3 +146,5 @@ CEL) и Sumitomo Bakelite (SUMIKON). Свойства компаунда см. �
 - `экономика.цена_usd_kg` — корпус не торгуется как материал.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

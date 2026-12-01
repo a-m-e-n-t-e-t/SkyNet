@@ -147,3 +147,5 @@ id: material_pb_sb_alloy
 - https://blog.upsbatterycenter.com/lead-grids-changed-the-lead-acid-battery/ (Scudamore Sellon — свинцово-сурьмянистые решётки, 1881: «Adding antimony made the lead considerably stronger»)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

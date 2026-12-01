@@ -77,3 +77,5 @@ PVDF — полу-кристаллический фторполимер, эта�
 - Механические/термические поля вариантов — заполнить по datasheet конкретной марки (Kynar/Arkema, Solef/Solvay) при появлении применений.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

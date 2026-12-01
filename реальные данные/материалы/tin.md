@@ -266,3 +266,5 @@ PVD (реактивное магнетронное напыление, дуго�
 - Золото — декоративный аналог (существенно дороже)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

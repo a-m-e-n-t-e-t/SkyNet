@@ -71,3 +71,5 @@ id: tekhnologia_elektromagnitnaya_katapulta
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

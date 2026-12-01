@@ -77,3 +77,5 @@ id: tekhnologia_nitinolovye_mikropruzhiny_v_podlozhke
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

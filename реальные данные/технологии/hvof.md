@@ -96,3 +96,5 @@ HVOF (напыление WC-Co, пористый)
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

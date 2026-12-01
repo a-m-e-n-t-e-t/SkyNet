@@ -152,3 +152,5 @@ id: material_crofer_22_apu
 - https://en.wikipedia.org/wiki/Solid_oxide_fuel_cell (ферритные нержавеющие стали — стандартный материал интерконнектов)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

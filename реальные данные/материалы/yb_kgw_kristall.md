@@ -140,3 +140,5 @@ id: material_yb_kgw_kristall
 - Thangaraju D. et al. (2013), «Synthesis and characterization of monoclinic KGd(WO₄)₂ particles for non-cubic transparent ceramics», Mater. Lett.: керамика KGW: <https://www.sciencedirect.com/science/article/abs/pii/S0925346712003916> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

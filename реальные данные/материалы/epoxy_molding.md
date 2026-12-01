@@ -166,3 +166,5 @@ id: material_epoxy_molding
   цен нет.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

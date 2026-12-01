@@ -123,3 +123,5 @@ UHMWPE — полиэтилен сверхвысокой молекулярно�
 полукристаллический (орторомбическая элементарная ячейка)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -196,3 +196,5 @@ id: material_graphite
 - Momentive Technologies, «Highly-Oriented Pyrolytic Graphite»: минимальная мозаичность для оптики пучков: <https://www.momentivetech.com/products/ceramics/highly-oriented-pyrolytic-graphite> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

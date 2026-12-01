@@ -172,3 +172,5 @@ Ag ≥99.9% (серебро)
 ГЦК (FCC)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

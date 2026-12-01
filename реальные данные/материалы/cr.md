@@ -133,3 +133,5 @@ id: material_cr
 - NIST J. Res. 40 (1948): механические свойства электролитического хрома: <https://nvlpubs.nist.gov/nistpubs/jres/40/jresv40n1p31_A1b.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

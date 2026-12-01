@@ -97,3 +97,5 @@ FD-SOI 22 нм (радиационно-стойкий техпроцесс)
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

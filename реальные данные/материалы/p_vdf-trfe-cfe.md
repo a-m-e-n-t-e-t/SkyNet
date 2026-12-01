@@ -219,3 +219,5 @@ VDF 58.5–72.2 мол.% (дипольная основа), TrFE 17.8–31.5 м�
 - Эластомерные DEA (акриловые/силиконовые): большие штаммы, но нужны кВ-напряжения.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

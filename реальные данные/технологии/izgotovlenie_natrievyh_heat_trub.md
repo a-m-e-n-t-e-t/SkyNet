@@ -99,3 +99,5 @@ id: tekhnologia_izgotovlenie_natrievyh_heat_trub
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

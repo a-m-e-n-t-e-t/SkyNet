@@ -134,3 +134,5 @@ id: material_cp-ti
 - Vulcan Specialty Products, «Titanium sheet & plate»: плотность проката: <https://rolledmetals.vulcanspecialtyproducts.com/wp-content/uploads/2026/03/Titanium.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

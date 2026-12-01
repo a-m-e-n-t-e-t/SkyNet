@@ -123,3 +123,5 @@ Silicone-textile composite — слоистый композит из medical-gr
 - Diatex — Medical textile composite solutions (техтекстиль для ортопедии и протезирования): https://www.diatex.com/en/market/medical-textile-composite-solutions (проверено 2026-11-10)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -141,3 +141,5 @@ id: material_ktp_ktio_po4
 - Hirano S.I. et al. (1995), «Synthesis of KTiOPO₄ (KTP) Thin Films Using Metallo-organics», J. Am. Ceram. Soc.: поли-KTP плёнки при 600 °C: <https://ceramics.onlinelibrary.wiley.com/doi/abs/10.1111/j.1151-2916.1995.tb09069.x> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

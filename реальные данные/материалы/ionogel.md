@@ -245,3 +245,5 @@ _Обратные ссылки ещё не проставлены._
 - PVA-ионогели (Pietrzyk-Thel 2025): высокая гибкость и стабильность — водная/спиртовая база ограничивает окно напряжения.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

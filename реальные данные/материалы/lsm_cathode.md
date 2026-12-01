@@ -162,3 +162,5 @@ LSM-20 — стронций-легированный манганит ланта
 - https://www.fuelcellstore.com/lsm-ysz-composite-cathode-powder (Fuel Cell Store: LSM-YSZ Composite Cathode Powder, 50/50 wt%)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

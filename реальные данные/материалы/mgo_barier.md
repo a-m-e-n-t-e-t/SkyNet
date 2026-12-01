@@ -141,3 +141,5 @@ id: material_mgo_barier
 - Wang W.G. et al. (2010), «Understanding tunneling magnetoresistance during thermal annealing in MgO-based junctions with CoFeB electrodes» (MIT): текстурированные распылённые барьеры: <https://dspace.mit.edu/server/api/core/bitstreams/815cb4c2-7170-43fa-8145-42a0b1b5ac2e/content> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

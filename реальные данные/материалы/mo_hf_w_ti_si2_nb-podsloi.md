@@ -177,3 +177,5 @@ id: material_mo_hf_w_ti_si2_nb-podsloi
 (Заполняется при сравнительном анализе)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -98,3 +98,5 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

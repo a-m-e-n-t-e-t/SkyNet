@@ -212,3 +212,5 @@ DOE Isotope Program (США), освоенное капсулирование. �
 - `экономика.цена_usd_kg` — изотопная программа, договорные цены; нормировать нечем.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

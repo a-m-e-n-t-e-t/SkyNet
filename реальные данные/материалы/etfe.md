@@ -216,3 +216,5 @@ ETFE (ethylene tetrafluoroethylene) — фторполимерный термо�
 PTFE (выше рабочая температура и химстойкость, ниже жёсткость и ударопрочность), FEP/PFA (аналогичные фторполимеры), PVDF (дешевле, ниже химстойкость), пероксидно-сшитая EVA (стандартная инкапсуляция Si-PV — Witteck et al., NREL 2024).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

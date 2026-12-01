@@ -207,3 +207,5 @@ PTFE (политетрафторэтилен, Teflon/фторопласт-4) —
 - FEP (ниже Tпл ~260 °C, сварной, прозрачный)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

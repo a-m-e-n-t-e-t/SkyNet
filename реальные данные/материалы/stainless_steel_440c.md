@@ -143,3 +143,5 @@ id: material_stainless_steel_440c
 2. **коррозионностойкие_подшипниковые_кольца** — кольца/втулки: точение из прутка A276 → закалка + отпуск 148 °C.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

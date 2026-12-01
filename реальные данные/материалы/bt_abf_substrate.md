@@ -221,3 +221,5 @@ id: material_bt_abf_substrate
 - `экономика.цена_usd_kg` ABF — каталожные цены за катушку не публикуются.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

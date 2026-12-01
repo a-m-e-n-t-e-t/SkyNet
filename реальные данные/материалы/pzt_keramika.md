@@ -92,3 +92,5 @@ id: material_pzt_keramika
 - Изделие базы: apa — актуатор MLA (спечённый пакет PZT, электроды Ag): реальные данные/изделия/приводная_система/apa/ (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

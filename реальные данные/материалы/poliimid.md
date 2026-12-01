@@ -257,3 +257,5 @@ _Обратные ссылки проставляются автоматичес
 - Для FPC: PET/PI-композиты и LCP-плёнки (ниже цена, выше влагобарьер).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

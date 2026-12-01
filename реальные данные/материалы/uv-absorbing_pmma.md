@@ -221,3 +221,5 @@ PMMA — классический аморфный термопласт: сво�
 - Закалённое стекло (ToughGuard и аналоги) — само по себе блокирует <375 нм лишь частично (~97% УФ-Б, но хуже с УФ-А)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -205,3 +205,5 @@ id: material_activated_carbon
 - `экономика.цена_usd_kg` — цены YP-марок и технического угля различаются на порядки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

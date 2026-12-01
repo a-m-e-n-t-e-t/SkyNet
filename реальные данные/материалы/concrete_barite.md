@@ -138,3 +138,5 @@ id: material_concrete_barite
 - https://www.oakridger.com/story/news/2022/11/15/bulk-shielding-reactor-at-ornl-demolished/69646429007/ (ORNL Bulk Shielding Reactor: построен в 1950-е для исследований радиационной защиты, программа ANP)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

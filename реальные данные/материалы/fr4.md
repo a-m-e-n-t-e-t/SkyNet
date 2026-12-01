@@ -155,3 +155,5 @@ FR-4 — NEMA-класс огнестойкого стеклотекстолит
   (Isola и др.) сослаться на неё; до этого поле оставлено заглушкой.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

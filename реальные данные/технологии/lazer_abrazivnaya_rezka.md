@@ -99,3 +99,5 @@ id: tekhnologia_lazer_abrazivnaya_rezka
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

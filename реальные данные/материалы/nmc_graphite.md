@@ -158,3 +158,5 @@ NMC-катод обеспечивает интеркаляцию Li⁺ межд�
 - PMC10628913 (обзор) — монокристаллический vs поликристаллический NMC: частицы ~10 мкм vs 2–5 мкм, микрорастрескивание, SC-NMC532 тысячи циклов, 100.09 % @100 циклов 0.2C, граница Ni 0.6/0.76, расплав-солевой синтез — https://pmc.ncbi.nlm.nih.gov/articles/PMC10628913
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

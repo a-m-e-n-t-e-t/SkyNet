@@ -135,3 +135,5 @@ id: material_nitinol
 - Gupta S. et al. (2014): удлинение при разрыве проволоки: <https://pmc.ncbi.nlm.nih.gov/articles/PMC6553620> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

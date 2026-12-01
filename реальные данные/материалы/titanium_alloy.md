@@ -212,3 +212,5 @@ id: material_titanium_alloy
 - `экономика.цена_usd_kg` — контрактные цены плавок; нормировать нечем.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

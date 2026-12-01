@@ -181,3 +181,5 @@ Paper»): стандартный газодиффузионный слой (GDL)
 - `экономика.цена_usd_kg` — рынок листов: цена за м² зависит от толщины и MPL.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

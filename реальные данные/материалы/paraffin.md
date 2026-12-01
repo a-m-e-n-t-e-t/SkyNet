@@ -128,3 +128,5 @@ id: material_paraffin
 поликристаллический (орторомбическая)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

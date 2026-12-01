@@ -194,3 +194,5 @@ id: material_pbte_teg
 - NETZSCH, «PbTe — A Thermoelectric Material: Heat Capacity and Thermal Conductivity»: термоэлектрический PbTe: <https://analyzing-testing.netzsch.com/en-US/application-literature/pbte-a-thermoelectric-material-heat-capacity-and-thermal-conductivity> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

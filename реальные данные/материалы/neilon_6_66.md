@@ -229,3 +229,5 @@ id: material_neilon_6_66
 - PA12 / PA11: для SLS, ниже влагопоглощение; POM: ниже ползучесть и влагопоглощение.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

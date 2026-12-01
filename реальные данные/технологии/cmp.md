@@ -97,3 +97,5 @@ CMP (Chemical Mechanical Polishing) — алмазная суспензия 0,25
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

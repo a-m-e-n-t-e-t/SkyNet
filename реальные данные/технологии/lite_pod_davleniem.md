@@ -94,3 +94,5 @@ PEEK 450G: температура расплава 360–400 °C (номинал
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

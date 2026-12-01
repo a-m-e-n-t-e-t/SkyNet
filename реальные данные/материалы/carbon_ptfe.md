@@ -175,3 +175,5 @@ PTFE формирует в порах стабильные газовые кан
 - `экономика.цена_usd_kg: null` — товар — электрод-лист, цен за кг материала нет.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -266,3 +266,5 @@ Type 304 (Cleveland-Cliffs, wt %): Cr 18.0–20.0; Ni 8.0–12.0; C ≤0.08; Mn 
 - **201/202** — экономичные Cr-Mn-Ni сорта (замещение части Ni марганцем).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

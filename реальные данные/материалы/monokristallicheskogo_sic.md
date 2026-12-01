@@ -284,3 +284,5 @@ id: material_monokristallicheskogo_sic
 _Обратные ссылки ещё не проставлены._
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

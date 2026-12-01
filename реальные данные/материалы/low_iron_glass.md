@@ -151,3 +151,5 @@ id: material_low_iron_glass
 - `экономика.цена_usd_kg` — рынок м² (2–3,2 мм), цена волатильна.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

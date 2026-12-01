@@ -138,3 +138,5 @@ id: material_electrical_steel
 - **якоря_электрических_машин** — пакеты якорей/статоров вращающихся машин (анизотропия < 5 % вдоль/поперёк прокатки).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

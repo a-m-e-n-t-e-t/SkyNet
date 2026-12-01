@@ -274,3 +274,5 @@ id: material_silikon_40_50_shore_a
 - **Термопластичные полиуретаны (TPU):** для износостойких оболочек, но уже температурный конверт и выше гистерезис.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -185,3 +185,5 @@ id: material_ceramic_mlcc
   заполнить при появлении источника с ценой конкретной формы поставки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

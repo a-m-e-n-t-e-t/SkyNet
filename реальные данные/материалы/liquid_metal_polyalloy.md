@@ -140,3 +140,5 @@ Liquid metal polyalloy — слоистый композит из жидкоме
 - ASTM E2251 — liquid-in-glass thermometers
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

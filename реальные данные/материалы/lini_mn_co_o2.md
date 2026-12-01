@@ -153,3 +153,5 @@ id: material_lini_mn_co_o2
 - Материалы: реальные данные/материалы/
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

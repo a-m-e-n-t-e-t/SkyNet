@@ -140,3 +140,5 @@ id: material_gan_hemt
 - Ammono, «HVPE-GaN growth — On the bumpy road to bulk GaN»: паразитный поли-GaN в HVPE-реакторе: <http://ammono.com/files/HVPE_Bumpy_Road.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

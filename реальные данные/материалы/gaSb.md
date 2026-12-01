@@ -202,3 +202,5 @@ GaSb-фотоэлементы.
   верификации.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

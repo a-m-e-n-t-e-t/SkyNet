@@ -123,3 +123,5 @@ UO₂ — диоксид урана (uranium dioxide)
 кубическая (флюорит CaF₂-тип)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

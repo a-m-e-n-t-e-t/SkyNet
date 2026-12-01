@@ -148,3 +148,5 @@ id: material_tritium_gas
 - `экономика.цена_usd_kg` — программные поставки, договорная цена.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

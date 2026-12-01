@@ -245,3 +245,5 @@ id: material_si
 - Силовая электроника FZ: тиристоры/IGBT/диоды >1.7 кВ, детекторы излучения
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

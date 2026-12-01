@@ -159,3 +159,5 @@ id: material_glass_ceramic_bcas
 - https://eureka.patsnap.com/materials/barium-aluminosilicate-ceramic
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

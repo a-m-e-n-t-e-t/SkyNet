@@ -160,3 +160,5 @@ id: material_coefeb_mgo
 - [INL — магниторезистивные датчики на линейзованных CoFeB/MgO MTJ с TMR ~200 %](https://inl.int/magnetoresistive-sensors)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

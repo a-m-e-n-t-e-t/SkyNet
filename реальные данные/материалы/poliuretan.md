@@ -264,3 +264,5 @@ _Обратные ссылки проставляются автоматичес
 - Для теплоизоляции: EPS/XPS (дешевле, k хуже 0.031–0.038), минвата (негорючесть, k ~0.037–0.045).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

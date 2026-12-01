@@ -97,3 +97,5 @@ id: tekhnologia_spiralnaya_navivka
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

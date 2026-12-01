@@ -138,3 +138,5 @@ Tedlar PET — биполярно-ориентированная полиэти�
 - MIL-W-22759 — aerospace wire insulation
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

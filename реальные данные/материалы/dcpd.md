@@ -123,3 +123,5 @@ C₁₀H₁₂ — dicyclopentadiene (DCPD)
 молекулярный кристалл
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

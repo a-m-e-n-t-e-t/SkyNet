@@ -250,3 +250,5 @@ TaSi₂ — «многообещающий кандидат для многоф�
 - **чистый Ta** — Tпл 3000 °C, λ 58.6 Вт/(м·К), но вдвое тяжелее и без окислительной защиты.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

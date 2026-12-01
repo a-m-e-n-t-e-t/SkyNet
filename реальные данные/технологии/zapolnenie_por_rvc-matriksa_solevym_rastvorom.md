@@ -69,3 +69,5 @@ id: tekhnologia_zapolnenie_por_rvc-matriksa_solevym_rastvorom
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

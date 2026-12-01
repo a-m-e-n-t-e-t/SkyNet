@@ -98,3 +98,5 @@ id: material_algaas
 - Ioffe Institute, «AlGaAs — Thermal properties»: Tпл и k как функции состава x: <http://www.ioffe.ru/SVA/NSM/Semicond/AlGaAs/thermal.html> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

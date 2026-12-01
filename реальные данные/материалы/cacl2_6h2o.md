@@ -123,3 +123,5 @@ CaCl₂·6H₂O — гексагидрат хлорида кальция
 гексагональная
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

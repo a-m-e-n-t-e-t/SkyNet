@@ -154,3 +154,5 @@ id: material_cast_iron
   группы; закрыть при появлении литейного производства в базе.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

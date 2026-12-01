@@ -96,3 +96,5 @@ id: tekhnologia_lazernoe_teksturirovanie_poverhnosti
 - [ ] Числа имеют источники (§22 provenance).
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

@@ -175,3 +175,5 @@ id: material_berillii
 - Coyle L., «Beryllium: Properties and Applications» (Univ. of Arizona tutorial): удельная жёсткость, теплопроводность: <https://wp.optics.arizona.edu/optomech/wp-content/uploads/sites/53/2016/10/L.-Coyle-Tutorial.pdf> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

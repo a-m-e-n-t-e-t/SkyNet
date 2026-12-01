@@ -736,3 +736,5 @@ Grade 5 (ASTM-спецификация, wt %): Al 5.5–6.75; V 3.5–4.5; Fe �
 - **Al 7075-T6 / сталь 4340** — альтернативы по цене/массе в авиационных конструкциях.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

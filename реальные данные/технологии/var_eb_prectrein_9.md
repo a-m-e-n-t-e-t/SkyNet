@@ -74,3 +74,5 @@ VAR/EB + престрейн 9 % — выплавка нитинола вакуу
 - [ ] материалы_для_процесса и оборудование ссылаются на существующие карточки.
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

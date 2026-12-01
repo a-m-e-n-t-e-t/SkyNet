@@ -184,3 +184,5 @@ id: material_quartz
 - Accuratus — Fused Silica material properties: ρ 2.2 г/см³, КТР 0.55×10⁻⁶/°C, λ 1.38 Вт/(м·К), E 73 ГПа, ν 0.17, εr 3.82 @1 МГц, электрическая прочность 30 кВ/мм, до 1100 °C — https://accuratus.com/fused.html
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->

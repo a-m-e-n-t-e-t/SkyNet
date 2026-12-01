@@ -133,3 +133,5 @@ id: material_ir
 - Sunny Steel, «High Purity Iridium»: температура плавления: <https://www.sunnysteel.com/iridium.php> (проверено 2026-12-01)
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: confirmed template freshness -->
