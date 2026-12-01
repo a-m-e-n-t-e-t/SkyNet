@@ -55,8 +55,51 @@ id: material_pbte_teg
   вариант: монокристаллический
   основной: нет
   существует: да
-  описание: 'монокристаллы выращиваются (Czochralski/Бриджмен/зонная плавка) — справочный ответ пары моно↔поли'
-
+  описание: 'Монокристаллы PbTe (метод Чохральского, выращивание по Ситоу 2022; родственный
+    PbSe — Бриджмен): термоэлектрические ветви ТЭГ, исследовательские образцы; легирование Na/Tl/I
+    задаёт p/n-тип и фактор мощности; решёточная теплопроводность моно- выше поли-керамики (холодное
+    прессование снижает её на 10–15 %)'
+  кристаллография:
+    сингония: кубическая
+    структурный_тип: галенит (NaCl-тип, PbTe)
+    пространственная_группа: Fm-3m
+    размер_зерна_мкм: null
+    текстура: нет
+  механические:
+    плотность_кг_м3: null
+    предел_прочности_МПа: null
+    предел_текучести_МПа: null
+    модуль_юна_ГПа: null
+    коэффициент_пуассона: null
+    относительное_удлинение_pct: null
+    ударная_вязкость_Дж_см2: null
+    усталостная_прочность_МПа: null
+    твердость_hv: null
+    твердость_hrc: null
+    твердость_мооса: null
+    коэффициент_демпфирования: null
+  термические:
+    температура_плавления_C: null
+    теплопроводность_вт_м_к: null
+    теплоёмкость_Дж_кг_К: null
+    ктр_1_К: null
+    минимальная_рабочая_температура_C: null
+    максимальная_рабочая_температура_C: null
+  химическая_стойкость:
+    вода_и_влажность: высокая
+    кислоты: низкая
+    щёлочи: средняя
+    солевой_туман: высокая
+    растворители_и_топливо: высокая
+    высокотемпературное_окисление: средняя
+    уф_излучение: высокая
+    радиация: высокая
+    биоповреждения: высокая
+  экономика:
+    цена_usd_kg: null
+    форма_поставки: слитки Чохральского/Бриджмена (исследовательские ТЭГ-ветви)
+    условия_цены: единичные лабораторные партии; промышленность использует спечённые поли-ветви
+  источник_url: https://www.sciencedirect.com/science/article/abs/pii/S0167577X2201151X
 кристаллическая_структура: поликристаллический
 вариант_структуры: thermoelectric_legs
 оптимальная_структура:
@@ -112,7 +155,7 @@ id: material_pbte_teg
     url: 'https://beyondnerva.wordpress.com/radioisotope-power-sources/mmrtg'
     проверено: '2026-11-06'
   создано: '2026-11-06'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-01'
 ---
 # pbte_teg
 
@@ -146,3 +189,6 @@ id: material_pbte_teg
 - https://ntrs.nasa.gov/citations/19700067079 (NASA NTRS, Linkous 1970: «SNAP 19 TAGS 85/2N» — первый полёт TAGS-85 в РИТЭГ для Viking Lander/Pioneer)
 - https://en.wikipedia.org/wiki/Systems_for_Nuclear_Auxiliary_Power (SNAP-3 — первый РИТЭГ в космосе, 1961, 2.5 Вт, PbTe-пары)
 - https://dokumen.pub/the-technology-of-discovery-radioisotope-thermoelectric-generators-and-thermoelectric-technologies-for-space-exploration-2022051673-2022051674-9781119811367-9781119811374-9781119811381.html («The Technology of Discovery», Wiley 2023: Teledyne Energy Systems — субподрядчик PbTe-TAGS пар SNAP-19 → MMRTG)
+- Seetawan T. et al., «Microstructural and thermoelectric properties of PbTe single crystals as grown by Czochralski method», Mater. Lett. 2022: моно-PbTe Чохральским; холодное прессование 2 ГПа + отжиг снижают решёточную k на 10–15 %: <https://www.sciencedirect.com/science/article/abs/pii/S0167577X2201151X> (проверено 2026-12-01)
+- Kogo G. et al., «Thermoelectric behavior of PbSe single crystals», 2016: моно-PbSe Бриджменом, k 1–1,7 Вт/(м·К) при 300 К: <https://www.osti.gov/servlets/purl/1424939> (проверено 2026-12-01)
+- NETZSCH, «PbTe — A Thermoelectric Material: Heat Capacity and Thermal Conductivity»: термоэлектрический PbTe: <https://analyzing-testing.netzsch.com/en-US/application-literature/pbte-a-thermoelectric-material-heat-capacity-and-thermal-conductivity> (проверено 2026-12-01)
