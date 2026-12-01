@@ -58,7 +58,7 @@ ensure_label "$LABEL" "$LABEL_DESC" "$LABEL_COLOR"
 UPD_LABEL="$(head -n1 "$OUT_DIR/updated.txt" 2>/dev/null || true)"
 if [[ -n "$UPD_LABEL" ]]; then
   ensure_label "$UPD_LABEL" \
-    "Дата-время последнего обновления задачи (автоматика file-dependencies.yml)" \
+    "Дата-время последнего обновления/проверки задачи (автоматика file-dependencies.yml)" \
     "1D76DB"
   echo "==> Метка последнего обновления: $UPD_LABEL"
 else
@@ -164,7 +164,15 @@ while IFS= read -r NUMBER; do
     IN_MANIFEST=$(jq -r --arg k "$KEY" 'has($k)' "$OUT_DIR/manifest.json")
     IN_KEEP=$(jq -rn --arg k "$KEY" --argjson keep "$KEEP" '$keep | index($k) != null')
   fi
-  if [[ "$IN_MANIFEST" == "true" || "$IN_KEEP" == "true" ]]; then
+  if [[ "$IN_KEEP" == "true" && "$IN_MANIFEST" != "true" ]]; then
+    # задача подтверждена перепроверкой (keep_keys) — остаётся открытой;
+    # обновляем только метку даты-времени последнего обновления/проверки
+    if [[ -n "${UPD_LABEL:-}" ]]; then
+      refresh_update_label "$NUMBER" "$UPD_LABEL" "задача обновлена"
+    fi
+    continue
+  fi
+  if [[ "$IN_MANIFEST" == "true" ]]; then
     continue
   fi
 
