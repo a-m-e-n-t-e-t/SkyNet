@@ -1,7 +1,7 @@
 ---
 id: material_ionnaya_zhidkost_emim_tfsi
 тип: материал
-класс: прочее                # уточнено (MP-6): ионная жидкость — соль в жидкой фазе, вне enum
+класс: ионная_жидкость                # было: прочее; уточнено (MP-6): ионная жидкость — соль в жидкой фазе, вне enum
 химический_состав: Ионная жидкость [EMIM][TFSI]
 кристаллическая_структура: аморфный
 структурные_варианты:
@@ -152,7 +152,7 @@ id: material_ionnaya_zhidkost_emim_tfsi
     url: 'https://www.proionic.com/product/1-ethyl-3-methylimidazolium-bistrifluoromethylsulfonylimide-electro'
     проверено: '2026-11-06'
   создано: '2026-11-03'
-  обновлено: '2026-12-01'
+  обновлено: 2026-12-01
 ---
 # ionnaya_zhidkost_emim_tfsi
 
