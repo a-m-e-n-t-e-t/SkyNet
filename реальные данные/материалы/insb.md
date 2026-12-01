@@ -100,7 +100,7 @@ id: material_insb
     форма_поставки: плёнки на больших подложках (сенсорные массивы)
     условия_цены: null
   источник_url: https://www.researchgate.net/publication/304338657_InSb_Photodiodes_for_Monolithic_Active_Focal_Plane_Arrays_on_GaAs_Substrates
-исследовательская_группа: требует_верификации
+исследовательская_группа: null
 метаданные:
   версия_схемы: 10.1
   версия_данных: реальная
