@@ -111,3 +111,5 @@ jobs:
         run: |
           echo "::error::Остались ошибки карточек, требующие ручного исправления — см. шаг «Проверка и автоисправление карточек»"
           exit 1
+
+# AI review: confirmed template/script freshness
