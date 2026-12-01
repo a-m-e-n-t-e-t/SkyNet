@@ -54,9 +54,25 @@ id: material_ingaassb
 - id: ingaassb-поликристаллический
   вариант: поликристаллический
   основной: нет
-  существует: нет
-  описание: 'поликристаллическая форма не производится — справочный ответ пары моно↔поли'
-
+  существует: да
+  описание: 'Поли-InGaAsSb тонкие плёнки (осаждение на подложки вплоть до пластиковых при ~205
+    °C): термоэлектрики гибкой электроники — байесовская оптимизация состава/режима (npj Mater.
+    2024); объёмная форма — спечённые термоэлектрики'
+  химическая_стойкость:
+    вода_и_влажность: средняя
+    кислоты: средняя
+    щёлочи: не_определён
+    солевой_туман: не_определён
+    растворители_и_топливо: не_определён
+    высокотемпературное_окисление: средняя
+    уф_излучение: высокая
+    радиация: не_определён
+    биоповреждения: не_определён
+  экономика:
+    цена_usd_kg: null
+    форма_поставки: плёнки (гибкие подложки), спечённые образцы
+    условия_цены: null
+  источник_url: https://www.nature.com/articles/s41427-024-00536-w
 кристаллическая_структура: монокристаллический
 вариант_структуры: single_phase
 оптимальная_структура:
@@ -123,7 +139,7 @@ id: material_ingaassb
     url: 'https://ntrs.nasa.gov/citations/19960007899'
     проверено: '2026-11-05'
   создано: '2026-11-05'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-01'
 ---
 # ingaassb
 
@@ -153,3 +169,5 @@ id: material_ingaassb
 - UNT Digital Library, «High Performance InGaAsSb TPV Cells» (решёточно-согласованные 0.52 эВ InGaAsSb/GaSb, multi-wafer MOCVD): https://digital.library.unt.edu/ark:/67531/metadc783329 (проверено 2026-11-06)
 - «Tandem GaSb/InGaAsSb thermophotovoltaic cells» (монолитные tandem LPE, моделирование и изготовление): https://www.academia.edu/51362352/Tandem_GaSb_InGaAsSb_thermophotovoltaic_cells (проверено 2026-11-06)
 - Semiconductor Today (2015): семейство InGaAsSb решёточно-согласовано с GaSb; рост GaSb на GaAs — с дислокациями: https://www.semiconductor-today.com/news_items/2015/apr/ucla_060415.shtml (проверено 2026-11-06)
+- Ishiyama T. et al. (2024), «Bayesian optimization-driven enhancement of the thermoelectric properties of InGaAsSb thin films», npj Materials Degradation: поли-плёнки на пластиковых подложках, оптимальная Tподл 205 °C: <https://www.nature.com/articles/s41427-024-00536-w> (проверено 2026-12-01)
+- Ishiyama T. et al. (2024), «Bayesian optimization-driven enhancement of the thermoelectric properties of InGaAsSb thin films», npj Materials Degradation: поли-плёнки на пластиковых подложках, оптимальная Tподл 205 °C: <https://www.nature.com/articles/s41427-024-00536-w> (проверено 2026-12-01)
