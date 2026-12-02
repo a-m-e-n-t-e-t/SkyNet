@@ -126,6 +126,11 @@ UHMWPE, формула повторяющегося звена -(CH₂-CH₂)n-,
 
 UHMWPE-волокно (Spectra): цепи сверхвысокой длины вытянуты и ориентированы; высшая удельная прочность, низкая плотность (0,97), ползучесть ограничивает нагрев.
 
+## Варианты реализации
+
+- Spectra разных марок прочности (900D/1000D и классы).
+- Формы: мононить, плетёнка, ткани (HB-классы).
+
 ## Источники
 
 - Honeywell Spectra® Fiber Physical Properties chart (официальный PDF, © 2013 Honeywell): https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/oneam/en-us/high-performance-fibers/documents/honeywell-SpectraFiber-PhysicalProperties-chart.pdf

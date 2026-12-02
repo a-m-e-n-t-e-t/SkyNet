@@ -185,6 +185,11 @@ scaling_type: количественный
 Полиимидный гибкий печатный кабель (polyimide FPC): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка по конструкции FPC (protoexpress: полиимидная плёнка + медная фольга + адгезив + coverlay): доминируют полиимидные слои и медь).
 
+## Варианты реализации
+
+- Гибкие платы 1–6 слоёв с разными полиимидными основаниями (толщина/стойкость).
+- Жёстко-гибкие (rigid-flex) — комбинированные конструкции.
+
 ## Источники
 
 - ProtoExpress — Flex PCB materials (polyimide base, copper foil, adhesive, coverlay) — https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials

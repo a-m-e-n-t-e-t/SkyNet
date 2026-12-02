@@ -78,6 +78,11 @@ id: izdelie_tedlar_pet
 
 Двухслойная плёнка: PVF-слой даёт УФ/химстойкость лицевой поверхности, PET-основа — механическую прочность.
 
+## Варианты реализации
+
+- Ламинаты PVF/PET разных толщин слоёв.
+- Клеевые варианты (с адгезивом/без).
+
 ## Источники
 
 - RenewSys PRESERV 1 — Tedlar-подложки с ПЭТ-сердцевиной 150/190/280 мкм, слой Tedlar 25 мкм, MVTR 1.7 г/м²/сут, прочность ≥90 МПа: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options (проверено 2026-11-05)
