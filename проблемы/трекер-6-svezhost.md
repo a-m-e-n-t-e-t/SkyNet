@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-02 08:12:49 UTC
+> **Метка генерации:** 2026-12-02 08:14:22 UTC
 
 ## 1. Шаблоны → скрипты-потребители (правило R11)
 
@@ -43,7 +43,7 @@
 |---|---|---|---|---|
 | `.github/workflows/ci.yml` | 2026-12-02 | 2 | 1 | `validate_templates.py` |
 | `.github/workflows/file-dependencies.yml` | 2026-12-02 | 2 | 1 | `dependency_map.py` |
-| `.github/workflows/issue-trackers.yml` | 2026-12-02 | 9 | 0 | — |
+| `.github/workflows/issue-trackers.yml` | 2026-12-02 | 9 | 1 | `issue_trackers.py` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-02 | 5 | 4 | `baza.py`, `check_cards.py`, `konstanty.py`, `lint_backlog.py` |
 | `.github/workflows/lint-cards.yml` | 2026-12-02 | 4 | 3 | `baza.py`, `check_cards.py`, `konstanty.py` |
 | `.github/workflows/update-lists.yml` | 2026-12-02 | 3 | 0 | — |
