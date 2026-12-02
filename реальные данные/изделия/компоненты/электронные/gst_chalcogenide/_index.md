@@ -96,6 +96,19 @@ canonical_inherits: material_gst
   толщина_плёнок: '10–100 нм (магнетронное напыление)'
 дата_создания: 2026-11-08
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://www.techinsights.com/blog/intel-3d-xpoint-memory-die-removed-intel-optanetm-pcm-phase-change-memory
+    дата: '2026-11-08'
+  создано: '2026-11-08'
+  обновлено: '2026-11-09'
 ---
 # material_gst_chalcogenide — Халькогенид GST для PCM-ячеек (алиас Ge2Sb2Te5)
 

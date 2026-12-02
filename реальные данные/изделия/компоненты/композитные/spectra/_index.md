@@ -100,6 +100,19 @@ canonical_inherits: material_uhmwpe
     применение: 'сталь — только где нужна жёсткость/температура; Spectra — лёгкие тяговые системы'
 дата_создания: 2026-11-03
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/oneam/en-us/high-performance-fibers/documents/honeywell-SpectraFiber-PhysicalProperties-chart.pdf
+    дата: '2026-11-06'
+  создано: '2026-11-03'
+  обновлено: '2026-11-09'
 ---
 # Материал: Spectra
 

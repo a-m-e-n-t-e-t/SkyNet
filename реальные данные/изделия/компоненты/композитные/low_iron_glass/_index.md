@@ -79,6 +79,19 @@ canonical_inherits: material_sio2_amorphous
 дата_обновления: 2026-11-09
 источник_url: https://borosilrenewables.com/images/products/Borosil-Glass-Specification-01.05.24.pdf
 источник_дата: 2026-11-06
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://borosilrenewables.com/images/products/Borosil-Glass-Specification-01.05.24.pdf
+    дата: '2026-11-06'
+  создано: '2026-11-05'
+  обновлено: '2026-11-09'
 ---
 # Материал: Низкожелезистое солнечное стекло (low-iron solar glass)
 
