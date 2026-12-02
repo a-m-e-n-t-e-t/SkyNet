@@ -1,29 +1,10 @@
 ---
 id: izdelie_kapillyarnaya_teplovaya_trubka
 тип: реализация_модели
-категория: машиностроение
-уровень_иерархии: верхний
-уровень_номер: 1
-подсистема: система_охлаждения
-подтип: прочее
-стандарты:
-  - ASHRAE 15
-исследовательская_группа: boyd_corp
-родитель: null
-дочерние_части:
-  - часть_kapillyarnaya_teplovaya_trubka_core
-  - часть_kapillyarnaya_teplovaya_trubka_housing
-  - часть_kapillyarnaya_teplovaya_trubka_connectors
-  - часть_kapillyarnaya_teplovaya_trubka_mounting
-материалы_частей:
-  - часть: часть_kapillyarnaya_teplovaya_trubka_core
-    материал: copper
-    доля_массы: 0.45
-  - часть: часть_kapillyarnaya_teplovaya_trubka_housing
-    материал: aluminum
-    доля_массы: 0.27
-scaling_type: количественный
-соединители: []
+базовая_модель: SkyNet-turret
+используемые_изделия: [izdelie_kapillyarnaya_teplovaya_trubka]
+используемые_материалы: [copper, aluminum]
+подсистемы_покрыты: [система_охлаждения]
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -37,7 +18,6 @@ scaling_type: количественный
   примечание_масса_kg: '0.5 — номинал; диапазон 0.05–5 (v6: одно значение — одно свойство)'
   примечание_выработка_тепла_W: '0.1 — номинал; диапазон 0–0.2 (v6: одно значение — одно свойство)'
   цена_usd: null
-источник_разбора: пользовательский ввод
 метаданные:
   версия_схемы: 11.0
   вариант: промышленный

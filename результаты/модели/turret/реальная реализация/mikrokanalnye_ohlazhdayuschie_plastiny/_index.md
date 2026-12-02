@@ -1,80 +1,11 @@
 ---
 id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 тип: реализация_модели
-категория: машиностроение
-уровень_иерархии: верхний
-уровень_номер: 1
-подсистема: система_охлаждения
-подтип: прочее
-стандарты:
-  - ASHRAE 15
-исследовательская_группа: boyd_corp
-родитель: null
-дочерние_части:
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_connectors
-  - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mounting
-материалы_частей:
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-    материал: copper
-    форма: теплосъём_и_экранирование
-    доля_массы: 0.45
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    материал: al_6061-t6
-    форма: корпуса_электроники
-    доля_массы: 0.27
-
-# F29 (B-BOM): агрегация материалов частей с долями родителя
-# (формат validate_decomposition.check_F29: материал+форма+суммарная_доля_массы
-# + источники_частей; core 0.45×1.0, housing 0.27×1.0).
-наследуемые_материалы:
-  - материал: copper
-    форма: теплосъём_и_экранирование
-    суммарная_доля_массы: 0.45
-    источники_частей:
-      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-  - материал: al_6061-t6
-    форма: корпуса_электроники
-    суммарная_доля_массы: 0.27
-    источники_частей:
-      - часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-
-# F27e: технологии обработки деталей — фрезерование ЧПУ обеих деталей:
-# медная пластина с микроканалами (multi-blade milling) и корпус-рамка
-# al_6061-T6 — CNC-фрезерование (rivcut.com: «Aluminum 6061-T6 is the
-# default choice for 80% of cold plates… machines fast»; ptsmake.com:
-# «CNC machining is the dominant process for making liquid cooling
-# components»).
-технологии_частей:
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_core
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: copper
-        роль: обрабатываемый
-  - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_housing
-    технология: frezervanie_chpu
-    доля_использования: 1.0
-    материалы_для_процесса:
-      - материал: al_6061-t6
-        роль: обрабатываемый
-
-# F-scal (P087 §12.6): изделие квантуемое — N модульных пластин
-# (core 0.1 кг + корпус 0.09 кг + разъём/крепёж); масштабирование —
-# количественное (число пластин), пределы совпадают с основными.
-масштабируемость:
-  режим: квантуемая
-  параметры: [масса_kg]
-  пределы:
-    min: {масса_kg: 0.05}
-    max: {масса_kg: 5}
-  закон_масштабирования:
-    масса: 'линейный (N × модульная пластина: core 0.1 кг + корпус 0.09 кг + разъём/крепёж)'
-  ограничивающие_части: []
-
-scaling_type: количественный
-соединители: []
+базовая_модель: SkyNet-turret
+используемые_изделия: [izdelie_mikrokanalnye_ohlazhdayuschie_plastiny]
+используемые_технологии: [frezervanie_chpu]
+используемые_материалы: [copper, al_6061-t6]
+подсистемы_покрыты: [система_охлаждения]
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -90,7 +21,6 @@ scaling_type: количественный
   цена_usd: null
   габариты_метод: 'конверт сборки 200×100×24 мм: пластина 200×100×5 мм (ThermAvant micromachined cold plate) + разъём Anderson SB50 47.5×27.7×19 мм (datasheet APP) на верхней поверхности + крепёжные скобы 95×55×12 мм в пределах высоты разъёма; корпус-рамка 115×69×8 мм охватывает тепловую зону; V=480000 мм³ ≥ ΣV(детей) 181179×1.15=208356 (запас ×2.3), оси 200≥115 / 100≥69 / 24≥19'
   толщина_пластины_mm: 5
-источник_дата: 2026-11-07
 метаданные:
   версия_схемы: 11.0
   вариант: промышленный
