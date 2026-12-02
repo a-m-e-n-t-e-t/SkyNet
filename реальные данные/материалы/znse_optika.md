@@ -105,13 +105,13 @@ id: material_znse_optika
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: null
-  статус: извлечено
+  статус: верифицировано
   источник:
-    тип: 'веб_поиск'
-    url: 'https://www.crystran.com/optical-materials/zinc-selenide-znse'
-    дата: '2026-11-29'
+    тип: веб_поиск
+    url: 'https://en.wikipedia.org/wiki/Zinc_selenide'
+    проверено: '2026-12-02'
   создано: '2026-11-29'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # znse_optika
 

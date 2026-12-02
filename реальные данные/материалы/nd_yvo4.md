@@ -107,13 +107,13 @@ id: material_nd_yvo4
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: null
-  статус: извлечено
+  статус: верифицировано
   источник:
-    тип: 'веб_поиск'
-    url: 'https://www.rp-photonics.com/ceramic_laser_gain_media.html'
-    дата: '2026-11-29'
+    тип: веб_поиск
+    url: 'https://en.wikipedia.org/wiki/Neodymium-doped_yttrium_orthovanadate'
+    проверено: '2026-12-02'
   создано: '2026-11-29'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # nd_yvo4
 
