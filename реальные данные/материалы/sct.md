@@ -115,15 +115,15 @@ id: material_sct
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.osti.gov/biblio/4097719 + https://www.osti.gov/biblio/1921985 + https://www.sciencedirect.com/science/article/abs/pii/S0360319925040674 + https://citylabs.net/technology-overview'
-    проверено: '2026-11-06'
+    url: 'https://www.osti.gov/biblio/4097719 + https://roaldhoffmann.com/sites/default/files/fromd6/635s%20High%20hydrides%20of%20Scandium.pdf + https://en.wikipedia.org/wiki/Scandium'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # sct
 
@@ -150,6 +150,9 @@ id: material_sct
 
 
 ## Источники
+
+- Ye X. et al., «High Hydrides of Scandium under Pressure», 2018 — https://roaldhoffmann.com/sites/default/files/fromd6/635s%20High%20hydrides%20of%20Scandium.pdf (второй источник сверки 2026-12-02: ScH₂ — флюорит Fm-3m, экспериментально известная фаза; подтверждает структурный тип карточки)
+- Wikipedia, «Scandium» — https://en.wikipedia.org/wiki/Scandium (сверка 2026-12-02: α-Sc ГПУ, ρ = 2,989 г/см³ — исходный металл карточки)
 
 - McGuire J.C., Kempter C.P., «Preparation and Properties of Scandium Dihydride», J. Chem. Phys. 33 (1960) — https://www.osti.gov/biblio/4097719 (a₀, ρ, Sc–H связь, 7.31×10²² H/см³, синтез при 450 °C)
 - ORNL, «Advanced Moderator Material Handbook» (FY22 Rev.2, 2022) — https://www.osti.gov/biblio/1921985 (YH₁.₈: k = 15.0 W/м·К, ρ = 4.26 г/см³, твёрдость 3 ГПа — флюоритный аналог)
