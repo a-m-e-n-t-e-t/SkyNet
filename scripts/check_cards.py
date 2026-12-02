@@ -72,6 +72,7 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     KATEGORII_STANDARTOV,
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
+    PRICHINA_NEZAPOLNENIYA,
     SINGONII,
     SREDY_DETAILNO,
     SREDY_HIMSTOIKOSTI,
@@ -87,6 +88,18 @@ RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RE_DATE_FIELD = re.compile(
     r"^(\s*(?:создано|обновлено|проверено|дата)\s*:\s*)(\S[^#]*?)(\s*(?:#.*)?)$")
 RE_TODO = re.compile(r"\b(TBD|FIXME|XXX)\b")
+
+
+def ne_zapolnyaetsya_po_prichine(val) -> bool:
+    """Значение поля — осознанное незаполнение: строка-причина
+    «не заполняется по причине: <причина>».
+
+    Директива пользователя 2026-12-02: поле, которое не заполняется,
+    несёт причину СВОИМ ЗНАЧЕНИЕМ; принимается наравне с null там,
+    где null разрешён (v10.3: химическая_стойкость). Отслеживает
+    Трекер 1 (раздел «Заполненность значений полей»)."""
+    return (isinstance(val, str)
+            and val.strip().startswith(PRICHINA_NEZAPOLNENIYA))
 
 
 # ─────────────────────────── обход базы знаний ───────────────────────────
@@ -434,12 +447,16 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                     else:
                         for sreda, val in chem.items():
                             if sreda == "скорость_коррозии_мм_год":
-                                if val is not None and (isinstance(val, bool)
-                                                        or not isinstance(val, (int, float))):
+                                if val is not None \
+                                        and not ne_zapolnyaetsya_po_prichine(val) \
+                                        and (isinstance(val, bool)
+                                             or not isinstance(val, (int, float))):
                                     errors.append(
                                         f"{tag}: химическая_стойкость."
                                         f"скорость_коррозии_мм_год = {val!r} — "
-                                        "число или null (v10.3)")
+                                        "число, null или значение-причина "
+                                        f"«{PRICHINA_NEZAPOLNENIYA} …» "
+                                        "(v10.3; директива 2026-12-02)")
                                 continue
                             if sreda == "среды_детально":
                                 if isinstance(val, dict):
@@ -468,13 +485,18 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                                                       "изменение_массы_pct",
                                                       "сохранение_прочности_pct"):
                                             val_n = entry.get(fld_n)
-                                            if val_n is not None and (
+                                            if val_n is not None \
+                                                    and not ne_zapolnyaetsya_po_prichine(val_n) \
+                                                    and (
                                                     isinstance(val_n, bool)
                                                     or not isinstance(val_n, (int, float))):
                                                 errors.append(
                                                     f"{tag}: среды_детально."
                                                     f"{sreda_d}.{fld_n} = {val_n!r}"
-                                                    " — число или null (v10.3)")
+                                                    " — число, null или "
+                                                    "значение-причина "
+                                                    f"«{PRICHINA_NEZAPOLNENIYA} …» "
+                                                    "(v10.3; директива 2026-12-02)")
                                 continue
                             if sreda not in SREDY_HIMSTOIKOSTI:
                                 errors.append(
@@ -485,15 +507,21 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                                     "высокотемпературное_окисление|уф_излучение|"
                                     "радиация|биоповреждения)")
                                 continue
-                            if val is None:
-                                continue  # null = не_определён — допустимо
+                            if val is None \
+                                    or ne_zapolnyaetsya_po_prichine(val):
+                                continue  # null = не_определён, причина —
+                                          # осознанное незаполнение (директива
+                                          # 2026-12-02) — допустимо
                             if isinstance(val, bool) or not isinstance(val, int):
                                 errors.append(
                                     f"{tag}: химическая_стойкость.{sreda} = "
                                     f"{val!r} — ДОЛЖНО БЫТЬ ЧИСЛОМ 0–5 (v10.3, "
                                     "директива пользователя: текстовые оценки "
                                     "запрещены; миграция: высокая→4, средняя→3, "
-                                    "низкая→1, нестойкий→0, не_определён→null)")
+                                    "низкая→1, нестойкий→0, не_определён→null); "
+                                    "незаполняемое поле — значение-причина "
+                                    f"«{PRICHINA_NEZAPOLNENIYA} …» "
+                                    "(директива 2026-12-02)")
                             elif not 0 <= val <= 5:
                                 errors.append(
                                     f"{tag}: химическая_стойкость.{sreda} = {val} "
