@@ -42,6 +42,11 @@ id: izdelie_tin_metal
 
 Олово: мягкий пластичный металл, низкая Tпл (232 °C); паяется и смачивает — основа припоев; ниже 13 °C аллотропный распад (оловянная чума).
 
+## Варианты реализации
+
+- Чушки, прутки, проволока, фольга — формы.
+- Чистоты 99,9 % и выше (бессвинцовые классы).
+
 ## Источники
 
 - [DOEEET: MLCC manufacturing process — electro-plating of tin as the outermost layer, 3–10 µm](https://www.doeeet.com/content/eee-components/passive-components/mlcc-manufacturing-process)

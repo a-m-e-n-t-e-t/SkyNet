@@ -42,6 +42,11 @@ id: izdelie_al_bondwire
 
 Алюминиевая проволочная межсоединительная связь: ультразвуковая сварка формирует контакт; усталость от термоциклов и интерметаллиды ограничивают ресурс.
 
+## Варианты реализации
+
+- Проволока разных диаметров (мкм-ряды).
+- Чистоты heavy bonding (4N/5N) и сплавные классы.
+
 ## Источники
 
 - [bond-iq Publication 007: Impact of Aluminum Wire Material and Diameter on Power Cycling — Al-H11/Al-CR/AlX, 125/300/400 µm](https://www.bond-iq.de/blog-publications/publication-007)

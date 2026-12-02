@@ -47,6 +47,11 @@ id: izdelie_emc_underfill
 
 Андерфилл: капиллярно затекает под BGA-компонент и перераспределяет термоупругие напряжения между паяными соединениями и платой.
 
+## Варианты реализации
+
+- Андерфиллы разных вязкостей и Tg (классы).
+- Капиллярные и формованные (molded) варианты.
+
 ## Источники
 
 - https://www.wnie.online/henkel-unveils-semiconductor-capillary-underfill-for-advanced-silicon-node-flip-chip-applications (Henkel Loctite ECCOBOND UF 9000AG: высокая Tg, CTE <20 ppm)
