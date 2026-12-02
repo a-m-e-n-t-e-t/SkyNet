@@ -590,9 +590,30 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
     касавшегося пути (один проход git log по всей истории; коммиты идут от
     свежих к старым — первое вхождение пути и есть его дата). Времена зон
     коммиттеров нормализуются в UTC. Нет коммитов — пути нет в карте: такие
-    файлы в сравнениях свежести не участвуют."""
+    файлы в сравнениях свежести не участвуют.
+
+    Мелкий клон — отказ (инцидент 2026-12-02, Трекер 6): actions/checkout
+    без fetch-depth: 0 оставляет один HEAD-коммит, а мерж-коммиту в таких
+    условиях git log --name-only приписывает ВСЁ дерево одной датой — карта
+    вырождается в «все файлы свежие», и нарушения R7/R11/R12 маскируются
+    (Трекер 6 показывал 0 непересмотренных карточек). Лучше упасть громко,
+    чем тихо соврать: все запускающие воркфлоу обязаны иметь fetch-depth: 0.
+    """
     if root in _DATY_KESH:
         return _DATY_KESH[root]
+    try:
+        melko = subprocess.run(
+            ["git", "-C", str(root), "rev-parse", "--is-shallow-repository"],
+            capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError):
+        melko = None
+    if melko is not None and melko.returncode == 0 \
+            and melko.stdout.strip() == "true":
+        raise RuntimeError(
+            f"мелкий клон {root}: протоколу дат R7/R11/R12 нужна полная "
+            "git-история (checkout с fetch-depth: 0). В мелком клоне "
+            "HEAD-мержу приписывается всё дерево одной датой — все "
+            "нарушения свежести маскируются; отказ вместо неверных дат.")
     try:
         r = subprocess.run(
             ["git", "-c", "core.quotepath=false", "-C", str(root), "log",

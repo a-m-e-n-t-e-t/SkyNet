@@ -36,11 +36,15 @@
 Каждое тело начинается HTML-комментарием <!-- skynet-tracker:N --> — это ключ,
 по которому скрипт синхронизации находит свой issue (название можно менять).
 
-Полные списки проблемных карточек — в папке «проблемы/» репозитория (по файлу
-на трекер «трекер-N-<slug>.md» + README-индекс): тела issues усечены до верха
-списков (TOP/clip), файлы пересоздаются тем же прогоном (--problems, REZHIM
-_FAYLA — clip без усечения) и коммитятся в main воркфлоу «Трекеры базы —
-постоянные issues»; хвосты «… ещё K» и шапки тел ссылаются на файлы.
+Полные списки проблемных файлов (запрос 2026-12-02) хранятся В САМИХ телах
+трекер-issues — без усечения; усечение — только предохранитель sobrat_telo()
+при выходе тела за GITHUB_LIMIT (65536 знаков GitHub): уровень понижается
+300 → 150 → 60 → 25, хвосты «… ещё K» ссылаются на файл полного списка.
+Папка «проблемы/» репозитория (по файлу на трекер «трекер-N-<slug>.md» +
+README-индекс) — дубликат-выжимка БЕЗ ПРОЗЫ (bez_prozy: только заголовки
+разделов, списки, таблицы, короткие статусы), а не копия текста трекера:
+для grep и списков свыше лимита; пересоздаётся тем же прогоном (--problems,
+REZHIM_FAYLA) и коммитится в main воркфлоу «Трекеры базы — постоянные issues».
 """
 from __future__ import annotations
 
@@ -82,8 +86,16 @@ METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("трекер обновлён %Y-%m-%d %H:%MZ")
 # GITHUB_LIMIT и TOP — импортированы из konstanty.py (единый источник)
 
+# Уровень усечения списков тела issue. None — списки ПОЛНЫЕ (запрос
+# 2026-12-02: в трекер-issues должны храниться полные списки файлов с
+# проблемами, а не верх списков). Предохранитель sobrat_telo(): тело вышло
+# за GITHUB_LIMIT → прогрессивное усечение 300 → 150 → 60 → 25, хвост
+# «… ещё K» clip() ссылается на файл полного списка в проблемы/.
+UROVEN_USECHENIYA: int | None = None
+
 # папка полных списков проблемных карточек в корне репозитория: тела issues
-# показывают верх списков (усечение TOP/clip), файлы в этой папке — всё;
+# несут полные списки в себе, файлы в этой папке — их дубликат-выжимка без
+# прозы (только заголовки разделов, списки, таблицы, короткие статусы);
 # пересоздаются прогоном --problems, коммитятся в main воркфлоу
 PAPKA_PROBLEM = "проблемы"
 # репозиторий для ссылок из тел issues на файлы списков (в Actions задаётся
@@ -91,8 +103,9 @@ PAPKA_PROBLEM = "проблемы"
 REPO_GH = os.environ.get("GITHUB_REPOSITORY") or "a-m-e-n-t-e-t/SkyNet"
 VETKA_SS = "main"
 
-# Режим генерации: False — тело issue (списки усечены), True — файл полного
-# списка (clip без усечения). Управляется из polnye_spiski() по --problems.
+# Режим генерации: False — тело issue, True — файл полного списка
+# (bez_prozu: без пояснений — списки файлов, не копии текста трекеров).
+# Управляется из polnye_spiski() по --problems.
 REZHIM_FAYLA = False
 # Markdown-ссылка на файл полного списка текущего трекера — попадает в шапку
 # тела и в хвост «… ещё K» clip(); фиксируется shapka() по номеру трекера.
@@ -201,14 +214,17 @@ def material_bez_chisel(fm: dict) -> bool:
 
 
 def clip(rows: list, n: int = TOP, what: str = "позиций") -> list[str]:
-    """Строки списка + хвост «… ещё K», если обрезано.
+    """Строки списка; по умолчанию — ПОЛНЫЙ список (без усечения).
 
-    В режиме файла полного списка (REZHIM_FAYLA, --problems) усечения нет:
-    возвращаются все строки — файл и есть тот «полный список», на который
-    ссылаются хвосты усечённых тел issues.
+    Тело issue хранит полные списки файлов с проблемами — усечение только
+    предохранитель: sobrat_telo() понижает UROVEN_USECHENIYA, когда тело
+    не влезает в GITHUB_LIMIT, и тогда хвост «… ещё K» ссылается на файл
+    полного списка (проблемы/). В режиме файла (REZHIM_FAYLA) усечения
+    нет тем более — файл и есть полный список.
     """
-    if REZHIM_FAYLA:
+    if REZHIM_FAYLA or UROVEN_USECHENIYA is None:
         return list(rows)
+    n = UROVEN_USECHENIYA
     out = rows[:n]
     if len(rows) > n:
         khvost = f"- … ещё {len(rows) - n} {what}"
@@ -241,15 +257,17 @@ def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
     if REZHIM_FAYLA:
         SSYLKA_SPISKA = None      # файл и есть полный список — ссылки не нужны
         return "\n".join([
-            f"<!-- skynet-tracker:{nomer} — полный список проблемных карточек -->",
+            f"<!-- skynet-tracker:{nomer} — полный список проблемных файлов -->",
             "",
             f"# {opisanie}",
             "",
-            "> **Полный список проблемных карточек — без усечения.**",
-            "> Файл пересоздаётся каждым прогоном `scripts/issue_trackers.py`",
-            "> (воркфлоу «Трекеры базы — постоянные issues» коммитит его в main)",
-            "> вместе с телом issue-трекера; вручную не редактировать —",
-            "> правки затираются следующей генерацией.",
+            "> **Полный список файлов с проблемами: без усечения и без прозы —**",
+            "> **только списки, таблицы и короткие статусы.**",
+            "> Пояснения и порядок работ — в теле issue-трекера; этот файл —",
+            "> дубликат-выжимка для grep и больших списков (лимит тела GitHub 65536).",
+            "> Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу",
+            "> «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом",
+            "> issue-трекера; вручную не редактировать — правки затираются.",
             f"> **Метка генерации:** {METKA_OTCHETA}",
             "",
         ])
@@ -262,15 +280,17 @@ def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
         f"> **{opisanie}**",
         "> Постоянный трекер базы знаний: обновляется автоматически, вручную не закрывается.",
         f"> **Последнее обновление:** {METKA_OTCHETA}",
-        f"> **Полный список проблемных карточек:** {SSYLKA_SPISKA} —",
-        "> пересоздаётся вместе с этим телом; ниже показан только верх списков.",
+        "> **Полные списки проблемных файлов — ниже, в этом теле (без усечения).**",
+        f"> Дубликат без пояснений — файл {SSYLKA_SPISKA},",
+        "> пересоздаваемый вместе с этим телом.",
         "",
         "**Правила ведения** (чтобы воркфлоу находил этот issue):",
         *["- " + p for p in pravila],
         "",
         f"_Отчёт сформирован `scripts/issue_trackers.py` {METKA_OTCHETA}; "
         f"обновляется воркфлоу «Трекеры базы — постоянные issues» "
-        f"(пуш карточек в main, понедельник 06:00 UTC, ручной запуск)._",
+        f"(пуш карточек в main, понедельник 23:00 по Омску — UTC+6, "
+        f"ручной запуск)._",
         "",
     ]
     return "\n".join(lines)
@@ -281,7 +301,7 @@ PRAVILA = [
     "не снимать метку «трекер» (защита от close-all-issues);",
     "метка «трекер обновлён …» — дата-время последнего обновления, ставится автоматикой при каждом прогоне (сняли — вернётся при следующем);",
     "обсуждение — в комментариях; тело перезаписывается автоматически;",
-    "полные списки проблемных карточек — в папке «проблемы/» репозитория (по файлу на трекер), тело показывает только верх списков и ссылается на файлы;",
+    "полные списки проблемных файлов — в самом теле трекера (без усечения) и дубликатом-выжимкой в папке «проблемы/» репозитория (по файлу на трекер, только списки без пояснений);",
     "починили карточку — изменения попадут в отчёт при следующем запуске воркфлоу.",
 ]
 
@@ -427,7 +447,7 @@ def build_0(b: Baza) -> str:
     parts.append("## 6. Номера уровней (уровень_номер ≠ родительский + 1)\n")
     parts.append("\n".join(clip(urovni, 15, "узлов")) if urovni else "Уровни согласованы.")
 
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 1 — материалы ═════════════════════════
@@ -676,7 +696,7 @@ def build_1(b: Baza) -> str:
                  else "У всех монокристаллических материалов есть ответ о поликристалле.")
     parts.append("")
 
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 2 — изделия ═════════════════════════
@@ -891,7 +911,7 @@ def build_2(b: Baza) -> str:
                  "составы моделей наследуют BOM реальных изделий "
                  "(повторы id — штатный механизм, см. Трекер 0).")
 
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 3 — висячие ссылки ═════════════════════════
@@ -1008,25 +1028,32 @@ def build_3(b: Baza) -> str:
                  ("\n".join(clip(rows5, 20, "ссылок"))
                   if rows5 else "Вне реализаций битых ссылок нет."))
 
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 4 — списки ═════════════════════════
+# кэш выхода generate_lists.py --check (build_4) на время пересборок тела
+_GENCHK_KESH: dict[str, tuple[str, int]] = {}
+
+
 def build_4(b: Baza, root: pathlib.Path) -> str:
     zagolovok = ("Трекер 4 — сводные списки и конвейер синхронизации: "
                  "generate_lists.py --check, счётчики, даты обновления")
     parts = [shapka(4, "spiski", zagolovok, PRAVILA)]
 
-    # generate_lists.py --check
-    try:
-        r = subprocess.run(
-            [sys.executable, str(root / "scripts" / "generate_lists.py"), "--check",
-             str(root)],
-            capture_output=True, text=True, timeout=300, cwd=str(root))
-        vyvod = (r.stdout or r.stderr).strip()
-        code = r.returncode
-    except (OSError, subprocess.SubprocessError) as e:
-        vyvod, code = f"generate_lists.py не запустился: {e}", -1
+    # generate_lists.py --check (кэш: sobrat_telo() пересобирает тело при
+    # выходе за GITHUB_LIMIT — повторный запуск тяжёлой сверки не нужен)
+    kl = str(root)
+    if kl not in _GENCHK_KESH:
+        try:
+            r = subprocess.run(
+                [sys.executable, str(root / "scripts" / "generate_lists.py"),
+                 "--check", str(root)],
+                capture_output=True, text=True, timeout=300, cwd=str(root))
+            _GENCHK_KESH[kl] = ((r.stdout or r.stderr).strip(), r.returncode)
+        except (OSError, subprocess.SubprocessError) as e:
+            _GENCHK_KESH[kl] = (f"generate_lists.py не запустился: {e}", -1)
+    vyvod, code = _GENCHK_KESH[kl]
     lines = [ln for ln in vyvod.splitlines() if ln.strip()]
     ok_l = [ln for ln in lines if "АКТУАЛЕН" in ln]
     bad_l = [ln for ln in lines if ("РАСХОЖДЕНИЕ" in ln or "УСТАРЕЛ" in ln
@@ -1103,7 +1130,7 @@ def build_4(b: Baza, root: pathlib.Path) -> str:
                  "- `close-all-issues.yml`: закрывает все issues, кроме "
                  "помеченных меткой «трекер».")
 
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 5 — линт-долг ═════════════════════════
@@ -1115,8 +1142,10 @@ def build_5(b: Baza, root: pathlib.Path) -> str:
 
     data = lint_backlog.collect(root)
     parts.append(lint_backlog.svodka_md(data))
-    parts.append(lint_backlog.kategorii_md(
-        data, top=10, polnyi_put=str(lint_backlog.PUT_OTCHYOTA)))
+    # полные списки файлов по категориям (запрос 2026-12-02: в трекер-issues —
+    # полные списки, а не топ-N; полный реестр с маркерами динамики —
+    # результаты/_линт_долг.md от lint-backlog.yml)
+    parts.append(lint_backlog.kategorii_md(data, top=None))
 
     parts.append("## Порядок работ (луковый принцип)\n")
     parts.append("- **A → B → C/D**: сначала структура («---», YAML) — без неё "
@@ -1141,7 +1170,7 @@ def build_5(b: Baza, root: pathlib.Path) -> str:
                  "- `issue-trackers.yml` — это тело (обновляется при пуше карточек, "
                  "по понедельникам и вручную).")
     parts.append("")
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 6 — свежесть ═════════════════════════
@@ -1305,7 +1334,7 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
                     else f"**{rassinhronov}** — расширить check_cards.py "
                          f"(или шаблон) и подтвердить по правилу R11"))
     parts.append("")
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ ТРЕКЕР 7 — соответствие шаблонам ═════════════════════════
@@ -1418,7 +1447,8 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     st = defaultdict(lambda: {"карт": 0, "вне_сверки": 0, "нет_обяз": 0, "нет_усл": 0,
                               "вне_шаблона": 0, "нет_версии": 0, "верс_дрейф": 0,
                               "покрытие": [], "нет_разделов": Counter(),
-                              "поля_вне": Counter(), "детали": []})
+                              "поля_вне": Counter(), "детали": [],
+                              "sp_ob": [], "sp_ucl": [], "sp_lish": [], "sp_razd": []})
     for c in b.cards:
         zona = c["zone"]
         if zona not in shablony:
@@ -1473,8 +1503,12 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         s["покрытие"].append((len(sh["разделы"]) - len(net_razd)) / max(1, len(sh["разделы"])))
         for r in net_razd:
             s["нет_разделов"][r] += 1
+        if net_razd:
+            s["sp_razd"].append((c["rel"], net_razd))
         for k in sorted(lish):   # sorted: детерминизм вывода (hash-порядок
             s["поля_вне"][k] += 1   # множества менялся от запуска к запуску)
+        if lish:
+            s["sp_lish"].append((c["rel"], sorted(lish)))
 
         meta = fm.get("метаданные")
         vers = meta.get("версия_схемы") if isinstance(meta, dict) else None
@@ -1492,9 +1526,11 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         if net_ob:
             sledy.append("нет обязательных: " + ", ".join(sorted(net_ob)))
             s["нет_обяз"] += 1
+            s["sp_ob"].append((c["rel"], sorted(net_ob)))
         if net_ucl:
             sledy.append("нет условных (условие выполнено): " + ", ".join(sorted(net_ucl)))
             s["нет_усл"] += 1
+            s["sp_ucl"].append((c["rel"], sorted(net_ucl)))
         if lish:
             s["вне_шаблона"] += 1
         if vers_probl:
@@ -1534,16 +1570,11 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     # ── 1. обязательные поля ──
     parts.append("## 1. Обязательные поля шаблона (отсутствуют)\n")
     vsgo_ob = sum(s["нет_обяз"] for s in st.values())
-    det = []
-    for zona in sorted(st):
-        for rel, sl in st[zona]["детали"]:
-            if "нет обязательных" in sl:
-                det.append(f"`{rel}` — {sl}")
+    det = [f"- `{rel}` — нет обязательных: {', '.join(p)}"
+           for zona in sorted(st) for rel, p in st[zona]["sp_ob"]]
     parts.append(f"Карточек без обязательных полей: **{vsgo_ob}**.\n")
     if det:
-        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
-        if len(det) > TOP:
-            parts.append(f"- … ещё {len(det) - TOP} (полный разбор — по запросу в комментариях)")
+        parts.append("\n".join(clip(det, TOP, "карточек")))
     else:
         parts.append("Все свёрнутые карточки содержат обязательные поля шаблона.")
     parts.append("")
@@ -1551,11 +1582,8 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     # ── 2. условные поля ──
     parts.append("## 2. Условные поля (обязательность зависит от данных)\n")
     vsgo_ucl = sum(s["нет_усл"] for s in st.values())
-    det = []
-    for zona in sorted(st):
-        for rel, sl in st[zona]["детали"]:
-            if "нет условных" in sl:
-                det.append(f"`{rel}` — {sl}")
+    det = [f"- `{rel}` — нет условных (условие выполнено): {', '.join(p)}"
+           for zona in sorted(st) for rel, p in st[zona]["sp_ucl"]]
     parts.append(f"Карточек с выполненным условием, но без поля: **{vsgo_ucl}**. "
                  "Условия: `сравнение_структур` — ≥2 промышленно доступных варианта "
                  "(существует: да); `применения_структур` — ≥2 разных оптимальных "
@@ -1583,6 +1611,13 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         parts.extend(det)
     else:
         parts.append("Лишних полей нет.")
+    # полный список файлов с лишними полями (запрос 2026-12-02: списки —
+    # в теле трекера, не только агрегаты по зонам; в файл проблемы/ — тоже)
+    det_f = [f"- `{rel}` — лишние поля: {', '.join(p)}"
+             for zona in sorted(st) for rel, p in st[zona]["sp_lish"]]
+    if det_f:
+        parts.append("")
+        parts.append("\n".join(clip(det_f, TOP, "карточек")))
     parts.append("")
 
     # ── 4. разделы тела ──
@@ -1600,6 +1635,12 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         det.append(f"- **{zona}**: покрытие {pokr:.0%}{chast}")
     parts.extend(det)
     parts.append("")
+    # полный список карточек с непокрытыми разделами (запрос 2026-12-02)
+    det_f = [f"- `{rel}` — нет разделов: {', '.join(razd)}"
+             for zona in sorted(st) for rel, razd in st[zona]["sp_razd"]]
+    if det_f:
+        parts.append("\n".join(clip(det_f, TOP, "карточек")))
+        parts.append("")
     parts.append("Разделы — каркас повествования по шаблону; фактические данные "
                  "всё равно лежат в front matter (F26), поэтому отсутствие раздела "
                  "не ошибка данных, а долг текстовой части карточки.")
@@ -1612,7 +1653,7 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     for zona in sorted(st):
         for rel, sl in st[zona]["детали"]:
             if "версия_схемы" in sl:
-                det.append(f"`{rel}` — {sl}")
+                det.append(f"- `{rel}` — {sl}")
     versii = {z: sh["версия_схемы"] for z, sh in shablony.items()}
     parts.append("Ожидается: " + "; ".join(
         f"{z.replace('реальные данные/', 'рд/').replace('результаты/', 'рез/')} — "
@@ -1640,9 +1681,9 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
                  "- копии реализаций (результаты/модели/**) приводятся к шаблону "
                  "перегенерацией, оригиналы — редактированием;\n"
                  "- `issue-trackers.yml` — обновляет это тело (пуш карточек в "
-                 "main, понедельник 06:00 UTC, ручной запуск).")
+                 "main, понедельник 23:00 по Омску — UTC+6, ручной запуск).")
     parts.append("")
-    return "\n".join(parts)[:GITHUB_LIMIT]
+    return sobrat(parts)
 
 
 # ═════════════════════════ реестр и CLI ═════════════════════════
@@ -1674,13 +1715,96 @@ TRACKERY = {
 }
 
 
+def bez_prozy(text: str) -> str:
+    """Выжимка тела трекера для файла полного списка: без прозы.
+
+    Проблема «копии текста трекеров» (запрос 2026-12-02): файл в проблемы/
+    хранил копию текста трекера — сводки-пояснения, порядок работ,
+    конвейер. Теперь файл — только списки файлов с проблемами:
+      • остаются: заголовки разделов (#), строки списков (- …), таблицы
+        (| …), шапка (> …), короткие строки-статусы («Повреждений нет.»,
+        счётчики с **жирным** — не длиннее 100 знаков);
+      • выпадают: абзацы-пояснения (длинные строки без маркеров);
+      • целиком выпадают разделы «## Конвейер» и «## Порядок работ» —
+        методология живёт в теле issue-трекера.
+    """
+    propuskaem = ("## Конвейер", "## Порядок работ")
+    out: list[str] = []
+    v_prose = False
+    for ln in text.splitlines():
+        if ln.startswith("## "):
+            v_prose = any(ln.startswith(p) for p in propuskaem)
+            if not v_prose:
+                out.append(ln)
+            continue
+        if v_prose:
+            continue
+        s = ln.lstrip()
+        if (not ln) or ln.startswith(("#", "|", ">")) or s.startswith("- "):
+            out.append(ln)
+            continue
+        if len(ln) <= 100 or "**" in ln:
+            out.append(ln)
+            continue
+        # иначе — абзац-пояснение: в файл не попадает
+    # схлопнуть тройные пустые строки после выпавших абзацев
+    ochisheno: list[str] = []
+    for ln in out:
+        if not ln and ochisheno and not ochisheno[-1]:
+            continue
+        ochisheno.append(ln)
+    return "\n".join(ochisheno).rstrip() + "\n"
+
+
+def sobrat(parts: list[str]) -> str:
+    """Финальная сборка тела трекера из частей.
+
+    Файл полного списка (REZHIM_FAYLA, --problems) — ЦЕЛИКОМ без лимита:
+    лимит 65536 знаков — ограничение ТЕЛА issue GitHub, а не файла (до
+    2026-12-02 срез [:GITHUB_LIMIT] уродовал и файлы: 110 КБ байтов ≈ 65К
+    символов кириллицы — списки обрывались на середине). Тело issue —
+    с предохранительной отсечкой GITHUB_LIMIT (последний рубеж; обычно
+    усечение делает sobrat_telo() ступенями до приемлемого размера).
+    """
+    telo = "\n".join(parts)
+    return telo if REZHIM_FAYLA else telo[:GITHUB_LIMIT]
+
+
+def sobrat_telo(nomer: int, b: "Baza", root: pathlib.Path) -> str:
+    """Тело трекера для issue: ПОЛНЫЕ списки; предохранитель — усечение.
+
+    Запрос 2026-12-02: в трекер-issues должны храниться полные списки
+    файлов с проблемами, а не верх списков. Списки собираются полностью
+    (UROVEN_USECHENIYA=None); если тело всё же не влезает в GITHUB_LIMIT
+    (GitHub ограничивает тело 65536 знаками), уровень понижается
+    300 → 150 → 60 → 25 — хвосты «… ещё K» ссылаются на файл полного
+    списка в проблемы/. Финальная отсечка GITHUB_LIMIT (sobrat) —
+    последний рубеж (на практике почти недостижим).
+    """
+    global UROVEN_USECHENIYA
+    telo = ""
+    try:
+        for uroven in (None, 300, 150, 60, 25):
+            UROVEN_USECHENIYA = uroven
+            telo = TRACKERY[nomer]["build"](b, root)
+            # строго МЕНЬШЕ лимита: каждый build сам срезает тело
+            # [:GITHUB_LIMIT] — равенство означает срез (не влезло),
+            # и без строгого сравнения предохранитель не замечал переполнение
+            if len(telo) < GITHUB_LIMIT:
+                return telo
+        return telo
+    finally:
+        UROVEN_USECHENIYA = None
+
+
 def polnye_spiski(b: "Baza", root: pathlib.Path, kat: pathlib.Path) -> None:
     """Пересоздать папку полных списков: по файлу на трекер + README-индекс.
 
-    Тела трекер-issues усечены до верха списков (TOP/clip) и ссылаются на
-    файлы этой папки; файлы — те же отчёты без усечения (REZHIM_FAYLA).
-    Пересоздаются целиком: устаревшие строки исчезают вместе с починенными
-    карточками. Вручную не редактировать — правки затираются генерацией.
+    Тела трекер-issues несут полные списки в себе; файлы этой папки — их
+    дубликат-выжимка без прозы (bez_prozu, REZHIM_FAYLA): списки файлов с
+    проблемами, а не копии текста трекеров. Пересоздаются целиком:
+    устаревшие строки исчезают вместе с починенными карточками. Вручную
+    не редактировать — правки затираются генерацией.
     """
     global REZHIM_FAYLA
     kat.mkdir(parents=True, exist_ok=True)
@@ -1689,7 +1813,7 @@ def polnye_spiski(b: "Baza", root: pathlib.Path, kat: pathlib.Path) -> None:
     try:
         for n, t in sorted(TRACKERY.items()):
             imya = f"трекер-{n}-{t['slug']}.md"
-            text = t["build"](b, root)
+            text = bez_prozy(t["build"](b, root))
             (kat / imya).write_text(text, encoding="utf-8")
             tablitsa.append(
                 f"| {n} | [{imya}]({imya}) — "
@@ -1701,17 +1825,18 @@ def polnye_spiski(b: "Baza", root: pathlib.Path, kat: pathlib.Path) -> None:
         REZHIM_FAYLA = False
 
     readme = "\n".join([
-        f"# {PAPKA_PROBLEM}/ — полные списки проблемных карточек базы",
+        f"# {PAPKA_PROBLEM}/ — полные списки проблемных файлов базы",
         "",
         "Папку пересоздаёт автоматика: каждый прогон воркфлоу «Трекеры базы —",
-        "постоянные issues» (пуш карточек в main, понедельник 06:00 UTC, ручной",
-        f"запуск) выполняет `scripts/issue_trackers.py --problems {PAPKA_PROBLEM}` "
-        "и коммитит обновлённые файлы в main (push от GITHUB_TOKEN не",
-        "перезапускает воркфлоу — циклов нет).",
+        "постоянные issues» (пуш карточек в main, понедельник 23:00 по Омску",
+        "— UTC+6, ручной запуск) выполняет `scripts/issue_trackers.py",
+        f"--problems {PAPKA_PROBLEM}` и коммитит обновлённые файлы в main",
+        "(push от GITHUB_TOKEN не перезапускает воркфлоу — циклов нет).",
         "",
         "- один файл = один трекер = полный (без усечения) список проблемных",
-        "  карточек по его теме; тела трекер-issues показывают только верх",
-        "  списков и ссылаются сюда;",
+        "  файлов по его теме — только списки, таблицы и статусы, без прозы",
+        "  (пояснения — в теле issue-трекера; тела issues тоже несут полные",
+        "  списки, файл — дубликат для grep и списков свыше лимита GitHub);",
         "- вручную не редактировать: следующая генерация затрёт правки;",
         "- починили карточку — она исчезает из списка при следующем прогоне;",
         "- маркер в начале каждого файла (`skynet-tracker:N`) связывает его",
@@ -1721,8 +1846,7 @@ def polnye_spiski(b: "Baza", root: pathlib.Path, kat: pathlib.Path) -> None:
         "|---|---|---|",
         *tablitsa,
         "",
-        f"_Индекс пересоздаётся вместе со списками: "
-        f"`scripts/issue_trackers.py`, {METKA_OTCHETA}._",
+        f"_Индекс пересоздаётся вместе со списками: `scripts/issue_trackers.py`, {METKA_OTCHETA}._",
         "",
     ])
     (kat / "README.md").write_text(readme, encoding="utf-8")
@@ -1735,7 +1859,7 @@ def main() -> int:
     ap.add_argument("--report", type=int, metavar="N", help="тело трекера N в stdout")
     ap.add_argument("--out", metavar="КАТ", help="записать тела в каталог + manifest.json")
     ap.add_argument("--problems", metavar="КАТ",
-                    help="пересоздать полные списки проблемных карточек: "
+                    help="пересоздать полные списки проблемных файлов: "
                          "по файлу на трекер + README в каталоге КАТ "
                          "(например, «проблемы» в корне базы)")
     ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — родитель scripts/)")
@@ -1760,7 +1884,7 @@ def main() -> int:
         if args.report not in TRACKERY:
             print(f"! Нет трекера {args.report}; см. --list")
             return 2
-        print(TRACKERY[args.report]["build"](b, root), end="")
+        print(sobrat_telo(args.report, b, root), end="")
         return 0
 
     if args.problems:
@@ -1773,7 +1897,7 @@ def main() -> int:
         outdir.mkdir(parents=True, exist_ok=True)
         manifest = {}
         for n, t in TRACKERY.items():
-            body = t["build"](b, root)
+            body = sobrat_telo(n, b, root)
             (outdir / f"tracker-{n}.md").write_text(body, encoding="utf-8")
             manifest[str(n)] = {"id": n, "slug": t["slug"], "title": t["title"],
                                 "marker": f"skynet-tracker:{n}",
@@ -1787,7 +1911,7 @@ def main() -> int:
     # по умолчанию — все тела в stdout
     for n, t in TRACKERY.items():
         print(f"{'=' * 20} ТРЕКЕР {n} — {t['title']} {'=' * 20}")
-        print(t["build"](b, root))
+        print(sobrat_telo(n, b, root))
     return 0
 
 
