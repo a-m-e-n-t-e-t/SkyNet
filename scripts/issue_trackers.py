@@ -60,9 +60,18 @@ import yaml
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
 import lint_backlog  # noqa: E402 — категории линт-долга (Трекер 5)
-import check_cards as cc  # noqa: E402 — load_fm_dupes: дубли YAML-ключей в read_fm
+import check_cards as cc  # noqa: E402 — enum-константы для Трекера 6 §4
+                            # (getattr(cc, …); ре-экспорт из konstanty.py)
 import dependency_map as dm  # noqa: E402 — карта взаимосвязей R1–R12 и даты
                                   # файлов (протокол свежести, Трекер 6)
+from baza import Baza, read_fm  # noqa: E402 — единый скан базы (было: локальный
+                                  # класс Baza + read_fm — дубль dependency_map.py)
+from konstanty import (  # noqa: E402 — каноническая карта зон и лимиты
+    GITHUB_LIMIT,
+    SHABLONY_SOOTVETSTVIYA,
+    TOP,
+    ZONY,
+)
 
 # дата-время последнего обновления трекера: в теле issue — полностью,
 # в имени GitHub-метки — короткий вариант (серия «трекер обновлён …»);
@@ -71,8 +80,7 @@ NOW = _dt.datetime.now(_dt.timezone.utc)
 TODAY = NOW.date().isoformat()
 METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("трекер обновлён %Y-%m-%d %H:%MZ")
-GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
-TOP = 25                      # строк в детальном списке по умолчанию
+# GITHUB_LIMIT и TOP — импортированы из konstanty.py (единый источник)
 
 # папка полных списков проблемных карточек в корне репозитория: тела issues
 # показывают верх списков (усечение TOP/clip), файлы в этой папке — всё;
@@ -91,177 +99,11 @@ REZHIM_FAYLA = False
 # None — режим файла (файл и есть полный список, ссылки не нужны).
 SSYLKA_SPISKA = None
 
-# ─────────────────────────── зоны базы знаний ───────────────────────────
-# (подпуть, рекурсивно ли обходить)
-ZONY = [
-    ("реальные данные/материалы", False),
-    ("реальные данные/технологии", False),
-    ("реальные данные/стандарты", False),
-    ("реальные данные/исследовательские_группы", False),
-    ("реальные данные/изделия", True),
-    ("фантастические данные/материалы", False),
-    ("фантастические данные/произведения", False),
-    ("работа и и/материалы", False),
-    ("работа и и/технологии", False),
-    ("работа и и/изделия", True),
-    ("результаты/модели", True),
-]
+# зоны базы знаний (ZONY) и карта «зона → шаблон» (SHABLONY_SOOTVETSTVIYA)
+# — konstanty.py (унификация: раньше были копиями в двух скриптах)
 
 TIPY_UZLOV = {"изделие", "часть", "сборка"}   # узлы иерархии BOM
 STUB_STATUSES = {"пустой_шаблон", "заглушка"}  # незаполненные материалы
-
-
-# ─────────────────────────── разбор базы ───────────────────────────
-def read_fm(path: pathlib.Path):
-    """front matter карточки; (None, причина) при повреждении.
-
-    Дубли YAML-ключей — повреждение (PyYAML молча берёт последнее вхождение,
-    значения первых теряются — см. категорию I линт-долга): такие файлы
-    попадают в broken и не индексируются, пока дубли не устранены.
-    """
-    try:
-        text = path.read_text(encoding="utf-8")
-    except OSError as e:
-        return None, f"не читается: {e}"
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return None, "нет «---» в первой строке"
-    for i in range(1, len(lines)):
-        if lines[i].strip() == "---":
-            try:
-                fm, dups = cc.load_fm_dupes("\n".join(lines[1:i]))
-                if dups:
-                    po: dict[str, int] = {}
-                    for k in dups:
-                        po[k] = po.get(k, 0) + 1
-                    spisok = ", ".join(f"«{k}» × {n}" for k, n in sorted(po.items()))
-                    return None, (f"дубликат YAML-ключа — {spisok} (парсер молча "
-                                  "берёт последнее вхождение, значения остальных "
-                                  "теряются; категория I линт-долга)")
-                return fm or {}, None
-            except yaml.YAMLError as e:
-                return None, f"YAML не парсится: {str(e).splitlines()[0]}"
-    return None, "нет закрывающего «---»"
-
-
-class Baza:
-    """Скан базы знаний: карточки, битые файлы, индексы."""
-
-    def __init__(self, root: pathlib.Path):
-        self.root = root
-        self.cards = []        # dict(path, rel, zone, fm, id, тип)
-        self.broken = []       # (path, причина)
-        for zone, rec in ZONY:
-            zp = root / zone
-            if not zp.is_dir():
-                continue
-            it = zp.rglob("*.md") if rec else zp.glob("*.md")
-            for p in sorted(it):
-                if p.name.startswith("_") and p.name != "_index.md":
-                    continue                                   # сводные списки
-                fm, err = read_fm(p)
-                if fm is None:
-                    self.broken.append((p.relative_to(root).as_posix(), err))
-                    continue
-                mid = str(fm.get("id") or "").strip()
-                self.cards.append({
-                    "path": p,
-                    "rel": p.relative_to(root).as_posix(),
-                    "zone": zone,
-                    "fm": fm,
-                    "id": mid if mid and mid != "None" else "",
-                    "тип": str(fm.get("тип") or ""),
-                })
-        # индексы
-        self.by_id = defaultdict(list)
-        for c in self.cards:
-            if c["id"]:
-                self.by_id[c["id"]].append(c)
-
-    # ── выборки ──
-    def zone(self, *zones):
-        return [c for c in self.cards if c["zone"] in zones]
-
-    def tip(self, t, zones=None):
-        return [c for c in self.cards if c["тип"] == t
-                and (zones is None or c["zone"] in zones)]
-
-    def in_rezultaty(self, c) -> bool:
-        return c["zone"] == "результаты/модели"
-
-    # ── индексы ссылок ──
-    def material_stems(self) -> set[str]:
-        """Известные материалы: стемы файлов + id (все три зоны материалов)."""
-        known = set()
-        for zone in ("реальные данные/материалы",
-                     "фантастические данные/материалы",
-                     "работа и и/материалы"):
-            for c in self.zone(zone):
-                known.add(c["path"].stem)
-                if c["id"]:
-                    known.add(sm.ref_to_stem(c["id"]))
-        return known
-
-    def collect_material_refs(self) -> dict[str, set[str]]:
-        """Живые обратные ссылки на материалы: стем → откуда ссылаются.
-
-        Считаются ссылки на ВСЕ материалы (включая существующие карточки —
-        для приоритета заполнения стабов); висячие определяются на месте:
-        стем не входит в material_stems().
-        """
-        refs: dict[str, set[str]] = defaultdict(set)
-
-        def add(ref, src_rel):
-            stem = sm.ref_to_stem(ref)
-            if not stem or not sm.is_id_shaped(ref):
-                return
-            stem = sm.resolve_alias(stem)
-            refs[stem].add(src_rel)
-
-        for zone in ("реальные данные/изделия", "работа и и/изделия"):
-            for c in self.zone(zone):
-                struct: list = []
-                sm.walk_struct_refs(c["fm"], "", struct)
-                for r in struct:
-                    add(r["ref"], c["rel"])
-                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
-                    add(m, c["rel"])
-        for zone in ("реальные данные/технологии", "работа и и/технологии",
-                     "реальные данные/материалы", "работа и и/материалы"):
-            for c in self.zone(zone):
-                struct = []
-                sm.walk_struct_refs(c["fm"], "", struct)
-                for r in struct:
-                    add(r["ref"], c["rel"])
-                own = str((c["fm"] or {}).get("id") or "")
-                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
-                    if sm.ref_to_stem(m) != sm.ref_to_stem(own):
-                        add(m, c["rel"])
-        return refs
-
-    def tech_known(self) -> set[str]:
-        known = set()
-        for zone in ("реальные данные/технологии", "работа и и/технологии"):
-            for c in self.zone(zone):
-                known.add(c["path"].stem)
-                if c["id"]:
-                    s = sm.ref_to_stem(c["id"])
-                    known.add(s)
-        return known
-
-    def group_known(self) -> set[str]:
-        known = set()
-        for c in self.zone("реальные данные/исследовательские_группы"):
-            known.add(c["path"].stem)
-            if c["id"]:
-                known.add(c["id"])
-                known.add(c["id"].removeprefix("group_"))
-        return known
-
-    def model_ids(self) -> set[str]:
-        return {c["id"] for c in self.tip("модель_SkyNet") if c["id"]}
-
-
 # ─────────────────────────── форматирование ───────────────────────────
 def status_of(fm: dict) -> str:
     """Статус карточки: метаданные.статус (v10.1) или верхний статус (старый формат)."""
@@ -1073,7 +915,7 @@ def build_3(b: Baza) -> str:
     parts.append("")
 
     # ── технологии ──
-    teh_known = b.tech_known()
+    teh_known = b.tech_stems()
     teh_refs = Counter()
     teh_primer = defaultdict(list)
     for zone in ("реальные данные/изделия", "работа и и/изделия"):
@@ -1098,7 +940,7 @@ def build_3(b: Baza) -> str:
     parts.append("")
 
     # ── группы ──
-    grp_known = b.group_known()
+    grp_known = b.group_stems()
     grp_refs = Counter()
     grp_primer = defaultdict(list)
     for zone in ("реальные данные/изделия", "реальные данные/материалы",
@@ -1469,19 +1311,7 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
 # ═════════════════════════ ТРЕКЕР 7 — соответствие шаблонам ═════════════════════════
 # Зона → шаблон для сверки (синхронизировано с check_cards.ZONY_PLANO/ZONY_IZDELI;
 # вложенные части/сборки изделий — плоский формат v9, отдельного шаблона нет).
-SHABLONY_SOOTVETSTVIYA = {
-    "реальные данные/материалы": "шаблон_материала.md",
-    "реальные данные/изделия": "шаблон_изделия.md",
-    "реальные данные/технологии": "шаблон_технологии.md",
-    "реальные данные/стандарты": "шаблон_стандарта.md",
-    "реальные данные/исследовательские_группы": "шаблон_исследовательской_группы.md",
-    "фантастические данные/материалы": "шаблон_фантастического_материала.md",
-    "фантастические данные/произведения": "шаблон_произведения.md",
-    "работа и и/материалы": "шаблон_ии_улучшения.md",
-    "работа и и/технологии": "шаблон_ии_улучшения.md",
-    "работа и и/изделия": "шаблон_ии_улучшения.md",
-    "результаты/модели": "шаблон_реализации_модели.md",
-}
+# SHABLONY_SOOTVETSTVIYA (зона → шаблон) — konstanty.py (KARTA_ZON)
 RE_OBYAZATELNO_USLOVNO = re.compile(
     r"обязательно[^\n]{0,40}?(?:при|если)", re.IGNORECASE)
 
@@ -1643,8 +1473,8 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         s["покрытие"].append((len(sh["разделы"]) - len(net_razd)) / max(1, len(sh["разделы"])))
         for r in net_razd:
             s["нет_разделов"][r] += 1
-        for k in lish:
-            s["поля_вне"][k] += 1
+        for k in sorted(lish):   # sorted: детерминизм вывода (hash-порядок
+            s["поля_вне"][k] += 1   # множества менялся от запуска к запуску)
 
         meta = fm.get("метаданные")
         vers = meta.get("версия_схемы") if isinstance(meta, dict) else None

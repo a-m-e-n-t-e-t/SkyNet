@@ -190,11 +190,18 @@ def categorize(msg: str) -> str:
     return "?"
 
 
+_COLLECT_KESH: dict[str, dict] = {}
+
+
 def collect(root: pathlib.Path) -> dict:
     """Полный сбор линт-долга: записи, счётчики, зоны, подавление, дельта.
 
-    Ничего не изменяет в базе: check_card всегда с fix=False.
-    """
+    Ничего не изменяет в базе: check_card всегда с fix=False. Результат
+    кэшируется по корню: полный линт базы — десятки секунд, а прогон
+    трекеров зовёт collect дважды (--problems и --out оба строят Трекер 5)."""
+    kl = str(root)
+    if kl in _COLLECT_KESH:
+        return _COLLECT_KESH[kl]
     cards = cc.collect_cards(root)
     for c in cards:
         c["_root"] = root
@@ -266,6 +273,7 @@ def collect(root: pathlib.Path) -> dict:
         "записи": records,
     }
     data["динамика"] = dynamics(root, data)
+    _COLLECT_KESH[kl] = data
     return data
 
 
@@ -465,7 +473,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
-# AI review: confirmed template/script freshness
-
-# AI review: confirmed template/script freshness

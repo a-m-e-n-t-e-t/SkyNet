@@ -51,88 +51,29 @@ import sys
 
 import yaml
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+# Единый источник констант и утилит скана (унификация: раньше enum'ы, зоны и
+# загрузчик были копиями в нескольких скриптах):
+#   konstanty.py — карта зон базы, enum'ы полей (синхронизированы с шаблонами);
+#   baza.py — load_fm_dupes (дубли YAML-ключей), find_minmaxnominal (v6).
+# Имена ре-экспортируются: getattr(check_cards, "KLASSY_MATERIALOV", …)
+# используется Трекером 6 §4 (enum-синхронизация шаблоны ↔ линтер).
+from konstanty import (  # noqa: F401 — ре-экспорт для потребителей cc.*
+    BEZ_CHEK_LISTA,
+    KATEGORII_IZDELI,
+    KATEGORII_MODELEI,
+    KATEGORII_PROIZVEDENII,
+    KATEGORII_STANDARTOV,
+    KATEGORII_TEHNOLOGII,
+    KLASSY_MATERIALOV,
+    SINGONII,
+    TIPY_MODELEI,
+    VARIANTY_STRUKTUR,
+    ZONY_IZDELI,
+    ZONY_PLANO,
+)
+from baza import find_minmaxnominal, load_fm_dupes  # noqa: F401 — ре-экспорт
 
-# ── дубли YAML-ключей: safe_load молча берёт ПОСЛЕДНЕЕ вхождение —  
-#    значения первых теряются без следа (инцидент «замаскированных проблем»:
-#    108 дублей технологии_частей в копиях реализаций — 3/4 записей молча
-#    терялись). Загрузчик с подсчётом дублей на каждом уровне отображений.
-class _DupeKeyLoader(yaml.SafeLoader):
-    """SafeLoader, собирающий дубли ключей (данные — как у safe_load)."""
-    def __init__(self, *a, **kw):
-        self.dup_keys: list[str] = []
-        super().__init__(*a, **kw)
-
-
-def _construct_mapping_no_dupes(loader, node, deep=False):
-    seen: set = set()
-    for k_node, _ in node.value:
-        key = loader.construct_object(k_node, deep=deep)
-        if key in seen:
-            loader.dup_keys.append(str(key))
-        else:
-            seen.add(key)
-    return yaml.SafeLoader.construct_mapping(loader, node, deep)
-
-
-_DupeKeyLoader.add_constructor(
-    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_mapping_no_dupes)
-
-
-def load_fm_dupes(text: str):
-    """front matter → (данные, [дубли ключей]); данные — как у safe_load."""
-    loader = _DupeKeyLoader(text)
-    try:
-        data = loader.get_single_data()
-    finally:
-        loader.dispose()
-    return data, loader.dup_keys
-
-
-# ─────────────────────────── enum'ы (синхронизированы с шаблонами) ───────────────────────────
-
-KLASSY_MATERIALOV = ["металл", "сплав", "керамика", "полупроводник", "полимер",
-                     "композит", "радиоизотоп", "газ", "жидкость", "углерод",
-                     "электролит", "ионная_жидкость", "кристаллогидрат", "прочее"]
-VARIANTY_STRUKTUR = ["монокристаллический", "поликристаллический", "микрокристаллический",
-                     "полукристаллический", "нанокристаллический", "аморфный", "стеклокерамика",
-                     "квазикристаллический", "жидкокристаллический", "композиционный",
-                     "жидкость", "газ", "молекулярный_кристалл", "не_определён"]
-SINGONII = ["кубическая", "гексагональная", "тетрагональная", "тригональная",
-            "ромбическая", "орторомбическая", "моноклинная", "триклинная",
-            "аморфная", "не_определён"]
-KATEGORII_IZDELI = ["машиностроение", "электроника", "оптика", "энергетика", "прочее"]
-KATEGORII_TEHNOLOGII = ["обработка", "сборка", "покрытие", "испытание", "модификация", "прочее"]
-TIPY_MODELEI = ["стационарный", "гуманоидный", "воздушный", "наземный_гусеничный",
-                "наземный_колёсный", "водный_надводный", "водный_подводный"]
-KATEGORII_MODELEI = ["стандартный", "жидкий_металл", "ранняя_наземная", "воздушный_HK",
-                     "наземный_HK", "водный_HK", "ИИ-ядро", "гибрид",
-                     "альтернативный_производитель", "GRACE", "прочее"]
-KATEGORII_STANDARTOV = ["промышленный_стандарт", "прочее"]
-KATEGORII_PROIZVEDENII = ["фильм", "сериал", "игра", "книга", "комикс", "HTML-концепция"]
-
-# «Чек-лист» есть во всех карточных шаблонах, кроме материала и фантастического материала
-BEZ_CHEK_LISTA = {"материал", "фант_материал"}
-
-# Каталог зон: (подпуть, карточка, ожидаемый тип, шаблон)
-ZONY_PLANO = [
-    ("реальные данные/материалы", "материал", "материал", "шаблон_материала.md"),
-    ("реальные данные/технологии", "технология", "технология", "шаблон_технологии.md"),
-    ("реальные данные/стандарты", "стандарт", "стандарт", "шаблон_стандарта.md"),
-    ("реальные данные/исследовательские_группы", "группа",
-     "исследовательская_группа", "шаблон_исследовательской_группы.md"),
-    ("фантастические данные/модели", "модель", "модель_SkyNet", "шаблон_модели.md"),
-    ("фантастические данные/произведения", "произведение", "произведение",
-     "шаблон_произведения.md"),
-    ("фантастические данные/материалы", "фант_материал", "материал",
-     "шаблон_фантастического_материала.md"),
-    ("работа и и/материалы", "обёртка", "материал", "шаблон_ии_улучшения.md"),
-    ("работа и и/технологии", "обёртка", "технология", "шаблон_ии_улучшения.md"),
-]
-# изделия — рекурсивно (подсистемы), _index.md и плоские файлы частей
-ZONY_IZDELI = [
-    ("реальные данные/изделия", "изделие", "изделие", "шаблон_изделия.md"),
-    ("работа и и/изделия", "обёртка", "изделие", "шаблон_ии_улучшения.md"),
-]
 
 RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RE_DATE_FIELD = re.compile(
@@ -261,22 +202,6 @@ def insert_updated(lines: list[str], close_i: int, sozdano: str):
 
 
 # ─────────────────────────── проверки ───────────────────────────
-
-def find_minmaxnominal(node, prefix=""):
-    """v6: рекурсивный запрет конструкции {min, max, nominal} (одно свойство — одно значение)."""
-    found: list[str] = []
-    if isinstance(node, dict):
-        if set(node.keys()) == {"min", "max", "nominal"}:
-            found.append(prefix or "<корень>")
-        for k, v in node.items():
-            if isinstance(v, (dict, list)):
-                found += find_minmaxnominal(v, f"{prefix}.{k}" if prefix else str(k))
-    elif isinstance(node, list):
-        for i, item in enumerate(node):
-            if isinstance(item, (dict, list)):
-                found += find_minmaxnominal(item, f"{prefix}[{i}]")
-    return found
-
 
 def find_placeholders(node, prefix=""):
     """Незаменённые плейсхолдеры «<…>» в значениях front matter (§24.2)."""

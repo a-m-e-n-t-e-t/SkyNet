@@ -34,34 +34,38 @@ import sys
 
 import yaml
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+# Унификация: состав карточных шаблонов и enum-списки — из konstanty.py
+# (карта зон KARTA_ZON), {min, max, nominal} — из baza.py.
+from konstanty import SHABLONY_KART  # noqa: E402
+from baza import find_minmaxnominal  # noqa: E402
+
 BASE = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else \
     pathlib.Path(__file__).resolve().parent.parent / "шаблоны"
 
-CARD_TEMPLATES = {
-    "шаблон_материала.md", "шаблон_изделия.md", "шаблон_технологии.md",
-    "шаблон_модели.md", "шаблон_реализации_модели.md", "шаблон_стандарта.md",
-    "шаблон_исследовательской_группы.md", "шаблон_произведения.md",
-    "шаблон_фантастического_материала.md", "шаблон_ии_улучшения.md",
-}
+# состав карточных шаблонов — производная канонической карты зон
+# (konstanty.KARTA_ZON); был независимой копией — мог рассинхронизироваться
+CARD_TEMPLATES = set(SHABLONY_KART)
+
+# enum-списки шаблонов списков — из konstanty.py (единый источник;
+# сверка «шаблон ↔ генератор ↔ линтер» — Трекер 6 §4)
+from konstanty import (  # noqa: E402
+    KATEGORII_PROIZVEDENII,
+    KATEGORII_STANDARTOV,
+    KATEGORII_TEHNOLOGII,
+    KLASSY_MATERIALOV,
+    PODSISTEMY,
+    TIPY_MODELEI,
+)
 LIST_ENUM_SECTIONS = {
-    "шаблон_списка_материалов.md":
-        ["металл", "сплав", "керамика", "полупроводник", "полимер",
-         "композит", "радиоизотоп", "газ", "жидкость", "углерод",
-         "электролит", "ионная_жидкость", "кристаллогидрат", "прочее"],
-    "шаблон_списка_изделий.md":
-        ["вычислительная", "энергетическая", "каркас", "броня", "маскировка",
-         "встроенное_оружие", "сенсоры", "приводная_система", "система_связи",
-         "навигация", "система_охлаждения", "система_питания",
-         "система_передвижения", "прочее"],
-    "шаблон_списка_технологий.md":
-        ["обработка", "сборка", "покрытие", "испытание", "модификация", "прочее"],
-    "шаблон_списка_моделей.md":
-        ["стационарный", "гуманоидный", "воздушный", "наземный_гусеничный",
-         "наземный_колёсный", "водный_надводный", "водный_подводный"],
-    "шаблон_списка_стандартов.md": ["промышленный_стандарт", "прочее"],
-    "шаблон_списка_произведений.md":
-        ["фильм", "сериал", "игра", "книга", "комикс", "HTML-концепция"],
+    "шаблон_списка_материалов.md": KLASSY_MATERIALOV,
+    "шаблон_списка_изделий.md": PODSISTEMY,
+    "шаблон_списка_технологий.md": KATEGORII_TEHNOLOGII,
+    "шаблон_списка_моделей.md": TIPY_MODELEI,
+    "шаблон_списка_стандартов.md": KATEGORII_STANDARTOV,
+    "шаблон_списка_произведений.md": KATEGORII_PROIZVEDENII,
 }
+
 LIST_PLAIN = {
     "шаблон_списка_исследовательских_групп.md": ["## группы ("],
     "шаблон_списка_фантастических_материалов.md":
@@ -77,28 +81,6 @@ errors: list[str] = []
 report: list[str] = []
 
 
-def find_minmaxnominal(node, prefix=""):
-    """Рекурсивно ищет {min, max, nominal} (v6: запрещены — одно свойство — одно значение).
-
-    НЕ флагует легитимные конструкции: {min, target} (требования модели),
-    {l, w, h} (габариты), {computed_from} (вычислимые агрегаты),
-    пределы {min: {…}, max: {…}} (масштабируемость).
-    """
-    found: list[str] = []
-    if isinstance(node, dict):
-        if set(node.keys()) == {"min", "max", "nominal"}:
-            found.append(prefix or "<корень>")
-        for k, v in node.items():
-            if isinstance(v, (dict, list)):
-                found += find_minmaxnominal(v, f"{prefix}.{k}" if prefix else str(k))
-    elif isinstance(node, list):
-        for i, item in enumerate(node):
-            if isinstance(item, (dict, list)):
-                found += find_minmaxnominal(item, f"{prefix}[{i}]")
-    return found
-
-
-# 1. состав
 expected = (CARD_TEMPLATES | set(LIST_ENUM_SECTIONS) | set(LIST_PLAIN)
             | {REGISTRY, "README.md"})
 present = {p.name for p in BASE.glob("*.md")} if BASE.is_dir() else set()

@@ -77,6 +77,17 @@ import yaml
 # sync_materials — единственный источник ALIASES и правил формы id-ссылок
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
+# единый скан базы и константы (унификация: класс Baza, карты зон и enum'ы
+# раньше были копиями в dependency_map.py и issue_trackers.py)
+import baza as bz                       # noqa: E402 — Baza: единый скан базы
+import konstanty                          # noqa: E402 — GITHUB_LIMIT и др.
+from baza import Baza                   # noqa: E402 — до унификации был локальным
+from konstanty import (  # noqa: E402 — каноническая карта зон
+    GITHUB_LIMIT,
+    TEMPLATY_ZONY,
+    ZONY,
+    ZONY_IZDELIYA,
+)
 
 # дата-время последнего обновления задачи: в теле — полностью, в имени
 # GitHub-метки — короткий вариант (серия «задача обновлена …»; метку ставит
@@ -85,7 +96,7 @@ NOW = _dt.datetime.now(_dt.timezone.utc)
 TODAY = NOW.date().isoformat()
 METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("задача обновлена %Y-%m-%d %H:%MZ")
-GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
+GITHUB_LIMIT = konstanty.GITHUB_LIMIT   # практический предел тела issue
 MAX_TASKS = 25                # задачи за один прогон (антифлуд; остальное — в след.)
 TOP_FILES = 15                # файлов в списке задачи
 
@@ -107,26 +118,6 @@ def _repo_url() -> str:
 
 
 REPO_URL = _repo_url()        # абсолютные ссылки на алгоритмы в телах задач
-
-# ─────────────────────────── зоны базы знаний ───────────────────────────
-# (подпуть, рекурсивно ли обходить) — как ZONY в issue_trackers.py
-ZONY = [
-    ("реальные данные/материалы", False),
-    ("реальные данные/технологии", False),
-    ("реальные данные/стандарты", False),
-    ("реальные данные/исследовательские_группы", False),
-    ("реальные данные/изделия", True),
-    ("фантастические данные/материалы", False),
-    ("фантастические данные/произведения", False),
-    ("работа и и/материалы", False),
-    ("работа и и/технологии", False),
-    ("работа и и/изделия", True),
-    ("результаты/модели", True),
-]
-ZONY_IZDELIYA = ("реальные данные/изделия", "работа и и/изделия")
-
-# Карта взаимосвязей для --graph: (№, триггер изменения, требуемые соизменения,
-#                                  где проверяется)
 PRAVILA = [
     ("R1", "любая карточка (11 зон)",
      "перегенерация 14 сводных списков, зеркал «работа и и» и _сводный_реестр.md",
@@ -170,141 +161,6 @@ PRAVILA = [
      "(шаги, аргументы, path-фильтры; даты файлов)",
      "диф- и state-режим dependency_map.py; сводка — трекер 6 §2"),
 ]
-
-
-# ═══════════════════════════ скан состояния базы ═══════════════════════════
-
-def read_fm(path: pathlib.Path) -> dict | None:
-    """YAML front matter карточки; None при отсутствии/повреждении."""
-    try:
-        lines = path.read_text(encoding="utf-8").splitlines()
-    except OSError:
-        return None
-    if not lines or lines[0].strip() != "---":
-        return None
-    for i in range(1, len(lines)):
-        if lines[i].strip() == "---":
-            try:
-                return yaml.safe_load("\n".join(lines[1:i])) or {}
-            except yaml.YAMLError:
-                return None
-    return None
-
-
-class Baza:
-    """Скан одного состояния базы знаний + индексы обратных ссылок."""
-
-    def __init__(self, root: pathlib.Path):
-        self.root = root
-        self.cards = []           # dict(path, rel, zone, fm, id, тип)
-        for zone, rec in ZONY:
-            zp = root / zone
-            if not zp.is_dir():
-                continue
-            it = zp.rglob("*.md") if rec else zp.glob("*.md")
-            for p in sorted(it):
-                if p.name.startswith("_") and p.name != "_index.md":
-                    continue                                  # сводные списки
-                fm = read_fm(p)
-                if fm is None:
-                    continue
-                self.cards.append({
-                    "path": p,
-                    "rel": p.relative_to(root).as_posix(),
-                    "zone": zone,
-                    "fm": fm,
-                    "id": str(fm.get("id") or "").strip(),
-                    "тип": str(fm.get("тип") or ""),
-                })
-        self.by_rel = {c["rel"]: c for c in self.cards}
-        self.by_id = {c["id"]: c for c in self.cards if c["id"]}
-
-        # индексы «на кого ссылаются»: ключ → {файл-источник: [поля]}
-        self.id_refs: dict[str, dict[str, set]] = {}
-        for c in self.cards:
-            for key, fields in self.collect_refs(c).items():
-                self.id_refs.setdefault(key, {}).setdefault(c["rel"], fields)
-
-        # md-ссылки тел карточек: цель (repo-относительный путь) → источники
-        self.md_links: dict[str, set[str]] = {}
-        RE_MD = re.compile(r"\]\(([^)#\s]+?\.md)\)")
-        for c in self.cards:
-            try:
-                txt = c["path"].read_text(encoding="utf-8", errors="replace")
-            except OSError:
-                continue
-            for m in RE_MD.finditer(txt):
-                t = m.group(1)
-                if t.lower().startswith(("http://", "https://", "/")):
-                    continue
-                tgt = (c["path"].parent / t).resolve()
-                try:
-                    rel = tgt.relative_to(root.resolve()).as_posix()
-                except ValueError:
-                    continue                       # за пределами базы
-                self.md_links.setdefault(rel, set()).add(c["rel"])
-
-    # ── ссылки одного файла: ключ → {поле front matter/тела} ──
-    def collect_refs(self, c: dict) -> dict[str, set[str]]:
-        out: dict[str, set[str]] = {}
-        fm = c["fm"]
-        izdelie = c["zone"] in ZONY_IZDELIYA
-
-        def add(key: str, pole: str):
-            if key:
-                out.setdefault(key, set()).add(pole)
-
-        if izdelie:
-            for ch in fm.get("дочерние_части") or []:
-                add(str(ch), "дочерние_части")
-            par = str(fm.get("родитель") or "")
-            if par not in ("", "None", "null"):
-                add(par, "родитель")
-            # материалы и технологии — стемы (резолвинг как в трекере 3)
-            struct: list = []
-            sm.walk_struct_refs(fm, "", struct)
-            for r in struct:
-                stem = sm.ref_to_stem(str(r["ref"]))
-                if stem:
-                    add(sm.resolve_alias(stem), "материалы (BOM/процессы)")
-            for tp in fm.get("технологии_частей") or []:
-                t = str(tp.get("технология") or "")
-                if t and sm.is_id_shaped(t):
-                    add(sm.ref_to_stem(t).removeprefix("tekhnologia_"),
-                        "технологии_частей")
-            g = str(fm.get("исследовательская_группа") or "")
-            if g not in ("", "None", "null", "требует_верификации") \
-                    and sm.is_id_shaped(g):
-                add(g, "исследовательская_группа")
-        if c["zone"] == "фантастические данные/произведения":
-            for m in fm.get("модели_в_произведении") or []:
-                add(str(m), "модели_в_произведении")
-        return out
-
-    # ── известные цели по типам (для стем-резолвинга) ──
-    def material_keys(self) -> set[str]:
-        keys = set()
-        for zone in ("реальные данные/материалы", "фантастические данные/материалы",
-                     "работа и и/материалы"):
-            for c in self.zone(zone):
-                keys.add(c["path"].stem)
-                if c["id"]:
-                    keys.add(sm.ref_to_stem(c["id"]))
-        return keys
-
-    def tech_keys(self) -> set[str]:
-        keys = set()
-        for zone in ("реальные данные/технологии", "работа и и/технологии"):
-            for c in self.zone(zone):
-                keys.add(c["path"].stem)
-                if c["id"]:
-                    keys.add(sm.ref_to_stem(c["id"]))
-        return keys
-
-    def zone(self, *zones) -> list[dict]:
-        return [c for c in self.cards if c["zone"] in zones]
-
-
 # ═══════════════════════════ нарушения → задачи ═══════════════════════════
 
 class Narushenie:
@@ -410,8 +266,8 @@ def pravilo_id(before: Baza, after: Baza, changed: set, udalennye: set,
     Ключ задачи — семантический якорь (id или стем), на который ссылались:
     по нему же выполняется перепроверка при закрытии задачи."""
     n = []
-    mat_keys = after.material_keys()
-    tech_keys = after.tech_keys()
+    mat_keys = after.material_stems()
+    tech_keys = after.tech_stems()
 
     def rezolvitsya(key: str) -> bool:
         """Ключ резолвится карточкой текущего дерева — ссылки не битые."""
@@ -499,7 +355,7 @@ def bom_problemy(after: Baza, rel: str) -> tuple[list[str], list[str]]:
     # R2: родитель ссылается назад
     par = str(fm.get("родитель") or "")
     if par not in ("", "None", "null"):
-        p = after.by_id.get(par)
+        p = after.card_by_id(par)
         if p is None:
             trebovaniya.append(f"создать/вернуть карточку родителя `{par}` "
                                 f"(на неё ссылается `родитель`)")
@@ -511,7 +367,7 @@ def bom_problemy(after: Baza, rel: str) -> tuple[list[str], list[str]]:
     for mp in fm.get("материалы_частей") or []:
         ch_id = str(mp.get("часть") or "")
         dolya = mp.get("доля_массы")
-        ch = after.by_id.get(ch_id)
+        ch = after.card_by_id(ch_id)
         if ch and isinstance(dolya, (int, float)):
             d = ch["fm"].get("доля_массы_родителя")
             if isinstance(d, (int, float)) and \
@@ -538,7 +394,7 @@ def pravilo_bom(after: Baza, izmenennye: set) -> list:
     # плюс родители изменённых частей
     for rel in list(zatronutye):
         par = str(after.by_rel[rel]["fm"].get("родитель") or "")
-        p = after.by_id.get(par)
+        p = after.card_by_id(par)
         if p:
             zatronutye.add(p["rel"])
     for rel in sorted(zatronutye):
@@ -569,21 +425,7 @@ def pravilo_bom(after: Baza, izmenennye: set) -> list:
 
 # шаблон → зоны, карточки которых обязаны ему соответствовать (check_cards.py)
 # и шаблон → алгоритм выполнения (алгоритмы/README.md, состав 00–12)
-TEMPLATY_ZONY = {
-    "шаблоны/шаблон_материала.md": ("реальные данные/материалы",),
-    "шаблоны/шаблон_технологии.md": ("реальные данные/технологии",),
-    "шаблоны/шаблон_стандарта.md": ("реальные данные/стандарты",),
-    "шаблоны/шаблон_исследовательской_группы.md":
-        ("реальные данные/исследовательские_группы",),
-    "шаблоны/шаблон_изделия.md": ("реальные данные/изделия",),
-    "шаблоны/шаблон_модели.md": ("фантастические данные/модели",),
-    "шаблоны/шаблон_произведения.md": ("фантастические данные/произведения",),
-    "шаблоны/шаблон_фантастического_материала.md":
-        ("фантастические данные/материалы",),
-    "шаблоны/шаблон_ии_улучшения.md":
-        ("работа и и/материалы", "работа и и/технологии", "работа и и/изделия"),
-    "шаблоны/шаблон_реализации_модели.md": ("результаты/модели",),
-}
+# TEMPLATY_ZONY (шаблон → зоны) — из konstanty.py (KARTA_ZON)
 
 # ── алгоритмы выполнения задач (алгоритмы/) ─────────────────────────────────
 # ключ — имя файла алгоритма; описание печатается в теле задачи.
@@ -645,29 +487,42 @@ SPISKOVYE_SHABLONY = tuple(
 # пересмотреть скрипт-потребитель (правило R11). Карточные шаблоны —
 # TEMPLATY_ZONY; списковые — SPISKOVYE_SHABLONY.
 SKRIPTY_SHABLONOV = {
+    "scripts/konstanty.py": (
+        tuple(TEMPLATY_ZONY),
+        "единый источник констант: enum'ы полей (класс/вариант/сингония/"
+        "категории…) и каноническая карта зон KARTA_ZON (производные ZONY, "
+        "TEMPLATY_ZONY, SHABLONY_SOOTVETSTVIYA)"),
+    "scripts/baza.py": (
+        tuple(TEMPLATY_ZONY),
+        "скан базы Baza: обход зон по KARTA_ZON, read_fm (структура "
+        "front matter «---» карточных шаблонов)"),
     "scripts/check_cards.py": (
         tuple(TEMPLATY_ZONY),
-        "enum'ы полей (класс/вариант/сингония/категории…) и структурные "
-        "правила зон"),
+        "структурные правила зон (enum'ы и карта зон — scripts/konstanty.py; "
+        "скан — scripts/baza.py)"),
     "scripts/validate_templates.py": (
         tuple(TEMPLATY_ZONY) + SPISKOVYE_SHABLONY,
         "правила валидации шаблонов v10/v11 (состав, чек-лист, метаданные, "
-        "структурные правила)"),
+        "структурные правила; enum-списки — scripts/konstanty.py)"),
     "scripts/sync_materials.py": (
         ("шаблоны/шаблон_материала.md",),
         "формат пустых заглушек материалов (класс-enum в чек-листе, поля)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
-        "разделы трекеров 1–5 по полям карточных шаблонов"),
+        "разделы трекеров 1–7 по полям карточных шаблонов (скан базы — "
+        "scripts/baza.py; константы — scripts/konstanty.py)"),
     "scripts/lint_backlog.py": (
         tuple(TEMPLATY_ZONY),
-        "категории линт-долга по разделам карточных шаблонов"),
+        "категории линт-долга по разделам карточных шаблонов (проверки — "
+        "check_cards.py, константы — scripts/konstanty.py)"),
     "scripts/dependency_map.py": (
         tuple(TEMPLATY_ZONY),
-        "карта шаблон → зоны (TEMPLATY_ZONY) и алгоритмы (TEMPLATY_ALGORITMY)"),
+        "правила R1–R12 и алгоритмы (TEMPLATY_ALGORITMY); карта шаблон → "
+        "зоны и скан базы — scripts/konstanty.py / scripts/baza.py"),
     "scripts/generate_lists.py": (
         SPISKOVYE_SHABLONY,
-        "структура генерируемых сводных списков и реестра"),
+        "структура генерируемых сводных списков и реестра (enum-разделы — "
+        "scripts/konstanty.py)"),
 }
 
 # обратная карта: шаблон → скрипты-потребители (для R11/Трекера 6)
@@ -879,25 +734,39 @@ def pravilo_shablon_sostoyanie(root: pathlib.Path) -> list:
 # ─────────────────── R8+R9: скрипты → воркфлоу/зависимости ───────────────────
 
 def wf_skripty(root: pathlib.Path) -> dict[str, set[str]]:
-    """Карта «скрипт → воркфлоу, где путь упомянут» (текущее дерево).
+    """Карта «скрипт → воркфлоу/экшен, где путь упомянут» (текущее дерево).
 
     Только рабочие строки YAML: строки-комментарии пропускаются — упоминание
     скрипта в комментарии (например, в close-all-issues.yml) запуском не
-    является. .py и .sh (lib_labels.sh, sync_*.sh)."""
+    является. .py и .sh (lib_labels.sh, sync_*.sh, commit_if_changed.sh).
+    Сканируются .github/workflows/*.yml И .github/actions/*/action.yml —
+    композитные экшены запускают скрипты наравне с воркфлоу (R8/R12).
+    Результат кэшируется на уровне модуля:wf_skripty зовут по нескольку
+    раз за прогон (R8, R12, Трекер 6 §2) — повторных чтений не нужно."""
+    if root in _WF_KESH:
+        return _WF_KESH[root]
     upominaniya: dict[str, set[str]] = {}
     wf_dir = root / ".github" / "workflows"
-    if not wf_dir.is_dir():
-        return upominaniya
-    for wf in sorted(wf_dir.glob("*.yml")):
+    fajly: list[pathlib.Path] = []
+    if wf_dir.is_dir():
+        fajly += sorted(wf_dir.glob("*.yml"))
+    ac_dir = root / ".github" / "actions"
+    if ac_dir.is_dir():
+        fajly += sorted(ac_dir.glob("*/action.yml"))
+    for wf in fajly:
+        otn = wf.relative_to(root).as_posix()
         txt = wf.read_text(encoding="utf-8", errors="replace")
         for ln in txt.splitlines():
             if ln.lstrip().startswith("#"):
                 continue
             for m in re.finditer(r"scripts/([A-Za-z0-9_.-]+\.(?:py|sh))",
                                  ln):
-                upominaniya.setdefault(f"scripts/{m.group(1)}", set()).add(
-                    f".github/workflows/{wf.name}")
+                upominaniya.setdefault(f"scripts/{m.group(1)}", set()).add(otn)
+    _WF_KESH[root] = upominaniya
     return upominaniya
+
+
+_WF_KESH: dict[pathlib.Path, dict[str, set[str]]] = {}
 
 
 def skripty_importy(paths: list[pathlib.Path]) -> set[str]:
@@ -1230,8 +1099,8 @@ def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
         elif key.startswith("id:"):
             k = key[3:]
             if mat_keys is None:
-                mat_keys = after.material_keys()
-                tech_keys = after.tech_keys()
+                mat_keys = after.material_stems()
+                tech_keys = after.tech_stems()
             # ссылок на ключ нет ИЛИ ключ снова резолвится карточкой
             if k not in after.id_refs or k in after.by_id \
                     or k in mat_keys or k in tech_keys:

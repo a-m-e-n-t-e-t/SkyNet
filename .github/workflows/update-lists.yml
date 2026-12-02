@@ -45,15 +45,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Python 3.12 + кэш pip
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/requirements.txt
-
-      - name: Установка зависимостей
-        run: pip install --requirement scripts/requirements.txt
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
 
       - name: Синхронизация материалов (ссылки изделий/технологий/альтернатив → пустые шаблоны)
         run: python3 scripts/sync_materials.py
@@ -62,26 +55,9 @@ jobs:
         run: python3 scripts/generate_lists.py
 
       - name: Коммит и push (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # git config github-actions[bot], [skip ci], ретрай push через rebase
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          # git add до проверки: первый запуск создаёт списки как новые файлы
-          git add -A
-          if git diff --cached --quiet; then
-            echo "Списки актуальны — коммит не нужен."
-            exit 0
-          fi
-
-          echo "::group::Изменения списков"
-          git diff --cached --stat
-          echo "::endgroup::"
-
-          git commit -m "chore(материалы,списки): синхронизация ссылок на материалы + автогенерация сводных списков [skip ci]"
-
-          # push с одним ретраем через rebase (на случай гонки с прямым пушем)
-          if ! git push; then
-            echo "::warning::push отклонён — подтягиваю изменения и повторяю"
-            git pull --rebase --autostash
-            git push
-          fi
+          bash scripts/commit_if_changed.sh \
+            "chore(материалы,списки): синхронизация ссылок на материалы + автогенерация сводных списков" \
+            -- bash -c "python3 scripts/sync_materials.py && python3 scripts/generate_lists.py"

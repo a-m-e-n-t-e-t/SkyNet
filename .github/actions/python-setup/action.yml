@@ -1,0 +1,21 @@
+name: Python 3.12 + зависимости
+description: >-
+  Единая настройка Python для воркфлоу базы знаний: actions/setup-python
+  (3.12, кэш pip по scripts/requirements.txt) + установка зависимостей.
+  Унификация: блок был скопирован в шесть воркфлоу (ci, lint-cards,
+  update-lists, issue-trackers, file-dependencies, lint-backlog) — теперь
+  один экшен; изменение способа установки — в одном месте.
+
+runs:
+  using: composite
+  steps:
+    - name: Python 3.12 + кэш pip
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+        cache-dependency-path: scripts/requirements.txt
+
+    - name: Установка зависимостей
+      shell: bash
+      run: pip install --requirement scripts/requirements.txt
