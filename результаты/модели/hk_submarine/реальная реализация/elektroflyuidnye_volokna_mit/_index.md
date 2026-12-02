@@ -1,30 +1,10 @@
 ---
 id: izdelie_elektroflyuidnye_volokna_mit
 тип: реализация_модели
-категория: машиностроение
-уровень_иерархии: верхний
-уровень_номер: 1
-подсистема: приводная_система
-подтип: прочее
-стандарты:
-  - IEC 60034
-  - ISO 1940
-исследовательская_группа: maxon_faulhaber
-родитель: null
-дочерние_части:
-  - часть_elektroflyuidnye_volokna_mit_core
-  - часть_elektroflyuidnye_volokna_mit_housing
-  - часть_elektroflyuidnye_volokna_mit_connectors
-  - часть_elektroflyuidnye_volokna_mit_mounting
-материалы_частей:
-  - часть: часть_elektroflyuidnye_volokna_mit_core
-    материал: ionnaya_zhidkost_emim_tfsi
-    доля_массы: 0.45
-  - часть: часть_elektroflyuidnye_volokna_mit_housing
-    материал: aluminum
-    доля_массы: 0.27
-scaling_type: количественный
-соединители: []
+базовая_модель: SkyNet-hk_submarine
+используемые_изделия: [izdelie_elektroflyuidnye_volokna_mit]
+используемые_материалы: [ionnaya_zhidkost_emim_tfsi, aluminum]
+подсистемы_покрыты: [приводная_система]
 основные:
   масса_kg: 1
   габариты_mm:
@@ -38,7 +18,6 @@ scaling_type: количественный
   примечание_масса_kg: '1 — номинал; диапазон 0.05–50 (v6: одно значение — одно свойство)'
   примечание_выработка_тепла_W: '5 — номинал; диапазон 0.1–50 (v6: одно значение — одно свойство)'
   цена_usd: null
-источник_дата: 2026-11-08
 метаданные:
   версия_схемы: 11.0
   вариант: промышленный

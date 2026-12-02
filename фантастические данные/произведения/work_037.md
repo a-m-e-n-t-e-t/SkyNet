@@ -44,9 +44,9 @@ DOS, RPG.
 
 ## Модели SkyNet в произведении
 
-- `SkyNet-Core` → [`skynet_core.md`](../../результаты/модели/skynet_core/фантастическая реализация/_index.md)
-- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../../результаты/модели/skynet_defense_grid/фантастическая реализация/_index.md)
-- `SkyNet-T800` → [`t800.md`](../../результаты/модели/t800/фантастическая реализация/_index.md)
+- `SkyNet-Core` → [`skynet_core.md`](../модели/skynet_core.md)
+- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../модели/skynet_defense_grid.md)
+- `SkyNet-T800` → [`t800.md`](../модели/t800.md)
 
 ## Источники
 

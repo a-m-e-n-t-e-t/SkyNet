@@ -44,11 +44,11 @@ GBA/PS2/Xbox.
 
 ## Модели SkyNet в произведении
 
-- `SkyNet-Core` → [`skynet_core.md`](../../результаты/модели/skynet_core/фантастическая реализация/_index.md)
-- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../../результаты/модели/skynet_defense_grid/фантастическая реализация/_index.md)
-- `SkyNet-T1` → [`t1.md`](../../результаты/модели/t1/фантастическая реализация/_index.md)
-- `SkyNet-T850` → [`t850.md`](../../результаты/модели/t850/фантастическая реализация/_index.md)
-- `SkyNet-TX` → [`t_x.md`](../../результаты/модели/t_x/фантастическая реализация/_index.md)
+- `SkyNet-Core` → [`skynet_core.md`](../модели/skynet_core.md)
+- `SkyNet-DefenseGrid` → [`skynet_defense_grid.md`](../модели/skynet_defense_grid.md)
+- `SkyNet-T1` → [`t1.md`](../модели/t1.md)
+- `SkyNet-T850` → [`t850.md`](../модели/t850.md)
+- `SkyNet-TX` → [`t_x.md`](../модели/t_x.md)
 
 ## Источники
 

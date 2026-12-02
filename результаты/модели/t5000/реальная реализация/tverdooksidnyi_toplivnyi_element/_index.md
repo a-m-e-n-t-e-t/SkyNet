@@ -1,37 +1,10 @@
 ---
 id: izdelie_tverdooksidnyi_toplivnyi_element
 тип: реализация_модели
-категория: энергетика
-уровень_иерархии: верхний
-уровень_номер: 1
-подсистема: энергетическая
-подтип: твердооксидный_топливный_элемент
-стандарты:
-  - IEC 62282
-исследовательская_группа: bloom_energy
-родитель: null
-дочерние_части:
-  - часть_tverdooksidnyi_toplivnyi_element_anode
-  - часть_tverdooksidnyi_toplivnyi_element_electrolyte
-  - часть_tverdooksidnyi_toplivnyi_element_cathode
-  - часть_tverdooksidnyi_toplivnyi_element_interconnect
-  - часть_tverdooksidnyi_toplivnyi_element_seal
-  - часть_tverdooksidnyi_toplivnyi_element_manifold
-материалы_частей:
-  - часть: часть_tverdooksidnyi_toplivnyi_element_anode
-    материал: ni-ysz
-    доля_массы: 0.18
-  - часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte
-    материал: ysz_electrolyte
-    доля_массы: 0.095
-  - часть: часть_tverdooksidnyi_toplivnyi_element_cathode
-    материал: lsm_cathode
-    доля_массы: 0.18
-  - часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
-    материал: crofer_22_apu
-    доля_массы: 0.285
-scaling_type: количественный
-соединители: []
+базовая_модель: SkyNet-t5000
+используемые_изделия: [izdelie_tverdooksidnyi_toplivnyi_element]
+используемые_материалы: [ni-ysz, ysz_electrolyte, lsm_cathode, crofer_22_apu]
+подсистемы_покрыты: [энергетическая]
 основные:
   масса_kg: 5
   габариты_mm:
@@ -48,7 +21,6 @@ scaling_type: количественный
   T_рабочая_C: 800
   КПД_процентов: 55
   источник: Bloom Energy Energy Server
-источник_разбора: пользовательский ввод
 метаданные:
   версия_схемы: 11.0
   вариант: промышленный
