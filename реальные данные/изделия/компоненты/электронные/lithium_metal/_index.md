@@ -76,6 +76,11 @@ Bobbin-конструкция (vs spirally wound) — минимальная м�
 
 Литиевый анод: высший электрохимический потенциал (−3,04 В SHE) и ёмкость; реактивность требует защиты электролита.
 
+## Варианты реализации
+
+- Фольга Li разных толщин (мкм-классы).
+- Чистоты батарейного класса и сплавы (Li-Mg).
+
 ## Источники
 
 - [Tadiran white paper: Understanding the passivation effect — саморазряд bobbin Li-SOCl2 as low as 0.7 %/yr, механизм пассивации LiCl](https://tadiranbat.com/wp-content/uploads/2022/03/Tadiran-White-paper-Understanding-Passivation-bottles.pdf) (обращение 2026-11-08)

@@ -75,6 +75,11 @@ id: izdelie_pp_membrane
 
 Полиэтиленовая микропористая мембрана: разделение фаз/частиц по размеру пор; смачиваемость и химстойкость полимера определяют пропускную способность.
 
+## Варианты реализации
+
+- Пленочные мембраны разных номиналов пор (мкм-классы).
+- Цилиндрические и плоские картриджные исполнения.
+
 ## Источники
 
 - [INEOS Olefins & Polymers: Typical Engineering Properties of Polypropylene — ρ 905 кг/м³, теплопроводность (плав 0.16), CTE, модуль, yield](https://www.ineos.com/globalassets/ineos-group/businesses/ineos-olefins-and-polymers-usa/products/technical-information--patents/ineos-engineering-properties-of-pp.pdf) (обращение 2026-11-08)

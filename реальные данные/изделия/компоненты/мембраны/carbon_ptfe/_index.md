@@ -76,6 +76,11 @@ id: izdelie_carbon_ptfe
 
 Газодиффузионный слой: пористая углерод-PTFE структура отводит газы и воду к каталитическому слою, одновременно проводя ток; PTFE обеспечивает гидрофобность.
 
+## Варианты реализации
+
+- GDL разной толщины и плотности (классы Toray/ Freudenberg).
+- С микропористым подслоем (MPL) и без.
+
 ## Источники
 
 - [Gaskatel: MOC air electrode (MnO₂, 10×10 см, 350 мкм, 200 mA/cm² @ 0.75 V)](https://gaskatel.com/shop/gas-diffusion-electrodes/moc-air-electrode-manganese-dioxide/)

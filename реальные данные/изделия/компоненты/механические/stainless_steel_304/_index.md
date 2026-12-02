@@ -74,6 +74,11 @@ R.J. Horning (1984, NASA NTRS 19840025605): «Thionyl chloride electrolytes have
 
 Аустенитная нержавейка: пассивная Cr₂O₃-плёнка защищает от коррозии; нерж. деформируется без фазового упрочнения (наклёп — исключение).
 
+## Варианты реализации
+
+- Лист/пруток/труба/проволока — формы поставки.
+- 304 и 304L (низкий C — сварка).
+
 ## Источники
 
 - [MSR datasheet Li-SOCl2 Battery MSR175: Stainless steel container and end caps, Hermetic glass-to-metal sealing, Superior resistance to atmospheric corrosion](https://www.msr.ch/media/pdf/Datasheet-Li-SOCI2-Battery-MSR175B54.pdf) (обращение 2026-11-08)

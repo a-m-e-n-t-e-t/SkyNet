@@ -98,6 +98,11 @@ id: izdelie_silicon_wafer
 
 Кремниевая пластина: монокристалл с контролируемой ориентацией/легированием — подложка планарной технологии; собираемые структуры формируются на ней.
 
+## Варианты реализации
+
+- Пластины test/prime — классы качества.
+- Диаметры 150/200/300 мм и ориентации.
+
 ## Источники
 
 - [UniversityWafer: Silicon Wafer Thermal Conductivity — Data & Temperature (k ≈ 148 Вт/(м·К) при 300 K, cp ≈ 700 Дж/(кг·К), Tm 1414 °C, CTE)](https://www.universitywafer.com/silicon-wafer-thermal-conductivity.html) (обращение 2026-11-08)

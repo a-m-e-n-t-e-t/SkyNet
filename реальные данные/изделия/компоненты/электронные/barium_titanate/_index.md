@@ -79,6 +79,11 @@ id: izdelie_barium_titanate
 
 Титанат бария: сегнетоэлектрическая/параэлектрическая фаза даёт высокую диэлектрическую проницаемость MLCC; Curie-точка ограничивает рабочий диапазон.
 
+## Варианты реализации
+
+- Порошки BT разных дисперсностей и чистот (электронный класс).
+- Легированные (BaTiO₃-Zr и др.) — под диэлектрик.
+
 ## Источники
 
 - [Sahoo et al.: Synthesis and characterization of BaTiO3 prepared by solid state reaction — кальцинация BaCO3+TiO2 800–1100 °C, спекание выше 1300 °C](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.556.7301&rep=rep1&type=pdf) (обращение 2026-11-08)
