@@ -221,6 +221,18 @@ FLIR Boson SX8 — LWIR-модуль SXGA 1280×1024 с шагом 8 мкм, Tel
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `becu` (форма: штампованные контакты) → [`becu`](../../../материалы/becu.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: lwir_boson_1024_boson_sx8_fpa
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: lwir_boson_1024_boson_sx8_obektiv
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: lwir_boson_1024_boson_sx8_korpus
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: lwir_boson_1024_boson_sx8_korpus
+- [`mems_mikrobolometr`](../../../технологии/mems_mikrobolometr.md) — части: lwir_boson_1024_boson_sx8_fpa
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: lwir_boson_1024_boson_sx8_razemy
+- [`pretsizionnoe_formovanie_ik_optiki`](../../../технологии/pretsizionnoe_formovanie_ik_optiki.md) — части: lwir_boson_1024_boson_sx8_obektiv
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: lwir_boson_1024_boson_sx8_zatvor_ffc
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: lwir_boson_1024_boson_sx8_plata_obrabotki
+
 ## Принцип работы
 
 FLIR Boson SX8 — LWIR-модуль SXGA 1280×1024 с шагом 8 мкм, Teledyne FLIR: назначение и принцип — см. карточки частей; состав подтверждён

@@ -130,6 +130,12 @@ scaling_type: количественный
 - `ss_316l` (форма: точёный корпус) → [`ss_316l`](../../../материалы/ss_316l.md)
 - `ss_316l` (форма: стандартные детали) → [`ss_316l`](../../../материалы/ss_316l.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_obvyazka
+- [`cvd`](../../../технологии/cvd.md) — части: poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_poristaya_vstavka_sic
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: poristyi_gazovyi_podshipnik_iz_sic_poristyi_gazovyi_podshipnik_korpus
+
 ## Принцип работы
 
 Пористый газовый подшипник из карбида кремния (porous media air bearing, New Way class): назначение и принцип — см. карточки частей; состав подтверждён

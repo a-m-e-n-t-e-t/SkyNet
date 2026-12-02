@@ -244,6 +244,19 @@ FLIR Tau 2 640×512 — неохлаждаемая LWIR тепловизионн
 - `al_6061-t6` (форма: точёные фланцы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `becu` (форма: штампованные контакты) → [`becu`](../../../материалы/becu.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: flir_tau2_fpu
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: flir_tau2_obektiv
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: flir_tau2_korpus
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: flir_tau2_korpus
+- [`mems_mikrobolometr`](../../../технологии/mems_mikrobolometr.md) — части: flir_tau2_fpu
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: flir_tau2_razemy
+- [`pvd_dlc`](../../../технологии/pvd_dlc.md) — части: flir_tau2_obektiv
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: flir_tau2_zatvor_ffc
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: flir_tau2_plata_elektroniki
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: flir_tau2_montazhnyi_flanec
+
 ## Принцип работы
 
 FLIR Tau 2 640×512 — неохлаждаемая LWIR тепловизионная камера (OEM-ядро), Teledyne FLIR: назначение и принцип — см. карточки частей; состав подтверждён

@@ -124,6 +124,11 @@ scaling_type: количественный
 - `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/carbon_black.md)
 - `al_6061-t6` (форма: фрезерованная рама) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
+- [`gidrofobnoe_pokrytie`](../../../технологии/gidrofobnoe_pokrytie.md) — части: dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
+
 ## Принцип работы
 
 Диэлектрические эластомерные датчики (DE-сенсоры: ёмкостные датчики деформации на эластомерных мембранах): назначение и принцип — см. карточки частей; состав подтверждён

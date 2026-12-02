@@ -259,6 +259,19 @@ scaling_type: количественный
 - `bi2te3` (форма: термоэлектрические столбики) → [`bi2te3`](../../../материалы/bi2te3.md)
 - `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
 
+## Используемые технологии
+
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: cw-lazer_cw_lazer_korpus
+- [`cmp`](../../../технологии/cmp.md) — части: cw-lazer_cw_lazer_rezonatornaya_optika
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: cw-lazer_cw_lazer_korpus, cw-lazer_cw_lazer_kristall_nd_yvo4_ktp
+- [`galvanika`](../../../технологии/galvanika.md) — части: cw-lazer_cw_lazer_nasosnyy_diod_808nm
+- [`ionno-luchevoe_raspylenie`](../../../технологии/ionno-luchevoe_raspylenie.md) — части: cw-lazer_cw_lazer_rezonatornaya_optika
+- [`metod_chohralskogo`](../../../технологии/metod_chohralskogo.md) — части: cw-lazer_cw_lazer_kristall_nd_yvo4_ktp
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: cw-lazer_cw_lazer_nasosnyy_diod_808nm
+- [`parylene_c`](../../../технологии/parylene_c.md) — части: cw-lazer_cw_lazer_plata_upravleniya
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: cw-lazer_cw_lazer_termoelektricheskiy_modul
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: cw-lazer_cw_lazer_plata_upravleniya
+
 ## Принцип работы
 
 Компактный CW DPSS-лазер 532 нм (класс Coherent Sapphire LP / Thorlabs 532 nm DPSS): Nd:YVO4+KTP, накачка диодом 808 нм: назначение и принцип — см. карточки частей; состав подтверждён

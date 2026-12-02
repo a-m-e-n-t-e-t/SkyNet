@@ -213,6 +213,11 @@ MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термоп�
 - `inconel_625` → [`inconel_625`](../../../материалы/inconel_625.md)
 - `sio2_amorphous` (форма: pyrogel_xte_промышленный_высокотемпературный) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: mmrtg_isotope, mmrtg_teploizolyaciya_i_upravlenie, mmrtg_thermocouples
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: mmrtg_korpus_radiator
+
 ## Принцип работы
 
 MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термопары PbTe/TAGS, 4,8 кг PuO2): назначение и принцип — см. карточки частей; состав подтверждён

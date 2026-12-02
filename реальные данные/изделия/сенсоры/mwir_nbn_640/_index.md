@@ -229,6 +229,18 @@ MWIR-камера на барьерных nBn/XBn фотоприёмниках 6
 - `germanii` (форма: сферические и асферические линзы) → [`germanii`](../../../материалы/germanii.md)
 - `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: mwir_nbn_640_germanievyi_obyektiv
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: mwir_nbn_640_korpus
+- [`ebw`](../../../технологии/ebw.md) — части: mwir_nbn_640_kriostat
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: mwir_nbn_640_korpus
+- [`indievaya_gibridizatsiya`](../../../технологии/indievaya_gibridizatsiya.md) — части: mwir_nbn_640_fpu_nbn
+- [`mbe_epitaksiya`](../../../технологии/mbe_epitaksiya.md) — части: mwir_nbn_640_fpu_nbn
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: mwir_nbn_640_plata_elektroniki
+- [`soglasovanie_ktr`](../../../технологии/soglasovanie_ktr.md) — части: mwir_nbn_640_mikrokriokuler
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: mwir_nbn_640_mikrokriokuler
+
 ## Принцип работы
 
 MWIR-камера на барьерных nBn/XBn фотоприёмниках 640×512 (класс HOT; эталонный детектор — SCD Hot Pelican-D 640 на InAsSb XBn, 150 К): назначение и принцип — см. карточки частей; состав подтверждён

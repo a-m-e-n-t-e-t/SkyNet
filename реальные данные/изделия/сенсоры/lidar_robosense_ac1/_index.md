@@ -273,6 +273,17 @@ RoboSense AC1 Active Camera — активная камера (твердоте�
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: фрезерованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: lidar_robosense_ac1_korpus
+- [`bare-die_integration`](../../../технологии/bare-die_integration.md) — части: lidar_robosense_ac1_lazernaya_podsvetka
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: lidar_robosense_ac1_korpus, lidar_robosense_ac1_kreplenie
+- [`kmos_spad_matritsa`](../../../технологии/kmos_spad_matritsa.md) — части: lidar_robosense_ac1_priemnik_glubiny
+- [`mems_tehnologia`](../../../технологии/mems_tehnologia.md) — части: lidar_robosense_ac1_imu
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: lidar_robosense_ac1_lazernaya_podsvetka
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: lidar_robosense_ac1_plata_fuzii
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: lidar_robosense_ac1_plata_fuzii, lidar_robosense_ac1_rgb_kamera
+
 ## Принцип работы
 
 RoboSense AC1 Active Camera — активная камера (твердотельный ToF-лидар 940 нм + RGB-камера + IMU с аппаратным слиянием), RoboSense: назначение и принцип — см. карточки частей; состав подтверждён

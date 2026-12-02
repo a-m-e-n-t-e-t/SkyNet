@@ -165,6 +165,11 @@ TSA — твист-струнный привод (мотор maxon DCX + шну�
 - `uhmwpe` (форма: плетёные шнуры) → [`uhmwpe`](../../../материалы/uhmwpe.md)
 - `al_6061-t6` (форма: профильные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: tsa_motor_maxon, tsa_napryavlyayushchii_uzel
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: tsa_strunnyi_paket_uhmwpe
+
 ## Принцип работы
 
 TSA — твист-струнный привод (мотор maxon DCX + шнуры UHMWPE): назначение и принцип — см. карточки частей; состав подтверждён

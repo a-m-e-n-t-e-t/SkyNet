@@ -198,6 +198,11 @@ Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых форм
 - `fr4` (форма: модульные платы) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: литой корпус с оребрением) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: starlink_mini_fazirovannaya_reshetka, starlink_mini_modul_wifi_i_bpp, starlink_mini_sbc_catapult
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: starlink_mini_korpus_radiator
+
 ## Принцип работы
 
 Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS): назначение и принцип — см. карточки частей; состав подтверждён

@@ -156,6 +156,12 @@ STM32H743 — высокопроизводительный МК ST (480 МГц C
 - `al_bondwire` (форма: бонд-проволока) → [`al_bondwire`](../../../материалы/al_bondwire.md)
 - `epoxy_molding` (форма: литьё) → [`epoxy_molding`](../../../материалы/epoxy_molding.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: stm32h743_bond_mezhsoedineniya, stm32h743_nositel_ledfreim_podlozhka
+- [`cmos_7nm_intel4`](../../../технологии/cmos_7nm_intel4.md) — части: stm32h743_kristall_h7
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: stm32h743_kompauend_termo
+
 ## Принцип работы
 
 STM32H743 — высокопроизводительный МК ST (480 МГц Cortex-M7; корпус LQFP/BGA): назначение и принцип — см. карточки частей; состав подтверждён

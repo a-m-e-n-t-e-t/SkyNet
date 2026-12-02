@@ -200,6 +200,15 @@ FLIR Vue TZ20 — сдвоенная LWIR тепловизионная поле�
 - `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: фрезерованные плиты) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: flir_lwir_2_vue_tz20_uzkougolnyi_kanal
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: flir_lwir_2_vue_tz20_korpus_pn
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: flir_lwir_2_vue_tz20_korpus_pn, flir_lwir_2_vue_tz20_kreplenie
+- [`mems_mikrobolometr`](../../../технологии/mems_mikrobolometr.md) — части: flir_lwir_2_vue_tz20_shirokougolnyi_kanal, flir_lwir_2_vue_tz20_uzkougolnyi_kanal
+- [`pretsizionnoe_formovanie_ik_optiki`](../../../технологии/pretsizionnoe_formovanie_ik_optiki.md) — части: flir_lwir_2_vue_tz20_shirokougolnyi_kanal
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: flir_lwir_2_vue_tz20_plata_upravleniya
+
 ## Принцип работы
 
 FLIR Vue TZ20 — сдвоенная LWIR тепловизионная полезная нагрузка (2× Boson 640×512), Teledyne FLIR: назначение и принцип — см. карточки частей; состав подтверждён

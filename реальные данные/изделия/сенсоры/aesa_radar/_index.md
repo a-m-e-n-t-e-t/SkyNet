@@ -257,6 +257,15 @@ scaling_type: количественный
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: фрезерованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`bare-die_integration`](../../../технологии/bare-die_integration.md) — части: aesa_radar_aesa_tr_moduli
+- [`fotolitografiya`](../../../технологии/fotolitografiya.md) — части: aesa_radar_aesa_antennaya_reshetka, aesa_radar_aesa_svch_trakt
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: aesa_radar_aesa_korpus_ohlazhdenie, aesa_radar_aesa_montazhnyi_uzel
+- [`galvanika`](../../../технологии/galvanika.md) — части: aesa_radar_aesa_svch_trakt
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: aesa_radar_aesa_tr_moduli
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: aesa_radar_aesa_cifrovaya_plata
+
 ## Принцип работы
 
 Компактная РЛС с АФАР X-диапазона — класс малых радаров с активной фазированной решёткой на GaAs/GaN T/R-модулях (компонентная база: Qorvo QPM1002, LTCC-модули): назначение и принцип — см. карточки частей; состав подтверждён

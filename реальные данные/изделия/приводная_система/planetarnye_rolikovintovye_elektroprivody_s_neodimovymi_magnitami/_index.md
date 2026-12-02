@@ -203,6 +203,12 @@ scaling_type: количественный
 - `ndfeb` (форма: сегменты) → [`ndfeb`](../../../материалы/ndfeb.md)
 - `al_6061-t6` (форма: фрезерованный корпус) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
+- [`honing_plateau_finish`](../../../технологии/honing_plateau_finish.md) — части: planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_nut, planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
+
 ## Принцип работы
 
 Планетарный роликовинтовой электропривод с NdFeB-магнитами (planetary roller screw + BLDC, класс Rollvis RV): назначение и принцип — см. карточки частей; состав подтверждён

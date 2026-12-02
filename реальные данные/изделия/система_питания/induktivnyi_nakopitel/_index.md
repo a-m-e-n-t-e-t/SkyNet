@@ -230,6 +230,14 @@ scaling_type: количественный
 - `copper` (форма: силовые контакты) → [`copper`](../../../материалы/copper.md)
 - `copper` (форма: медные узлы регенератора) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: induktivnyi_nakopitel_cooling, induktivnyi_nakopitel_switch
+- [`lbw`](../../../технологии/lbw.md) — части: induktivnyi_nakopitel_kriostat
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: induktivnyi_nakopitel_tokovvody
+- [`sborka_v_termoizolyatsionnoi_opravke`](../../../технологии/sborka_v_termoizolyatsionnoi_opravke.md) — части: induktivnyi_nakopitel_coil
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: induktivnyi_nakopitel_kriostat
+
 ## Принцип работы
 
 Сверхпроводящий индуктивный накопитель энергии (SMES) на ВТСП-ленте (референс BOSSE 1 МДж SMES, Grenoble): назначение и принцип — см. карточки частей; состав подтверждён

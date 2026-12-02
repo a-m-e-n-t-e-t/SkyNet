@@ -184,6 +184,12 @@ scaling_type: количественный
 - `al_6061-t6` (форма: корпус) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `aluminum_1100` → [`aluminum_1100`](../../../материалы/aluminum_1100.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_air_electrode, alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- [`mokroe_osazhdenie`](../../../технологии/mokroe_osazhdenie.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+
 ## Принцип работы
 
 Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит): назначение и принцип — см. карточки частей; состав подтверждён

@@ -162,6 +162,11 @@ TCP-мышцы — скрученно-витые полимерные актуа
 - `nichrome` (форма: провод) → [`nichrome`](../../../материалы/nichrome.md)
 - `copper_alloy` (форма: гильзы) → [`copper_alloy`](../../../материалы/copper_alloy.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: tcp_kontsevye_uzly
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: tcp_polimernaya_nit, tcp_provodnik_podogreva
+
 ## Принцип работы
 
 TCP-мышцы — скрученно-витые полимерные актуаторы (искусственные мышцы из лески/швейной нити, Haines et al., Science 2014): назначение и принцип — см. карточки частей; состав подтверждён

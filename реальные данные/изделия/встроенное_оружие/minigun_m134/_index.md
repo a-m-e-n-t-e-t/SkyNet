@@ -212,6 +212,15 @@ M134 Minigun, General Electric (варианты Dillon M134D, Garwood M134G; US
 - `copper` (форма: обмоточный провод) → [`copper`](../../../материалы/copper.md)
 - `al_6061-t6` (форма: литые и фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: minigun_m134_delinker_mau201, minigun_m134_korpus, minigun_m134_rotor_s_zatvorami
+- [`galvanika`](../../../технологии/galvanika.md) — части: minigun_m134_stvolnyy_blok
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: minigun_m134_korpus
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: minigun_m134_elektroprivod
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: minigun_m134_elektroprivod, minigun_m134_rotor_s_zatvorami
+- [`volochenie`](../../../технологии/volochenie.md) — части: minigun_m134_stvolnyy_blok
+
 ## Принцип работы
 
 M134 Minigun, General Electric (варианты Dillon M134D, Garwood M134G; USN/USAF GAU-17/A, GAU-2B/A): назначение и принцип — см. карточки частей; состав подтверждён

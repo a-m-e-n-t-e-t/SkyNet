@@ -193,6 +193,12 @@ scaling_type: количественный
 - `copper` (форма: обмоточный провод) → [`copper`](../../../материалы/copper.md)
 - `spring_steel` (форма: навитая пружина) → [`spring_steel`](../../../материалы/spring_steel.md)
 
+## Используемые технологии
+
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
+- [`karbonilnyi_sintez_poroshka_zheleza`](../../../технологии/karbonilnyi_sintez_poroshka_zheleza.md) — части: dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil, dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnitokompositnaya_obolochka
+
 ## Принцип работы
 
 Двухслойная витая магнитная мышца UNIST (Seong et al., Nature Communications 2024): назначение и принцип — см. карточки частей; состав подтверждён

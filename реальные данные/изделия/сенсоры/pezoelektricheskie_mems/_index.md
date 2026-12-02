@@ -136,6 +136,12 @@ scaling_type: количественный
 - `si` (форма: кремниевые пластины) → [`si`](../../../материалы/si.md)
 - `fr4` (форма: подложка LGA) → [`fr4`](../../../материалы/fr4.md)
 
+## Используемые технологии
+
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: pezoelektricheskie_mems_korpus_lga
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: pezoelektricheskie_mems_piezoplanka_pzt
+- [`reaktivnoe_ionnoe_travlenie`](../../../технологии/reaktivnoe_ionnoe_travlenie.md) — части: pezoelektricheskie_mems_kremnievye_membrany
+
 ## Принцип работы
 
 Пьезоэлектрические МЭМС-устройства на тонких плёнках PZT/AlN на кремнии (класс пьезо-МЭМС сенсоров): назначение и принцип — см. карточки частей; состав подтверждён

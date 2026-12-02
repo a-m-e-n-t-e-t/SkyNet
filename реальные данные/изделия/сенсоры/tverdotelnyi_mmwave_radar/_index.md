@@ -188,6 +188,14 @@ Continental ARS408-21 — твердотельный радар большой �
 - `pbt_gf30` (форма: детали литья под давлением) → [`pbt_gf30`](../../../материалы/pbt_gf30.md)
 - `al_6061-t6` (форма: штампованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`fotolitografiya`](../../../технологии/fotolitografiya.md) — части: tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: tverdotelnyi_mmwave_radar_ars408_perednyaya_kryshka_radom, tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: tverdotelnyi_mmwave_radar_ars408_zadnyaya_kryshka_s_razemom
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: tverdotelnyi_mmwave_radar_ars408_kreplenie
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: tverdotelnyi_mmwave_radar_ars408_plata_obrabotki, tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
+
 ## Принцип работы
 
 Continental ARS408-21 — твердотельный радар большой дальности 77 ГГц (типовой представитель класса automotive 77–79 ГГц; класс электроники — однокристальные FMCW-чипсеты типа TI AWR1843): назначение и принцип — см. карточки частей; состав подтверждён

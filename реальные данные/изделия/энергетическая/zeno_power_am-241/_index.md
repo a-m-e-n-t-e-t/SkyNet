@@ -165,6 +165,12 @@ Zeno Power — коммерческий РИТЭГ на америции-241 (Am
 - `tungsten` (форма: прессованные блоки) → [`tungsten`](../../../материалы/tungsten.md)
 - `bi2te3` (форма: термоэлементы) → [`bi2te3`](../../../материалы/bi2te3.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: zeno_power_am-241_isotope, zeno_power_am-241_shielding
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: zeno_power_am-241_thermocouples
+- [`lbw`](../../../технологии/lbw.md) — части: zeno_power_am-241_zeno_power_konstrukciya_s_teplootvodom
+
 ## Принцип работы
 
 Zeno Power — коммерческий РИТЭГ на америции-241 (Am-241, T½ 432 года): назначение и принцип — см. карточки частей; состав подтверждён

@@ -233,6 +233,11 @@ NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плат
 - `al_6063-t5` → [`al_6063-t5`](../../../материалы/al_6063-t5.md)
 - `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: nvidia_jetson_orin_nano_memory, nvidia_jetson_orin_nano_storage
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: nvidia_jetson_orin_nano_jetson_orin_nano_radiator_korpus
+
 ## Принцип работы
 
 NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плате: назначение и принцип — см. карточки частей; состав подтверждён

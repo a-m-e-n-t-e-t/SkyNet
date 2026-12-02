@@ -180,6 +180,12 @@ scaling_type: количественный
 - `si` (форма: кремниевые пластины) → [`si`](../../../материалы/si.md)
 - `alumina` (форма: керамический корпус) → [`alumina`](../../../материалы/alumina.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
+- [`mbe_epitaksiya`](../../../технологии/mbe_epitaksiya.md) — части: radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_mtj_stek
+
 ## Принцип работы
 
 Радиационно-стойкие TMR-структуры (магнитные туннельные переходы Fe/MgO/Fe): назначение и принцип — см. карточки частей; состав подтверждён

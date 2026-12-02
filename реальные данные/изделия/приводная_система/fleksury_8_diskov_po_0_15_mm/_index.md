@@ -167,6 +167,12 @@ scaling_type: количественный
 - `al_6061-t6` (форма: точёные ступицы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `steel_1045` (форма: крепёж) → [`steel_1045`](../../../материалы/steel_1045.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_stupicy
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
+
 ## Принцип работы
 
 Гибкая дисковая муфта (flexible disc coupling) с пакетом тонких стальных дисков: назначение и принцип — см. карточки частей; состав подтверждён

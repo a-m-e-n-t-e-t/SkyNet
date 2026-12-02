@@ -133,6 +133,11 @@ scaling_type: количественный
 - `stal_st3` (форма: штампованные/точёные детали) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `steel_1045` (форма: крепёж) → [`steel_1045`](../../../материалы/steel_1045.md)
 
+## Используемые технологии
+
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: elastomernyh_dempferah_krepiozh_i_regulirovki, elastomernyh_dempferah_metallicheskie_armatury
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: elastomernyh_dempferah_elastomernyi_massiv
+
 ## Принцип работы
 
 Виброизолирующие узлы на эластомерах (rubber-to-metal bonded isolators, класс Hutchinson/LORD): назначение и принцип — см. карточки частей; состав подтверждён

@@ -194,6 +194,13 @@ scaling_type: количественный
 - `fr4` (форма: мини-плата) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: точёный корпус) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: bldc_enkoder_plata_s_chteniem
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: bldc_enkoder_korpus
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: bldc_enkoder_multipolyusnoe_koltso
+- [`mikropolyarizatsiya`](../../../технологии/mikropolyarizatsiya.md) — части: bldc_enkoder_sensornyi_chip
+
 ## Принцип работы
 
 Магнитный энкодер для BLDC (многополюсное кольцо + магниторезистивный/Холл сенсор): назначение и принцип — см. карточки частей; состав подтверждён

@@ -286,6 +286,17 @@ Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарна�
 - `al_6061-t6` (форма: фрезерованные монтажные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `becu` (форма: штампованные контакты) → [`becu`](../../../материалы/becu.md)
 
+## Используемые технологии
+
+- [`3d-stacking_tsv`](../../../технологии/3d-stacking_tsv.md) — части: lidar_os1_priemnik_spad
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: lidar_os1_korpus
+- [`bare-die_integration`](../../../технологии/bare-die_integration.md) — части: lidar_os1_lazernyi_peredatchik
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: lidar_os1_korpus, lidar_os1_montazhnaya_kryshka, lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: lidar_os1_lazernyi_peredatchik
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: lidar_os1_razemy
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: lidar_os1_plata_upravleniya
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
+
 ## Принцип работы
 
 Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарная камера; типовой представитель класса «LIDAR» по условию чанка: назначение и принцип — см. карточки частей; состав подтверждён

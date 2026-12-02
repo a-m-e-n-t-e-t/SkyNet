@@ -162,6 +162,10 @@ scaling_type: количественный
 - `carbon_black` (форма: паста для печати) → [`carbon_black`](../../../материалы/carbon_black.md)
 - `neilon_6_66` (форма: FDM-деталь) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 
+## Используемые технологии
+
+- [`3d_pechat_silikona`](../../../технологии/3d_pechat_silikona.md) — части: 3d-pechatnye_dea_3d-pechatnaya_silikonovaya_membrana, 3d-pechatnye_dea_3d-pechatnye_elektrody, 3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
+
 ## Принцип работы
 
 3D-печатные DEA (печатные силиконовые диэлектрические актуаторы): назначение и принцип — см. карточки частей; состав подтверждён

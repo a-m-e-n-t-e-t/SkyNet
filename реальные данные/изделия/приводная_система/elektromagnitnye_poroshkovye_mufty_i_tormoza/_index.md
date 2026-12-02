@@ -182,6 +182,12 @@ scaling_type: количественный
 - `stal_st3` (форма: точёный корпус) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_korpus_magnitoprovod, elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor
+- [`karbonilnyi_sintez_poroshka_zheleza`](../../../технологии/karbonilnyi_sintez_poroshka_zheleza.md) — части: elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
+
 ## Принцип работы
 
 Электромагнитная порошковая муфта/тормоз (magnetic particle clutch, класс Placid Industries): назначение и принцип — см. карточки частей; состав подтверждён

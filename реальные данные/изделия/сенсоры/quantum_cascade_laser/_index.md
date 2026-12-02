@@ -228,6 +228,19 @@ DFB-лазер квантового каскада в герметичном к�
 - `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: фрезерованные/литьевые корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: quantum_cascade_laser_qcl_kollimacionnaya_optika
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: quantum_cascade_laser_qcl_radiatornyy_korpus
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: quantum_cascade_laser_qcl_radiatornyy_korpus
+- [`galvanika`](../../../технологии/galvanika.md) — части: quantum_cascade_laser_qcl_hhl_korpus
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: quantum_cascade_laser_qcl_hhl_korpus
+- [`ionno-luchevoe_raspylenie`](../../../технологии/ionno-luchevoe_raspylenie.md) — части: quantum_cascade_laser_qcl_kollimacionnaya_optika
+- [`litografiya_dfb_reshetki`](../../../технологии/litografiya_dfb_reshetki.md) — части: quantum_cascade_laser_qcl_lazernyy_chip
+- [`mbe_epitaksiya`](../../../технологии/mbe_epitaksiya.md) — части: quantum_cascade_laser_qcl_lazernyy_chip
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: quantum_cascade_laser_qcl_termoelektricheskiy_modul
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: quantum_cascade_laser_qcl_plata_drayvera
+
 ## Принцип работы
 
 DFB-лазер квантового каскада в герметичном корпусе HHL (класс Alpes Lasers / Thorlabs / mirSense) в составе OEM-модуля с драйвером: назначение и принцип — см. карточки частей; состав подтверждён

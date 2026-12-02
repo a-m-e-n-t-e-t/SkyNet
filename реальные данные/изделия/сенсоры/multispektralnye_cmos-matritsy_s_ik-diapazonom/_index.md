@@ -164,6 +164,15 @@ Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-м�
 - `epoxy` (форма: микролинзовый рельеф) → [`epoxy`](../../../материалы/epoxy.md)
 - `alumina` (форма: корпус LCC/LGA) → [`alumina`](../../../материалы/alumina.md)
 
+## Используемые технологии
+
+- [`bare-die_integration`](../../../технологии/bare-die_integration.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+- [`cmp`](../../../технологии/cmp.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- [`cu-cu_gibridnoe_soedinenie`](../../../технологии/cu-cu_gibridnoe_soedinenie.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- [`cvd`](../../../технологии/cvd.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+- [`reflou_mikrolinz`](../../../технологии/reflou_mikrolinz.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+- [`soglasovanie_ktr`](../../../технологии/soglasovanie_ktr.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+
 ## Принцип работы
 
 Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-матрица видимого и ИК (SWIR) диапазона 0,4–1,7 мкм (гибрид InGaAs/InP + кремниевый ROIC, соединение Cu-Cu): назначение и принцип — см. карточки частей; состав подтверждён

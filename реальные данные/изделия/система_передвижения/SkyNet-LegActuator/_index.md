@@ -171,6 +171,10 @@ SkyNet LegActuator — модуль привода ноги (класс QDD: BLD
 - `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `copper` (форма: обмотки_электрических_машин) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: SkyNet-LegActuator_hip, SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
+
 ## Принцип работы
 
 SkyNet LegActuator — модуль привода ноги (класс QDD: BLDC pancake + одноступенчатый планетарный редуктор): назначение и принцип — см. карточки частей; состав подтверждён

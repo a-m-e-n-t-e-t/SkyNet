@@ -135,6 +135,13 @@ scaling_type: количественный
 - `borosilikatnoe_steklo` (форма: стеклянная пластина) → [`borosilikatnoe_steklo`](../../../материалы/borosilikatnoe_steklo.md)
 - `sio2_amorphous` (форма: тонкая плёнка) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
 
+## Используемые технологии
+
+- [`cmp`](../../../технологии/cmp.md) — части: metalinza_steklyannaya_podlozhka
+- [`duv_fotolitografiya`](../../../технологии/duv_fotolitografiya.md) — части: metalinza_metapoverhnostnyi_sloy
+- [`nanesennoe_pvd-metodom`](../../../технологии/nanesennoe_pvd-metodom.md) — части: metalinza_prosvetlyayushchee_pokrytie
+- [`reaktivnoe_ionnoe_travlenie`](../../../технологии/reaktivnoe_ionnoe_travlenie.md) — части: metalinza_metapoverhnostnyi_sloy
+
 ## Принцип работы
 
 ИК-металинза на стеклянной пластине — a-Si-метаповерхность 940 нм (класс изделий Metalenz; серийное производство на фабах UMC/STMicroelectronics): назначение и принцип — см. карточки частей; состав подтверждён

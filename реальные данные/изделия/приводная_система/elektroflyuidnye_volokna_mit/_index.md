@@ -166,6 +166,12 @@ scaling_type: количественный
 - `copper` (форма: тонкие проводники) → [`copper`](../../../материалы/copper.md)
 - `aramid` (форма: плетёная оплётка) → [`aramid`](../../../материалы/aramid.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
+- [`vityagivanie_opticheskogo_volokna`](../../../технологии/vityagivanie_opticheskogo_volokna.md) — части: elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
+
 ## Принцип работы
 
 Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025): назначение и принцип — см. карточки частей; состав подтверждён

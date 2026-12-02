@@ -133,6 +133,11 @@ Iridium 9603 SBD-трансивер (самый малый коммерческ�
 - `si` (форма: корпусированный чип) → [`si`](../../../материалы/si.md)
 - `stal_st3` (форма: штампованный корпус) → [`stal_st3`](../../../материалы/stal_st3.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: iridium_sbd_bazovyi_processor, iridium_sbd_transformer_l_diapazona
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: iridium_sbd_ekranirovannyi_korpus
+
 ## Принцип работы
 
 Iridium 9603 SBD-трансивер (самый малый коммерческий спутниковый модуль: 11,4 г): назначение и принцип — см. карточки частей; состав подтверждён

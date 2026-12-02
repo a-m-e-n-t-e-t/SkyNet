@@ -218,6 +218,12 @@ ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стир
 - `inconel_718` → [`inconel_718`](../../../материалы/inconel_718.md)
 - `smco` → [`smco`](../../../материалы/smco.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: asrg_heater_head, asrg_uzly_upravleniya
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: asrg_isotope
+- [`lbw`](../../../технологии/lbw.md) — части: asrg_korpus_izolyaciya
+
 ## Принцип работы
 
 ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стирлинг-конверторы + GPHS): назначение и принцип — см. карточки частей; состав подтверждён

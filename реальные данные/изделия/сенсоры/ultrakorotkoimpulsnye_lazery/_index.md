@@ -264,6 +264,19 @@ scaling_type: количественный
 - `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: ultrakorotkoimpulsnye_lazery_uspl_korpus
+- [`cmp`](../../../технологии/cmp.md) — части: ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: ultrakorotkoimpulsnye_lazery_uspl_korpus, ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+- [`galvanika`](../../../технологии/galvanika.md) — части: ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+- [`ionno-luchevoe_raspylenie`](../../../технологии/ionno-luchevoe_raspylenie.md) — части: ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
+- [`metod_chohralskogo`](../../../технологии/metod_chohralskogo.md) — части: ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
+- [`parylene_c`](../../../технологии/parylene_c.md) — части: ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
+
 ## Принцип работы
 
 Компактный фемтосекундный осциллятор Yb:KGW (класс Laser At Work Hummingbird-1030 / Light Conversion FLINT) с электроникой управления: назначение и принцип — см. карточки частей; состав подтверждён

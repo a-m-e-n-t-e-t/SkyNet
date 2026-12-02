@@ -182,6 +182,12 @@ scaling_type: количественный
 - `aramid` (форма: плетёный чулок) → [`aramid`](../../../материалы/aramid.md)
 - `copper_alloy` (форма: штампованные контакты) → [`copper_alloy`](../../../материалы/copper_alloy.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_mednaya_opletka, opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
+
 ## Принцип работы
 
 Оплётка из токопроводящих изолированных проводов (косичка заземления/эквлерна): назначение и принцип — см. карточки частей; состав подтверждён

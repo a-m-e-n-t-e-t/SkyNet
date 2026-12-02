@@ -170,6 +170,15 @@ Prophesee Metavision EVK4 HD — событийная USB-камера на ст
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `latun_c36000` (форма: точёные кольца) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
+## Используемые технологии
+
+- [`3d-stacking_tsv`](../../../технологии/3d-stacking_tsv.md) — части: event_cameras_evk4_sensornyi_modul_imx636
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: event_cameras_evk4_korpus_alyuminievogo_splava
+- [`event-driven_arhitektura`](../../../технологии/event-driven_arhitektura.md) — части: event_cameras_evk4_sensornyi_modul_imx636
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: event_cameras_evk4_korpus_alyuminievogo_splava
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: event_cameras_evk4_plata_interfeisa_usb
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: event_cameras_evk4_uzel_krepleniya_i_bayoneta
+
 ## Принцип работы
 
 Prophesee Metavision EVK4 HD — событийная USB-камера на стековом сенсоре Sony IMX636: назначение и принцип — см. карточки частей; состав подтверждён

@@ -131,6 +131,11 @@ MEMS-микрофоны класса Knowles SiSonic (SPK0641). Реальная
 - `si` (форма: кремниевые кристаллы) → [`si`](../../../материалы/si.md)
 - `fr4` (форма: подложка LGA) → [`fr4`](../../../материалы/fr4.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: mems-mikrofonov_mems_mikrofon_asic, mems-mikrofonov_mems_mikrofon_korpus_lga
+- [`mems_tehnologia`](../../../технологии/mems_tehnologia.md) — части: mems-mikrofonov_mems_mikrofon_mems_chip
+
 ## Принцип работы
 
 MEMS-микрофоны класса Knowles SiSonic (SPK0641): назначение и принцип — см. карточки частей; состав подтверждён

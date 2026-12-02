@@ -193,6 +193,13 @@ scaling_type: количественный
 - `silver` (форма: бонд-проволока) → [`silver`](../../../материалы/silver.md)
 - `epoxy_molding` (форма: литьё под давлением) → [`epoxy_molding`](../../../материалы/epoxy_molding.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: stm32_bond_provoda
+- [`cmos_7nm_intel4`](../../../технологии/cmos_7nm_intel4.md) — части: stm32_kremnievyi_kristall
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: stm32_epoksidnyi_kompauend
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: stm32_ledfreim
+
 ## Принцип работы
 
 Микроконтроллер STM32 (класс LQFP-корпуса: кристалл + ледфрейм + бонды + компаунд): назначение и принцип — см. карточки частей; состав подтверждён

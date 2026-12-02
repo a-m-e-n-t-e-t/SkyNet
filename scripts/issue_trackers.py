@@ -1503,8 +1503,33 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
 
         lish = karty_kl - ozhidaemye
         razdely = _razdely_tela(text)
-        net_razd = [r for r in sh["разделы"] if r not in razdely]
-        s["покрытие"].append((len(sh["разделы"]) - len(net_razd)) / max(1, len(sh["разделы"])))
+
+        # условные разделы тела (аннотации шаблона «Только для …»):
+        # обязательность зависит от данных карточки — как для полей front matter
+        uslovnye_razd: set[str] = set()
+        if zona == "реальные данные/изделия":
+            meta_v = fm.get("метаданные")
+            vers_tela = str(meta_v.get("версия")) if isinstance(meta_v, dict) else ""
+            verh = str(fm.get("уровень_иерархии")) == "верхний"
+            if "Сравнение с реальным аналогом" in sh["разделы"] \
+                    and "ии-улучшенная" not in vers_tela:
+                uslovnye_razd.add("Сравнение с реальным аналогом")
+            if "Варианты реализации" in sh["разделы"] and not verh:
+                uslovnye_razd.add("Варианты реализации")
+            if "Декомпозиция" in sh["разделы"] and not (fm.get("дочерние_части") or []):
+                uslovnye_razd.add("Декомпозиция")
+            if "Используемые технологии" in sh["разделы"] \
+                    and not (fm.get("технологии_частей") or []):
+                uslovnye_razd.add("Используемые технологии")
+            if "Используемые материалы" in sh["разделы"] \
+                    and not ((fm.get("материалы_частей") or [])
+                             + (fm.get("наследуемые_материалы") or [])):
+                uslovnye_razd.add("Используемые материалы")
+
+        net_razd = [r for r in sh["разделы"]
+                    if r not in razdely and r not in uslovnye_razd]
+        primenimo = len(sh["разделы"]) - len(uslovnye_razd)
+        s["покрытие"].append((primenimo - len(net_razd)) / max(1, primenimo))
         for r in net_razd:
             s["нет_разделов"][r] += 1
         if net_razd:

@@ -203,6 +203,13 @@ TPV-генератор (термофотовольтаика: излучател
 - `sio2_amorphous` (форма: тонкие плёнки) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
 - `graphite` (форма: графитовые экраны) → [`graphite`](../../../материалы/graphite.md)
 
+## Используемые технологии
+
+- [`cvd`](../../../технологии/cvd.md) — части: tpv_filter
+- [`ionno-luchevoe_raspylenie`](../../../технологии/ionno-luchevoe_raspylenie.md) — части: tpv_opticheskii_filtr
+- [`lbw`](../../../технологии/lbw.md) — части: tpv_korpus_teplovoy_uzel
+- [`mbe_epitaksiya`](../../../технологии/mbe_epitaksiya.md) — части: tpv_pv_cell
+
 ## Принцип работы
 
 TPV-генератор (термофотовольтаика: излучатель + PV-ячейка, класс MIT/LaPotin 2022): назначение и принцип — см. карточки частей; состав подтверждён
