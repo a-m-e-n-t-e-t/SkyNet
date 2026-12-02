@@ -72,6 +72,7 @@ from baza import Baza, read_fm  # noqa: E402 — единый скан базы 
                                   # класс Baza + read_fm — дубль dependency_map.py)
 from konstanty import (  # noqa: E402 — каноническая карта зон и лимиты
     GITHUB_LIMIT,
+    PRICHINA_NEZAPOLNENIYA,
     SHABLONY_SOOTVETSTVIYA,
     TOP,
     ZONY,
@@ -211,6 +212,41 @@ def material_bez_chisel(fm: dict) -> bool:
         if schisla(v):
             return False
     return True
+
+
+# ── заполненность значений полей (директива пользователя 2026-12-02):
+#    null — незаполнено; не заполняемое поле несёт причину СВОИМ ЗНАЧЕНИЕМ —
+#    строку «не заполняется по причине: <причина>» (осознанное
+#    незаполнение, не долг) ──
+def ne_zapolneno(val) -> bool:
+    """Значение поля — незаполнено: явный null либо пустая строка /
+    строковые «null»/«None»/«~» (YAML-пустоты; директива 2026-12-02:
+    null — незаполнено)."""
+    if val is None:
+        return True
+    return isinstance(val, str) and val.strip() in ("", "null", "None", "~")
+
+
+def osoznanno_nezapolneno(val) -> bool:
+    """Значение поля — осознанное незаполнение: строка-причина
+    «не заполняется по причине: <причина>» (директива пользователя
+    2026-12-02: не заполняемое поле несёт причину своим значением).
+    check_cards.py принимает такие значения наравне с null."""
+    return (isinstance(val, str)
+            and val.strip().startswith(PRICHINA_NEZAPOLNENIYA))
+
+
+# блоки свойств варианта, отслеживаемые разделом «Заполненность значений
+# полей» Трекера 1: (блок, сокращение в строках списка). Справочные
+# варианты (существует: нет) свойствами не обязаны — не считаются; цена —
+# своя секция «Экономика вариантов»; вложенный среды_детально — вне
+# отслеживания (его обязательная оценка — всегда число)
+BLOKI_SVOISTV = (("механические", "мех"),
+                 ("термические", "терм"),
+                 ("электрические_магнитные", "эл-маг"),
+                 ("прочее", "прочее"),
+                 ("кристаллография", "крист"),
+                 ("химическая_стойкость", "хим"))
 
 
 def clip(rows: list, n: int = TOP, what: str = "позиций") -> list[str]:
@@ -453,7 +489,8 @@ def build_0(b: Baza) -> str:
 # ═════════════════════════ ТРЕКЕР 1 — материалы ═════════════════════════
 def build_1(b: Baza) -> str:
     zagolovok = ("Трекер 1 — материалы: поиск и заполнение карточек "
-                 "(пустые шаблоны, заглушки, приоритеты, классы, моно↔поли)")
+                 "(пустые шаблоны, приоритеты, классы, моно↔поли, "
+                 "заполненность полей)")
     parts = [shapka(1, "materialy", zagolovok, PRAVILA)]
 
     real = b.zone("реальные данные/материалы")
@@ -481,6 +518,52 @@ def build_1(b: Baza) -> str:
                       if str(c["fm"].get("исследовательская_группа") or "")
                       == "требует_верификации")
 
+    # ── заполненность значений полей (директива пользователя 2026-12-02):
+    #    null — незаполнено; не заполняемое поле несёт причину СВОИМ
+    #    ЗНАЧЕНИЕМ — «не заполняется по причине: <причина>». Считаются
+    #    заполненные карточки (не заглушки) и существующие варианты ──
+    zap_b: Counter = Counter()    # блок → заполнено
+    null_b: Counter = Counter()   # блок → null без причины (долг)
+    prich_b: Counter = Counter()  # блок → осознанно не заполнено (причина)
+    zap_p: Counter = Counter()
+    null_p: Counter = Counter()
+    prich_p: Counter = Counter()
+    blok_polya: dict[str, str] = {}          # поле → блок
+    karty_null: list[tuple[str, dict[str, set[str]]]] = []  # стем → блок → поля
+    for c in real:
+        if status_of(c["fm"]) in STUB_STATUSES or not status_of(c["fm"]):
+            continue      # пустые шаблоны — секция «Приоритет заполнения»
+        po_karte: dict[str, set[str]] = {}
+        for v in c["fm"].get("структурные_варианты") or []:
+            if not isinstance(v, dict) or str(v.get("существует")) != "да":
+                continue  # справочные варианты свойствами не обязаны
+            for blok, _abbr in BLOKI_SVOISTV:
+                d = v.get(blok)
+                if not isinstance(d, dict):
+                    continue
+                for k, val in d.items():
+                    if blok == "химическая_стойкость" and k == "среды_детально":
+                        continue
+                    blok_polya.setdefault(k, blok)
+                    if osoznanno_nezapolneno(val):
+                        prich_b[blok] += 1
+                        prich_p[k] += 1
+                    elif ne_zapolneno(val):
+                        null_b[blok] += 1
+                        null_p[k] += 1
+                        po_karte.setdefault(blok, set()).add(k)
+                    else:
+                        zap_b[blok] += 1
+                        zap_p[k] += 1
+        if po_karte:
+            karty_null.append((c["path"].stem, po_karte))
+    zap_vsego = sum(zap_b.values())
+    null_vsego = sum(null_b.values())
+    prich_vsego = sum(prich_b.values())
+    otsl_vsego = zap_vsego + null_vsego + prich_vsego
+    karty_null.sort(key=lambda x: (
+        -len({p for s in x[1].values() for p in s}), x[0]))
+
     parts.append("## Сводка\n")
     parts.append(table(
         ["Показатель", "Значение"],
@@ -492,6 +575,10 @@ def build_1(b: Baza) -> str:
           f"поли без моно — {len(bez_mono)}; моно без поли — {len(bez_poly)}"],
          ["Варианты без блоков данных (авто-варианты F5)", avto_var],
          ["Только качественные данные (без чисел)", kachestv],
+         ["Незаполненные поля (null без причины — директива 2026-12-02)",
+          f"{null_vsego} null / {prich_vsego} с причиной / "
+          f"заполненность {100 * zap_vsego // max(otsl_vsego, 1)} % "
+          f"({len(karty_null)} карточек)"],
          ["Варианты без цены без обоснования (существует: да)",
           f"{bez_tseny} из {vse_var}"],
          ["исследовательская_группа: требует_верификации", trev_gruppy],
@@ -608,6 +695,77 @@ def build_1(b: Baza) -> str:
     parts.append(f"Карточек без чисел: **{len(kach)}**.\n")
     parts.append("\n".join(clip([f"- `{c['path'].stem}`" for c in kach],
                                 15, "материалов")))
+    parts.append("")
+
+    # ── заполненность значений полей (директива пользователя 2026-12-02:
+    #    null — незаполнено; не заполняемое поле несёт причину своим
+    #    значением) ──
+    parts.append("## Заполненность значений полей (null — незаполнено)\n")
+    parts.append(
+        "Директива (2026-12-02): значение поля — либо данные из источников, "
+        "либо, если поле не заполняется, **причина своим значением**: "
+        f"`{PRICHINA_NEZAPOLNENIYA} <причина>` (осознанное незаполнение). "
+        "Явный `null` — незаполнено без причины: долг — заполнить значением "
+        "или заменить на значение-причину (`check_cards.py` принимает "
+        "значения-причины наравне с null). Отслеживаются блоки свойств "
+        "существующих вариантов (`существует: да`) заполненных карточек: "
+        "механические (мех), термические (терм), электрические_магнитные "
+        "(эл-маг), прочее, кристаллография (крист), химическая_стойкость "
+        "(хим) — без вложенного `среды_детально`. Цена варианта — секция "
+        "«Экономика вариантов» ниже; химический_состав карточки — секция "
+        "выше; отсутствующие поля (не указаны вовсе) — выбор схемы, "
+        "незаполнением не считаются.\n")
+    rows_zb = []
+    for blok, _abbr in BLOKI_SVOISTV:
+        z, n, p = zap_b[blok], null_b[blok], prich_b[blok]
+        vse = z + n + p
+        rows_zb.append([blok, z, n, p,
+                        f"{100 * z // vse} %" if vse else "—"])
+    parts.append("### По блокам свойств\n")
+    parts.append(table(["Блок", "Заполнено", "null (долг)",
+                        "С причиной", "Заполненность"], rows_zb))
+    parts.append("")
+    parts.append(
+        f"**Итого: заполнено {zap_vsego} из {otsl_vsego} отслеживаемых "
+        f"полей ({100 * zap_vsego // max(otsl_vsego, 1)} %); "
+        f"null без причины — {null_vsego}; осознанно не заполнено "
+        f"(причина) — {prich_vsego}.**\n")
+    rows_zp = []
+    for k in sorted(null_p, key=lambda k: (-null_p[k], -zap_p[k], k)):
+        z, n, p = zap_p[k], null_p[k], prich_p[k]
+        vse = z + n + p
+        rows_zp.append([f"`{k}`", blok_polya.get(k, "—"), z, n, p,
+                        f"{100 * z // vse} %" if vse else "—"])
+    parts.append("### По полям — системные пробелы (null без причины)\n")
+    parts.append(table(["Поле", "Блок", "Заполнено", "null",
+                        "С причиной", "%"], rows_zp))
+    parts.append("")
+    parts.append(f"### Карточки с null-полями (без причины) — "
+                 f"{len(karty_null)} из {len(real)}\n")
+    if REZHIM_FAYLA:
+        stroki_z = []
+        for stem, po_karte in karty_null:
+            detali = "; ".join(
+                f"{blok}: {', '.join(sorted(f))}"
+                for blok, f in sorted(po_karte.items()) if f)
+            stroki_z.append(f"- `{stem}` — {detali}")
+        parts.append("\n".join(stroki_z) if stroki_z
+                     else "Карточек с null-полями нет.")
+    else:
+        abbrs = dict(BLOKI_SVOISTV)
+        stroki_z = []
+        for stem, po_karte in karty_null:
+            n_ = len({p for s in po_karte.values() for p in s})
+            po_blokam = ", ".join(f"{abbrs[b]} {len(f)}"
+                                  for b, f in sorted(po_karte.items()) if f)
+            stroki_z.append(f"- `{stem}` — {n_} null: {po_blokam}")
+        parts.append("\n".join(clip(stroki_z, 40, "карточек")) if stroki_z
+                     else "Карточек с null-полями нет.")
+        parts.append("")
+        parts.append(
+            "Какие именно поля null у каждой карточки — в файле полного "
+            f"списка {SSYLKA_SPISKA} (раздел «Заполненность значений "
+            "полей»: те же карточки с именами полей по блокам).\n")
     parts.append("")
 
     # ── экономика: варианты без цены (правило раздела: без цены И без
