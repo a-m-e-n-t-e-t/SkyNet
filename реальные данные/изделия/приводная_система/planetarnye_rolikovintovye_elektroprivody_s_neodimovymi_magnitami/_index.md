@@ -214,6 +214,11 @@ scaling_type: количественный
 Планетарный роликовинтовой электропривод с NdFeB-магнитами (planetary roller screw + BLDC, класс Rollvis RV): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 4 заглушек: существующие доли узлов пересчитаны по реальному составу (Wikipedia: screw shaft + nut + planetary rollers; Korta: threaded rollers between screw and nut)).
 
+## Варианты реализации
+
+- Планетарные роликовинтовые передачи (RPC) разных диаметров.
+- Линейные приводы с RPC и BLDC — интегрированные классы.
+
 ## Источники
 
 - Wikipedia — Roller screw (screw shaft, nut, planetary rollers) — https://en.wikipedia.org/wiki/Roller_screw

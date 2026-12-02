@@ -229,6 +229,12 @@ ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стир
 ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стирлинг-конверторы + GPHS): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 2 заглушек; доли узлов — пересчёт по составу ASRG (NASA: два 80-Вт конвертора на один GPHS; ~130 Вт выход; четверть расхода Pu-238 против РИТЭГ)).
 
+## Варианты реализации
+
+- ASRG (140 Втэл) — базовый вариант.
+- SRG-классы меньших мощностей.
+- Многомодульные сборки (параллель по питанию).
+
 ## Источники
 
 - NASA NTRS Schmitz 2016 — Modular SRG (two 80-W Stirling convertors + GPHS) — https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf

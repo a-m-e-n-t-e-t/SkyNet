@@ -186,6 +186,11 @@ scaling_type: количественный
 Зубчатая муфта класса Falk Lifelign (Rexnord): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка по составным частям Falk Lifelign (Rexnord: shaft hubs, sleeves, seals, gaskets, fastener kits); массы узлов не публикуются — типовые пропорции тяжёлых промышленных муфт).
 
+## Варианты реализации
+
+- Зубчатые муфты разных типоразмеров (компенсация).
+- Со стальными и полиамидными (GC) втулками.
+
 ## Источники
 
 - Rexnord — Gear Coupling Parts & Kits (hubs, sleeves, seals, gaskets, fastener kits) — https://www.rexnord.com/products-services/process-motion-control/couplings/coupling-parts-kits/gear-coupling-parts-kits

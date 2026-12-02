@@ -180,6 +180,11 @@ SkyNet LegActuator — модуль привода ноги (класс QDD: BLD
 SkyNet LegActuator — модуль привода ноги (класс QDD: BLDC pancake + одноступенчатый планетарный редуктор): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 1 заглушки (mounting); существующие сочленения (hip, knee, ankle) сохранены; доли — по конструкции QDD-актуаторов (MIT Mini Cheetah класс)).
 
+## Варианты реализации
+
+- Сервоисполнительные модули ноги разных моментов и длин.
+- С планетарными и cycloidal редукторами.
+
 ## Источники
 
 - Humanoid Guide — Quasi-Direct-Drive Actuators (Mini Cheetah 9:1 planetary) — https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots
