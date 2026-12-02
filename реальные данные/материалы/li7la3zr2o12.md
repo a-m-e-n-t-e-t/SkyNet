@@ -11,7 +11,7 @@ id: material_li7la3zr2o12
   существует: да
   описание: 'керамика в эксплуатационной форме (см. карточку для деталей)'
   механические:
-    плотность_кг_м3: null
+    плотность_кг_м3: 5100
     предел_прочности_МПа: null
     предел_текучести_МПа: null
     модуль_юна_ГПа: null
@@ -81,7 +81,7 @@ id: material_li7la3zr2o12
 исследовательская_группа: null
 стандарты: []
 основные:
-  плотность_kg_m3: 5500
+  плотность_kg_m3: 5100
   прочность_МПа: null
   предел_текучести_МПа: null
   модуль_упругости_ГПа: 150
@@ -128,15 +128,15 @@ id: material_li7la3zr2o12
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-верификация'
-    url: 'https://www.osti.gov/servlets/purl/1261353'
-    проверено: '2026-11-06'
+    url: 'https://public.websites.umich.edu/~djsiege/Energy_Storage_Lab/Publications_files/CM_LLZO.pdf + https://digitalcommons.mtu.edu/michigantech-p/7796'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # li7la3zr2o12
 
@@ -163,6 +163,9 @@ Li₇La₃Zr₂O₁₂ (LLZO) — гранатовая литий-проводя
 
 
 ## Источники
+
+- Yu S., Schmidt R.D., Garcia-Mendez R. et al., «Elastic Properties of the Solid Electrolyte Li7La3Zr2O12 (LLZO)», Chem. Mater. 28 (2016) 197–206 — https://public.websites.umich.edu/~djsiege/Energy_Storage_Lab/Publications_files/CM_LLZO.pdf, https://digitalcommons.mtu.edu/michigantech-p/7796 (сверка 2026-12-02: теоретическая плотность Al-LLZO 5,139 / Ta-LLZO 5,396 г/см³, G = 56–61 ГПа; плотность карточки скорректирована 5500 → 5100 — теоретическая кубической фазы, спечённая керамика >90–94% от неё; E = 2G(1+ν) при G = 56–61 и ν = 0,26 даёт 141–154 ГПа — заявленные 150 ГПа согласованы)
+- Kang H. et al., «Comparative study of Ta and Ga doping effects on Li7La3Zr2O12 garnet electrolytes», 2025 — https://pmc.ncbi.nlm.nih.gov/articles/PMC12315797 (Ta-LLZO — лидер ионной проводимости среди допантов, подтверждение диапазона 1–2 мС/см для кубической Ta-LLZO)
 
 - S. Yu, R.D. Siebert et al., «Elastic Properties of the Solid Electrolyte Li₇La₃Zr₂O₁₂ (LLZO)» — E 150.3 ± 2.2 ГПа (Al), 153.8 ± 2.7 ГПа (Ta), ν = 0.26: <https://www.osti.gov/servlets/purl/1261353> (проверено 2026-11-06)
 - J. Sastre et al., «Lithium Garnet Li₇La₃Zr₂O₁₂ Electrolyte for All-Solid-State Batteries», Adv. Mater. Interfaces 2020 — σ 0.1–1 мС/см: <https://advanced.onlinelibrary.wiley.com/doi/10.1002/admi.202000425> (проверено 2026-11-06)
