@@ -88,6 +88,10 @@ Plastic QFP (PQFP) — корпус-оболочка с плоским тело�
 
 Керамический CQFP — герметичность, CTE 6–7 ppm, MSL 1, но цена и габариты выше — для военных/авиационных применений. Канонический EMC (material_epoxy_molding, SUMIKON EME-G700LA) — универсальная трансферная марка того же вещества для BGA/SOP/power-корпусов. Liquid EMC — fan-out WLP. BT-смола (material_bt_resin) — материал substrate-плат (Tg 180), не корпусной пластик. Полиимид — гибкие корпуса. Для теплонагруженных QFP — керамические/металлические основания в паре с EMC-телом.
 
+## Принцип работы
+
+Пластиковый QFP-корпус: выводная рамка и EMC-компаунд защищают кристалл; CTE-рассогласование и влага — механические риски.
+
 ## Источники
 
 - [Resonac (Showa Denko): Epoxy Molding Compounds for semiconductor packages — серия CEL (марки CEL-9240 ZHF10HT3W/HF10, CEL-8240 HF10, CEL-9200 HF10/HF9: Tg 110–125 °C, α1 7–12 / α2 28–38 ppm, E 25–33 ГПа, k 3.0, spiral flow 100–140 см, усадка 0.15–0.22 %; применения DIP, SOP, TSOP, QFP, TQFP, LQFP; excellent moisture and thermal shock resistance, reflow crack resistance, automotive grade)](https://www.resonac.com/products/semi-backend-process/76/011.html) (обращение 2026-11-08)

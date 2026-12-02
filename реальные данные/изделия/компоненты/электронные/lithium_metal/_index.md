@@ -72,6 +72,10 @@ Bobbin-конструкция (vs spirally wound) — минимальная м�
 - Сборка bobbin-элемента: лайнер + сепаратор + угольный катод + заливка SOCl2/LiAlCl4 + герметизация стекло-металлическим вводом
 - Контроль чистоты поверхности анода (Na/K/Ca < 0.1 %) против паразитных реакций и пассивационных дефектов
 
+## Принцип работы
+
+Литиевый анод: высший электрохимический потенциал (−3,04 В SHE) и ёмкость; реактивность требует защиты электролита.
+
 ## Источники
 
 - [Tadiran white paper: Understanding the passivation effect — саморазряд bobbin Li-SOCl2 as low as 0.7 %/yr, механизм пассивации LiCl](https://tadiranbat.com/wp-content/uploads/2022/03/Tadiran-White-paper-Understanding-Passivation-bottles.pdf) (обращение 2026-11-08)

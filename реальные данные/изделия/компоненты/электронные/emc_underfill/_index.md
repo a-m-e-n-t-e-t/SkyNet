@@ -43,6 +43,10 @@ id: izdelie_emc_underfill
 
 Историческая атрибуция технологии: flip-chip появился в IBM в начале 1960-х (Solid Logic Technology), но на дешёвые органические платы его перевёл именно underfill — в 1992 году Yutaka Tsukada (IBM Japan) опубликовал данные, что «FC chips could be reliably attached directly to PWB laminate if the chips were similarly underfilled» (обзор origins of flip chip, imapsource.org; процесс SBB — solder bump bonding + underfill). Второе поколение — no-flow underfill, совмещённый с пайкой: первый патент на материал — C.P. Wong и S.H. Shi (Georgia Institute of Technology), «No-flow underfill of epoxy resin, anhydride, fluxing agent and surfactant», US 6,180,696 (30.01.2001, Georgia Tech Research Corp.). Класс формовочных компаундов (EMC) для корпусирования ИС создан и де-факто стандартизован Sumitomo Bakelite (линейка SUMIKON EME — эталонные эпоксидные формовочные компаунды для полупроводниковых пакетов).
 
+## Принцип работы
+
+Андерфилл: капиллярно затекает под BGA-компонент и перераспределяет термоупругие напряжения между паяными соединениями и платой.
+
 ## Источники
 
 - https://www.wnie.online/henkel-unveils-semiconductor-capillary-underfill-for-advanced-silicon-node-flip-chip-applications (Henkel Loctite ECCOBOND UF 9000AG: высокая Tg, CTE <20 ppm)
