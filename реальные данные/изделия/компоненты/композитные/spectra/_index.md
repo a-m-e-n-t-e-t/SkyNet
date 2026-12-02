@@ -122,6 +122,10 @@ UHMWPE, формула повторяющегося звена -(CH₂-CH₂)n-,
 - LCP волокна (Vectran) — 1.40 г/см³, 23–26 gpd;
 - S-стекло (2.50 г/см³, 21 gpd), полиэстер (1.38, 7–10 gpd), нейлон (1.14, 6–10 gpd) — по таблице Fiber Comparison Honeywell.
 
+## Принцип работы
+
+UHMWPE-волокно (Spectra): цепи сверхвысокой длины вытянуты и ориентированы; высшая удельная прочность, низкая плотность (0,97), ползучесть ограничивает нагрев.
+
 ## Источники
 
 - Honeywell Spectra® Fiber Physical Properties chart (официальный PDF, © 2013 Honeywell): https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/oneam/en-us/high-performance-fibers/documents/honeywell-SpectraFiber-PhysicalProperties-chart.pdf

@@ -64,6 +64,10 @@ GST осаждается магнетронным напылением или CV
 
 Каноническая субстанция — material_gst (GST-225: фазы, стехиометрии GeTe:Sb2Te3, AIST-альтернатива) — в применении PCM-ячейки описан этим алиасом.
 
+## Принцип работы
+
+Фазовая память: Ge₂Sb₂Te₅ переключается аморфный↔кристаллический нагревом импульсами; сопротивление фаз отличается на порядки — биты.
+
 ## Источники
 
 - [TechInsights: Intel 3D XPoint Memory Die Removed from Intel Optane PCM — кристалл 206.5 мм² (16.16×12.78 мм), 91.4 % памяти, GST-основана](https://www.techinsights.com/blog/intel-3d-xpoint-memory-die-removed-intel-optanetm-pcm-phase-change-memory) (обращение 2026-11-08)

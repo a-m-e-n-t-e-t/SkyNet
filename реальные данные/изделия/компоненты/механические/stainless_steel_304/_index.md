@@ -70,6 +70,10 @@ R.J. Horning (1984, NASA NTRS 19840025605): «Thionyl chloride electrolytes have
 - Герметичность-тест (гелиевый течеискатель), 100 % контроль шва у первичных элементов
 - Пассивация/очистка поверхности (травление, пассивный слой Cr2O3) перед сборкой против поверхностного железа (румс-загрязнения)
 
+## Принцип работы
+
+Аустенитная нержавейка: пассивная Cr₂O₃-плёнка защищает от коррозии; нерж. деформируется без фазового упрочнения (наклёп — исключение).
+
 ## Источники
 
 - [MSR datasheet Li-SOCl2 Battery MSR175: Stainless steel container and end caps, Hermetic glass-to-metal sealing, Superior resistance to atmospheric corrosion](https://www.msr.ch/media/pdf/Datasheet-Li-SOCI2-Battery-MSR175B54.pdf) (обращение 2026-11-08)

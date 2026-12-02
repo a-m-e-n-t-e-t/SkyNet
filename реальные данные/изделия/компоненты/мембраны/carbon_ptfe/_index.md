@@ -72,6 +72,10 @@ id: izdelie_carbon_ptfe
 - `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` — алюминиево-воздушный_ТЭ
 - `часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode` — газодиффузионный_электрод
 
+## Принцип работы
+
+Газодиффузионный слой: пористая углерод-PTFE структура отводит газы и воду к каталитическому слою, одновременно проводя ток; PTFE обеспечивает гидрофобность.
+
 ## Источники
 
 - [Gaskatel: MOC air electrode (MnO₂, 10×10 см, 350 мкм, 200 mA/cm² @ 0.75 V)](https://gaskatel.com/shop/gas-diffusion-electrodes/moc-air-electrode-manganese-dioxide/)

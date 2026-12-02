@@ -158,6 +158,10 @@ scaling_type: количественный
 - [`otzhig`](../../../технологии/otzhig.md) — части: mednyi_provod_zhila
 - [`volochenie`](../../../технологии/volochenie.md) — части: mednyi_provod_zhila
 
+## Принцип работы
+
+Проводник: свободные электроны меди переносят ток; нагрев I²R ограничивает плотность тока, изоляция — тепловой и электрический барьер.
+
 ## Источники
 
 - LFA Wire, «Copper, C11000, ETP — Round Wire» — temper-таблица (H 379 МПа, Spring 455 МПа, δ 1.5%), 100% IACS, ρ 8.89 г/см³, ASTM B1/B2/B3: <https://www.lfawire.com/copper-wire_c11000-etp.htm> (проверено 2026-11-06)

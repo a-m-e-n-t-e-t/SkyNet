@@ -93,6 +93,10 @@ EPO-TEK 301-2 — двухкомпонентный ненаполненный э
 **Используется в частях/изделиях:**
 - `часть_gibkii_pcb_mounting` (гибкая PCB) — бусина эпоксида EPO-TEK 301-2 + прижимная планка 2×M2 в узле strain relief
 
+## Принцип работы
+
+Оптический эпоксидный клей: низкая усадка и согласованный показатель преломления сохраняют прозрачность узла после отверждения.
+
 ## Источники
 
 - EPO-TEK 301-2 Technical Data Sheet (Meridian/Epoxy Technology: λ N/A, Dk 3.80, Df 0.012, ρv ≥2e12 Ом·см): <https://products.meridianadhesives.com/storage/downloads/uennuicaaxt1bodtipkbpydtg0u8qs33/301-2.pdf> (проверено 2026-11-06)

@@ -74,6 +74,10 @@ id: izdelie_tedlar_pet
 
 - KPK/KPE (PVF/Kynar), TPE (Tedlar/PET/EVA), PVDF-подложки (PRESERV 1 WD), прозрачные варианты (PRESERV 1 TV/TF), ПЭТ-подложки без фторполимера.
 
+## Принцип работы
+
+Двухслойная плёнка: PVF-слой даёт УФ/химстойкость лицевой поверхности, PET-основа — механическую прочность.
+
 ## Источники
 
 - RenewSys PRESERV 1 — Tedlar-подложки с ПЭТ-сердцевиной 150/190/280 мкм, слой Tedlar 25 мкм, MVTR 1.7 г/м²/сут, прочность ≥90 МПа: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options (проверено 2026-11-05)

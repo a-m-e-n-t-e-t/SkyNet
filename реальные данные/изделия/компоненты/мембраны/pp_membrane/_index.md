@@ -71,6 +71,10 @@ id: izdelie_pp_membrane
 - Сборка bobbin-элемента: рукав/диск сепаратора вокруг угольного катода + заливка SOCl2/LiAlCl4 (пропитка пор) + герметизация стекло-металлическим вводом
 - Контроль: пористость (bubble point, ASTM F316), чистота (зольность <0.1 %, металлы ppm), усадка при 90/120 °C, электронная изоляция готовой ячейки
 
+## Принцип работы
+
+Полиэтиленовая микропористая мембрана: разделение фаз/частиц по размеру пор; смачиваемость и химстойкость полимера определяют пропускную способность.
+
 ## Источники
 
 - [INEOS Olefins & Polymers: Typical Engineering Properties of Polypropylene — ρ 905 кг/м³, теплопроводность (плав 0.16), CTE, модуль, yield](https://www.ineos.com/globalassets/ineos-group/businesses/ineos-olefins-and-polymers-usa/products/technical-information--patents/ineos-engineering-properties-of-pp.pdf) (обращение 2026-11-08)
