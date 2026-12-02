@@ -124,12 +124,59 @@ id: material_steel_1045
 
 AISI 1045 (UNS G10450) — среднеуглеродистая конструкционная сталь (C 0.43–0.50 %), поставляется в горячекатаном или нормализованном состоянии: Rm 570–700 МПа, текучесть 310–530 МПа (горячекатаная → холоднотянутая), HB 163–197 (Azom 6130, solitaire-overseas, Elgin). В SkyNet — материал ротора электромагнитных порошковых муфт и тормозов: ферромагнитный корпус (Fe ~98 %) замыкает магнитный поток через ферропорошковую рабочую среду; нормализованный феррито-перлит даёт стабильные размеры при токарной обработке ЧПУ и умеренное остаточное намагничивание. Теплофизика: k 46.9–51.9 Вт/(м·К) @200 °C, Cp 460–578 Дж/(кг·К), CTE 11.2×10⁻⁶ 1/K (0–100 °C), плавление 1430–1500 °C (solidus–liquidus Fe-C). Электропроводность 3.1–5.8×10⁶ См/м (32×10⁻⁸ Ом·м @200 °C — solitaire). Улучшение (закалка 820–860 °C + отпуск) поднимает Rm до 650–900+ МПа для шестерён и износостойких деталей (cncmachiningshops). Усталость при вращающем изгибе — 220 МПа (hot-rolled, makeitfrom).
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| поликристаллический | `steel1045-ototzhzhennyi` | да | Среднеуглеродистая сталь 1045 (0.45 % C, UNS G10450): ферритно-перлитная структура в отожжённом состоянии; σв … |
+
+Справочных вариантов (существует: нет): 1 — свойства не заполняются.
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — пруток горячекатаный; техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_SkyNet-LegActuator` — `часть_SkyNet-LegActuator_hip` (доля 0.48), `(агрегат)`
+- `izdelie_elastomernyh_dempferah` — `часть_elastomernyh_dempferah_krepiozh_i_regulirovki` (доля 0.1), `(агрегат)`
+- `izdelie_flat-face_couplings_iso_16028` — `часть_flat-face_couplings_iso_16028_flat_face_korpus_gnezdo` (доля 0.5), `часть_flat-face_couplings_iso_16028_flat_face_shtucer_papa` (доля 0.4), `(агрегат)`
+- `izdelie_fleksury_8_diskov_po_0_15_mm` — `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh` (доля 0.1), `(агрегат)`
+- `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami` — `часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw` (доля 0.3), `(агрегат)`
+- `izdelie_povorotnoe_uplotnenie` — `часть_povorotnoe_uplotnenie_val` (доля 0.3), `(агрегат)`
+- `izdelie_razryvnye_mufty_iso_16028` — `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_polukorpusa_s_klapanami` (доля 0.6), `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_razryvnoi_uzel` (доля 0.25), `(агрегат)`, `(агрегат)`
+- `izdelie_zubchataya_mufta` — `часть_zubchataya_mufta_vtulki` (доля 0.4), `часть_zubchataya_mufta_krepezh` (доля 0.08), `(агрегат)`, `(агрегат)`
+- `часть_apa_vyvody_krepezh` — `часть_apa_vyvody_krepezh` (доля 0.4)
+- `часть_elastomernyh_dempferah_krepiozh_i_regulirovki` — `часть_elastomernyh_dempferah_krepiozh_i_regulirovki` (доля 1.0)
+- `часть_flat-face_couplings_iso_16028_flat_face_korpus_gnezdo` — `часть_flat-face_couplings_iso_16028_flat_face_korpus_gnezdo` (доля 0.9)
+- `часть_flat-face_couplings_iso_16028_flat_face_shtucer_papa` — `часть_flat-face_couplings_iso_16028_flat_face_shtucer_papa` (доля 0.95)
+- `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh` — `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_krepezh` (доля 1.0)
+- `часть_granatomet_m320_korpus` — `часть_granatomet_m320_korpus` (доля 0.1)
+- `часть_granatomet_m320_mehanicheskiy_pritsel` — `часть_granatomet_m320_mehanicheskiy_pritsel` (доля 0.3)
+- `часть_granatomet_m320_stvolnaya_gruppa` — `часть_granatomet_m320_stvolnaya_gruppa` (доля 0.05)
+- `часть_granatomet_m320_usm` — `часть_granatomet_m320_usm` (доля 0.45)
+- `часть_minigun_m134_delinker_mau201` — `часть_minigun_m134_delinker_mau201` (доля 0.4)
+- `часть_minigun_m134_rotor_s_zatvorami` — `часть_minigun_m134_rotor_s_zatvorami` (доля 0.2)
+- `часть_povorotnoe_uplotnenie_val` — `часть_povorotnoe_uplotnenie_val` (доля 1.0)
+- `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_polukorpusa_s_klapanami` — `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_polukorpusa_s_klapanami` (доля 0.9)
+- `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_razryvnoi_uzel` — `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_razryvnoi_uzel` (доля 1.0)
+- `часть_zubchataya_mufta_krepezh` — `часть_zubchataya_mufta_krepezh` (доля 1.0)
+- `часть_zubchataya_mufta_oboima` — `часть_zubchataya_mufta_oboima` (доля 0.15)
+- `часть_zubchataya_mufta_vtulki` — `часть_zubchataya_mufta_vtulki` (доля 1.0)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

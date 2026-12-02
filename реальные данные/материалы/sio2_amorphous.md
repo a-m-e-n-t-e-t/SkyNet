@@ -97,12 +97,48 @@ id: material_sio2_amorphous
 
 Аморфный SiO₂ — диоксид кремния без кристаллической решётки. Основа для аэрогелей (Aspen Pyrogel, Spaceloft), стекловолокна (E-glass), кварцевого стекла. Canonical sio2_amorphous описывает вещество; бренды аэрогелей и стёкол — закупочные sub-assemblies.
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| аморфный | `sio2-amorfnyi` | да | Аморфный диоксид кремния SiO₂: стекло/плёнка; диэлектрик (ε 3.9), барьер диффузии в полупроводниковой технолог… |
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — плавленый кварц (труба/пруток); техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_metalinza` — `часть_metalinza_prosvetlyayushchee_pokrytie` (доля 0.01), `(агрегат)`
+- `izdelie_mmrtg` — `часть_mmrtg_thermal_insulation` (доля 0.1), `(агрегат)`
+- `izdelie_svintsovo-kislotnye_akb` — `часть_svintsovo-kislotnye_akb_separator` (доля 0.02), `(агрегат)`
+- `izdelie_termoelektricheskii_postoyannyi_magnit` — `часть_termoelektricheskii_postoyannyi_magnit_insulation` (доля 0.1), `(агрегат)`
+- `izdelie_tpv` — `часть_tpv_opticheskii_filtr` (доля 0.0964), `(агрегат)`
+- `часть_cw-lazer_cw_lazer_rezonatornaya_optika` — `часть_cw-lazer_cw_lazer_rezonatornaya_optika` (доля 0.3)
+- `часть_mems-mikrofonov_mems_mikrofon_mems_chip` — `часть_mems-mikrofonov_mems_mikrofon_mems_chip` (доля 0.1)
+- `часть_metalinza_prosvetlyayushchee_pokrytie` — `часть_metalinza_prosvetlyayushchee_pokrytie` (доля 0.6)
+- `часть_mmrtg_thermal_insulation` — `часть_mmrtg_thermal_insulation` (доля 1.0)
+- `часть_pezo-mems_pezo_mems_podlozhka_si` — `часть_pezo-mems_pezo_mems_podlozhka_si` (доля 0.05)
+- `часть_pezoelektricheskie_mems_kremnievye_membrany` — `часть_pezoelektricheskie_mems_kremnievye_membrany` (доля 0.05)
+- `часть_quantum_cascade_laser_qcl_kollimacionnaya_optika` — `часть_quantum_cascade_laser_qcl_kollimacionnaya_optika` (доля 0.2)
+- `часть_svintsovo-kislotnye_akb_separator` — `часть_svintsovo-kislotnye_akb_separator` (доля 1.0)
+- `часть_termoelektricheskii_postoyannyi_magnit_insulation` — `часть_termoelektricheskii_postoyannyi_magnit_insulation` (доля 1.0)
+- `часть_tpv_opticheskii_filtr` — `часть_tpv_opticheskii_filtr` (доля 0.5)
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.2)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

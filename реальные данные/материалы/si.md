@@ -170,12 +170,145 @@ id: material_si
 
 Полное наименование (как в CSV): `Si`
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| монокристаллический | `si-monokristallicheskaia-plastina` | да | Монокристаллический кремний (Czochralski, [100]-ориентация): пластины для полупроводниковых приборов, ИС, фото… |
+| поликристаллический | `si-поликристаллический` | нет | Литой mc-Si направленной кристаллизации (ростовые тигли): зёрна мм–см, границы зёрен — центры рекомбинации, сн… |
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — пластина (вафер); техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_ads-b_priemnik` — `часть_ads-b_priemnik_ads_b_tuner_front_sdr` (доля 0.2), `(агрегат)`
+- `izdelie_bldc_enkoder` — `часть_bldc_enkoder_sensornyi_chip` (доля 0.05), `(агрегат)`
+- `izdelie_brainchip_akida_2` — `часть_brainchip_akida_2_die` (доля 0.0057), `(агрегат)`
+- `izdelie_dvs` — `часть_dvs_dvs240_sensornyi_chip_dvs` (доля 0.05), `(агрегат)`
+- `izdelie_event_cameras` — `часть_event_cameras_evk4_sensornyi_modul_imx636` (доля 0.1), `(агрегат)`
+- `izdelie_flir` — `часть_flir_tau2_fpu` (доля 0.17), `(агрегат)`
+- `izdelie_flir_boson_640` — `часть_flir_boson_640_boson_640_fpa` (доля 0.07), `(агрегат)`
+- `izdelie_gr801_noel-v_risc-v` — `часть_gr801_noel-v_risc-v_die` (доля 0.015), `часть_gr801_noel-v_risc-v_flash` (доля 0.008), `часть_gr801_noel-v_risc-v_sram` (доля 0.008), `(агрегат)`
+- `izdelie_halve` — `часть_halve_die` (доля 0.0019), `(агрегат)`
+- `izdelie_ibm_northpole` — `часть_ibm_northpole_die` (доля 0.13), `часть_ibm_northpole_hbm` (доля 0.1), `(агрегат)`
+- `izdelie_intel_loihi_2` — `часть_intel_loihi_2_die` (доля 0.0036), `(агрегат)`
+- `izdelie_iridium_sbd` — `часть_iridium_sbd_transformer_l_diapazona` (доля 0.3), `часть_iridium_sbd_bazovyi_processor` (доля 0.25), `(агрегат)`
+- `izdelie_lidar` — `часть_lidar_os1_priemnik_spad` (доля 0.12), `(агрегат)`
+- `izdelie_lidar_robosense_ac1` — `часть_lidar_robosense_ac1_priemnik_glubiny` (доля 0.11), `часть_lidar_robosense_ac1_rgb_kamera` (доля 0.07), `часть_lidar_robosense_ac1_imu` (доля 0.02), `(агрегат)`
+- `izdelie_lwir_boson_1024` — `часть_lwir_boson_1024_boson_sx8_fpa` (доля 0.12), `(агрегат)`
+- `izdelie_memristornye_matritsy` — `часть_memristornye_matritsy_word_drivers` (доля 0.2), `часть_memristornye_matritsy_bit_sense` (доля 0.2), `часть_memristornye_matritsy_adc` (доля 0.08), `часть_memristornye_matritsy_controller` (доля 0.06), `(агрегат)`
+- `izdelie_mems-imu` — `часть_mems-imu_mems_imu_giroskop_kristall` (доля 0.12), `часть_mems-imu_mems_imu_akselerometr_kristall` (доля 0.08), `часть_mems-imu_mems_imu_asic` (доля 0.15), `(агрегат)`
+- `izdelie_mems-mikrofonov` — `часть_mems-mikrofonov_mems_mikrofon_mems_chip` (доля 0.3), `часть_mems-mikrofonov_mems_mikrofon_asic` (доля 0.15), `(агрегат)`
+- `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi` (доля 0.03), `(агрегат)`
+- `izdelie_mwir_2` — `часть_mwir_2_fpu_insb_krt` (доля 0.07), `(агрегат)`
+- `izdelie_mwir_nbn_640` — `часть_mwir_nbn_640_fpu_nbn` (доля 0.08), `(агрегат)`
+- `izdelie_nvidia_jetson_orin_nano` — `часть_nvidia_jetson_orin_nano_memory` (доля 0.2769), `(агрегат)`
+- `izdelie_obd-ii` — `часть_obd-ii_obd_ii_plata_s_transformerom_can` (доля 0.3), `(агрегат)`
+- `izdelie_pcm` — `часть_pcm_periphery` (доля 0.2), `часть_pcm_io_interface` (доля 0.2), `часть_pcm_controller` (доля 0.07), `(агрегат)`
+- `izdelie_perovskite_tandem` — `часть_perovskite_tandem_cells` (доля 0.06), `(агрегат)`
+- `izdelie_pezo-mems` — `часть_pezo-mems_pezo_mems_podlozhka_si` (доля 0.42), `(агрегат)`
+- `izdelie_pezoelektricheskie_mems` — `часть_pezoelektricheskie_mems_kremnievye_membrany` (доля 0.35), `(агрегат)`
+- `izdelie_pmut` — `часть_pmut_massiv_membran` (доля 0.35), `часть_pmut_podlozhka_si` (доля 0.25), `(агрегат)`
+- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina` (доля 0.35), `(агрегат)`
+- `izdelie_sensora_volnovogo_fronta` — `часть_sensora_volnovogo_fronta_wfs40_matrica_cmos` (доля 0.17), `(агрегат)`
+- `izdelie_sot-mram` — `часть_sot-mram_periphery` (доля 0.2), `часть_sot-mram_sense_amplifiers` (доля 0.12), `часть_sot-mram_row_decoders` (доля 0.13), `часть_sot-mram_io_interface` (доля 0.2), `(агрегат)`
+- `izdelie_starlink_mini` — `часть_starlink_mini_sbc_catapult` (доля 0.15), `(агрегат)`
+- `izdelie_stm32` — `часть_stm32_kremnievyi_kristall` (доля 0.1), `(агрегат)`
+- `izdelie_stm32h743` — `часть_stm32h743_kristall_h7` (доля 0.12), `(агрегат)`
+- `часть_ads-b_priemnik_ads_b_tuner_front_sdr` — `часть_ads-b_priemnik_ads_b_tuner_front_sdr` (доля 0.6)
+- `часть_aesa_radar_aesa_cifrovaya_plata` — `часть_aesa_radar_aesa_cifrovaya_plata` (доля 0.3)
+- `часть_bldc_datchiki_holla` — `часть_bldc_datchiki_holla` (доля 0.3)
+- `часть_bldc_enkoder_sensornyi_chip` — `часть_bldc_enkoder_sensornyi_chip` (доля 0.6)
+- `часть_brainchip_akida_2_die` — `часть_brainchip_akida_2_die` (доля 1.0)
+- `часть_cw-lazer_cw_lazer_plata_upravleniya` — `часть_cw-lazer_cw_lazer_plata_upravleniya` (доля 0.2)
+- `часть_dvs_dvs240_plata_elektroniki_imu` — `часть_dvs_dvs240_plata_elektroniki_imu` (доля 0.25)
+- `часть_dvs_dvs240_sensornyi_chip_dvs` — `часть_dvs_dvs240_sensornyi_chip_dvs` (доля 0.75)
+- `часть_eo_ir_kamera_eo_kanal_4k` — `часть_eo_ir_kamera_eo_kanal_4k` (доля 0.5)
+- `часть_eo_ir_kamera_modul_datchikov` — `часть_eo_ir_kamera_modul_datchikov` (доля 0.3)
+- `часть_eo_ir_kamera_processornyi_blok` — `часть_eo_ir_kamera_processornyi_blok` (доля 0.25)
+- `часть_eo_ir_kamera_teplvizionnyi_kanal` — `часть_eo_ir_kamera_teplvizionnyi_kanal` (доля 0.3)
+- `часть_event_cameras_evk4_plata_interfeisa_usb` — `часть_event_cameras_evk4_plata_interfeisa_usb` (доля 0.2)
+- `часть_event_cameras_evk4_sensornyi_modul_imx636` — `часть_event_cameras_evk4_sensornyi_modul_imx636` (доля 0.7)
+- `часть_flir_boson_640_boson_640_fpa` — `часть_flir_boson_640_boson_640_fpa` (доля 0.5)
+- `часть_flir_boson_640_boson_640_plata_obrabotki` — `часть_flir_boson_640_boson_640_plata_obrabotki` (доля 0.25)
+- `часть_flir_lwir_2_vue_tz20_plata_upravleniya` — `часть_flir_lwir_2_vue_tz20_plata_upravleniya` (доля 0.15)
+- `часть_flir_tau2_fpu` — `часть_flir_tau2_fpu` (доля 0.5)
+- `часть_flir_tau2_plata_elektroniki` — `часть_flir_tau2_plata_elektroniki` (доля 0.25)
+- `часть_gr801_noel-v_risc-v_die` — `часть_gr801_noel-v_risc-v_die` (доля 1.0)
+- `часть_gr801_noel-v_risc-v_flash` — `часть_gr801_noel-v_risc-v_flash` (доля 1.0)
+- `часть_gr801_noel-v_risc-v_sram` — `часть_gr801_noel-v_risc-v_sram` (доля 1.0)
+- `часть_halve_die` — `часть_halve_die` (доля 1.0)
+- `часть_ibm_northpole_die` — `часть_ibm_northpole_die` (доля 1.0)
+- `часть_ibm_northpole_hbm` — `часть_ibm_northpole_hbm` (доля 1.0)
+- `часть_intel_loihi_2_die` — `часть_intel_loihi_2_die` (доля 1.0)
+- `часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya` — `часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya` (доля 0.2)
+- `часть_iridium_sbd_bazovyi_processor` — `часть_iridium_sbd_bazovyi_processor` (доля 0.7)
+- `часть_iridium_sbd_transformer_l_diapazona` — `часть_iridium_sbd_transformer_l_diapazona` (доля 0.5)
+- `часть_lidar_os1_plata_upravleniya` — `часть_lidar_os1_plata_upravleniya` (доля 0.25)
+- `часть_lidar_os1_priemnik_spad` — `часть_lidar_os1_priemnik_spad` (доля 0.75)
+- `часть_lidar_robosense_ac1_imu` — `часть_lidar_robosense_ac1_imu` (доля 0.8)
+- `часть_lidar_robosense_ac1_plata_fuzii` — `часть_lidar_robosense_ac1_plata_fuzii` (доля 0.25)
+- `часть_lidar_robosense_ac1_priemnik_glubiny` — `часть_lidar_robosense_ac1_priemnik_glubiny` (доля 0.75)
+- `часть_lidar_robosense_ac1_rgb_kamera` — `часть_lidar_robosense_ac1_rgb_kamera` (доля 0.6)
+- `часть_lwir_boson_1024_boson_sx8_fpa` — `часть_lwir_boson_1024_boson_sx8_fpa` (доля 0.5)
+- `часть_lwir_boson_1024_boson_sx8_plata_obrabotki` — `часть_lwir_boson_1024_boson_sx8_plata_obrabotki` (доля 0.25)
+- `часть_memristornye_matritsy_adc` — `часть_memristornye_matritsy_adc` (доля 1.0)
+- `часть_memristornye_matritsy_bit_sense` — `часть_memristornye_matritsy_bit_sense` (доля 1.0)
+- `часть_memristornye_matritsy_controller` — `часть_memristornye_matritsy_controller` (доля 1.0)
+- `часть_memristornye_matritsy_word_drivers` — `часть_memristornye_matritsy_word_drivers` (доля 1.0)
+- `часть_mems-imu_mems_imu_akselerometr_kristall` — `часть_mems-imu_mems_imu_akselerometr_kristall` (доля 1.0)
+- `часть_mems-imu_mems_imu_asic` — `часть_mems-imu_mems_imu_asic` (доля 0.7)
+- `часть_mems-imu_mems_imu_giroskop_kristall` — `часть_mems-imu_mems_imu_giroskop_kristall` (доля 0.9)
+- `часть_mems-mikrofonov_mems_mikrofon_asic` — `часть_mems-mikrofonov_mems_mikrofon_asic` (доля 1.0)
+- `часть_mems-mikrofonov_mems_mikrofon_mems_chip` — `часть_mems-mikrofonov_mems_mikrofon_mems_chip` (доля 0.9)
+- `часть_metalinza_metapoverhnostnyi_sloy` — `часть_metalinza_metapoverhnostnyi_sloy` (доля 0.35)
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi` — `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi` (доля 0.98)
+- `часть_mwir_2_fpu_insb_krt` — `часть_mwir_2_fpu_insb_krt` (доля 0.5)
+- `часть_mwir_2_plata_obrabotki` — `часть_mwir_2_plata_obrabotki` (доля 0.25)
+- `часть_mwir_nbn_640_fpu_nbn` — `часть_mwir_nbn_640_fpu_nbn` (доля 0.4)
+- `часть_mwir_nbn_640_plata_elektroniki` — `часть_mwir_nbn_640_plata_elektroniki` (доля 0.25)
+- `часть_obd-ii_obd_ii_plata_s_transformerom_can` — `часть_obd-ii_obd_ii_plata_s_transformerom_can` (доля 0.45)
+- `часть_optovolokonnaya_shina_fotopriemniki` — `часть_optovolokonnaya_shina_fotopriemniki` (доля 0.5)
+- `часть_pcm_controller` — `часть_pcm_controller` (доля 1.0)
+- `часть_pcm_io_interface` — `часть_pcm_io_interface` (доля 1.0)
+- `часть_pcm_periphery` — `часть_pcm_periphery` (доля 1.0)
+- `часть_perovskite_tandem_cells` — `часть_perovskite_tandem_cells` (доля 1.0)
+- `часть_pezo-mems_pezo_mems_podlozhka_si` — `часть_pezo-mems_pezo_mems_podlozhka_si` (доля 0.95)
+- `часть_pezo-sensor_pezo_sensor_icp_predusilitel` — `часть_pezo-sensor_pezo_sensor_icp_predusilitel` (доля 0.4)
+- `часть_pezoelektricheskie_mems_kremnievye_membrany` — `часть_pezoelektricheskie_mems_kremnievye_membrany` (доля 0.95)
+- `часть_pmut_massiv_membran` — `часть_pmut_massiv_membran` (доля 0.55)
+- `часть_pmut_podlozhka_si` — `часть_pmut_podlozhka_si` (доля 1.0)
+- `часть_quantum_cascade_laser_qcl_plata_drayvera` — `часть_quantum_cascade_laser_qcl_plata_drayvera` (доля 0.2)
+- `часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina` — `часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina` (доля 0.85)
+- `часть_sensora_volnovogo_fronta_wfs40_matrica_cmos` — `часть_sensora_volnovogo_fronta_wfs40_matrica_cmos` (доля 0.75)
+- `часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb` — `часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb` (доля 0.25)
+- `часть_sot-mram_io_interface` — `часть_sot-mram_io_interface` (доля 1.0)
+- `часть_sot-mram_periphery` — `часть_sot-mram_periphery` (доля 1.0)
+- `часть_sot-mram_row_decoders` — `часть_sot-mram_row_decoders` (доля 1.0)
+- `часть_sot-mram_sense_amplifiers` — `часть_sot-mram_sense_amplifiers` (доля 1.0)
+- `часть_starlink_mini_modul_wifi_i_bpp` — `часть_starlink_mini_modul_wifi_i_bpp` (доля 0.3)
+- `часть_starlink_mini_sbc_catapult` — `часть_starlink_mini_sbc_catapult` (доля 0.5)
+- `часть_stm32_kremnievyi_kristall` — `часть_stm32_kremnievyi_kristall` (доля 1.0)
+- `часть_stm32h743_kristall_h7` — `часть_stm32h743_kristall_h7` (доля 1.0)
+- `часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki` — `часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki` (доля 0.25)
+- `часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami` — `часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami` (доля 0.25)
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya` — `часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya` (доля 0.2)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

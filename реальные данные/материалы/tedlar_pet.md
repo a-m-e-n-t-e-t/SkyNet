@@ -96,12 +96,44 @@ Tedlar PET — биполярно-ориентированная полиэти�
 
 Применяется в солнечных модулях (IEC 61730/61215), авиационной изоляции проводов (MIL-W-22759), гибкой электронике. DuPont Tedlar SP — 10-50 μm, плотность 1.4 g/cm³, T_плав 200°C.
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| композиционный | `tedlar-pet-laminate` | да | Ламинат Tedlar® (PVF) / PET: плёнка поливинилфторида на полиэфирной сердцевине; атмосферостойкая |
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — ламинат (рулон); техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` — `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov` (доля 0.3), `(агрегат)`
+- `izdelie_perovskite_tandem` — `часть_perovskite_tandem_backsheet` (доля 0.09), `(агрегат)`
+- `izdelie_usb-c` — `часть_usb-c_usb_c_nesushchaya_izolyaciya` (доля 0.15), `(агрегат)`
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi` — `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi` (доля 0.2)
+- `часть_dea_zhestkaya_rama` — `часть_dea_zhestkaya_rama` (доля 0.4)
+- `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` — `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` (доля 0.5)
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov` — `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov` (доля 0.5)
+- `часть_optovolokonnaya_shina_volokonnyi_trakt` — `часть_optovolokonnaya_shina_volokonnyi_trakt` (доля 0.3)
+- `часть_perovskite_tandem_backsheet` — `часть_perovskite_tandem_backsheet` (доля 1.0)
+- `часть_tcp_kontsevye_uzly` — `часть_tcp_kontsevye_uzly` (доля 0.4)
+- `часть_usb-c_usb_c_nesushchaya_izolyaciya` — `часть_usb-c_usb_c_nesushchaya_izolyaciya` (доля 1.0)
+- `часть_usb-c_usb_c_yazychok_s_kontaktami` — `часть_usb-c_usb_c_yazychok_s_kontaktami` (доля 0.3)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 
