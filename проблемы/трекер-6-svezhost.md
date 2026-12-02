@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-02 07:25:34 UTC
+> **Метка генерации:** 2026-12-02 07:29:14 UTC
 
 ## 1. Шаблоны → скрипты-потребители (правило R11)
 
@@ -19,9 +19,9 @@
 | `шаблоны/шаблон_ии_улучшения.md` | 2026-11-27 | 7 | 0 | — |
 | `шаблоны/шаблон_исследовательской_группы.md` | 2026-11-25 | 7 | 0 | — |
 | `шаблоны/шаблон_материала.md` | 2026-12-01 | 8 | 0 | — |
-| `шаблоны/шаблон_модели.md` | 2026-12-02 | 7 | 6 | `konstanty.py`, `baza.py`, `check_cards.py`, `validate_templates.py`, `lint_backlog.py`, `dependency_map.py` |
+| `шаблоны/шаблон_модели.md` | 2026-12-02 | 7 | 0 | — |
 | `шаблоны/шаблон_произведения.md` | 2026-11-25 | 7 | 0 | — |
-| `шаблоны/шаблон_реализации_модели.md` | 2026-12-02 | 7 | 6 | `konstanty.py`, `baza.py`, `check_cards.py`, `validate_templates.py`, `lint_backlog.py`, `dependency_map.py` |
+| `шаблоны/шаблон_реализации_модели.md` | 2026-12-02 | 7 | 0 | — |
 | `шаблоны/шаблон_сводного_реестра.md` | 2026-11-27 | 2 | 0 | — |
 | `шаблоны/шаблон_списка_изделий.md` | 2026-11-27 | 2 | 0 | — |
 | `шаблоны/шаблон_списка_исследовательских_групп.md` | 2026-11-27 | 2 | 0 | — |
@@ -41,11 +41,11 @@
 
 | воркфлоу | изменён | запускает скриптов | новее воркфлоу | какие |
 |---|---|---|---|---|
-| `.github/workflows/ci.yml` | 2026-12-02 | 2 | 0 | — |
-| `.github/workflows/file-dependencies.yml` | 2026-12-02 | 2 | 0 | — |
-| `.github/workflows/issue-trackers.yml` | 2026-12-02 | 9 | 1 | `issue_trackers.py` |
-| `.github/workflows/lint-backlog.yml` | 2026-12-02 | 5 | 0 | — |
-| `.github/workflows/lint-cards.yml` | 2026-12-02 | 4 | 0 | — |
+| `.github/workflows/ci.yml` | 2026-12-02 | 2 | 1 | `validate_templates.py` |
+| `.github/workflows/file-dependencies.yml` | 2026-12-02 | 2 | 1 | `dependency_map.py` |
+| `.github/workflows/issue-trackers.yml` | 2026-12-02 | 9 | 0 | — |
+| `.github/workflows/lint-backlog.yml` | 2026-12-02 | 5 | 4 | `baza.py`, `check_cards.py`, `konstanty.py`, `lint_backlog.py` |
+| `.github/workflows/lint-cards.yml` | 2026-12-02 | 4 | 3 | `baza.py`, `check_cards.py`, `konstanty.py` |
 | `.github/workflows/update-lists.yml` | 2026-12-02 | 3 | 0 | — |
 
 ## 3. Шаблоны → карточки зоны (правило R7)
