@@ -31,15 +31,23 @@
   python3 scripts/issue_trackers.py --list              # перечень трекеров
   python3 scripts/issue_trackers.py --out КАТАЛОГ       # файлы трекеров + manifest.json
   python3 scripts/issue_trackers.py --report 2          # тело одного трекера в stdout
+  python3 scripts/issue_trackers.py --problems проблемы # пересоздать полные списки
 
 Каждое тело начинается HTML-комментарием <!-- skynet-tracker:N --> — это ключ,
 по которому скрипт синхронизации находит свой issue (название можно менять).
+
+Полные списки проблемных карточек — в папке «проблемы/» репозитория (по файлу
+на трекер «трекер-N-<slug>.md» + README-индекс): тела issues усечены до верха
+списков (TOP/clip), файлы пересоздаются тем же прогоном (--problems, REZHIM
+_FAYLA — clip без усечения) и коммитятся в main воркфлоу «Трекеры базы —
+постоянные issues»; хвосты «… ещё K» и шапки тел ссылаются на файлы.
 """
 from __future__ import annotations
 
 import argparse
 import datetime as _dt
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -65,6 +73,23 @@ METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("трекер обновлён %Y-%m-%d %H:%MZ")
 GITHUB_LIMIT = 65000          # практический предел тела issue (запас от 65536)
 TOP = 25                      # строк в детальном списке по умолчанию
+
+# папка полных списков проблемных карточек в корне репозитория: тела issues
+# показывают верх списков (усечение TOP/clip), файлы в этой папке — всё;
+# пересоздаются прогоном --problems, коммитятся в main воркфлоу
+PAPKA_PROBLEM = "проблемы"
+# репозиторий для ссылок из тел issues на файлы списков (в Actions задаётся
+# окружением; локально — фактический адрес базы) и ветка этих файлов
+REPO_GH = os.environ.get("GITHUB_REPOSITORY") or "a-m-e-n-t-e-t/SkyNet"
+VETKA_SS = "main"
+
+# Режим генерации: False — тело issue (списки усечены), True — файл полного
+# списка (clip без усечения). Управляется из polnye_spiski() по --problems.
+REZHIM_FAYLA = False
+# Markdown-ссылка на файл полного списка текущего трекера — попадает в шапку
+# тела и в хвост «… ещё K» clip(); фиксируется shapka() по номеру трекера.
+# None — режим файла (файл и есть полный список, ссылки не нужны).
+SSYLKA_SPISKA = None
 
 # ─────────────────────────── зоны базы знаний ───────────────────────────
 # (подпуть, рекурсивно ли обходить)
@@ -334,10 +359,22 @@ def material_bez_chisel(fm: dict) -> bool:
 
 
 def clip(rows: list, n: int = TOP, what: str = "позиций") -> list[str]:
-    """Строки списка + хвост «… ещё K», если обрезано."""
+    """Строки списка + хвост «… ещё K», если обрезано.
+
+    В режиме файла полного списка (REZHIM_FAYLA, --problems) усечения нет:
+    возвращаются все строки — файл и есть тот «полный список», на который
+    ссылаются хвосты усечённых тел issues.
+    """
+    if REZHIM_FAYLA:
+        return list(rows)
     out = rows[:n]
     if len(rows) > n:
-        out.append(f"- … ещё {len(rows) - n} {what} (см. полный список в базе)")
+        khvost = f"- … ещё {len(rows) - n} {what}"
+        if SSYLKA_SPISKA:
+            khvost += f" — полный список: {SSYLKA_SPISKA}"
+        else:
+            khvost += " (см. полный список в базе)"
+        out.append(khvost)
     return out
 
 
@@ -351,13 +388,40 @@ def table(headers: list[str], rows: list[list]) -> str:
 
 
 def shapka(nomer: int, slug: str, opisanie: str, pravila: list[str]) -> str:
-    """Шапка тела issue: маркер, назначение, метка обновления, правила ведения."""
+    """Шапка тела issue: маркер, назначение, метка обновления, правила ведения.
+
+    В режиме файла (--problems) вместо issue-шапки — заголовок файла полного
+    списка. Побочный эффект (обоих режимов): фиксирует SSYLKA_SPISKA для
+    хвостов «… ещё K» clip() этого трекера — shapka() начинает каждый build.
+    """
+    global SSYLKA_SPISKA
+    imya_fayla = f"{PAPKA_PROBLEM}/трекер-{nomer}-{slug}.md"
+    if REZHIM_FAYLA:
+        SSYLKA_SPISKA = None      # файл и есть полный список — ссылки не нужны
+        return "\n".join([
+            f"<!-- skynet-tracker:{nomer} — полный список проблемных карточек -->",
+            "",
+            f"# {opisanie}",
+            "",
+            "> **Полный список проблемных карточек — без усечения.**",
+            "> Файл пересоздаётся каждым прогоном `scripts/issue_trackers.py`",
+            "> (воркфлоу «Трекеры базы — постоянные issues» коммитит его в main)",
+            "> вместе с телом issue-трекера; вручную не редактировать —",
+            "> правки затираются следующей генерацией.",
+            f"> **Метка генерации:** {METKA_OTCHETA}",
+            "",
+        ])
+    SSYLKA_SPISKA = (f"[`{imya_fayla}`]"
+                     f"(https://github.com/{REPO_GH}/blob/{VETKA_SS}/"
+                     f"{PAPKA_PROBLEM}/трекер-{nomer}-{slug}.md)")
     lines = [
         f"<!-- skynet-tracker:{nomer} -->",
         "",
         f"> **{opisanie}**",
         "> Постоянный трекер базы знаний: обновляется автоматически, вручную не закрывается.",
         f"> **Последнее обновление:** {METKA_OTCHETA}",
+        f"> **Полный список проблемных карточек:** {SSYLKA_SPISKA} —",
+        "> пересоздаётся вместе с этим телом; ниже показан только верх списков.",
         "",
         "**Правила ведения** (чтобы воркфлоу находил этот issue):",
         *["- " + p for p in pravila],
@@ -375,6 +439,7 @@ PRAVILA = [
     "не снимать метку «трекер» (защита от close-all-issues);",
     "метка «трекер обновлён …» — дата-время последнего обновления, ставится автоматикой при каждом прогоне (сняли — вернётся при следующем);",
     "обсуждение — в комментариях; тело перезаписывается автоматически;",
+    "полные списки проблемных карточек — в папке «проблемы/» репозитория (по файлу на трекер), тело показывает только верх списков и ссылается на файлы;",
     "починили карточку — изменения попадут в отчёт при следующем запуске воркфлоу.",
 ]
 
@@ -1666,9 +1731,7 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
                  "(существует: да); `применения_структур` — ≥2 разных оптимальных "
                  "варианта материала в BOM изделий (P062).\n")
     if det:
-        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
-        if len(det) > TOP:
-            parts.append(f"- … ещё {len(det) - TOP}")
+        parts.append("\n".join(clip(det, TOP, "карточек")))
     else:
         parts.append("Условные поля на месте у всех свёрнутых карточек.")
     parts.append("")
@@ -1726,9 +1789,7 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         f"{v}" for z, v in versii.items() if v is not None) + ".\n")
     parts.append(f"Карточек с расхождением версии: **{vsgo_v}**.\n")
     if det:
-        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
-        if len(det) > TOP:
-            parts.append(f"- … ещё {len(det) - TOP}")
+        parts.append("\n".join(clip(det, TOP, "карточек")))
     else:
         parts.append("Версии схем соответствуют шаблонам.")
     parts.append("")
@@ -1783,11 +1844,70 @@ TRACKERY = {
 }
 
 
+def polnye_spiski(b: "Baza", root: pathlib.Path, kat: pathlib.Path) -> None:
+    """Пересоздать папку полных списков: по файлу на трекер + README-индекс.
+
+    Тела трекер-issues усечены до верха списков (TOP/clip) и ссылаются на
+    файлы этой папки; файлы — те же отчёты без усечения (REZHIM_FAYLA).
+    Пересоздаются целиком: устаревшие строки исчезают вместе с починенными
+    карточками. Вручную не редактировать — правки затираются генерацией.
+    """
+    global REZHIM_FAYLA
+    kat.mkdir(parents=True, exist_ok=True)
+    tablitsa = []
+    REZHIM_FAYLA = True
+    try:
+        for n, t in sorted(TRACKERY.items()):
+            imya = f"трекер-{n}-{t['slug']}.md"
+            text = t["build"](b, root)
+            (kat / imya).write_text(text, encoding="utf-8")
+            tablitsa.append(
+                f"| {n} | [{imya}]({imya}) — "
+                f"{len(text.encode('utf-8'))} байт | "
+                f"{t['title'].removeprefix(f'Трекер {n} — ')} |")
+            print(f"проблемы: трекер {n} ({t['slug']}): {imya} — "
+                  f"{len(text.encode('utf-8'))} байт", file=sys.stderr)
+    finally:
+        REZHIM_FAYLA = False
+
+    readme = "\n".join([
+        f"# {PAPKA_PROBLEM}/ — полные списки проблемных карточек базы",
+        "",
+        "Папку пересоздаёт автоматика: каждый прогон воркфлоу «Трекеры базы —",
+        "постоянные issues» (пуш карточек в main, понедельник 06:00 UTC, ручной",
+        f"запуск) выполняет `scripts/issue_trackers.py --problems {PAPKA_PROBLEM}` "
+        "и коммитит обновлённые файлы в main (push от GITHUB_TOKEN не",
+        "перезапускает воркфлоу — циклов нет).",
+        "",
+        "- один файл = один трекер = полный (без усечения) список проблемных",
+        "  карточек по его теме; тела трекер-issues показывают только верх",
+        "  списков и ссылаются сюда;",
+        "- вручную не редактировать: следующая генерация затрёт правки;",
+        "- починили карточку — она исчезает из списка при следующем прогоне;",
+        "- маркер в начале каждого файла (`skynet-tracker:N`) связывает его",
+        "  с трекером N (issue ищется по тому же маркеру в теле).",
+        "",
+        "| Трекер | Полный список | Тема |",
+        "|---|---|---|",
+        *tablitsa,
+        "",
+        f"_Индекс пересоздаётся вместе со списками: "
+        f"`scripts/issue_trackers.py`, {METKA_OTCHETA}._",
+        "",
+    ])
+    (kat / "README.md").write_text(readme, encoding="utf-8")
+    print(f"проблемы: README.md — индекс папки", file=sys.stderr)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--list", action="store_true", help="перечень трекеров")
     ap.add_argument("--report", type=int, metavar="N", help="тело трекера N в stdout")
     ap.add_argument("--out", metavar="КАТ", help="записать тела в каталог + manifest.json")
+    ap.add_argument("--problems", metavar="КАТ",
+                    help="пересоздать полные списки проблемных карточек: "
+                         "по файлу на трекер + README в каталоге КАТ "
+                         "(например, «проблемы» в корне базы)")
     ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — родитель scripts/)")
     args = ap.parse_args()
 
@@ -1812,6 +1932,11 @@ def main() -> int:
             return 2
         print(TRACKERY[args.report]["build"](b, root), end="")
         return 0
+
+    if args.problems:
+        polnye_spiski(b, root, pathlib.Path(args.problems))
+        if not args.out:
+            return 0
 
     if args.out:
         outdir = pathlib.Path(args.out)
