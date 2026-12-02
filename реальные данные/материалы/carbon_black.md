@@ -167,13 +167,13 @@ id: material_carbon_black
 - [ITNANO: Super P Li — acetylene black, chain-like branched particle structure](https://www.itnano.store/post/yp-80f-activated-carbon-the-industry-standard-benchmark-material-for-edlc-supercapacitor-research-1) (обращение 2026-11-08)
 - [Канонический файл material_carbon_ptfe — композит сажа+PTFE 20 % (сажа здесь — наполнитель, не субстанция)](https://github.com/a-m-e-n-t-e-t/SkyNet/blob/main/%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5/%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/carbon_ptfe.md) (внутренняя ссылка 2026-11-08)
 
-## Общее описание
+## Описание
 
 Carbon black (технический углерод, сажа) — аморфно-турбостратные наночастицы элементарного углерода (C > 99 % у ацетиленовой марки), спечённые в сшитые агрегаты 100–500 нм. Это **самостоятельная субстанция**: не CFRP-волокно (`material_karbon`) и не композит сажа+PTFE (`material_carbon_ptfe`, где сажа — лишь наполнитель). В каталоге — проводящая сетка катода Li-SOCl2: `часть_litii-tionilhloridnye_batarei_cathode` → izdelie_litii-tionilhloridnye_batarei (доля_массы 0.18).
 
 Двойная роль в катоде: (1) перколяционная электронная сеть к активной массе при малых долях (высокая structure → перколяция при 2–10 %); (2) поры агломератов удерживают жидкий католит SOCl2. Чистота критична: металлические примеси дают саморазряд и коррозию — для сухих батарей стандартом является ацетиленовая сажа Denka («highly purified and extremely conductive»).
 
-## Производство и типы
+## Технологии получения
 
 Четыре процесса дают четыре семейства: **печная** (furnace, частичное сжигание углеводородов — ~78 % рынка, N330/N550 для резин), **термическая** (thermal, разложение CH4 без пламени — крупнейшие частицы 250–300 нм, низкая проводимость, изолятор THERMAX), **ацетиленовая** (thermal decomposition C2H2 с экзотермией — чистейшая, C > 99 %, экстремальная проводимость — стандарт сухих батарей), **специальные батарейные марки** (Super P/C65 Imerys — эталон Li-ion добавки; Ketjenblack EC-600JD — сверхструктурная, BET 1270 м²/г).
 
