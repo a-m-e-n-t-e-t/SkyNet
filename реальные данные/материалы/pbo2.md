@@ -158,6 +158,12 @@ id: material_pbo2
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
+## Аналоги и заменители
+
+- PbO₂-Ti аноды — электрохимия, тот же класс.
+- NiOOH — щелочные химии, другой электролит.
+- Ag₂O — серебряно-цинковые элементы.
+
 ## Источники
 
 - https://patents.google.com/patent/CN112103513A/en (Positive plate and negative plate of lead-acid storage battery, Chaowei Power, 2020)

@@ -157,6 +157,10 @@ id: material_gaas
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+## Технологии получения
+
+Монокристаллы — [metod_chohralskogo](../технологии/metod_chohralskogo.md) (LEC) или VGF; эпитаксия — [mocvd_epitaksiya](../технологии/mocvd_epitaksiya.md) / [mbe_epitaksiya](../технологии/mbe_epitaksiya.md).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -169,6 +173,12 @@ id: material_gaas
 - `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.2)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- Si — дешевле и крупнее пластины, непрямозонный.
+- InP — длинноволненный телеком (1,55 мкм).
+- GaN — выше мощность и частота.
 
 ## Источники
 

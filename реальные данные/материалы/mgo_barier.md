@@ -160,6 +160,10 @@ id: material_mgo_barier
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+## Технологии получения
+
+Эпитаксиальный MgO-барьер: распыление [dc_magnetron_sputtering](../технологии/dc_magnetron_sputtering.md) или MBE; для ALD-вариантов [ald-barery](../технологии/ald-barery.md).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -167,6 +171,12 @@ id: material_mgo_barier
 - `часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie` — `часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie` (доля 0.1)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- Al₂O₃-барьер — стабильнее, ниже спин-фильтрация.
+- TiO₂/Ta₂O₅ — выше диэлектрика.
+- Cr₂O₃ — спин-фильтр для антиферромагнитных задач.
 
 ## Источники
 

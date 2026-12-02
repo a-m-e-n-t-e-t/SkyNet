@@ -109,6 +109,10 @@ id: material_algaas
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+## Технологии получения
+
+Эпитаксия на GaAs-подложках: [mocvd_epitaksiya](../технологии/mocvd_epitaksiya.md) или [mbe_epitaksiya](../технологии/mbe_epitaksiya.md); подложки — [metod_chohralskogo](../технологии/metod_chohralskogo.md) (LEC).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -118,6 +122,12 @@ id: material_algaas
 - `часть_lidar_robosense_ac1_lazernaya_podsvetka` — `часть_lidar_robosense_ac1_lazernaya_podsvetka` (доля 0.5)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- GaAs — проще, но без гетеропереходного ограничения носителей.
+- InGaP — выше барьер, для высокотемпературных лазеров.
+- AlInGaP — красные лазеры с большим КПД.
 
 ## Источники
 
