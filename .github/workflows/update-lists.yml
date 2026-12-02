@@ -59,4 +59,5 @@ jobs:
         # git config github-actions[bot], [skip ci], ретрай push через rebase
         run: |
           bash scripts/commit_if_changed.sh \
-            "chore(материалы,списки): синхронизация ссылок на материалы + автогенерация сводных списков"
+            "chore(материалы,списки): синхронизация ссылок на материалы + автогенерация сводных списков" \
+            -- bash -c "python3 scripts/sync_materials.py && python3 scripts/generate_lists.py"

@@ -59,4 +59,5 @@ jobs:
         run: |
           bash scripts/commit_if_changed.sh \
             "chore(линт): полный реестр линт-долга по категориям A–I (lint_backlog.py)" \
-            "результаты/_линт_долг.md"
+            "результаты/_линт_долг.md" \
+            -- python3 scripts/lint_backlog.py --out "результаты/_линт_долг.md"
