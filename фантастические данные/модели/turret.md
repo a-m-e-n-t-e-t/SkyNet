@@ -129,7 +129,11 @@ Turret — стационарная плазменная пушка; устан�
 - система_связи
 - система_охлаждения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 5 (§11.6). Макс. доля массы брони: 100%.
 
@@ -148,6 +152,31 @@ Turret — стационарная плазменная пушка; устан�
 - Канон: T: Salvation (2009) — подтверждается (Gun Turret в Skynet Central/VLA, сцены с Маркусом Райтом)
 - [Turret | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Turret) — F/K Turret и F/K Sentry Gun (T3), Gun Turret (Salvation: 4 «руки» в VLA, 2 — в Central, сканирование Маркуса, North Gun Turret), Plasma Turret (Resistance: красная 2022/фиолетовая 2028), Defense Turret у Шайенн-Маунтин; список появлений 1995–2019 (проверено 2026-11-06 через web.archive.org)
 - [10 Coolest Weapons in the Terminator Movie Franchise — The Flagship Eclipse](https://www.theflagshipeclipse.com/2025/06/17/10-coolest-weapons-in-the-terminator-movie-franchise) — Skynet Gun Turrets (Terminator: Salvation): полностью автоматические турели на заводах, бункерах и оборонительных аванпостах Skynet как эталон обороны периметра (проверено 2026-11-06)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_halve`](../../результаты/модели/turret/реальная реализация/halve/_index.md)
+  - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/turret/реальная реализация/kondensatory_keramicheskie/_index.md)
+  - [`izdelie_sic_mosfet`](../../результаты/модели/turret/реальная реализация/sic_mosfet/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/turret/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/turret/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_loop_heat_pipe`](../../результаты/модели/turret/реальная реализация/loop_heat_pipe/_index.md)
+  - [`izdelie_kapillyarnaya_teplovaya_trubka`](../../результаты/модели/turret/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md)
+  - [`izdelie_mikrokanalnye_ohlazhdayuschie_plastiny`](../../результаты/модели/turret/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/turret/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/turret/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/turret/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

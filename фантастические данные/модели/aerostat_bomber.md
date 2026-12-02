@@ -148,7 +148,11 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
 - система_питания
 - система_передвижения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 2 (§11.6). Макс. доля массы брони: 15%.
 
@@ -163,6 +167,34 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
 
 - Канон: Terminator: Salvation (2009)
 - [Aerostat | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Aerostat)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/aerostat_bomber/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md)
+  - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
+  - [`izdelie_metalinza`](../../результаты/модели/aerostat_bomber/реальная реализация/metalinza/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/aerostat_bomber/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/aerostat_bomber/реальная реализация/lidar_robosense_ac1/_index.md)
+  - [`izdelie_hasel`](../../результаты/модели/aerostat_bomber/реальная реализация/hasel/_index.md)
+  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/aerostat_bomber/реальная реализация/povorotnoe_uplotnenie/_index.md)
+  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/aerostat_bomber/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/aerostat_bomber/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+- Преемник: `SkyNet-Aerostat`
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 
