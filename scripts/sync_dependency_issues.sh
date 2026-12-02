@@ -19,22 +19,21 @@
 # Issue ищется по маркеру <!-- skynet-dep:КЛЮЧ --> в теле (название можно
 # менять; ключ может содержать пробелы — имена зон с пробелами). В отличие
 # от постоянных трекеров (issue-trackers.yml) задачи ЗАКРЫВАЮТСЯ
-# автоматически при восстановлении взаимосвязи.
+# автоматически при восстановлении взаимосвязи. Поиск/создание/обновление —
+# общие функции lib_issues.sh (унификация с sync_issue_trackers.sh).
 #
-# Надёжность (инцидент 2026-11-30): метка «взаимосвязь» создавалась только
-# через `gh label create` с подавлением ошибок — при сбое gh метки не было,
-# каждый `gh issue create --label` валился, шаг падал, задачи не создавались.
-# Теперь: метка — scripts/lib_labels.sh ensure_label (gh → REST-резерв,
-# без метки скрипт не продолжается), отказы создания/закрытия задач —
-# ::error + счётчик, шаг падает в конце (остальные задачи обрабатываются).
+# Надёжность (инцидент 2026-11-30): метка — scripts/lib_labels.sh ensure_label
+# (gh → REST-резерв, без метки скрипт не продолжается), отказы создания/
+# закрытия задач — ::error + счётчик, шаг падает в конце (остальные задачи
+# обрабатываются).
 #
 # Использование: scripts/sync_dependency_issues.sh <каталог_с_task-*.md_и_manifest.json>
 # Окружение: GH_TOKEN, GITHUB_REPOSITORY (в Actions задаются автоматически).
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-# shellcheck source=lib_labels.sh
-source "$SCRIPT_DIR/lib_labels.sh"
+# shellcheck source=lib_issues.sh
+source "$SCRIPT_DIR/lib_issues.sh"
 
 OUT_DIR="${1:?укажите каталог с task-*.md, manifest.json, keep_keys.json, resolved.txt}"
 REPO="${GITHUB_REPOSITORY:?нужен GITHUB_REPOSITORY}"
@@ -66,7 +65,7 @@ else
 fi
 
 # ── 2. существующие issues: открытые (ВСЕ) + закрытые с меткой ─────────────
-# Гонка индекса метки 2026-11-30: свежесозданный task с меткой НЕ Виден в
+# Гонка индекса метки 2026-11-30: свежесозданный task с меткой НЕ виден в
 # листинге по метке первые секунды — повторный прогон (workflow_run-ы ложатся
 # вплотную) создавал дубли. Листинг открытых без фильтра по метке видит их
 # сразу; идентичность задачи — маркер skynet-dep: в теле, а не метка.
@@ -98,56 +97,13 @@ while IFS= read -r KEY; do
   TITLE=$(jq -r --arg k "$KEY" '.[$k].title' "$OUT_DIR/manifest.json")
   BODY="$OUT_DIR/$(jq -r --arg k "$KEY" '.[$k].file' "$OUT_DIR/manifest.json")"
 
-  # 3а. поиск issue по маркеру «skynet-dep:КЛЮЧ » (пробел отсекает префиксы),
-  #     затем — по названию
-  NUMBER=$(jq -r --arg m "skynet-dep:$KEY " \
-    '.[] | select((.body // "") | contains($m)) | .number' \
-    "$ISSUES_JSON" | head -1)
-  if [[ -z "$NUMBER" ]]; then
-    NUMBER=$(jq -r --arg t "$TITLE" \
-      '.[] | select(.title == $t) | .number' "$ISSUES_JSON" | head -1)
+  # поиск по маркеру «skynet-dep:КЛЮЧ » (пробел отсекает префиксы)
+  if ! REZ=$(upsert_issue "$ISSUES_JSON" "$BODY" "skynet-dep:$KEY " \
+        "$TITLE" "$LABEL" "${UPD_LABEL:-}" "задача обновлена"); then
+    NEUDACHI=$((NEUDACHI + 1))
+    continue
   fi
-  # последняя попытка: поиск по маркеру в теле любого issue
-  # (метку могли снять — идентичность задачи в маркере, не в метке)
-  if [[ -z "$NUMBER" ]]; then
-    NUMBER=$(gh issue list --repo "$REPO" --state all \
-      --search "\"skynet-dep:$KEY\" in:body" --json number --limit 20 2>/dev/null \
-      | jq -r '.[].number' | head -1) || true
-  fi
-
-  if [[ -z "$NUMBER" ]]; then
-    URL=$(gh issue create --repo "$REPO" --title "$TITLE" \
-      --body-file "$BODY" --label "$LABEL" 2>&1) || {
-      echo "::error::задача не создана «$TITLE»: ${URL:0:300}"
-      NEUDACHI=$((NEUDACHI + 1))
-      continue
-    }
-    echo "==> Задача создана #${URL##*/}: $TITLE"
-    if [[ -n "${UPD_LABEL:-}" ]]; then
-      refresh_update_label "${URL##*/}" "$UPD_LABEL" "задача обновлена"
-    fi
-  else
-    STATE=$(jq -r --arg n "$NUMBER" \
-      '.[] | select(.number == ($n|tonumber)) | .state' "$ISSUES_JSON")
-    if [[ "$STATE" == "CLOSED" ]]; then
-      gh issue reopen "$NUMBER" --repo "$REPO" 2>&1 \
-        | head -1 || echo "::warning::не удалось переоткрыть #$NUMBER"
-      echo "==> Задача #$NUMBER была закрыта — переоткрыта (взаимосвязь нарушена)"
-    fi
-    CURRENT=$(jq -r --arg n "$NUMBER" \
-      '.[] | select(.number == ($n|tonumber)) | .body // ""' "$ISSUES_JSON")
-    if [[ "$CURRENT" != "$(cat "$BODY")" ]]; then
-      if gh issue edit "$NUMBER" --repo "$REPO" --body-file "$BODY" >/dev/null; then
-        echo "==> Задача #$NUMBER обновлена"
-      else
-        echo "::warning::не удалось обновить тело задачи #$NUMBER"
-      fi
-    fi
-    # метка даты-времени последнего обновления — на каждой задаче, всегда
-    if [[ -n "${UPD_LABEL:-}" ]]; then
-      refresh_update_label "$NUMBER" "$UPD_LABEL" "задача обновлена"
-    fi
-  fi
+  echo "$REZ" >&2      # логи upsert_issue (refresh меток) — в журнал
 done < <(jq -r 'keys[]' "$OUT_DIR/manifest.json")
 
 # ── 4. решённые и снятые задачи: закрыть ────────────────────────────────────

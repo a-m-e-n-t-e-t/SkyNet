@@ -44,40 +44,30 @@ import yaml
 GENERATOR = "scripts/generate_lists.py"
 TODAY = _dt.date.today().isoformat()
 
-KLASSY_MATERIALOV = ["металл", "сплав", "керамика", "полупроводник", "полимер",
-                     "композит", "радиоизотоп", "газ", "жидкость", "углерод",
-                     "электролит", "ионная_жидкость", "кристаллогидрат", "прочее"]
-PODSISTEMY = ["вычислительная", "энергетическая", "каркас", "броня", "маскировка",
-              "встроенное_оружие", "сенсоры", "приводная_система", "система_связи",
-              "навигация", "система_охлаждения", "система_питания",
-              "система_передвижения", "прочее"]
-KATEGORII_TEHNOLOGII = ["обработка", "сборка", "покрытие", "испытание", "модификация", "прочее"]
-TIPY_MODELEI = ["стационарный", "гуманоидный", "воздушный", "наземный_гусеничный",
-                "наземный_колёсный", "водный_надводный", "водный_подводный"]
-KATEGORII_STANDARTOV = ["промышленный_стандарт", "прочее"]
-KATEGORII_PROIZVEDENII = ["фильм", "сериал", "игра", "книга", "комикс", "HTML-концепция"]
-TIPY_REALIZACII = [("реальная реализация", "реальная"),
-                   ("фантастическая реализация", "фантастическая"),
-                   ("доработанная ии реализация", "доработанная_ии")]
+# Единый источник enum'ов и подсистем (konstanty.py; унификация: раньше
+# копии здесь не сверялись ни с кем — дыра маскировки, закрыта вместе с
+# проверкой Трекера 6 §4).
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from konstanty import (  # noqa: E402
+    KATEGORII_PROIZVEDENII,
+    KATEGORII_STANDARTOV,
+    KATEGORII_TEHNOLOGII,
+    KLASSY_MATERIALOV,
+    PODSISTEMY,
+    TIPY_MODELEI,
+    TIPY_REALIZACII,
+)
+import baza as bz  # noqa: E402 — строгий парсер front matter
 
 
 # ─────────────────────────── базовые утилиты ───────────────────────────
 
 def read_frontmatter(path: pathlib.Path):
-    """YAML front matter (блок между 1-й и 2-й строкой «---»); None при отсутствии/ошибке."""
-    try:
-        lines = path.read_text(encoding="utf-8").splitlines()
-    except OSError:
-        return None
-    if not lines or lines[0].strip() != "---":
-        return None
-    for i in range(1, len(lines)):
-        if lines[i].strip() == "---":
-            try:
-                return yaml.safe_load("\n".join(lines[1:i])) or {}
-            except yaml.YAMLError:
-                return None
-    return None
+    """front matter; None при отсутствии/повреждении (baza.read_fm — дубли
+    YAML-ключей считаются повреждением: карточка выпадает из списков, пока
+    дубли не устранены, вместо молчаливой маскировки последним значением)."""
+    fm, _prichina = bz.read_fm(path)
+    return fm
 
 
 def h1_title(path: pathlib.Path) -> str:

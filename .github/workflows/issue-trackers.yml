@@ -64,6 +64,8 @@ on:
       - 'scripts/issue_trackers.py'
       - 'scripts/lint_backlog.py'
       - 'scripts/check_cards.py'
+      - 'scripts/baza.py'
+      - 'scripts/konstanty.py'
       - 'scripts/sync_materials.py'
       - 'scripts/dependency_map.py'
       - '.github/workflows/issue-trackers.yml'
@@ -86,44 +88,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Python 3.12 + кэш pip
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/requirements.txt
-
-      - name: Установка зависимостей
-        run: pip install --requirement scripts/requirements.txt
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
 
       - name: Генерация отчётов трекеров
         run: python3 scripts/issue_trackers.py --out "$RUNNER_TEMP/trackers" --problems "проблемы"
 
       - name: Полные списки — коммит в проблемы/ (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу);
+        # коммит списков — до синхронизации issues, чтобы ссылки из тел
+        # уже вели на существующие файлы
         run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          # git add до проверки diff --cached: первый прогон создаёт папку с нуля
-          git add -- "проблемы"
-          if git diff --cached --quiet; then
-            echo "проблемы/: списки актуальны — коммит не нужен"
-            exit 0
-          fi
-
-          echo "::group::Изменения полных списков"
-          git diff --cached --stat
-          echo "::endgroup::"
-
-          git commit -m "chore(трекеры): пересозданы полные списки проблемных карточек [skip ci]"
-
-          # push с одним ретраем через rebase (гонка с прямым пушем в main);
-          # до синхронизации issues — чтобы ссылки в телах уже были валидны
-          if ! git push; then
-            echo "::warning::push отклонён — подтягиваю изменения и повторяю"
-            git pull --rebase --autostash
-            git push
-          fi
+          bash scripts/commit_if_changed.sh \
+            "chore(трекеры): пересозданы полные списки проблемных карточек" \
+            "проблемы"
 
       - name: Синхронизация issues (создать/обновить/переоткрыть/закрепить)
         env:
@@ -132,9 +110,11 @@ jobs:
         run: bash scripts/sync_issue_trackers.sh "$RUNNER_TEMP/trackers"
 
 # AI review (R12): шаги, аргументы и path-фильтры пересмотрены вместе с
-# изменением scripts/issue_trackers.py (2026-12-02 — режим --problems:
-# полные списки проблемных карточек в папке «проблемы/», новый шаг коммита,
-# contents: write). Генерация пишет и тела (для issues), и полные списки (в
-# проблемы/); коммит списков идёт до синхронизации issues, чтобы ссылки из
-# тел вели на существующие файлы; path-фильтры не тронуты (папка «проблемы/»
-# сознательно не в них — свои push'и не перезапускают воркфлоу).
+# изменением scripts/issue_trackers.py (2026-12-02 — унификация: скан базы
+# baza.Baza и константы konstanty; детерминизм Трекера 7; кэш линт-долга;
+# коммит полных списков — единый scripts/commit_if_changed.sh; Python —
+# композитный экшен .github/actions/python-setup). Генерация пишет и тела
+# (для issues), и полные списки (в проблемы/); коммит списков идёт до
+# синхронизации issues, чтобы ссылки из тел вели на существующие файлы;
+# path-фильтры не тронуты (папка «проблемы/» сознательно не в них —
+# свои push'и не перезапускают воркфлоу).

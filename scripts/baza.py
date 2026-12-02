@@ -1,0 +1,332 @@
+#!/usr/bin/env python3
+"""baza.py — ЕДИНЫЙ скан базы знаний SkyNet: front matter + класс Baza.
+
+Раньше класс Baza был зашит в два скрипта независимо (issue_trackers.py,
+dependency_map.py) — ~120 строк в каждом с одним и тем же обходом зон и
+индексами, но с разными именами одинаковых методов (material_stems ↔
+material_keys, tech_known ↔ tech_keys) и РАЗНЫМ отношением к повреждённым
+файлам: dependency_map молча парсил YAML с дублями ключей (safe_load берёт
+последнее вхождение — маскировка), issue_trackers считал такой файл
+повреждённым. Теперь один класс: повреждённые (дубли ключей, битый YAML)
+всегда попадают в broken и не индексируются — маскировки нет ни в одном
+потребителе (категория I линт-долга).
+
+Состав:
+  • load_fm_dupes — YAML-загрузчик с подсчётом дублей ключей (перенос из
+    check_cards.py; check_cards ре-экспортирует для обратной совместимости);
+  • read_fm — строгий парсер front matter: дубли ключей = повреждение;
+  • find_minmaxnominal — запрет v6 {min, max, nominal} (общий для
+    check_cards.py и validate_templates.py);
+  • class Baza — скан зон (konstanty.ZONY), карточки, повреждённые,
+    индексы (by_rel, by_id, id_refs, md_links), выборки по зонам/типам,
+    стемы материалов/технологий/групп, живые обратные ссылки на материалы.
+"""
+from __future__ import annotations
+
+import pathlib
+import re
+import sys
+from collections import defaultdict
+
+import yaml
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import sync_materials as sm  # noqa: E402 — утилиты ссылок (walk_struct_refs, …)
+
+from konstanty import ZONY, ZONY_IZDELIYA  # noqa: E402 — каноническая карта зон
+
+
+# ── дубли YAML-ключей: safe_load молча берёт ПОСЛЕДНЕЕ вхождение —
+#    значения первых теряются без следа (инцидент «замаскированных проблем»:
+#    108 дублей технологии_частей в копиях реализаций — 3/4 записей молча
+#    терялись). Загрузчик с подсчётом дублей на каждом уровне отображений.
+class _DupeKeyLoader(yaml.SafeLoader):
+    """SafeLoader, собирающий дубли ключей (данные — как у safe_load)."""
+    def __init__(self, *a, **kw):
+        self.dup_keys: list[str] = []
+        super().__init__(*a, **kw)
+
+
+def _construct_mapping_no_dupes(loader, node, deep=False):
+    seen: set = set()
+    for k_node, _ in node.value:
+        key = loader.construct_object(k_node, deep=deep)
+        if key in seen:
+            loader.dup_keys.append(str(key))
+        else:
+            seen.add(key)
+    return yaml.SafeLoader.construct_mapping(loader, node, deep)
+
+
+_DupeKeyLoader.add_constructor(
+    yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, _construct_mapping_no_dupes)
+
+
+def load_fm_dupes(text: str):
+    """front matter → (данные, [дубли ключей]); данные — как у safe_load."""
+    loader = _DupeKeyLoader(text)
+    try:
+        data = loader.get_single_data()
+    finally:
+        loader.dispose()
+    return data, loader.dup_keys
+
+
+def read_fm(path: pathlib.Path):
+    """front matter карточки; (None, причина) при повреждении.
+
+    Дубли YAML-ключей — повреждение (PyYAML молча берёт последнее
+    вхождение, значения первых теряются — см. категорию I линт-долга):
+    такие файлы попадают в broken и не индексируются, пока дубли
+    не устранены.
+    """
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError as e:
+        return None, f"не читается: {e}"
+    lines = text.splitlines()
+    if not lines or lines[0].strip() != "---":
+        return None, "нет «---» в первой строке"
+    for i in range(1, len(lines)):
+        if lines[i].strip() == "---":
+            try:
+                fm, dups = load_fm_dupes("\n".join(lines[1:i]))
+                if dups:
+                    po: dict[str, int] = {}
+                    for k in dups:
+                        po[k] = po.get(k, 0) + 1
+                    spisok = ", ".join(f"«{k}» × {n}" for k, n in sorted(po.items()))
+                    return None, (f"дубликат YAML-ключа — {spisok} (парсер молча "
+                                  "берёт последнее вхождение, значения остальных "
+                                  "теряются; категория I линт-долга)")
+                return fm or {}, None
+            except yaml.YAMLError as e:
+                return None, f"YAML не парсится: {str(e).splitlines()[0]}"
+    return None, "нет закрывающего «---»"
+
+
+def find_minmaxnominal(node, prefix=""):
+    """v6: рекурсивный запрет конструкции {min, max, nominal} (одно
+    свойство — одно значение). Не флагует легитимные конструкции:
+    {min, target} (требования модели), {l, w, h} (габариты),
+    {computed_from} (вычислимые агрегаты), пределы {min: {…}, max: {…}}
+    (масштабируемость)."""
+    found: list[str] = []
+    if isinstance(node, dict):
+        if set(node.keys()) == {"min", "max", "nominal"}:
+            found.append(prefix or "<корень>")
+        for k, v in node.items():
+            if isinstance(v, (dict, list)):
+                found += find_minmaxnominal(v, f"{prefix}.{k}" if prefix else str(k))
+    elif isinstance(node, list):
+        for i, item in enumerate(node):
+            if isinstance(item, (dict, list)):
+                found += find_minmaxnominal(item, f"{prefix}[{i}]")
+    return found
+
+
+# ═══════════════════════════ скан базы ═══════════════════════════
+
+class Baza:
+    """Скан базы знаний: карточки, повреждённые файлы, индексы ссылок.
+
+    Единый класс для трекеров (issue_trackers.py) и задач взаимосвязей
+    (dependency_map.py). Дорогие индексы (id_refs, md_links) строятся
+    лениво — при первом обращении: трекерам они не нужны, задачам — да.
+    """
+
+    def __init__(self, root: pathlib.Path):
+        self.root = root
+        self.cards = []        # dict(path, rel, zone, fm, id, тип)
+        self.broken = []       # (rel, причина) — повреждённые файлы
+        for zone, rec in ZONY:
+            zp = root / zone
+            if not zp.is_dir():
+                continue
+            it = zp.rglob("*.md") if rec else zp.glob("*.md")
+            for p in sorted(it):
+                if p.name.startswith("_") and p.name != "_index.md":
+                    continue                                   # сводные списки
+                fm, err = read_fm(p)
+                if fm is None:
+                    self.broken.append((p.relative_to(root).as_posix(), err))
+                    continue
+                mid = str(fm.get("id") or "").strip()
+                self.cards.append({
+                    "path": p,
+                    "rel": p.relative_to(root).as_posix(),
+                    "zone": zone,
+                    "fm": fm,
+                    "id": mid if mid and mid != "None" else "",
+                    "тип": str(fm.get("тип") or ""),
+                })
+        # индексы
+        self.by_rel = {c["rel"]: c for c in self.cards}
+        self.by_id = defaultdict(list)      # id → [карточки]: дубли видны (Трекер 0)
+        for c in self.cards:
+            if c["id"]:
+                self.by_id[c["id"]].append(c)
+        self._id_refs: dict[str, dict[str, set]] | None = None
+        self._md_links: dict[str, set[str]] | None = None
+
+    # ── выборки ──
+    def zone(self, *zones) -> list[dict]:
+        return [c for c in self.cards if c["zone"] in zones]
+
+    def tip(self, t, zones=None) -> list[dict]:
+        return [c for c in self.cards if c["тип"] == t
+                and (zones is None or c["zone"] in zones)]
+
+    def in_rezultaty(self, c) -> bool:
+        return c["zone"] == "результаты/модели"
+
+    def card_by_id(self, id_: str) -> dict | None:
+        """Первая карточка с id (для дубликатов — детально в Трекере 0)."""
+        cs = self.by_id.get(id_)
+        return cs[0] if cs else None
+
+    # ── стемы: известные ключи по типам (резолвинг ссылок) ──
+    def material_stems(self) -> set[str]:
+        """Известные материалы: стемы файлов + id (все три зоны материалов)."""
+        known = set()
+        for zone in ("реальные данные/материалы",
+                     "фантастические данные/материалы",
+                     "работа и и/материалы"):
+            for c in self.zone(zone):
+                known.add(c["path"].stem)
+                if c["id"]:
+                    known.add(sm.ref_to_stem(c["id"]))
+        return known
+
+    def tech_stems(self) -> set[str]:
+        """Известные технологии: стемы файлов + id."""
+        known = set()
+        for zone in ("реальные данные/технологии", "работа и и/технологии"):
+            for c in self.zone(zone):
+                known.add(c["path"].stem)
+                if c["id"]:
+                    known.add(sm.ref_to_stem(c["id"]))
+        return known
+
+    def group_stems(self) -> set[str]:
+        """Известные исследовательские группы: стемы, id и id без префикса."""
+        known = set()
+        for c in self.zone("реальные данные/исследовательские_группы"):
+            known.add(c["path"].stem)
+            if c["id"]:
+                known.add(c["id"])
+                known.add(c["id"].removeprefix("group_"))
+        return known
+
+    def model_ids(self) -> set[str]:
+        return {c["id"] for c in self.tip("модель_SkyNet") if c["id"]}
+
+    # ── живые обратные ссылки на материалы (приоритеты заполнения) ──
+    def collect_material_refs(self) -> dict[str, set[str]]:
+        """Живые обратные ссылки на материалы: стем → откуда ссылаются.
+
+        Считаются ссылки на ВСЕ материалы (включая существующие карточки —
+        для приоритета заполнения стабов); висячие определяются на месте:
+        стем не входит в material_stems().
+        """
+        refs: dict[str, set[str]] = defaultdict(set)
+
+        def add(ref, src_rel):
+            stem = sm.ref_to_stem(ref)
+            if not stem or not sm.is_id_shaped(ref):
+                return
+            stem = sm.resolve_alias(stem)
+            refs[stem].add(src_rel)
+
+        for zone in ZONY_IZDELIYA:
+            for c in self.zone(zone):
+                struct: list = []
+                sm.walk_struct_refs(c["fm"], "", struct)
+                for r in struct:
+                    add(r["ref"], c["rel"])
+                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                    add(m, c["rel"])
+        for zone in ("реальные данные/технологии", "работа и и/технологии",
+                     "реальные данные/материалы", "работа и и/материалы"):
+            for c in self.zone(zone):
+                struct = []
+                sm.walk_struct_refs(c["fm"], "", struct)
+                for r in struct:
+                    add(r["ref"], c["rel"])
+                own = str((c["fm"] or {}).get("id") or "")
+                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                    if sm.ref_to_stem(m) != sm.ref_to_stem(own):
+                        add(m, c["rel"])
+        return refs
+
+    # ── индексы ссылок (лениво: нужны только задачам взаимосвязей) ──
+    @property
+    def id_refs(self) -> dict[str, dict[str, set]]:
+        """Ключ → {файл-источник: {поля front matter/тела}} (обратные
+        ссылки id/stem-ключей)."""
+        if self._id_refs is None:
+            self._id_refs = {}
+            for c in self.cards:
+                for key, fields in self.collect_refs(c).items():
+                    self._id_refs.setdefault(key, {}).setdefault(c["rel"], fields)
+        return self._id_refs
+
+    @property
+    def md_links(self) -> dict[str, set[str]]:
+        """md-ссылки тел карточек: цель (repo-относительный путь) → источники."""
+        if self._md_links is None:
+            self._md_links = {}
+            RE_MD = re.compile(r"\]\(([^)#\s]+?\.md)\)")
+            for c in self.cards:
+                try:
+                    txt = c["path"].read_text(encoding="utf-8", errors="replace")
+                except OSError:
+                    continue
+                for m in RE_MD.finditer(txt):
+                    t = m.group(1)
+                    if t.lower().startswith(("http://", "https://", "/")):
+                        continue
+                    tgt = (c["path"].parent / t).resolve()
+                    try:
+                        rel = tgt.relative_to(self.root.resolve()).as_posix()
+                    except ValueError:
+                        continue                   # за пределами базы
+                    self._md_links.setdefault(rel, set()).add(c["rel"])
+        return self._md_links
+
+    # ── ссылки одного файла: ключ → {поле front matter/тела} ──
+    def collect_refs(self, c: dict) -> dict[str, set[str]]:
+        out: dict[str, set[str]] = {}
+        fm = c["fm"]
+        izdelie = c["zone"] in ZONY_IZDELIYA
+
+        def add(key: str, pole: str):
+            if key:
+                out.setdefault(key, set()).add(pole)
+
+        if izdelie:
+            for ch in fm.get("дочерние_части") or []:
+                add(str(ch), "дочерние_части")
+            par = str(fm.get("родитель") or "")
+            if par not in ("", "None", "null"):
+                add(par, "родитель")
+            # материалы и технологии — стемы (резолвинг как в трекере 3)
+            struct: list = []
+            sm.walk_struct_refs(fm, "", struct)
+            for r in struct:
+                stem = sm.ref_to_stem(str(r["ref"]))
+                if stem:
+                    add(sm.resolve_alias(stem), "материалы (BOM/процессы)")
+            for tp in fm.get("технологии_частей") or []:
+                t = str(tp.get("технология") or "")
+                if t and sm.is_id_shaped(t):
+                    add(sm.ref_to_stem(t).removeprefix("tekhnologia_"),
+                        "технологии_частей")
+            g = str(fm.get("исследовательская_группа") or "")
+            if g not in ("", "None", "null", "требует_верификации") \
+                    and sm.is_id_shaped(g):
+                add(g, "исследовательская_группа")
+        if c["zone"] == "фантастические данные/произведения":
+            for m in fm.get("модели_в_произведении") or []:
+                add(str(m), "модели_в_произведении")
+        return out
