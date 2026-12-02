@@ -143,7 +143,11 @@ MK-Sub — усовершенствованная подводная лодка 
 - система_питания
 - система_передвижения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 4 (§11.6). Макс. доля массы брони: 35%.
 
@@ -163,6 +167,34 @@ MK-Sub — усовершенствованная подводная лодка 
 - [Terminator: Resistance/Enemies — StrategyWiki](https://strategywiki.org/wiki/Terminator:_Resistance/Enemies) — полный список врагов игры (Spider Scout, Silverfish, Scout/Armored Drone, Armored Spider, Plasma Turret, T-47, T-800, HK-Aerial, HK-Tank; DLC: HK-Centurion, T-600, T-650) (проверено 2026-11-06)
 - [HK-Hydrofoil | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/HK-Hydrofoil) — канонный подводный HK Skynet 2.0 (проверено 2026-11-06)
 - [Kraken | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Kraken) — класс противолодочных машин Skynet, 2027 г. (проверено 2026-11-06)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/mk_sub/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md)
+  - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
+  - [`izdelie_metalinza`](../../результаты/модели/mk_sub/реальная реализация/metalinza/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/mk_sub/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/mk_sub/реальная реализация/lidar_robosense_ac1/_index.md)
+  - [`izdelie_hasel`](../../результаты/модели/mk_sub/реальная реализация/hasel/_index.md)
+  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/mk_sub/реальная реализация/povorotnoe_uplotnenie/_index.md)
+  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/mk_sub/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/mk_sub/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/mk_sub/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/mk_sub/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+- Преемник: `SkyNet-HKSubmarine`
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

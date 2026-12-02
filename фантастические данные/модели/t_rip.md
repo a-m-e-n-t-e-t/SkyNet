@@ -174,7 +174,11 @@ T-RIP (T-800 prototype) — первый серийный T-800 в T:S; без �
 - система_питания
 - система_передвижения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 3 (§11.6). Макс. доля массы брони: 30%.
 
@@ -191,6 +195,39 @@ T-RIP (T-800 prototype) — первый серийный T-800 в T:S; без �
 - Канон: Terminator: Salvation (2009) — подтверждается (финальная битва в Skynet Central; в титрах — T-RIP)
 - [T-800 (Salvation) | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/T-800_(Salvation)) — T-RIP = Resistance Infiltrator Prototype, прототип серии 800 (Skynet Central, 2018); живая ткань Model 101, сгорает в бою; романный вариант «обновлённый T-700 с синтетической кожей» (Trial by Fire); сцены финала (разрез T-600, имитация голоса Кайла, шрам Коннора, обезглавливание Маркусом, уничтожение чипа бомбой); Роланд Кикингер + Бастер Ривз (проверено 2026-11-06 через web.archive.org)
 - [T-RIP | Villains Wiki — Fandom](https://villains.fandom.com/wiki/T-RIP) — описание из Trial by Fire: обновлённый эндоскелет T-700 с синтетической кожей (проверено 2026-11-06)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_halve`](../../результаты/модели/t_rip/реальная реализация/halve/_index.md)
+  - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/t_rip/реальная реализация/kondensatory_keramicheskie/_index.md)
+  - [`izdelie_sic_mosfet`](../../результаты/модели/t_rip/реальная реализация/sic_mosfet/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/t_rip/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md)
+  - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
+  - [`izdelie_metalinza`](../../результаты/модели/t_rip/реальная реализация/metalinza/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/t_rip/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/t_rip/реальная реализация/lidar_robosense_ac1/_index.md)
+  - [`izdelie_hasel`](../../результаты/модели/t_rip/реальная реализация/hasel/_index.md)
+  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/t_rip/реальная реализация/povorotnoe_uplotnenie/_index.md)
+  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/t_rip/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/t_rip/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t_rip/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t_rip/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/t_rip/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_SkyNet-PowerBackpack`](../../результаты/модели/t_rip/реальная реализация/SkyNet-PowerBackpack/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

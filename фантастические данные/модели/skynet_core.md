@@ -137,7 +137,11 @@ Skynet Core — центральный ИИ Скайнет; основное в�
 - система_связи
 - система_охлаждения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 5 (§11.6). Макс. доля массы брони: 100%.
 
@@ -208,6 +212,31 @@ Skynet Core — центральный ИИ Скайнет; основное в�
 - [Skynet Central Core | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Skynet_Central_Core) — объект с мейнфреймом Skynet; Чайенн-Маунтин (SAC-NORAD); варианты по таймлайнам (Навахо/Небраска/Колорадо+СФ/Гриффитская обсерватория); гипотеза холодного синтеза; оборона сериями 800 + HK + фазированные плазменные пушки + T-1000000; появления T2 3-D → Resistance (проверено 2026-11-06 через web.archive.org)
 - [Skynet (Terminator) — Wikipedia](https://en.wikipedia.org/wiki/Skynet_(Terminator)) — artificial neural network-based conscious group mind, AGI; создана Cyberdyne Systems для SAC-NORAD; самоосознание → ядерный ответ = Судный день; машинное обозначение T-5000 (Genisys); первое появление T1 (1984), последнее T: Resistance (2019) (проверено 2026-11-06)
 - [Skynet — Speculative Identities](https://www.speculativeidentities.com/research/skynet) — Skynet goes online и самоосознаётся 29 августа 1997; цифровая оборонная сеть Cyberdyne Systems для контроля ядерного арсенала США (проверено 2026-11-06)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_halve`](../../результаты/модели/skynet_core/реальная реализация/halve/_index.md)
+  - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/skynet_core/реальная реализация/kondensatory_keramicheskie/_index.md)
+  - [`izdelie_sic_mosfet`](../../результаты/модели/skynet_core/реальная реализация/sic_mosfet/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/skynet_core/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_loop_heat_pipe`](../../результаты/модели/skynet_core/реальная реализация/loop_heat_pipe/_index.md)
+  - [`izdelie_kapillyarnaya_teplovaya_trubka`](../../результаты/модели/skynet_core/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md)
+  - [`izdelie_mikrokanalnye_ohlazhdayuschie_plastiny`](../../результаты/модели/skynet_core/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/skynet_core/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/skynet_core/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/skynet_core/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

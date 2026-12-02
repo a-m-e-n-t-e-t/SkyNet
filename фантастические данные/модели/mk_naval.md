@@ -139,7 +139,11 @@ MK-Naval — надводный корабль-охотник; винт; пла�
 - система_питания
 - система_передвижения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 4 (§11.6). Макс. доля массы брони: 30%.
 
@@ -158,6 +162,34 @@ MK-Naval — надводный корабль-охотник; винт; пла�
 - [HK-Hydrofoil | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/HK-Hydrofoil) — Cyberdyne Systems C Series Autonomous Submersible Hydroplane («Sea HK», Skynet 2.0): гибрид канонерки/подлодки/глиссера, 2 башенные лазерные пушки + торпеды/водомёты, релейная сеть связи, группы 6+, атака «стаей пираний»; The Terminator RPG (проверено 2026-11-06)
 - [Sea Scorpion | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Sea_Scorpion) — китайская автономная патрульная мина, апгрейд Skynet; катамаран, торпедный аппарат + пулемёт/лазерный целеуказатель (речные), солнце+волны, сенсор до 1 км, арьергард при T-500; The Terminator RPG: Resist! (проверено 2026-11-06 через web.archive.org)
 - [Category:Submarines | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Category:Submarines) — полный список подводных машин франшизы (10 позиций, без «MK» и надводных кораблей-охотников); проверено 2026-11-06 (#714)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/mk_naval/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md)
+  - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
+  - [`izdelie_metalinza`](../../результаты/модели/mk_naval/реальная реализация/metalinza/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/mk_naval/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/mk_naval/реальная реализация/lidar_robosense_ac1/_index.md)
+  - [`izdelie_hasel`](../../результаты/модели/mk_naval/реальная реализация/hasel/_index.md)
+  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/mk_naval/реальная реализация/povorotnoe_uplotnenie/_index.md)
+  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/mk_naval/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/mk_naval/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/mk_naval/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/mk_naval/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

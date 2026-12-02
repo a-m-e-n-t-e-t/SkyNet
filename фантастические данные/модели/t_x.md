@@ -189,7 +189,11 @@ T-X (T-Xa) — гибрид: эндоскелет T-900 покрыт мимет�
 - система_питания
 - система_передвижения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 3 (§11.6). Макс. доля массы брони: 30%.
 
@@ -253,6 +257,37 @@ graph TD
     TX --> t_x_ткань_кожа
     end
 ```
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_halve`](../../результаты/модели/t_x/реальная реализация/halve/_index.md)
+  - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md)
+  - [`izdelie_sic_mosfet`](../../результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/t_x/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/t_x/реальная реализация/superkondensatory/_index.md)
+  - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
+  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
+  - [`izdelie_metalinza`](../../результаты/модели/t_x/реальная реализация/metalinza/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/t_x/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/t_x/реальная реализация/lidar_robosense_ac1/_index.md)
+  - [`izdelie_hasel`](../../результаты/модели/t_x/реальная реализация/hasel/_index.md)
+  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/t_x/реальная реализация/povorotnoe_uplotnenie/_index.md)
+  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/t_x/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/t_x/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t_x/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t_x/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 

@@ -137,7 +137,11 @@ Skynet Defense Grid — глобальная сеть обороны; интег
 - система_связи
 - система_охлаждения
 
-## Многослойная броня (§11.6)
+## Физические параметры (канон)
+
+Канонные физические параметры в базе не зафиксированы (поле `физика_канон` пусто) — заполнить при верификации канона. Боевые параметры — `тактико_технические_характеристики` front matter.
+
+## Многослойная броня
 
 Минимум слоёв по типу: 5 (§11.6). Макс. доля массы брони: 100%.
 
@@ -208,6 +212,31 @@ Skynet Defense Grid — глобальная сеть обороны; интег
 - [Final Offensive against Skynet | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Final_Offensive_against_Skynet) — финальное наступление 2029: состав defense grid (T-800, HK-Aerial/Tank/Drone, rocket batteries, T-47, Scout Drones); Колорадская (Чайенн-Маунтин, Central Core) и Калифорнийская (LA, TDE) операции; перепрограммированный HK-Tank уничтожил ракетные батареи; 124-я дивизия и ядро; Риз и T-800 отправлены в прошлое (проверено 2026-11-06 через web.archive.org)
 - [Skynet (Terminator) — Wikipedia](https://en.wikipedia.org/wiki/Skynet_(Terminator)) — «the human resistance eventually destroyed Skynet's defense grid in 2029»; «Defense network computers» (Риз, T1); SAC-NORAD/Cyberdyne (оригинальный таймлайн); CRS и Global Digital Defense Network (T3-таймлайн, генерал Брюстер); самоосознание 29.08.1997 02:14 EDT; децентрализация в тысячи серверов (проверено 2026-11-06)
 - [What was Skynet's "defense grid"? — SciFi StackExchange](https://scifi.stackexchange.com/questions/44962/what-was-skynets-defense-grid) — разбор термина: физические укрепления вокруг штаб-квартиры Skynet — турели, автоматические пушки, плазменные пушки, роботы, ракетные батареи; прорыв Сопротивления к TDE и подрыв объекта (проверено 2026-11-06)
+
+## Реализации
+
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_halve`](../../результаты/модели/skynet_defense_grid/реальная реализация/halve/_index.md)
+  - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/skynet_defense_grid/реальная реализация/kondensatory_keramicheskie/_index.md)
+  - [`izdelie_sic_mosfet`](../../результаты/модели/skynet_defense_grid/реальная реализация/sic_mosfet/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/skynet_defense_grid/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_loop_heat_pipe`](../../результаты/модели/skynet_defense_grid/реальная реализация/loop_heat_pipe/_index.md)
+  - [`izdelie_kapillyarnaya_teplovaya_trubka`](../../результаты/модели/skynet_defense_grid/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md)
+  - [`izdelie_mikrokanalnye_ohlazhdayuschie_plastiny`](../../результаты/модели/skynet_defense_grid/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md)
+  - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/skynet_defense_grid/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/skynet_defense_grid/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
+  - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/skynet_defense_grid/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- ИИ-улучшенные реализации не зафиксированы.
+
+## Уязвимости
+
+Канонные уязвимости модели в базе не зафиксированы — заполнить при верификации канона (источник — произведения, поле `произведения` front matter).
+
+## Связи с другими моделями
+
+Связи (поле `relations`) не зафиксированы: предшественник, преемник, вариация и гибриды отсутствуют.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 
