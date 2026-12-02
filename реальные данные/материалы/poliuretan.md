@@ -159,15 +159,15 @@ id: material_poliuretan
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
-    тип: 'веб_поиск'
+    тип: веб_поиск
     разбор: 'веб-верификация'
-    url: 'https://www.lookpolymers.com/polymer_Overview-of-materials-for-Thermoset-Polyurethane-Elastomer-Unreinforced.php'
-    проверено: '2026-11-06'
+    url: 'https://en.wikipedia.org/wiki/Polyurethane'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # poliuretan
 

@@ -119,15 +119,15 @@ id: material_etfe
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
-    тип: 'веб_поиск'
+    тип: веб_поиск
     разбор: 'веб-верификация'
-    url: 'https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/high-temperature-resistant-thermoplastics/etfe-ethylene-tetrafluoroethylene'
-    проверено: '2026-11-06'
+    url: 'https://en.wikipedia.org/wiki/Polyethylene_tetrafluoroethylene'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # etfe
 
