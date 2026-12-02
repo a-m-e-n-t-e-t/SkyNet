@@ -73,6 +73,8 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
     SINGONII,
+    SREDY_DETAILNO,
+    SREDY_HIMSTOIKOSTI,
     TIPY_MODELEI,
     VARIANTY_STRUKTUR,
     ZONY_IZDELI,
@@ -418,6 +420,84 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                     errors.append(f"{tag}: экономика варианта {v.get('id')!r} — блок "
                                   "(цена_usd_kg/форма_поставки/условия_цены), "
                                   f"а не значение: {str(eco)[:60]!r}")
+                # v10.3 (директива пользователя 2026-12-02): химическая_стойкость —
+                # значения полей ТОЛЬКО ЧИСЛА 0–5; текстовые оценки («высокая» и
+                # т.п., v10.1–v10.2) — ошибка. null/отсутствие = не_определён.
+                chem = v.get("химическая_стойкость")
+                if chem is not None:
+                    vid_var = v.get("id")
+                    if not isinstance(chem, dict):
+                        errors.append(f"{tag}: химическая_стойкость варианта "
+                                      f"{vid_var!r} — блок 9 сред + (опц.) "
+                                      "среды_детально, а не значение: "
+                                      f"{str(chem)[:60]!r}")
+                    else:
+                        for sreda, val in chem.items():
+                            if sreda == "скорость_коррозии_мм_год":
+                                if val is not None and (isinstance(val, bool)
+                                                        or not isinstance(val, (int, float))):
+                                    errors.append(
+                                        f"{tag}: химическая_стойкость."
+                                        f"скорость_коррозии_мм_год = {val!r} — "
+                                        "число или null (v10.3)")
+                                continue
+                            if sreda == "среды_детально":
+                                if isinstance(val, dict):
+                                    for sreda_d, entry in val.items():
+                                        if sreda_d not in SREDY_DETAILNO:
+                                            errors.append(
+                                                f"{tag}: среды_детально.{sreda_d!r} "
+                                                "не входит в канонический энум "
+                                                "SREDY_DETAILNO (v10.3 — сначала "
+                                                "расширьте энум в konstanty.py)")
+                                        if not isinstance(entry, dict):
+                                            errors.append(
+                                                f"{tag}: среды_детально.{sreda_d} — "
+                                                "блок (оценка/…), а не значение")
+                                            continue
+                                        o = entry.get("оценка")
+                                        if isinstance(o, bool) or not isinstance(o, int) \
+                                                or not 0 <= o <= 5:
+                                            errors.append(
+                                                f"{tag}: среды_детально.{sreda_d}."
+                                                f"оценка = {o!r} — ЧИСЛО 0–5 "
+                                                "(v10.3, директива: текст "
+                                                "запрещён)")
+                                        for fld_n in ("концентрация_pct",
+                                                      "температура_C",
+                                                      "изменение_массы_pct",
+                                                      "сохранение_прочности_pct"):
+                                            val_n = entry.get(fld_n)
+                                            if val_n is not None and (
+                                                    isinstance(val_n, bool)
+                                                    or not isinstance(val_n, (int, float))):
+                                                errors.append(
+                                                    f"{tag}: среды_детально."
+                                                    f"{sreda_d}.{fld_n} = {val_n!r}"
+                                                    " — число или null (v10.3)")
+                                continue
+                            if sreda not in SREDY_HIMSTOIKOSTI:
+                                errors.append(
+                                    f"{tag}: химическая_стойкость.{sreda!r} — "
+                                    "неизвестная среда (enum 9: вода_и_влажность|"
+                                    "кислоты|щёлочи|солевой_туман|"
+                                    "растворители_и_топливо|"
+                                    "высокотемпературное_окисление|уф_излучение|"
+                                    "радиация|биоповреждения)")
+                                continue
+                            if val is None:
+                                continue  # null = не_определён — допустимо
+                            if isinstance(val, bool) or not isinstance(val, int):
+                                errors.append(
+                                    f"{tag}: химическая_стойкость.{sreda} = "
+                                    f"{val!r} — ДОЛЖНО БЫТЬ ЧИСЛОМ 0–5 (v10.3, "
+                                    "директива пользователя: текстовые оценки "
+                                    "запрещены; миграция: высокая→4, средняя→3, "
+                                    "низкая→1, нестойкий→0, не_определён→null)")
+                            elif not 0 <= val <= 5:
+                                errors.append(
+                                    f"{tag}: химическая_стойкость.{sreda} = {val} "
+                                    "вне диапазона 0–5 (v10.3)")
             if len({str(v.get("id")) for v in sv}) != len(sv):
                 errors.append(f"{tag}: id вариантов структурных_вариантов не уникальны")
             # моно↔поли (алгоритм 01, Этап 2): пара ВЗАИМНАЯ — при любом из вариантов
