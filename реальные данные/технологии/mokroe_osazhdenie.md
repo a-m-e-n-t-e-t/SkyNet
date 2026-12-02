@@ -71,6 +71,29 @@ id: tekhnologia_mokroe_osazhdenie
 |---|---|---|---|
 | тип узла | технология | — | canon |
 
+## Входные ресурсы
+
+Золи/растворы прекурсоров, подложки, центрифуга/погружные ванны, печь.
+
+## Операции
+
+1. Приготовление золя (пептизация, старение).
+2. Нанесение (спин/дип/полив).
+3. Гелеобразование и сушка.
+4. Термообработка (кристаллизация, спекание).
+
+## Выходной результат
+
+Плёнки/покрытия оксидов (YSZ, MgO, TiO₂) толщиной от 100 нм; трещины при быстрой сушке — дефект.
+
+## Оборудование
+
+(Ссылки на изделия добавляются после связывания)
+
+## Ограничения и допуски
+
+Режимы сушки/отжига — `дополнительные.допуски` front matter.
+
 ## Источники
 
 - Niazmand M. et al. «Effect of dip coating parameters on microstructure and thickness of 8YSZ electrolyte coated on NiO–YSZ by sol-gel process for SOFCs applications» // Ceramics International (2022) — https://www.sciencedirect.com/science/article/abs/pii/S0272884222005508

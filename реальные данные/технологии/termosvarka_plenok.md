@@ -57,6 +57,16 @@ id: tekhnologia_termosvarka_plenok
 |---|---|---|---|
 | тип узла | технология | — | canon |
 
+## Оборудование
+
+(Ссылки на изделия добавляются после связывания)
+
+## Альтернативные технологии
+
+- Ультразвуковая сварка — быстрые циклы, точечная.
+- Клеевое соединение — разнородные материалы.
+- Радиочастотная сварка — полярные полимеры.
+
 ## Источники
 
 - Mitchell et al., An Easy-to-Implement Toolkit to Create Versatile and High-Performance HASEL Actuators (CNC heat sealing machine, BOPP 18 µm): https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077 (проверено 2026-11-10)

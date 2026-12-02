@@ -58,6 +58,16 @@ id: tekhnologia_pletenie_opletki
 |---|---|---|---|
 | тип узла | технология | — | canon |
 
+## Оборудование
+
+(Ссылки на изделия добавляются после связывания)
+
+## Альтернативные технологии
+
+- Обмотка лентой — проще, жёстче на изгиб.
+- Навивка проволоки — пружинность.
+- Экструдированная оболочка — сплошная защита.
+
 ## Источники
 
 - Kortman V.G. et al., Encoding complex deformation profiles in McKibben artificial muscles, Materials & Design (Elsevier, 2025) — процесс локального управления углом плетения: https://www.sciencedirect.com/science/article/pii/S0264127525016090 (проверено 2026-11-10)
