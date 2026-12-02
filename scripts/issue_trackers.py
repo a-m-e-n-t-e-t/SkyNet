@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """SkyNet — генератор отчётов для постоянных трекер-issues базы знаний.
 
-Шесть трекеров (метка «трекер», создаются и обновляются воркфлоу
+Восемь трекеров (метка «трекер», создаются и обновляются воркфлоу
 .github/workflows/issue-trackers.yml, см. scripts/sync_issue_trackers.sh):
 
   0  Конфликты между файлами      — дубликаты id, id↔имя файла, родитель↔дочерние,
@@ -20,6 +20,12 @@
                                     формат v10/v11, физика v6, обязательные поля,
                                     ИИ-производные §12.7, enum, плейсхолдеры),
                                     объёмы и порядок устранения (lint_backlog.py)
+  6  Свежесть                      — даты файлов: шаблоны → скрипты-потребители →
+                                    воркфлоу → карточки (R7/R11/R12)
+  7  Соответствие шаблонам        — сверка карточек с шаблоном зоны: ключи
+                                    front matter (обязательные/условные), поля
+                                    вне схемы (v9-наследие), разделы тела,
+                                    версия схемы
 
 Использование:
   python3 scripts/issue_trackers.py --list              # перечень трекеров
@@ -1395,6 +1401,359 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
     return "\n".join(parts)[:GITHUB_LIMIT]
 
 
+# ═════════════════════════ ТРЕКЕР 7 — соответствие шаблонам ═════════════════════════
+# Зона → шаблон для сверки (синхронизировано с check_cards.ZONY_PLANO/ZONY_IZDELI;
+# вложенные части/сборки изделий — плоский формат v9, отдельного шаблона нет).
+SHABLONY_SOOTVETSTVIYA = {
+    "реальные данные/материалы": "шаблон_материала.md",
+    "реальные данные/изделия": "шаблон_изделия.md",
+    "реальные данные/технологии": "шаблон_технологии.md",
+    "реальные данные/стандарты": "шаблон_стандарта.md",
+    "реальные данные/исследовательские_группы": "шаблон_исследовательской_группы.md",
+    "фантастические данные/материалы": "шаблон_фантастического_материала.md",
+    "фантастические данные/произведения": "шаблон_произведения.md",
+    "работа и и/материалы": "шаблон_ии_улучшения.md",
+    "работа и и/технологии": "шаблон_ии_улучшения.md",
+    "работа и и/изделия": "шаблон_ии_улучшения.md",
+    "результаты/модели": "шаблон_реализации_модели.md",
+}
+RE_OBYAZATELNO_USLOVNO = re.compile(
+    r"обязательно[^\n]{0,40}?(?:при|если)", re.IGNORECASE)
+
+
+def razbor_shablona(put: pathlib.Path) -> dict:
+    """Шаблон → ключи front matter, обязательность, разделы тела, версия схемы.
+
+    Обязательные поля помечены в шаблоне комментарием «# →»; условные —
+    «# → … обязательно при/если …» (обязательность зависит от данных карточки).
+    """
+    lines = put.read_text(encoding="utf-8").splitlines()
+    try:
+        close = next(i for i in range(1, len(lines)) if lines[i].strip() == "---")
+    except StopIteration:
+        return {"ключи": set(), "обязательные": set(), "условные": set(),
+                "разделы": [], "версия_схемы": None}
+    fm_lines = lines[1:close]
+    klavishi, objazatelnye, uslovnye = set(), set(), set()
+    for ln in fm_lines:
+        m = re.match(r"^([^\s#][^:]*):", ln)
+        if not m:
+            continue
+        k = m.group(1).strip()
+        klavishi.add(k)
+        if "# →" in ln:
+            if RE_OBYAZATELNO_USLOVNO.search(ln):
+                uslovnye.add(k)
+            else:
+                objazatelnye.add(k)
+    try:
+        fm = yaml.safe_load("\n".join(fm_lines)) or {}
+    except yaml.YAMLError:
+        fm = {}
+    meta = fm.get("метаданные")
+    versiya = meta.get("версия_схемы") if isinstance(meta, dict) else None
+    razdely = []
+    for ln in lines[close + 1:]:
+        m = re.match(r"^##\s+(.+?)\s*$", ln)
+        if m:
+            n = m.group(1)
+            razdely.append("Чек-лист" if n.lower().startswith("чек-лист") else n)
+    return {"ключи": klavishi, "обязательные": objazatelnye, "условные": uslovnye,
+            "разделы": razdely, "версия_схемы": versiya}
+
+
+def _razdely_tela(text: str) -> list[str]:
+    """Заголовки «## …» Markdown-тела карточки («Чек-лист …» → «Чек-лист»)."""
+    lines = text.splitlines()
+    try:
+        close = next(i for i in range(1, len(lines)) if lines[i].strip() == "---")
+    except (StopIteration, IndexError):
+        return []
+    out = []
+    for ln in lines[close + 1:]:
+        m = re.match(r"^##\s+(.+?)\s*$", ln)
+        if m:
+            n = m.group(1)
+            out.append("Чек-лист" if n.lower().startswith("чек-лист") else n)
+    return out
+
+
+def _ssylki_bom(b: Baza) -> dict[str, set[str]]:
+    """Стем материала → множество вариант_id из оптимальная_структура BOM.
+
+    Основа условия P062: применения_структур обязательна, когда материал
+    используется в изделиях с ≥2 разными оптимальными вариантами.
+    """
+    karta: dict[str, set[str]] = defaultdict(set)
+
+    def obhod(node):
+        if isinstance(node, dict):
+            opt = node.get("оптимальная_структура")
+            mat = node.get("материал")
+            if isinstance(opt, dict) and mat and opt.get("вариант_id"):
+                stem = sm.resolve_alias(sm.ref_to_stem(mat))
+                karta[stem].add(str(opt["вариант_id"]))
+            for v in node.values():
+                obhod(v)
+        elif isinstance(node, list):
+            for it in node:
+                obhod(it)
+
+    for c in b.cards:
+        if c["тип"] in TIPY_UZLOV:
+            obhod(c["fm"])
+    return karta
+
+
+def build_7(b: Baza, root: pathlib.Path) -> str:
+    """Тело Трекера 7: соответствие карточек шаблонам v10/v11."""
+    zagolovok = ("Трекер 7 — соответствие карточек шаблонам: ключи front matter, "
+                 "поля вне схемы, разделы тела, версия схемы")
+    parts = [shapka(7, "shablony", zagolovok, PRAVILA)]
+
+    shablony = {}
+    for zona, imja in SHABLONY_SOOTVETSTVIYA.items():
+        put = root / "шаблоны" / imja
+        if put.exists():
+            shablony[zona] = razbor_shablona(put)
+    bom_ssilki = _ssylki_bom(b)
+
+    # ── проход по карточкам ──
+    # zona → статистика
+    st = defaultdict(lambda: {"карт": 0, "вне_сверки": 0, "нет_обяз": 0, "нет_усл": 0,
+                              "вне_шаблона": 0, "нет_версии": 0, "верс_дрейф": 0,
+                              "покрытие": [], "нет_разделов": Counter(),
+                              "поля_вне": Counter(), "детали": []})
+    for c in b.cards:
+        zona = c["zone"]
+        if zona not in shablony:
+            continue
+        sh = shablony[zona]
+        # вложенные части/сборки изделий — плоский формат v9, без шаблона
+        if zona == "реальные данные/изделия" and c["тип"] in ("часть", "сборка"):
+            st[zona]["вне_сверки"] += 1
+            continue
+        s = st[zona]
+        s["карт"] += 1
+        try:
+            text = c["path"].read_text(encoding="utf-8")
+        except OSError:
+            continue
+        fm = c["fm"]
+        karty_kl = set(map(str, fm.keys()))
+
+        # обёртки §12.7 (работа и и/) = поля обёртки + полная карточка предка:
+        # ожидаемые ключи — объединение с шаблоном типа предка
+        sh_tip_predka = None
+        if zona.startswith("работа и и/"):
+            tip_predka = str(fm.get("тип") or "")
+            imja_tipa = {"материал": "шаблон_материала.md",
+                         "изделие": "шаблон_изделия.md",
+                         "технология": "шаблон_технологии.md"}.get(tip_predka)
+            if imja_tipa:
+                put_tipa = root / "шаблоны" / imja_tipa
+                if put_tipa.exists():
+                    sh_tip_predka = razbor_shablona(put_tipa)
+        ozhidaemye = set(sh["ключи"])
+        if sh_tip_predka:
+            ozhidaemye |= sh_tip_predka["ключи"]
+
+        net_ob = sh["обязательные"] - karty_kl
+        # условные: обязательность по данным карточки
+        net_ucl: set[str] = set()
+        if zona == "реальные данные/материалы":
+            sv = fm.get("структурные_варианты") or []
+            sush = [v for v in sv if isinstance(v, dict) and str(v.get("существует")) == "да"]
+            if "сравнение_структур" in sh["условные"] and "сравнение_структур" not in karty_kl \
+                    and len(sush) >= 2:
+                net_ucl.add("сравнение_структур")
+            if "применения_структур" in sh["условные"] and "применения_структур" not in karty_kl:
+                stem = sm.resolve_alias(sm.ref_to_stem(fm.get("id") or c["path"].stem))
+                if len(bom_ssilki.get(stem, set())) >= 2:
+                    net_ucl.add("применения_структур")
+
+        lish = karty_kl - ozhidaemye
+        razdely = _razdely_tela(text)
+        net_razd = [r for r in sh["разделы"] if r not in razdely]
+        s["покрытие"].append((len(sh["разделы"]) - len(net_razd)) / max(1, len(sh["разделы"])))
+        for r in net_razd:
+            s["нет_разделов"][r] += 1
+        for k in lish:
+            s["поля_вне"][k] += 1
+
+        meta = fm.get("метаданные")
+        vers = meta.get("версия_схемы") if isinstance(meta, dict) else None
+        vers_probl = None
+        if vers in (None, "", "None"):
+            vers_probl = "нет"
+            s["нет_версии"] += 1
+        elif sh["версия_схемы"] not in (None, "", "None") \
+                and str(vers) != str(sh["версия_схемы"]):
+            vers_probl = str(vers)
+            s["верс_дрейф"] += 1
+
+        # базовые (всегда) и факультативные (только v9-наследие) поля
+        sledy = []
+        if net_ob:
+            sledy.append("нет обязательных: " + ", ".join(sorted(net_ob)))
+            s["нет_обяз"] += 1
+        if net_ucl:
+            sledy.append("нет условных (условие выполнено): " + ", ".join(sorted(net_ucl)))
+            s["нет_усл"] += 1
+        if lish:
+            s["вне_шаблона"] += 1
+        if vers_probl:
+            sledy.append(f"версия_схемы: {vers_probl}")
+        if sledy:
+            s["детали"].append((c["rel"], "; ".join(sledy)))
+
+    # ── сводка ──
+    parts.append("## Сводка\n")
+    rows = []
+    for zona in sorted(st):
+        s = st[zona]
+        if s["карт"] == 0 and s["вне_сверки"] == 0:
+            continue
+        pokr = (sum(s["покрытие"]) / len(s["покрытие"])) if s["покрытие"] else 0.0
+        rows.append([
+            zona.replace("реальные данные/", "рд/").replace("фантастические данные/", "фд/")
+                .replace("результаты/", "рез/").replace("работа и и/", "ии/"),
+            s["карт"] + s["вне_сверки"],
+            s["карт"] or "—",
+            s["нет_обяз"] or "—",
+            s["нет_усл"] or "—",
+            s["вне_шаблона"] or "—",
+            f"{pokr:.0%}",
+            (s["нет_версии"] + s["верс_дрейф"]) or "—",
+        ])
+    parts.append(table(
+        ["Зона", "Карточек", "Сверено", "Нет обяз. полей", "Нет усл. полей",
+         "Поля вне шаблона", "Покрытие разделами", "Версия схемы"], rows))
+    parts.append("")
+    chasti = st.get("реальные данные/изделия", {}).get("вне_сверки", 0)
+    if chasti:
+        parts.append(f"Вне сверки: **{chasti}** вложенных карточек частей/сборок "
+                     "(плоский формат v9 — отдельного шаблона части нет, сверка "
+                     "ключей неприменима).\n")
+
+    # ── 1. обязательные поля ──
+    parts.append("## 1. Обязательные поля шаблона (отсутствуют)\n")
+    vsgo_ob = sum(s["нет_обяз"] for s in st.values())
+    det = []
+    for zona in sorted(st):
+        for rel, sl in st[zona]["детали"]:
+            if "нет обязательных" in sl:
+                det.append(f"`{rel}` — {sl}")
+    parts.append(f"Карточек без обязательных полей: **{vsgo_ob}**.\n")
+    if det:
+        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
+        if len(det) > TOP:
+            parts.append(f"- … ещё {len(det) - TOP} (полный разбор — по запросу в комментариях)")
+    else:
+        parts.append("Все свёрнутые карточки содержат обязательные поля шаблона.")
+    parts.append("")
+
+    # ── 2. условные поля ──
+    parts.append("## 2. Условные поля (обязательность зависит от данных)\n")
+    vsgo_ucl = sum(s["нет_усл"] for s in st.values())
+    det = []
+    for zona in sorted(st):
+        for rel, sl in st[zona]["детали"]:
+            if "нет условных" in sl:
+                det.append(f"`{rel}` — {sl}")
+    parts.append(f"Карточек с выполненным условием, но без поля: **{vsgo_ucl}**. "
+                 "Условия: `сравнение_структур` — ≥2 промышленно доступных варианта "
+                 "(существует: да); `применения_структур` — ≥2 разных оптимальных "
+                 "варианта материала в BOM изделий (P062).\n")
+    if det:
+        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
+        if len(det) > TOP:
+            parts.append(f"- … ещё {len(det) - TOP}")
+    else:
+        parts.append("Условные поля на месте у всех свёрнутых карточек.")
+    parts.append("")
+
+    # ── 3. поля вне шаблона ──
+    parts.append("## 3. Поля вне шаблона (дрейф схемы, наследие v9)\n")
+    det = []
+    for zona in sorted(st):
+        s = st[zona]
+        if s["поля_вне"]:
+            spisok = ", ".join(f"`{k}` ({n})" for k, n in s["поля_вне"].most_common(12))
+            det.append(f"- **{zona}** ({s['вне_шаблона']} карточек): {spisok}")
+    parts.append("Шаблон декларирует «опциональные поля не указываются вовсе» — "
+                 "поля, которых нет в шаблоне зоны, это дрейф схемы (преимущественно "
+                 "v9-наследие до миграции на v10.1/v11). Для обёрток §12.7 "
+                 "(работа и и/) ожидаемое множество — объединение шаблона обёртки и "
+                 "шаблона типа предка.\n")
+    if det:
+        parts.extend(det)
+    else:
+        parts.append("Лишних полей нет.")
+    parts.append("")
+
+    # ── 4. разделы тела ──
+    parts.append("## 4. Разделы тела карточки (покрытие шаблоном)\n")
+    det = []
+    for zona in sorted(st):
+        s = st[zona]
+        if not s["покрытие"]:
+            continue
+        pokr = sum(s["покрытие"]) / len(s["покрытие"])
+        chast = ""
+        if s["нет_разделов"]:
+            chast = "; чаще всего нет: " + ", ".join(
+                f"«{r}» ({n})" for r, n in s["нет_разделов"].most_common(6))
+        det.append(f"- **{zona}**: покрытие {pokr:.0%}{chast}")
+    parts.extend(det)
+    parts.append("")
+    parts.append("Разделы — каркас повествования по шаблону; фактические данные "
+                 "всё равно лежат в front matter (F26), поэтому отсутствие раздела "
+                 "не ошибка данных, а долг текстовой части карточки.")
+    parts.append("")
+
+    # ── 5. версия схемы ──
+    parts.append("## 5. Версия схемы (метаданные.версия_схемы)\n")
+    vsgo_v = sum(s["нет_версии"] + s["верс_дрейф"] for s in st.values())
+    det = []
+    for zona in sorted(st):
+        for rel, sl in st[zona]["детали"]:
+            if "версия_схемы" in sl:
+                det.append(f"`{rel}` — {sl}")
+    versii = {z: sh["версия_схемы"] for z, sh in shablony.items()}
+    parts.append("Ожидается: " + "; ".join(
+        f"{z.replace('реальные данные/', 'рд/').replace('результаты/', 'рез/')} — "
+        f"{v}" for z, v in versii.items() if v is not None) + ".\n")
+    parts.append(f"Карточек с расхождением версии: **{vsgo_v}**.\n")
+    if det:
+        parts.append("\n".join(f"- {d}" for d in det[:TOP]))
+        if len(det) > TOP:
+            parts.append(f"- … ещё {len(det) - TOP}")
+    else:
+        parts.append("Версии схем соответствуют шаблонам.")
+    parts.append("")
+
+    # ── конвейер ──
+    parts.append("## Конвейер\n")
+    parts.append("- `шаблоны/` — единственный источник структуры карточек "
+                 "(validate_templates.py проверяет сами шаблоны);\n"
+                 "- этот трекер сверяет **карточки** с шаблоном своей зоны: ключи "
+                 "front matter, условная обязательность, разделы тела, версия "
+                 "схемы;\n"
+                 "- `check_cards.py` (Трекер 5) — формат и семантика значений; "
+                 "структурное соответствие шаблону — здесь;\n"
+                 "- миграция v9 → v10.1: поля-наследие (`основные`, "
+                 "`кристаллическая_структура`, `оптимальная_структура`, …) "
+                 "переносятся в `структурные_варианты` по "
+                 "`алгоритмы/01_алгоритм_материала.md` (Этап 2);\n"
+                 "- копии реализаций (результаты/модели/**) приводятся к шаблону "
+                 "перегенерацией, оригиналы — редактированием;\n"
+                 "- `issue-trackers.yml` — обновляет это тело (пуш карточек в "
+                 "main, понедельник 06:00 UTC, ручной запуск).")
+    parts.append("")
+    return "\n".join(parts)[:GITHUB_LIMIT]
+
+
 # ═════════════════════════ реестр и CLI ═════════════════════════
 TRACKERY = {
     0: {"slug": "konflikty",
@@ -1418,6 +1777,9 @@ TRACKERY = {
     6: {"slug": "svezhost",
         "title": "Трекер 6 — Свежесть: шаблоны → скрипты → воркфлоу → карточки",
         "build": build_6},
+    7: {"slug": "shablony",
+        "title": "Трекер 7 — Соответствие карточек шаблонам",
+        "build": build_7},
 }
 
 
