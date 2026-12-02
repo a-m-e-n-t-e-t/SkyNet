@@ -143,6 +143,11 @@ scaling_type: количественный
 - `steel_1045` (форма: точёный корпус) → [`steel_1045`](../../../материалы/steel_1045.md)
 - `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 
+## Используемые технологии
+
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: flat-face_couplings_iso_16028_flat_face_korpus_gnezdo, flat-face_couplings_iso_16028_flat_face_shtucer_papa
+
 ## Принцип работы
 
 Быстроразъёмные муфты ISO 16028 с плоским торцом (flat-face, класс Parker FEM/IF): назначение и принцип — см. карточки частей; состав подтверждён

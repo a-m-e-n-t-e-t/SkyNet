@@ -196,6 +196,13 @@ BLDC-двигатель (бесколлекторный двигатель с п
 - `fr4` (форма: дисковая плата) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: точёные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: bldc_datchiki_holla
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: bldc_korpus_podshipniki
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: bldc_stator_s_obmotkami
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: bldc_rotor_s_magnitami
+
 ## Принцип работы
 
 BLDC-двигатель (бесколлекторный двигатель с постоянными магнитами): назначение и принцип — см. карточки частей; состав подтверждён

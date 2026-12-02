@@ -230,6 +230,15 @@ scaling_type: количественный
 - `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: eo_ir_kamera_eo_kanal_4k
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: eo_ir_kamera_teplvizionnyi_kanal
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: eo_ir_kamera_korpus
+- [`dc_magnetron_sputtering`](../../../технологии/dc_magnetron_sputtering.md) — части: eo_ir_kamera_teplvizionnyi_kanal
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: eo_ir_kamera_korpus
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: eo_ir_kamera_modul_datchikov, eo_ir_kamera_processornyi_blok
+
 ## Принцип работы
 
 Двухканальная EO/IR-камера для БпЛА (видимый + ИК канал без собственного подвеса; прямой аналог — Teledyne FLIR Duo Pro R, 325–375 г): назначение и принцип — см. карточки частей; состав подтверждён

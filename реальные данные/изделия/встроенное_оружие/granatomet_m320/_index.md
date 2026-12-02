@@ -212,6 +212,15 @@ M320 Grenade Launcher Module (GLM), Heckler & Koch / Capco Inc., 40×46 мм SR.
 - `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 - `al_6061-t6` (форма: фрезерованные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: granatomet_m320_korpus
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: granatomet_m320_korpus, granatomet_m320_kronshtein_picatinny, granatomet_m320_mehanicheskiy_pritsel, granatomet_m320_usm
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: granatomet_m320_perednyaya_rukoyatka, granatomet_m320_usm
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: granatomet_m320_mehanicheskiy_pritsel
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: granatomet_m320_stvolnaya_gruppa
+- [`volochenie`](../../../технологии/volochenie.md) — части: granatomet_m320_stvolnaya_gruppa
+
 ## Принцип работы
 
 M320 Grenade Launcher Module (GLM), Heckler & Koch / Capco Inc., 40×46 мм SR: назначение и принцип — см. карточки частей; состав подтверждён

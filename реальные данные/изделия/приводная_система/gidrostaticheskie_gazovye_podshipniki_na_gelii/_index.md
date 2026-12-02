@@ -131,6 +131,11 @@ scaling_type: количественный
 - `stainless_steel_440c` (форма: точёный вал) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
 - `ss_316l` (форма: обвязка) → [`ss_316l`](../../../материалы/ss_316l.md)
 
+## Используемые технологии
+
+- [`honing_plateau_finish`](../../../технологии/honing_plateau_finish.md) — части: gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val, gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
+- [`lbw`](../../../технологии/lbw.md) — части: gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
+
 ## Принцип работы
 
 Газостатические подшипники на гелии (externally pressurized gas bearings): назначение и принцип — см. карточки частей; состав подтверждён

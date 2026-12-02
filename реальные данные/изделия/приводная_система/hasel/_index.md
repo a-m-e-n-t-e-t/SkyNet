@@ -172,6 +172,11 @@ HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018
 - `ionogel` (форма: гелевые слои) → [`ionogel`](../../../материалы/ionogel.md)
 - `copper` (форма: гибкий провод) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: hasel_paket_meshochkov, hasel_vysokovoltnyi_istochnik_vyvody, hasel_zhidkii_dielektrik
+- [`gidrofobnoe_pokrytie`](../../../технологии/gidrofobnoe_pokrytie.md) — части: hasel_elektrody
+
 ## Принцип работы
 
 HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018): назначение и принцип — см. карточки частей; состав подтверждён

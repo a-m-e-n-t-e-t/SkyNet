@@ -130,6 +130,12 @@ scaling_type: количественный
 - `ss_316l` (форма: фланцы/патрубки) → [`ss_316l`](../../../материалы/ss_316l.md)
 - `ss_aisi_304` (форма: обечайка) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: kompensatory_koncevye_fittingi
+- [`lbw`](../../../технологии/lbw.md) — части: kompensatory_silfonnyi_paket
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: kompensatory_zashchitnyi_kozhuh
+
 ## Принцип работы
 
 Сильфонный (диафрагменный) компенсатор — bellows expansion joint: назначение и принцип — см. карточки частей; состав подтверждён

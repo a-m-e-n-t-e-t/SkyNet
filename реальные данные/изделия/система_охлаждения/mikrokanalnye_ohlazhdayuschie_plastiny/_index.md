@@ -151,6 +151,12 @@ scaling_type: количественный
 - `copper` (форма: штампованная крышка) → [`copper`](../../../материалы/copper.md)
 - `ss_aisi_304` (форма: точёные фитинги) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
+- [`himicheskoe_travlenie_mikrokanalov`](../../../технологии/himicheskoe_travlenie_mikrokanalov.md) — части: mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
+
 ## Принцип работы
 
 Микроканальные охлаждающие пластины (cold plate с травлеными/фрезерованными микроканалами): назначение и принцип — см. карточки частей; состав подтверждён

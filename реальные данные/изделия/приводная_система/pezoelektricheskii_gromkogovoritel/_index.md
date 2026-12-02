@@ -188,6 +188,13 @@ scaling_type: количественный
 - `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 - `copper` (форма: проволока) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
+
 ## Принцип работы
 
 Пьезоэлектрический громкоговоритель/зуммер (PZT-диск на металлической мембране, класс APC/bestartech): назначение и принцип — см. карточки частей; состав подтверждён

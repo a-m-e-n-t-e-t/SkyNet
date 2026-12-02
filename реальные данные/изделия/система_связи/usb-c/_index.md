@@ -203,6 +203,11 @@ scaling_type: количественный
 - `tedlar_pet` (форма: литьё под давлением) → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
 - `stainless_steel_440c` (форма: штампованные элементы) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
 
+## Используемые технологии
+
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: usb-c_usb_c_nesushchaya_izolyaciya
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: usb-c_usb_c_krepiozh_lapy, usb-c_usb_c_metallicheskie_shell, usb-c_usb_c_yazychok_s_kontaktami
+
 ## Принцип работы
 
 Разъём USB Type-C (класс GCT USB4125/4130, 6–24 pin): назначение и принцип — см. карточки частей; состав подтверждён

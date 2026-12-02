@@ -226,6 +226,17 @@ scaling_type: количественный
 - `germanii` (форма: сферические и асферические линзы) → [`germanii`](../../../материалы/germanii.md)
 - `al_6061-t6` (форма: фрезерованные корпуса) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`almaznoe_tochenie`](../../../технологии/almaznoe_tochenie.md) — части: mwir_2_germanievyi_obyektiv
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: mwir_2_korpus
+- [`ebw`](../../../технологии/ebw.md) — части: mwir_2_kriostat_dewar
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: mwir_2_korpus
+- [`indievaya_gibridizatsiya`](../../../технологии/indievaya_gibridizatsiya.md) — части: mwir_2_fpu_insb_krt
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: mwir_2_plata_obrabotki
+- [`soglasovanie_ktr`](../../../технологии/soglasovanie_ktr.md) — части: mwir_2_kriokuler_stirlinga
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: mwir_2_kriokuler_stirlinga
+
 ## Принцип работы
 
 Охлаждаемая MWIR-камера 640×512 на ФПУ InSb/КРТ с интегральным криокулером Стирлинга (класс IDCA; аналоги: НПК «Фотоника» VM640, Teledyne FLIR Neutrino LC, Leonardo Hawk-C): назначение и принцип — см. карточки частей; состав подтверждён

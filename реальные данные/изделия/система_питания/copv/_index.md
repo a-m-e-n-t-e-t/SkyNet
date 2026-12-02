@@ -166,6 +166,12 @@ COPV Type III — композитный баллон высокого давл�
 - `carbon_fiber_composite` (форма: намотка по программе) → [`carbon_fiber_composite`](../../../материалы/carbon_fiber_composite.md)
 - `ss_316l` (форма: точёный фитинг) → [`ss_316l`](../../../материалы/ss_316l.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: copv_gorlovina_shutcer
+- [`autoclave_composite_curing`](../../../технологии/autoclave_composite_curing.md) — части: copv_uglevolokonnaya_namotka
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: copv_lainer_6061
+
 ## Принцип работы
 
 COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна): назначение и принцип — см. карточки частей; состав подтверждён

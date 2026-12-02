@@ -158,6 +158,11 @@ scaling_type: количественный
 - `demineralizovannaya_voda` (форма: дозированный заряд) → [`demineralizovannaya_voda`](../../../материалы/demineralizovannaya_voda.md)
 - `copper` (форма: штампованные заглушки) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`izgotovlenie_natrievyh_heat_trub`](../../../технологии/izgotovlenie_natrievyh_heat_trub.md) — части: kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_fitlem
+- [`lbw`](../../../технологии/lbw.md) — части: kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
+
 ## Принцип работы
 
 Капиллярная тепловая трубка (медная, вода: спечённый фитиль + рабочее тело): назначение и принцип — см. карточки частей; состав подтверждён

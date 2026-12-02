@@ -207,6 +207,15 @@ scaling_type: количественный
 - `copper` (форма: трубчатая арматура и спираль) → [`copper`](../../../материалы/copper.md)
 - `copper` (форма: вытянутые профили) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: emi-generator_emi_generator_ekranirovannyy_korpus
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: emi-generator_capacitor_bank
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: emi-generator_antenna, emi-generator_emi_generator_ekranirovannyy_korpus
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: emi-generator_source
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: emi-generator_switch
+- [`volochenie`](../../../технологии/volochenie.md) — части: emi-generator_waveguide
+
 ## Принцип работы
 
 Лабораторный/мобильный ЭМИ-генератор класса HPM-систем (референсы: AFRL THOR, Epirus Leonidas/IFPC-HPM, ВМГ-источник + рупорный излучатель): назначение и принцип — см. карточки частей; состав подтверждён

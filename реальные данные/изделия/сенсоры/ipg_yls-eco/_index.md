@@ -299,6 +299,21 @@ IPG Photonics YLS-1000-ECO — высокоэффективный иттерби
 - `fr4` (форма: платы) → [`fr4`](../../../материалы/fr4.md)
 - `ss_aisi_304` (форма: оплётка и гильзы) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Используемые технологии
+
+- [`izolirovannye_emalyu`](../../../технологии/izolirovannye_emalyu.md) — части: ipg_yls-eco_ipg_yls_eco_blok_pitaniya
+- [`lbw`](../../../технологии/lbw.md) — части: ipg_yls-eco_ipg_yls_eco_shkaf, ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: ipg_yls-eco_ipg_yls_eco_sistema_ohlazhdeniya
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
+- [`parylene_c`](../../../технологии/parylene_c.md) — части: ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: ipg_yls-eco_ipg_yls_eco_blok_pitaniya, ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
+- [`pletenie_opletki`](../../../технологии/pletenie_opletki.md) — части: ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: ipg_yls-eco_ipg_yls_eco_shkaf
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: ipg_yls-eco_ipg_yls_eco_blok_upravleniya
+- [`splavlenie_opticheskih_volokon`](../../../технологии/splavlenie_opticheskih_volokon.md) — части: ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+- [`vityagivanie_opticheskogo_volokna`](../../../технологии/vityagivanie_opticheskogo_volokna.md) — части: ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
+
 ## Принцип работы
 
 IPG Photonics YLS-1000-ECO — высокоэффективный иттербиевый волоконный лазер серии YLS-ECO (1–6 кВт, шкаф 380 кг): назначение и принцип — см. карточки частей; состав подтверждён

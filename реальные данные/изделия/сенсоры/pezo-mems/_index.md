@@ -162,6 +162,13 @@ scaling_type: количественный
 - `si` (форма: кремниевые пластины) → [`si`](../../../материалы/si.md)
 - `fr4` (форма: подложка LGA) → [`fr4`](../../../материалы/fr4.md)
 
+## Используемые технологии
+
+- [`fotolitografiya`](../../../технологии/fotolitografiya.md) — части: pezo-mems_pezo_mems_elektrody
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: pezo-mems_pezo_mems_korpus
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: pezo-mems_pezo_mems_piezostruktura_aln
+- [`reaktivnoe_ionnoe_travlenie`](../../../технологии/reaktivnoe_ionnoe_travlenie.md) — части: pezo-mems_pezo_mems_podlozhka_si
+
 ## Принцип работы
 
 Пьезо-MEMS-устройства на плёнках AlN на кремнии (CMOS-совместимый пьезо-MEMS): назначение и принцип — см. карточки частей; состав подтверждён

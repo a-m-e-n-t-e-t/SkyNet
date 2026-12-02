@@ -164,6 +164,13 @@ scaling_type: количественный
 - `ss_316l` (форма: точёный корпус) → [`ss_316l`](../../../материалы/ss_316l.md)
 - `stainless_steel_440c` (форма: точёный корпус) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: pezo-sensor_pezo_sensor_icp_predusilitel
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: pezo-sensor_pezo_sensor_korpus_316l
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: pezo-sensor_pezo_sensor_razem
+- [`mems_tehnologia`](../../../технологии/mems_tehnologia.md) — части: pezo-sensor_pezo_sensor_kvarcevyi_element
+
 ## Принцип работы
 
 Пьезоэлектрический акселерометр класса PCB Piezotronics (ICP®, кварцевый сдвиговый чувствительный элемент): назначение и принцип — см. карточки частей; состав подтверждён

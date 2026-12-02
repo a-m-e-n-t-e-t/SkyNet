@@ -196,6 +196,11 @@ SkyNet PowerBackpack — батарейный рюкзак (модульный L
 - `al_6061-t6` (форма: экструзия/фрезеровка) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: профильная рама) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: SkyNet-PowerBackpack_bms, SkyNet-PowerBackpack_cells
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: SkyNet-PowerBackpack_powerbackpack_korpus_s_termoregulirovaniem, SkyNet-PowerBackpack_powerbackpack_nesushchaya_rama
+
 ## Принцип работы
 
 SkyNet PowerBackpack — батарейный рюкзак (модульный Li-ion NMC 48 В × ~31 А·ч): назначение и принцип — см. карточки частей; состав подтверждён

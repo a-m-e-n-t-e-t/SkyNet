@@ -198,6 +198,17 @@ Thorlabs WFS40-14AR — сенсор волнового фронта Шака–
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: точёные резьбовые кольца) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: sensora_volnovogo_fronta_wfs40_matrica_cmos
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: sensora_volnovogo_fronta_wfs40_adapter_c_mount, sensora_volnovogo_fronta_wfs40_korpus
+- [`fotolitografiya_mikrooptiki`](../../../технологии/fotolitografiya_mikrooptiki.md) — части: sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: sensora_volnovogo_fronta_wfs40_korpus
+- [`ion_implantation_si`](../../../технологии/ion_implantation_si.md) — части: sensora_volnovogo_fronta_wfs40_matrica_cmos
+- [`nanesennoe_pvd-metodom`](../../../технологии/nanesennoe_pvd-metodom.md) — части: sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: sensora_volnovogo_fronta_wfs40_adapter_c_mount
+
 ## Принцип работы
 
 Thorlabs WFS40-14AR — сенсор волнового фронта Шака–Гартмана большой апертуры (КМОП-камера 4,2 Мп + микролинзовая решётка 300 мкм): назначение и принцип — см. карточки частей; состав подтверждён

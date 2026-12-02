@@ -191,6 +191,15 @@ iniVation DVS 240 — событийная камера DVS 240×180 (семей
 - `latun_c36000` (форма: точёные кольца) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 - `ss_aisi_304` (форма: оболочки разъёмов, винты) → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: dvs_dvs240_sensornyi_chip_dvs
+- [`event-driven_arhitektura`](../../../технологии/event-driven_arhitektura.md) — части: dvs_dvs240_sensornyi_chip_dvs
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: dvs_dvs240_korpus_polikarbonat
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: dvs_dvs240_razemnyi_uzel_usb
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: dvs_dvs240_plata_elektroniki_imu
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: dvs_dvs240_opticheskii_uzel_cs
+
 ## Принцип работы
 
 iniVation DVS 240 — событийная камера DVS 240×180 (семейство iniVation: DVS128, DAVIS240/346, DVXplorer): назначение и принцип — см. карточки частей; состав подтверждён

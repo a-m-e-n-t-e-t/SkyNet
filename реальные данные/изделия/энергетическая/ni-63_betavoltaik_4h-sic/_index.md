@@ -236,6 +236,13 @@ scaling_type: количественный
 - `epoksid_epon_828_teta` (форма: cast_resin_ambient_cure) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` (форма: forged_bar_ams_4928) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
+## Используемые технологии
+
+- [`cmp`](../../../технологии/cmp.md) — части: ni-63_betavoltaik_4h-sic_sic_diode, ni-63_betavoltaik_4h-sic_substrate
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: ni-63_betavoltaik_4h-sic_case
+- [`galvanika`](../../../технологии/galvanika.md) — части: ni-63_betavoltaik_4h-sic_isotope
+- [`sborka_v_termoizolyatsionnoi_opravke`](../../../технологии/sborka_v_termoizolyatsionnoi_opravke.md) — части: ni-63_betavoltaik_4h-sic_encapsulant
+
 ## Принцип работы
 
 Прямое преобразование энергии радиоактивного распада в электричество (бетавольтаический эффект). Изотоп ⁶³Ni испытывает β-распад (⁶³Ni → ⁶³Cu + e⁻ + ν̄ₑ, T½ 100.2 года); β-электроны со средней энергией 17.42 кэВ (макс. 66.7 кэВ, пробег в SiC ~20 мкм) испускаются электроосаждённой фольгой и поглощаются в объёме кристалла 4H-SiC рядом с p-n (p-i-n) переходом, создавая электронно-дырочные пары (~1.9 эВ на пару при Eg 3.26 эВ); встроенное поле перехода разделяет пары и создаёт ЭДС (Uхх до 2–6 В в каскадах Widetronix). Широкая запрещённая зона 4H-SiC обеспечивает высокое Uхх, малые обратные токи и радиационную стойкость к β-повреждениям.

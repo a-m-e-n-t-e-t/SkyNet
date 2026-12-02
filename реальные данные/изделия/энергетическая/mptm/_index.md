@@ -163,6 +163,13 @@ MPTM — модуль микрокогенерации на свободнопо
 - `ss_316l` (форма: теплообменные узлы) → [`ss_316l`](../../../материалы/ss_316l.md)
 - `stal_st3` (форма: листовой кожух) → [`stal_st3`](../../../материалы/stal_st3.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: mptm_engine
+- [`lbw`](../../../технологии/lbw.md) — части: mptm_heat_exchanger
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: mptm_korpus_s_izolyaciei
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: mptm_generator
+
 ## Принцип работы
 
 MPTM — модуль микрокогенерации на свободнопоршневом двигателе Стирлинга (референс Microgen 1 кВт): назначение и принцип — см. карточки частей; состав подтверждён

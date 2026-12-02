@@ -150,6 +150,11 @@ ADS-B приёмник (класс FlightAware Pro Stick Plus: RTL-SDR на 1090
 - `fr4` (форма: мини-плата) → [`fr4`](../../../материалы/fr4.md)
 - `al_6061-t6` (форма: экструзия) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: ads-b_priemnik_ads_b_plata_usb, ads-b_priemnik_ads_b_tuner_front_sdr
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: ads-b_priemnik_ads_b_antennyi_blok_korpus
+
 ## Принцип работы
 
 ADS-B приёмник (класс FlightAware Pro Stick Plus: RTL-SDR на 1090 МГц с полосовым фильтром): назначение и принцип — см. карточки частей; состав подтверждён

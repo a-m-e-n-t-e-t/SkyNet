@@ -182,6 +182,12 @@ scaling_type: количественный
 - `al_6061-t6` (форма: фрезерованные профильные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `copper` (форма: гибкий провод) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: dea_vysokovoltnye_vyvody
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: dea_zhestkaya_rama
+- [`gidrofobnoe_pokrytie`](../../../технологии/gidrofobnoe_pokrytie.md) — части: dea_podatlivye_elektrody
+
 ## Принцип работы
 
 Диэлектрический эластомерный актуатор (DEA): предрастянутая мембрана VHB 4910 в раме: назначение и принцип — см. карточки частей; состав подтверждён

@@ -216,6 +216,17 @@ FLIR Boson 640×512 (шаг 12 мкм, VOx) — LWIR OEM-модуль, Teledyne 
 - `al_6061-t6` (форма: фрезерованные корпусные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `becu` (форма: штампованные контакты) → [`becu`](../../../материалы/becu.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: flir_boson_640_boson_640_fpa
+- [`anodirovanie`](../../../технологии/anodirovanie.md) — части: flir_boson_640_boson_640_korpus
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: flir_boson_640_boson_640_korpus
+- [`mems_mikrobolometr`](../../../технологии/mems_mikrobolometr.md) — части: flir_boson_640_boson_640_fpa
+- [`obzhim_kontaktov`](../../../технологии/obzhim_kontaktov.md) — части: flir_boson_640_boson_640_razemy
+- [`pretsizionnoe_formovanie_ik_optiki`](../../../технологии/pretsizionnoe_formovanie_ik_optiki.md) — части: flir_boson_640_boson_640_obektiv
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: flir_boson_640_boson_640_zatvor_ffc
+- [`smd_montazh_oplavleniem`](../../../технологии/smd_montazh_oplavleniem.md) — части: flir_boson_640_boson_640_plata_obrabotki
+
 ## Принцип работы
 
 FLIR Boson 640×512 (шаг 12 мкм, VOx) — LWIR OEM-модуль, Teledyne FLIR: назначение и принцип — см. карточки частей; состав подтверждён

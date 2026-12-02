@@ -175,6 +175,11 @@ scaling_type: количественный
 - `copper` (форма: фольга) → [`copper`](../../../материалы/copper.md)
 - `fr4` (форма: листовые вставки) → [`fr4`](../../../материалы/fr4.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: polyimide_fpc_base_filmy, polyimide_fpc_coverlay, polyimide_fpc_mednye_sloi
+- [`galvanika`](../../../технологии/galvanika.md) — части: polyimide_fpc_kontakty_usiliteli
+
 ## Принцип работы
 
 Полиимидный гибкий печатный кабель (polyimide FPC): назначение и принцип — см. карточки частей; состав подтверждён

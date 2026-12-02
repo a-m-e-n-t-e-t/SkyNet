@@ -152,6 +152,12 @@ scaling_type: количественный
 - `часть_mednyi_provod_zhila` — токопроводящая_жила;
 - `часть_mednyi_provod_izolyatsiya` — эмалевая_изоляция.
 
+## Используемые технологии
+
+- [`izolirovannye_emalyu`](../../../технологии/izolirovannye_emalyu.md) — части: mednyi_provod_izolyatsiya
+- [`otzhig`](../../../технологии/otzhig.md) — части: mednyi_provod_zhila
+- [`volochenie`](../../../технологии/volochenie.md) — части: mednyi_provod_zhila
+
 ## Источники
 
 - LFA Wire, «Copper, C11000, ETP — Round Wire» — temper-таблица (H 379 МПа, Spring 455 МПа, δ 1.5%), 100% IACS, ρ 8.89 г/см³, ASTM B1/B2/B3: <https://www.lfawire.com/copper-wire_c11000-etp.htm> (проверено 2026-11-06)

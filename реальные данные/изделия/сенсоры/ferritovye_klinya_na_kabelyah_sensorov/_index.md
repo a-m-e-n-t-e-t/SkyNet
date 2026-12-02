@@ -108,6 +108,11 @@ scaling_type: количественный
 - `nizn_ferrit` (форма: спечённое кольцо) → [`nizn_ferrit`](../../../материалы/nizn_ferrit.md)
 - `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 
+## Используемые технологии
+
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_ferritovoe_koltso
+- [`lite_pod_davleniem`](../../../технологии/lite_pod_davleniem.md) — части: ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_korpus_zashchelka
+
 ## Принцип работы
 
 Ферритовые клинья на кабелях (кабельные ЭМИ-супрессоры, класс snap-on ferrite, NiZn): назначение и принцип — см. карточки частей; состав подтверждён

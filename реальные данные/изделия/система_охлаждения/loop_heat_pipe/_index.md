@@ -149,6 +149,12 @@ scaling_type: количественный
 - `al_6061-t6` (форма: тонкостенные трубы) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 - `al_6061-t6` (форма: оребрённый узел) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: loop_heat_pipe_lhp_kondensator
+- [`izgotovlenie_natrievyh_heat_trub`](../../../технологии/izgotovlenie_natrievyh_heat_trub.md) — части: loop_heat_pipe_lhp_isparitel_s_fitlem
+- [`lbw`](../../../технологии/lbw.md) — части: loop_heat_pipe_lhp_parovaya_i_zhidkostnaya_linii
+
 ## Принцип работы
 
 Контурная тепловая труба (LHP: испаритель с компенсационной полостью, паровая/жидкостная линии, конденсатор): назначение и принцип — см. карточки частей; состав подтверждён

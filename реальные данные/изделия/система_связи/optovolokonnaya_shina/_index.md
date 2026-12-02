@@ -209,6 +209,13 @@ scaling_type: количественный
 - `stal_st3` (форма: штампованные корпуса) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `quartz` (форма: оптическое волокно) → [`quartz`](../../../материалы/quartz.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: optovolokonnaya_shina_fotopriemniki
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: optovolokonnaya_shina_ekranirovannye_moduli
+- [`mocvd_epitaksiya`](../../../технологии/mocvd_epitaksiya.md) — части: optovolokonnaya_shina_opticheskie_izluchateli
+- [`splavlenie_opticheskih_volokon`](../../../технологии/splavlenie_opticheskih_volokon.md) — части: optovolokonnaya_shina_volokonnyi_trakt
+
 ## Принцип работы
 
 Оптоволоконная шина (класс оптических модулей Murata/Agiltron: трансивер VCSEL+ФД в экранированном корпусе + волокно): назначение и принцип — см. карточки частей; состав подтверждён

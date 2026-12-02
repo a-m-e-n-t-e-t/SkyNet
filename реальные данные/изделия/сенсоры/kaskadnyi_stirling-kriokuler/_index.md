@@ -176,6 +176,11 @@ scaling_type: количественный
 - `stal_st3` (форма: точёный цилиндр) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `spring_steel` (форма: пружинные элементы) → [`spring_steel`](../../../материалы/spring_steel.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator, kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
+
 ## Принцип работы
 
 Каскадный Стирлинг-криокулер (класс Ricor K508: сплит-Стирлинг с линейным компрессором и дисплаcером): назначение и принцип — см. карточки частей; состав подтверждён

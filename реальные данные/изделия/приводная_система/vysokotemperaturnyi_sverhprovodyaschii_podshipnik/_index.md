@@ -208,6 +208,11 @@ scaling_type: количественный
 - `ndfeb` → [`ndfeb`](../../../материалы/ndfeb.md)
 - `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska, vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
+- [`hip-cvd`](../../../технологии/hip-cvd.md) — части: vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
+
 ## Принцип работы
 
 Высокотемпературный сверхпроводящий магнитный подшипник (ВТСП-МП, YBCO bulk + криостат): назначение и принцип — см. карточки частей; состав подтверждён

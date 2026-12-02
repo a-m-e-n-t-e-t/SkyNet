@@ -170,6 +170,12 @@ scaling_type: количественный
 - `steel_1045` (форма: расчётное сечение) → [`steel_1045`](../../../материалы/steel_1045.md)
 - `stainless_steel_440c` (форма: трос) → [`stainless_steel_440c`](../../../материалы/stainless_steel_440c.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: razryvnye_mufty_iso_16028_razryvnye_mufty_trosy_vozvrata
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: razryvnye_mufty_iso_16028_razryvnye_mufty_razryvnoi_uzel
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: razryvnye_mufty_iso_16028_razryvnye_mufty_polukorpusa_s_klapanami
+
 ## Принцип работы
 
 Разрывные (аварийные отрывные) муфты профиля ISO 16028 (breakaway, класс стандарта ISO 16028): назначение и принцип — см. карточки частей; состав подтверждён

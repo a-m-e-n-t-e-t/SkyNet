@@ -218,6 +218,15 @@ scaling_type: количественный
 - `nichrome` (форма: провод Nikrothal 80) → [`nichrome`](../../../материалы/nichrome.md)
 - `copper` (форма: шины и заземление) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`lbw`](../../../технологии/lbw.md) — части: marx_generator_bak_sf6
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: marx_generator_bak_sf6
+- [`tape_casting`](../../../технологии/tape_casting.md) — части: marx_generator_capacitors
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: marx_generator_output_terminal
+- [`vakuumnoe_spekanie`](../../../технологии/vakuumnoe_spekanie.md) — части: marx_generator_insulator, marx_generator_spark_gaps
+- [`volochenie`](../../../технологии/volochenie.md) — части: marx_generator_resistors
+
 ## Принцип работы
 
 Генератор импульсных напряжений (генератор Маркса), многоступенчатый HV-импульсный: назначение и принцип — см. карточки частей; состав подтверждён

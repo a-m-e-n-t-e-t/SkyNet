@@ -162,6 +162,12 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies). Реальная кон�
 - `spring_steel` (форма: фрезерованная/эрозионная деталь) → [`spring_steel`](../../../материалы/spring_steel.md)
 - `copper` (форма: гибкие петли) → [`copper`](../../../материалы/copper.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: apa_deformiruemaya_obolochka
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: apa_vyvody_krepezh
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: apa_piezostek_mla
+
 ## Принцип работы
 
 APA — Amplified Piezo Actuator (CEDRAT Technologies): назначение и принцип — см. карточки частей; состав подтверждён

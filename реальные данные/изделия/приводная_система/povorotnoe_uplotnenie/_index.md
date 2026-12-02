@@ -188,6 +188,12 @@ scaling_type: количественный
 - `sic_b4c_nanostrukturirovannyi_gibrid` (форма: шлифованные кольца) → [`sic_b4c_nanostrukturirovannyi_gibrid`](../../../материалы/sic_b4c_nanostrukturirovannyi_gibrid.md)
 - `100cr6` (форма: подшипниковые кольца) → [`100cr6`](../../../материалы/100cr6.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: povorotnoe_uplotnenie_korpus
+- [`honing_plateau_finish`](../../../технологии/honing_plateau_finish.md) — части: povorotnoe_uplotnenie_podshipniki, povorotnoe_uplotnenie_val
+- [`lazer_abrazivnaya_rezka`](../../../технологии/lazer_abrazivnaya_rezka.md) — части: povorotnoe_uplotnenie_mehanicheskie_uplotneniya
+
 ## Принцип работы
 
 Поворотное уплотнение (rotary union) класса Deublin: назначение и принцип — см. карточки частей; состав подтверждён

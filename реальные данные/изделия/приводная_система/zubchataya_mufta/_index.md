@@ -174,6 +174,13 @@ scaling_type: количественный
 - `fkm-silikon` (форма: эластомерные кольца) → [`fkm-silikon`](../../../материалы/fkm-silikon.md)
 - `steel_1045` (форма: крепёж) → [`steel_1045`](../../../материалы/steel_1045.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: zubchataya_mufta_uplotneniya
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: zubchataya_mufta_oboima, zubchataya_mufta_vtulki
+- [`goryachaya_shtampovka`](../../../технологии/goryachaya_shtampovka.md) — части: zubchataya_mufta_krepezh, zubchataya_mufta_oboima
+- [`honing_plateau_finish`](../../../технологии/honing_plateau_finish.md) — части: zubchataya_mufta_vtulki
+
 ## Принцип работы
 
 Зубчатая муфта класса Falk Lifelign (Rexnord): назначение и принцип — см. карточки частей; состав подтверждён

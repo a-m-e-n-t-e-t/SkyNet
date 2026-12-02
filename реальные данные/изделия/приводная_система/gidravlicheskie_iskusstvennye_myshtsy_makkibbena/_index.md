@@ -164,6 +164,12 @@ scaling_type: количественный
 - `aramid` (форма: плетёный чулок) → [`aramid`](../../../материалы/aramid.md)
 - `al_6061-t6` (форма: точёные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
+
 ## Принцип работы
 
 Гидравлические искусственные мышцы МакКиббена (McKibben PAM: эластомерный пузырь в плетёной оболочке): назначение и принцип — см. карточки частей; состав подтверждён

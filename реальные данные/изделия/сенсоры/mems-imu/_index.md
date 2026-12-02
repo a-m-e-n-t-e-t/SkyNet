@@ -175,6 +175,12 @@ MEMS-инерциальный блок класса Analog Devices ADIS16470 (6-
 - `fr4` (форма: многослойные печатные платы) → [`fr4`](../../../материалы/fr4.md)
 - `kovar` (форма: штампованная крышка) → [`kovar`](../../../материалы/kovar.md)
 
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../../../технологии/aktivnaya_matritsa.md) — части: mems-imu_mems_imu_asic, mems-imu_mems_imu_podlozhka_lga
+- [`germetichnaya_pajka`](../../../технологии/germetichnaya_pajka.md) — части: mems-imu_mems_imu_korpus
+- [`mems_tehnologia`](../../../технологии/mems_tehnologia.md) — части: mems-imu_mems_imu_akselerometr_kristall, mems-imu_mems_imu_giroskop_kristall
+
 ## Принцип работы
 
 MEMS-инерциальный блок класса Analog Devices ADIS16470 (6-осевой IMU): назначение и принцип — см. карточки частей; состав подтверждён

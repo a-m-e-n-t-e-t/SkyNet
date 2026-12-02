@@ -201,6 +201,15 @@ scaling_type: количественный
 - `copper` (форма: шинная сборка) → [`copper`](../../../материалы/copper.md)
 - `stal_st3` (форма: точёный цилиндр) → [`stal_st3`](../../../материалы/stal_st3.md)
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../../../технологии/frezervanie_chpu.md) — части: coilgun_silovaya_konstruktsiya
+- [`payka_silovyh_kontaktov`](../../../технологии/payka_silovyh_kontaktov.md) — части: coilgun_capacitor_bank, coilgun_switch
+- [`shtampovka_listovaya`](../../../технологии/shtampovka_listovaya.md) — части: coilgun_silovaya_konstruktsiya
+- [`spiralnaya_navivka`](../../../технологии/spiralnaya_navivka.md) — части: coilgun_coil
+- [`tokarnaya_obrabotka_chpu`](../../../технологии/tokarnaya_obrabotka_chpu.md) — части: coilgun_projectile
+- [`volochenie`](../../../технологии/volochenie.md) — части: coilgun_barrel
+
 ## Принцип работы
 
 Индукционный электромагнитный ускоритель класса Sandia coilgun (многоступенчатый coilgun); рельсовый референс — морская программа EMRG (NSWC Dahlgren, 8–32 МДж): назначение и принцип — см. карточки частей; состав подтверждён
