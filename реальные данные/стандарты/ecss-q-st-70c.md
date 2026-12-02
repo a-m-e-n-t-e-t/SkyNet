@@ -6,7 +6,7 @@ id: standart_ecss-q-st-70c
 название: Space product assurance — Materials, mechanical parts and processes
 статус_действия: действует
 организация: ESA (European Space Agency)
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   реальность: реальный
@@ -31,7 +31,6 @@ ECSS-Q-ST-70C — ESA (European Space Agency) → He-leak <10⁻¹² Па·м³/
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | стандарт | — | canon |
-
 
 ## Источники
 

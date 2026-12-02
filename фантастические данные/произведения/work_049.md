@@ -8,7 +8,7 @@ id: SkyNet-Work-049
 каноничность: apocrypha
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T800"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

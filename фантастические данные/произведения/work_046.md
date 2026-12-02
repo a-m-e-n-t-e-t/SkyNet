@@ -8,7 +8,7 @@ id: SkyNet-Work-046
 каноничность: apocrypha
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-MKNaval", "SkyNet-MKSub", "SkyNet-T100Wheeled", "SkyNet-T200", "SkyNet-T202", "SkyNet-T204", "SkyNet-T300", "SkyNet-T400", "SkyNet-T500", "SkyNet-T700", "SkyNet-T7T", "SkyNet-T900", "SkyNet-T950"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

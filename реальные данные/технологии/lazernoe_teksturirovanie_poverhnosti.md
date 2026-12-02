@@ -26,7 +26,7 @@ id: tekhnologia_lazernoe_teksturirovanie_poverhnosti
   материалы_для_процесса: []
   допуски: null
   ограничения: null
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   версия: 'реальная'
@@ -54,7 +54,6 @@ id: tekhnologia_lazernoe_teksturirovanie_poverhnosti
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | технология | — | canon |
-
 
 ## Источники
 

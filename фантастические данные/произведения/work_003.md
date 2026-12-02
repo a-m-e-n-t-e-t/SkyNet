@@ -8,7 +8,7 @@ id: SkyNet-Work-003
 каноничность: canon
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T1", "SkyNet-T800", "SkyNet-T850", "SkyNet-TX"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

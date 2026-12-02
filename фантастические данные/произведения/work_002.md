@@ -8,7 +8,7 @@ id: SkyNet-Work-002
 каноничность: canon
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-T600", "SkyNet-T800"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

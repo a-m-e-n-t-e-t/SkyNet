@@ -6,7 +6,7 @@ id: standart_level_iv
 название: Ballistic Resistance of Body Armor — уровень IV (NIJ Standard-0101.06)
 статус_действия: заменён
 организация: NIJ (National Institute of Justice)
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   реальность: реальный
@@ -31,7 +31,6 @@ Level IV (NIJ-0101.06) — NIJ (National Institute of Justice) → Броня B�
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | стандарт | — | canon |
-
 
 ## Источники
 
