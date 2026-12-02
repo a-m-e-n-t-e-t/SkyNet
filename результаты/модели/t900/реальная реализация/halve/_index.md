@@ -1,7 +1,7 @@
 ---
 id: izdelie_halve
 тип: реализация_модели
-базовая_модель: SkyNet-t900
+базовая_модель: SkyNet-T900
 используемые_изделия: [izdelie_halve]
 используемые_технологии: [ion_implantation_si, bare-die_integration, galvanika, frezervanie_chpu, anderfill, smd_montazh_oplavleniem]
 используемые_материалы: [silicon_wafer, bt_resin, copper_alloy, copper, epoxy_molding, ceramic_mlcc, fr4]
@@ -37,6 +37,45 @@ id: izdelie_halve
 # Изделие: HALVE
 
 > **Единый источник данных.** Итоговые значения реализации — в YAML front matter (`основные`, `дополнительные`); тело — повествование, ссылки и методика расчёта; повторять итоговые значения запрещено (F26).
+
+## Целевая модель
+
+- **Базовая модель:** `SkyNet-T900` → [t900](../../../../../фантастические данные/модели/t900.md)
+
+## Состав реализации
+
+**Изделия:**
+- `izdelie_halve` → [_index](../../../../../реальные данные/изделия/вычислительная/halve/_index.md)
+
+**Технологии:**
+- `ion_implantation_si` → [ion_implantation_si](../../../../../реальные данные/технологии/ion_implantation_si.md)
+- `bare-die_integration` → [bare-die_integration](../../../../../реальные данные/технологии/bare-die_integration.md)
+- `galvanika` → [galvanika](../../../../../реальные данные/технологии/galvanika.md)
+- `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)
+- `anderfill` → [anderfill](../../../../../реальные данные/технологии/anderfill.md)
+- `smd_montazh_oplavleniem` → [smd_montazh_oplavleniem](../../../../../реальные данные/технологии/smd_montazh_oplavleniem.md)
+
+**Материалы:**
+- `silicon_wafer`
+- `bt_resin` → [bt_resin](../../../../../реальные данные/материалы/bt_resin.md)
+- `copper_alloy` → [copper_alloy](../../../../../реальные данные/материалы/copper_alloy.md)
+- `copper` → [copper](../../../../../реальные данные/материалы/copper.md)
+- `epoxy_molding` → [epoxy_molding](../../../../../реальные данные/материалы/epoxy_molding.md)
+- `ceramic_mlcc` → [ceramic_mlcc](../../../../../реальные данные/материалы/ceramic_mlcc.md)
+- `fr4` → [fr4](../../../../../реальные данные/материалы/fr4.md)
+
+## Расчёт параметров
+
+Значения реализации — в front matter (`основные`, `дополнительные`); карточка — копия изделия-оригинала (штатный механизм ведомости реализаций, Трекер 0), детальный BOM — в оригинале.
+
+| Параметр | Источник значения |
+|---|---|
+| масса_kg | front matter (скопировано из карточки-оригинала изделия) |
+| габариты_mm | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_энергии_W | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_тепла_W | front matter (скопировано из карточки-оригинала изделия) |
+| подсистемы_покрыты | front matter: 1 подсистем(ы) |
+
 
 ## Описание
 
