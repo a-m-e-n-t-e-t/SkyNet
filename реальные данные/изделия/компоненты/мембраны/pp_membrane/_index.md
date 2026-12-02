@@ -96,6 +96,19 @@ canonical_inherits: material_polypropylene
   рабочие_температуры: '−55…+85 °C (bobbin Li-SOCl2)'
 дата_создания: 2026-11-08
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://www.ineos.com/globalassets/ineos-group/businesses/ineos-olefins-and-polymers-usa/products/technical-information--patents/ineos-engineering-properties-of-pp.pdf
+    дата: '2026-11-08'
+  создано: '2026-11-08'
+  обновлено: '2026-11-09'
 ---
 # material_pp_membrane — Микропористая полипропиленовая мембрана-сепаратор
 

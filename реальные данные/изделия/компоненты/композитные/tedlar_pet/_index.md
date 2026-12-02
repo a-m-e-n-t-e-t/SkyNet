@@ -91,6 +91,19 @@ canonical_inherits: material_pet
     источник_url: https://taiyangnews.info/technology/different-backsheet-structures-in-pv-modules
 дата_создания: 2026-11-05
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options
+    дата: '2026-11-05'
+  создано: '2026-11-05'
+  обновлено: '2026-11-09'
 ---
 # Материал: tedlar_pet (TPT — Tedlar/PET/Tedlar)
 

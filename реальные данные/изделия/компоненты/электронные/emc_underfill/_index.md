@@ -55,6 +55,19 @@ canonical_inherits: material_epoxy
 сравнение_структур: {}
 дата_создания: 2026-11-06
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://www.wnie.online/henkel-unveils-semiconductor-capillary-underfill-for-advanced-silicon-node-flip-chip-applications
+    дата: '2026-11-06'
+  создано: '2026-11-06'
+  обновлено: '2026-11-09'
 ---
 # Материал: кварценаполненный эпоксидный underfill/формовочный компаунд (FCBGA)
 

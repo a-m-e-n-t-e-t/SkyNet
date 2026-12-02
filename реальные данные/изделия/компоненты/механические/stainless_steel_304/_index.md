@@ -102,6 +102,19 @@ canonical_inherits: material_ss_aisi_304
   атмосферная_стойкость: 'superior resistance to atmospheric corrosion (MSR datasheet) — внешний контур метрологии 20 лет'
 дата_создания: 2026-11-08
 дата_обновления: 2026-11-09
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://www.msr.ch/media/pdf/Datasheet-Li-SOCI2-Battery-MSR175B54.pdf
+    дата: '2026-11-08'
+  создано: '2026-11-08'
+  обновлено: '2026-11-09'
 ---
 # material_stainless_steel_304 — Нержавеющая сталь 304 в герметичном корпусе Li-SOCl2 (алиас material_ss_aisi_304)
 

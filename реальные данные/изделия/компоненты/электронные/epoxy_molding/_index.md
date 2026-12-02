@@ -106,6 +106,17 @@ canonical_inherits: material_epoxy
   горючесть: 'UL-94 V-0'
   спиральный_поток_см: '145 (SB-U-03-003); гель-время 45 с @175 °C'
   ионы_ppm: 'Na⁺ 1 / Cl⁻ 5 (SB-U-04-043)'
+метаданные:
+  версия_схемы: 11.0
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/G700L.pdf
+    дата: '2026-11-08'
 ---
 
 # material_epoxy_molding — Эпоксидная формовочная смола (EMC, epoxy molding compound)
