@@ -155,13 +155,6 @@ id: izdelie_asrg
   - часть_asrg_alternator
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 24
   габариты_mm:
@@ -176,25 +169,20 @@ scaling_type: количественный
   T_жизни_лет: 17
   КПД_процентов: 26
   источник: NASA ASRG concept
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf;
-  https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf; http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf;
       https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf;
       http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

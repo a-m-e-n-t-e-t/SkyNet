@@ -119,13 +119,6 @@ id: izdelie_hasel
   - часть: часть_hasel_core
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 1
   габариты_mm:
@@ -137,24 +130,19 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.science.org/doi/10.1126/scirobotics.aar3276; https://www.artimusrobotics.com/post/what-materials-are-used-in-hasel-actuators;
-  https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.science.org/doi/10.1126/scirobotics.aar3276; https://www.artimusrobotics.com/post/what-materials-are-used-in-hasel-actuators;
       https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

@@ -81,13 +81,6 @@ id: izdelie_razryvnye_mufty_iso_16028
   - часть_razryvnye_mufty_iso_16028_razryvnye_mufty_trosy_vozvrata
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.1
   габариты_mm:
@@ -137,24 +130,19 @@ scaling_type: количественный
       клапана + датчик потока); число контуров → число разъёмов растёт линейно
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.stucchiusa.com/blog/glossary/iso-16028; https://www.fastercouplings.com/blog/iso-16028-coupler-297;
-  https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.stucchiusa.com/blog/glossary/iso-16028; https://www.fastercouplings.com/blog/iso-16028-coupler-297;
       https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

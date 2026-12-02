@@ -110,13 +110,6 @@ id: izdelie_zeno_power_am-241
   - часть_zeno_power_am-241_shielding
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 2
   габариты_mm:
@@ -130,24 +123,19 @@ scaling_type: количественный
   изотоп: Am-241
   T_жизни_лет: 432.2
   источник: Zeno Power Am-241 RRG
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://spacenews.com/zeno-power-secures-americium-241-supply-for-space-nuclear-batteries/;
-  https://www.tricitiesbusinessnews.com/articles/4795-zeno-power; https://www.academia.edu/129839444/AMERICIUM_241_Radioisotope_Thermoelectric_Generator_Development_for_Space_Applications
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://spacenews.com/zeno-power-secures-americium-241-supply-for-space-nuclear-batteries/;
       https://www.tricitiesbusinessnews.com/articles/4795-zeno-power; https://www.academia.edu/129839444/AMERICIUM_241_Radioisotope_Thermoelectric_Generator_Development_for_Space_Applications
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

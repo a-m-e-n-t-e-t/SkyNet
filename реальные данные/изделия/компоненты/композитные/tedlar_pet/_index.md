@@ -47,17 +47,6 @@ id: izdelie_tedlar_pet
   - IEC 61215
   - IEC 61730
   - ASTM D882
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options
-источник_дата: 2026-11-05
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_pet
 наследуемые: {}
 дополнительные:
@@ -89,8 +78,6 @@ canonical_inherits: material_pet
       модуль_упругости_ГПа: 4
     применение: диэлектрический барьер между слоями PVF, механическая основа подложек 1000/1500 В
     источник_url: https://taiyangnews.info/technology/different-backsheet-structures-in-pv-modules
-дата_создания: 2026-11-05
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная

@@ -51,13 +51,6 @@ id: izdelie_SkyNet-LegActuator
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 3.5
   габариты_mm:
@@ -75,14 +68,6 @@ scaling_type: количественный
   число_степеней_свободы: 6
   пиковый_момент_Нм: 220
   тип_привода: BLDC + harmonic drive
-дата_создания: &id001 2026-11-05
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots;
-  https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
-  https://en.bonsystems.com/newsletter/qdd-actuator
-источник_дата: '2026-11-29'
 технологии_частей:
 - часть: часть_SkyNet-LegActuator_hip
   технология: frezervanie_chpu
@@ -149,13 +134,15 @@ scaling_type: количественный
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776;
       https://en.bonsystems.com/newsletter/qdd-actuator
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-05'
   обновлено: 2026-11-30
 ---
 

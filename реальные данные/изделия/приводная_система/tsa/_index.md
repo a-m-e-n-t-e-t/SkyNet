@@ -85,13 +85,6 @@ id: izdelie_tsa
     роль: фторопластовые вкладыши
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.3
   габариты_mm:
@@ -103,13 +96,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_url: https://humanoid.guide/twisted-string-actuators-humanoid-robots; https://www.mdpi.com/1996-1944/19/21/4695/pdf;
-  https://www.academia.edu/91302119/Modeling_Development_and_Control_of_Linear_Twisted-String_Actuator
-источник_разбора: веб-ресёрч декомпозиции
-источник_дата: '2026-11-29'
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -143,13 +129,15 @@ scaling_type: количественный
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://humanoid.guide/twisted-string-actuators-humanoid-robots; https://www.mdpi.com/1996-1944/19/21/4695/pdf;
       https://www.academia.edu/91302119/Modeling_Development_and_Control_of_Linear_Twisted-String_Actuator
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

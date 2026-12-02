@@ -121,13 +121,6 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
   - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 5
   габариты_mm:
@@ -147,24 +140,19 @@ scaling_type: количественный
     000 мм³ ≥ ΣV(детей)×1.15=37 538 520 мм³ (Σ V детей=32 642 191, запас ×1.04); оси:
     l 420 ≥ max_child 420 (housing), w 310 ≥ 300 (housing), h 300 ≥ 250 (housing)'
   источник: Al-air fuel cell research
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery; https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf;
-  https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery; https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf;
       https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

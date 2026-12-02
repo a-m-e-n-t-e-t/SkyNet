@@ -60,13 +60,6 @@ id: izdelie_ads-b_priemnik
   - часть_ads-b_priemnik_ads_b_antennyi_blok_korpus
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -86,24 +79,19 @@ scaling_type: количественный
     бортовому приёмнику с интерфейсной обработкой (промежуточное значение между USB-донглом
     и сертифицированными приборами с пиковой нагрузкой до 4 Вт) — Σ собственных тепловыделений
     детей = 1.0 Вт (приёмный тракт core) ≤ 2.0 Вт — баланс сходится с запасом ×2
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://flightaware.com/adsb/prostick/; https://flightaware.engineering/sdr-hardware-software-architecture/;
-  https://www.tryflightdeck.com/build-ads-b-receiver/
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://flightaware.com/adsb/prostick/; https://flightaware.engineering/sdr-hardware-software-architecture/;
       https://www.tryflightdeck.com/build-ads-b-receiver/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_ads-b_priemnik_ads_b_tuner_front_sdr

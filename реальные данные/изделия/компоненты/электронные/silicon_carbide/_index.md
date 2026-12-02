@@ -38,17 +38,6 @@ id: izdelie_silicon_carbide
   - JEDEC JEP180 (guideline for SiC power device qualification)
   - AQG 324 (автомобильная квалификация силовых модулей, включая SiC)
   - SEMI M106 (SiC substrate specification)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://www.sciencedirect.com/science/article/pii/S1369800124002439
-источник_дата: 2026-11-08
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_monokristallicheskogo_sic
 наследуемые: {}
 дополнительные:

@@ -97,13 +97,6 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
   - часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.1
   габариты_mm:
@@ -158,24 +151,19 @@ scaling_type: количественный
   сила_Н: 100
   ход_мм: 30
   источник: BYU UNIST magnetic muscle research
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.nature.com/articles/s41467-024-52347-w; https://www.zmescience.com/science/news-science/this-new-artificial-muscle-could-let-humanoid-robots-lift-4000-times-their-own-weight;
-  https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202516218
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.nature.com/articles/s41467-024-52347-w; https://www.zmescience.com/science/news-science/this-new-artificial-muscle-could-let-humanoid-robots-lift-4000-times-their-own-weight;
       https://advanced.onlinelibrary.wiley.com/doi/10.1002/adfm.202516218
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

@@ -134,7 +134,6 @@ scaling_type: количественный
   - часть_sot-mram_sense_amplifiers
   - часть_sot-mram_row_decoders
   - часть_sot-mram_io_interface
-источник_дата: '2026-11-11'
 метаданные:
   версия_схемы: 11.0
   версия: 'реальная'

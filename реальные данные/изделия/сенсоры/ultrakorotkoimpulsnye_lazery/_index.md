@@ -71,13 +71,6 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -89,10 +82,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
   технология: mocvd_epitaksiya
@@ -229,20 +218,19 @@ scaling_type: количественный
     зависимость от Coherent/Trumpf)
   - часть_ultrakorotkoimpulsnye_lazery_housing (aluminum extrusion + anodizing — стандартное
     производство)
-источник_url: https://www.laseratwork.com/products/hummingbird-1030; https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html;
-  https://lightcon.com/products/flint-high-repetition-rate-lasers
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.laseratwork.com/products/hummingbird-1030; https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html;
       https://lightcon.com/products/flint-high-repetition-rate-lasers
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

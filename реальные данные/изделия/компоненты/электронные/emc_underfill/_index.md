@@ -27,17 +27,6 @@ id: izdelie_emc_underfill
 стандарты:
   - JEDEC J-STD-020 (классификация MSL/reflow)
   - JEDEC JESD22-A104 (термоциклирование)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://www.wnie.online/henkel-unveils-semiconductor-capillary-underfill-for-advanced-silicon-node-flip-chip-applications
-источник_дата: 2026-11-06
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_epoxy
 наследуемые: {}
 дополнительные:
@@ -53,8 +42,6 @@ canonical_inherits: material_epoxy
   CTE_присоединённый_ppm_K: 25
   вязкость_Pa_s: 20
 сравнение_структур: {}
-дата_создания: 2026-11-06
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная
