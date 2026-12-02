@@ -423,8 +423,8 @@ def full_report_md(data: dict) -> str:
         "",
         f"_Сгенерирован `scripts/lint_backlog.py` {data['дата']}; обновляется "
         "воркфлоу `lint-backlog.yml` (пуш карточек в main, понедельник "
-        "07:30 UTC, вручную). Правила — `scripts/check_cards.py`; сводка и "
-        "приоритеты — issue «Трекер 5 — Линт-долг» (issue_trackers.py)._",
+        "23:00 по Омску — UTC+6, вручную). Правила — `scripts/check_cards.py`; "
+        "сводка и приоритеты — issue «Трекер 5 — Линт-долг» (issue_trackers.py)._",
         "",
     ]
     return "\n".join(golova) + "\n" + svodka_md(data) + "\n" + \
