@@ -128,12 +128,57 @@ id: material_spring_steel
 
 Высокоуглеродистая пружинная сталь (music wire / piano wire) по ASTM A228/A228M-18 — наиболее распространённый материал для навитых пружин высокого напряжения и хорошего сопротивления усталости. Холоднотянутая (после патентирования) проволока: максимальная прочность на растяжение среди деформируемых углеродистых сталей, равномерные механические свойства по длине проволоки. Состав: C 0.70–1.00%, Mn 0.20–0.60%. Модуль упругости 30×10⁶ psi (207 ГПа), модуль сдвига 11.5×10⁶ psi (79.3 ГПа), твёрдость HRC 41–60, минимальная прочность на растяжение 230–399 ksi (1586–2751 МПа в зависимости от диаметра). Максимальная рабочая температура 121°C (250°F); не коррозионностойка (для влажной среды требуется покрытие).
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| поликристаллический | `spring-steel-ototzhzhennyi` | да | Пружинная сталь 60Si2A / 1095: высокий предел упругости после закалки и среднего отпуска; трооститная структур… |
+
+Справочных вариантов (существует: нет): 1 — свойства не заполняются.
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: границы — в front matter (`термические` основного варианта); поведение на границах и кратковременные превышения — по источникам карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — лист (голубая закалка/отжиг); техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_apa` — `часть_apa_deformiruemaya_obolochka` (доля 0.3), `(агрегат)`
+- `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` — `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring` (доля 0.15), `(агрегат)`
+- `izdelie_fleksury_8_diskov_po_0_15_mm` — `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov` (доля 0.35), `(агрегат)`
+- `izdelie_kaskadnyi_stirling-kriokuler` — `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya` (доля 0.25), `(агрегат)`
+- `izdelie_mwir_2` — `часть_mwir_2_kriokuler_stirlinga` (доля 0.36), `(агрегат)`
+- `izdelie_mwir_nbn_640` — `часть_mwir_nbn_640_mikrokriokuler` (доля 0.3), `(агрегат)`
+- `часть_SkyNet-LegActuator_ankle` — `часть_SkyNet-LegActuator_ankle_пружина` (доля 0.0743), `(агрегат)`
+- `часть_SkyNet-LegActuator_ankle_пружина` — `часть_SkyNet-LegActuator_ankle_пружина` (доля 1.0)
+- `часть_SkyNet-LegActuator_hip` — `часть_SkyNet-LegActuator_hip_тормоз` (доля 0.1182), `(агрегат)`
+- `часть_SkyNet-LegActuator_hip_тормоз` — `часть_SkyNet-LegActuator_hip_тормоз` (доля 1.0)
+- `часть_SkyNet-LegActuator_knee` — `часть_SkyNet-LegActuator_knee_тормоз` (доля 0.1319), `(агрегат)`
+- `часть_SkyNet-LegActuator_knee_тормоз` — `часть_SkyNet-LegActuator_knee_тормоз` (доля 1.0)
+- `часть_SkyNet-PowerBackpack_powerbackpack_nesushchaya_rama` — `часть_SkyNet-PowerBackpack_powerbackpack_nesushchaya_rama` (доля 0.2)
+- `часть_apa_deformiruemaya_obolochka` — `часть_apa_deformiruemaya_obolochka` (доля 1.0)
+- `часть_asrg_uzly_upravleniya` — `часть_asrg_uzly_upravleniya` (доля 0.3)
+- `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring` — `часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring` (доля 1.0)
+- `часть_ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_korpus_zashchelka` — `часть_ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_korpus_zashchelka` (доля 0.1)
+- `часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki` — `часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki` (доля 0.3)
+- `часть_flat-face_couplings_iso_16028_flat_face_shtucer_papa` — `часть_flat-face_couplings_iso_16028_flat_face_shtucer_papa` (доля 0.05)
+- `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov` — `часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov` (доля 1.0)
+- `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya` — `часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya` (доля 0.4)
+- `часть_mwir_2_kriokuler_stirlinga` — `часть_mwir_2_kriokuler_stirlinga` (доля 0.35)
+- `часть_mwir_nbn_640_mikrokriokuler` — `часть_mwir_nbn_640_mikrokriokuler` (доля 0.35)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

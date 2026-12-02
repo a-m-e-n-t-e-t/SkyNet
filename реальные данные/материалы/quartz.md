@@ -130,12 +130,51 @@ id: material_quartz
 
 Кварц — кристаллическая форма диоксида кремния (SiO2), тригональная сингония (точечная группа 32, решётка a = 4.9138 Å, c = 5.4052 Å); плотность 2649 кг/м³, твёрдость по Моосу 7 (~1000 HV, микротвёрдость 9810 МПа), температура плавления 1650 (±75) °C. Свойства монокристалла анизотропны: теплопроводность 6.82 Вт/(м·К) (обыкновенный луч, ⊥ оптической оси) и 11.43 Вт/(м·К) (необыкновенный, ∥ оси) при 25 °C; модуль упругости 87 ГПа (no) / 105 ГПа (ne); КТР 13.24×10⁻⁶ /K (0–20 °C); теплоёмкость 741 Дж/(кг·К); ν ≈ 0.13 (усреднённое). Кварц — чистый диэлектрик (электропроводность не нормируется одной величиной — зависит от щелочных примесей; сопротивление утечки резонаторов регламентирует IEC 60122). Большая часть промышленного кварца для электроники синтезируется гидротермальным процессом в автоклаве: крупные бездефектные недвойникованные кристаллы α-кварца обеспечивают стабильный пьезоэлектрический эффект (пьезомодуль AT-среза d = 3.1×10⁻¹² м/В), на котором работают кварцевые резонаторы и генераторы (32.768 кГц — 200+ МГц, срезы AT/BT/SC с температурной компенсацией). Электроды наносятся напылением (Ag/Au/Cr), корпус герметизируется стеклом или металлом (seam-sealing).
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| аморфный | `kvarc-amorfnyi-fused` | да | Плавленый кварц (fused silica, SiO₂ ≥99.5 %): аморфная структура; низкий КТР (0.5×10⁻⁶ 1/К), прозрачность УФ-И… |
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — порошок/заготовки/трубы; техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_cw-lazer` — `часть_cw-lazer_cw_lazer_rezonatornaya_optika` (доля 0.08), `(агрегат)`
+- `izdelie_gr801_noel-v_risc-v` — `часть_gr801_noel-v_risc-v_crystal_osc` (доля 0.01), `(агрегат)`
+- `izdelie_optovolokonnaya_shina` — `часть_optovolokonnaya_shina_volokonnyi_trakt` (доля 0.45), `(агрегат)`
+- `izdelie_pezo-sensor` — `часть_pezo-sensor_pezo_sensor_kvarcevyi_element` (доля 0.1), `(агрегат)`
+- `izdelie_sensora_volnovogo_fronta` — `часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka` (доля 0.04), `(агрегат)`
+- `izdelie_ultrakorotkoimpulsnye_lazery` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.12), `(агрегат)`
+- `часть_cw-lazer_cw_lazer_rezonatornaya_optika` — `часть_cw-lazer_cw_lazer_rezonatornaya_optika` (доля 0.7)
+- `часть_gr801_noel-v_risc-v_crystal_osc` — `часть_gr801_noel-v_risc-v_crystal_osc` (доля 1.0)
+- `часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut` — `часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut` (доля 0.35)
+- `часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator` — `часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator` (доля 0.35)
+- `часть_mems-imu_mems_imu_giroskop_kristall` — `часть_mems-imu_mems_imu_giroskop_kristall` (доля 0.1)
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom` — `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom` (доля 0.2)
+- `часть_optovolokonnaya_shina_volokonnyi_trakt` — `часть_optovolokonnaya_shina_volokonnyi_trakt` (доля 0.5)
+- `часть_pezo-sensor_pezo_sensor_kvarcevyi_element` — `часть_pezo-sensor_pezo_sensor_kvarcevyi_element` (доля 0.7)
+- `часть_pezo-sensor_pezo_sensor_razem` — `часть_pezo-sensor_pezo_sensor_razem` (доля 0.25)
+- `часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka` — `часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka` (доля 0.9)
+- `часть_tpv_filter` — `часть_tpv_filter` (доля 1.0)
+- `часть_tpv_opticheskii_filtr` — `часть_tpv_opticheskii_filtr` (доля 0.5)
+- `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.6)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

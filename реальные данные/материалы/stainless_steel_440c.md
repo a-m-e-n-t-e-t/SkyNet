@@ -106,12 +106,43 @@ id: material_stainless_steel_440c
 
 Мартенситная нержавеющая сталь AISI 440C (UNS S44004) — самый твёрдый нержавеющий сплав после термообработки (~58–60 HRC, Wikipedia; поставляемые шарики HRC 60–65). Состав по ASTM A276: C 0.95–1.20 %, Cr 16–18 %, Mo ≤ 0.75 %. Плотность 7700 кг/м³ (AZoM). Закалка 1010–1070 °C с отпуском при 148 °C (300 °F) даёт ~HRC 60 (astmsteel.com). Классическое применение — тела качения и кольца коррозионностойких подшипников качения (rolling contact stainless bearings); рабочая температура до 427 °C, коррозионная стойкость уровня пассивных Cr-Ni сортов, но ниже ферритных/аустенитных.
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| поликристаллический | `440c-martensitnyi` | да | Мартенситная нержавеющая сталь 440C (17Cr, 1.0C): закалка+отпуск → HRC 58-60; подшипники и режущий инструмент |
+
+Справочных вариантов (существует: нет): 1 — свойства не заполняются.
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — пруток холоднотянутый; техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` — `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val` (доля 0.25), `(агрегат)`
+- `izdelie_pezo-sensor` — `часть_pezo-sensor_pezo_sensor_razem` (доля 0.18), `(агрегат)`
+- `izdelie_razryvnye_mufty_iso_16028` — `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_trosy_vozvrata` (доля 0.15), `(агрегат)`
+- `izdelie_usb-c` — `часть_usb-c_usb_c_metallicheskie_shell` (доля 0.5), `часть_usb-c_usb_c_krepiozh_lapy` (доля 0.1), `(агрегат)`, `(агрегат)`
+- `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val` — `часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val` (доля 1.0)
+- `часть_pezo-sensor_pezo_sensor_razem` — `часть_pezo-sensor_pezo_sensor_razem` (доля 0.6)
+- `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_trosy_vozvrata` — `часть_razryvnye_mufty_iso_16028_razryvnye_mufty_trosy_vozvrata` (доля 0.6)
+- `часть_usb-c_usb_c_krepiozh_lapy` — `часть_usb-c_usb_c_krepiozh_lapy` (доля 1.0)
+- `часть_usb-c_usb_c_metallicheskie_shell` — `часть_usb-c_usb_c_metallicheskie_shell` (доля 0.7)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 

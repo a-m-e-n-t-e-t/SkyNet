@@ -81,12 +81,38 @@ id: material_aramid
 
 Арамид (aromatic polyamide) — класс полимеров с ароматическими кольцами в основной цепи и амидными связями. Включает para-aramid (Kevlar®, Twaron®) и meta-aramid (Nomex®). Бренды — закупочные изделия; canonical-класс aramid описывает химию.
 
+## Структура и варианты
+
+| Вариант | `id` | Основной? | Когда выбирать |
+|---|---|---|---|
+| молекулярный_кристалл | `aramid-volokno-kevlar` | да | Арамидное волокно (Kevlar 29/49, ПФТА): пара-ориентированная жидкокристаллическая структура; σв 3620 МПа |
+
+Числовые свойства и цены вариантов — в front matter (`структурные_варианты`); выбор для конкретного узла — в карточке изделия (`оптимальная_структура`, F62).
+
+
+## Эксплуатационные особенности
+
+- Рабочий диапазон температур: не задан числом в front matter — см. источники карточки.
+- Химическая стойкость: среды не классифицированы — см. front matter.
+- Обработка/переработка: промышленная форма поставки — нить/ровинг/ткань; техпроцессы — в карточках технологий (обратные ссылки).
 ## Технические характеристики
 
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+
+## Применение в изделиях
+
+**Используется в частях/изделиях (по BOM):**
+- `izdelie_elektroflyuidnye_volokna_mit` — `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` (доля 0.35), `(агрегат)`
+- `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka` (доля 0.45), `(агрегат)`
+- `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` — `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka` (доля 0.1), `(агрегат)`
+- `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` — `часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka` (доля 0.5)
+- `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka` — `часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka` (доля 0.5)
+- `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka` — `часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka` (доля 0.5)
+
+Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Источники
 
