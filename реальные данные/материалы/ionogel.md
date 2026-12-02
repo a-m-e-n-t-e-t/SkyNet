@@ -79,7 +79,7 @@ id: material_ionogel
     свойства:
       процесс: 'in-situ UV-полимеризация без растворителя'
     применение: прямая печать/заливка электролита в ячейки, интеграция в производство гибкой электроники
-    источник_url: https://www.sciencedirect.com/science/article/abs/pii/S138589472100680X
+    источник_url: https://www.sciencedirect.com/science/article/abs/pii/S138589472100680XX
   высоковольтный_ионный_электролит:
     описание: 'Рабочее окно 4 В — существенно выше водных гелей: за счёт ЭХ-окна EMITFSI; ионная проводимость ионогеля составляет 30–50 % от чистой ИЖ (Suen 2022)'
     свойства:
@@ -145,15 +145,15 @@ id: material_ionogel
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
-    тип: 'веб_поиск'
+    тип: веб_поиск
     разбор: 'веб-верификация'
     url: 'https://www.sciencedirect.com/science/article/abs/pii/S138589472100680X'
-    проверено: '2026-11-06'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-11-06'
+  обновлено: '2026-12-02'
 ---
 # ionogel
 
@@ -179,7 +179,7 @@ id: material_ionogel
 
 ## Источники
 
-- Han et al. 2021, Chemical Engineering Journal 416, 129089 — UV-curable ionogel for all-solid-state supercapacitor (4 В, 25/75 PUA/EMITFSI, 150.88 Ф/г, 93.93 Вт·ч/кг, 2000.96 Вт/кг, 99 %/1000 циклов, 92 %/100 изгибов): https://www.sciencedirect.com/science/article/abs/pii/S138589472100680X
+- Han et al. 2021, Chemical Engineering Journal 416, 129089 — UV-curable ionogel for all-solid-state supercapacitor (4 В, 25/75 PUA/EMITFSI, 150.88 Ф/г, 93.93 Вт·ч/кг, 2000.96 Вт/кг, 99 %/1000 циклов, 92 %/100 изгибов): https://www.sciencedirect.com/science/article/abs/pii/S138589472100680XX
 - KNU Research Portal, аннотация публикации Han 2021: https://research.knu.ac.kr/en/publications/uv-curable-ionogel-for-all-solid-state-supercapacitor
 - ADS abstract 2021ChEnJ.41629089H: https://ui.adsabs.harvard.edu/abs/2021ChEnJ.41629089H/abstract
 - Suen et al. 2022, Advanced Materials Interfaces — обзор ионогелей (σ ионогеля 30–50 % от ИЖ): https://onlinelibrary.wiley.com/doi/10.1002/admi.202201405

@@ -57,13 +57,13 @@ id: material_ptfe_microwave_substrate
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: null
-  статус: извлечено
+  статус: верифицировано
   источник:
-    тип: web_search
-    url: null
-    дата: '2026-11-29'
+    тип: веб_поиск
+    url: 'https://www.rogerscorp.com/advanced-electronics-solutions/rt-duroid-laminates'
+    проверено: '2026-12-02'
   создано: '2026-11-29'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 
 # Материал: ptfe_microwave_substrate

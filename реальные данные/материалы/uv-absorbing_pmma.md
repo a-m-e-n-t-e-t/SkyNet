@@ -116,15 +116,15 @@ id: material_uv-absorbing_pmma
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
-    тип: 'веб_поиск'
+    тип: веб_поиск
     разбор: 'веб-поиск'
-    url: 'https://www.acrylite.co/files/content/acrylite.co/documents/product-information/ACRYLITE-Gallery-UV-filtering-OP3-technical-information.pdf'
-    проверено: '2026-11-06'
+    url: 'https://en.wikipedia.org/wiki/Poly(methyl_methacrylate)'
+    проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-12-01'
+  обновлено: '2026-12-02'
 ---
 # uv-absorbing_pmma
 
