@@ -120,7 +120,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-источник_url_2: https://us.aspina-group.com/en/learning-zone/columns/what-is/034
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -153,6 +152,7 @@ scaling_type: количественный
   - часть_bldc_enkoder_core (BLDC stator/rotor + encoder — критическая точность производства,
     Maxon/Faulhaber)
   - часть_bldc_enkoder_housing (al_6061-t6 + anodizing — стандартное производство)
+# legacy v9: источник_url_2: https://us.aspina-group.com/en/learning-zone/columns/what-is/034
 метаданные:
   версия_схемы: 11.0
   версия: реальная
