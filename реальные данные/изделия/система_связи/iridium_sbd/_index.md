@@ -54,13 +54,6 @@ id: izdelie_iridium_sbd
   - часть_iridium_sbd_ekranirovannyi_korpus
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -72,24 +65,19 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.iridium.com/products/iridium-9603-module; https://maxtena.com/Products/SATCOM-Solutions/Iridium-Solutions/Iridium-Modems-and-Transceivers/M9603G;
-  https://telemetry.groupcls.com/wp-content/uploads/2018/12/Iridium-9603-9603N_Developers-Guide.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.iridium.com/products/iridium-9603-module; https://maxtena.com/Products/SATCOM-Solutions/Iridium-Solutions/Iridium-Modems-and-Transceivers/M9603G;
       https://telemetry.groupcls.com/wp-content/uploads/2018/12/Iridium-9603-9603N_Developers-Guide.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 технологии_частей:
 - часть: часть_iridium_sbd_transformer_l_diapazona

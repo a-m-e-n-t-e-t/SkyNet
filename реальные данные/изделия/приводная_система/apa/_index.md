@@ -65,13 +65,6 @@ id: izdelie_apa
     роль: крепёжные узлы
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 1
   габариты_mm:
@@ -83,10 +76,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 наследуемые_материалы:
 - материал: pzt_keramika
   форма: спечённый пакет
@@ -133,20 +122,19 @@ scaling_type: количественный
   ограничивающие_части:
   - часть_apa_core (BaTiO3 piezo ceramic — критическая точность производства)
   - часть_apa_housing (aluminum + anodizing — стандартное производство)
-источник_url: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators;
-  https://www.mmech.com/cedrat-actuators/selection-guide-apas; https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators;
       https://www.mmech.com/cedrat-actuators/selection-guide-apas; https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

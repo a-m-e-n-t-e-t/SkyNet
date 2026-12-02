@@ -33,17 +33,6 @@ id: izdelie_bearing_steel_52100
   - ASTM A295 (high-carbon bearing quality steel)
   - ISO 683-17 (ball and roller bearing steels)
   - ГОСТ 801-78 (ШХ15)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://www.astmsteel.com/product/52100-bearing-steel-aisi
-источник_дата: 2026-11-09
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_100cr6
 наследуемые: {}
 дополнительные:

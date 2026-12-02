@@ -42,17 +42,6 @@ id: izdelie_stainless_steel_304
   - IEC 60086-2 (первичные литиевые элементы — требования к корпусу и герметичности)
   - UN 3090 (транспорт литий-металлических батарей — изделие_litii-tionilhloridnye_batarei)
   - EN 10088-2 / 1.4301 (X5CrNi18-10 европейский аналог — канон)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://www.msr.ch/media/pdf/Datasheet-Li-SOCI2-Battery-MSR175B54.pdf
-источник_дата: 2026-11-08
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_ss_aisi_304
 наследуемые: {}
 дополнительные:
@@ -100,8 +89,6 @@ canonical_inherits: material_ss_aisi_304
   корпус_герметичность: 'стекло-металлический ввод + лазерный шов — «Li-SOCl2 cells do not leak under normal operating conditions» (Uniross 2026)'
   совместимость_socl2: 'совместимость stainless с SOCl2-электролитами — Horning 1984 NASA NTRS 19840025605'
   атмосферная_стойкость: 'superior resistance to atmospheric corrosion (MSR datasheet) — внешний контур метрологии 20 лет'
-дата_создания: 2026-11-08
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная

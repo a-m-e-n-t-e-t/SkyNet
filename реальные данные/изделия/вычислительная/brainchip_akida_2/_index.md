@@ -180,7 +180,6 @@ scaling_type: количественный
   - 8
   SRAM_MB: 8
   источник: open-neuromorphic.org/hardware/akida-brainchip
-источник_разбора: пользовательский ввод
 метаданные:
   версия_схемы: 11.0
   версия: 'реальная'

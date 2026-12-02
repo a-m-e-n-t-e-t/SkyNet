@@ -54,13 +54,6 @@ id: izdelie_flat-face_couplings_iso_16028
   - часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.1
   габариты_mm:
@@ -86,24 +79,19 @@ scaling_type: количественный
     1.1 Вт <= 1.2 Вт; min 0.01 Вт (ожидание: потока нет, электроника M12 в дежурном
     режиме около 10 мВт), max 5 Вт (пиковая усреднённая тепловая нагрузка цикла перекачки:
     мгновенно 83-150 Вт при скважности 3-6% даёт 5 Вт среднее).'
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling;
-  https://www.stucchiusa.com/blog/glossary/iso-16028; https://summit-hydraulics.com/product-category/quick-disconnect-couplers/hydraulic-flat-face-iso-16028-quick-couplers/
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling; https://www.stucchiusa.com/blog/glossary/iso-16028;
       https://summit-hydraulics.com/product-category/quick-disconnect-couplers/hydraulic-flat-face-iso-16028-quick-couplers/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 технологии_частей:
 - часть: часть_flat-face_couplings_iso_16028_flat_face_korpus_gnezdo

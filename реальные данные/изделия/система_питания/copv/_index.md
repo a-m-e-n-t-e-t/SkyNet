@@ -41,13 +41,6 @@ id: izdelie_copv
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 5
   габариты_mm:
@@ -59,10 +52,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_copv_lainer_6061
   технология: goryachaya_shtampovka
@@ -137,21 +126,19 @@ scaling_type: количественный
     от поставщика, аэрокосмический grade)
   - часть_copv_housing (6061-T6 aluminum liner ASTM B209 + anodizing MIL-A-8625 —
     стандартное производство)
-источник_url: https://www.sciencedirect.com/science/article/pii/S2666682020300451;
-  https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
-  https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.sciencedirect.com/science/article/pii/S2666682020300451; https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/;
       https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

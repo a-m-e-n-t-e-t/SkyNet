@@ -132,13 +132,6 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 10
   габариты_mm:
@@ -168,24 +161,19 @@ scaling_type: количественный
     hts_element 13 500 + magnet 1 012 500 + shaft 264 600), запас +8.2 %; оси: l 220≥180,
     w 220≥180, h 200≥150'
   источник: Boeing HTS bearing research
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf;
-  https://www.mdpi.com/2076-3417/15/23/12563; https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf;
       https://www.mdpi.com/2076-3417/15/23/12563; https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

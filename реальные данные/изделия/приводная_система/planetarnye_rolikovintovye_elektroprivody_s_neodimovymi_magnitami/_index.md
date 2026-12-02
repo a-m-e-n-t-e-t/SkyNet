@@ -106,13 +106,6 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
   - часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 5
   габариты_mm:
@@ -168,24 +161,19 @@ scaling_type: количественный
     rollers 10 125 + seals 4 500), запас ×4.31; оси: l 420≥400 (screw), w 100≥90 (housing),
     h 470≥450 (housing)'
   источник: GSK / Rollvis planetary roller screw
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/Roller_screw; https://rollvis.com/rv-planetary-roller-screws/;
-  http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://en.wikipedia.org/wiki/Roller_screw; https://rollvis.com/rv-planetary-roller-screws/;
       http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

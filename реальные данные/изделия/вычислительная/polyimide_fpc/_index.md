@@ -123,13 +123,6 @@ id: izdelie_polyimide_fpc
     предел: габарит корпуса = габарит ядра + припуск ~15 % на стенки и крепёж
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 5
   габариты_mm:
@@ -141,24 +134,19 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials;
-  https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication; https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials;
       https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication; https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

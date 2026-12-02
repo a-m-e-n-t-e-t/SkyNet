@@ -117,13 +117,6 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 5
   габариты_mm:
@@ -145,24 +138,19 @@ scaling_type: количественный
     монтажный объём корпуса в Ø220 габарите'
   источник_url: https://www.scribd.com/doc/317064781/Clutch-Fl50k-Powder-Magnetic-Particle
   источник_url_2: https://www.kendrion.com/en/products/clutches-and-brakes
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work;
-  https://en.wikipedia.org/wiki/Magnetic_particle_clutch; https://placidindustries.com/products/clutches/magnetic-particle-clutches
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work;
       https://en.wikipedia.org/wiki/Magnetic_particle_clutch; https://placidindustries.com/products/clutches/magnetic-particle-clutches
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

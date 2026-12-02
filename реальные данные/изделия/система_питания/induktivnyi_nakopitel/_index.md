@@ -129,13 +129,6 @@ id: izdelie_induktivnyi_nakopitel
   - часть_induktivnyi_nakopitel_cooling
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 100
   габариты_mm:
@@ -194,23 +187,18 @@ scaling_type: количественный
   L_мкГн: 100
   I_max_kA: 50
   источник: GE pulsed power
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/Superconducting_magnetic_energy_storage;
-  https://shop.fellten.com/shop/gv200qa-1-gigavac-500-a-12-800-v-dc-contactor-hyper9-12957
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://en.wikipedia.org/wiki/Superconducting_magnetic_energy_storage; https://shop.fellten.com/shop/gv200qa-1-gigavac-500-a-12-800-v-dc-contactor-hyper9-12957
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

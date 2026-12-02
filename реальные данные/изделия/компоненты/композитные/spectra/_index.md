@@ -43,17 +43,6 @@ id: izdelie_spectra
   - ISO 2062 (текстиль — пряжа: разрывная нагрузка и удлинение, CRE-машины)
   - ASTM D885 (текстильные тросы и верёвки из промышленных волокон)
   - Honeywell Spectra fiber spec AFC-SP-012 (Capability Guide, S-900/S-1000/HT)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/oneam/en-us/high-performance-fibers/documents/honeywell-SpectraFiber-PhysicalProperties-chart.pdf
-источник_дата: 2026-11-06
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_uhmwpe
 наследуемые: {}
 дополнительные:
@@ -98,8 +87,6 @@ canonical_inherits: material_uhmwpe
     описание: 'высокопрочная стальная проволока: плотность 7.80 г/см³, tenacity ~3 gpd — удельная прочность Spectra выше в 15 раз; сталь проводящая, коррозирует, тонет'
     свойства: {плотность_kg_m3: '7800', tenacity_gpd: '~3'}
     применение: 'сталь — только где нужна жёсткость/температура; Spectra — лёгкие тяговые системы'
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная

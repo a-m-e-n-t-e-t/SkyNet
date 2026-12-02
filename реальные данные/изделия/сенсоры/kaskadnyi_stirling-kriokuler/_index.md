@@ -42,13 +42,6 @@ id: izdelie_kaskadnyi_stirling-kriokuler
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 4.0
   габариты_mm:
@@ -60,10 +53,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
   технология: frezervanie_chpu
@@ -147,20 +136,19 @@ scaling_type: количественный
     точность производства, lifetime >50000h)
   - часть_kaskadnyi_stirling-kriokuler_housing (aluminum + anodizing MIL-A-8625 —
     стандартное производство)
-источник_url: https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/; https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/;
-  https://ricor.com/innovation-category/swap-c-for-hot-detectors/
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://pubs.aip.org/aip/acp/article/613/1/1141-1148/728500/; https://www.eevblog.com/forum/thermal-imaging/micro-stirling-mechanical-cryo-cooler-teardown-by-fraser/;
       https://ricor.com/innovation-category/swap-c-for-hot-detectors/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

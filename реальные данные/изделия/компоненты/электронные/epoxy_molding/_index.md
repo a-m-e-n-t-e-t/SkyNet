@@ -38,17 +38,6 @@ id: izdelie_epoxy_molding
   - UL-94 V-0 (горючесть)
   - J-STD-020 (MSL-классификация корпусов — влагопоглощение/popcorning)
   - SB-U-01…04 — внутренние методики испытаний Sumitomo Bakelite
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/G700L.pdf
-источник_дата: 2026-11-08
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_epoxy
 наследуемые: {}
 дополнительные:

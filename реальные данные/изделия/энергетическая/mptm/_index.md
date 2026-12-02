@@ -109,13 +109,6 @@ id: izdelie_mptm
   - часть_mptm_korpus_s_izolyaciei
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 10
   габариты_mm:
@@ -129,22 +122,18 @@ scaling_type: количественный
   цена_usd: null
   источник_url: https://www.microgen-engine.com/engines
   источник_url_2: https://www.researchgate.net/publication/363037100_Performance_and_Operating_Characteristics_of_the_Microgen_1kW_Free_Piston_Stirling_Engine
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_url: https://www.microgenengine.com/
-источник_разбора: веб-ресёрч декомпозиции
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.microgenengine.com/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

@@ -71,13 +71,6 @@ id: izdelie_aesa_radar
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -89,10 +82,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_aesa_radar_aesa_antennaya_reshetka
   технология: fotolitografiya
@@ -222,20 +211,19 @@ scaling_type: количественный
   - часть_aesa_radar_core (GaAs/GaN T/R modules — критическая зависимость от Raytheon/RTX
     поставок; GaN (V)4 variant for USMC F/A-18C/D)
   - часть_aesa_radar_housing (al_6061-t6 + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://rfessentials.com/resources/rf-glossary/aesa-radar; https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture;
-  https://www.qorvo.com/products/p/QPM1002
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://rfessentials.com/resources/rf-glossary/aesa-radar; https://rfessentials.com/industry-news/radar-defense/aesa-tr-module-architecture;
       https://www.qorvo.com/products/p/QPM1002
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

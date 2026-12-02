@@ -63,13 +63,6 @@ id: izdelie_fleksury_8_diskov_po_0_15_mm
     роль: болты и втулки
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 1
   габариты_mm:
@@ -81,10 +74,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 наследуемые_материалы:
 - материал: spring_steel
   форма: штампованные мембраны
@@ -138,20 +127,19 @@ scaling_type: количественный
     точность штамповки)
   - часть_fleksury_8_diskov_po_0_15_mm_housing (aluminum + anodizing — стандартное
     производство)
-источник_url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050;
-  https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050;
       https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

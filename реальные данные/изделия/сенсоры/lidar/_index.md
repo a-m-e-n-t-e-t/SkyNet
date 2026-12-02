@@ -80,13 +80,6 @@ id: izdelie_lidar
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.83
   габариты_mm:
@@ -98,10 +91,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
   технология: tokarnaya_obrabotka_chpu
@@ -248,22 +237,20 @@ scaling_type: количественный
   - часть_lidar_core (905 nm laser + APD array — критическая зависимость от Velodyne/Ouster
     поставок)
   - часть_lidar_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor;
-  https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis;
-  https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor;
       https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis;
       https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

@@ -102,13 +102,6 @@ id: izdelie_quantum_cascade_laser
   - часть_quantum_cascade_laser_qcl_radiatornyy_korpus
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -120,24 +113,19 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package;
-  https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.alpeslasers.ch/encapsulation-in-hhl-housing; https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package;
       https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 технологии_частей:
 - часть: часть_quantum_cascade_laser_qcl_lazernyy_chip

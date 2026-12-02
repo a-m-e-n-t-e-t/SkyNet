@@ -43,13 +43,6 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.1
   габариты_mm:
@@ -67,10 +60,6 @@ scaling_type: количественный
     arXiv 2408.16096) + интерфейсная логика и DC-DC конвертеры платы модуля ~0.5 Вт;
     класс-прецедент радиационно-стойких бортовых вычислителей GR740 LEON4FT — менее
     3 Вт (core typical); Σ детей = 1.0 ≤ 1.5 — баланс сходится с запасом ×1.5
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_mtj_stek
   технология: mbe_epitaksiya
@@ -151,20 +140,19 @@ scaling_type: количественный
     зависимость, не space-qualified; TMR via NASA Schumann 2022 architecture)
   - часть_radiatsionno-stoikii_neiromorfnyi_tmr_housing (aluminum + anodizing MIL-A-8625,
     FCC Part 15 + ETSI EN 301 489 — стандартное производство)
-источник_url: https://en.wikipedia.org/wiki/Tunnel_magnetoresistance; https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2023SEI0001/_f;
-  https://www.nature.com/articles/srep42001
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://en.wikipedia.org/wiki/Tunnel_magnetoresistance; https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2023SEI0001/_f;
       https://www.nature.com/articles/srep42001
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

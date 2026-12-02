@@ -51,13 +51,6 @@ id: izdelie_optovolokonnaya_shina
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -77,10 +70,6 @@ scaling_type: количественный
     граница многотерминальной конфигурации
   источник_url_тепла: https://www.link-pp.com/resources/technical-specs/10gbase-t-sfp-power-heat-management-guide
   источник_url_2_тепла: https://core.ac.uk/download/pdf/42812227.pdf
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_optovolokonnaya_shina_opticheskie_izluchateli
   технология: mocvd_epitaksiya
@@ -177,22 +166,20 @@ scaling_type: количественный
     — критическая зависимость от avionics suppliers)
   - часть_optovolokonnaya_shina_housing (aluminum + anodizing MIL-A-8625 — стандартное
     производство)
-источник_url: https://corporate.murata.com/en-us/technology/techmag/metamorphosis20/productsmarket/module;
-  https://www.weunionfiber.com/optical-module-working-principle-a-complete-technical-guide-for-sfp-transceivers;
-  https://agiltron.com/category/fiber-optic-transceiver/
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://corporate.murata.com/en-us/technology/techmag/metamorphosis20/productsmarket/module;
       https://www.weunionfiber.com/optical-module-working-principle-a-complete-technical-guide-for-sfp-transceivers;
       https://agiltron.com/category/fiber-optic-transceiver/
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

@@ -65,13 +65,6 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
     роль: штуцеры и хомуты
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 1
   габариты_mm:
@@ -114,13 +107,6 @@ scaling_type: количественный
   - часть_..._housing (aluminum + anodizing — стандартное производство)
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle;
-  https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf; https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
-источник_дата: '2026-11-29'
 наследуемые_материалы:
 - материал: silikon_40_50_shore_a
   форма: экструзионная трубка
@@ -141,14 +127,16 @@ scaling_type: количественный
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle;
       https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf;
       https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

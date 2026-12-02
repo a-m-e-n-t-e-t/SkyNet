@@ -14,13 +14,6 @@ id: izdelie_akusticheskaya_linza
 дочерние_части: []
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.5
   габариты_mm:
@@ -32,10 +25,6 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
-дата_создания: &id001 2026-11-03
-дата_обновления: 2026-11-30
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 масштабируемость:
   режим: масштабируемая
   параметры:
@@ -66,20 +55,19 @@ scaling_type: количественный
   ограничивающие_части:
   - часть_akusticheskaya_linza_core (metamaterial meta-atoms ~2mm unit cell — критическая точность производства)
   - часть_akusticheskaya_linza_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
-источник_url: https://www.yamauchi-rubber.com/products/medical-probe; https://pubmed.ncbi.nlm.nih.gov/19406717;
-  https://patents.google.com/patent/US4651850A/en
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.yamauchi-rubber.com/products/medical-probe; https://pubmed.ncbi.nlm.nih.gov/19406717;
       https://patents.google.com/patent/US4651850A/en
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
 

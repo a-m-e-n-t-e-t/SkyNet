@@ -44,17 +44,6 @@ id: izdelie_karbon
     источник_url: https://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1036&context=mae_stures
 исследовательская_группа: group_toray
 стандарты: ['ASTM D4018', 'ISO 10618']
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_разбора: веб-верификация
-источник_url: https://www.toraycma.com/wp-content/uploads/T300-Data-Sheet.pdf
-источник_дата: 2026-11-06
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_cnt
 наследуемые: {}
 дополнительные:
@@ -93,8 +82,6 @@ canonical_inherits: material_cnt
       k_плоскостная_Вт_мК: '10–233 (NASA, волокна T-300)'
     применение: экстремальные температуры (тормоза, экраны) — эпоксидные CFRP тут неприменимы
     источник_url: https://ntrs.nasa.gov/api/citations/19970041399/downloads/19970041399.pdf
-дата_создания: 2026-11-03
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная

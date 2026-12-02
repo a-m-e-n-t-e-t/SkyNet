@@ -51,13 +51,6 @@ id: izdelie_usb-c
     источник_обоснования: web_search
 scaling_type: количественный
 соединители: []
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-ии_перепроектирован:
-  статус: false
-  верификация: []
 основные:
   масса_kg: 0.05
   габариты_mm:
@@ -88,10 +81,6 @@ scaling_type: количественный
   источник_url_2: https://www.ti.com/product/TPS25750
   источник_url_3: https://www.te.com/en/products/connectors/audio-and-video-connectors/usb-connectors/usb-type-c-connectors.html
   источник_дата: 2026-11-08
-дата_создания: &id001 2026-11-03
-дата_обновления: '2026-11-29'
-источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_usb-c_usb_c_metallicheskie_shell
   технология: shtampovka_listovaya
@@ -172,20 +161,19 @@ scaling_type: количественный
   ограничивающие_части:
   - часть_usb-c_core (becu contacts + 24-pin receptacle — критическая точность производства)
   - часть_usb-c_housing (aluminum shielding + anodizing — стандартное производство)
-источник_url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets;
-  https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered; https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
-источник_дата: '2026-11-29'
 метаданные:
   версия_схемы: 11.0
   версия: реальная
   статус_реальности: real
+  доступность: промышленный
   статус: извлечено
+  ии_перепроектирован: нет
   источник:
     тип: web_search
     url: https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets; https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered;
       https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
     дата: '2026-11-29'
-  создано: *id001
+  создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
 

@@ -38,17 +38,6 @@ id: izdelie_gst_chalcogenide
   - JEDEC JESD22 — методы надёжностных испытаний памяти (endurance/retention/TID-квалификация PCM)
   - AEC-Q100 — квалификация ePCM-компонентов automotive
   - MIL-STD-883 / ESCC — радиационные испытания космических NVM (TID/SEE)
-версия: реальная
-статус_реальности: real
-доступность: промышленный
-статус: извлечено
-источник: web_search
-источник_url: https://www.techinsights.com/blog/intel-3d-xpoint-memory-die-removed-intel-optanetm-pcm-phase-change-memory
-источник_дата: 2026-11-08
-источник_разбора: веб-верификация
-ии_перепроектирован:
-  статус: false
-  верификация: []
 canonical_inherits: material_gst
 наследуемые: {}
 дополнительные:
@@ -94,8 +83,6 @@ canonical_inherits: material_gst
   энергия_set_ipcm: '90 пДж (0.3 мА × 3 В × 100 нс, Simpson 2011)'
   3d_xpoint_кристалл: '206.5 мм² (16.16×12.78 мм), 91.4 % памяти — TechInsights teardown'
   толщина_плёнок: '10–100 нм (магнетронное напыление)'
-дата_создания: 2026-11-08
-дата_обновления: 2026-11-09
 метаданные:
   версия_схемы: 11.0
   версия: реальная
