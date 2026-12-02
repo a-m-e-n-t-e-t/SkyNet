@@ -109,15 +109,15 @@ id: material_h2so4_aqueous
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
-    тип: 'веб_поиск'
+    тип: веб_поиск
     разбор: 'веб-верификация'
-    url: 'https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery'
-    проверено: '2026-11-09'
+    url: 'https://discoverbattery.com/support/learning-center/battery-101/what-is-the-freezing-point-of-battery-acid-electrolyte'
+    проверено: '2026-12-02'
   создано: '2026-11-09'
-  обновлено: 2026-12-01
+  обновлено: '2026-12-02'
 ---
 # h2so4_aqueous
 
