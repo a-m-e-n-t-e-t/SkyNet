@@ -1472,9 +1472,13 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         sh_tip_predka = None
         if zona.startswith("работа и и/"):
             tip_predka = str(fm.get("тип") or "")
+            # часть/сборка обёртки живут по шаблону изделия (плоский v9-формат
+            # уровней 2–4 — те же ключи, отдельного шаблона части нет)
             imja_tipa = {"материал": "шаблон_материала.md",
                          "изделие": "шаблон_изделия.md",
-                         "технология": "шаблон_технологии.md"}.get(tip_predka)
+                         "технология": "шаблон_технологии.md",
+                         "часть": "шаблон_изделия.md",
+                         "сборка": "шаблон_изделия.md"}.get(tip_predka)
             if imja_tipa:
                 put_tipa = root / "шаблоны" / imja_tipa
                 if put_tipa.exists():
