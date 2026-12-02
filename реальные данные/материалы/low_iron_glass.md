@@ -65,15 +65,15 @@ id: material_low_iron_glass
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: 9
-  статус: извлечено
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
     тип: веб_поиск
     разбор: веб_поиск
     url: 'https://www.pilkington.com/en-us/united-states-and-canada/architectural-and-technical-glass/product-categories/enhanced-visibility/pilkington-optiwhite'
-    проверено: 2026-11-30
+    проверено: '2026-12-02'
   создано: 2026-11-27
-  обновлено: 2026-11-30
+  обновлено: '2026-12-02'
 ---
 
 # Низкожелезистое стекло (low-iron glass)

@@ -68,15 +68,15 @@ id: material_pt_carbon
   версия_данных: реальная
   реальность: реальный
   доступность_tlr: 9
-  статус: извлечено
+  статус: верифицировано
   ии_перепроектирован: нет
   источник:
     тип: веб_поиск
     разбор: веб_поиск
-    url: 'https://matthey.com/products-and-markets/pgms-and-circularity/pgm-chemicals-and-catalysts/catalysts/heterogeneous-catalysts/pt-carbon'
-    проверено: 2026-11-30
+    url: 'https://en.wikipedia.org/wiki/Platinum_on_carbon'
+    проверено: '2026-12-02'
   создано: 2026-11-27
-  обновлено: 2026-11-30
+  обновлено: '2026-12-02'
 ---
 
 # Платина на углероде (Pt/C)
