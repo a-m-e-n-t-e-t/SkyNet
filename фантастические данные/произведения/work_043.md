@@ -8,7 +8,7 @@ id: SkyNet-Work-043
 каноничность: apocrypha
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T1", "SkyNet-T850", "SkyNet-TX"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

@@ -8,7 +8,7 @@ id: SkyNet-Work-004
 каноничность: canon
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Aerostat", "SkyNet-AerostatBomber", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-Hydrobot", "SkyNet-MarcusWright", "SkyNet-MotoTerminator", "SkyNet-T600Early", "SkyNet-T900", "SkyNet-TRIP", "SkyNet-Turret"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:

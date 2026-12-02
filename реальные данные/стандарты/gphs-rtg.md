@@ -6,7 +6,7 @@ id: standart_gphs-rtg
 название: General Purpose Heat Source — Radioisotope Thermoelectric Generator
 статус_действия: действует
 организация: NASA / DOE
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   реальность: реальный
@@ -31,7 +31,6 @@ GPHS-RTG — NASA / DOE → Anodisc сброс He (heritage)
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | стандарт | — | canon |
-
 
 ## Источники
 

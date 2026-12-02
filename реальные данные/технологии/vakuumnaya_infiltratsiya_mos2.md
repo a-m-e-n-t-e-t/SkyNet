@@ -1,6 +1,6 @@
 ---
 id: tekhnologia_vakuumnaya_infiltratsiya_mos2
-канонический_id: 'tekhnologia_vakuumnaya_infiltratsiya_mos2'
+
 тип: технология
 категория: обработка
 область_применения:
@@ -28,7 +28,7 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
   материалы_для_процесса: []
   допуски: null
   ограничения: null
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   версия: 'реальная'
@@ -56,7 +56,6 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
 | Параметр | Значение | Единица | Источник |
 |---|---|---|---|
 | тип узла | технология | — | canon |
-
 
 ## Источники
 

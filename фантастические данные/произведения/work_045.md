@@ -8,7 +8,7 @@ id: SkyNet-Work-045
 каноничность: apocrypha
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Aerostat", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-Hydrobot", "SkyNet-MotoTerminator", "SkyNet-T600", "SkyNet-T600Early", "SkyNet-T800", "SkyNet-T900"]
-дата_обновления: 2026-11-03
+
 метаданные:
   версия_схемы: 11.0
   источник:
