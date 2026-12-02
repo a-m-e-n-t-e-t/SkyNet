@@ -243,6 +243,12 @@ NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плат
 NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плате: назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 2 заглушек: доли узлов — оценка по teardown/данным NVIDIA (модуль 260-контактный SoM, несущая плата с БП и накопителем)).
 
+## Варианты реализации
+
+- Orin Nano 4/8 ГБ — по памяти и теплопакету.
+- Orin NX 8/16 ГБ — больше ядер GPU.
+- AGX Orin 32/64 ГБ — верх сегмента.
+
 ## Источники
 
 - AES Techno — Jetson carrier board design (SoC+LPDDR5 на модуле; питание/накопитель на несущей) — https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/

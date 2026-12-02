@@ -205,6 +205,11 @@ scaling_type: количественный
 Микроконтроллер STM32 (класс LQFP-корпуса: кристалл + ледфрейм + бонды + компаунд): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка по конструкции пластикового QFP-корпуса (polymerinnovationblog: die attach, wire bonds, epoxy molding; TI: ball bond/wedge bond): доминирует компаунд и ледфрейм).
 
+## Варианты реализации
+
+- Семейства STM32 (F0/F1/F4/H7/L4/U5...) — классы производительности и потребления.
+- Корпуса/память внутри семейства — субварианты под плату.
+
 ## Источники
 
 - Polymer Innovation Blog — Wire Bonded Packages (die attach, gold wire bonds, epoxy mold) — https://polymerinnovationblog.com/polymers-electronic-packaging-wire-bonded-packages-2
