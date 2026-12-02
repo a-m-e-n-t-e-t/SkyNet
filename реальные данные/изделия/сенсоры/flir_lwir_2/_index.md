@@ -214,6 +214,11 @@ FLIR Vue TZ20 — сдвоенная LWIR тепловизионная поле�
 FLIR Vue TZ20 — сдвоенная LWIR тепловизионная полезная нагрузка (2× Boson 640×512), Teledyne FLIR: назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (полная масса полезной нагрузки 640 г и защита IP44 — пресс-релиз FLIR и datasheet Vue TZ20(-R); разбивка по узлам — инженерная оценка (открытых teardown нет), с учётом известной массы ядер Boson (7,5 г без объектива) и длиннофокусной ИК-оптики узкого канала).
 
+## Варианты реализации
+
+- LWIR-модули FLIR-класса 2-го поколения.
+- С закрытыми (cooled) и неохлаждаемыми (VOx) матрицами.
+
 ## Источники
 
 - FLIR Systems Introduces Vue TZ20 Dual Thermal Camera Drone Payload (пресс-релиз) — https://oem.flir.com/about/news/flir-systems-introduces-vue-tz20-dual-thermal-camera-drone-payload

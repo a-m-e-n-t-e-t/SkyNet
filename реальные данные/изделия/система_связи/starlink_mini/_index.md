@@ -208,6 +208,11 @@ Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых форм
 Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 2 заглушек; общий вес из официального спецификата 1,10 кг (2,43 lb), доли узлов — оценка по teardown Oleg Kutkov).
 
+## Варианты реализации
+
+- Starlink Mini (компакт) и Standard — классы.
+- Региональные варианты (антенны/частоты).
+
 ## Источники
 
 - Oleg Kutkov — Starlink Mini teardown (SoC Catapult, 8 Gb, 2 beamformer, GNSS) — https://x.com/olegkutkov/status/1817929594902585421

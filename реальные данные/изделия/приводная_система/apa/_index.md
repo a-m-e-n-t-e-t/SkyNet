@@ -173,6 +173,11 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies). Реальная кон�
 APA — Amplified Piezo Actuator (CEDRAT Technologies): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка от массы APA-модулей CEDRAT (типовые 10–100 г): пьезостек и стальная оболочка — доминанты (оболочка одновременно пре stressed стек)).
 
+## Варианты реализации
+
+- APA (stacked) актуаторы разных типоразмеров и жёсткостей.
+- С усилителем перемещения (гибкие шарниры) и без.
+
 ## Источники
 
 - CEDRAT — Amplified Piezo Actuators (MLA + shell, patented) — https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators

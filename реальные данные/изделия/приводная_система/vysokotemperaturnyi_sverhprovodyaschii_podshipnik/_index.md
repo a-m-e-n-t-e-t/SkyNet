@@ -218,6 +218,11 @@ scaling_type: количественный
 Высокотемпературный сверхпроводящий магнитный подшипник (ВТСП-МП, YBCO bulk + криостат): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена: криостат с YBCO — реальный узел (Werfel 2012: compact YBCO bearing with in-situ Stirling cryocooler); существующие доли узлов сохранены и сбалансированы).
 
+## Варианты реализации
+
+- ВТСП-подшипники YBCO-класса разных диаметров.
+- С магнитными (NdFeC/SmCo) опорами и криостатами.
+
 ## Источники
 
 - Werfel et al. 2012 — Compact YBCO bearing with in-situ Stirling cryocooler (SuST) — https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf

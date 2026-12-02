@@ -177,6 +177,11 @@ scaling_type: количественный
 Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка по конструкции волоконного контура: доминирует волоконная оболочка с жидкостью, остальное — электроды и электроконтур).
 
+## Варианты реализации
+
+- Электрофлюидные волокна (MIT-класс) разной длины.
+- Разные жидкости-заряды и оболочки волокон.
+
 ## Источники
 
 - MIT — Electrofluidic fiber muscles (Science Robotics, обзор) — https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems

@@ -43,6 +43,10 @@ id: izdelie_emc_underfill
 
 Историческая атрибуция технологии: flip-chip появился в IBM в начале 1960-х (Solid Logic Technology), но на дешёвые органические платы его перевёл именно underfill — в 1992 году Yutaka Tsukada (IBM Japan) опубликовал данные, что «FC chips could be reliably attached directly to PWB laminate if the chips were similarly underfilled» (обзор origins of flip chip, imapsource.org; процесс SBB — solder bump bonding + underfill). Второе поколение — no-flow underfill, совмещённый с пайкой: первый патент на материал — C.P. Wong и S.H. Shi (Georgia Institute of Technology), «No-flow underfill of epoxy resin, anhydride, fluxing agent and surfactant», US 6,180,696 (30.01.2001, Georgia Tech Research Corp.). Класс формовочных компаундов (EMC) для корпусирования ИС создан и де-факто стандартизован Sumitomo Bakelite (линейка SUMIKON EME — эталонные эпоксидные формовочные компаунды для полупроводниковых пакетов).
 
+## Состав
+
+Однокомпонентное изделие (материал-компонент): составных частей не выделяется, декомпозиция не применяется. Состав и структура материала — в карточке материала (см. «Используемые материалы»).
+
 ## Принцип работы
 
 Андерфилл: капиллярно затекает под BGA-компонент и перераспределяет термоупругие напряжения между паяными соединениями и платой.
@@ -65,3 +69,12 @@ id: izdelie_emc_underfill
 - https://patents.google.com/patent/US6180696B1/en (Wong C.P., Shi S.H., Georgia Tech — первый патент на no-flow underfill, US 6,180,696, 30.01.2001)
 - https://repository.gatech.edu/bitstreams/fd36e6d9-82c2-4494-9223-74215a6ae41b/download (C.P. Wong, IEEE 2004: «The first patent on the no-flow underfill material was by Wong and Shi at the Georgia Institute of Technology»)
 - https://www.sumibe.co.jp/english/product/it-materials/epoxy/sumikon-eme (Sumitomo Bakelite SUMIKON EME — класс эпоксидных формовочных компаундов для корпусирования ИС)
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] оптимальная_структура.вариант_id для каждой части ссылается на существующий вариант в карточке материала (F62).
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] Габариты обоснованы: V ≥ ΣV(детей) × 1.15 (F15g).
+- [ ] Для ии-улучшенной: предок + улучшения + real_check (§12.7).

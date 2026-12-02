@@ -141,6 +141,11 @@ MEMS-микрофоны класса Knowles SiSonic (SPK0641). Реальная
 MEMS-микрофоны класса Knowles SiSonic (SPK0641): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка от массы микрофона ~1 мг в корпусе LGA 3×4×1 мм; поузловые массы не публикуются — конструкция по сечениям SiSonic Design Guide).
 
+## Варианты реализации
+
+- MEMS-микрофоны аналоговые/цифровые (PDM).
+- Классы SNR и размеров порта.
+
 ## Источники
 
 - Knowles — SiSonic Design Guide (Base, CMOS, MEMS, acoustic port hole) — https://media.digikey.com/pdf/Data%20Sheets/Knowles%20Acoustics%20PDFs/SiSonic_Design_Guide.pdf

@@ -201,6 +201,11 @@ Continental ARS408-21 — твердотельный радар большой �
 Continental ARS408-21 — твердотельный радар большой дальности 77 ГГц (типовой представитель класса automotive 77–79 ГГц; класс электроники — однокристальные FMCW-чипсеты типа TI AWR1843): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (масса датчика 320 г, корпус PBT GF 30 (datasheet ARS408-21); двухплатная конструкция с алюминиевым экраном, серийно-запитанные патч-антенны 2 TX/3 RX на PTFE — teardown ARS 4-B (Advanced Structures); разбивка 320 г по узлам — инженерная оценка).
 
+## Варианты реализации
+
+- Твердотельные mmWave-радары (77/79 ГГц).
+- Мимик-радары ( cascaded) и одиночные чипы.
+
 ## Источники
 
 - ARS 408-21 Long Range Radar Sensor 77 GHz — Data Sheet (Hexagon/Autonomoustuff) — https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf

@@ -193,6 +193,11 @@ scaling_type: количественный
 Электромагнитная порошковая муфта/тормоз (magnetic particle clutch, класс Placid Industries): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (частичная замена 3 заглушек: существующие доли узлов (ротор с порошком, катушка) сохранены и сбалансированы реальной конструкцией Placid/Wikipedia).
 
+## Варианты реализации
+
+- Порошковые муфты/тормоза разных моментов и размеров.
+- С водяным охлаждением (серии FZ) и воздушные (классы).
+
 ## Источники
 
 - Placid Industries — How Magnetic Particle Clutches Work (dry stainless steel powder, stationary coil) — https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work

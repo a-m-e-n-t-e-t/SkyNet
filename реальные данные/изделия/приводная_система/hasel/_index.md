@@ -182,6 +182,11 @@ HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018
 HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018): назначение и принцип — см. карточки частей; состав подтверждён
 веб-ресёрчем 2026-11-29 (оценка по конструкции Peano-HASEL: доминирует плёночный пакет с жидким диэлектриком, электроды — заметная доля).
 
+## Варианты реализации
+
+- HASL-актуаторы (HAXEL) разных геометрий и жидкостей.
+- Гибкие и жёсткие каркасы — исполнение.
+
 ## Источники
 
 - Kellaris et al. 2018 — Peano-HASEL actuators (Science Robotics) — https://www.science.org/doi/10.1126/scirobotics.aar3276
