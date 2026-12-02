@@ -1,7 +1,7 @@
 ---
 id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 тип: реализация_модели
-базовая_модель: SkyNet-skynet_defense_grid
+базовая_модель: SkyNet-DefenseGrid
 используемые_изделия: [izdelie_mikrokanalnye_ohlazhdayuschie_plastiny]
 используемые_технологии: [frezervanie_chpu]
 используемые_материалы: [copper, al_6061-t6]
@@ -39,6 +39,35 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 # mikrokanalnye_ohlazhdayuschie_plastiny
 
 > **Единый источник данных.** Итоговые значения реализации — в YAML front matter (`основные`, `дополнительные`); тело — повествование, ссылки и методика расчёта; повторять итоговые значения запрещено (F26).
+
+## Целевая модель
+
+- **Базовая модель:** `SkyNet-DefenseGrid` → [skynet_defense_grid](../../../../../фантастические данные/модели/skynet_defense_grid.md)
+
+## Состав реализации
+
+**Изделия:**
+- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` → [_index](../../../../../реальные данные/изделия/система_охлаждения/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md)
+
+**Технологии:**
+- `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)
+
+**Материалы:**
+- `copper` → [copper](../../../../../реальные данные/материалы/copper.md)
+- `al_6061-t6` → [al_6061-t6](../../../../../реальные данные/материалы/al_6061-t6.md)
+
+## Расчёт параметров
+
+Значения реализации — в front matter (`основные`, `дополнительные`); карточка — копия изделия-оригинала (штатный механизм ведомости реализаций, Трекер 0), детальный BOM — в оригинале.
+
+| Параметр | Источник значения |
+|---|---|
+| масса_kg | front matter (скопировано из карточки-оригинала изделия) |
+| габариты_mm | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_энергии_W | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_тепла_W | front matter (скопировано из карточки-оригинала изделия) |
+| подсистемы_покрыты | front matter: 1 подсистем(ы) |
+
 
 ## Описание
 

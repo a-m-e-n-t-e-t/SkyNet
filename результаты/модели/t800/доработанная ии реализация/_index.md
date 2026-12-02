@@ -51,6 +51,45 @@ real_check:
 ---
 
 # Изделие-обёртка: SkyNet-T800
+## Целевая модель
+
+- **Базовая модель:** `SkyNet-T800` → [t800](../../../../фантастические данные/модели/t800.md)
+
+## Состав реализации
+
+**Изделия:**
+- (не указаны)
+
+**Технологии:**
+- `vakuumnoe_spekanie` → [vakuumnoe_spekanie](../../../../реальные данные/технологии/vakuumnoe_spekanie.md)
+- `ion_implantation_si` → [ion_implantation_si](../../../../реальные данные/технологии/ion_implantation_si.md)
+- `galvanika` → [galvanika](../../../../реальные данные/технологии/galvanika.md)
+- `frezervanie_chpu` → [frezervanie_chpu](../../../../реальные данные/технологии/frezervanie_chpu.md)
+- `parylene_c` → [parylene_c](../../../../реальные данные/технологии/parylene_c.md)
+- `pol-lwir` → [pol-lwir](../../../../реальные данные/технологии/pol-lwir.md)
+- `bare-die_integration` → [bare-die_integration](../../../../реальные данные/технологии/bare-die_integration.md)
+- `anodirovanie` → [anodirovanie](../../../../реальные данные/технологии/anodirovanie.md)
+
+**Материалы:**
+- `hyperalloy_t800`
+- `silicon_neural_net`
+- `lithium_hydrogen_cell`
+- `living_tissue_clone`
+- `si` → [si](../../../../реальные данные/материалы/si.md)
+- `poliimid` → [poliimid](../../../../реальные данные/материалы/poliimid.md)
+- `al_6061-t6` → [al_6061-t6](../../../../реальные данные/материалы/al_6061-t6.md)
+
+## Расчёт параметров
+
+Значения реализации — в front matter (`основные`, `дополнительные`); карточка — копия изделия-оригинала (штатный механизм ведомости реализаций, Трекер 0), детальный BOM — в оригинале.
+
+| Параметр | Источник значения |
+|---|---|
+| масса_kg | front matter (скопировано из карточки-оригинала изделия) |
+| максимальная_скорость_км_ч | front matter (скопировано из карточки-оригинала изделия) |
+| подсистемы_покрыты | front matter: 0 подсистем(ы) |
+
+
 
 ## Описание
 

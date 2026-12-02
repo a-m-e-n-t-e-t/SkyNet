@@ -1,7 +1,7 @@
 ---
 id: izdelie_sic_mosfet
 тип: реализация_модели
-базовая_модель: SkyNet-t70
+базовая_модель: SkyNet-T70
 используемые_изделия: [izdelie_sic_mosfet]
 используемые_технологии: [ion_implantation_si, galvanika, diffuzionnaya_svarka, anderfill, smd_montazh_oplavleniem]
 используемые_материалы: [silicon_carbide, copper_alloy, aluminum, epoxy_molding, lead_free_solder]
@@ -40,6 +40,42 @@ id: izdelie_sic_mosfet
 # Изделие: SiC MOSFET
 
 > **Единый источник данных.** Итоговые значения реализации — в YAML front matter (`основные`, `дополнительные`); тело — повествование, ссылки и методика расчёта; повторять итоговые значения запрещено (F26).
+
+## Целевая модель
+
+- **Базовая модель:** `SkyNet-T70` → [t70](../../../../../фантастические данные/модели/t70.md)
+
+## Состав реализации
+
+**Изделия:**
+- `izdelie_sic_mosfet` → [_index](../../../../../реальные данные/изделия/вычислительная/sic_mosfet/_index.md)
+
+**Технологии:**
+- `ion_implantation_si` → [ion_implantation_si](../../../../../реальные данные/технологии/ion_implantation_si.md)
+- `galvanika` → [galvanika](../../../../../реальные данные/технологии/galvanika.md)
+- `diffuzionnaya_svarka` → [diffuzionnaya_svarka](../../../../../реальные данные/технологии/diffuzionnaya_svarka.md)
+- `anderfill` → [anderfill](../../../../../реальные данные/технологии/anderfill.md)
+- `smd_montazh_oplavleniem` → [smd_montazh_oplavleniem](../../../../../реальные данные/технологии/smd_montazh_oplavleniem.md)
+
+**Материалы:**
+- `silicon_carbide`
+- `copper_alloy` → [copper_alloy](../../../../../реальные данные/материалы/copper_alloy.md)
+- `aluminum` → [aluminum](../../../../../реальные данные/материалы/aluminum.md)
+- `epoxy_molding` → [epoxy_molding](../../../../../реальные данные/материалы/epoxy_molding.md)
+- `lead_free_solder` → [lead_free_solder](../../../../../реальные данные/материалы/lead_free_solder.md)
+
+## Расчёт параметров
+
+Значения реализации — в front matter (`основные`, `дополнительные`); карточка — копия изделия-оригинала (штатный механизм ведомости реализаций, Трекер 0), детальный BOM — в оригинале.
+
+| Параметр | Источник значения |
+|---|---|
+| масса_kg | front matter (скопировано из карточки-оригинала изделия) |
+| габариты_mm | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_энергии_W | front matter (скопировано из карточки-оригинала изделия) |
+| выработка_тепла_W | front matter (скопировано из карточки-оригинала изделия) |
+| подсистемы_покрыты | front matter: 1 подсистем(ы) |
+
 
 ## Описание
 
