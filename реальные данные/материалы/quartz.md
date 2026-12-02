@@ -151,6 +151,10 @@ id: material_quartz
 | тип узла | материал | — | canon |
 
 
+## Технологии получения
+
+Плавление кварцевого песка/кристаллов (электроплавка в вакууме, ~2000 °C), формование труб/слитков (OCR); волокно — [vityagivanie_opticheskogo_volokna](../технологии/vityagivanie_opticheskogo_volokna.md).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -175,6 +179,12 @@ id: material_quartz
 - `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.6)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- Боросиликат — дешевле, ниже термошок.
+- Керамика (Al₂O₃) — механика.
+- Сапфир — твёрже, дороже.
 
 ## Источники
 

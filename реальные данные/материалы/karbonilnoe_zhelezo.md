@@ -137,6 +137,10 @@ id: material_karbonilnoe_zhelezo
 | тип узла | материал | — | canon |
 
 
+## Технологии получения
+
+Карбонильный синтез: разложение Fe(CO)₅ на нагретой поверхности — [karbonilnyi_sintez_poroshka_zheleza](../технологии/karbonilnyi_sintez_poroshka_zheleza.md).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -144,6 +148,12 @@ id: material_karbonilnoe_zhelezo
 - `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor` — `часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor` (доля 0.6)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- Электролитическое железо — чище по O, крупнее частицы.
+- Водородно-восстановленное — дешевле, губчатое.
+- Атмосферно-распылённые порошки — крупносерийно.
 
 ## Источники
 

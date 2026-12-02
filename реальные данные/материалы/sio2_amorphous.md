@@ -118,6 +118,10 @@ id: material_sio2_amorphous
 | тип узла | материал | — | canon |
 
 
+## Технологии получения
+
+Термическое окисление Si (сухое/влажное) для подзатворных окислов; PECVD/PECVD-плёнки — из силана; TEOS-CVD;CMP-планаризация [cmp](../технологии/cmp.md).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -139,6 +143,12 @@ id: material_sio2_amorphous
 - `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` — `часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam` (доля 0.2)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- HfO₂-хай-к — замена подзатворного окисла.
+- SiN — барьер/травильная маска.
+- Low-k (SiOC) — межуровневый диэлектрик.
 
 ## Источники
 

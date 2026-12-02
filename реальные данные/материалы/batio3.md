@@ -205,6 +205,10 @@ id: material_batio3
 | тип узла | материал | — | canon |
 
 
+## Технологии получения
+
+Твердофазный синтез BaCO₃ + TiO₂ ([tverdofaznyi_sintez](../технологии/tverdofaznyi_sintez.md)); альтернативы — оксалатное соосаждение и гидротермальный синтез; керамика — прессование + спекание 1250–1350 °C.
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -226,6 +230,12 @@ id: material_batio3
 - `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk` — `часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk` (доля 0.9)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- PZT — сильнее пьезоэффект (содержит Pb, RoHS-ограничения).
+- Ba(Zr,Ti)O₃ и BST — подстроечные конденсаторные среды.
+- CaTiO₃ — диэлектрический наполнитель.
 
 ## Источники
 

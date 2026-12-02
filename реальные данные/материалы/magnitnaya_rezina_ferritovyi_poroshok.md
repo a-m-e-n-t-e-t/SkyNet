@@ -141,6 +141,12 @@ id: material_magnitnaya_rezina_ferritovyi_poroshok
 | тип узла | материал | — | canon |
 
 
+## Аналоги и заменители
+
+- NdFeB-эластомеры — сильнее отклик, дороже.
+- SrFe₁₂O₁₉ vs Fe₃O₄ — анизотропия наполнителя.
+- CIP-силикон (карбонильное железо) — мягкие магниты другого класса.
+
 ## Источники
 
 - K. Song et al., «Fe₃O₄–Silicone Mixture as Flexible Actuator» — ρ 1240 кг/м³, E 1.75 ± 0.11 МПа, Ecoflex 0030, 1–20 wt%, p2p 5.19 мм @5 wt%, резонанс 3 Гц: <https://pmc.ncbi.nlm.nih.gov/articles/PMC5978130> (проверено 2026-11-06)

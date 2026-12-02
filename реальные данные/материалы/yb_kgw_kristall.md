@@ -157,6 +157,10 @@ id: material_yb_kgw_kristall
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+## Технологии получения
+
+Рост Yb:KGW методом Чохральского ([metod_chohralskogo](../технологии/metod_chohralskogo.md)) из расплава K₂W₂O₇-флюса; ориентация по осям Ng/Np, полировка.
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -164,6 +168,12 @@ id: material_yb_kgw_kristall
 - `часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw` — `часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw` (доля 0.55)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- Yb:YAG — выше теплопроводность, выше порог насыщения.
+- Yb:CaF₂ — широкий спектр усиления.
+- Nd:YVO₄ — накачка 808 нм, поляризация.
 
 ## Источники
 

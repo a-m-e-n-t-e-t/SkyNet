@@ -109,6 +109,10 @@ id: material_ingaas
 |---|---|---|---|
 | тип узла | материал | — | canon |
 
+## Технологии получения
+
+Эпитаксия на InP: [mbe_epitaksiya](../технологии/mbe_epitaksiya.md) или [mocvd_epitaksiya](../технологии/mocvd_epitaksiya.md); подложки InP — [metod_chohralskogo](../технологии/metod_chohralskogo.md) (LEC/VGF).
+
 ## Применение в изделиях
 
 **Используется в частях/изделиях (по BOM):**
@@ -118,6 +122,12 @@ id: material_ingaas
 - `часть_optovolokonnaya_shina_fotopriemniki` — `часть_optovolokonnaya_shina_fotopriemniki` (доля 0.5)
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
+
+## Аналоги и заменители
+
+- GaAs — дешевле, короче волна.
+- HgCdTe — охлаждаемые приёмники 3–5/8–12 мкм.
+- Ge — фотоприёмники дешевле, ниже скорость.
 
 ## Источники
 

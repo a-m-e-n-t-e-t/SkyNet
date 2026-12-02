@@ -143,6 +143,12 @@ id: material_elastomernaya_matritsa
 | тип узла | материал | — | canon |
 
 
+## Аналоги и заменители
+
+- Эпоксидные матрицы — жёсткость, ниже эластичность.
+- Тиоколы — топливостойкость.
+- PU-матрицы — износостойкость, старение ниже.
+
 ## Источники
 
 - Dow: SYLGARD 184 Silicone Elastomer Kit (SG 1.03, 10:1, 3500 cP, λ 0.27 Вт/(м·К), 450 V/mil, Dk 2.72, ρv 2.9e14 Ом·см, Shore A 43): <https://www.dow.com/en-us/pdp.sylgard-184-silicone-elastomer-kit.01064291z.html> (проверено 2026-11-06)
