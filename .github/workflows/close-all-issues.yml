@@ -1,4 +1,6 @@
 name: Close All Open Issues (Turbo)
+# R12 (2026-12-03): пересмотр запуска dependency_map.py (путь в шагах)
+# после v10.3 — вызовы и аргументы без изменений.
 
 # Максимально быстрая версия: GraphQL batch mutations с aliases.
 # Скорость: ~50-100x быстрее оригинала (1 314 issues ≈ 10-30 секунд).

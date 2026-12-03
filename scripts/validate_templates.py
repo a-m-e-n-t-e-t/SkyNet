@@ -60,6 +60,7 @@ from konstanty import (  # noqa: E402
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
     PODSISTEMY,
+    SREDY_HIMSTOIKOSTI,
     TIPY_MODELEI,
 )
 LIST_ENUM_SECTIONS = {
@@ -170,6 +171,31 @@ for name in sorted((expected - {"README.md"}) & present):
                            "в структурные_варианты (v10.1)")
         if "оптимальная_структура" in data:
             errors.append("шаблон_материала.md: оптимальная_структура — в шаблоне изделия (материалы_частей)")
+        # v10.3 (директива пользователя 2026-12-02): химическая_стойкость —
+        # числовая шкала 0–5; блок вложен в структурные_варианты[0] (свойства
+        # варианта), шкала и миграция документируются в комментариях шаблона
+        meta_v = str((data.get("метаданные") or {}).get("версия_схемы"))
+        if meta_v != "10.3":
+            errors.append("шаблон_материала.md: метаданные.версия_схемы = 10.3 "
+                          f"(v10.3; сейчас {meta_v!r})")
+        xs = sv[0].get("химическая_стойкость") if sv else None
+        if not isinstance(xs, dict):
+            errors.append("шаблон_материала.md: в структурных_вариантах[0] нет "
+                          "блока химическая_стойкость (9 сред + среды_детально, v10.3)")
+        else:
+            for sreda in SREDY_HIMSTOIKOSTI:
+                if sreda not in xs:
+                    errors.append(f"шаблон_материала.md: в химической_стойкости нет "
+                                  f"среды «{sreda}» (v10.3, enum 9)")
+            for opt_pole in ("скорость_коррозии_мм_год", "среды_детально"):
+                if opt_pole not in xs:
+                    errors.append(f"шаблон_материала.md: в химической_стойкости нет "
+                                  f"{opt_pole} (v10.3, опц.)")
+        fm_text = "\n".join(lines[1:close_i])
+        for marker in ("ТОЛЬКО ЧИСЛА 0–5", "МИГРАЦИЯ v10.2→v10.3"):
+            if marker not in fm_text:
+                errors.append(f"шаблон_материала.md: не документировано «{marker}» "
+                              "(v10.3 — шкала и миграция обязательны)")
 
     if name == "шаблон_фантастического_материала.md":
         if str(data.get("класс")) != "фантастический_материал":
