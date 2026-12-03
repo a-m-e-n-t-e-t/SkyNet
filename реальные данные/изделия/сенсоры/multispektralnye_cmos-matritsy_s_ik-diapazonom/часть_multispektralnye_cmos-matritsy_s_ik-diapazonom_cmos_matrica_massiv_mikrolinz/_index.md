@@ -14,7 +14,7 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massi
 дочерние_части: []
 материалы_частей:
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
-  материал: epoxy
+  материал: 25068-38-6
   форма: микролинзовый рельеф
   доля_массы: 1.0
   оптимальная_структура:
@@ -51,7 +51,7 @@ scaling_type: количественный
   технология: reflou_mikrolinz
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: сферические микролинзы из отверждаемой смолы
 масштабируемость:
   режим: фиксированная

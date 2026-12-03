@@ -21,7 +21,7 @@ id: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod
   форма: катализатор
   доля_массы: 0.3
 - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
-  материал: ptfe
+  материал: 9002-84-0
   форма: связующее
   доля_массы: 0.2
 scaling_type: количественный
@@ -58,7 +58,7 @@ scaling_type: количественный
     роль: газодиффузионная подложка
   - материал: pt_carbon
     роль: каталитический слой (Pt/C класс)
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: гидрофобный слой
 масштабируемость:
   режим: фиксированная

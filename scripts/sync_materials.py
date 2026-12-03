@@ -69,7 +69,7 @@ ALIASES = {
     "ni_ysz_cermet": "ni-ysz",                # пара migrate_aliases (старая система)
     "pcm": "pcm_rt35",                        # в базе один PCM — RT35
     "pvdf-trfe-ctfe": "p_vdf-trfe-ctfe",      # пара migrate_aliases (старая система)
-    "pp_membrane": "polypropylene",           # канонический_id старой карточки
+    "pp_membrane": "9003-07-0",           # канонический_id старой карточки
     "stainless_steel_304": "ss_aisi_304",     # нержавеющая AISI 304
     "stainless_steel_316": "ss_316l",         # 316 → карточка 316L
     "uo2_pellets": "1344-57-6",                      # пеллеты — форма поставки UO₂

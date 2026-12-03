@@ -18,7 +18,7 @@ id: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
   форма: штампованный диск
   доля_массы: 0.85
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
-  материал: epoxy
+  материал: 25068-38-6
   форма: конструкционный компаунд
   доля_массы: 0.15
   оптимальная_структура:
@@ -57,7 +57,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: latun_c36000
     роль: мембрана
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: склейка с PZT-диском
 масштабируемость:
   режим: фиксированная

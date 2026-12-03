@@ -106,7 +106,7 @@ id: izdelie_sic_mosfet
   технология: anderfill
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: обрабатываемый
 - часть: часть_sic_mosfet_solder
   технология: smd_montazh_oplavleniem

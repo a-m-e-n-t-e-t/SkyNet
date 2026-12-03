@@ -64,7 +64,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   материалы_для_процесса:
   - материал: tedlar_pet
     роль: плёночная изоляция
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: термостойкая изоляция
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
   технология: spiralnaya_navivka
@@ -72,7 +72,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   материалы_для_процесса:
   - материал: aramid
     роль: чулок/оплётка
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: лента
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
   технология: shtampovka_listovaya

@@ -48,14 +48,14 @@ id: izdelie_perovskite_tandem
     обоснование_выбора: основной вариант материала aluminum_6063
     источник_обоснования: web_search
 - часть: часть_perovskite_tandem_junction_box
-  материал: peek
+  материал: 31694-16-3
   доля_массы: 0.02
   оптимальная_структура:
     вариант_id: peek-spiachennyi
     обоснование_выбора: основной вариант материала peek
     источник_обоснования: web_search
 - часть: часть_perovskite_tandem_encapsulant
-  материал: etfe
+  материал: 25038-71-5
   доля_массы: 0.08
   оптимальная_структура:
     вариант_id: etfe-аморфный
@@ -78,11 +78,11 @@ id: izdelie_perovskite_tandem
   суммарная_доля_массы: 0.2
   источники_частей:
   - часть_perovskite_tandem_frame
-- материал: peek
+- материал: 31694-16-3
   суммарная_доля_массы: 0.02
   источники_частей:
   - часть_perovskite_tandem_junction_box
-- материал: etfe
+- материал: 25038-71-5
   суммарная_доля_массы: 0.08
   источники_частей:
   - часть_perovskite_tandem_encapsulant
@@ -198,8 +198,8 @@ Perovskite tandem (солнечная ячейка)
 - `low_iron_glass` → [`low_iron_glass`](../../../материалы/low_iron_glass.md)
 - `tedlar_pet` → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
 - `aluminum_6063` → [`aluminum_6063`](../../../материалы/aluminum_6063.md)
-- `peek` → [`peek`](../../../материалы/peek.md)
-- `etfe` → [`etfe`](../../../материалы/etfe.md)
+- `peek` → [`peek`](../../../материалы/31694-16-3.md)
+- `etfe` → [`etfe`](../../../материалы/25038-71-5.md)
 
 ## Принцип работы
 

@@ -14,7 +14,7 @@ id: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi
 дочерние_части: []
 материалы_частей:
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
-  материал: silikonovoe_maslo
+  материал: 63148-62-9
   форма: жидкость под давлением
   доля_массы: 0.4
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
@@ -51,7 +51,7 @@ scaling_type: количественный
   технология: vityagivanie_opticheskogo_volokna
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: silikonovoe_maslo
+  - материал: 63148-62-9
     роль: рабочая жидкость
   - материал: silikon_40_50_shore_a
     роль: упругая микроканальная оболочка

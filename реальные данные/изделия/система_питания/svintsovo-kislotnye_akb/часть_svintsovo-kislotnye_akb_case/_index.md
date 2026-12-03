@@ -14,7 +14,7 @@ id: часть_svintsovo-kislotnye_akb_case
 дочерние_части: []
 материалы_частей:
   - часть: часть_svintsovo-kislotnye_akb_case
-    материал: polypropylene
+    материал: 9003-07-0
     форма: литьевой_моноблок_ppcp
     доля_массы: 1.0
 
@@ -81,7 +81,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../../материалы/polypropylene.md)
+- `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../../материалы/9003-07-0.md)
 
 ## Источники
 

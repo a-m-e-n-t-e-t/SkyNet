@@ -1,5 +1,6 @@
 ---
 id: material_tedlar_pet
+cas: null   # ламинат BOPET + Tedlar PVF; PVF — CAS 24981-14-4, PET — 25038-59-9 (у ламината своего номера нет)
 тип: материал
 класс: полимер
 химический_состав: 'биполярно-ориентированная полиэтилентерефталатная (BOPET) плёнка DuPont Tedlar (PVF — polyvinyl fluoride), Tg 40-80°C, T_плав 198-200°C'

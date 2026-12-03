@@ -18,7 +18,7 @@ id: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_oboloc
   форма: плетёный чулок
   доля_массы: 0.5
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: плетёный чулок
   доля_массы: 0.5
 scaling_type: количественный
@@ -52,7 +52,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: aramid
     роль: плетёные волокна
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: плетёные волокна
 масштабируемость:
   режим: фиксированная

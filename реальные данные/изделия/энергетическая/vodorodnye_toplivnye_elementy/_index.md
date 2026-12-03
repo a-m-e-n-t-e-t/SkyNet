@@ -22,7 +22,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
 - часть_vodorodnye_toplivnye_elementy_end_plate
 материалы_частей:
 - часть: часть_vodorodnye_toplivnye_elementy_membrane
-  материал: nafion
+  материал: 66796-30-3
   форма: PEM_мембрана_топливных_элементов
   доля_массы: 0.025
   оптимальная_структура:
@@ -88,7 +88,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
   технология: plazmennaya_aktivatsiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: nafion
+  - материал: 66796-30-3
     роль: обрабатываемый
 - часть: часть_vodorodnye_toplivnye_elementy_catalyst_anode
   технология: dc_magnetron_sputtering
@@ -106,7 +106,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
   технология: gidrofobnoe_pokrytie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: обрабатываемый
 - часть: часть_vodorodnye_toplivnye_elementy_bipolar_plate
   технология: frezervanie_chpu
@@ -121,7 +121,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
   - материал: 7429-90-5
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: nafion
+- материал: 66796-30-3
   форма: PEM_мембрана_топливных_элементов
   суммарная_доля_массы: 0.025
   источники_частей:
@@ -242,7 +242,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `nafion` (форма: PEM_мембрана_топливных_элементов) → [`nafion`](../../../материалы/nafion.md)
+- `nafion` (форма: PEM_мембрана_топливных_элементов) → [`nafion`](../../../материалы/66796-30-3.md)
 - `pt` (форма: катализаторы_и_катализаторные_покрытия) → [`pt`](../../../материалы/7440-06-4.md)
 - `carbon_ptfe` (форма: безкаталитический_углеродный_GDL) → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)
 - `carbon_ptfe` → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)

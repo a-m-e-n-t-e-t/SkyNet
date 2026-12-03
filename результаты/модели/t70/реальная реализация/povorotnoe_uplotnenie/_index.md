@@ -60,7 +60,7 @@ id: izdelie_povorotnoe_uplotnenie
 - `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)
 
 **Материалы:**
-- `ptfe` → [ptfe](../../../../../реальные данные/материалы/ptfe.md)
+- `ptfe` → [ptfe](../../../../../реальные данные/материалы/9002-84-0.md)
 - `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 
 ## Расчёт параметров

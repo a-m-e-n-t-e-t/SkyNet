@@ -76,7 +76,7 @@ id: izdelie_4h-sic_betavoltaik
   технология: sborka_v_termoizolyatsionnoi_opravke
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: изоляционный_слой
 - часть: часть_4h-sic_betavoltaik_case
   технология: frezervanie_chpu

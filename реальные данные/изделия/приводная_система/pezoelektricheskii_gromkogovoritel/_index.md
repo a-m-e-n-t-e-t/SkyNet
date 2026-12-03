@@ -34,7 +34,7 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
     обоснование_выбора: основной вариант материала latun_c36000
     источник_обоснования: web_search
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: литьё под давлением
   доля_массы: 0.38
   оптимальная_структура:
@@ -64,13 +64,13 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
   материалы_для_процесса:
   - материал: latun_c36000
     роль: мембрана
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: склейка с PZT-диском
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
   технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: корпус
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
   технология: aktivnaya_matritsa
@@ -104,7 +104,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
-- материал: neilon_6_66
+- материал: 32131-17-2
   форма: литьё под давлением
   суммарная_доля_массы: 0.38
   источники_частей:
@@ -185,7 +185,7 @@ scaling_type: количественный
 
 - `batio3` (форма: керамический диск) → [`batio3`](../../../материалы/12047-27-7.md)
 - `latun_c36000` (форма: штампованный диск) → [`latun_c36000`](../../../материалы/latun_c36000.md)
-- `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/32131-17-2.md)
 - `copper` (форма: проволока) → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Используемые технологии

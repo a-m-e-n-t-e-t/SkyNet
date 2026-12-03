@@ -81,7 +81,7 @@ id: izdelie_ni-63_betavoltaik_4h-sic
   технология: sborka_v_termoizolyatsionnoi_opravke
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: изоляционный_слой
 - часть: часть_ni-63_betavoltaik_4h-sic_case
   технология: frezervanie_chpu

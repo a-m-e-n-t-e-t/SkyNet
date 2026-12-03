@@ -14,7 +14,7 @@ id: часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki
 дочерние_части: []
 материалы_частей:
 - часть: часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: литьё под давлением
   доля_массы: 0.7
 - часть: часть_flat-face_couplings_iso_16028_flat_face_pylezashchitnye_kryshki
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: пыльники
   - материал: spring_steel
     роль: фиксаторы

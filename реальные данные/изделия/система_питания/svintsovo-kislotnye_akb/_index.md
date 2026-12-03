@@ -61,7 +61,7 @@ id: izdelie_svintsovo-kislotnye_akb
     обоснование_выбора: основной вариант материала pb_sb_alloy
     источник_обоснования: web_search
 - часть: часть_svintsovo-kislotnye_akb_case
-  материал: polypropylene
+  материал: 9003-07-0
   форма: литьевой_моноблок_ppcp
   доля_массы: 0.16
   оптимальная_структура:
@@ -111,7 +111,7 @@ id: izdelie_svintsovo-kislotnye_akb
   технология: sborka_v_termoizolyatsionnoi_opravke
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: polypropylene
+  - материал: 9003-07-0
     роль: обрабатываемый
 наследуемые_материалы:
 - материал: 1309-60-0
@@ -139,7 +139,7 @@ id: izdelie_svintsovo-kislotnye_akb
   суммарная_доля_массы: 0.25
   источники_частей:
   - часть_svintsovo-kislotnye_akb_grid_pos
-- материал: polypropylene
+- материал: 9003-07-0
   форма: литьевой_моноблок_ppcp
   суммарная_доля_массы: 0.16
   источники_частей:
@@ -270,7 +270,7 @@ scaling_type: количественный
 - `h2so4_aqueous` (форма: vrla_agm_иммобилизованный) → [`h2so4_aqueous`](../../../материалы/h2so4_aqueous.md)
 - `sio2_amorphous` (форма: hybrid_agm) → [`sio2_amorphous`](../../../материалы/7631-86-9.md)
 - `pb_sb_alloy` (форма: стартерные_SLI_решётки) → [`pb_sb_alloy`](../../../материалы/pb_sb_alloy.md)
-- `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../материалы/polypropylene.md)
+- `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../материалы/9003-07-0.md)
 - `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 
 ## Варианты реализации

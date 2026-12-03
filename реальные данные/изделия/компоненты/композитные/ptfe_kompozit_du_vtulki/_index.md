@@ -30,7 +30,7 @@ id: izdelie_ptfe_kompozit_du_vtulki
   толщина_стальной_подложки_мм: '0.7–2.0'
   толщина_бронзового_слоя_мм: '0.20–0.35'
   толщина_ptfe_слоя_мм: '0.01–0.03'
-# legacy v9: canonical_inherits: material_ptfe
+# legacy v9: canonical_inherits: material_9002-84-0
 # legacy v9: вариант_структуры: layered_metal_polymer_ptfe
 # legacy v9 (материал-данные до миграции в карточку материала):
 # варианты_по_применению:
@@ -74,7 +74,7 @@ id: izdelie_ptfe_kompozit_du_vtulki
 #     применение: нитенаправители и веретёна, ролики конвейеров, шарниры упаковочных автоматов, опоры столов пищевых
 #       линий
 #     источник_url: https://www.metalpolymerbearings.com/technical-sheets
-# legacy v9: канонический_id: material_ptfe
+# legacy v9: канонический_id: material_9002-84-0
 # legacy v9: класс: композит
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

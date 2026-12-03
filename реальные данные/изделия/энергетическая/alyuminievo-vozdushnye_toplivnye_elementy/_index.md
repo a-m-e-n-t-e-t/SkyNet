@@ -73,7 +73,7 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
     роль: газодиффузионная подложка
   - материал: pt_carbon
     роль: каталитический слой (Pt/C класс)
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: гидрофобный слой
 - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
   технология: aktivnaya_matritsa

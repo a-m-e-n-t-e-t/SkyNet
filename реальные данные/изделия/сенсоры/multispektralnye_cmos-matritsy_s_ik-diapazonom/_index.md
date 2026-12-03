@@ -34,7 +34,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
     обоснование_выбора: основной вариант материала si
     источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
-  материал: epoxy
+  материал: 25068-38-6
   форма: микролинзовый рельеф
   доля_массы: 0.01
   оптимальная_структура:
@@ -62,7 +62,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
   суммарная_доля_массы: 0.03
   источники_частей:
   - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
-- материал: epoxy
+- материал: 25068-38-6
   форма: микролинзовый рельеф
   суммарная_доля_массы: 0.01
   источники_частей:
@@ -123,7 +123,7 @@ scaling_type: количественный
   технология: reflou_mikrolinz
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: сферические микролинзы из отверждаемой смолы
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
   технология: bare-die_integration
@@ -161,7 +161,7 @@ Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-м�
 
 - `inp` (форма: пластина) → [`inp`](../../../материалы/22398-80-7.md)
 - `si` (форма: кристалл (die)) → [`si`](../../../материалы/7440-21-3.md)
-- `epoxy` (форма: микролинзовый рельеф) → [`epoxy`](../../../материалы/epoxy.md)
+- `epoxy` (форма: микролинзовый рельеф) → [`epoxy`](../../../материалы/25068-38-6.md)
 - `alumina` (форма: корпус LCC/LGA) → [`alumina`](../../../материалы/1344-28-1.md)
 
 ## Используемые технологии
