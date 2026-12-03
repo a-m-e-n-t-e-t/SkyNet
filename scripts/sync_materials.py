@@ -56,14 +56,14 @@ REF_RE = re.compile(r"material_[a-z0-9][a-z0-9._-]*")
 # пустой шаблон, а резолвится в каноническую карточку; если канонической
 # карточки тоже нет — шаблон создаётся для канонического имени.
 ALIASES = {
-    "barium_titanate": "batio3",             # BaTiO₃ — титанат бария
+    "barium_titanate": "12047-27-7",             # BaTiO₃ — титанат бария
     "bearing_steel_52100": "100cr6",          # 52100 (ASTM A295) = 100Cr6 (DIN/EN)
     "gst_chalcogenide": "gst",                # Ge₂Sb₂Te₅ (GST-225), халькогенид
-    "lithium_metal": "lithium",               # металлический литий
-    "monocrystalline_si": "si",               # моно-CZ/FZ — структурный вариант si
-    "silicon": "si",                          # кремний — обобщающая ссылка
-    "silicon_wafer": "si",                    # пластина — форма поставки si
-    "silicon_carbide": "monokristallicheskogo_sic",   # SiC — карточка 4H-SiC/политипы
+    "lithium_metal": "7439-93-2",               # металлический литий
+    "monocrystalline_si": "7440-21-3",               # моно-CZ/FZ — структурный вариант si
+    "silicon": "7440-21-3",                          # кремний — обобщающая ссылка
+    "silicon_wafer": "7440-21-3",                    # пластина — форма поставки si
+    "silicon_carbide": "409-21-2",   # SiC — карточка 4H-SiC/политипы
     "nafion_117": "nafion",                   # Nafion 117 — марка/толщина
     "ni63_metal": "ni-63",                    # металлический Ni-63
     "ni_ysz_cermet": "ni-ysz",                # пара migrate_aliases (старая система)
@@ -72,8 +72,8 @@ ALIASES = {
     "pp_membrane": "polypropylene",           # канонический_id старой карточки
     "stainless_steel_304": "ss_aisi_304",     # нержавеющая AISI 304
     "stainless_steel_316": "ss_316l",         # 316 → карточка 316L
-    "uo2_pellets": "uo2",                      # пеллеты — форма поставки UO₂
-    "ybco_bulk": "ybco",                      # bulk-керамика — форма
+    "uo2_pellets": "1344-57-6",                      # пеллеты — форма поставки UO₂
+    "ybco_bulk": "107539-20-8",                      # bulk-керамика — форма
     "uglevolokno": "karbon",                  # пара migrate_aliases (старая система):
     #   углеволокно PAN Toray T300 — канонический пары karbon; обе карточки
     #   отсутствуют в базе → создаётся один шаблон karbon

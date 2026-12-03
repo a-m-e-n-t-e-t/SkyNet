@@ -13,7 +13,7 @@ id: часть_betavoltaiki_semiconductor
 дочерние_части: []
 материалы_частей:
   - часть: часть_betavoltaiki_semiconductor
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     форма: силовая_электроника
     доля_массы: 1.0
 
@@ -80,7 +80,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../../материалы/409-21-2.md)
 
 ## Источники
 

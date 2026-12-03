@@ -30,7 +30,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
     обоснование_выбора: основной вариант материала nafion
     источник_обоснования: web_search
 - часть: часть_vodorodnye_toplivnye_elementy_catalyst_anode
-  материал: pt
+  материал: 7440-06-4
   форма: катализаторы_и_катализаторные_покрытия
   доля_массы: 0.004
   оптимальная_структура:
@@ -38,7 +38,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
     обоснование_выбора: основной вариант материала pt
     источник_обоснования: web_search
 - часть: часть_vodorodnye_toplivnye_elementy_catalyst_cathode
-  материал: pt
+  материал: 7440-06-4
   форма: катализаторы_и_катализаторные_покрытия
   доля_массы: 0.004
   оптимальная_структура:
@@ -94,13 +94,13 @@ id: izdelie_vodorodnye_toplivnye_elementy
   технология: dc_magnetron_sputtering
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: pt
+  - материал: 7440-06-4
     роль: обрабатываемый
 - часть: часть_vodorodnye_toplivnye_elementy_catalyst_cathode
   технология: dc_magnetron_sputtering
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: pt
+  - материал: 7440-06-4
     роль: обрабатываемый
 - часть: часть_vodorodnye_toplivnye_elementy_gdl_anode
   технология: gidrofobnoe_pokrytie
@@ -118,7 +118,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
+  - материал: 7429-90-5
     роль: обрабатываемый
 наследуемые_материалы:
 - материал: nafion
@@ -126,7 +126,7 @@ id: izdelie_vodorodnye_toplivnye_elementy
   суммарная_доля_массы: 0.025
   источники_частей:
   - часть_vodorodnye_toplivnye_elementy_membrane
-- материал: pt
+- материал: 7440-06-4
   форма: катализаторы_и_катализаторные_покрытия
   суммарная_доля_массы: 0.008
   источники_частей:

@@ -18,7 +18,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
 - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
 материалы_частей:
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
-  материал: inp
+  материал: 22398-80-7
   форма: пластина
   доля_массы: 0.03
   оптимальная_структура:
@@ -26,7 +26,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
     обоснование_выбора: основной вариант материала inp
     источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
-  материал: si
+  материал: 7440-21-3
   форма: кристалл (die)
   доля_массы: 0.03
   оптимальная_структура:
@@ -43,7 +43,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
       температуре, электроизоляция'
     источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
-  материал: alumina
+  материал: 1344-28-1
   форма: корпус LCC/LGA
   доля_массы: 0.93
   оптимальная_структура:
@@ -52,12 +52,12 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
       спечённая керамика отводит тепло при сохранении изоляции'
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: inp
+- материал: 22398-80-7
   форма: пластина
   суммарная_доля_массы: 0.03
   источники_частей:
   - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
-- материал: si
+- материал: 7440-21-3
   форма: кристалл (die)
   суммарная_доля_массы: 0.03
   источники_частей:
@@ -67,7 +67,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
   суммарная_доля_массы: 0.01
   источники_частей:
   - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
-- материал: alumina
+- материал: 1344-28-1
   форма: корпус LCC/LGA
   суммарная_доля_массы: 0.93
   источники_частей:
@@ -106,15 +106,15 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: ingaas
     роль: эпитаксиальные фотодиодные слои In0,53Ga0,47As
-  - материал: inp
+  - материал: 22398-80-7
     роль: подложка InP, прозрачная в SWIR-диапазоне
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
   технология: cu-cu_gibridnoe_soedinenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: КМОП-структуры схемы считывания
-  - материал: copper
+  - материал: 7440-50-8
     роль: медные площадки Cu-Cu соединения
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
   технология: cmp
@@ -129,9 +129,9 @@ scaling_type: количественный
   технология: bare-die_integration
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамический корпус с выводами
-  - материал: quartz
+  - материал: 14808-60-7
     роль: окно-крышка, прозрачное до ~2,5 мкм
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
   технология: soglasovanie_ktr
@@ -159,10 +159,10 @@ Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-м�
 
 ## Используемые материалы
 
-- `inp` (форма: пластина) → [`inp`](../../../материалы/inp.md)
-- `si` (форма: кристалл (die)) → [`si`](../../../материалы/si.md)
+- `inp` (форма: пластина) → [`inp`](../../../материалы/22398-80-7.md)
+- `si` (форма: кристалл (die)) → [`si`](../../../материалы/7440-21-3.md)
 - `epoxy` (форма: микролинзовый рельеф) → [`epoxy`](../../../материалы/epoxy.md)
-- `alumina` (форма: корпус LCC/LGA) → [`alumina`](../../../материалы/alumina.md)
+- `alumina` (форма: корпус LCC/LGA) → [`alumina`](../../../материалы/1344-28-1.md)
 
 ## Используемые технологии
 

@@ -28,7 +28,7 @@ id: izdelie_mikroreaktor_deleniya
     обоснование_выбора: основной вариант материала karbon
     источник_обоснования: web_search
 - часть: часть_mikroreaktor_deleniya_moderator
-  материал: graphite
+  материал: 7782-42-5
   доля_массы: 0.025
   оптимальная_структура:
     вариант_id: graphite-iso-molded
@@ -42,7 +42,7 @@ id: izdelie_mikroreaktor_deleniya
     обоснование_выбора: основной вариант материала ss_316l
     источник_обоснования: web_search
 - часть: часть_mikroreaktor_deleniya_control_rods
-  материал: b4c
+  материал: 12069-32-8
   доля_массы: 0.012
   оптимальная_структура:
     вариант_id: b4c-поликрис
@@ -63,7 +63,7 @@ id: izdelie_mikroreaktor_deleniya
     обоснование_выбора: основной вариант материала ss_316l
     источник_обоснования: web_search
 - часть: часть_mikroreaktor_deleniya_coolant
-  материал: sodium
+  материал: 7440-23-5
   доля_массы: 0.05
   оптимальная_структура:
     вариант_id: sodium-поликрис
@@ -74,13 +74,13 @@ id: izdelie_mikroreaktor_deleniya
   технология: vakuumnoe_spekanie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: uo2
+  - материал: 1344-57-6
     роль: обрабатываемый
 - часть: часть_mikroreaktor_deleniya_moderator
   технология: otzhig
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: graphite
+  - материал: 7782-42-5
     роль: обрабатываемый
 - часть: часть_mikroreaktor_deleniya_heat_exchanger
   технология: diffuzionnaya_svarka
@@ -104,14 +104,14 @@ id: izdelie_mikroreaktor_deleniya
   технология: izgotovlenie_natrievyh_heat_trub
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: sodium
+  - материал: 7440-23-5
     роль: обрабатываемый
 наследуемые_материалы:
 - материал: karbon
   суммарная_доля_массы: 0.0053
   источники_частей:
   - часть_mikroreaktor_deleniya_fuel
-- материал: graphite
+- материал: 7782-42-5
   суммарная_доля_массы: 0.025
   источники_частей:
   - часть_mikroreaktor_deleniya_moderator
@@ -120,7 +120,7 @@ id: izdelie_mikroreaktor_deleniya
   источники_частей:
   - часть_mikroreaktor_deleniya_heat_exchanger
   - часть_mikroreaktor_deleniya_vessel
-- материал: b4c
+- материал: 12069-32-8
   суммарная_доля_массы: 0.012
   источники_частей:
   - часть_mikroreaktor_deleniya_control_rods
@@ -128,7 +128,7 @@ id: izdelie_mikroreaktor_deleniya
   суммарная_доля_массы: 0.6277
   источники_частей:
   - часть_mikroreaktor_deleniya_shielding
-- материал: sodium
+- материал: 7440-23-5
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_mikroreaktor_deleniya_coolant
@@ -204,9 +204,9 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `karbon` → [`karbon`](../../../материалы/karbon.md)
-- `graphite` → [`graphite`](../../../материалы/graphite.md)
+- `graphite` → [`graphite`](../../../материалы/7782-42-5.md)
 - `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
-- `b4c` → [`b4c`](../../../материалы/b4c.md)
+- `b4c` → [`b4c`](../../../материалы/12069-32-8.md)
 - `concrete_barite` → [`concrete_barite`](../../../материалы/concrete_barite.md)
 - `sodium` → [`sodium`](../../../материалы/7440-23-5.md)
 

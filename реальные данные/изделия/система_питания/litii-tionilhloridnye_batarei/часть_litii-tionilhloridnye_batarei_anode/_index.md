@@ -13,7 +13,7 @@ id: часть_litii-tionilhloridnye_batarei_anode
 дочерние_части: []
 материалы_частей:
   - часть: часть_litii-tionilhloridnye_batarei_anode
-    материал: lithium
+    материал: 7439-93-2
     доля_массы: 1.0
 
 scaling_type: количественный

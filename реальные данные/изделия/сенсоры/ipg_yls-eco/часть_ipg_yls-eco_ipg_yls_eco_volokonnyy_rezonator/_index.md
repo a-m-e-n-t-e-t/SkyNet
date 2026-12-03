@@ -14,7 +14,7 @@ id: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
 дочерние_части: []
 материалы_частей:
 - часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
-  материал: quartz
+  материал: 14808-60-7
   форма: оптическое волокно
   доля_массы: 0.35
 - часть: часть_ipg_yls-eco_ipg_yls_eco_volokonnyy_rezonator
@@ -56,7 +56,7 @@ scaling_type: количественный
   технология: vityagivanie_opticheskogo_volokna
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: кварцевое двухоболочечное волокно
   - материал: al_6061-t6
     роль: герметичный бокс и катушка

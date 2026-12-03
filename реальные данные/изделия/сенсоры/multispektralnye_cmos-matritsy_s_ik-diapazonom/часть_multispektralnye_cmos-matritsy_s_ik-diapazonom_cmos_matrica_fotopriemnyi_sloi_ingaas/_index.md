@@ -18,7 +18,7 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotop
   форма: эпитаксиальная плёнка
   доля_массы: 0.45
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
-  материал: inp
+  материал: 22398-80-7
   форма: пластина
   доля_массы: 0.55
 scaling_type: количественный
@@ -57,7 +57,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: ingaas
     роль: эпитаксиальные фотодиодные слои In0,53Ga0,47As
-  - материал: inp
+  - материал: 22398-80-7
     роль: подложка InP, прозрачная в SWIR-диапазоне
 масштабируемость:
   режим: фиксированная

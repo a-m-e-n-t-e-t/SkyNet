@@ -1,0 +1,290 @@
+[
+ {
+  "stem": "si",
+  "cas": "7440-21-3",
+  "comment": "кремний (элемент); Wikipedia"
+ },
+ {
+  "stem": "germanii",
+  "cas": "7440-56-4",
+  "comment": "германий (элемент); Wikipedia"
+ },
+ {
+  "stem": "gaas",
+  "cas": "1303-00-0",
+  "comment": "арсенид галлия; Wikipedia"
+ },
+ {
+  "stem": "inp",
+  "cas": "22398-80-7",
+  "comment": "фосфид индия; Wikipedia"
+ },
+ {
+  "stem": "insb",
+  "cas": "1312-41-0",
+  "comment": "антимонид индия; Wikipedia"
+ },
+ {
+  "stem": "gaSb",
+  "cas": "12064-03-8",
+  "comment": "антимонид галлия; Wikipedia"
+ },
+ {
+  "stem": "bi2te3",
+  "cas": "1304-82-1",
+  "comment": "теллурид висмута; Wikipedia"
+ },
+ {
+  "stem": "mos2",
+  "cas": "1317-33-5",
+  "comment": "дисульфид молибдена; Wikipedia"
+ },
+ {
+  "stem": "alumina",
+  "cas": "1344-28-1",
+  "comment": "оксид алюминия Al₂O₃ ~96 % (спекающие добавки — баланс); Wikipedia"
+ },
+ {
+  "stem": "oksid_alyuminiya",
+  "cas": "1344-28-1",
+  "keep_name": true,
+  "comment": "Al₂O₃ (глинозём; субстанция — каноническая карточка 1344-28-1); Wikipedia"
+ },
+ {
+  "stem": "aln",
+  "cas": "24304-00-5",
+  "comment": "нитрид алюминия; Wikipedia"
+ },
+ {
+  "stem": "b4c",
+  "cas": "12069-32-8",
+  "comment": "карбид бора; Wikipedia"
+ },
+ {
+  "stem": "batio3",
+  "cas": "12047-27-7",
+  "comment": "титанат бария; Wikipedia"
+ },
+ {
+  "stem": "hfo2",
+  "cas": "12055-23-1",
+  "comment": "оксид гафния(IV); Wikipedia"
+ },
+ {
+  "stem": "mgo_barier",
+  "cas": "1309-48-4",
+  "comment": "оксид магния (барьерный слой); Wikipedia"
+ },
+ {
+  "stem": "pbo2",
+  "cas": "1309-60-0",
+  "comment": "диоксид свинца; Wikipedia"
+ },
+ {
+  "stem": "tio2_memristor",
+  "cas": "13463-67-7",
+  "comment": "диоксид титана (мемристорный слой); Wikipedia"
+ },
+ {
+  "stem": "uo2",
+  "cas": "1344-57-6",
+  "comment": "диоксид урана; Wikipedia"
+ },
+ {
+  "stem": "vox",
+  "cas": "12036-21-4",
+  "comment": "диоксид ванадия; Wikipedia/PubChem"
+ },
+ {
+  "stem": "monokristallicheskogo_sic",
+  "cas": "409-21-2",
+  "comment": "карбид кремния (монокристалл); Wikipedia"
+ },
+ {
+  "stem": "si3n4",
+  "cas": "12033-89-5",
+  "comment": "нитрид кремния; Wikipedia"
+ },
+ {
+  "stem": "mgb2_sverhprovodnik",
+  "cas": "12007-25-9",
+  "comment": "диборид магния; Wikipedia"
+ },
+ {
+  "stem": "tasi2",
+  "cas": "12039-79-1",
+  "comment": "дисилицид тантала; номер в карточке, EPA SRS"
+ },
+ {
+  "stem": "quartz",
+  "cas": "14808-60-7",
+  "comment": "кварц (α-SiO₂); поставщики химии"
+ },
+ {
+  "stem": "sio2_amorphous",
+  "cas": "7631-86-9",
+  "comment": "диоксид кремния аморфный; Wikipedia"
+ },
+ {
+  "stem": "graphite",
+  "cas": "7782-42-5",
+  "comment": "графит; Wikipedia/поставщики"
+ },
+ {
+  "stem": "carbon_black",
+  "cas": "1333-86-4",
+  "comment": "технический углерод; Wikipedia"
+ },
+ {
+  "stem": "znse_optika",
+  "cas": "1315-09-9",
+  "comment": "селенид цинка (оптика); Wikipedia"
+ },
+ {
+  "stem": "tin",
+  "cas": "25583-20-4",
+  "comment": "нитрид титана (TiN); Wikipedia"
+ },
+ {
+  "stem": "amo2",
+  "cas": "12005-67-3",
+  "comment": "диоксид америция; Wikipedia/NIST"
+ },
+ {
+  "stem": "dioksid_plutoniya-238",
+  "cas": "12059-95-9",
+  "comment": "диоксид плутония (изотоп ²³⁸Pu); NIST"
+ },
+ {
+  "stem": "ybco",
+  "cas": "107539-20-8",
+  "comment": "YBa₂Cu₃O₇₋δ (ВТСП); Wikipedia"
+ },
+ {
+  "stem": "pzt_keramika",
+  "cas": "12626-81-2",
+  "comment": "цирконат-титанат свинца; Wikipedia"
+ },
+ {
+  "stem": "ktp_ktio_po4",
+  "cas": "12690-20-9",
+  "comment": "титанилфосфат калия; Wikipedia"
+ },
+ {
+  "stem": "activated_carbon",
+  "cas": "7440-44-0",
+  "comment": "активированный углерод (аморфный углерод); номер в карточке"
+ },
+ {
+  "stem": "algaas",
+  "reason": "твёрдый раствор AlxGa1−xAs — единого CAS-номера нет"
+ },
+ {
+  "stem": "ingaas",
+  "reason": "трёхкомпонентный раствор InGaAs — единого CAS-номера нет"
+ },
+ {
+  "stem": "ingaassb",
+  "reason": "четырёхкомпонентный раствор InGaAsSb — единого CAS-номера нет"
+ },
+ {
+  "stem": "gan_hemt",
+  "reason": "гетероструктура AlGaN/GaN на SiC (HEMT-эпитаксия) — единого CAS-номера нет"
+ },
+ {
+  "stem": "gst",
+  "reason": "Ge₂Sb₂Te₅ — источники расходятся (12054-85-2 и 243854-63-9); подтверждённого единого номера нет"
+ },
+ {
+  "stem": "pbte_teg",
+  "reason": "термоэлектрическая пара PbTe/TAGS-85 (легированные сплавы) — единого CAS-номера нет"
+ },
+ {
+  "stem": "avesta_yfoa_yb_caf2",
+  "reason": "легированный кристалл Yb:CaF₂ — единого CAS-номера нет"
+ },
+ {
+  "stem": "borosilikatnoe_steklo",
+  "reason": "боросиликатное стекло (многокомпонентная смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "opticheskoe_steklo",
+  "reason": "оптическое стекло (многокомпонентная смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "halkogenidnoe_ik_steklo",
+  "reason": "халькогенидное ИК-стекло (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "low_iron_glass",
+  "reason": "стекло с низким содержанием железа (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "glass_ceramic_bcas",
+  "reason": "стеклокерамика BCAS (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "ltcc_substrate",
+  "reason": "LTCC-керамика (многокомпонентная смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "ceramic_mlcc",
+  "reason": "MLCC-керамика (легированный состав) — единого CAS-номера нет"
+ },
+ {
+  "stem": "mxene",
+  "reason": "класс материалов MXene (Ti₃C₂Tₓ и др.) — единого CAS-номера нет"
+ },
+ {
+  "stem": "nd_yvo4",
+  "reason": "легированный кристалл Nd:YVO₄ — единого CAS-номера нет"
+ },
+ {
+  "stem": "nizn_ferrit",
+  "reason": "феррит Ni-Zn (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "lini_mn_co_o2",
+  "reason": "NMC-катодный оксид (твёрдый раствор LiNiMnCoO₂) — единого CAS-номера нет"
+ },
+ {
+  "stem": "lsm_cathode",
+  "reason": "LSM-катод (La,Sr)MnO₃ — твёрдый раствор, единого CAS-номера нет"
+ },
+ {
+  "stem": "li7la3zr2o12",
+  "reason": "LLZO-гранат; у допированных форм свои номера (Al-LLZO 1361543-51-2) — базового в источниках нет"
+ },
+ {
+  "stem": "ysz_electrolyte",
+  "reason": "твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — единого CAS-номера нет"
+ },
+ {
+  "stem": "8ysz",
+  "reason": "твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — единого CAS-номера нет"
+ },
+ {
+  "stem": "sic_b4c_nanostrukturirovannyi_gibrid",
+  "reason": "гибрид SiC/B₄C (композит) — единого CAS-номера нет"
+ },
+ {
+  "stem": "mo_hf_w_ti_si2_nb-podsloi",
+  "reason": "многослойное покрытие (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "mosi2_tasi2_keramicheskoe_pokrytie",
+  "reason": "покрытие MoSi₂ + TaSi₂ (смесь) — единого CAS-номера нет"
+ },
+ {
+  "stem": "rvc",
+  "reason": "ретикулированный витреous углерод (RVC) — единого CAS-номера нет"
+ },
+ {
+  "stem": "yb2sio5",
+  "reason": "ортосиликат иттербия Yb₂SiO₅ — единого CAS-номера в источниках не найдено"
+ },
+ {
+  "stem": "yb_kgw_kristall",
+  "reason": "легированный кристалл Yb:KGd(WO₄)₂ — единого CAS-номера нет"
+ }
+]

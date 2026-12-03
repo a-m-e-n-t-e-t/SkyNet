@@ -22,7 +22,7 @@ id: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompress
   форма: кольцевые магниты
   доля_массы: 0.3
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_lineinyi_kompressor
-  материал: copper
+  материал: 7440-50-8
   форма: обмотки
   доля_массы: 0.3
 scaling_type: количественный
@@ -58,7 +58,7 @@ scaling_type: количественный
     роль: цилиндр и корпус
   - материал: ndfeb
     роль: магниты линейного двигателя
-  - материал: copper
+  - материал: 7440-50-8
     роль: катушки
 масштабируемость:
   режим: фиксированная

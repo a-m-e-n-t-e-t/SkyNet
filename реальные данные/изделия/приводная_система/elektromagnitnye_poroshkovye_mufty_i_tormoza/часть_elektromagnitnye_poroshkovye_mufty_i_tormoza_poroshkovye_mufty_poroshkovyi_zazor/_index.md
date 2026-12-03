@@ -13,7 +13,7 @@ id: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_po
 дочерние_части: []
 материалы_частей:
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
-  материал: karbonilnoe_zhelezo
+  материал: 7439-89-6
   форма: мелкодисперсный порошок
   доля_массы: 0.6
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: karbonilnyi_sintez_poroshka_zheleza
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: karbonilnoe_zhelezo
+  - материал: 7439-89-6
     роль: магнитомягкий порошок класс
   - материал: ss_aisi_304
     роль: порошок нерж. стали (Placid)

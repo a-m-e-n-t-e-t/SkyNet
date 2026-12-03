@@ -25,7 +25,7 @@ id: izdelie_elektroflyuidnye_volokna_mit
     обоснование_выбора: основной вариант материала silikon_40_50_shore_a
     источник_обоснования: web_search
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
-  материал: copper
+  материал: 7440-50-8
   форма: тонкие проводники
   доля_массы: 0.2
   оптимальная_структура:
@@ -66,7 +66,7 @@ scaling_type: количественный
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: электроды
   - материал: ionogel
     роль: ионные контакты
@@ -84,7 +84,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.45
   источники_частей:
   - часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zhidkostnyi_kontur
-- материал: copper
+- материал: 7440-50-8
   форма: тонкие проводники
   суммарная_доля_массы: 0.2
   источники_частей:

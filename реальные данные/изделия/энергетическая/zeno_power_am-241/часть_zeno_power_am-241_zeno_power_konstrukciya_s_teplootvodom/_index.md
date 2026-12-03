@@ -17,7 +17,7 @@ id: часть_zeno_power_am-241_zeno_power_konstrukciya_s_teplootvodom
   форма: несущие панели
   доля_массы: 0.5
 - часть: часть_zeno_power_am-241_zeno_power_konstrukciya_s_teplootvodom
-  материал: mo-pokrytie
+  материал: 7439-98-7
   форма: теплопроводящие элементы
   доля_массы: 0.3
 - часть: часть_zeno_power_am-241_zeno_power_konstrukciya_s_teplootvodom
@@ -55,7 +55,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: радиатор и конструкция
-  - материал: mo-pokrytie
+  - материал: 7439-98-7
     роль: тепловой тракт горячей зоны
   - материал: marm-247
     роль: высокотемпературная обвязка

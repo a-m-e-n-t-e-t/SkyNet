@@ -80,7 +80,7 @@ id: izdelie_SkyNet-PowerBackpack
   материалы_для_процесса:
   - материал: nmc_graphite
     роль: ячейки
-  - материал: copper
+  - материал: 7440-50-8
     роль: шины и держатели
 - часть: часть_SkyNet-PowerBackpack_bms
   технология: aktivnaya_matritsa
@@ -88,9 +88,9 @@ id: izdelie_SkyNet-PowerBackpack
   материалы_для_процесса:
   - материал: fr4
     роль: платы
-  - материал: si
+  - материал: 7440-21-3
     роль: контроллеры и АЦП
-  - материал: copper
+  - материал: 7440-50-8
     роль: токовые шунты и шины
 - часть: часть_SkyNet-PowerBackpack_powerbackpack_korpus_s_termoregulirovaniem
   технология: frezervanie_chpu

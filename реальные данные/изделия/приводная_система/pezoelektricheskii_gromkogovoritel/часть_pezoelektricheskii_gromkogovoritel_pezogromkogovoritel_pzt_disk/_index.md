@@ -14,11 +14,11 @@ id: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
 дочерние_части: []
 материалы_частей:
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
-  материал: batio3
+  материал: 12047-27-7
   форма: керамический диск
   доля_массы: 0.9
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
-  материал: silver
+  материал: 7440-22-4
   форма: серебрение
   доля_массы: 0.1
 scaling_type: количественный
@@ -51,9 +51,9 @@ scaling_type: количественный
   технология: goryachaya_shtampovka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: batio3
+  - материал: 12047-27-7
     роль: пьезокерамика PZT-класса
-  - материал: silver
+  - материал: 7440-22-4
     роль: электроды
 масштабируемость:
   режим: фиксированная

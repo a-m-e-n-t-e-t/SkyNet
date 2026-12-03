@@ -8,8 +8,8 @@ id: izdelie_uo2_pellets
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_uo2
-# legacy v9: канонический_id: material_uo2
+# legacy v9: canonical_inherits: material_1344-57-6
+# legacy v9: канонический_id: material_1344-57-6
 # legacy v9: класс: керамика
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

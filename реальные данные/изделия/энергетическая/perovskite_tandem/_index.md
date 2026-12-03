@@ -20,7 +20,7 @@ id: izdelie_perovskite_tandem
 - часть_perovskite_tandem_encapsulant
 материалы_частей:
 - часть: часть_perovskite_tandem_cells
-  материал: si
+  материал: 7440-21-3
   доля_массы: 0.06
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
@@ -62,7 +62,7 @@ id: izdelie_perovskite_tandem
     обоснование_выбора: основной вариант материала etfe
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: si
+- материал: 7440-21-3
   суммарная_доля_массы: 0.06
   источники_частей:
   - часть_perovskite_tandem_cells
@@ -91,7 +91,7 @@ id: izdelie_perovskite_tandem
   технология: dc_magnetron_sputtering
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: подложка
 scaling_type: количественный
 соединители: []
@@ -194,7 +194,7 @@ Perovskite tandem (солнечная ячейка)
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
+- `si` → [`si`](../../../материалы/7440-21-3.md)
 - `low_iron_glass` → [`low_iron_glass`](../../../материалы/low_iron_glass.md)
 - `tedlar_pet` → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
 - `aluminum_6063` → [`aluminum_6063`](../../../материалы/aluminum_6063.md)

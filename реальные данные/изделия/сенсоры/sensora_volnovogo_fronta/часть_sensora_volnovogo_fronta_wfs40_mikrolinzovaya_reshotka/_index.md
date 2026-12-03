@@ -14,7 +14,7 @@ id: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
 дочерние_части: []
 материалы_частей:
 - часть: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
-  материал: quartz
+  материал: 14808-60-7
   форма: микрооптические пластины
   доля_массы: 0.9
 - часть: часть_sensora_volnovogo_fronta_wfs40_mikrolinzovaya_reshotka
@@ -56,7 +56,7 @@ scaling_type: количественный
   технология: fotolitografiya_mikrooptiki
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: подложка с рельефом микролинз (плавленый кварц)
   - материал: al_6061-t6
     роль: оправка решётки

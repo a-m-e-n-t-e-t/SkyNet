@@ -8,8 +8,8 @@ id: izdelie_ybco_bulk
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_ybco
-# legacy v9: канонический_id: material_ybco
+# legacy v9: canonical_inherits: material_107539-20-8
+# legacy v9: канонический_id: material_107539-20-8
 # legacy v9: класс: керамика
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

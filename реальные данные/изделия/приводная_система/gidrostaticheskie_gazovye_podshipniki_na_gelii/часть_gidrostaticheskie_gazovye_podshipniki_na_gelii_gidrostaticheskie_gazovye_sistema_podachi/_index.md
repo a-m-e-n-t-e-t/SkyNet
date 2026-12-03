@@ -17,7 +17,7 @@ id: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_
   форма: обвязка
   доля_массы: 0.8
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
-  материал: gelii
+  материал: 7440-59-7
   форма: газ
   доля_массы: 0.2
 scaling_type: количественный
@@ -51,7 +51,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: ss_316l
     роль: трубки и арматура
-  - материал: gelii
+  - материал: 7440-59-7
     роль: рабочее тело (запас)
 масштабируемость:
   режим: фиксированная

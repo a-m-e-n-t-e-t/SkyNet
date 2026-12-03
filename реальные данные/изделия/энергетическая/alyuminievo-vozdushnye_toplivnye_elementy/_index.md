@@ -18,7 +18,7 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
 - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
 материалы_частей:
 - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
-  материал: aluminum
+  материал: 7429-90-5
   форма: плита/сетка
   доля_массы: 0.25
   оптимальная_структура:
@@ -61,7 +61,7 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
+  - материал: 7429-90-5
     роль: анод
   - материал: aluminum_1100
     роль: чистый Al-класс
@@ -89,12 +89,12 @@ id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: корпус и кассеты
-  - материал: copper
+  - материал: 7440-50-8
     роль: токосъёмные шины
   - материал: fkm-silikon
     роль: уплотнения электролита
 наследуемые_материалы:
-- материал: aluminum
+- материал: 7429-90-5
   форма: плита/сетка
   суммарная_доля_массы: 0.25
   источники_частей:

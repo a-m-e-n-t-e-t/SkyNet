@@ -14,7 +14,7 @@ id: часть_svintsovo-kislotnye_akb_separator
 дочерние_части: []
 материалы_частей:
   - часть: часть_svintsovo-kislotnye_akb_separator
-    материал: sio2_amorphous
+    материал: 7631-86-9
     форма: hybrid_agm
     доля_массы: 1.0
 
@@ -76,7 +76,7 @@ AGM-сепаратор (конверт из нетканого микросте�
 
 ## Используемые материалы
 
-- `sio2_amorphous` (форма: hybrid_agm) → [`sio2_amorphous`](../../../../материалы/sio2_amorphous.md)
+- `sio2_amorphous` (форма: hybrid_agm) → [`sio2_amorphous`](../../../../материалы/7631-86-9.md)
 
 ## Источники
 

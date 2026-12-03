@@ -14,7 +14,7 @@ id: часть_gr801_noel-v_risc-v_die
 дочерние_части: []
 материалы_частей:
   - часть: часть_gr801_noel-v_risc-v_die
-    материал: si
+    материал: 7440-21-3
     доля_массы: 1.0
 
 scaling_type: количественный
@@ -83,11 +83,11 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../../материалы/si.md)
+- `si` → [`si`](../../../../материалы/7440-21-3.md)
 
 ## Источники
 
 - Канон: декомпозиция `izdelie_gr801_noel-v_risc-v` (web search 2026-11-03)
 - Frontgrade Gaisler — GR801 (NOEL-V + Akida 1.0, 28nm FDSOI, FCTEBGA 441): https://www.gaisler.com/products/gr801
 - Frontgrade Gaisler — запуск линии GRAIN, контракт SNSA (апрель 2025): https://www.gaisler.com/news-events/frontgrade-gaisler-launches-new-grain-line-and-wins-snsa-contract-to-commercialize-first-energy-efficient-neuromorphic-ai-for-space-applications
-- Материалы: реальные данные/материалы/si.md
+- Материалы: реальные данные/материалы/7440-21-3.md

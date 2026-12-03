@@ -14,7 +14,7 @@ id: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionn
 дочерние_части: []
 материалы_частей:
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
-  материал: alumina
+  материал: 1344-28-1
   форма: керамический корпус
   доля_массы: 0.6
   оптимальная_структура:
@@ -26,7 +26,7 @@ id: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionn
   форма: штампованные детали
   доля_массы: 0.3
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
-  материал: mgo_barier
+  материал: 1309-48-4
   форма: подложки
   доля_массы: 0.1
 scaling_type: количественный
@@ -58,11 +58,11 @@ scaling_type: количественный
   технология: germetichnaya_pajka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамический корпус
   - материал: kovar
     роль: крышка и выводы
-  - материал: mgo_barier
+  - материал: 1309-48-4
     роль: диэлектрические элементы
 масштабируемость:
   режим: фиксированная

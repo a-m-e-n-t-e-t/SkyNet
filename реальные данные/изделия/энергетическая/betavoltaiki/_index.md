@@ -26,7 +26,7 @@ id: izdelie_betavoltaiki
     обоснование_выбора: основной вариант материала ni-63
     источник_обоснования: web_search
 - часть: часть_betavoltaiki_semiconductor
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   форма: силовая_электроника
   доля_массы: 0.3
   оптимальная_структура:
@@ -69,7 +69,7 @@ id: izdelie_betavoltaiki
   технология: cvd
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: подложка
 - часть: часть_betavoltaiki_case
   технология: frezervanie_chpu
@@ -94,7 +94,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.08
   источники_частей:
   - часть_betavoltaiki_isotope
-- материал: monokristallicheskogo_sic
+- материал: 409-21-2
   форма: силовая_электроника
   суммарная_доля_массы: 0.3
   источники_частей:
@@ -194,7 +194,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` (форма: бетавольтаические_батареи) → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` (форма: заливочная_композиция_без_наполнителя) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` (форма: морские_и_химические_среды) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 - `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)

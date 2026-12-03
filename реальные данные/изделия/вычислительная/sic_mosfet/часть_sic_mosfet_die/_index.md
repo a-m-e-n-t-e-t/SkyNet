@@ -13,7 +13,7 @@ id: часть_sic_mosfet_die
 дочерние_части: []
 материалы_частей:
   - часть: часть_sic_mosfet_die
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     доля_массы: 1.0
 
 scaling_type: количественный
@@ -72,7 +72,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/409-21-2.md)
 
 ## Источники
 

@@ -20,7 +20,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 материалы_частей:
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
-  материал: ybco
+  материал: 107539-20-8
   форма: массивные баки
   доля_массы: 0.2545
   оптимальная_структура:
@@ -44,7 +44,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
     обоснование_выбора: основной вариант материала 100cr6
     источник_обоснования: web_search
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-  материал: ybco
+  материал: 107539-20-8
   доля_массы: 0.0909
   оптимальная_структура:
     вариант_id: ybco-sp1
@@ -76,11 +76,11 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
   технология: hip-cvd
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ybco
+  - материал: 107539-20-8
     роль: сверхпроводящие баки
   - материал: ss_aisi_304
     роль: вакуумный корпус криостата
-  - материал: gelii
+  - материал: 7440-59-7
     роль: теплоноситель/вакуумная изоляция
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_magnitnyi_rotor
   технология: frezervanie_chpu
@@ -99,7 +99,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
   - материал: al_6061-t6
     роль: корпуса подвески
 наследуемые_материалы:
-- материал: ybco
+- материал: 107539-20-8
   форма: массивные баки
   суммарная_доля_массы: 0.2545
   источники_частей:
@@ -114,7 +114,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
   суммарная_доля_массы: 0.1591
   источники_частей:
   - часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_aksialnaya_podveska
-- материал: ybco
+- материал: 107539-20-8
   форма: null
   суммарная_доля_массы: 0.0909
   источники_частей:
@@ -201,10 +201,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ybco` (форма: массивные баки) → [`ybco`](../../../материалы/ybco.md)
+- `ybco` (форма: массивные баки) → [`ybco`](../../../материалы/107539-20-8.md)
 - `ndfeb` (форма: кольца) → [`ndfeb`](../../../материалы/ndfeb.md)
 - `100cr6` (форма: подшипниковые кольца) → [`100cr6`](../../../материалы/100cr6.md)
-- `ybco` → [`ybco`](../../../материалы/ybco.md)
+- `ybco` → [`ybco`](../../../материалы/107539-20-8.md)
 - `ndfeb` → [`ndfeb`](../../../материалы/ndfeb.md)
 - `ss_aisi_304` → [`ss_aisi_304`](../../../материалы/ss_aisi_304.md)
 

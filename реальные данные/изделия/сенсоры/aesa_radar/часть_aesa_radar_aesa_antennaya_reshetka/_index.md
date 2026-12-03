@@ -14,7 +14,7 @@ id: часть_aesa_radar_aesa_antennaya_reshetka
 дочерние_части: []
 материалы_частей:
 - часть: часть_aesa_radar_aesa_antennaya_reshetka
-  материал: copper
+  материал: 7440-50-8
   форма: плёночные проводники
   доля_массы: 0.45
 - часть: часть_aesa_radar_aesa_antennaya_reshetka
@@ -55,7 +55,7 @@ scaling_type: количественный
   технология: fotolitografiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: патч-излучатели и фидерные линии
   - материал: ptfe_microwave_substrate
     роль: СВЧ-подложка

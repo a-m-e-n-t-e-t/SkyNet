@@ -14,7 +14,7 @@ id: часть_dea_vysokovoltnye_vyvody
 дочерние_части: []
 материалы_частей:
 - часть: часть_dea_vysokovoltnye_vyvody
-  материал: copper
+  материал: 7440-50-8
   форма: гибкий провод
   доля_массы: 0.7
 - часть: часть_dea_vysokovoltnye_vyvody
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: жилы выводов
   - материал: silikon_80_shore_a_steklyannye_mikrosfery
     роль: силиконовая изоляция ВН

@@ -14,7 +14,7 @@ id: часть_superkondensatory_electrode_pos
 дочерние_части: []
 материалы_частей:
   - часть: часть_superkondensatory_electrode_pos
-    материал: activated_carbon
+    материал: 7440-44-0
     форма: электрод_EDLC
     доля_массы: 1.0
 
@@ -87,7 +87,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../../материалы/activated_carbon.md)
+- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../../материалы/7440-44-0.md)
 
 ## Источники
 

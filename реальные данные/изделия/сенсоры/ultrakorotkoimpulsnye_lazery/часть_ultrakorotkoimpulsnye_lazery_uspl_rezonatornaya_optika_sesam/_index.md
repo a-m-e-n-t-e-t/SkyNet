@@ -14,15 +14,15 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
 дочерние_части: []
 материалы_частей:
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
-  материал: quartz
+  материал: 14808-60-7
   форма: оптические детали
   доля_массы: 0.6
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
-  материал: gaas
+  материал: 1303-00-0
   форма: полупроводниковые зеркала
   доля_массы: 0.2
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: многослойные плёнки
   доля_массы: 0.2
 scaling_type: количественный
@@ -56,11 +56,11 @@ scaling_type: количественный
   технология: ionno-luchevoe_raspylenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: суперполированные подложки зеркал
-  - материал: gaas
+  - материал: 1303-00-0
     роль: структура SESAM (InGaAs/GaAs)
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: диэлектрические покрытия
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
   технология: cmp

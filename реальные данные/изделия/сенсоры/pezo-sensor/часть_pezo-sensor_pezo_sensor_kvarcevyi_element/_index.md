@@ -14,7 +14,7 @@ id: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
 дочерние_части: []
 материалы_частей:
 - часть: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
-  материал: quartz
+  материал: 14808-60-7
   форма: пьезоэлементы
   доля_массы: 0.7
 - часть: часть_pezo-sensor_pezo_sensor_kvarcevyi_element
@@ -51,7 +51,7 @@ scaling_type: количественный
   технология: mems_tehnologia
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: пьезопластины
   - материал: tungsten_alloy
     роль: сейсмическая масса

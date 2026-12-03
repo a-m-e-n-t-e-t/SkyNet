@@ -14,7 +14,7 @@ id: часть_dea_podatlivye_elektrody
 дочерние_части: []
 материалы_частей:
 - часть: часть_dea_podatlivye_elektrody
-  материал: carbon_black
+  материал: 1333-86-4
   форма: паста
   доля_массы: 0.9
 - часть: часть_dea_podatlivye_elektrody
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: gidrofobnoe_pokrytie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: carbon_black
+  - материал: 1333-86-4
     роль: проводящая фаза смазки
   - материал: silikon_80_shore_a_steklyannye_mikrosfery
     роль: связующее смазки

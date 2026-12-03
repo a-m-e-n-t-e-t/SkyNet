@@ -14,7 +14,7 @@ id: часть_ni-63_betavoltaik_4h-sic_sic_diode
 дочерние_части: []
 материалы_частей:
   - часть: часть_ni-63_betavoltaik_4h-sic_sic_diode
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     форма: 4h-sic_monocrystal_wafer
     доля_массы: 1.0
 
@@ -87,7 +87,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../../материалы/409-21-2.md)
 
 ## Источники
 

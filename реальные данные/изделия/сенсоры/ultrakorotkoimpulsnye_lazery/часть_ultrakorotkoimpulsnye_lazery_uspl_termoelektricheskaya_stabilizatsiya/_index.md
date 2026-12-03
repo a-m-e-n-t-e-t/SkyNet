@@ -14,11 +14,11 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizat
 дочерние_части: []
 материалы_частей:
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
-  материал: bi2te3
+  материал: 1304-82-1
   форма: термоэлектрические столбики
   доля_массы: 0.7
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
-  материал: alumina
+  материал: 1344-28-1
   форма: керамика
   доля_массы: 0.2
   оптимальная_структура:
@@ -26,7 +26,7 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizat
     обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
     источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
-  материал: copper
+  материал: 7440-50-8
   форма: пайка
   доля_массы: 0.1
 scaling_type: количественный
@@ -58,11 +58,11 @@ scaling_type: количественный
   технология: payka_silovyh_kontaktov
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: bi2te3
+  - материал: 1304-82-1
     роль: ветви Пельтье
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамические платы TEC
-  - материал: copper
+  - материал: 7440-50-8
     роль: токовые перемычки
 масштабируемость:
   режим: фиксированная

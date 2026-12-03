@@ -13,7 +13,7 @@ id: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil
 дочерние_части: []
 материалы_частей:
 - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []

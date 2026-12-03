@@ -14,7 +14,7 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpu
 дочерние_части: []
 материалы_частей:
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
-  материал: alumina
+  материал: 1344-28-1
   форма: корпус LCC/LGA
   доля_массы: 0.8
   оптимальная_структура:
@@ -22,7 +22,7 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpu
     обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая спечённая керамика отводит тепло при сохранении изоляции'
     источник_обоснования: web_search
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
-  материал: quartz
+  материал: 14808-60-7
   форма: оптическое окно
   доля_массы: 0.2
 scaling_type: количественный
@@ -56,9 +56,9 @@ scaling_type: количественный
   технология: bare-die_integration
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамический корпус с выводами
-  - материал: quartz
+  - материал: 14808-60-7
     роль: окно-крышка, прозрачное до ~2,5 мкм
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
   технология: soglasovanie_ktr

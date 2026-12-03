@@ -14,7 +14,7 @@ id: часть_asrg_isotope
 дочерние_части: []
 материалы_частей:
 - часть: часть_asrg_isotope
-  материал: dioksid_plutoniya-238
+  материал: 12059-95-9
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []
@@ -85,7 +85,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `dioksid_plutoniya-238` → [`dioksid_plutoniya-238`](../../../../материалы/dioksid_plutoniya-238.md)
+- `dioksid_plutoniya-238` → [`dioksid_plutoniya-238`](../../../../материалы/12059-95-9.md)
 
 ## Источники
 

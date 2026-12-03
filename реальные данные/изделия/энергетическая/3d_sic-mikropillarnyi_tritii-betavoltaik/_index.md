@@ -23,14 +23,14 @@ id: izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik
     обоснование_выбора: основной вариант материала sct
     источник_обоснования: web_search
 - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   доля_массы: 0.35
   оптимальная_структура:
     вариант_id: sic-4h-monokristal
     обоснование_выбора: основной вариант материала monokristallicheskogo_sic
     источник_обоснования: web_search
 - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   доля_массы: 0.25
   оптимальная_структура:
     вариант_id: sic-4h-monokristal
@@ -50,19 +50,19 @@ id: izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik
   материалы_для_процесса:
   - материал: sct
     роль: обрабатываемый
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: подложка
 - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
   технология: lazernoe_teksturirovanie_poverhnosti
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_substrate
   технология: cmp
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case
   технология: ebw
@@ -75,7 +75,7 @@ id: izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik
   суммарная_доля_массы: 0.15
   источники_частей:
   - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope
-- материал: monokristallicheskogo_sic
+- материал: 409-21-2
   суммарная_доля_массы: 0.6
   источники_частей:
   - часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
@@ -190,7 +190,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `sct` → [`sct`](../../../материалы/sct.md)
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы

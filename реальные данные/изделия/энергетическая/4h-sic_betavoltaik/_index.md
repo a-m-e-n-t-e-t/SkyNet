@@ -25,14 +25,14 @@ id: izdelie_4h-sic_betavoltaik
     обоснование_выбора: основной вариант материала ni-63
     источник_обоснования: web_search
 - часть: часть_4h-sic_betavoltaik_sic_diode
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   доля_массы: 0.3
   оптимальная_структура:
     вариант_id: sic-4h-monokristal
     обоснование_выбора: основной вариант материала monokristallicheskogo_sic
     источник_обоснования: web_search
 - часть: часть_4h-sic_betavoltaik_substrate
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   доля_массы: 0.2
   оптимальная_структура:
     вариант_id: sic-4h-monokristal
@@ -64,13 +64,13 @@ id: izdelie_4h-sic_betavoltaik
   технология: cmp
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_4h-sic_betavoltaik_substrate
   технология: cmp
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_4h-sic_betavoltaik_encapsulant
   технология: sborka_v_termoizolyatsionnoi_opravke
@@ -89,7 +89,7 @@ id: izdelie_4h-sic_betavoltaik
   суммарная_доля_массы: 0.1
   источники_частей:
   - часть_4h-sic_betavoltaik_isotope
-- материал: monokristallicheskogo_sic
+- материал: 409-21-2
   суммарная_доля_массы: 0.5
   источники_частей:
   - часть_4h-sic_betavoltaik_sic_diode
@@ -214,7 +214,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 

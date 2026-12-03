@@ -82,7 +82,7 @@ real_check:
 - `silicon_neural_net`
 - `lithium_hydrogen_cell`
 - `living_tissue_clone`
-- `si` → [si](../../../../реальные данные/материалы/si.md)
+- `si` → [si](../../../../реальные данные/материалы/7440-21-3.md)
 - `poliimid` → [poliimid](../../../../реальные данные/материалы/poliimid.md)
 - `al_6061-t6` → [al_6061-t6](../../../../реальные данные/материалы/al_6061-t6.md)
 

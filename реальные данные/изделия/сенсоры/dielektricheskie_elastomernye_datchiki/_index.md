@@ -24,7 +24,7 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
     обоснование_выбора: основной вариант материала elastomernaya_matritsa
     источник_обоснования: web_search
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
-  материал: carbon_black
+  материал: 1333-86-4
   форма: паста/композит
   доля_массы: 0.1
   оптимальная_структура:
@@ -45,7 +45,7 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
   суммарная_доля_массы: 0.35
   источники_частей:
   - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
-- материал: carbon_black
+- материал: 1333-86-4
   форма: паста/композит
   суммарная_доля_массы: 0.1
   источники_частей:
@@ -86,7 +86,7 @@ scaling_type: количественный
   технология: gidrofobnoe_pokrytie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: carbon_black
+  - материал: 1333-86-4
     роль: проводящая фаза
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
   технология: frezervanie_chpu
@@ -121,7 +121,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
-- `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/carbon_black.md)
+- `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/1333-86-4.md)
 - `al_6061-t6` (форма: фрезерованная рама) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Используемые технологии

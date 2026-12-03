@@ -17,7 +17,7 @@ id: izdelie_reversivnye_pelte
 - часть_reversivnye_pelte_solder
 материалы_частей:
 - часть: часть_reversivnye_pelte_peltier_couples
-  материал: bi2te3
+  материал: 1304-82-1
   доля_массы: 0.4
   оптимальная_структура:
     вариант_id: bi2te3-poli-kristallichesnyi
@@ -31,7 +31,7 @@ id: izdelie_reversivnye_pelte
     обоснование_выбора: основной вариант материала oksid_alyuminiya
     источник_обоснования: web_search
 - часть: часть_reversivnye_pelte_electrodes
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 0.16
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
@@ -45,7 +45,7 @@ id: izdelie_reversivnye_pelte
     обоснование_выбора: основной вариант материала splav_sn-pb
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: bi2te3
+- материал: 1304-82-1
   суммарная_доля_массы: 0.4
   источники_частей:
   - часть_reversivnye_pelte_peltier_couples
@@ -53,7 +53,7 @@ id: izdelie_reversivnye_pelte
   суммарная_доля_массы: 0.28
   источники_частей:
   - часть_reversivnye_pelte_ceramic_top
-- материал: copper
+- материал: 7440-50-8
   суммарная_доля_массы: 0.16
   источники_частей:
   - часть_reversivnye_pelte_electrodes
@@ -66,7 +66,7 @@ id: izdelie_reversivnye_pelte
   технология: vakuumnoe_spekanie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: bi2te3
+  - материал: 1304-82-1
     роль: обрабатываемый
 - часть: часть_reversivnye_pelte_ceramic_top
   технология: tape_casting
@@ -78,7 +78,7 @@ id: izdelie_reversivnye_pelte
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_reversivnye_pelte_solder
   технология: payka_silovyh_kontaktov
@@ -148,7 +148,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `bi2te3` → [`bi2te3`](../../../материалы/bi2te3.md)
+- `bi2te3` → [`bi2te3`](../../../материалы/1304-82-1.md)
 - `oksid_alyuminiya` → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
 - `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)

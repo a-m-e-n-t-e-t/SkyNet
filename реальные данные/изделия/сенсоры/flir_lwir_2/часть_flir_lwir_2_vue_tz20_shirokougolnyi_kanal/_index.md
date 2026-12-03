@@ -22,7 +22,7 @@ id: часть_flir_lwir_2_vue_tz20_shirokougolnyi_kanal
   форма: точёные корпусные детали
   доля_массы: 0.5
 - часть: часть_flir_lwir_2_vue_tz20_shirokougolnyi_kanal
-  материал: vox
+  материал: 12036-21-4
   форма: микроболометрическая матрица
   доля_массы: 0.15
 scaling_type: количественный
@@ -59,7 +59,7 @@ scaling_type: количественный
     роль: линзы широкоугольного объектива
   - материал: al_6061-t6
     роль: корпус камеры и оправка
-  - материал: vox
+  - материал: 12036-21-4
     роль: приёмная матрица Boson
 - часть: часть_flir_lwir_2_vue_tz20_shirokougolnyi_kanal
   технология: pretsizionnoe_formovanie_ik_optiki

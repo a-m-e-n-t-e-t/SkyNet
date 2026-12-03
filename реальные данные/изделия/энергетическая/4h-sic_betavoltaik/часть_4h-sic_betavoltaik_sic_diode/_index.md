@@ -13,7 +13,7 @@ id: часть_4h-sic_betavoltaik_sic_diode
 дочерние_части: []
 материалы_частей:
   - часть: часть_4h-sic_betavoltaik_sic_diode
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     доля_массы: 1.0
 
 scaling_type: количественный
@@ -86,7 +86,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../../материалы/409-21-2.md)
 
 ## Источники
 

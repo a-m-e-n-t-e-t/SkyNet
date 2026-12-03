@@ -8,8 +8,8 @@ id: izdelie_pu238_oxide
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_dioksid_plutoniya-238
-# legacy v9: канонический_id: material_dioksid_plutoniya-238
+# legacy v9: canonical_inherits: material_12059-95-9
+# legacy v9: канонический_id: material_12059-95-9
 # legacy v9: класс: керамика
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

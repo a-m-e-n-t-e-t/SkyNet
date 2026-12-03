@@ -14,7 +14,7 @@ id: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlenn
 дочерние_части: []
 материалы_частей:
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
-  материал: copper
+  материал: 7440-50-8
   форма: тонкие проводники
   доля_массы: 0.6
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_ustanovlennaya_aktivaciya
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: электроды
   - материал: ionogel
     роль: ионные контакты

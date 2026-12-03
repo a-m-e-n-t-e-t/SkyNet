@@ -13,7 +13,7 @@ id: часть_tpv-lenty_emitter_ribbon
 дочерние_части: []
 материалы_частей:
   - часть: часть_tpv-lenty_emitter_ribbon
-    материал: tungsten
+    материал: 7440-33-7
     доля_массы: 1.0
 
 scaling_type: количественный

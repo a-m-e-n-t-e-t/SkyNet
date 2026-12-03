@@ -8,8 +8,8 @@ id: izdelie_monocrystalline_si
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_si
-# legacy v9: канонический_id: material_si
+# legacy v9: canonical_inherits: material_7440-21-3
+# legacy v9: канонический_id: material_7440-21-3
 # legacy v9: класс: полупроводник
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

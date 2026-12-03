@@ -19,7 +19,7 @@ id: izdelie_superkondensatory
 - часть_superkondensatory_case
 материалы_частей:
 - часть: часть_superkondensatory_electrode_pos
-  материал: activated_carbon
+  материал: 7440-44-0
   форма: электрод_EDLC
   доля_массы: 0.3
   оптимальная_структура:
@@ -43,7 +43,7 @@ id: izdelie_superkondensatory
     обоснование_выбора: основной вариант материала acetonitrile_teabf4
     источник_обоснования: web_search
 - часть: часть_superkondensatory_current_collector
-  материал: aluminum
+  материал: 7429-90-5
   форма: гибкая_фольга_и_упаковка
   доля_массы: 0.2
   оптимальная_структура:
@@ -67,7 +67,7 @@ id: izdelie_superkondensatory
     обоснование_выбора: основной вариант материала al_6061-t6
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: activated_carbon
+- материал: 7440-44-0
   форма: электрод_EDLC
   суммарная_доля_массы: 0.3
   источники_частей:
@@ -82,7 +82,7 @@ id: izdelie_superkondensatory
   суммарная_доля_массы: 0.18
   источники_частей:
   - часть_superkondensatory_electrolyte
-- материал: aluminum
+- материал: 7429-90-5
   форма: гибкая_фольга_и_упаковка
   суммарная_доля_массы: 0.2
   источники_частей:
@@ -225,7 +225,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../материалы/activated_carbon.md)
+- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../материалы/7440-44-0.md)
 - `cellulose` (форма: сепаратор_суперконденсаторов) → [`cellulose`](../../../материалы/cellulose.md)
 - `acetonitrile_teabf4` (форма: электролит_суперконденсаторов) → [`acetonitrile_teabf4`](../../../материалы/acetonitrile_teabf4.md)
 - `aluminum` (форма: гибкая_фольга_и_упаковка) → [`aluminum`](../../../материалы/7429-90-5.md)

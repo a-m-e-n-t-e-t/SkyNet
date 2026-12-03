@@ -14,7 +14,7 @@ id: часть_vodorodnye_toplivnye_elementy_catalyst_anode
 дочерние_части: []
 материалы_частей:
   - часть: часть_vodorodnye_toplivnye_elementy_catalyst_anode
-    материал: pt
+    материал: 7440-06-4
     форма: катализаторы_и_катализаторные_покрытия
     доля_массы: 1.0
 

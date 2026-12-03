@@ -18,11 +18,11 @@ id: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
   форма: микрополосковые платы
   доля_массы: 0.4
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
-  материал: copper
+  материал: 7440-50-8
   форма: плёночные проводники
   доля_массы: 0.35
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
-  материал: si
+  материал: 7440-21-3
   форма: полупроводниковые кристаллы
   доля_массы: 0.25
 scaling_type: количественный
@@ -60,9 +60,9 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: ptfe_microwave_substrate
     роль: РЧ-подложка с антеннами
-  - материал: copper
+  - материал: 7440-50-8
     роль: патч-антенны и СВЧ-линии
-  - материал: si
+  - материал: 7440-21-3
     роль: MMIC-трансиверы 77 ГГц (SiGe/RFCMOS)
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
   технология: smd_montazh_oplavleniem

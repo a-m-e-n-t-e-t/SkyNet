@@ -13,7 +13,7 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_
 дочерние_части: []
 материалы_частей:
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
-  материал: ybco
+  материал: 107539-20-8
   форма: массивные баки
   доля_массы: 0.4
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
@@ -21,7 +21,7 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_
   форма: сварной корпус
   доля_массы: 0.4
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_vsp_podshipnik_kriostat_ybco
-  материал: gelii
+  материал: 7440-59-7
   форма: газ
   доля_массы: 0.2
 scaling_type: количественный
@@ -54,11 +54,11 @@ scaling_type: количественный
   технология: hip-cvd
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ybco
+  - материал: 107539-20-8
     роль: сверхпроводящие баки
   - материал: ss_aisi_304
     роль: вакуумный корпус криостата
-  - материал: gelii
+  - материал: 7440-59-7
     роль: теплоноситель/вакуумная изоляция
 масштабируемость:
   режим: фиксированная

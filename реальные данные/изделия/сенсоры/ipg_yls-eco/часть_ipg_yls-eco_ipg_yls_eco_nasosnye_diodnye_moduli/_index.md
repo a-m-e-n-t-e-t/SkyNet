@@ -14,7 +14,7 @@ id: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
 дочерние_части: []
 материалы_частей:
 - часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
-  материал: copper
+  материал: 7440-50-8
   форма: фрезерованные холодные плиты
   доля_массы: 0.5
 - часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
@@ -22,7 +22,7 @@ id: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
   форма: корпуса
   доля_массы: 0.3
 - часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
-  материал: aln
+  материал: 24304-00-5
   форма: керамические подложки
   доля_массы: 0.2
 scaling_type: количественный
@@ -55,11 +55,11 @@ scaling_type: количественный
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: холодные плиты и теплоотводы
   - материал: al_6061-t6
     роль: корпуса модулей
-  - материал: aln
+  - материал: 24304-00-5
     роль: субмонтажи диодов
 - часть: часть_ipg_yls-eco_ipg_yls_eco_nasosnye_diodnye_moduli
   технология: payka_silovyh_kontaktov

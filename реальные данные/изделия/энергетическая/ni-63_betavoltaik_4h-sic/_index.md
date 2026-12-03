@@ -26,7 +26,7 @@ id: izdelie_ni-63_betavoltaik_4h-sic
     обоснование_выбора: основной вариант материала ni-63
     источник_обоснования: web_search
 - часть: часть_ni-63_betavoltaik_4h-sic_sic_diode
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   форма: 4h-sic_monocrystal_wafer
   доля_массы: 0.3
   оптимальная_структура:
@@ -34,7 +34,7 @@ id: izdelie_ni-63_betavoltaik_4h-sic
     обоснование_выбора: основной вариант материала monokristallicheskogo_sic
     источник_обоснования: web_search
 - часть: часть_ni-63_betavoltaik_4h-sic_substrate
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   форма: 4h-sic_monocrystal_wafer
   доля_массы: 0.14
   оптимальная_структура:
@@ -69,13 +69,13 @@ id: izdelie_ni-63_betavoltaik_4h-sic
   технология: cmp
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_ni-63_betavoltaik_4h-sic_substrate
   технология: cmp
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_ni-63_betavoltaik_4h-sic_encapsulant
   технология: sborka_v_termoizolyatsionnoi_opravke
@@ -95,7 +95,7 @@ id: izdelie_ni-63_betavoltaik_4h-sic
   суммарная_доля_массы: 0.06
   источники_частей:
   - часть_ni-63_betavoltaik_4h-sic_isotope
-- материал: monokristallicheskogo_sic
+- материал: 409-21-2
   форма: 4h-sic_monocrystal_wafer
   суммарная_доля_массы: 0.44
   источники_частей:
@@ -232,7 +232,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` (форма: electroplated_foil) → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` (форма: cast_resin_ambient_cure) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` (форма: forged_bar_ams_4928) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 

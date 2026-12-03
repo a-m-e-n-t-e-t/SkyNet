@@ -13,7 +13,7 @@ id: часть_induktivnyi_nakopitel_switch
 дочерние_части: []
 материалы_частей:
 - часть: часть_induktivnyi_nakopitel_switch
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []

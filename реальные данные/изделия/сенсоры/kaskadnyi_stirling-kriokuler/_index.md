@@ -62,7 +62,7 @@ scaling_type: количественный
     роль: цилиндр и корпус
   - материал: ndfeb
     роль: магниты линейного двигателя
-  - материал: copper
+  - материал: 7440-50-8
     роль: катушки
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
   технология: aktivnaya_matritsa
@@ -70,7 +70,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: stal_st3
     роль: корпус дисплаcера
-  - материал: nickel
+  - материал: 7440-02-0
     роль: сетка регенератора (Ni-сетка)
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_shatuynyie_mehanizmy_i_aktivnaya_amortizaciya
   технология: aktivnaya_matritsa

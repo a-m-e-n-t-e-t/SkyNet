@@ -1,5 +1,6 @@
 ---
 id: material_avesta_yfoa_yb_caf2
+cas: null   # легированный кристалл Yb:CaF₂ — единого CAS-номера нет
 тип: материал
 класс: полупроводник
 химический_состав: Avesta YFOA [Yb:CaF₂]

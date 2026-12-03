@@ -18,7 +18,7 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
 - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
 материалы_частей:
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_pzt_disk
-  материал: batio3
+  материал: 12047-27-7
   форма: керамический диск
   доля_массы: 0.25
   оптимальная_структура:
@@ -42,7 +42,7 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
     обоснование_выбора: основной вариант материала neilon_6_66
     источник_обоснования: web_search
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
-  материал: copper
+  материал: 7440-50-8
   форма: проволока
   доля_массы: 0.07
   оптимальная_структура:
@@ -54,9 +54,9 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
   технология: goryachaya_shtampovka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: batio3
+  - материал: 12047-27-7
     роль: пьезокерамика PZT-класса
-  - материал: silver
+  - материал: 7440-22-4
     роль: электроды
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_membrana
   технология: shtampovka_listovaya
@@ -76,7 +76,7 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: выводы
   - материал: fr4
     роль: подложка генератора
@@ -94,7 +94,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 наследуемые_материалы:
-- материал: batio3
+- материал: 12047-27-7
   форма: керамический диск
   суммарная_доля_массы: 0.25
   источники_частей:
@@ -109,7 +109,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.38
   источники_частей:
   - часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
-- материал: copper
+- материал: 7440-50-8
   форма: проволока
   суммарная_доля_массы: 0.07
   источники_частей:
@@ -183,7 +183,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `batio3` (форма: керамический диск) → [`batio3`](../../../материалы/batio3.md)
+- `batio3` (форма: керамический диск) → [`batio3`](../../../материалы/12047-27-7.md)
 - `latun_c36000` (форма: штампованный диск) → [`latun_c36000`](../../../материалы/latun_c36000.md)
 - `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
 - `copper` (форма: проволока) → [`copper`](../../../материалы/7440-50-8.md)

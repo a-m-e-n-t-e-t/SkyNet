@@ -20,7 +20,7 @@ id: izdelie_litii-tionilhloridnye_batarei
 - часть_litii-tionilhloridnye_batarei_terminal
 материалы_частей:
 - часть: часть_litii-tionilhloridnye_batarei_anode
-  материал: lithium
+  материал: 7439-93-2
   доля_массы: 0.2
   оптимальная_структура:
     вариант_id: lithium-поликрис
@@ -62,7 +62,7 @@ id: izdelie_litii-tionilhloridnye_batarei
     обоснование_выбора: основной вариант материала stal_st3
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: lithium
+- материал: 7439-93-2
   суммарная_доля_массы: 0.2
   источники_частей:
   - часть_litii-tionilhloridnye_batarei_anode
@@ -91,13 +91,13 @@ id: izdelie_litii-tionilhloridnye_batarei
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: lithium
+  - материал: 7439-93-2
     роль: обрабатываемый
 - часть: часть_litii-tionilhloridnye_batarei_cathode
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: carbon_black
+  - материал: 1333-86-4
     роль: обрабатываемый
 - часть: часть_litii-tionilhloridnye_batarei_electrolyte
   технология: pogruzhenie_v_mo-shliker

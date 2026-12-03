@@ -14,7 +14,7 @@ id: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
 дочерние_части: []
 материалы_частей:
 - часть: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
-  материал: carbon_black
+  материал: 1333-86-4
   форма: паста для печати
   доля_массы: 0.6
 - часть: часть_3d-pechatnye_dea_3d-pechatnye_elektrody
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: 3d_pechat_silikona
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: carbon_black
+  - материал: 1333-86-4
     роль: проводящая фаза
   - материал: silikon_20_30_shore_a
     роль: эластомерная матрица электрода

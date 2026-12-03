@@ -21,7 +21,7 @@ id: izdelie_brainchip_akida_2
 - часть_brainchip_akida_2_pcb
 материалы_частей:
 - часть: часть_brainchip_akida_2_die
-  материал: si
+  материал: 7440-21-3
   доля_массы: 0.0057
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
@@ -42,7 +42,7 @@ id: izdelie_brainchip_akida_2
     обоснование_выбора: основной вариант материала splav_sn-pb
     источник_обоснования: web_search
 - часть: часть_brainchip_akida_2_thermal_spreader
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 0.1
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
@@ -57,7 +57,7 @@ id: izdelie_brainchip_akida_2
       без термонагрузки на прибор, адгезия к металлам/керамике, низкая усадка'
     источник_обоснования: web_search
 - часть: часть_brainchip_akida_2_capacitors
-  материал: batio3
+  материал: 12047-27-7
   доля_массы: 0.05
   оптимальная_структура:
     вариант_id: batio3-poli-ortonnnyi
@@ -73,7 +73,7 @@ id: izdelie_brainchip_akida_2
       держит огнестойкость'
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: si
+- материал: 7440-21-3
   суммарная_доля_массы: 0.0057
   источники_частей:
   - часть_brainchip_akida_2_die
@@ -85,7 +85,7 @@ id: izdelie_brainchip_akida_2
   суммарная_доля_массы: 0.0091
   источники_частей:
   - часть_brainchip_akida_2_pins_balls
-- материал: copper
+- материал: 7440-50-8
   суммарная_доля_массы: 0.1
   источники_частей:
   - часть_brainchip_akida_2_thermal_spreader
@@ -93,7 +93,7 @@ id: izdelie_brainchip_akida_2
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_brainchip_akida_2_encapsulant
-- материал: batio3
+- материал: 12047-27-7
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_brainchip_akida_2_capacitors
@@ -106,7 +106,7 @@ id: izdelie_brainchip_akida_2
   технология: ion_implantation_si
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: обрабатываемый
 - часть: часть_brainchip_akida_2_substrate
   технология: galvanika
@@ -124,7 +124,7 @@ id: izdelie_brainchip_akida_2
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_brainchip_akida_2_encapsulant
   технология: anderfill
@@ -136,7 +136,7 @@ id: izdelie_brainchip_akida_2
   технология: tape_casting
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: batio3
+  - материал: 12047-27-7
     роль: обрабатываемый
 - часть: часть_brainchip_akida_2_pcb
   технология: smd_montazh_oplavleniem
@@ -229,12 +229,12 @@ BrainChip Akida 2
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
+- `si` → [`si`](../../../материалы/7440-21-3.md)
 - `ptfe` → [`ptfe`](../../../материалы/ptfe.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 - `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
-- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `batio3` → [`batio3`](../../../материалы/12047-27-7.md)
 - `fr4` → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы

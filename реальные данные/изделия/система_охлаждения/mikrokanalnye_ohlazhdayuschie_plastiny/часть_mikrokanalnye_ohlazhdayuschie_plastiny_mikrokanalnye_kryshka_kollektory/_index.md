@@ -13,7 +13,7 @@ id: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_koll
 дочерние_части: []
 материалы_частей:
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
-  материал: copper
+  материал: 7440-50-8
   форма: штампованная крышка
   доля_массы: 0.7
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
@@ -48,7 +48,7 @@ scaling_type: количественный
   технология: germetichnaya_pajka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: медная крышка
   - материал: al_6061-t6
     роль: алюминиевые исполнения

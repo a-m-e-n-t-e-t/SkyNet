@@ -13,7 +13,7 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
 дочерние_части: []
 материалы_частей:
 - часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_hts_element
-  материал: ybco
+  материал: 107539-20-8
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []
@@ -75,7 +75,7 @@ YBCO-блок — статор магнитного подвеса: после �
 
 ## Используемые материалы
 
-- `ybco` → [`ybco`](../../../../материалы/ybco.md)
+- `ybco` → [`ybco`](../../../../материалы/107539-20-8.md)
 
 ## Источники
 
