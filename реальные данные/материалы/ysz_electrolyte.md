@@ -171,3 +171,5 @@ ZrO₂ + 8 mol% Y₂O₃ (Zr₀.₉₂Y₀.₀₈O₁.₉₆) — твёрдый
 <!-- AI review: confirmed template freshness -->
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: 2026-12-03 — пересмотр по шаблону v10.3 (поле cas: номер CAS или null с причиной; химическая_стойкость — числа 0–5; версия_схемы 10.3; класс в enum 14; id ↔ имя файла) — соответствие подтверждено, соизменений не требуется -->

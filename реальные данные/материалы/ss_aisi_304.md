@@ -251,3 +251,5 @@ Type 304 (Cleveland-Cliffs, wt %): Cr 18.0–20.0; Ni 8.0–12.0; C ≤0.08; Mn 
 <!-- AI review: confirmed template freshness -->
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: 2026-12-03 — пересмотр по шаблону v10.3 (поле cas: номер CAS или null с причиной; химическая_стойкость — числа 0–5; версия_схемы 10.3; класс в enum 14; id ↔ имя файла) — соответствие подтверждено, соизменений не требуется -->
