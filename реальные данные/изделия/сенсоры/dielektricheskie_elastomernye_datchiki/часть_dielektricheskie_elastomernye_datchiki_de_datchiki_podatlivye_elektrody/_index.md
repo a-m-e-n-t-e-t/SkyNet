@@ -13,7 +13,7 @@ id: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_ele
 дочерние_части: []
 материалы_частей:
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
-  материал: carbon_black
+  материал: 1333-86-4
   форма: паста/композит
   доля_массы: 1.0
 scaling_type: количественный
@@ -45,7 +45,7 @@ scaling_type: количественный
   технология: gidrofobnoe_pokrytie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: carbon_black
+  - материал: 1333-86-4
     роль: проводящая фаза
 масштабируемость:
   режим: фиксированная

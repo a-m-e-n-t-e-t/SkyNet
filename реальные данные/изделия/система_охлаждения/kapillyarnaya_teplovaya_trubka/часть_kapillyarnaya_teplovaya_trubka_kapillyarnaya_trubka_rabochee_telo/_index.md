@@ -13,7 +13,7 @@ id: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_rabochee_telo
 дочерние_части: []
 материалы_частей:
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_rabochee_telo
-  материал: demineralizovannaya_voda
+  материал: 7732-18-5
   форма: дозированный заряд
   доля_массы: 1.0
 scaling_type: количественный

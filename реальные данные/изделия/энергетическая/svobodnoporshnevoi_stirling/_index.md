@@ -91,7 +91,7 @@ id: izdelie_svobodnoporshnevoi_stirling
   материалы_для_процесса:
   - материал: ndfeb
     роль: обрабатываемый
-  - материал: argon
+  - материал: 7440-37-1
     роль: защитная_атмосфера
 - часть: часть_svobodnoporshnevoi_stirling_gas_spring
   технология: frezervanie_chpu

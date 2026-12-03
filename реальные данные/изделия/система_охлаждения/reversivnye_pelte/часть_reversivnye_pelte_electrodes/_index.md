@@ -13,7 +13,7 @@ id: часть_reversivnye_pelte_electrodes
 дочерние_части: []
 материалы_частей:
   - часть: часть_reversivnye_pelte_electrodes
-    материал: copper
+    материал: 7440-50-8
     доля_массы: 1.0
 scaling_type: количественный
 соединители: []

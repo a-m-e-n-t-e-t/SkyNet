@@ -14,7 +14,7 @@ id: часть_optovolokonnaya_shina_volokonnyi_trakt
 дочерние_части: []
 материалы_частей:
 - часть: часть_optovolokonnaya_shina_volokonnyi_trakt
-  материал: quartz
+  материал: 14808-60-7
   форма: оптическое волокно
   доля_массы: 0.5
 - часть: часть_optovolokonnaya_shina_volokonnyi_trakt
@@ -54,7 +54,7 @@ scaling_type: количественный
   технология: splavlenie_opticheskih_volokon
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: кварцевое волокно
   - материал: tedlar_pet
     роль: оболочка кабеля

@@ -14,7 +14,7 @@ id: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
 дочерние_части: []
 материалы_частей:
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []

@@ -18,7 +18,7 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
   форма: оптические кристаллы
   доля_массы: 0.55
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
-  материал: copper
+  материал: 7440-50-8
   форма: фрезерованные держатели
   доля_массы: 0.3
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
@@ -56,7 +56,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: yb_kgw_kristall
     роль: активная среда
-  - материал: copper
+  - материал: 7440-50-8
     роль: термостатированный держатель
   - материал: invar_36
     роль: юстируемые посадки с малым ТКЛР

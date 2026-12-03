@@ -13,7 +13,7 @@ id: часть_tverdotelnye_akkumulyatory_current_collector_cu
 дочерние_части: []
 материалы_частей:
   - часть: часть_tverdotelnye_akkumulyatory_current_collector_cu
-    материал: copper
+    материал: 7440-50-8
     форма: фольга_токосъёмника_анода
     доля_массы: 1.0
 

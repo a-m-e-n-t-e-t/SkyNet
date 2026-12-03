@@ -16,7 +16,7 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
 - часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
 материалы_частей:
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_fitlem
-  материал: copper
+  материал: 7440-50-8
   форма: труба со спечённым фитилём
   доля_массы: 0.75
   оптимальная_структура:
@@ -24,7 +24,7 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_rabochee_telo
-  материал: demineralizovannaya_voda
+  материал: 7732-18-5
   форма: дозированный заряд
   доля_массы: 0.15
   оптимальная_структура:
@@ -32,7 +32,7 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
     обоснование_выбора: основной вариант материала demineralizovannaya_voda
     источник_обоснования: web_search
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
-  материал: copper
+  материал: 7440-50-8
   форма: штампованные заглушки
   доля_массы: 0.1
   оптимальная_структура:
@@ -57,26 +57,26 @@ scaling_type: количественный
   технология: izgotovlenie_natrievyh_heat_trub
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: оболочка и фитиль
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
   технология: lbw
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: крышки
 наследуемые_материалы:
-- материал: copper
+- материал: 7440-50-8
   форма: труба со спечённым фитилём
   суммарная_доля_массы: 0.75
   источники_частей:
   - часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_fitlem
-- материал: demineralizovannaya_voda
+- материал: 7732-18-5
   форма: дозированный заряд
   суммарная_доля_массы: 0.15
   источники_частей:
   - часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_rabochee_telo
-- материал: copper
+- материал: 7440-50-8
   форма: штампованные заглушки
   суммарная_доля_массы: 0.1
   источники_частей:

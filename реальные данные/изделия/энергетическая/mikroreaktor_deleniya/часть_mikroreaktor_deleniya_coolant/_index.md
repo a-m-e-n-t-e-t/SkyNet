@@ -14,7 +14,7 @@ id: часть_mikroreaktor_deleniya_coolant
 дочерние_части: []
 материалы_частей:
   - часть: часть_mikroreaktor_deleniya_coolant
-    материал: sodium
+    материал: 7440-23-5
     доля_массы: 1.0
 
 scaling_type: количественный

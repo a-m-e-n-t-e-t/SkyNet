@@ -14,7 +14,7 @@ id: часть_perovskite_tandem_cells
 дочерние_части: []
 материалы_частей:
   - часть: часть_perovskite_tandem_cells
-    материал: si
+    материал: 7440-21-3
     доля_массы: 1.0
 
 scaling_type: количественный

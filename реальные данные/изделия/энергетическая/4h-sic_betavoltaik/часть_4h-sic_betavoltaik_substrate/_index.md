@@ -13,7 +13,7 @@ id: часть_4h-sic_betavoltaik_substrate
 дочерние_части: []
 материалы_частей:
   - часть: часть_4h-sic_betavoltaik_substrate
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     доля_массы: 1.0
 
 scaling_type: количественный

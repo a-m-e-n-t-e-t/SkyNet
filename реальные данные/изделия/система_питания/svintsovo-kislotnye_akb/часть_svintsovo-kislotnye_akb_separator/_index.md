@@ -14,7 +14,7 @@ id: часть_svintsovo-kislotnye_akb_separator
 дочерние_части: []
 материалы_частей:
   - часть: часть_svintsovo-kislotnye_akb_separator
-    материал: sio2_amorphous
+    материал: 7631-86-9
     форма: hybrid_agm
     доля_массы: 1.0
 

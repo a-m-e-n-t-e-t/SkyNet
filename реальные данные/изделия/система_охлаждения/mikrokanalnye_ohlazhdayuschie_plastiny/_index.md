@@ -16,7 +16,7 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_shtucery
 материалы_частей:
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
-  материал: copper
+  материал: 7440-50-8
   форма: плита с каналами
   доля_массы: 0.6
   оптимальная_структура:
@@ -24,7 +24,7 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_kryshka_kollektory
-  материал: copper
+  материал: 7440-50-8
   форма: штампованная крышка
   доля_массы: 0.3
   оптимальная_структура:
@@ -40,12 +40,12 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
     обоснование_выбора: основной вариант материала ss_aisi_304
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: copper
+- материал: 7440-50-8
   форма: плита с каналами
   суммарная_доля_массы: 0.6
   источники_частей:
   - часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
-- материал: copper
+- материал: 7440-50-8
   форма: штампованная крышка
   суммарная_доля_массы: 0.3
   источники_частей:
@@ -60,7 +60,7 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
   технология: himicheskoe_travlenie_mikrokanalov
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: медные плиты
   - материал: al_6061-t6
     роль: алюминиевые исполнения
@@ -68,7 +68,7 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
   технология: germetichnaya_pajka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: медная крышка
   - материал: al_6061-t6
     роль: алюминиевые исполнения

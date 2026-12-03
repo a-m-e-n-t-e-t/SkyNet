@@ -18,7 +18,7 @@ id: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_mtj_stek
   форма: нанослои
   доля_массы: 0.5
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_mtj_stek
-  материал: mgo_barier
+  материал: 1309-48-4
   форма: нанослой
   доля_массы: 0.5
 scaling_type: количественный
@@ -53,7 +53,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: nife_gdc
     роль: ферромагнитные слои (NiFe-класс)
-  - материал: mgo_barier
+  - материал: 1309-48-4
     роль: туннельный барьер MgO
 масштабируемость:
   режим: фиксированная

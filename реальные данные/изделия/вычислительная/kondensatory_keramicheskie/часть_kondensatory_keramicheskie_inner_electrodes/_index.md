@@ -14,7 +14,7 @@ id: часть_kondensatory_keramicheskie_inner_electrodes
 дочерние_части: []
 материалы_частей:
   - часть: часть_kondensatory_keramicheskie_inner_electrodes
-    материал: nickel
+    материал: 7440-02-0
     форма: внутренние_электроды_MLCC_BME
     доля_массы: 1.0
 
@@ -23,7 +23,7 @@ id: часть_kondensatory_keramicheskie_inner_electrodes
     технология: pogruzhenie_v_mo-shliker
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: nickel
+      - материал: 7440-02-0
         роль: обрабатываемый
 
 scaling_type: количественный

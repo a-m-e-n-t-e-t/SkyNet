@@ -14,11 +14,11 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_medna
 дочерние_части: []
 материалы_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_mednaya_opletka
-  материал: copper
+  материал: 7440-50-8
   форма: плетёные проволоки
   доля_массы: 0.9
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_mednaya_opletka
-  материал: tin
+  материал: 25583-20-4
   форма: покрытие
   доля_массы: 0.1
 scaling_type: количественный
@@ -51,9 +51,9 @@ scaling_type: количественный
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: оплётка
-  - материал: tin
+  - материал: 25583-20-4
     роль: лужение
 масштабируемость:
   режим: фиксированная

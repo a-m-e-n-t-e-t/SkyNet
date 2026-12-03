@@ -14,7 +14,7 @@ id: часть_optovolokonnaya_shina_opticheskie_izluchateli
 дочерние_части: []
 материалы_частей:
 - часть: часть_optovolokonnaya_shina_opticheskie_izluchateli
-  материал: gaas
+  материал: 1303-00-0
   форма: лазерные чипы
   доля_массы: 0.8
 - часть: часть_optovolokonnaya_shina_opticheskie_izluchateli
@@ -51,7 +51,7 @@ scaling_type: количественный
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: gaas
+  - материал: 1303-00-0
     роль: гетероструктуры VCSEL
   - материал: kovar
     роль: TO-корпуса

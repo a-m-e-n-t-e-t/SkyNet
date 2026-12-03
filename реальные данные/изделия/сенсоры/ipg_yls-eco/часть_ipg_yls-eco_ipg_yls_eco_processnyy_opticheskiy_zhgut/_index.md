@@ -18,7 +18,7 @@ id: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
   форма: оплётка и гильзы
   доля_массы: 0.4
 - часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
-  материал: quartz
+  материал: 14808-60-7
   форма: оптическое волокно
   доля_массы: 0.35
 - часть: часть_ipg_yls-eco_ipg_yls_eco_processnyy_opticheskiy_zhgut
@@ -57,7 +57,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: ss_aisi_304
     роль: броня-оплётка и гильзы разъёмов
-  - материал: quartz
+  - материал: 14808-60-7
     роль: кварцевое процессное волокно
   - материал: pe_pp
     роль: внешняя оболочка кабеля

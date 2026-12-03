@@ -20,14 +20,14 @@ id: izdelie_sic_mosfet
 - часть_sic_mosfet_gate_terminal
 материалы_частей:
 - часть: часть_sic_mosfet_die
-  материал: monokristallicheskogo_sic
+  материал: 409-21-2
   доля_массы: 0.06
   оптимальная_структура:
     вариант_id: sic-4h-monokristal
     обоснование_выбора: основной вариант материала monokristallicheskogo_sic
     источник_обоснования: web_search
 - часть: часть_sic_mosfet_lead_frame
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 0.3
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
@@ -62,11 +62,11 @@ id: izdelie_sic_mosfet
     обоснование_выбора: основной вариант материала al_bondwire
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: monokristallicheskogo_sic
+- материал: 409-21-2
   суммарная_доля_массы: 0.06
   источники_частей:
   - часть_sic_mosfet_die
-- материал: copper
+- материал: 7440-50-8
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_sic_mosfet_lead_frame
@@ -88,7 +88,7 @@ id: izdelie_sic_mosfet
   технология: ion_implantation_si
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: monokristallicheskogo_sic
+  - материал: 409-21-2
     роль: обрабатываемый
 - часть: часть_sic_mosfet_lead_frame
   технология: galvanika
@@ -100,7 +100,7 @@ id: izdelie_sic_mosfet
   технология: diffuzionnaya_svarka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
+  - материал: 7429-90-5
     роль: обрабатываемый
 - часть: часть_sic_mosfet_encapsulant
   технология: anderfill

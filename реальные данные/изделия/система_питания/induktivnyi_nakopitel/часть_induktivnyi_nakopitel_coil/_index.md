@@ -13,7 +13,7 @@ id: часть_induktivnyi_nakopitel_coil
 дочерние_части: []
 материалы_частей:
 - часть: часть_induktivnyi_nakopitel_coil
-  материал: ybco
+  материал: 107539-20-8
   доля_массы: 1.0
 scaling_type: количественный
 соединители: []

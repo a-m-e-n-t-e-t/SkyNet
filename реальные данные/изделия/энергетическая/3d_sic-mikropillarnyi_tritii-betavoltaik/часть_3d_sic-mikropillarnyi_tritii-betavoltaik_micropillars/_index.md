@@ -13,7 +13,7 @@ id: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
 дочерние_части: []
 материалы_частей:
   - часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     доля_массы: 1.0
 
 scaling_type: количественный

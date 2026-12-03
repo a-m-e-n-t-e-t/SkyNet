@@ -18,7 +18,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
 - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
 материалы_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_mednaya_opletka
-  материал: copper
+  материал: 7440-50-8
   форма: плетёные проволоки
   доля_массы: 0.55
   оптимальная_структура:
@@ -54,9 +54,9 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: оплётка
-  - материал: tin
+  - материал: 25583-20-4
     роль: лужение
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov
   технология: aktivnaya_matritsa
@@ -80,10 +80,10 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   материалы_для_процесса:
   - материал: copper_alloy
     роль: наконечники
-  - материал: tin
+  - материал: 25583-20-4
     роль: покрытие
 наследуемые_материалы:
-- материал: copper
+- материал: 7440-50-8
   форма: плетёные проволоки
   суммарная_доля_массы: 0.55
   источники_частей:

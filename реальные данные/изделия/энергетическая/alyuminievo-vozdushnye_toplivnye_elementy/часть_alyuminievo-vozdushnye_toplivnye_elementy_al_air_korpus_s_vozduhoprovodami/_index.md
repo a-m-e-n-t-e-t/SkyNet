@@ -17,7 +17,7 @@ id: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduho
   форма: корпус
   доля_массы: 0.6
 - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
-  материал: copper
+  материал: 7440-50-8
   форма: шины
   доля_массы: 0.25
 - часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
@@ -55,7 +55,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: корпус и кассеты
-  - материал: copper
+  - материал: 7440-50-8
     роль: токосъёмные шины
   - материал: fkm-silikon
     роль: уплотнения электролита

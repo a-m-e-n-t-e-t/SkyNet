@@ -25,7 +25,7 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
     обоснование_выбора: основной вариант материала nife_gdc
     источник_обоснования: web_search
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
-  материал: si
+  материал: 7440-21-3
   форма: кремниевые пластины
   доля_массы: 0.35
   оптимальная_структура:
@@ -33,7 +33,7 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
     обоснование_выбора: основной вариант материала si
     источник_обоснования: web_search
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
-  материал: alumina
+  материал: 1344-28-1
   форма: керамический корпус
   доля_массы: 0.6
   оптимальная_структура:
@@ -67,25 +67,25 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: nife_gdc
     роль: ферромагнитные слои (NiFe-класс)
-  - материал: mgo_barier
+  - материал: 1309-48-4
     роль: туннельный барьер MgO
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: подложка и транзисторы
-  - материал: copper
+  - материал: 7440-50-8
     роль: металлизация
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie
   технология: germetichnaya_pajka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамический корпус
   - материал: kovar
     роль: крышка и выводы
-  - материал: mgo_barier
+  - материал: 1309-48-4
     роль: диэлектрические элементы
 наследуемые_материалы:
 - материал: nife_gdc
@@ -93,12 +93,12 @@ scaling_type: количественный
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_mtj_stek
-- материал: si
+- материал: 7440-21-3
   форма: кремниевые пластины
   суммарная_доля_массы: 0.35
   источники_частей:
   - часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
-- материал: alumina
+- материал: 1344-28-1
   форма: керамический корпус
   суммарная_доля_массы: 0.6
   источники_частей:

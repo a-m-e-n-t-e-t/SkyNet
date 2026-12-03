@@ -32,7 +32,7 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
     обоснование_выбора: основной вариант материала ndfeb
     источник_обоснования: web_search
 - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_coil
-  материал: copper
+  материал: 7440-50-8
   форма: обмоточный провод
   доля_массы: 0.3
   оптимальная_структура:
@@ -66,7 +66,7 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обмотка
 - часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring
   технология: goryachaya_shtampovka
@@ -85,7 +85,7 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_magnets
-- материал: copper
+- материал: 7440-50-8
   форма: обмоточный провод
   суммарная_доля_массы: 0.3
   источники_частей:

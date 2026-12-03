@@ -13,7 +13,7 @@ id: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavar
 дочерние_части: []
 материалы_частей:
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_kryshki_zavarka
-  материал: copper
+  материал: 7440-50-8
   форма: штампованные заглушки
   доля_массы: 1.0
 scaling_type: количественный
@@ -45,7 +45,7 @@ scaling_type: количественный
   технология: lbw
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: крышки
 масштабируемость:
   режим: фиксированная

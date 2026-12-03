@@ -20,7 +20,7 @@ id: izdelie_intel_loihi_2
 - часть_intel_loihi_2_pcb
 материалы_частей:
 - часть: часть_intel_loihi_2_die
-  материал: si
+  материал: 7440-21-3
   доля_массы: 0.0036
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
@@ -41,7 +41,7 @@ id: izdelie_intel_loihi_2
     обоснование_выбора: основной вариант материала splav_sn-pb
     источник_обоснования: web_search
 - часть: часть_intel_loihi_2_thermal_spreader
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 0.0145
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
@@ -56,7 +56,7 @@ id: izdelie_intel_loihi_2
       без термонагрузки на прибор, адгезия к металлам/керамике, низкая усадка'
     источник_обоснования: web_search
 - часть: часть_intel_loihi_2_capacitors
-  материал: batio3
+  материал: 12047-27-7
   доля_массы: 0.05
   оптимальная_структура:
     вариант_id: batio3-poli-ortonnnyi
@@ -72,7 +72,7 @@ id: izdelie_intel_loihi_2
       держит огнестойкость'
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: si
+- материал: 7440-21-3
   суммарная_доля_массы: 0.0036
   источники_частей:
   - часть_intel_loihi_2_die
@@ -84,7 +84,7 @@ id: izdelie_intel_loihi_2
   суммарная_доля_массы: 0.0034
   источники_частей:
   - часть_intel_loihi_2_pins_balls
-- материал: copper
+- материал: 7440-50-8
   суммарная_доля_массы: 0.0145
   источники_частей:
   - часть_intel_loihi_2_thermal_spreader
@@ -92,7 +92,7 @@ id: izdelie_intel_loihi_2
   суммарная_доля_массы: 0.25
   источники_частей:
   - часть_intel_loihi_2_encapsulant
-- материал: batio3
+- материал: 12047-27-7
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_intel_loihi_2_capacitors
@@ -105,7 +105,7 @@ id: izdelie_intel_loihi_2
   технология: ion_implantation_si
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: обрабатываемый
 - часть: часть_intel_loihi_2_substrate
   технология: bare-die_integration
@@ -123,7 +123,7 @@ id: izdelie_intel_loihi_2
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_intel_loihi_2_encapsulant
   технология: anderfill
@@ -135,7 +135,7 @@ id: izdelie_intel_loihi_2
   технология: smd_montazh_oplavleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: batio3
+  - материал: 12047-27-7
     роль: обрабатываемый
 - часть: часть_intel_loihi_2_pcb
   технология: smd_montazh_oplavleniem

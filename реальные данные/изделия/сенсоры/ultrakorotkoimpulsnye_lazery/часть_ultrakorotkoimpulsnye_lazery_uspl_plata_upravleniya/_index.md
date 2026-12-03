@@ -22,11 +22,11 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
     обоснование_выбора: 'плоская несущая диэлектрическая подложка платы: стеклоткань E-стекла стабилизирует КТР в плоскости XY, бромированная эпоксидная матрица держит огнестойкость'
     источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
-  материал: copper
+  материал: 7440-50-8
   форма: фольга и шины
   доля_массы: 0.25
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
-  материал: si
+  материал: 7440-21-3
   форма: микросхемы
   доля_массы: 0.2
 scaling_type: количественный
@@ -60,9 +60,9 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: fr4
     роль: платы
-  - материал: copper
+  - материал: 7440-50-8
     роль: дорожки и шины
-  - материал: si
+  - материал: 7440-21-3
     роль: контроллеры
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
   технология: parylene_c

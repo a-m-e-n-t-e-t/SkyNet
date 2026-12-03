@@ -13,7 +13,7 @@ id: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_k
 дочерние_части: []
 материалы_частей:
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
-  материал: copper
+  материал: 7440-50-8
   форма: плита с каналами
   доля_массы: 0.7
 - часть: часть_mikrokanalnye_ohlazhdayuschie_plastiny_mikrokanalnye_plastina_s_kanalyami
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: himicheskoe_travlenie_mikrokanalov
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: медные плиты
   - материал: al_6061-t6
     роль: алюминиевые исполнения

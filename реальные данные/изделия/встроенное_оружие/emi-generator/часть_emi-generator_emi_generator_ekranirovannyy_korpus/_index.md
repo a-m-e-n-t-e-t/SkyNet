@@ -17,7 +17,7 @@ id: часть_emi-generator_emi_generator_ekranirovannyy_korpus
   форма: листовая штамповка и сварной каркас
   доля_массы: 0.92
 - часть: часть_emi-generator_emi_generator_ekranirovannyy_korpus
-  материал: copper
+  материал: 7440-50-8
   форма: токопроводящие прокладки и шины
   доля_массы: 0.08
 scaling_type: количественный
@@ -55,7 +55,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: stal_st3
     роль: обшивка, рама, рейки
-  - материал: copper
+  - материал: 7440-50-8
     роль: ЭМС-уплотнения контактирующих поверхностей и шины заземления
 - часть: часть_emi-generator_emi_generator_ekranirovannyy_korpus
   технология: frezervanie_chpu

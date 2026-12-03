@@ -14,11 +14,11 @@ id: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_
 дочерние_части: []
 материалы_частей:
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
-  материал: si
+  материал: 7440-21-3
   форма: кристалл (die)
   доля_массы: 0.98
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
-  материал: copper
+  материал: 7440-50-8
   форма: тонкоплёночные контактные площадки
   доля_массы: 0.02
 scaling_type: количественный
@@ -51,9 +51,9 @@ scaling_type: количественный
   технология: cu-cu_gibridnoe_soedinenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: КМОП-структуры схемы считывания
-  - материал: copper
+  - материал: 7440-50-8
     роль: медные площадки Cu-Cu соединения
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
   технология: cmp

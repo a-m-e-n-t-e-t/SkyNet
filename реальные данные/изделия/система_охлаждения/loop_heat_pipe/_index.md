@@ -62,7 +62,7 @@ id: izdelie_loop_heat_pipe
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: корпус испарителя
-  - материал: nickel
+  - материал: 7440-02-0
     роль: фитиль (Ni-порошок класс)
 - часть: часть_loop_heat_pipe_lhp_parovaya_i_zhidkostnaya_linii
   технология: lbw

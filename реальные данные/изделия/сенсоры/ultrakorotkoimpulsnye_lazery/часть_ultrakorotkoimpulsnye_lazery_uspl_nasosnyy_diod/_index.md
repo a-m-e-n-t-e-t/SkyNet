@@ -14,15 +14,15 @@ id: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
 дочерние_части: []
 материалы_частей:
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
-  материал: gaas
+  материал: 1303-00-0
   форма: полупроводниковые чипы
   доля_массы: 0.4
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
-  материал: copper
+  материал: 7440-50-8
   форма: площадные подложки
   доля_массы: 0.3
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
-  материал: aln
+  материал: 24304-00-5
   форма: керамические подложки
   доля_массы: 0.3
 scaling_type: количественный
@@ -55,11 +55,11 @@ scaling_type: количественный
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: gaas
+  - материал: 1303-00-0
     роль: чип InGaAs/GaAs
-  - материал: copper
+  - материал: 7440-50-8
     роль: теплоотвод
-  - материал: aln
+  - материал: 24304-00-5
     роль: субмонтаж
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
   технология: galvanika

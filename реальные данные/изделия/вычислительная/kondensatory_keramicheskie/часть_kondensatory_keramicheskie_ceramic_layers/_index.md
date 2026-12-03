@@ -14,7 +14,7 @@ id: часть_kondensatory_keramicheskie_ceramic_layers
 дочерние_части: []
 материалы_частей:
   - часть: часть_kondensatory_keramicheskie_ceramic_layers
-    материал: batio3
+    материал: 12047-27-7
     форма: X7R_MLCC_класс_II_EIA
     доля_массы: 1.0
 
@@ -23,7 +23,7 @@ id: часть_kondensatory_keramicheskie_ceramic_layers
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: batio3
+      - материал: 12047-27-7
         роль: обрабатываемый
 
 scaling_type: количественный

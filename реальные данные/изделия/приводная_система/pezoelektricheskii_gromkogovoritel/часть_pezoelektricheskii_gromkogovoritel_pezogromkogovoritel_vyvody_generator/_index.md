@@ -14,7 +14,7 @@ id: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_gen
 дочерние_части: []
 материалы_частей:
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
-  материал: copper
+  материал: 7440-50-8
   форма: проволока
   доля_массы: 0.7
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_vyvody_generator
@@ -54,7 +54,7 @@ scaling_type: количественный
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: выводы
   - материал: fr4
     роль: подложка генератора

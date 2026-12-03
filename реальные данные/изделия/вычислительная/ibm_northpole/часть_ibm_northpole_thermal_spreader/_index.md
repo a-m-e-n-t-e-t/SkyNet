@@ -13,7 +13,7 @@ id: часть_ibm_northpole_thermal_spreader
 дочерние_части: []
 материалы_частей:
   - часть: часть_ibm_northpole_thermal_spreader
-    материал: copper
+    материал: 7440-50-8
     доля_массы: 1.0
 
 scaling_type: количественный

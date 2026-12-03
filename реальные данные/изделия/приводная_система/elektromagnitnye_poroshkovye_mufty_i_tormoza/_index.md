@@ -18,7 +18,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
 - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_stator
 материалы_частей:
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
-  материал: karbonilnoe_zhelezo
+  материал: 7439-89-6
   форма: мелкодисперсный порошок
   доля_массы: 0.1
   оптимальная_структура:
@@ -34,7 +34,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
     обоснование_выбора: основной вариант материала stal_st3
     источник_обоснования: web_search
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
-  материал: copper
+  материал: 7440-50-8
   форма: обмоточный провод
   доля_массы: 0.15
   оптимальная_структура:
@@ -61,7 +61,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   технология: karbonilnyi_sintez_poroshka_zheleza
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: karbonilnoe_zhelezo
+  - материал: 7439-89-6
     роль: магнитомягкий порошок класс
   - материал: ss_aisi_304
     роль: порошок нерж. стали (Placid)
@@ -77,7 +77,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обмотка
   - материал: epoksid_epon_828_teta
     роль: пропитка
@@ -90,7 +90,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   - материал: fkm-silikon
     роль: уплотнения валов и вводов
 наследуемые_материалы:
-- материал: karbonilnoe_zhelezo
+- материал: 7439-89-6
   форма: мелкодисперсный порошок
   суммарная_доля_массы: 0.1
   источники_частей:
@@ -100,7 +100,7 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
   суммарная_доля_массы: 0.375
   источники_частей:
   - часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_rotor
-- материал: copper
+- материал: 7440-50-8
   форма: обмоточный провод
   суммарная_доля_массы: 0.15
   источники_частей:

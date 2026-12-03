@@ -21,7 +21,7 @@ id: izdelie_tverdotelnye_akkumulyatory
 - часть_tverdotelnye_akkumulyatory_case
 материалы_частей:
 - часть: часть_tverdotelnye_akkumulyatory_anode
-  материал: graphite
+  материал: 7782-42-5
   форма: анодный_ли_ионный_mcmb
   доля_массы: 0.2
   оптимальная_структура:
@@ -53,7 +53,7 @@ id: izdelie_tverdotelnye_akkumulyatory
     обоснование_выбора: основной вариант материала poliimid
     источник_обоснования: web_search
 - часть: часть_tverdotelnye_akkumulyatory_current_collector_cu
-  материал: copper
+  материал: 7440-50-8
   форма: фольга_токосъёмника_анода
   доля_массы: 0.08
   оптимальная_структура:
@@ -61,7 +61,7 @@ id: izdelie_tverdotelnye_akkumulyatory
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_tverdotelnye_akkumulyatory_current_collector_al
-  материал: aluminum
+  материал: 7429-90-5
   форма: гибкая_фольга_и_упаковка
   доля_массы: 0.08
   оптимальная_структура:
@@ -81,7 +81,7 @@ id: izdelie_tverdotelnye_akkumulyatory
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: graphite
+  - материал: 7782-42-5
     роль: обрабатываемый
 - часть: часть_tverdotelnye_akkumulyatory_cathode
   технология: pogruzhenie_v_mo-shliker
@@ -105,13 +105,13 @@ id: izdelie_tverdotelnye_akkumulyatory
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_tverdotelnye_akkumulyatory_current_collector_al
   технология: otzhig
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aluminum
+  - материал: 7429-90-5
     роль: обрабатываемый
 - часть: часть_tverdotelnye_akkumulyatory_case
   технология: ebw
@@ -120,7 +120,7 @@ id: izdelie_tverdotelnye_akkumulyatory
   - материал: al_6061-t6
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: graphite
+- материал: 7782-42-5
   форма: анодный_ли_ионный_mcmb
   суммарная_доля_массы: 0.2
   источники_частей:
@@ -140,12 +140,12 @@ id: izdelie_tverdotelnye_akkumulyatory
   суммарная_доля_массы: 0.04
   источники_частей:
   - часть_tverdotelnye_akkumulyatory_separator
-- материал: copper
+- материал: 7440-50-8
   форма: фольга_токосъёмника_анода
   суммарная_доля_массы: 0.08
   источники_частей:
   - часть_tverdotelnye_akkumulyatory_current_collector_cu
-- материал: aluminum
+- материал: 7429-90-5
   форма: гибкая_фольга_и_упаковка
   суммарная_доля_массы: 0.08
   источники_частей:

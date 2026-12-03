@@ -20,7 +20,7 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
 - часть_ultrakorotkoimpulsnye_lazery_uspl_korpus
 материалы_частей:
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
-  материал: gaas
+  материал: 1303-00-0
   форма: полупроводниковые чипы
   доля_массы: 0.15
   оптимальная_структура:
@@ -36,7 +36,7 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
     обоснование_выбора: основной вариант материала yb_kgw_kristall
     источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
-  материал: quartz
+  материал: 14808-60-7
   форма: оптические детали
   доля_массы: 0.12
   оптимальная_структура:
@@ -44,7 +44,7 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
     обоснование_выбора: основной вариант материала quartz
     источник_обоснования: web_search
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_termoelektricheskaya_stabilizatsiya
-  материал: bi2te3
+  материал: 1304-82-1
   форма: термоэлектрические столбики
   доля_массы: 0.18
   оптимальная_структура:
@@ -87,11 +87,11 @@ scaling_type: количественный
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: gaas
+  - материал: 1303-00-0
     роль: чип InGaAs/GaAs
-  - материал: copper
+  - материал: 7440-50-8
     роль: теплоотвод
-  - материал: aln
+  - материал: 24304-00-5
     роль: субмонтаж
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_nasosnyy_diod
   технология: galvanika
@@ -102,7 +102,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: yb_kgw_kristall
     роль: активная среда
-  - материал: copper
+  - материал: 7440-50-8
     роль: термостатированный держатель
   - материал: invar_36
     роль: юстируемые посадки с малым ТКЛР
@@ -113,11 +113,11 @@ scaling_type: количественный
   технология: ionno-luchevoe_raspylenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: суперполированные подложки зеркал
-  - материал: gaas
+  - материал: 1303-00-0
     роль: структура SESAM (InGaAs/GaAs)
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: диэлектрические покрытия
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
   технология: cmp
@@ -126,11 +126,11 @@ scaling_type: количественный
   технология: payka_silovyh_kontaktov
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: bi2te3
+  - материал: 1304-82-1
     роль: ветви Пельтье
-  - материал: alumina
+  - материал: 1344-28-1
     роль: керамические платы TEC
-  - материал: copper
+  - материал: 7440-50-8
     роль: токовые перемычки
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
   технология: smd_montazh_oplavleniem
@@ -138,9 +138,9 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: fr4
     роль: платы
-  - материал: copper
+  - материал: 7440-50-8
     роль: дорожки и шины
-  - материал: si
+  - материал: 7440-21-3
     роль: контроллеры
 - часть: часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya
   технология: parylene_c
@@ -157,7 +157,7 @@ scaling_type: количественный
   технология: anodirovanie
   доля_использования: 1.0
 наследуемые_материалы:
-- материал: gaas
+- материал: 1303-00-0
   форма: полупроводниковые чипы
   суммарная_доля_массы: 0.15
   источники_частей:
@@ -167,12 +167,12 @@ scaling_type: количественный
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_ultrakorotkoimpulsnye_lazery_uspl_kristall_yb_kgw
-- материал: quartz
+- материал: 14808-60-7
   форма: оптические детали
   суммарная_доля_массы: 0.12
   источники_частей:
   - часть_ultrakorotkoimpulsnye_lazery_uspl_rezonatornaya_optika_sesam
-- материал: bi2te3
+- материал: 1304-82-1
   форма: термоэлектрические столбики
   суммарная_доля_массы: 0.18
   источники_частей:

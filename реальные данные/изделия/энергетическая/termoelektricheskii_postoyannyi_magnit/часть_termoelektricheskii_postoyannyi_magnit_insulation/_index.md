@@ -13,7 +13,7 @@ id: часть_termoelektricheskii_postoyannyi_magnit_insulation
 дочерние_части: []
 материалы_частей:
   - часть: часть_termoelektricheskii_postoyannyi_magnit_insulation
-    материал: sio2_amorphous
+    материал: 7631-86-9
     форма: аэрогель_основа
     доля_массы: 1.0
 
@@ -23,7 +23,7 @@ id: часть_termoelektricheskii_postoyannyi_magnit_insulation
     технология: sborka_v_termoizolyatsionnoi_opravke
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: sio2_amorphous
+      - материал: 7631-86-9
         роль: обрабатываемый
 scaling_type: количественный
 соединители: []

@@ -21,7 +21,7 @@ id: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
   форма: шихтованный пакет
   доля_массы: 0.3
 - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_dvigatel_ndfeb
-  материал: copper
+  материал: 7440-50-8
   форма: обмоточный провод
   доля_массы: 0.35
 scaling_type: количественный
@@ -57,7 +57,7 @@ scaling_type: количественный
     роль: магниты ротора
   - материал: electrical_steel
     роль: магнитопровод статора
-  - материал: copper
+  - материал: 7440-50-8
     роль: обмотки
 масштабируемость:
   режим: фиксированная

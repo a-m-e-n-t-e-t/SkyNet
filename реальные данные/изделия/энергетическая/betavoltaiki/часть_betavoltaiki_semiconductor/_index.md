@@ -13,7 +13,7 @@ id: часть_betavoltaiki_semiconductor
 дочерние_части: []
 материалы_частей:
   - часть: часть_betavoltaiki_semiconductor
-    материал: monokristallicheskogo_sic
+    материал: 409-21-2
     форма: силовая_электроника
     доля_массы: 1.0
 

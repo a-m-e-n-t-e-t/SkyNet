@@ -18,7 +18,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
 - часть_termoelektricheskii_postoyannyi_magnit_insulation
 материалы_частей:
 - часть: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
-  материал: bi2te3
+  материал: 1304-82-1
   форма: тэг_генератор
   доля_массы: 0.4
   оптимальная_структура:
@@ -50,7 +50,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
     обоснование_выбора: основной вариант материала ss_aisi_304
     источник_обоснования: web_search
 - часть: часть_termoelektricheskii_postoyannyi_magnit_insulation
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: аэрогель_основа
   доля_массы: 0.1
   оптимальная_структура:
@@ -58,7 +58,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
     обоснование_выбора: основной вариант материала sio2_amorphous
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: bi2te3
+- материал: 1304-82-1
   форма: тэг_генератор
   суммарная_доля_массы: 0.4
   источники_частей:
@@ -74,7 +74,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
   суммарная_доля_массы: 0.1
   источники_частей:
   - часть_termoelektricheskii_postoyannyi_magnit_clamping
-- материал: sio2_amorphous
+- материал: 7631-86-9
   форма: аэрогель_основа
   суммарная_доля_массы: 0.1
   источники_частей:
@@ -84,7 +84,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
   технология: vakuumnoe_spekanie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: bi2te3
+  - материал: 1304-82-1
     роль: обрабатываемый
 - часть: часть_termoelektricheskii_postoyannyi_magnit_heat_sink_hot
   технология: frezervanie_chpu
@@ -108,7 +108,7 @@ id: izdelie_termoelektricheskii_postoyannyi_magnit
   технология: sborka_v_termoizolyatsionnoi_opravke
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: обрабатываемый
 масштабируемость:
   режим: масштабируемая

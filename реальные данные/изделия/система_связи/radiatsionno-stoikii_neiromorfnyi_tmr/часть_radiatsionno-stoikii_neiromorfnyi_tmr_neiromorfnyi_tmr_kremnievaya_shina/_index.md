@@ -14,11 +14,11 @@ id: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievay
 дочерние_части: []
 материалы_частей:
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
-  материал: si
+  материал: 7440-21-3
   форма: кремниевые пластины
   доля_массы: 0.85
 - часть: часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina
-  материал: copper
+  материал: 7440-50-8
   форма: многослойная металлизация
   доля_массы: 0.15
 scaling_type: количественный
@@ -50,9 +50,9 @@ scaling_type: количественный
   технология: aktivnaya_matritsa
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: подложка и транзисторы
-  - материал: copper
+  - материал: 7440-50-8
     роль: металлизация
 масштабируемость:
   режим: фиксированная

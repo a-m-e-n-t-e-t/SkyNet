@@ -14,7 +14,7 @@ id: часть_kondensatory_keramicheskie_outer_electrodes
 дочерние_части: []
 материалы_частей:
   - часть: часть_kondensatory_keramicheskie_outer_electrodes
-    материал: copper
+    материал: 7440-50-8
     форма: внешние_электроды_и_терминация_MLCC
     доля_массы: 1.0
 
@@ -23,7 +23,7 @@ id: часть_kondensatory_keramicheskie_outer_electrodes
     технология: pogruzhenie_v_mo-shliker
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: copper
+      - материал: 7440-50-8
         роль: обрабатываемый
 
 scaling_type: количественный

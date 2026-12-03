@@ -14,11 +14,11 @@ id: часть_cw-lazer_cw_lazer_rezonatornaya_optika
 дочерние_части: []
 материалы_частей:
 - часть: часть_cw-lazer_cw_lazer_rezonatornaya_optika
-  материал: quartz
+  материал: 14808-60-7
   форма: оптические детали
   доля_массы: 0.7
 - часть: часть_cw-lazer_cw_lazer_rezonatornaya_optika
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: многослойные плёнки
   доля_массы: 0.3
 scaling_type: количественный
@@ -50,9 +50,9 @@ scaling_type: количественный
   технология: ionno-luchevoe_raspylenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: quartz
+  - материал: 14808-60-7
     роль: линзы и подложки зеркал
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: диэлектрические зеркальные/просветляющие слои
 - часть: часть_cw-lazer_cw_lazer_rezonatornaya_optika
   технология: cmp

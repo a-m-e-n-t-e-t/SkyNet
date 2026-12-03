@@ -13,7 +13,7 @@ id: часть_tverdotelnye_akkumulyatory_current_collector_al
 дочерние_части: []
 материалы_частей:
   - часть: часть_tverdotelnye_akkumulyatory_current_collector_al
-    материал: aluminum
+    материал: 7429-90-5
     форма: гибкая_фольга_и_упаковка
     доля_массы: 1.0
 

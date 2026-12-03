@@ -71,7 +71,7 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
     роль: магниты ротора
   - материал: electrical_steel
     роль: магнитопровод статора
-  - материал: copper
+  - материал: 7440-50-8
     роль: обмотки
 - часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_planetarnye_rolikovintovye_korpus_opory
   технология: frezervanie_chpu

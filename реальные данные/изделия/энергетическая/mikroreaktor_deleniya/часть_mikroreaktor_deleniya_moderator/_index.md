@@ -14,7 +14,7 @@ id: часть_mikroreaktor_deleniya_moderator
 дочерние_части: []
 материалы_частей:
   - часть: часть_mikroreaktor_deleniya_moderator
-    материал: graphite
+    материал: 7782-42-5
     доля_массы: 1.0
 
 scaling_type: количественный

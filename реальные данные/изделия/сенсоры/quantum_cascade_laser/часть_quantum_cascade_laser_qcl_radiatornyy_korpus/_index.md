@@ -18,7 +18,7 @@ id: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
   форма: фрезерованные/литьевые корпуса
   доля_массы: 0.9
 - часть: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
-  материал: graphite
+  материал: 7782-42-5
   форма: листовой графит
   доля_массы: 0.1
 scaling_type: количественный
@@ -53,7 +53,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: корпус-радиатор
-  - материал: graphite
+  - материал: 7782-42-5
     роль: термопрокладки
 - часть: часть_quantum_cascade_laser_qcl_radiatornyy_korpus
   технология: anodirovanie

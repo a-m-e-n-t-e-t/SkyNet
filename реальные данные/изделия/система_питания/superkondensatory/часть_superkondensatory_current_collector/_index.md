@@ -13,7 +13,7 @@ id: часть_superkondensatory_current_collector
 дочерние_части: []
 материалы_частей:
   - часть: часть_superkondensatory_current_collector
-    материал: aluminum
+    материал: 7429-90-5
     форма: гибкая_фольга_и_упаковка
     доля_массы: 1.0
 

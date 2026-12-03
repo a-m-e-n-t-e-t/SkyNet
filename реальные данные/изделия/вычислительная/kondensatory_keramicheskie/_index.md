@@ -19,7 +19,7 @@ id: izdelie_kondensatory_keramicheskie
 - часть_kondensatory_keramicheskie_plating
 материалы_частей:
 - часть: часть_kondensatory_keramicheskie_ceramic_layers
-  материал: batio3
+  материал: 12047-27-7
   форма: X7R_MLCC_класс_II_EIA
   доля_массы: 0.5208
   оптимальная_структура:
@@ -27,7 +27,7 @@ id: izdelie_kondensatory_keramicheskie
     обоснование_выбора: основной вариант материала batio3
     источник_обоснования: web_search
 - часть: часть_kondensatory_keramicheskie_inner_electrodes
-  материал: nickel
+  материал: 7440-02-0
   форма: внутренние_электроды_MLCC_BME
   доля_массы: 0.2083
   оптимальная_структура:
@@ -35,7 +35,7 @@ id: izdelie_kondensatory_keramicheskie
     обоснование_выбора: основной вариант материала nickel
     источник_обоснования: web_search
 - часть: часть_kondensatory_keramicheskie_outer_electrodes
-  материал: copper
+  материал: 7440-50-8
   форма: внешние_электроды_и_терминация_MLCC
   доля_массы: 0.0833
   оптимальная_структура:
@@ -43,7 +43,7 @@ id: izdelie_kondensatory_keramicheskie
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_kondensatory_keramicheskie_termination
-  материал: copper
+  материал: 7440-50-8
   форма: внешние_электроды_и_терминация_MLCC
   доля_массы: 0.0938
   оптимальная_структура:
@@ -51,7 +51,7 @@ id: izdelie_kondensatory_keramicheskie
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_kondensatory_keramicheskie_plating
-  материал: tin
+  материал: 25583-20-4
   форма: matte_sn_покрытие_MLCC
   доля_массы: 0.0938
   оптимальная_структура:
@@ -63,50 +63,50 @@ id: izdelie_kondensatory_keramicheskie
   технология: vakuumnoe_spekanie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: batio3
+  - материал: 12047-27-7
     роль: обрабатываемый
 - часть: часть_kondensatory_keramicheskie_inner_electrodes
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: nickel
+  - материал: 7440-02-0
     роль: обрабатываемый
 - часть: часть_kondensatory_keramicheskie_outer_electrodes
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_kondensatory_keramicheskie_termination
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 - часть: часть_kondensatory_keramicheskie_plating
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: tin
+  - материал: 25583-20-4
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: batio3
+- материал: 12047-27-7
   форма: X7R_MLCC_класс_II_EIA
   суммарная_доля_массы: 0.5208
   источники_частей:
   - часть_kondensatory_keramicheskie_ceramic_layers
-- материал: nickel
+- материал: 7440-02-0
   форма: внутренние_электроды_MLCC_BME
   суммарная_доля_массы: 0.2083
   источники_частей:
   - часть_kondensatory_keramicheskie_inner_electrodes
-- материал: copper
+- материал: 7440-50-8
   форма: внешние_электроды_и_терминация_MLCC
   суммарная_доля_массы: 0.1771
   источники_частей:
   - часть_kondensatory_keramicheskie_outer_electrodes
   - часть_kondensatory_keramicheskie_termination
-- материал: tin
+- материал: 25583-20-4
   форма: matte_sn_покрытие_MLCC
   суммарная_доля_массы: 0.0938
   источники_частей:

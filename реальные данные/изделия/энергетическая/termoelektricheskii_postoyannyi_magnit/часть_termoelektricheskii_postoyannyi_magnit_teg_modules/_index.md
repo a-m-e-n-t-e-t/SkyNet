@@ -14,7 +14,7 @@ id: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
 дочерние_части: []
 материалы_частей:
   - часть: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
-    материал: bi2te3
+    материал: 1304-82-1
     форма: тэг_генератор
     доля_массы: 1.0
 
@@ -24,7 +24,7 @@ id: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: bi2te3
+      - материал: 1304-82-1
         роль: обрабатываемый
 scaling_type: количественный
 соединители: []

@@ -13,7 +13,7 @@ id: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_f
 дочерние_части: []
 материалы_частей:
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_fitlem
-  материал: copper
+  материал: 7440-50-8
   форма: труба со спечённым фитилём
   доля_массы: 1.0
 scaling_type: количественный
@@ -45,7 +45,7 @@ scaling_type: количественный
   технология: izgotovlenie_natrievyh_heat_trub
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: оболочка и фитиль
 масштабируемость:
   режим: фиксированная

@@ -14,7 +14,7 @@ id: часть_svintsovo-kislotnye_akb_cathode
 дочерние_части: []
 материалы_частей:
   - часть: часть_svintsovo-kislotnye_akb_cathode
-    материал: spongy_lead
+    материал: 7439-92-1
     форма: sli_стартерные_акб
     доля_массы: 1.0
 

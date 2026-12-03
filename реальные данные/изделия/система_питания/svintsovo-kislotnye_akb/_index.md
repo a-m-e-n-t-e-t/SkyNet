@@ -21,7 +21,7 @@ id: izdelie_svintsovo-kislotnye_akb
 - часть_svintsovo-kislotnye_akb_terminal
 материалы_частей:
 - часть: часть_svintsovo-kislotnye_akb_anode
-  материал: pbo2
+  материал: 1309-60-0
   форма: положительная_пластина_свинцовой_акб
   доля_массы: 0.18
   оптимальная_структура:
@@ -29,7 +29,7 @@ id: izdelie_svintsovo-kislotnye_akb
     обоснование_выбора: основной вариант материала pbo2
     источник_обоснования: web_search
 - часть: часть_svintsovo-kislotnye_akb_cathode
-  материал: spongy_lead
+  материал: 7439-92-1
   форма: sli_стартерные_акб
   доля_массы: 0.17
   оптимальная_структура:
@@ -45,7 +45,7 @@ id: izdelie_svintsovo-kislotnye_akb
     обоснование_выбора: основной вариант материала h2so4_aqueous
     источник_обоснования: web_search
 - часть: часть_svintsovo-kislotnye_akb_separator
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: hybrid_agm
   доля_массы: 0.02
   оптимальная_структура:
@@ -81,13 +81,13 @@ id: izdelie_svintsovo-kislotnye_akb
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: pbo2
+  - материал: 1309-60-0
     роль: обрабатываемый
 - часть: часть_svintsovo-kislotnye_akb_cathode
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: spongy_lead
+  - материал: 7439-92-1
     роль: обрабатываемый
 - часть: часть_svintsovo-kislotnye_akb_electrolyte
   технология: vio
@@ -99,7 +99,7 @@ id: izdelie_svintsovo-kislotnye_akb
   технология: pogruzhenie_v_mo-shliker
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: обрабатываемый
 - часть: часть_svintsovo-kislotnye_akb_grid_pos
   технология: otzhig
@@ -114,12 +114,12 @@ id: izdelie_svintsovo-kislotnye_akb
   - материал: polypropylene
     роль: обрабатываемый
 наследуемые_материалы:
-- материал: pbo2
+- материал: 1309-60-0
   форма: положительная_пластина_свинцовой_акб
   суммарная_доля_массы: 0.18
   источники_частей:
   - часть_svintsovo-kislotnye_akb_anode
-- материал: spongy_lead
+- материал: 7439-92-1
   форма: sli_стартерные_акб
   суммарная_доля_массы: 0.17
   источники_частей:
@@ -129,7 +129,7 @@ id: izdelie_svintsovo-kislotnye_akb
   суммарная_доля_массы: 0.2
   источники_частей:
   - часть_svintsovo-kislotnye_akb_electrolyte
-- материал: sio2_amorphous
+- материал: 7631-86-9
   форма: hybrid_agm
   суммарная_доля_массы: 0.02
   источники_частей:

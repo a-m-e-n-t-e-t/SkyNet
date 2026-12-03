@@ -13,7 +13,7 @@ id: часть_mmrtg_thermal_insulation
 дочерние_части: []
 материалы_частей:
 - часть: часть_mmrtg_thermal_insulation
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: pyrogel_xte_промышленный_высокотемпературный
   доля_массы: 1.0
 scaling_type: количественный

@@ -13,7 +13,7 @@ id: часть_termomoduli_pelte_peltier_couples
 дочерние_части: []
 материалы_частей:
   - часть: часть_termomoduli_pelte_peltier_couples
-    материал: bi2te3
+    материал: 1304-82-1
     форма: модуль_пельтье
     доля_массы: 1.0
 
@@ -23,7 +23,7 @@ id: часть_termomoduli_pelte_peltier_couples
     технология: vakuumnoe_spekanie
     доля_использования: 1.0
     материалы_для_процесса:
-      - материал: bi2te3
+      - материал: 1304-82-1
         роль: обрабатываемый
 scaling_type: количественный
 соединители: []

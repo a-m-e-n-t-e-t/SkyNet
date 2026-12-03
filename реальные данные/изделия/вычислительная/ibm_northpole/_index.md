@@ -19,7 +19,7 @@ id: izdelie_ibm_northpole
 - часть_ibm_northpole_capacitors
 материалы_частей:
 - часть: часть_ibm_northpole_die
-  материал: si
+  материал: 7440-21-3
   доля_массы: 0.13
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
@@ -33,7 +33,7 @@ id: izdelie_ibm_northpole
     обоснование_выбора: основной вариант материала emc_underfill
     источник_обоснования: web_search
 - часть: часть_ibm_northpole_hbm
-  материал: si
+  материал: 7440-21-3
   доля_массы: 0.1
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
@@ -47,21 +47,21 @@ id: izdelie_ibm_northpole
     обоснование_выбора: основной вариант материала bt_abf_substrate
     источник_обоснования: web_search
 - часть: часть_ibm_northpole_thermal_spreader
-  материал: copper
+  материал: 7440-50-8
   доля_массы: 0.24
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
 - часть: часть_ibm_northpole_capacitors
-  материал: batio3
+  материал: 12047-27-7
   доля_массы: 0.01
   оптимальная_структура:
     вариант_id: batio3-poli-ortonnnyi
     обоснование_выбора: основной вариант материала batio3
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: si
+- материал: 7440-21-3
   суммарная_доля_массы: 0.23
   источники_частей:
   - часть_ibm_northpole_die
@@ -74,11 +74,11 @@ id: izdelie_ibm_northpole
   суммарная_доля_массы: 0.22
   источники_частей:
   - часть_ibm_northpole_substrate
-- материал: copper
+- материал: 7440-50-8
   суммарная_доля_массы: 0.24
   источники_частей:
   - часть_ibm_northpole_thermal_spreader
-- материал: batio3
+- материал: 12047-27-7
   суммарная_доля_массы: 0.01
   источники_частей:
   - часть_ibm_northpole_capacitors
@@ -87,7 +87,7 @@ id: izdelie_ibm_northpole
   технология: ion_implantation_si
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: обрабатываемый
 - часть: часть_ibm_northpole_package
   технология: anderfill
@@ -99,7 +99,7 @@ id: izdelie_ibm_northpole
   технология: 3d-stacking_tsv
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: si
+  - материал: 7440-21-3
     роль: обрабатываемый
 - часть: часть_ibm_northpole_substrate
   технология: bare-die_integration
@@ -111,7 +111,7 @@ id: izdelie_ibm_northpole
   технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper
+  - материал: 7440-50-8
     роль: обрабатываемый
 scaling_type: количественный
 соединители: []

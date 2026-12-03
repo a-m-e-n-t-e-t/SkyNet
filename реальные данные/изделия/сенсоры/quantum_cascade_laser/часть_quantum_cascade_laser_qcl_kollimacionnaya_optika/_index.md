@@ -14,11 +14,11 @@ id: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
 дочерние_части: []
 материалы_частей:
 - часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
-  материал: znse_optika
+  материал: 1315-09-9
   форма: оптические детали
   доля_массы: 0.8
 - часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
-  материал: sio2_amorphous
+  материал: 7631-86-9
   форма: многослойные плёнки
   доля_массы: 0.2
 scaling_type: количественный
@@ -50,9 +50,9 @@ scaling_type: количественный
   технология: almaznoe_tochenie
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: znse_optika
+  - материал: 1315-09-9
     роль: асферическая ИК-линза
-  - материал: sio2_amorphous
+  - материал: 7631-86-9
     роль: просветляющие слои
 - часть: часть_quantum_cascade_laser_qcl_kollimacionnaya_optika
   технология: ionno-luchevoe_raspylenie

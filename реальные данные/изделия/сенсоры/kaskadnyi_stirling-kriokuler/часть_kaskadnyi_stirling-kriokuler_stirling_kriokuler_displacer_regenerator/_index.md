@@ -18,7 +18,7 @@ id: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regener
   форма: точёный цилиндр
   доля_массы: 0.5
 - часть: часть_kaskadnyi_stirling-kriokuler_stirling_kriokuler_displacer_regenerator
-  материал: nickel
+  материал: 7440-02-0
   форма: пакет сеток
   доля_массы: 0.5
 scaling_type: количественный
@@ -52,7 +52,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: stal_st3
     роль: корпус дисплаcера
-  - материал: nickel
+  - материал: 7440-02-0
     роль: сетка регенератора (Ni-сетка)
 масштабируемость:
   режим: фиксированная
