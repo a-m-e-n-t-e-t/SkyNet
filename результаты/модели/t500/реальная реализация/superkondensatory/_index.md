@@ -61,7 +61,7 @@ id: izdelie_superkondensatory
 - `spiralnaya_navivka` → [spiralnaya_navivka](../../../../../реальные данные/технологии/spiralnaya_navivka.md)
 
 **Материалы:**
-- `activated_carbon` → [activated_carbon](../../../../../реальные данные/материалы/activated_carbon.md)
+- `activated_carbon` → [activated_carbon](../../../../../реальные данные/материалы/7440-44-0.md)
 - `cellulose` → [cellulose](../../../../../реальные данные/материалы/cellulose.md)
 - `acetonitrile_teabf4` → [acetonitrile_teabf4](../../../../../реальные данные/материалы/acetonitrile_teabf4.md)
 - `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)

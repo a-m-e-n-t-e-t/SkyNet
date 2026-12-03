@@ -78,7 +78,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `dioksid_plutoniya-238` (форма: ртэг_генераторы) → [`dioksid_plutoniya-238`](../../../../материалы/dioksid_plutoniya-238.md)
+- `dioksid_plutoniya-238` (форма: ртэг_генераторы) → [`dioksid_plutoniya-238`](../../../../материалы/12059-95-9.md)
 
 ## Источники
 

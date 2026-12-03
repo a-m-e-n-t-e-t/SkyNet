@@ -194,7 +194,7 @@ Perovskite tandem (солнечная ячейка)
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
+- `si` → [`si`](../../../материалы/7440-21-3.md)
 - `low_iron_glass` → [`low_iron_glass`](../../../материалы/low_iron_glass.md)
 - `tedlar_pet` → [`tedlar_pet`](../../../материалы/tedlar_pet.md)
 - `aluminum_6063` → [`aluminum_6063`](../../../материалы/aluminum_6063.md)

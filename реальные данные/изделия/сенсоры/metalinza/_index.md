@@ -133,7 +133,7 @@ scaling_type: количественный
 
 - `metapoverhnost` (форма: плёночная наноструктура) → [`metapoverhnost`](../../../материалы/metapoverhnost.md)
 - `borosilikatnoe_steklo` (форма: стеклянная пластина) → [`borosilikatnoe_steklo`](../../../материалы/borosilikatnoe_steklo.md)
-- `sio2_amorphous` (форма: тонкая плёнка) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
+- `sio2_amorphous` (форма: тонкая плёнка) → [`sio2_amorphous`](../../../материалы/7631-86-9.md)
 
 ## Используемые технологии
 

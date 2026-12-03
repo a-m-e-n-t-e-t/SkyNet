@@ -87,7 +87,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../../материалы/activated_carbon.md)
+- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../../материалы/7440-44-0.md)
 
 ## Источники
 

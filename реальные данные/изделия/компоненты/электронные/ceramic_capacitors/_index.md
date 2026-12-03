@@ -8,8 +8,8 @@ id: izdelie_ceramic_capacitors
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_batio3
-# legacy v9: канонический_id: material_batio3
+# legacy v9: canonical_inherits: material_12047-27-7
+# legacy v9: канонический_id: material_12047-27-7
 # legacy v9: класс: керамика
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

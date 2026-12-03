@@ -190,7 +190,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `sct` → [`sct`](../../../материалы/sct.md)
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 
 ## Принцип работы

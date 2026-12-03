@@ -190,11 +190,11 @@ IBM NorthPole
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
+- `si` → [`si`](../../../материалы/7440-21-3.md)
 - `emc_underfill` → [`emc_underfill`](../../../материалы/emc_underfill.md)
 - `bt_abf_substrate` → [`bt_abf_substrate`](../../../материалы/bt_abf_substrate.md)
 - `copper` → [`copper`](../../../материалы/7440-50-8.md)
-- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `batio3` → [`batio3`](../../../материалы/12047-27-7.md)
 
 ## Принцип работы
 

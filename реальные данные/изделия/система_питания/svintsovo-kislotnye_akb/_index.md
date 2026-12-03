@@ -265,10 +265,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `pbo2` (форма: положительная_пластина_свинцовой_акб) → [`pbo2`](../../../материалы/pbo2.md)
+- `pbo2` (форма: положительная_пластина_свинцовой_акб) → [`pbo2`](../../../материалы/1309-60-0.md)
 - `spongy_lead` (форма: sli_стартерные_акб) → [`spongy_lead`](../../../материалы/7439-92-1.md)
 - `h2so4_aqueous` (форма: vrla_agm_иммобилизованный) → [`h2so4_aqueous`](../../../материалы/h2so4_aqueous.md)
-- `sio2_amorphous` (форма: hybrid_agm) → [`sio2_amorphous`](../../../материалы/sio2_amorphous.md)
+- `sio2_amorphous` (форма: hybrid_agm) → [`sio2_amorphous`](../../../материалы/7631-86-9.md)
 - `pb_sb_alloy` (форма: стартерные_SLI_решётки) → [`pb_sb_alloy`](../../../материалы/pb_sb_alloy.md)
 - `polypropylene` (форма: литьевой_моноблок_ppcp) → [`polypropylene`](../../../материалы/polypropylene.md)
 - `latun_c36000` (форма: пруток_автоматный_ASTM_B16) → [`latun_c36000`](../../../материалы/latun_c36000.md)

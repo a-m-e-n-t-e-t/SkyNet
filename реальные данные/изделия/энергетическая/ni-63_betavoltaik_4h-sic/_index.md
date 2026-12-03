@@ -232,7 +232,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` (форма: electroplated_foil) → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` (форма: cast_resin_ambient_cure) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` (форма: forged_bar_ams_4928) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 

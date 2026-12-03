@@ -87,7 +87,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: 4h-sic_monocrystal_wafer) → [`monokristallicheskogo_sic`](../../../../материалы/409-21-2.md)
 
 ## Источники
 

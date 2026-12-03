@@ -229,12 +229,12 @@ BrainChip Akida 2
 
 ## Используемые материалы
 
-- `si` → [`si`](../../../материалы/si.md)
+- `si` → [`si`](../../../материалы/7440-21-3.md)
 - `ptfe` → [`ptfe`](../../../материалы/ptfe.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 - `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
-- `batio3` → [`batio3`](../../../материалы/batio3.md)
+- `batio3` → [`batio3`](../../../материалы/12047-27-7.md)
 - `fr4` → [`fr4`](../../../материалы/fr4.md)
 
 ## Принцип работы

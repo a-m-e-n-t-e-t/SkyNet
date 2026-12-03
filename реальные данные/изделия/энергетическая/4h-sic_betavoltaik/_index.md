@@ -214,7 +214,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 

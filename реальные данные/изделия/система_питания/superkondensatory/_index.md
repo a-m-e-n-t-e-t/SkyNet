@@ -225,7 +225,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../материалы/activated_carbon.md)
+- `activated_carbon` (форма: электрод_EDLC) → [`activated_carbon`](../../../материалы/7440-44-0.md)
 - `cellulose` (форма: сепаратор_суперконденсаторов) → [`cellulose`](../../../материалы/cellulose.md)
 - `acetonitrile_teabf4` (форма: электролит_суперконденсаторов) → [`acetonitrile_teabf4`](../../../материалы/acetonitrile_teabf4.md)
 - `aluminum` (форма: гибкая_фольга_и_упаковка) → [`aluminum`](../../../материалы/7429-90-5.md)

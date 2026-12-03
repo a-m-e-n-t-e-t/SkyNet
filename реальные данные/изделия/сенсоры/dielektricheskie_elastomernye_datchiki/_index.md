@@ -121,7 +121,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
-- `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/carbon_black.md)
+- `carbon_black` (форма: паста/композит) → [`carbon_black`](../../../материалы/1333-86-4.md)
 - `al_6061-t6` (форма: фрезерованная рама) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
 
 ## Используемые технологии

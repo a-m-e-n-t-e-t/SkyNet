@@ -194,7 +194,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `ni-63` (форма: бетавольтаические_батареи) → [`ni-63`](../../../материалы/ni-63.md)
-- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
+- `monokristallicheskogo_sic` (форма: силовая_электроника) → [`monokristallicheskogo_sic`](../../../материалы/409-21-2.md)
 - `epoksid_epon_828_teta` (форма: заливочная_композиция_без_наполнителя) → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)
 - `ti-6al-4v` (форма: морские_и_химические_среды) → [`ti-6al-4v`](../../../материалы/ti-6al-4v.md)
 - `becu` (форма: разъёмы_и_контакты) → [`becu`](../../../материалы/becu.md)

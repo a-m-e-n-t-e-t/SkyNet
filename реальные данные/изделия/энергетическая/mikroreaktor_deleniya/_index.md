@@ -204,9 +204,9 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `karbon` → [`karbon`](../../../материалы/karbon.md)
-- `graphite` → [`graphite`](../../../материалы/graphite.md)
+- `graphite` → [`graphite`](../../../материалы/7782-42-5.md)
 - `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
-- `b4c` → [`b4c`](../../../материалы/b4c.md)
+- `b4c` → [`b4c`](../../../материалы/12069-32-8.md)
 - `concrete_barite` → [`concrete_barite`](../../../материалы/concrete_barite.md)
 - `sodium` → [`sodium`](../../../материалы/7440-23-5.md)
 
