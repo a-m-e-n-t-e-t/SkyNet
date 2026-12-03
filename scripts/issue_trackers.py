@@ -237,6 +237,24 @@ def osoznanno_nezapolneno(val) -> bool:
             and val.strip().startswith(PRICHINA_NEZAPOLNENIYA))
 
 
+# «нет данных»-причины (директива пользователя 2026-12-03): незаполнение
+# объяснено отсутствием данных в источниках — это НЕ финальное
+# обоснование, а долг поиска в других источниках (базы из алгоритма 01,
+# Шаг 3: matweb, NIMS, Materials Project, OQMD, AFLOW, COD, ICSD +
+# datasheet'ы производителей + веб-поиск).
+NET_DANNYH_RE = re.compile(
+    r"(в\s+источник\w*\s+карточки\s+чис|чис\w*\s+нет\b|нет\s+данных"
+    r"|нет\s+в\s+источник|не\s+найдено|нет\s+в\s+свободном\s+доступе"
+    r"|не\s+публику\w*|отсутств\w*\s+данн\w*)",
+    re.IGNORECASE)
+
+
+def prichina_net_dannyh(val) -> bool:
+    """Значение-причина вида «нет данных в источниках» — долг поиска
+    в других источниках (директива 2026-12-03), а не закрытие долга."""
+    return osoznanno_nezapolneno(val) and bool(NET_DANNYH_RE.search(val))
+
+
 # блоки свойств варианта, отслеживаемые разделом «Заполненность значений
 # полей» Трекера 1: (блок, сокращение в строках списка). Справочные
 # варианты (существует: нет) свойствами не обязаны — не считаются; цена —
@@ -529,6 +547,9 @@ def build_1(b: Baza) -> str:
     zap_p: Counter = Counter()
     null_p: Counter = Counter()
     prich_p: Counter = Counter()
+    netd_b: Counter = Counter()   # блок → причина-«нет данных» (директива 2026-12-03)
+    netd_p: Counter = Counter()   # поле → причина-«нет данных»
+    netd_karty: dict[str, dict[str, set[str]]] = {}  # стем → блок → поля
     blok_polya: dict[str, str] = {}          # поле → блок
     karty_null: list[tuple[str, dict[str, set[str]]]] = []  # стем → блок → поля
     for c in real:
@@ -549,6 +570,12 @@ def build_1(b: Baza) -> str:
                     if osoznanno_nezapolneno(val):
                         prich_b[blok] += 1
                         prich_p[k] += 1
+                        if prichina_net_dannyh(val):
+                            netd_b[blok] += 1
+                            netd_p[k] += 1
+                            netd_karty.setdefault(
+                                c["path"].stem, {}).setdefault(
+                                    blok, set()).add(k)
                     elif ne_zapolneno(val):
                         null_b[blok] += 1
                         null_p[k] += 1
@@ -560,6 +587,7 @@ def build_1(b: Baza) -> str:
             karty_null.append((c["path"].stem, po_karte))
     zap_vsego = sum(zap_b.values())
     null_vsego = sum(null_b.values())
+    netd_vsego = sum(netd_b.values())
     prich_vsego = sum(prich_b.values())
     otsl_vsego = zap_vsego + null_vsego + prich_vsego
     karty_null.sort(key=lambda x: (
@@ -580,6 +608,8 @@ def build_1(b: Baza) -> str:
           f"{null_vsego} null / {prich_vsego} с причиной / "
           f"заполненность {100 * zap_vsego // max(otsl_vsego, 1)} % "
           f"({len(karty_null)} карточек)"],
+         ["Причины «нет данных» — искать другие источники (директива 2026-12-03)",
+          f"{netd_vsego} полей в {len(netd_karty)} карточках"],
          ["Варианты без цены без обоснования (существует: да)",
           f"{bez_tseny} из {vse_var}"],
          ["исследовательская_группа: требует_верификации", trev_gruppy],
@@ -767,6 +797,45 @@ def build_1(b: Baza) -> str:
             "Какие именно поля null у каждой карточки — в файле полного "
             f"списка {SSYLKA_SPISKA} (раздел «Заполненность значений "
             "полей»: те же карточки с именами полей по блокам).\n")
+    parts.append("")
+
+    # ── причины «нет данных» — долг поиска в других источниках
+    #    (директива пользователя 2026-12-03) ──
+    parts.append("## Причины «нет данных» — долг поиска в других "
+                 "источниках\n")
+    parts.append(
+        "Директива (2026-12-03): причина вида «нет данных в источниках» — "
+        "НЕ финальное обоснование, а сигнал искать другие источники: базы "
+        "из `алгоритмы/01_алгоритм_материала.md` (Шаг 3: matweb, NIMS, "
+        "Materials Project, OQMD, AFLOW, COD, ICSD), datasheet'ы "
+        "производителей, веб-поиск (статьи, ГОСТ/ASTM). Порядок: сначала "
+        "искать — потом писать причину; в причине-«нет данных» указывать "
+        "проверенные источники; найденное значение — заполнять в поле. "
+        "Ниже — карточки, где поля несут причины-«нет данных» (закрытие: "
+        "заполнить значением из нового источника либо переформулировать "
+        "причину в физическую — анизотропия/неприменимость/исследовательские "
+        "образцы, без «в источниках нет»).\n")
+    if netd_karty:
+        rows_nd = sorted(
+            ((stem, {p for s in po_blokam.values() for p in s})
+             for stem, po_blokam in netd_karty.items()),
+            key=lambda x: (-len(x[1]), x[0]))
+        stroki_nd = []
+        for stem, polya in rows_nd:
+            stroki_nd.append(
+                f"- `{stem}` — {len(polya)} полей: "
+                + ", ".join(f"`{p}`" for p in sorted(polya)))
+        parts.append("\n".join(stroki_nd))
+        parts.append("")
+        tops = ", ".join(f"`{k}` ({netd_p[k]})"
+                         for k in sorted(netd_p, key=lambda k: -netd_p[k])[:10])
+        parts.append(
+            f"**Итого: {netd_vsego} полей с причиной-«нет данных» в "
+            f"{len(netd_karty)} карточках. Топ полей: {tops}.**\n")
+    else:
+        parts.append("Причин-«нет данных» нет — все значения-причины "
+                     "сформулированы физически (анизотропия, "
+                     "неприменимость, исследовательские образцы).\n")
     parts.append("")
 
     # ── экономика: варианты без цены (правило раздела: без цены И без
