@@ -91,3 +91,5 @@ scaling_type: количественный
 - Qiu & Solomon, «Free-Piston Stirling Engine Generators», IntechOpen, 2018: https://dx.doi.org/10.5772/intechopen.79413 — тепловой баланс (~3 кВт тепла на ~1.2 кВт эл.), материалы heater head (Inconel 625/718 как кандидаты), типы heater head, дата обращения 2026-11-04
 - Канон: декомпозиция `izdelie_svobodnoporshnevoi_stirling` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

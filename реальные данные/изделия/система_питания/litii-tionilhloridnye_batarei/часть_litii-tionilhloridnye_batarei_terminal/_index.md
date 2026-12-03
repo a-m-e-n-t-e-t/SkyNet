@@ -85,3 +85,5 @@ scaling_type: количественный
 
 - EVE ER34615 (D-ячейка Li-SOCl₂, 19 А·ч, Ø33.1×61.5 мм, 100 г): https://www.evlithium.com/li-socl2-battery/eve-er34615-19000mah-li-thionyl-chloride-d-cell.html
 - EVE ER34615 характеристики (simpower): https://www.simpower.co.nz/product/individual-cells-batteries/lithium-batteries/lithium-thionyl-chloride-batt/3-6v-d-19ah-lithium-thionyl-chloride-er34615-eve/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

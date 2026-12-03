@@ -82,3 +82,5 @@ scaling_type: количественный
 - TaiyangNews — RenewSys PRESERV 1: Tedlar-подложки с ПЭТ-сердцевиной 150/190/280 мкм, слой Tedlar 25 мкм, MVTR 1.7 г/м²/сут, прочность ≥90 МПа: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options (проверено 2026-11-05)
 - Sinovoltaics — TPT (Tedlar Polyester Tedlar): определение, барьерные функции, диапазон −70…+110 °C: https://sinovoltaics.com/learning-center/materials/tpt-tedlar-polyester-tedlar-what-is-it (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/tedlar_pet.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

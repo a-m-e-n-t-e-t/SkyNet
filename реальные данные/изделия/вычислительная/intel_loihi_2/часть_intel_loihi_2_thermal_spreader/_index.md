@@ -93,3 +93,5 @@ scaling_type: количественный
 - https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel
 - Intel, Neuromorphic Computing Loihi 2 Brief: https://www.intel.com/content/dam/www/central-libraries/us/en/documents/neuromorphic-computing-loihi-2-brief.pdf
 - US20040238944A1 Integrated heat spreader lid (толщина IHS 0.5–8 мм): https://patents.google.com/patent/US20040238944A1/en
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

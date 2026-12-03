@@ -88,3 +88,5 @@ scaling_type: количественный
 - Iron Powder — Electromagnetic Clutches (IRON325/S1001 порошки): https://iron-powder.com/electromagnetic-clutches
 - Practical Machinist — What kind of steel for electromagnetic clutch parts (low carbon steel): https://www.practicalmachinist.com/forum/threads/what-kind-of-steel-for-electromagnetic-clutch-parts.152296
 - Материалы: реальные данные/материалы/stal_st3.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

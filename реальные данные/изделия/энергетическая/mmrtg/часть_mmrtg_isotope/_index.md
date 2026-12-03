@@ -84,3 +84,5 @@ scaling_type: количественный
 
 - DOE (2026): MMRTG — 8 GPHS-модулей, суммарно 4.8 кг PuO2; GPHS-модуль 9.3×9.7×5.3 см, ~250 Вт тепл. (NTRS 19910015359, Wikipedia GPHS): https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators (проверено 2026-11-06)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

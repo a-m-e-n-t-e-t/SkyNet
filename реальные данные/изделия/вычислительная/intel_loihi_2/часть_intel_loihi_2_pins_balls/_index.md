@@ -96,3 +96,5 @@ scaling_type: количественный
 - LINQALLOY Sn63Pb37 eutectic solder spheres для BGA/CSP (диаметры 0.1–0.89 мм, tпл 183 °C): https://www.krayden.com/products/linq-sn63pb37
 - ρ(Sn63Pb37) = 8.4 г/см³: https://www.microsolder.hu/doc/8/TDS_Sn60-Sn63_EN.pdf
 - Выбор диаметра шарика (50–60 % шага): https://jinnhoosemi.com/en/news/bga-solder-ball-size-chart.html
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

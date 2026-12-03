@@ -97,3 +97,5 @@ scaling_type: количественный
 - Chosun Biz, «UNIST develops artificial muscle 30 times stronger than human muscle» (2025-09-17): https://biz.chosun.com/en/en-science/2025/09/17/S4PZHTK7JZFHRBJR2T2GKNJFN4 — масса мышцы 1.25 г, нагрузка 5 кг (~4000× веса), растяжение до 12×, проф. Hoon Eui Jeong, UNIST Dept. of Mechanical Engineering, дата обращения 2026-11-04
 - Канон: декомпозиция `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

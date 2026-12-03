@@ -144,3 +144,5 @@ scaling_type: количественный
 - 8YSZ yttria stabilized zirconia: properties, applications, selection guide (ионная проводимость 0.10–0.13 S/cm @1000°C; плёнки <10 мкм у Bloom Energy/FCE, T 700–750°C; коспекание 1350–1450°C; чистота ≥99.9%, D50 0.3–0.8 мкм): <https://en.zz-zirconia.com/8ysz-yttria-stabilized-zirconia-properties-applications-selection-guide> (проверено 2026-11-04)
 - Makinose Y. et al. «Ionic Conductivity of Electrolytes Composed of Oleate-Capped Yttria-Stabilized Zirconia Nanoparticles», ACS Omega 8(51), 2023: <https://pmc.ncbi.nlm.nih.gov/articles/PMC10753559> (проверено 2026-11-04)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

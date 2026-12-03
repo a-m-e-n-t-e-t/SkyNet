@@ -88,3 +88,5 @@ scaling_type: количественный
 - A. Krasnov et al., «A nuclear battery based on silicon p-i-n structures» (2019): https://www.sciencedirect.com/science/article/pii/S1738573318303267
 - OSTI/DOE: Ni-63 на 4H-SiC betavoltaic: https://science.osti.gov/Isotope-Research-Development-and-Production/Science-Highlights/2021/IP-2021-12-a
 - IEEE Spectrum, «The Unlikely Revival of Nuclear Batteries»: https://spectrum.ieee.org/nuclear-battery-revival
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

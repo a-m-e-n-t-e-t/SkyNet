@@ -92,3 +92,5 @@ NorthPole рассеивает ~74 Вт на кристалле 8 см² — с�
 - https://research.ibm.com/blog/northpole-ibm-ai-chip
 - IEEE Spectrum, «IBM Debuts Brain-Inspired Chip For Speedy, Efficient AI» (800 мм², 22 млрд транзисторов): https://spectrum.ieee.org/neuromorphic-computing-ibm-northpole
 - IBM Research, «For LLMs, IBM’s NorthPole chip overcomes the tradeoff between speed and efficiency» (16 чипов на PCIe в 2U): https://research.ibm.com/blog/northpole-llm-inference-results
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

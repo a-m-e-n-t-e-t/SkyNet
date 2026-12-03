@@ -95,3 +95,5 @@ scaling_type: количественный
 - University of Washington Clean Energy Institute, «Aluminum Air Battery»: https://www.cei.washington.edu/lesson-plans-resources/aluminum-air-battery — рабочее напряжение 1.2 В на ячейку с KOH-электролитом, дата обращения 2026-11-08
 - Канон: декомпозиция `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

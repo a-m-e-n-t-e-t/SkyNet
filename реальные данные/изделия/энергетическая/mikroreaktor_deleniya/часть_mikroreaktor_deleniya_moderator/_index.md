@@ -87,3 +87,5 @@ scaling_type: количественный
 - OSTI 1812214, Review of Graphite Properties Relevant to Micro-Reactor (Ozaltun, 2021): свойства IG-110: https://www.osti.gov/servlets/purl/1812214
 - Toyo Tanso, Atomic power applications (IG-110): https://www.toyotanso.com/Products/application/atomic-nuclear.html
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

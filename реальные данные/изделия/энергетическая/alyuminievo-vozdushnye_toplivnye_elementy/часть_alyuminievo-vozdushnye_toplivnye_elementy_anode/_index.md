@@ -90,3 +90,5 @@ scaling_type: количественный
 - Charged EVs, интервью CEO Phinergy (2014) — https://chargedevs.com/features/phinergy-ceo-explains-aluminum-air-batteries-for-1000-mile-range-extended-evs (обращение 2026-11-04)
 - EE Power / Sustainable Skies (2014): батарея Phinergy — 50 алюминиевых пластин, ≈20 миль на пластину, пакет ≈25 кг — https://eepower.com/news/ev-with-1000-mile-range-unveiled-by-alcoa-and-phinergy , https://sustainableskies.org/phinergy-aluminum-air-batteries-from-india (обращение 2026-11-04)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

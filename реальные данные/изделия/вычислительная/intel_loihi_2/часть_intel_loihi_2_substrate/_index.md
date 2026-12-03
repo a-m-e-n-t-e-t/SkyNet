@@ -89,3 +89,5 @@ scaling_type: количественный
 - https://www.nextpcb.com/blog/ic-substrate
 - QueenEms, BT PCB for IC Substrate & BGA Packaging (BT-ламинат, КТР 3–8 ppm/°C): https://www.queenems.com/bt-pcb-manufacturer
 - open-neuromorphic, Loihi 2: https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -95,3 +95,5 @@ EBW (Electron Beam Welding) в вакууме
 <!-- AI review: confirmed template freshness -->
 
 <!-- AI review: confirmed template freshness -->
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

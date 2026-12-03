@@ -81,3 +81,5 @@ scaling_type: количественный
 - D. Berchowitz, «The development of a 1 KW electrical output free piston Stirling engine alternator» (Sunpower, 1983) — https://www.osti.gov/biblio/5477286
 - ARPA-E: Free Piston Stirling Engine Based 1kW Generator (linear alternator производит электричество) — https://arpa-e.energy.gov/programs-and-initiatives/search-all-projects/free-piston-stirling-engine-based-1kw-g
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

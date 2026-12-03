@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - Infineon CoolSiC MOSFET bare dies: 750/1200 V, chip sizes 7–11 mΩ RDS(on): https://www.infineon.com/products/power/mosfet/silicon-carbide/baredies (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

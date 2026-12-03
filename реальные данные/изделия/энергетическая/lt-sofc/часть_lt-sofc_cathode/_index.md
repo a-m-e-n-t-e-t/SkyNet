@@ -94,3 +94,5 @@ scaling_type: количественный
 - https://www.fuelcellstore.com/lsm-ysz-composite-cathode-powder — состав композита LSM/YSZ 50/50 wt.%, удельная поверхность 5–9 м²/г
 
 - Elcogen elcoCell (SOFC = электрохимическая генерация электричества + тепла; анод NiO/YSZ, электролит YSZ, катод LSC; η стека до 75% LHV): https://elcogen.com/product/elcocell (обращение 2026-11-07)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

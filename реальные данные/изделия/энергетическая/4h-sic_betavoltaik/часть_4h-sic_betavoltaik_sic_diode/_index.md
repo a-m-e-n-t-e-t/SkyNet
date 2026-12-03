@@ -94,3 +94,5 @@ scaling_type: количественный
 - Тот же препринт в PMC (полный текст): https://pmc.ncbi.nlm.nih.gov/articles/PMC13066639
 - Widetronix, Technology — 4H-SiC бэтавольтаика, Uхх 2.0 В, КПД >20%, spin-off Корнелла: https://www.widetronix.com/technology
 - Chandrashekhar M.V.S. et al., «Demonstration of a 4H SiC Betavoltaic Cell», APL 88, 033506 (2006) — первая 4H-SiC бэтавольтаика, КПД 3.7%: https://doi.org/10.1063/1.2166699
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

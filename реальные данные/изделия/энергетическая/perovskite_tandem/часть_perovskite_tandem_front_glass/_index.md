@@ -92,3 +92,5 @@ scaling_type: количественный
 - JMB IPV Tech — Solar Glass (пропускание 91–92% при 3.2 мм): https://jmbipvtech.com/solar-glass-for-solar-panels-types-features-benefits
 - Канон: декомпозиция `izdelie_perovskite_tandem` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -91,3 +91,5 @@ scaling_type: количественный
 - Frontgrade Gaisler — GR801 (NOEL-V + Akida 1.0, 28nm FDSOI, FCTEBGA 441): https://www.gaisler.com/products/gr801
 - Frontgrade Gaisler — запуск линии GRAIN, контракт SNSA (апрель 2025): https://www.gaisler.com/news-events/frontgrade-gaisler-launches-new-grain-line-and-wins-snsa-contract-to-commercialize-first-energy-efficient-neuromorphic-ai-for-space-applications
 - Материалы: реальные данные/материалы/7440-21-3.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

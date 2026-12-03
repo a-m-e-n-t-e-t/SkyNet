@@ -91,3 +91,5 @@ scaling_type: количественный
 - Radial Magnet, «Neodymium Magnet Temperature Classes»: https://radialmagnet.com/neodymium-magnet-temperature-classes/ — N-класс ≤80°C, −0.11…-0.12 %/°C
 - «Practical adaptation in bulk superconducting magnetic bearing applications»: https://www.academia.edu/16547145/ — NdFeB как роторные PM в SMB, поле на полюсе 0.429 Тл
 - Материалы: реальные данные/материалы/ndfeb.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

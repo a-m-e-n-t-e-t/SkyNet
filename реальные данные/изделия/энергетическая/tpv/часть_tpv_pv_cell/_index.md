@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - GaSb-related materials for TPV cells, 0.53 eV InGaAsSb base + AlGaAsSb window: IOP Semicond. Sci. Technol. 2003 (Mauk): https://iopscience.iop.org/article/10.1088/0268-1242/18/5/308 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

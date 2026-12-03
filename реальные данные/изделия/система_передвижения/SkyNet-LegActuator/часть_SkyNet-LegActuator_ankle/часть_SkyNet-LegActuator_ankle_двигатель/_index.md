@@ -111,3 +111,5 @@ scaling_type: количественный
 - Boston Dynamics Atlas spec sheet (90 kg, payload 50 кг): https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf (проверено 2026-11-05)
 - CubeMars: Robotic Ankle Joint Motor for Humanoids & Exoskeletons: https://www.cubemars.com/categorys/ankle-joint-motor (проверено 2026-11-08)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

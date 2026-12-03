@@ -90,3 +90,5 @@ PMIC синхронизирует последовательность вклю�
 - NVIDIA, Jetson Orin Nano Series Modules Data Sheet DS-11105-001 v1.2 (Supported Power Input: 5V; Modes 7W/15W для 8GB и 7W/10W для 4GB; VDD_IN Main power — Supplies PMIC; 3-канальный INA §3.2; PMC §3.3; PMIC_BBAT §3.5; Power Sequencing §3.6; зеркало официального документа): https://esys.ir/images/img_Item/2776/Files/Jetson-Orin-Nano-Series-Modules-Data-Sheet_DS-11105-001_v1.2.pdf (проверено 2026-11-05, PDF скачан и разобран)
 - NVIDIA Jetson Download Center (официальная точка доступа к документации Orin Nano): https://developer.nvidia.com/embedded/downloads
 - NVIDIA Jetson Orin Nano (модуль, режимы 5–15 Вт): https://developer.nvidia.com/embedded/jetson-orin
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

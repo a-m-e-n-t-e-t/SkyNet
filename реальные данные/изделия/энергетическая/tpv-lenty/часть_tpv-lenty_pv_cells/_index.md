@@ -81,3 +81,5 @@ scaling_type: количественный
 - A. LaPotin et al., «Thermophotovoltaic efficiency of 40 %» (Nature 602, 2022, MIT) — https://dspace.mit.edu/entities/publication/4e378c0f-4536-4fd7-bf81-bc80af8b5b44 (обращение 2026-11-08)
 - Antora Energy — TPV production, efficiency >40 %: https://www.antora.com/insights/manufacturing-facility-2-2
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

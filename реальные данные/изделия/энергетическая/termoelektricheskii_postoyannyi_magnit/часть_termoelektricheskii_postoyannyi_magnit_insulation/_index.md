@@ -98,3 +98,5 @@ scaling_type: количественный
 
 - Aspen Aerogels — Pyrogel XTE Industry Leading Industrial Insulation (max use temperature 1200°F/650°C, density 12.5 lb/ft3, толщины 5/10 мм, k=20–89 мВт/м·К): https://www.aerogel.com/product/pyrogel-xte (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

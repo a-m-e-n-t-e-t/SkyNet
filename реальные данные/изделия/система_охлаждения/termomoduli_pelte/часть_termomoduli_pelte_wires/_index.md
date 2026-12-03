@@ -87,3 +87,5 @@ scaling_type: количественный
 
 - Ferrotec thermoelectric module brochure — Teflon insulated multistrand wire leads, tinned: https://www.ferrotec-global.com/download/10Tebrochure.pdf (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

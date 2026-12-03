@@ -94,3 +94,5 @@ scaling_type: количественный
 - ETS-Lindgren 3162-01 Field Generating Horn Antenna (спецификации 1.2–1.4 ГГц, 550 Вт, габариты, 23.6 кг): https://maximinstruments.com/products/ets_lindgren_3162_01_field_generating_horn_antenna_1_2_ghz___1_4_ghz
 - Datasheet ETS-Lindgren Model 3160 (Field Generating Horn): https://media.ets-lindgren.com/wp-content/uploads/2026/01/datasheet-antenna-3160_rev2.0.pdf
 - Материалы: реальные данные/материалы/al_6061-t6.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

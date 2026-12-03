@@ -100,3 +100,5 @@ scaling_type: количественный
 - IEEE IEMT 2014, «Comprehensive Study in Mold Compound»: https://ewh.ieee.org/r10/malaysia/cpmt/IEMT2014/Technical%20Paper/oral%20paper/IEMT2014-P041.pdf — плавленый кварц как наполнитель EMC, КТР ~0.55 ppm/°C
 - Polymer Innovation Blog, «Epoxy Mold Compounds in Semiconductor Packaging» (2017): https://polymerinnovationblog.com/polymers-electronic-packaging-part-one-introduction-mold-compounds — состав EMC: эпоксид, отвердитель, наполнитель, антипирены
 - Материалы: реальные данные/материалы/ (epoksid_epon_828_teta.md)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

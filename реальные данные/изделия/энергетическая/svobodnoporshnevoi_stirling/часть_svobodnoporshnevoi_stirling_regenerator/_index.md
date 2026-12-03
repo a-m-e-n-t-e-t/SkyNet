@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - Stirling Convertor Regenerators (Ibrahim et al.): кольцевой регенератор SERENUM05 OD65/ID45/L55 мм, 500 слоёв; NASA/CR—2010-216750: регенератор FSP L=55 мм, волокно Bekaert 22 мкм, пористость 91%: https://w.rexresearch1.com/StirlingEngineLibrary/StirlingConvertorRegeneratorsIbrahim.pdf (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

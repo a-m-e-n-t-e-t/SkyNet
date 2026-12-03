@@ -97,3 +97,5 @@ scaling_type: количественный
 - Luvata — Copper Hollow Conductors (водоохлаждаемые магниты, массогабариты проводников): https://luvata.com/products/copper-hollow-conductors
 - Wikipedia — Coilgun (архитектура multi-stage, suck-back эффект): https://en.wikipedia.org/wiki/Coilgun
 - Материалы: реальные данные/материалы/7440-50-8.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

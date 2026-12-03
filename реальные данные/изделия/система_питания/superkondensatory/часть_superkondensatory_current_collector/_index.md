@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - EDLC aluminium current collector foil: MDPI Batteries 2024 (1M TEABF4 organic electrolyte EDLC): https://www.mdpi.com/2313-0105/10/2/54 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

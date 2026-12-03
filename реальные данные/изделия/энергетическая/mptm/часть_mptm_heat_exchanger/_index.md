@@ -81,3 +81,5 @@ scaling_type: количественный
 
 - SWEP B10 product sheet: plate pack 4.4+(2.34xNoP) mm, total weight 1.18+(0.12xNoP) kg, max NoP 140, ports 24 mm, max flow 9 m3/h, class S/M EN 13345; NoP=8 → 287x117x23.1 mm, 2.14 kg: https://www.swepgroup.com/product/brazed-plate-heat-exchanger (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

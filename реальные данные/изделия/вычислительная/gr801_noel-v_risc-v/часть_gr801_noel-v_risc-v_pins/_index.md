@@ -92,3 +92,5 @@ scaling_type: количественный
 - Cobham Gaisler, GR740 (CCGA625 / CLGA625 / PBGA625 — семейство пакетов): https://www.gaisler.com/products/gr740
 - Диаметр шарика 50–60 % шага: https://jinnhoosemi.com/en/news/bga-solder-ball-size-chart.html
 - ρ(Sn63Pb37) = 8.4 г/см³: https://www.microsolder.hu/doc/8/TDS_Sn60-Sn63_EN.pdf
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

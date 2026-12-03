@@ -99,3 +99,5 @@ scaling_type: количественный
 - Oriti, «Test Hardware Design for Flightlike Operation of ASC», NASA/TM-2012-016508: https://ntrs.nasa.gov/api/citations/20120016508/downloads/20120016508.pdf — испытательный стенд GRC, Al 6061 housing vs Be, дата обращения 2026-11-04
 - Канон: декомпозиция `izdelie_nasa_asc-e_srsc` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

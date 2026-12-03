@@ -100,3 +100,5 @@ scaling_type: количественный
 - Kanthal (Alleima) — Nikrothal® 80 wire datasheet (обновл. 2024-09-05): ρ 1.09 Ом·мм²/м, до 1200 °C — https://www.kanthal.com/en/products/datasheets/material-datasheets/wire/resistance-heating-wire-and-resistance-wire/nikrothal-80
 - Канон: декомпозиция `izdelie_marx_generator` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

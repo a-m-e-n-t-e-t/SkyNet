@@ -89,3 +89,5 @@ scaling_type: количественный
 - NVIDIA Developer Forums / Jetson Design Guide §5.1 (260-pin SODIMM connector, TE DA11534001; для Orin NX/Nano): https://forums.developer.nvidia.com/t/nvidia-orin-nx-fitment-to-sodimm-connector-on-carrier-pcb/344045
 - NVIDIA PCN 214301 (Jetson Orin NX/Nano — сменa PCB laminate material, подтверждение FR-4-класса подложки): https://developer.nvidia.com/embedded/downloads
 - Diamond Systems, NVIDIA Jetson Module Comparison (69.6 mm x 45 mm | 260 pin SO-DIMM Connector): https://www.diamondsystems.com/umpages/jetsonmodules
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

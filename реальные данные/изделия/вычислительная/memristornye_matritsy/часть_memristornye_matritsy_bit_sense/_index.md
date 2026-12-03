@@ -101,3 +101,5 @@ scaling_type: количественный
 
 - Zhang et al., Micromachines 12:913 (2021) — Sensing Circuit Design Techniques for RRAM in Advanced CMOS Technology Nodes: voltage/current-mode sense amplifiers, транзиентная компенсация, опорные ячейки; arXiv 2511.21796 — sneak-path токи кроссбара: https://pmc.ncbi.nlm.nih.gov/articles/PMC8398062 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

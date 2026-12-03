@@ -112,3 +112,5 @@ scaling_type: количественный
 - Unitree H1 — Universal humanoid robot (knee 360 N·m, 47 kg) — массогабаритные пропорции коленного привода: https://www.unitree.com/mobile/h1 (проверено 2026-11-05)
 - Unitree H1 SDK Development Guide (мотор M107: 360 Н·м, dual encoder): https://support.unitree.com/home/en/H1_SDK_Development_Guide (проверено 2026-11-08)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

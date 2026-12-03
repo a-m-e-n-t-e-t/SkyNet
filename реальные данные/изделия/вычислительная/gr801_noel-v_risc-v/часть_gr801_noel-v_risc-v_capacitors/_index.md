@@ -83,3 +83,5 @@ MLCC развязывает высокочастотные составляющ�
 
 - Murata GRM155R71C104KA88D (0402, 100 нФ, X7R, 1.0×0.5×0.5 мм): https://www.murata.com/en-global/products/productdetail?partno=GRM155R71C104KA88D
 - Cobham Gaisler, GR801: https://www.gaisler.com/products/gr801
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

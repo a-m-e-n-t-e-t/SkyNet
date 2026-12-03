@@ -95,3 +95,5 @@ scaling_type: количественный
 - LINQALLOY Sn63Pb37 eutectic solder spheres для BGA/CSP: https://www.krayden.com/products/linq-sn63pb37
 - ρ(Sn63Pb37) = 8.4 г/см³: https://www.microsolder.hu/doc/8/TDS_Sn60-Sn63_EN.pdf
 - Архитектурная база (Loihi 2, Intel 4): https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

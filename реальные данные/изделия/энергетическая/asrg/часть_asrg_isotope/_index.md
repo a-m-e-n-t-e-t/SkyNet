@@ -93,3 +93,5 @@ scaling_type: количественный
 - Lyncean Group — ASRG: 1.2 кг PuO₂ в двух GPHS-модулях: https://lynceans.org/tag/advanced-stirling-radioisotope-generator
 - Wikipedia — ASRG (140 Вт эл.) и GPHS-RTG (8.1 кг Pu-238 / 4400 Вт на 18 модулей): https://en.wikipedia.org/wiki/Advanced_Stirling_radioisotope_generator
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

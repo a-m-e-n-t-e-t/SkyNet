@@ -95,3 +95,5 @@ scaling_type: количественный
 - LINQALLOY Sn63Pb37 eutectic solder spheres для BGA/CSP: https://www.krayden.com/products/linq-sn63pb37
 - ρ(Sn63Pb37) = 8.4 г/см³: https://www.microsolder.hu/doc/8/TDS_Sn60-Sn63_EN.pdf
 - Интерфейсы платы AKD1000: https://www.electronicdesign.com/technologies/embedded/machine-learning/video/55300958/electronic-design-brainchips-akida-platform-uses-snns-for-low-power-operation
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

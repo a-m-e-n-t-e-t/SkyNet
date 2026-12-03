@@ -83,3 +83,5 @@ scaling_type: количественный
 - NASA NTRS 20160010442 (Wong et al., ASC Technology Maturation) — heater head из Inconel 718 на 650°C (конструкция ASC-0), новая генерация до 850°C: https://ntrs.nasa.gov/api/citations/20160010442/downloads/20160010442.pdf (проверено 2026-11-05)
 - NASA NTRS 20110008736 (Oriti et al., 2011, ASC-E2) — heater head MarM-247, brazed assemblies (паяные сборки формируют каналы теплообмена) — обоснование атомарности: https://ntrs.nasa.gov/api/citations/20110008736/downloads/20110008736.pdf (проверено 2026-11-08)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

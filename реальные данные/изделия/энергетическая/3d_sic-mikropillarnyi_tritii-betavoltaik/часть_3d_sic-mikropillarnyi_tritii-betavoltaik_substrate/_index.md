@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - ScienceDirect — SiC betavoltaic battery (подложка 500 мкм): https://www.sciencedirect.com/topics/engineering/betavoltaic-battery (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -83,3 +83,5 @@ scaling_type: количественный
 - Fowler, C.M.; Caird, R.S.; Garn, W.B. «An Introduction to Explosive Magnetic Flux Compression Generators» (LANL, 1975; OSTI 4218822): компоненты ВМГ — «the stator, or outer cylinder, the armature, the explosive-loaded inner cylinder»: https://www.osti.gov/servlets/purl/4218822 (обращение 2026-11-08)
 - Wikipedia «Explosively pumped flux compression generator»: «EPFCGs are physically destroyed during operation, making them single-use»; «the tube deforms and becomes a cone which contacts the helically wrapped coil»: https://en.wikipedia.org/wiki/Explosively_pumped_flux_compression_generator (обращение 2026-11-08)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -98,3 +98,5 @@ scaling_type: количественный
 - https://www.electronicdesign.com/technologies/embedded/machine-learning/video/55300958/electronic-design-brainchips-akida-platform-uses-snns-for-low-power-operation
 - https://open-neuromorphic.org/neuromorphic-computing/hardware/akida-brainchip
 - https://techinsights.com/products/dfr-2209-803
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

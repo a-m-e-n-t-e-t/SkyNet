@@ -94,3 +94,5 @@ Glob-top заливка формует купол над кристаллом и
 
 - https://global.kyocera.com/prdct/chem/list/emc
 - Polymer Innovation Blog, «Introduction to Mold Compounds» (роль EMC и underfill в упаковке): https://polymerinnovationblog.com/polymers-electronic-packaging-part-one-introduction-mold-compounds
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

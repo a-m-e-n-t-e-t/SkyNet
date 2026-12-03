@@ -157,3 +157,5 @@ scaling_type: количественный
 - Shin D. O. et al. *Synergistic multi-doping effects on the Li₇La₃Zr₂O₁₂ solid electrolyte* — Sci. Rep. (PMC), 2015: https://pmc.ncbi.nlm.nih.gov/articles/PMC4678301 (Ta-допирование Al-LLZO — стабилизация куб. фазы)
 - *Structural Evolution and Ionic Conductivity of Al₂O₃-Doped LLZO* — J. Indon. Fis. Rev., 2025: https://jif.fmipa.unand.ac.id/index.php/jif/article/download/689/304/2300 (Al₂O₃-допированный LLZO твердофазным синтезом)
 - Материалы процесса (#921): обрабатываемый — LLZO-шихта (tverdofaznyi_sintez — прекурсоры Li₂CO₃/La₂O₃/ZrO₂, легирование — добавка Al₂O₃/Ta₂O₅ на стадии шихты); файлы прекурсоров пока не в каталоге материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

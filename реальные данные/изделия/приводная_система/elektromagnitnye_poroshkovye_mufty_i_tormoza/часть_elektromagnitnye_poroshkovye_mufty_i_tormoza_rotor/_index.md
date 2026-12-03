@@ -87,3 +87,5 @@ scaling_type: количественный
 - Iron Powder — Electromagnetic Clutches (IRON325/S1001): https://iron-powder.com/electromagnetic-clutches
 - Warner Electric — Magnetic Particle Clutches and Brakes (диапазон моментов): https://www.warnerelectric.com/products/electromagnetic-brake/power-apply/variable-torque/mag-particle-brake
 - Материалы: реальные данные/материалы/stal_st3.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -94,3 +94,5 @@ scaling_type: количественный
 - He H.J. et al. (2023) — Enhancing betavoltaic nuclear battery performance with 3D structure (3D SiC P+PNN+, плотность мощности до 19.74 мкВт/см²): https://ui.adsabs.harvard.edu/abs/2023NuScT..34..181H/abstract
 - Bormashov V.S. et al. (2018) — High power density nuclear battery prototype (герметичные капсулы конверсионных ячеек, 200 шт): https://www.sciencedirect.com/science/article/am/pii/S0925963517307495
 - Материалы: реальные данные/материалы/ti-6al-4v.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

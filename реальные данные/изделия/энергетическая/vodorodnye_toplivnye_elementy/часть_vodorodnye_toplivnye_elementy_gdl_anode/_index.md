@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - Toray TGP-H-090 carbon paper = 280 um, PTFE wet-proofed option: Canrud/Fuel Cell Store: https://www.canrud.com/knowledge/battery-material/toray-tgp-h-060-vs-090-carbon-paper-selection-checklist-378 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -95,3 +95,5 @@ scaling_type: количественный
 - https://polymerinnovationblog.com/polymers-electronic-packaging-part-one-introduction-mold-compounds
 - Kyocera, Epoxy Molding Compounds for Semiconductors (класс материалов): https://global.kyocera.com/prdct/chem/list/emc
 - open-neuromorphic, Loihi 2 (площадь кристалла вдвое меньше Loihi 1): https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

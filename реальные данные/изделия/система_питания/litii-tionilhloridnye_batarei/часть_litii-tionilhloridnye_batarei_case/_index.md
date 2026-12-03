@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - Li-SOCl2 D-size cell 34.2×61.5 mm hermetic steel case: Wikipedia Lithium / cell format: https://en.wikipedia.org/wiki/Lithium (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -95,3 +95,5 @@ scaling_type: количественный
 - Vishay VS-70TPS12/70TPS16 High Voltage Series SCR (типичный тиристор coilgun-уровня, 70 А): https://www.vishay.com/doc/?97191
 - Barry's Coilgun — Mark 4 SCR switch (SCR как высокотоковый ключ в coilgun): https://coilgun.info/mark4/scr.htm
 - Материалы: реальные данные/материалы/al_6061-t6.md, реальные данные/материалы/7440-50-8.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

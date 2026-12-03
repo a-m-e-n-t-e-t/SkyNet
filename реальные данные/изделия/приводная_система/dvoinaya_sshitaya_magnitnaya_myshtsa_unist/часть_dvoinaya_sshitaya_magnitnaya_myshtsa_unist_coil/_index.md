@@ -86,3 +86,5 @@ scaling_type: количественный
 - Elektrisola — Enamelled Copper Wire (magnet wire, IEC 60317; температурные индексы изоляции 155/180°C): https://www.elektrisola.com/Download/Enamelled%20wire_eng.pdf
 - Канон: декомпозиция `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

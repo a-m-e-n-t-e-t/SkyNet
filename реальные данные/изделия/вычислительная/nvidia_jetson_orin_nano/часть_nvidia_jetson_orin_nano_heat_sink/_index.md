@@ -90,3 +90,5 @@ scaling_type: количественный
 - WDLSystems: Connect Tech XHG324 (6063-T5 Aluminum Alloy, Black Anodize Type II, комплект: leaf spring, shoulder screw, thermal grease): https://www.wdlsystems.com/connect-tech-xhg324
 - Connect Tech CTIM-ThermiQ Manual (Orin Nano cooling: 63×40×16 мм, 6063-T5): https://connecttech.com/ftp/pdf/CTIM-ThermiQ_Manual.pdf
 - Материал: [`al_6063-t5.md`](../../../../материалы/al_6063-t5.md) (Wikipedia 6063: k 201–218 Вт/м·К; Gabrian: k 209 Вт/м·К)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

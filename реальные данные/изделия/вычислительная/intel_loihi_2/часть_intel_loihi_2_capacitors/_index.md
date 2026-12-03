@@ -83,3 +83,5 @@ scaling_type: количественный
 
 - Murata GRM188R61A106ME69D (0603, 10 µF, 10 V, X5R): Enrgtech MLCC listing: https://www.enrgtech.co.uk/product/mlccs-multilayer-ceramic-capacitors/ET16714394/GRM188R61A106ME69D (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

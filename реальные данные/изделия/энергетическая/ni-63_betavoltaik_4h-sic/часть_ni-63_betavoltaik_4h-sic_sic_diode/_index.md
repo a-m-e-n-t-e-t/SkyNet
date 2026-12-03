@@ -95,3 +95,5 @@ scaling_type: количественный
 - Chandrashekhar M.V.S. et al., «Demonstration of a 4H SiC Betavoltaic Cell», APL 88, 033506 (2006) — p-n диод + 1 мКи ⁶³Ni, КПД 3.7%: https://doi.org/10.1063/1.2166699
 - Qiao D.Y. et al., «Demonstration of a 4H SiC Betavoltaic Nuclear Battery Based on Schottky Barrier Diode», CPL 25 (2008) — Uхх 0.49 В, jкз 29.44 нА/см², КПД 1.2%: https://cpl.iphy.ac.cn/en/article/id/42654
 - Kim K.M. et al., «Optimization and experimental demonstration of mesh-patterned 4H-SiC betavoltaic cells», Sci Rep 16, 11906 (2026) — структура p⁺ 0.4 мкм / i 10.87 мкм / n⁺ подложка: https://pmc.ncbi.nlm.nih.gov/articles/PMC13066639
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

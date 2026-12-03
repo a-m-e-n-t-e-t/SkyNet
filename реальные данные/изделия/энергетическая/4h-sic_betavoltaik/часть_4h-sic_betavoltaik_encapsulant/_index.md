@@ -96,3 +96,5 @@ Cast resin (заливка): EPON 828 смешивается с TETA в стех
 - Свойства EPON 828 (Nagase): https://www.nagase.com/us/en/products/epon-resin-828
 - Betavoltaic device (упаковка и принципы): https://en.wikipedia.org/wiki/Betavoltaic_device
 - Материалы: реальные данные/материалы/epoksid_epon_828_teta.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

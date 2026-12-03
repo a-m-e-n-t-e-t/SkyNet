@@ -86,3 +86,5 @@ scaling_type: количественный
 
 - https://patents.google.com/patent/US20040238944A1/en
 - Elliott et al., «Optimising integrated heat spreaders with distributed heat sources», Thermal Science and Engineering Progress (медь 40×40×2.5 мм, модель растекания): https://www.sciencedirect.com/science/article/pii/S2214157X22005949
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

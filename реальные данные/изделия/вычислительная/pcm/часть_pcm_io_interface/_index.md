@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - STMicroelectronics embedded PCM technology (18 nm FD-SOI ePCM): https://www.st.com/content/st_com/en/about/innovation-and-technology/pcm.html (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

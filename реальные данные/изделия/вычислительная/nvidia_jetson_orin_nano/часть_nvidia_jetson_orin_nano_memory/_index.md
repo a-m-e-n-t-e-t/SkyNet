@@ -91,3 +91,5 @@ LPDDR5 работает в реверсивном режиме тактиров�
 - Micron LPDDR5 part catalog (пакеты LFBGA/TFBGA/WFBGA, до 6400 MTPS): https://www.micron.com/products/memory/lpddr-components/lpddr5/part-catalog
 - JEDEC JESD209-5C, LPDDR5/LPDDR5X standard: https://www.jedec.org/sites/default/files/docs/JESD209-5C.pdf
 - NVIDIA Jetson Orin Nano (модуль, память LPDDR5): https://developer.nvidia.com/embedded/jetson-orin
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
