@@ -77,3 +77,10 @@ jobs:
           python3 scripts/generate_lists.py --check
 
 # AI review: confirmed template/script freshness (унификация: python-setup)
+
+# R12 (2026-12-03, линия следования): пересмотрен вместе с
+# scripts/validate_templates.py — комментарий (ссылка на раздел enum-
+# синхронизации Трекера 6 обновлена §4 → §6 после перестройки Трекера 6
+# по линии следования «шаблоны → алгоритмы → скрипты → воркфлоу → карточки»,
+# запрос 2026-12-03); сам вызов validate_templates.py без аргументов
+# актуален, шаги и path-фильтры не изменились.
