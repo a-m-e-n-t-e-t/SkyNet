@@ -210,7 +210,7 @@ bobbin-элемента ≈ 3.3–3.4 В против ЭДС 3.6 В (пасси�
 
 ## Используемые материалы
 
-- `lithium` → [`lithium`](../../../материалы/lithium.md)
+- `lithium` → [`lithium`](../../../материалы/7439-93-2.md)
 - `carbon_ptfe` → [`carbon_ptfe`](../../../материалы/carbon_ptfe.md)
 - `socl2_lialcl4_electrolit` → [`socl2_lialcl4_electrolit`](../../../материалы/socl2_lialcl4_electrolit.md)
 - `agm_steklovolokno` → [`agm_steklovolokno`](../../../материалы/agm_steklovolokno.md)

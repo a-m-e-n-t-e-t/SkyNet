@@ -193,7 +193,7 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 ## Используемые материалы
 
 - `monokristallicheskogo_sic` → [`monokristallicheskogo_sic`](../../../материалы/monokristallicheskogo_sic.md)
-- `copper` → [`copper`](../../../материалы/copper.md)
+- `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `al_bondwire` → [`al_bondwire`](../../../материалы/al_bondwire.md)
 - `epotek_301-2` → [`epotek_301-2`](../../../материалы/epotek_301-2.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)

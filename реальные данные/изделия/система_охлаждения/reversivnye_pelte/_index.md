@@ -150,7 +150,7 @@ scaling_type: количественный
 
 - `bi2te3` → [`bi2te3`](../../../материалы/bi2te3.md)
 - `oksid_alyuminiya` → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
-- `copper` → [`copper`](../../../материалы/copper.md)
+- `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 
 ## Принцип работы

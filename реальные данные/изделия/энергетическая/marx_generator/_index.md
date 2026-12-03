@@ -216,7 +216,7 @@ scaling_type: количественный
 - `batio3` (форма: керамические N4700 Class I) → [`batio3`](../../../материалы/batio3.md)
 - `oksid_alyuminiya` (форма: высоковольтные изоляторы) → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
 - `nichrome` (форма: провод Nikrothal 80) → [`nichrome`](../../../материалы/nichrome.md)
-- `copper` (форма: шины и заземление) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: шины и заземление) → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Используемые технологии
 

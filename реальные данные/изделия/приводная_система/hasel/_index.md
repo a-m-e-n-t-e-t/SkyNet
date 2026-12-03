@@ -170,7 +170,7 @@ HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018
 - `pet` (форма: полимерная плёнка) → [`pet`](../../../материалы/pet.md)
 - `silikonovoe_maslo` (форма: силиконовое масло) → [`silikonovoe_maslo`](../../../материалы/silikonovoe_maslo.md)
 - `ionogel` (форма: гелевые слои) → [`ionogel`](../../../материалы/ionogel.md)
-- `copper` (форма: гибкий провод) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: гибкий провод) → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Используемые технологии
 

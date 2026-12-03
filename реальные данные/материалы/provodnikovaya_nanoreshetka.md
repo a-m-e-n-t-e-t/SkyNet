@@ -140,7 +140,7 @@ id: material_provodnikovaya_nanoreshetka
 ## Используемые материалы
 
 - `mxene` → [`mxene`](../материалы/mxene.md)
-- `aluminum` → [`aluminum`](../материалы/aluminum.md)
+- `aluminum` → [`aluminum`](../материалы/7429-90-5.md)
 
 
 ## Технологии получения

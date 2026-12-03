@@ -8,8 +8,8 @@ id: izdelie_gold_coating
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_silver
-# legacy v9: канонический_id: material_silver
+# legacy v9: canonical_inherits: material_7440-22-4
+# legacy v9: канонический_id: material_7440-22-4
 # legacy v9: класс: металл
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

@@ -8,8 +8,8 @@ id: izdelie_iron_powder
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_karbonilnoe_zhelezo
-# legacy v9: канонический_id: material_karbonilnoe_zhelezo
+# legacy v9: canonical_inherits: material_7439-89-6
+# legacy v9: канонический_id: material_7439-89-6
 # legacy v9: класс: металл
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

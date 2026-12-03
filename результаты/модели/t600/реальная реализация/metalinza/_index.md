@@ -57,7 +57,7 @@ id: izdelie_metalinza
 
 **Материалы:**
 - `metapoverhnost` → [metapoverhnost](../../../../../реальные данные/технологии/metapoverhnost.md)
-- `aluminum` → [aluminum](../../../../../реальные данные/материалы/aluminum.md)
+- `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 
 ## Расчёт параметров
 

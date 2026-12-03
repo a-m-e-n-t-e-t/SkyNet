@@ -68,7 +68,7 @@ id: izdelie_sic_mosfet
 **Материалы:**
 - `silicon_carbide`
 - `copper_alloy` → [copper_alloy](../../../../../реальные данные/материалы/copper_alloy.md)
-- `aluminum` → [aluminum](../../../../../реальные данные/материалы/aluminum.md)
+- `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 - `epoxy_molding` → [epoxy_molding](../../../../../реальные данные/материалы/epoxy_molding.md)
 - `lead_free_solder` → [lead_free_solder](../../../../../реальные данные/материалы/lead_free_solder.md)
 

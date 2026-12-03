@@ -84,13 +84,13 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper` (форма: фольга_токосъёмника_анода) → [`copper`](../../../../материалы/copper.md)
+- `copper` (форма: фольга_токосъёмника_анода) → [`copper`](../../../../материалы/7440-50-8.md)
 
 ## Источники
 
 - Канон: декомпозиция `izdelie_tverdotelnye_akkumulyatory` (web search 2026-11-03)
 - IEST Battery — Composite Current Collector: Resistivity, Safety & Thickness (Cu 6–12 µm): https://iestbattery.com/case/composite-current-collector-evaluation
 - Sharma et al., Energy Storage Materials 2024 — эволюция толщин токосъёмников (Cu 18→10 µm, Al 25→10 µm): https://www.sciencedirect.com/science/article/abs/pii/S2352152X23035600
-- Материалы: реальные данные/материалы/copper.md
+- Материалы: реальные данные/материалы/7440-50-8.md
 
 - Abdellattif et al., 2025 — Electrochemical-thermal modeling of NMC811 (ohmic + активационные + концентрационные + энтропные источники тепла): https://www.sciencedirect.com/science/article/pii/S1452398125002512 (обращение 2026-11-07)

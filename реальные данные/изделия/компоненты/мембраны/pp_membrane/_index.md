@@ -67,7 +67,7 @@ id: izdelie_pp_membrane
 **Используется в частях/изделиях (1 ссылка):**
 - `часть_litii-tionilhloridnye_batarei_separator` → izdelie_litii-tionilhloridnye_batarei — сепаратор bobbin-элемента (доля_массы 0.019): электронная изоляция Li-анода от угольного катода, ионный транспорт через поры с SOCl2-католитом, ppm-чистота против саморазряда, melt integrity 165 °C при рабочем окне −55…+85 °C и хранении 20 лет.
 
-Соседние материалы элемента: анод — material_lithium_metal (алиас material_lithium), катод — material_carbon_black, электролит — material_socl2, корпус — material_stainless_steel_304.
+Соседние материалы элемента: анод — material_lithium_metal (алиас material_7439-93-2), катод — material_carbon_black, электролит — material_7719-09-7, корпус — material_stainless_steel_304.
 
 ## Технологии применения
 

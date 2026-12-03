@@ -193,7 +193,7 @@ IBM NorthPole
 - `si` → [`si`](../../../материалы/si.md)
 - `emc_underfill` → [`emc_underfill`](../../../материалы/emc_underfill.md)
 - `bt_abf_substrate` → [`bt_abf_substrate`](../../../материалы/bt_abf_substrate.md)
-- `copper` → [`copper`](../../../материалы/copper.md)
+- `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `batio3` → [`batio3`](../../../материалы/batio3.md)
 
 ## Принцип работы

@@ -160,7 +160,7 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies). Реальная кон�
 
 - `pzt_keramika` (форма: спечённый пакет) → [`pzt_keramika`](../../../материалы/pzt_keramika.md)
 - `spring_steel` (форма: фрезерованная/эрозионная деталь) → [`spring_steel`](../../../материалы/spring_steel.md)
-- `copper` (форма: гибкие петли) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: гибкие петли) → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Используемые технологии
 
