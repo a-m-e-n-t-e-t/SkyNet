@@ -199,7 +199,7 @@ scaling_type: количественный
 
 - `bi2te3` (форма: модуль_пельтье) → [`bi2te3`](../../../материалы/bi2te3.md)
 - `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../../../материалы/oksid_alyuminiya.md)
-- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../материалы/7440-50-8.md)
 - `splav_sn-pb` (форма: smt_tht_пайка_pcb) → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 
 ## Принцип работы

@@ -87,7 +87,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper` → [`copper`](../../../../материалы/copper.md)
+- `copper` → [`copper`](../../../../материалы/7440-50-8.md)
 
 ## Источники
 
@@ -96,4 +96,4 @@ scaling_type: количественный
 - Stangenes Industries — Charging inductors / custom electromagnets (полые трубки охлаждения в катушках): https://www.stangenes.com/products/charging-inductors
 - Luvata — Copper Hollow Conductors (водоохлаждаемые магниты, массогабариты проводников): https://luvata.com/products/copper-hollow-conductors
 - Wikipedia — Coilgun (архитектура multi-stage, suck-back эффект): https://en.wikipedia.org/wiki/Coilgun
-- Материалы: реальные данные/материалы/copper.md
+- Материалы: реальные данные/материалы/7440-50-8.md

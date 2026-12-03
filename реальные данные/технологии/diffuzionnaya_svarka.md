@@ -35,7 +35,7 @@ id: tekhnologia_diffuzionnaya_svarka
   # Источник: Thermal Processing / PVA TePla — Diffusion bonded PCHE (2022);
   #           Alfa Laval — Printed Circuit Heat Exchangers.
   типичные_материалы_для_процесса:
-    - материал: material_argon
+    - материал: material_7440-37-1
       роль: атмосфера
   допуски: null
   ограничения: null

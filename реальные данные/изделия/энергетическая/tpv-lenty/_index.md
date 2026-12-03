@@ -188,10 +188,10 @@ TPV-ленты
 
 ## Используемые материалы
 
-- `tungsten` → [`tungsten`](../../../материалы/tungsten.md)
+- `tungsten` → [`tungsten`](../../../материалы/7440-33-7.md)
 - `ingaassb` (форма: mocvd_ingaassb_053ev) → [`ingaassb`](../../../материалы/ingaassb.md)
 - `al_6061-t6` → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `copper` → [`copper`](../../../материалы/copper.md)
+- `copper` → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Принцип работы
 

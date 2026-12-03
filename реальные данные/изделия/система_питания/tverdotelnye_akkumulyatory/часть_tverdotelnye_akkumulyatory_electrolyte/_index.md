@@ -29,7 +29,7 @@ id: часть_tverdotelnye_akkumulyatory_electrolyte
       - материал: material_li7la3zr2o12
         роль: обрабатываемый
         доля_массы: 1.0
-      - материал: material_argon
+      - материал: material_7440-37-1
         роль: атмосфера
   - часть: часть_tverdotelnye_akkumulyatory_electrolyte
     технология: tverdofaznyi_sintez

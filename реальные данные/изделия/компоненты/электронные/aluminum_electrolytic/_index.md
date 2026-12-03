@@ -8,8 +8,8 @@ id: izdelie_aluminum_electrolytic
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_aluminum
-# legacy v9: канонический_id: material_aluminum
+# legacy v9: canonical_inherits: material_7429-90-5
+# legacy v9: канонический_id: material_7429-90-5
 # legacy v9: класс: электролит
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

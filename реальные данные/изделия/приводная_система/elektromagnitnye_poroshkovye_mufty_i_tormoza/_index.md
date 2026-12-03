@@ -176,9 +176,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `karbonilnoe_zhelezo` (форма: мелкодисперсный порошок) → [`karbonilnoe_zhelezo`](../../../материалы/karbonilnoe_zhelezo.md)
+- `karbonilnoe_zhelezo` (форма: мелкодисперсный порошок) → [`karbonilnoe_zhelezo`](../../../материалы/7439-89-6.md)
 - `stal_st3` (форма: точёные барабаны) → [`stal_st3`](../../../материалы/stal_st3.md)
-- `copper` (форма: обмоточный провод) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: обмоточный провод) → [`copper`](../../../материалы/7440-50-8.md)
 - `stal_st3` (форма: точёный корпус) → [`stal_st3`](../../../материалы/stal_st3.md)
 - `stal_st3` → [`stal_st3`](../../../материалы/stal_st3.md)
 

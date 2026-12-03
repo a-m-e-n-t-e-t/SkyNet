@@ -208,7 +208,7 @@ scaling_type: количественный
 - `ss_316l` → [`ss_316l`](../../../материалы/ss_316l.md)
 - `b4c` → [`b4c`](../../../материалы/b4c.md)
 - `concrete_barite` → [`concrete_barite`](../../../материалы/concrete_barite.md)
-- `sodium` → [`sodium`](../../../материалы/sodium.md)
+- `sodium` → [`sodium`](../../../материалы/7440-23-5.md)
 
 ## Принцип работы
 

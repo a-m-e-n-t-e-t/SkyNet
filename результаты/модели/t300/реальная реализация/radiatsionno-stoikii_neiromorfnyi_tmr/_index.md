@@ -68,7 +68,7 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 
 **Материалы:**
 - `si` → [si](../../../../../реальные данные/материалы/si.md)
-- `aluminum` → [aluminum](../../../../../реальные данные/материалы/aluminum.md)
+- `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 
 ## Расчёт параметров
 

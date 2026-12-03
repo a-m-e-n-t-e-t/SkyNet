@@ -94,4 +94,4 @@ scaling_type: количественный
 - Dynex Semiconductor — Pulse Power Thyristors (PT60QHx45: 4500 В, ITSM 22.5 кА, di/dt 10 000 А/мкс, диск Type H Ø100×26.5 мм, зажим DC145; приложения — electromagnetic launch, pulsed power): https://www.dynexsemi.com/Thyristor-Disc/Pulse-Power-Thyristor
 - Vishay VS-70TPS12/70TPS16 High Voltage Series SCR (типичный тиристор coilgun-уровня, 70 А): https://www.vishay.com/doc/?97191
 - Barry's Coilgun — Mark 4 SCR switch (SCR как высокотоковый ключ в coilgun): https://coilgun.info/mark4/scr.htm
-- Материалы: реальные данные/материалы/al_6061-t6.md, реальные данные/материалы/copper.md
+- Материалы: реальные данные/материалы/al_6061-t6.md, реальные данные/материалы/7440-50-8.md

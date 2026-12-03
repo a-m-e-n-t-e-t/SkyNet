@@ -32,7 +32,7 @@ id: tekhnologia_hip
   # Источник: Patsnap Eureka "LLZO electrolyte densification techniques" (2025);
   #           Raju et al., MDPI Crystals 2021, 2(3):26.
   типичные_материалы_для_процесса:
-    - материал: material_argon
+    - материал: material_7440-37-1
       роль: атмосфера
   допуски: null
   ограничения: null

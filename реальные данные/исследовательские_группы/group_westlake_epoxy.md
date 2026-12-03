@@ -49,7 +49,7 @@ id: group_westlake_epoxy
 - [epon_828](../материалы/epon_828.md)
 - [epoksid_epon_828_teta](../материалы/epoksid_epon_828_teta.md)
 - [epoxy](../материалы/epoxy.md)
-- [teta](../материалы/teta.md)
+- [teta](../материалы/112-24-3.md)
 
 ## Источники
 

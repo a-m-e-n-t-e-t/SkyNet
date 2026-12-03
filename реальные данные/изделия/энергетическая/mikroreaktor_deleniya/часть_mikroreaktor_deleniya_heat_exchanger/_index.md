@@ -27,7 +27,7 @@ id: часть_mikroreaktor_deleniya_heat_exchanger
       - материал: material_ss_316l
         роль: обрабатываемый
         доля_массы: 1.0
-      - материал: material_argon
+      - материал: material_7440-37-1
         роль: атмосфера
   - часть: часть_mikroreaktor_deleniya_heat_exchanger
     технология: otzhig
@@ -40,7 +40,7 @@ id: часть_mikroreaktor_deleniya_heat_exchanger
       - материал: material_ss_316l
         роль: обрабатываемый
         доля_массы: 1.0
-      - материал: material_argon
+      - материал: material_7440-37-1
         роль: атмосфера
   - часть: часть_mikroreaktor_deleniya_heat_exchanger
     технология: himicheskoe_travlenie_mikrokanalov

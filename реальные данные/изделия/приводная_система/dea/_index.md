@@ -180,7 +180,7 @@ scaling_type: количественный
 - `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../../../материалы/elastomernaya_matritsa.md)
 - `carbon_black` (форма: паста) → [`carbon_black`](../../../материалы/carbon_black.md)
 - `al_6061-t6` (форма: фрезерованные профильные детали) → [`al_6061-t6`](../../../материалы/al_6061-t6.md)
-- `copper` (форма: гибкий провод) → [`copper`](../../../материалы/copper.md)
+- `copper` (форма: гибкий провод) → [`copper`](../../../материалы/7440-50-8.md)
 
 ## Используемые технологии
 

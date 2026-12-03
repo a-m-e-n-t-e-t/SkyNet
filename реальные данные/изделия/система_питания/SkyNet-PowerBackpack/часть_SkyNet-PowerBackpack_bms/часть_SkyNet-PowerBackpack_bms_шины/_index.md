@@ -102,8 +102,8 @@ scaling_type: количественный
 - Amass XT90S anti-spark connector user manual (двухполюсный силовой разъём XT90 серии): https://www.rotorama.cz/assets/docs/45bb589f25ab61c9d7017cafb02e717c/46249-1/manual-xt90s-en.pdf (проверено 2026-11-07)
 - AMASS XT90 datasheet V1.2 (Cu-позолота контакты, PA изоляция, 45 А номинал / 90 А импульс): https://www.scribd.com/document/700173312/XT90 (проверено 2026-11-07)
 - TME XT90E-F (DC connector, 2 полюса, 500 В, рейтинг 30–40 А): https://www.tme.com/il/en/details/xt90e-f/dc-power-connectors/amass (проверено 2026-11-07)
-- Материалы: реальные данные/материалы/copper.md
+- Материалы: реальные данные/материалы/7440-50-8.md
 
 ## Используемые материалы
 
-- `copper` (форма: шины_и_заземление) → [`copper`](../../../../../материалы/copper.md)
+- `copper` (форма: шины_и_заземление) → [`copper`](../../../../../материалы/7440-50-8.md)
