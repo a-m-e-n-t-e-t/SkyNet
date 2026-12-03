@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-03 04:22:31 UTC
+> **Метка генерации:** 2026-12-03 04:23:32 UTC
 
 ## 1. Шаблоны → скрипты-потребители (правило R11)
 
@@ -18,7 +18,7 @@
 | `шаблоны/шаблон_изделия.md` | 2026-11-25 | 7 | 0 | — |
 | `шаблоны/шаблон_ии_улучшения.md` | 2026-11-27 | 7 | 0 | — |
 | `шаблоны/шаблон_исследовательской_группы.md` | 2026-11-25 | 7 | 0 | — |
-| `шаблоны/шаблон_материала.md` | 2026-12-03 | 8 | 8 | `konstanty.py`, `baza.py`, `check_cards.py`, `validate_templates.py`, `sync_materials.py`, `issue_trackers.py`, `lint_backlog.py`, `dependency_map.py` |
+| `шаблоны/шаблон_материала.md` | 2026-12-03 | 8 | 7 | `konstanty.py`, `baza.py`, `check_cards.py`, `validate_templates.py`, `issue_trackers.py`, `lint_backlog.py`, `dependency_map.py` |
 | `шаблоны/шаблон_модели.md` | 2026-12-02 | 7 | 0 | — |
 | `шаблоны/шаблон_произведения.md` | 2026-11-25 | 7 | 0 | — |
 | `шаблоны/шаблон_реализации_модели.md` | 2026-12-02 | 7 | 0 | — |
@@ -43,10 +43,10 @@
 |---|---|---|---|---|
 | `.github/workflows/ci.yml` | 2026-12-03 | 2 | 0 | — |
 | `.github/workflows/file-dependencies.yml` | 2026-12-03 | 2 | 0 | — |
-| `.github/workflows/issue-trackers.yml` | 2026-12-03 | 9 | 0 | — |
+| `.github/workflows/issue-trackers.yml` | 2026-12-03 | 9 | 1 | `sync_materials.py` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-03 | 5 | 0 | — |
 | `.github/workflows/lint-cards.yml` | 2026-12-03 | 4 | 0 | — |
-| `.github/workflows/update-lists.yml` | 2026-12-03 | 3 | 0 | — |
+| `.github/workflows/update-lists.yml` | 2026-12-03 | 3 | 1 | `sync_materials.py` |
 
 ## 3. Шаблоны → карточки зоны (правило R7)
 
