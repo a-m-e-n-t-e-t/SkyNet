@@ -109,7 +109,7 @@ id: izdelie_litii-tionilhloridnye_batarei
   технология: plazmennaya_aktivatsiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: polypropylene
+  - материал: 9003-07-0
     роль: обрабатываемый
 - часть: часть_litii-tionilhloridnye_batarei_case
   технология: ebw

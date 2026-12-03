@@ -97,7 +97,7 @@ id: izdelie_zubchataya_mufta
   материалы_для_процесса:
   - материал: fkm-silikon
     роль: уплотнительные кольца
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: прокладки фланцев
 - часть: часть_zubchataya_mufta_krepezh
   технология: goryachaya_shtampovka

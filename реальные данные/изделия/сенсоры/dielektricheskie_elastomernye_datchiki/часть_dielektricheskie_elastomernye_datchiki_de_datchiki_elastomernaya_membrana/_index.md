@@ -17,7 +17,7 @@ id: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_
   форма: предрастянутая плёнка
   доля_массы: 0.6
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
-  материал: silikon_20_30_shore_a
+  материал: 63394-02-5
   форма: литьевая плёнка
   доля_массы: 0.4
 scaling_type: количественный

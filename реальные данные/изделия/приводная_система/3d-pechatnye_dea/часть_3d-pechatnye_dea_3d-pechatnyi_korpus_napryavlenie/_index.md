@@ -14,7 +14,7 @@ id: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
 дочерние_части: []
 материалы_частей:
 - часть: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: FDM-деталь
   доля_массы: 0.7
 - часть: часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie
@@ -49,7 +49,7 @@ scaling_type: количественный
   технология: 3d_pechat_silikona
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: печатный корпус
   - материал: silikon_40_50_shore_a
     роль: эластомерные демпферы рамы

@@ -18,7 +18,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashc
   форма: плетёный чулок
   доля_массы: 0.5
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
-  материал: ptfe
+  материал: 9002-84-0
   форма: обмоточная лента
   доля_массы: 0.5
 scaling_type: количественный
@@ -51,7 +51,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: aramid
     роль: чулок/оплётка
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: лента
 масштабируемость:
   режим: фиксированная

@@ -88,7 +88,7 @@ id: izdelie_gr801_noel-v_risc-v
     обоснование_выбора: основной вариант материала batio3
     источник_обоснования: web_search
 - часть: часть_gr801_noel-v_risc-v_pcb
-  материал: poliimid
+  материал: 25036-53-7
   доля_массы: 0.65
   оптимальная_структура:
     вариант_id: pi-amorfnyi-plenka
@@ -122,7 +122,7 @@ id: izdelie_gr801_noel-v_risc-v
   суммарная_доля_массы: 0.011
   источники_частей:
   - часть_gr801_noel-v_risc-v_capacitors
-- материал: poliimid
+- материал: 25036-53-7
   суммарная_доля_массы: 0.65
   источники_частей:
   - часть_gr801_noel-v_risc-v_pcb
@@ -137,7 +137,7 @@ id: izdelie_gr801_noel-v_risc-v
   технология: anderfill
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: epoxy
+  - материал: 25068-38-6
     роль: обрабатываемый
 - часть: часть_gr801_noel-v_risc-v_crystal_osc
   технология: frezervanie_chpu
@@ -254,7 +254,7 @@ GR801 — радиационно-стойкий SoC Frontgrade Gaisler: одно
 - `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../../../материалы/silikon_40_50_shore_a.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 - `batio3` → [`batio3`](../../../материалы/12047-27-7.md)
-- `poliimid` → [`poliimid`](../../../материалы/poliimid.md)
+- `poliimid` → [`poliimid`](../../../материалы/25036-53-7.md)
 
 ## Принцип работы
 

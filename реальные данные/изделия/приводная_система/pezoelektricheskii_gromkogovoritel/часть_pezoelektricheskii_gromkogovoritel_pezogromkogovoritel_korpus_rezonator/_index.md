@@ -14,7 +14,7 @@ id: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rez
 дочерние_части: []
 материалы_частей:
 - часть: часть_pezoelektricheskii_gromkogovoritel_pezogromkogovoritel_korpus_rezonator
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: литьё под давлением
   доля_массы: 1.0
 scaling_type: количественный
@@ -46,7 +46,7 @@ scaling_type: количественный
   технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: корпус
 масштабируемость:
   режим: фиксированная

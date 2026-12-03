@@ -24,7 +24,7 @@ id: izdelie_ferritovye_klinya_na_kabelyah_sensorov
     обоснование_выбора: основной вариант материала nizn_ferrit
     источник_обоснования: web_search
 - часть: часть_ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_korpus_zashchelka
-  материал: neilon_6_66
+  материал: 32131-17-2
   форма: литьё под давлением
   доля_массы: 0.18
   оптимальная_структура:
@@ -37,7 +37,7 @@ id: izdelie_ferritovye_klinya_na_kabelyah_sensorov
   суммарная_доля_массы: 0.82
   источники_частей:
   - часть_ferritovye_klinya_na_kabelyah_sensorov_ferritovye_klinya_ferritovoe_koltso
-- материал: neilon_6_66
+- материал: 32131-17-2
   форма: литьё под давлением
   суммарная_доля_массы: 0.18
   источники_частей:
@@ -80,7 +80,7 @@ scaling_type: количественный
   технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: корпус
   - материал: spring_steel
     роль: пружинная скоба
@@ -106,7 +106,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `nizn_ferrit` (форма: спечённое кольцо) → [`nizn_ferrit`](../../../материалы/nizn_ferrit.md)
-- `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/neilon_6_66.md)
+- `neilon_6_66` (форма: литьё под давлением) → [`neilon_6_66`](../../../материалы/32131-17-2.md)
 
 ## Используемые технологии
 

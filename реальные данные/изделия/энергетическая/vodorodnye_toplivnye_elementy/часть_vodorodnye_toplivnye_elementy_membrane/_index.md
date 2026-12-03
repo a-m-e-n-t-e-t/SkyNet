@@ -13,7 +13,7 @@ id: часть_vodorodnye_toplivnye_elementy_membrane
 дочерние_части: []
 материалы_частей:
   - часть: часть_vodorodnye_toplivnye_elementy_membrane
-    материал: nafion
+    материал: 66796-30-3
     форма: PEM_мембрана_топливных_элементов
     доля_массы: 1.0
 
@@ -83,7 +83,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `nafion` (форма: PEM_мембрана_топливных_элементов) → [`nafion`](../../../../материалы/nafion.md)
+- `nafion` (форма: PEM_мембрана_топливных_элементов) → [`nafion`](../../../../материалы/66796-30-3.md)
 
 ## Источники
 
@@ -91,4 +91,4 @@ scaling_type: количественный
 - Canrud — Nafion Membrane Comparison: 115 vs 117 vs 211 vs 212 (σ≥0.10 S/cm, 183 µm, ASR): https://www.canrud.com/knowledge/testing-analysis/nafion-membrane-comparison-115-vs-117-vs-211-vs-212-202
 - SCI Materials Hub — Nafion N117 (183 µm, DMFC/PEM): http://en.scimaterials.cn/ProDetail.aspx?ProId=350
 - Lufrano et al., PMC7865616, 2021 — морфология мембран Nafion EW1100: https://pmc.ncbi.nlm.nih.gov/articles/PMC7865616
-- Материалы: реальные данные/материалы/nafion.md
+- Материалы: реальные данные/материалы/66796-30-3.md

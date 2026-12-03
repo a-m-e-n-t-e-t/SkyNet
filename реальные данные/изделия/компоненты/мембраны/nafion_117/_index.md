@@ -8,8 +8,8 @@ id: izdelie_nafion_117
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_nafion
-# legacy v9: канонический_id: material_nafion
+# legacy v9: canonical_inherits: material_66796-30-3
+# legacy v9: канонический_id: material_66796-30-3
 # legacy v9: класс: полимер
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:

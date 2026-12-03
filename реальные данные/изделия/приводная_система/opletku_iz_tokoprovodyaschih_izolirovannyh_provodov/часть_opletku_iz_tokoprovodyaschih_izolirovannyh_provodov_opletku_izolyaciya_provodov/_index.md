@@ -18,7 +18,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izoly
   форма: плёнки
   доля_массы: 0.5
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov
-  материал: ptfe
+  материал: 9002-84-0
   форма: экструзия
   доля_массы: 0.5
 scaling_type: количественный
@@ -52,7 +52,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: tedlar_pet
     роль: плёночная изоляция
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: термостойкая изоляция
 масштабируемость:
   режим: фиксированная

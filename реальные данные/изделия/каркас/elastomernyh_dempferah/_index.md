@@ -91,7 +91,7 @@ scaling_type: количественный
     роль: EPDM-эластомер
   - материал: silikon_40_50_shore_a
     роль: силиконовый эластомер
-  - материал: poliuretan
+  - материал: 9009-54-5
     роль: ПУ-эластомер (демпферы)
 - часть: часть_elastomernyh_dempferah_metallicheskie_armatury
   технология: goryachaya_shtampovka

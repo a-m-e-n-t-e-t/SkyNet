@@ -28,7 +28,7 @@ id: izdelie_brainchip_akida_2
     обоснование_выбора: основной вариант материала si
     источник_обоснования: web_search
 - часть: часть_brainchip_akida_2_substrate
-  материал: ptfe
+  материал: 9002-84-0
   доля_массы: 0.0297
   оптимальная_структура:
     вариант_id: ptfe-sintered
@@ -77,7 +77,7 @@ id: izdelie_brainchip_akida_2
   суммарная_доля_массы: 0.0057
   источники_частей:
   - часть_brainchip_akida_2_die
-- материал: ptfe
+- материал: 9002-84-0
   суммарная_доля_массы: 0.0297
   источники_частей:
   - часть_brainchip_akida_2_substrate
@@ -112,7 +112,7 @@ id: izdelie_brainchip_akida_2
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ptfe
+  - материал: 9002-84-0
     роль: обрабатываемый
 - часть: часть_brainchip_akida_2_pins_balls
   технология: smd_montazh_oplavleniem
@@ -230,7 +230,7 @@ BrainChip Akida 2
 ## Используемые материалы
 
 - `si` → [`si`](../../../материалы/7440-21-3.md)
-- `ptfe` → [`ptfe`](../../../материалы/ptfe.md)
+- `ptfe` → [`ptfe`](../../../материалы/9002-84-0.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../../../материалы/splav_sn-pb.md)
 - `copper` → [`copper`](../../../материалы/7440-50-8.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../../../материалы/epoksid_epon_828_teta.md)

@@ -62,7 +62,7 @@ id: izdelie_superkondensatory
 
 **Материалы:**
 - `activated_carbon` → [activated_carbon](../../../../../реальные данные/материалы/7440-44-0.md)
-- `cellulose` → [cellulose](../../../../../реальные данные/материалы/cellulose.md)
+- `cellulose` → [cellulose](../../../../../реальные данные/материалы/9004-34-6.md)
 - `acetonitrile_teabf4` → [acetonitrile_teabf4](../../../../../реальные данные/материалы/acetonitrile_teabf4.md)
 - `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 - `al_6061-t6` → [al_6061-t6](../../../../../реальные данные/материалы/al_6061-t6.md)

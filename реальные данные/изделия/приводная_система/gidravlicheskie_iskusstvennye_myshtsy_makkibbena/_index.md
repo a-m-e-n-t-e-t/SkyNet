@@ -53,7 +53,7 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
   материалы_для_процесса:
   - материал: aramid
     роль: плетёные волокна
-  - материал: neilon_6_66
+  - материал: 32131-17-2
     роль: плетёные волокна
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
   технология: frezervanie_chpu
