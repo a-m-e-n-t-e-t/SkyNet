@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - TPV emitter/cell thermal management: ARPA-E PSI high-temperature TPV program: https://arpa-e.energy.gov/sites/default/files/migrated/Joel%20Hensley%20%28PSI%29.pdf (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

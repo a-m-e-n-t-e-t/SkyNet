@@ -81,3 +81,5 @@ scaling_type: количественный
 
 - DOE Tritium Focus Group — City Labs NanoTritium betavoltaic: форм-фактор DIP, напряжения 0.8/1.6/2.4 В, ток ~50–350 нА: https://www.energy.gov/sites/prod/files/2015/08/f26/Cabauy%20Tritium%20Focus%20Group%20Presentation.pdf (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

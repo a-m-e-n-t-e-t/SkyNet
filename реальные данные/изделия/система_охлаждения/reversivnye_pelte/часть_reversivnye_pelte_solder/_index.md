@@ -94,3 +94,5 @@ scaling_type: количественный
 - Ferrotec 9500/127/120 B — геометрия модуля-представителя 39.7×39.7×3.45 мм, 127 пар: https://thermal.ferrotec.com/products/peltier-thermoelectric-cooler-modules/9500_127_120-b
 - Arrow Electronics, «Peltier Modules Ideal for Cooling» — паяные соединения arcTEC из высокотемпературного SbSn: https://www.arrow.com/en/resources/articles/2022/04/peltier-modules-ideal-for-cooling-applications.html
 - Electronics Weekly, «Stay cool with Peltier modules» — паяный слой между медным интерконнектом и керамической подложкой: https://www.electronicsweekly.com/news/stay-cool-peltier-modules-2017-11
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

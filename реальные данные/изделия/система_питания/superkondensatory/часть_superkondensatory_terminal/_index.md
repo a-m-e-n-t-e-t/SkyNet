@@ -87,3 +87,5 @@ scaling_type: количественный
 - Maxwell Technologies, Datasheet 2.7V 3000F Cell BCAP3000 P270 K04/K05 (2024): threaded terminals, 210 A continuous, ESR ≤ 0.29 мОм: https://maxwell.com/wp-content/uploads/2024/07/3003279-EN.3_DS_2.7V-3000F-Cell-BCAP3000-P270_20240704.pdf (проверено 2026-11-06)
 - Maxwell Technologies, K2 Series Datasheet 2.7V 650–3000F (2014): «Threaded terminals or laser-weldable posts»: https://uploadcdn.oneyac.com/attachments/files/brand_pdf/maxwelltechnologies/K2Series_DS_1015370_5_20141104.pdf
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

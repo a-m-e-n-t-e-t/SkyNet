@@ -97,3 +97,5 @@ scaling_type: количественный
 - https://www.pcworld.com/article/539928/intel-debuts-its-next-gen-brain-chip-loihi-2.html
 - https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-2-intel
 - https://open-neuromorphic.org/neuromorphic-computing/hardware/loihi-intel
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

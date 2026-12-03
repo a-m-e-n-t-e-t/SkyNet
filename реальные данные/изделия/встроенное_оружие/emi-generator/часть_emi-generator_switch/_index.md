@@ -80,3 +80,5 @@ scaling_type: количественный
 
 - Sandia Field-Distortion Air-Insulated Switches (OSTI 1456755, 2017): envelope 35x16x16 cm, gap 0.953-1.143 cm, W-Cu CW75 3.59 uOhm-cm; масса 10 kg (canon): https://www.osti.gov/servlets/purl/1456755 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

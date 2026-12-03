@@ -91,3 +91,5 @@ eMMC подключён к SoC шиной HS400 (до 400 МБ/с) и служи
 - Samsung eMMC 5.1 (Package 11.5×13×0.8 мм, 153 FBGA, до 256 ГБ): https://semiconductor.samsung.com/estorage/emmc/
 - Samsung KLM8G1GETF-B041 (153-FBGA 11.5×13×0.8, HS400): https://semiconductor.samsung.com/estorage/emmc/
 - NVIDIA Jetson Orin Nano (64 ГБ eMMC в конфигурации 8 GB): https://developer.nvidia.com/embedded/jetson-orin
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

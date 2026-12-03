@@ -99,3 +99,5 @@ scaling_type: количественный
 
 - DNK Power — 18650 Battery Pack Calculator (P = V×Ah, 3.7 В номинал): https://www.dnkpower.com/18650-battery-pack-calculator (обращение 2026-11-07)
 - Abdellattif et al., 2025 — Electrochemical-thermal modeling of NMC811 (ohmic + активационные + концентрационные + энтропные источники тепла): https://www.sciencedirect.com/science/article/pii/S1452398125002512 (обращение 2026-11-07)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -99,3 +99,5 @@ scaling_type: количественный
 - Electracool — конструкция TEC: две керамические подложки + Bi₂Te₃-дайсы, alumina как стандарт: https://www.electracool.com/moduleworking.htm
 - MSE Supplies — 96% Al₂O₃ подложка: плотность 3.7 г/см³, толщина 1.0 мм, теплопроводность 21.8 Вт/м·К: https://www.msesupplies.com/products/mse-pro-96-alumina-al-sub-2-sub-o-3-sub-ceramic-substrate-190-5mm-x-139-7mm
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -78,3 +78,5 @@ scaling_type: количественный
 
 - Spectral control in solar TPV system: Bhatt et al., Solar Energy 2020 (InGaAsSb 0.55 eV, 1285 K): https://www.sciencedirect.com/science/article/abs/pii/S0038092X20300372 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

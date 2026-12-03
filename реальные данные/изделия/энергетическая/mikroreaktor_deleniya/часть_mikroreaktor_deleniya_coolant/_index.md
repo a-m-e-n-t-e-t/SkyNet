@@ -89,3 +89,5 @@ scaling_type: количественный
 - Power Engineering (2026): zero-power criticality eVinci, sodium heat pipes, TRISO, graphite core: https://www.power-eng.com/nuclear/smrs/westinghouse-achieves-zero-power-criticality-with-its-evinci-microreactor
 - NRC ML23053A351, eVinci Microreactor Overview (2023): нет насосов и форсированного теплоносителя: https://www.nrc.gov/docs/ML2305/ML23053A351.pdf
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

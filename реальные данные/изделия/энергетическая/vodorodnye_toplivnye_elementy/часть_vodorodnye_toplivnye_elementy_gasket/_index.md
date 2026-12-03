@@ -86,3 +86,5 @@ scaling_type: количественный
 - Wei et al., MDPI World Electr. Veh. J. 15(8):358, 2024 — A Review of Sealing Systems for PEMFC: https://www.mdpi.com/2032-6653/15/8/358
 - Fuel Cell Store — Fuel Cell Gaskets, Spacers, and End Plates (компрессия стека): https://www.fuelcellstore.com/fuel-cell-gaskets-spacers-and-end-plates
 - Материалы: реальные данные/материалы/fkm-silikon.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

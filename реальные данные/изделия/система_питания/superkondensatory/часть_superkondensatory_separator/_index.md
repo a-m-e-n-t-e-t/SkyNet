@@ -91,3 +91,5 @@ scaling_type: количественный
 - Wang X. et al., Nanomaterials Letters (2025): целлюлозные сепараторы, пористость 70.2 %, удержание электролита 329 %: https://www.nmlett.org/index.php/nml/article/download/1938/3546
 - Maxwell Technologies, BCAP3000 datasheet (конструкция ячейки K2): https://maxwell.com/wp-content/uploads/2024/07/3003279-EN.3_DS_2.7V-3000F-Cell-BCAP3000-P270_20240704.pdf
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

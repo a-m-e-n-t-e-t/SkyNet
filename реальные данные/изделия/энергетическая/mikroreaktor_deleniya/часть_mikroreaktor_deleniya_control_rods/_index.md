@@ -97,3 +97,5 @@ scaling_type: количественный
 - Kennard M.W. (Westinghouse), OSTI 20045869 (2000): https://www.osti.gov/etdeweb/servlets/purl/20045869 — реакция B-10(n,α)Li-7 с выделением He и Li в B₄C-стержнях
 - Goodfellow, «Boron Carbide — Hot-Pressed»: https://www.goodfellow.com/global/resources/boron-carbide-hot-pressed-b4c-material-information — плотность 2.52 г/см³
 - Материалы: реальные данные/материалы/ (b4c.md)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -89,3 +89,5 @@ scaling_type: количественный
 
 - Ferrotec 9500/127/120 B (127 couples, 39.7×39.7×3.45 мм, Imax 12 А, ΔTmax 72 °C, Qcmax 114 Вт): https://thermal.ferrotec.com/products/peltier-thermoelectric-cooler-modules/9500_127_120-b
 - TE Technology/ElectraCOOL, «How A Thermoelectric Cooler Works» (пары Bi₂Te₃ dice: электрически последовательно, термически параллельно): https://www.electracool.com/moduleworking.htm
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

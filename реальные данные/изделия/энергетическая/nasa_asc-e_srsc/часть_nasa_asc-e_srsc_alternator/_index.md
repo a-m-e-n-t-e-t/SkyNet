@@ -98,3 +98,5 @@ scaling_type: количественный
 - NASA NTRS — Advanced Stirling Convertor (ASC) Technology Maturation (NASA/ TM, программа ASC-E): https://ntrs.nasa.gov/api/citations/20160010442/downloads/20160010442.pdf
 - Канон: декомпозиция `izdelie_nasa_asc-e_srsc` (web search 2026-11-03; 80 Вт эл., 250 Вт тепла, КПД 38%, T_нагрева 850°C)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

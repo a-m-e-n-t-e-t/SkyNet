@@ -85,3 +85,5 @@ scaling_type: количественный
 - US6518508B2, Lead frame for semiconductor package (Cu/Cu-alloy base + Ni барьер + Ag/Au покрытие): https://patents.google.com/patent/US6518508B2/en
 - Diodes Inc., TO-247 package outline (выводы, фланец): https://www.diodes.com/assets/Package-Files/TO247-Type-WH.pdf
 - Infineon, TO-247PLUS application note (структура рамки): https://www.infineon.com/assets/row/public/documents/24/42/infineon-discrete-igbt-in-to-247plus-an-en.pdf
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -87,3 +87,5 @@ scaling_type: количественный
 - City Labs, NanoTritium™ packages (28-Pin CERDIP, LCC 44/68; -55…+150 °C): https://citylabs.net/products
 - Wikipedia, NanoTritium batteries (NRC General License, ток 150 нА/см²): https://en.wikipedia.org/wiki/NanoTritium_batteries
 - City Labs medical page (герметичная твердотельная конструкция): https://citylabs.net/nanotritium-batteries/medical-device-power-solutions
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

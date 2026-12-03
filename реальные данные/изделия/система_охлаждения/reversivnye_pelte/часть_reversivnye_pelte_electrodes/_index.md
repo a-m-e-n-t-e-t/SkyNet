@@ -98,3 +98,5 @@ scaling_type: количественный
 - ElectraCOOL TE Module Specifications — типоразмер ветви 1.4 мм в обозначении TM 127-1.4-8.5: https://www.electracool.com/modulespecs.htm
 - DigiKey, «Peltier Modules for Thermoelectric Cooling» — припой BiSn 138°C vs SbSn 235°C, термоусталость пайки электродов: https://www.digikey.com/en/articles/choosing-using-advanced-peltier-modules-thermoelectric-cooling
 - European Thermodynamics ETH-127-14-15 — ветви 1.4×1.4×1.5 мм, модуль 40×40×3.8 мм: https://europeanthermodynamics.com/product/peltier-127-couple-1-4x1-4x1-5mm-high-temp-silicone-sealed-h1-40x40mm/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

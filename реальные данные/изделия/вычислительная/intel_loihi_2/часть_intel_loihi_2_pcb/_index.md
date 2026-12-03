@@ -87,3 +87,5 @@ Multilayer PCB с signal, power и ground layers.
 
 - HPCwire 2022 — Kapoho Point: ~3 inch square, 4x Loihi 2 chips: https://www.hpcwire.com/aiwire/2022/09/28/intel-labs-launches-loihi-2-based-kapoho-point-board (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

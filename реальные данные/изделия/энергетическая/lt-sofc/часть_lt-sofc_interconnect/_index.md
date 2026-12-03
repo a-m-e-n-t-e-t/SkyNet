@@ -80,3 +80,5 @@ scaling_type: количественный
 
 - VDM Metals Material Data Sheet No. 4146 Rev. 01 (2022): Crofer 22 APU — 7.7 g/cm3, CTE 10.3–12.7e-6/K, 900 C SOFC service, sheets from 0.25 mm: https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

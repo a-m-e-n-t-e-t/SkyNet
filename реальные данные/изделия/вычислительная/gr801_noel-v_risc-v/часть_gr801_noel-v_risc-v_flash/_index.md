@@ -78,3 +78,5 @@ QSPI NOR флеш кодового хранилища NOEL-V RISC-V в корп�
 
 - DigiKey — NOR Flash IS25xP: WSON 0.75 мм × 6×8 мм: https://www.digikey.com/en/articles/reliable-high-density-flash-memory-enables-fast-boot-for-embedded-industrial-and-automotive-systems (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

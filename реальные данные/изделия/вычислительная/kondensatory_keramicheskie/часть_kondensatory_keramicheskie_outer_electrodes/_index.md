@@ -88,3 +88,5 @@ scaling_type: количественный
 
 - DOEEET: MLCC manufacturing process — BME-терминация: базовый слой Cu, Ni-барьер 1–3 мкм, Sn-покрытие 3–10 мкм: https://www.doeeet.com/content/eee-components/passive-components/mlcc-manufacturing-process (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

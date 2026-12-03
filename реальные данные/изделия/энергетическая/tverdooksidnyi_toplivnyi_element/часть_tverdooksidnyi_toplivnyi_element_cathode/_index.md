@@ -89,3 +89,5 @@ scaling_type: количественный
 - Materials (Basel) 2022, 15(2):642 — La0.8Sr0.2MnO3-δ: 190 S/см (650 °C), 230 S/см (900 °C), ТКЛР 11.1e-6 (300–1270 K): https://pmc.ncbi.nlm.nih.gov/articles/PMC8779859
 - Ji et al., Solid State Ionics 2005 — теоретическая плотность LSM 6.57 г/см³: https://www.sciencedirect.com/science/article/abs/pii/S016727380400894X
 - Материал: [`lsm_cathode.md`](../../../../материалы/lsm_cathode.md)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

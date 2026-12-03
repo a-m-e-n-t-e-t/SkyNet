@@ -84,3 +84,5 @@ YBCO-блок — статор магнитного подвеса: после �
 - Deng Z. et al. (2015), «Effect of anisotropic magnetization on the rotational loss in YBCO bulk» — эдди-потери от неоднородного поля (обращение 2026-11-08)
 - Канон: декомпозиция `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

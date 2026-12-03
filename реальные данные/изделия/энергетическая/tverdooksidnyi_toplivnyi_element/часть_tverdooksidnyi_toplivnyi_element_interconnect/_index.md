@@ -88,3 +88,5 @@ scaling_type: количественный
 
 - VDM Metals — Crofer 22 APU datasheet (состав, шкала (Mn,Cr)₃O₄, КТР, механика, ASTM A240 от 0.25 мм): https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf
 - Материал: [`crofer_22_apu.md`](../../../../материалы/crofer_22_apu.md)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

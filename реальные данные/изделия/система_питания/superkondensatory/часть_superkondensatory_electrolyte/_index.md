@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - 1M TEABF4 in acetonitrile EDLC electrolyte, 55–60 mS/cm: Ascent Petrochem (CAS 429-06-1): https://www.ascent-petrochem.com/products/specialty-chemicals/conventional-electrolyte-for-edlc-cas-429-06-1.html (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

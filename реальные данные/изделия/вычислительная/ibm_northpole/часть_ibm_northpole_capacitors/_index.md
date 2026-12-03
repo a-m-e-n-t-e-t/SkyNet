@@ -83,3 +83,5 @@ NorthPole выполняет большие матричные операции 
 
 - Murata GRM21BR61E106KA73L (0805, 10 мкФ, X5R, 2.0×1.25×0.9 мм): https://www.murata.com/en-global/products/productdetail?partno=GRM21BR61E106KA73L
 - IBM NorthPole (22 млрд транзисторов, 4640 TOPS): https://research.ibm.com/blog/northpole-ai-chip
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -88,3 +88,5 @@ Cu-терминационный слой MLCC 0805: непрерывная пл�
 
 - TDK Tech Library: стандартная терминация MLCC — базовые электроды Cu с двухслойным Ni-Sn покрытием: https://www.tdk-electronics.tdk.com/en/374108/tech-library/articles/products-technologies/products-technologies/tdk-expands-mlcc-lineup-with-new-state-of-the-art-low-resistance-soft-termination-types/3181946 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

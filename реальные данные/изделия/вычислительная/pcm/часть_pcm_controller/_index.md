@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - TechInsights teardown 3D XPoint (2017): слои памяти между metal 4 и metal 5, PCM-элемент с OTS-селектором на каждой пересечении: https://www.techinsights.com/blog/intel-3d-xpoint-memory-die-removed-intel-optanetm-pcm-phase-change-memory (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

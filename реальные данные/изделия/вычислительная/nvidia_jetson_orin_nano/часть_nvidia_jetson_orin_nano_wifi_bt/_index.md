@@ -99,3 +99,5 @@ RTL8822CE — однокристальный Wi-Fi/Bluetooth SoC: радиотр
 - Waveshare, Wireless-RTL8822CE — спецификация модуля 802.11ac 867 Мбит/с + BT 5.0, M.2: https://files.waveshare.com/wiki/Wireless-RTL8822CE/Wireless-RTL8822CE.pdf
 - NVIDIA, Jetson Orin Nano Developer Kit — слот M.2 Key-E с беспроводным модулем (RTL8822CE): https://developer.nvidia.com/embedded/learn/get-started-jetson-orin-nano-devkit
 - Realtek RTL8822CE-CG — Wi-Fi 5 / BT 5.0 combo SoC, PCIe + USB 2.0: https://www.realtek.com/Product/Index?id=4005
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

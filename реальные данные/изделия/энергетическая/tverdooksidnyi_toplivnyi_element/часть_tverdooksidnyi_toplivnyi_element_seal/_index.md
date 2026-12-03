@@ -89,3 +89,5 @@ scaling_type: количественный
 - MDPI Ceramics 5(4):47 — стеклокерамические герметики SOFC, Schott 394 (ТКЛР 8.6e-6, ~950 °C): https://www.mdpi.com/2571-6131/5/4/47
 - IntechOpen — Seal Glass for SOFC (BCABS+ZrO2: ресурс 40 000 ч, изоляция 4 МОм·см): https://www.intechopen.com/chapters/59633
 - Материал: [`glass_ceramic_bcas.md`](../../../../материалы/glass_ceramic_bcas.md)
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

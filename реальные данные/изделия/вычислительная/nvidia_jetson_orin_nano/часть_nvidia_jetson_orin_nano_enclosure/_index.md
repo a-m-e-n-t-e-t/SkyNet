@@ -85,3 +85,5 @@ Aerospace-grade titanium, герметичный корпус с терморе�
 - NVIDIA Jetson Orin Nano (корпус devkit ~110×90×55) — https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/ (обращение 2026-11-05)
 - Канон: декомпозиция `izdelie_nvidia_jetson_orin_nano` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

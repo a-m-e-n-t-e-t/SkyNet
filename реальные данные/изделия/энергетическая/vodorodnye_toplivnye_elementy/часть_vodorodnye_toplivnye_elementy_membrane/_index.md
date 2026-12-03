@@ -92,3 +92,5 @@ scaling_type: количественный
 - SCI Materials Hub — Nafion N117 (183 µm, DMFC/PEM): http://en.scimaterials.cn/ProDetail.aspx?ProId=350
 - Lufrano et al., PMC7865616, 2021 — морфология мембран Nafion EW1100: https://pmc.ncbi.nlm.nih.gov/articles/PMC7865616
 - Материалы: реальные данные/материалы/66796-30-3.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

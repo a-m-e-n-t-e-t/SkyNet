@@ -83,3 +83,5 @@ scaling_type: количественный
 
 - Samsung CL31A106KAHNNNE (1206, 10 µF, 25 V, X5R): SOS electronic listing: https://www.soselectronic.com/en-gb/products/samsung/k1206-10uf-x5r-25v-10-cl31a106kahnnne-309176 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

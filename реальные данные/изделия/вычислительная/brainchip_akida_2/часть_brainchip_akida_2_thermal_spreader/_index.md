@@ -88,3 +88,5 @@ Akida 2 — edge-SoC с энергопотреблением порядка ед
 
 - https://brainchip.com/ip
 - BrainChip, Akida 2 IP (1/2/4/8-бит, on-chip learning): https://brainchip.com/ip
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

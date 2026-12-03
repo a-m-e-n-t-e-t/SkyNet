@@ -108,3 +108,5 @@ scaling_type: количественный
   22–34 VDC, 2 GPHS, 488–512 Wt, 102 Гц — https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf (проверено 2026-11-07)
 - Wikipedia ASRG — 130 We, 32 кг, 76×46×39 см; ResearchGate Chan/Wong — конвертор ASC класса 75 We ≈1.3 кг, линейный альтернатор движущегося магнита: https://en.wikipedia.org/wiki/Advanced_Stirling_radioisotope_generator (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

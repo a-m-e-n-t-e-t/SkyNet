@@ -87,3 +87,5 @@ PP-слой (внутренний) плавится при ~160 °C и терм�
 - Tmax: 113 µm Thickness Aluminium Laminated Film for Pouch Cell Case (структура PA 25/Al 40/PP 40 мкм): https://www.tmaxcn.com/113-um-thickness-aluminium-laminated-pe-film-for-pouch-cell-case_p944.html (проверено 2026-11-08)
 - MSE Supplies: MSE PRO Aluminum Laminated Film for Pouch Cell Case, 480 mm Wide: https://www.msesupplies.com/products/mse-pro-aluminum-laminated-film-for-pouch-cell-case-480-mm-wide (проверено 2026-11-08)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

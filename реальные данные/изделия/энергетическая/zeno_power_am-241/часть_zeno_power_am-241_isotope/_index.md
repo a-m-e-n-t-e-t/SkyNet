@@ -100,3 +100,5 @@ Am-241 испытывает α-распад: ²⁴¹Am → ²³⁷Np + α (5.486
 - https://www.zenopower.com/announcements/zeno-power-and-orano-unlock-americium-241-supply — поставка Am-241 с Orano La Hague
 - Декомпозиция: `izdelie_zeno_power_am-241` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -90,3 +90,5 @@ scaling_type: количественный
 - PV-Tech, «Oxford PV unveils record 26.9% perovskite tandem module» (2024-06-19, 60-cell residential module с Sunmaxx): https://www.pv-tech.org/oxford-pv-unveils-record-26-9-perovskite-tandem-module (обращение 2026-11-08)
 - Oxford PV Technology: перовскитный верхний слой наносится на кремниевую тыловую ячейку; на производстве в Бранденбурге используется кремний HJT (гетеропереход): https://www.oxfordpv.com/technology (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

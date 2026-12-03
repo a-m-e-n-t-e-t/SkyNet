@@ -95,3 +95,5 @@ Cast resin (заливка): EPON 828 смешивается с отвердит
 - TDS EPON Resin 828 (Westlake Epoxy): https://www.westlakeepoxy.com/sites/default/files/downloads/gfqy40X24W.pdf
 - Свойства EPON 828 (Nagase, страница продукта): https://www.nagase.com/us/en/products/epon-resin-828
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

@@ -101,3 +101,5 @@ Transfer molding / заливка: жидкая система Epon 828 + ТЭТ
 - Jeyranpour et al., J. Mol. Graph. Model. (2015): расчётная Tg DGEBA/TETA 385–395 K — https://www.sciencedirect.com/science/article/abs/pii/S1093326315300553
 - Канон: декомпозиция `izdelie_brainchip_akida_2` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

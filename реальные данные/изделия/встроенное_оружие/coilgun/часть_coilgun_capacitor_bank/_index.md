@@ -96,3 +96,5 @@ scaling_type: количественный
 - TDK/EPCOS B43456/B43458 — Capacitors with screw terminals (габариты и масса Ø76×136 класса): https://www.tdk-electronics.tdk.com/inf/20/30/db/aec/B43742_B43762.pdf
 - WEET WEF 4700uF 450V Screw Terminal 105°C 2000h (CD136, ресурс при 105 °C): https://www.weetcapacitor.com/post/WEET-WEF-4700uF-450V-Screw-Terminal-105C-2000-Hours-CD136-Aluminum-Electrolytic-
 - Материалы: реальные данные/материалы/al_6061-t6.md
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

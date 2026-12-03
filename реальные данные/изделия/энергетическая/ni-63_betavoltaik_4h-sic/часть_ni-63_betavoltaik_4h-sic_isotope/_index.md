@@ -82,3 +82,5 @@ scaling_type: количественный
 - Spencer M.G. et al., «High-power direct energy conversion by nuclear batteries», Appl. Phys. Rev. 6, 031305 (2019) — ⁶³Ni: T½ 100.2 г, Eβ ср. 17.42 кэВ: https://pubs.aip.org/aip/apr/article/6/3/031305/123870
 - Wang Y. et al., Innovation (2025) — удельная мощность распада ⁶³Ni 5.80 мВт/г: https://www.the-innovation.org/article/doi/10.59717/j.xinn-energy.2025.100079
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

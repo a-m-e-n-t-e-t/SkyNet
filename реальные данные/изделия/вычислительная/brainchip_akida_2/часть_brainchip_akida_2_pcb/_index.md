@@ -87,3 +87,5 @@ Multilayer PCB с signal, power и ground layers.
 
 - BrainChip Shop — AKD1000 PCIe: 40x76x5.3 mm, 15 g excl. bracket: https://shop.brainchipinc.com/products/akida%E2%84%A2-development-kit-pcie-board (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

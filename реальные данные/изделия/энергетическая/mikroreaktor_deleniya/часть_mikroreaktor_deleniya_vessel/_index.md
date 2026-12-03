@@ -89,3 +89,5 @@ scaling_type: количественный
 - IAEA ARIS, eVinci (2024): заводская fabrication, реактор в транспортном контейнере: https://aris.iaea.org/
 - OSTI 1973137, Critical Review of Heat Pipe Experiments in Nuclear Applications (2022): sodium heat pipes eVinci: https://www.osti.gov/servlets/purl/1973137
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

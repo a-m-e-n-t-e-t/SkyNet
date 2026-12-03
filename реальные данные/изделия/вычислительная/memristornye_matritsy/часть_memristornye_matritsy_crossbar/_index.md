@@ -101,3 +101,5 @@ scaling_type: количественный
 
 - Frontiers in Nanotechnology — TCAD HfO2 memristor: HfOx 5 нм, ширина 40 нм, Ti/TiN: https://www.frontiersin.org/journals/nanotechnology/articles/10.3389/fnano.2021.734121/full (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

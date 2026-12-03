@@ -88,3 +88,5 @@ scaling_type: количественный
 - Badarloo B. et al. (2022): Gamma Radiation Transmission of heavyweight concrete with barite aggregates: https://pmc.ncbi.nlm.nih.gov/articles/PMC8953443
 - NRC ML25084A173, Heat Pipe Microreactor SCALE & MELCOR (2025): модель внешней защиты ядра (30 см стали): https://www.nrc.gov/docs/ML2508/ML25084A173.pdf
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

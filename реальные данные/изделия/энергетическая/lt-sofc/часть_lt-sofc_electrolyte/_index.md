@@ -84,3 +84,5 @@ scaling_type: количественный
 
 - Elcogen elcoCell ASC-300C/ASC-400B datasheet (YSZ electrolyte 3–6 µm, 120×120 mm, 600–750 °C); Ceres Power Steel Cell CGO 450–630 °C: https://elcogen.com/product/elcocell (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

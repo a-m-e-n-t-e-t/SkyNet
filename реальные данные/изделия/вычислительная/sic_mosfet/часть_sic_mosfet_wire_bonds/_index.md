@@ -79,3 +79,5 @@ scaling_type: количественный
 
 - bond-iq Publication 007: heavy Al wire bonds для MOSFET — материалы Al-H11/Al-CR/AlX, диаметры 125/300/400 мкм; Inseto: large-diameter Al wire 125–500 мкм: https://www.bond-iq.de/blog-publications/publication-007 (проверено 2026-11-05)
 - Материалы: реальные данные/материалы/
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

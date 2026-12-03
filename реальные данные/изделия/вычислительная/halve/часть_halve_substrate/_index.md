@@ -86,3 +86,5 @@ scaling_type: количественный
 
 - https://www.nextpcb.com/blog/ic-substrate
 - IPCB, BGA IC Substrate Board (жёсткие IC-подложки: эпоксид/BT/ABF, КТР 13–17 ppm/°C): https://www.ipcb.com/ic-substrate/680.html
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
