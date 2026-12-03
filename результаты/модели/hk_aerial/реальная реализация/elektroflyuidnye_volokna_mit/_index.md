@@ -58,7 +58,7 @@ id: izdelie_elektroflyuidnye_volokna_mit
 - (не указаны)
 
 **Материалы:**
-- `ionnaya_zhidkost_emim_tfsi` → [ionnaya_zhidkost_emim_tfsi](../../../../../реальные данные/материалы/ionnaya_zhidkost_emim_tfsi.md)
+- `ionnaya_zhidkost_emim_tfsi` → [ionnaya_zhidkost_emim_tfsi](../../../../../реальные данные/материалы/174899-82-2.md)
 - `aluminum` → [aluminum](../../../../../реальные данные/материалы/7429-90-5.md)
 
 ## Расчёт параметров
