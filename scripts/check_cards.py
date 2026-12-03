@@ -38,6 +38,7 @@
 Ошибки (автоисправить нельзя — нужен человек, exit 1):
   • структура: строка 1 ≠ «---»; «---» не ровно 2; «---» в Markdown-теле; YAML не парсится;
   • обязательные поля: id; тип по зоне; метаданные.{версия_схемы, источник, создано, обновлено};
+    материалы v10.3: cas (номер CAS N-N-N или null с причиной);
   • незаменённые плейсхолдеры «<…>» в значениях front matter; маркеры TBD/FIXME/XXX (§24.2);
   • даты не в формате ГГГГ-ММ-ДД; enum-поля вне допустимых значений;
   • v6: конструкция {min, max, nominal}; v10.1: структурные_варианты; v11: основные (технология/
@@ -88,6 +89,10 @@ RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 RE_DATE_FIELD = re.compile(
     r"^(\s*(?:создано|обновлено|проверено|дата)\s*:\s*)(\S[^#]*?)(\s*(?:#.*)?)$")
 RE_TODO = re.compile(r"\b(TBD|FIXME|XXX)\b")
+# v10.3 (шаблон изменён 2026-12-03): cas — номер CAS формата N-N-N или
+# null с причиной в комментарии (аудит зоны 2026-12-03: 94 номера /
+# 156 null с причиной — 0 проблем)
+RE_CAS = re.compile(r"^\d{2,7}-\d{2}-\d$")
 
 
 def ne_zapolnyaetsya_po_prichine(val) -> bool:
@@ -401,6 +406,17 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
 
     # ── типоспецифичные правила (v10.1 / v11 / §12.7) ──
     if kind == "материал":
+        # v10.3 (директива шаблона 2026-12-03): cas обязателен — номер CAS
+        # (формат N-N-N) или null с причиной; id = material_<cas|имя>
+        if "cas" not in data:
+            errors.append(f"{tag}: у материала нет поля «cas» (v10.3 — номер "
+                          "CAS или null с причиной)")
+        else:
+            cas_v = data.get("cas")
+            if cas_v is not None \
+                    and not RE_CAS.match(str(cas_v).strip().strip("'\"")):
+                errors.append(f"{tag}: cas = {cas_v!r} — не формат CAS "
+                              "N-N-N (v10.3)")
         if str(data.get("класс")) not in KLASSY_MATERIALOV:
             errors.append(f"{tag}: класс = {data.get('класс')!r} вне enum "
                           f"({'|'.join(KLASSY_MATERIALOV)})")
