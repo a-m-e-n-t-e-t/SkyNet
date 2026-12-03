@@ -53,7 +53,7 @@ BASE = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else \
 CARD_TEMPLATES = set(SHABLONY_KART)
 
 # enum-списки шаблонов списков — из konstanty.py (единый источник;
-# сверка «шаблон ↔ генератор ↔ линтер» — Трекер 6 §4)
+# сверка «шаблон ↔ генератор ↔ линтер» — Трекер 6 §6)
 from konstanty import (  # noqa: E402
     KATEGORII_PROIZVEDENII,
     KATEGORII_STANDARTOV,

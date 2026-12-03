@@ -150,3 +150,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: bash scripts/sync_dependency_issues.sh "$RUNNER_TEMP/deps"
+
+# R12 (2026-12-03, линия следования): пересмотрен вместе с
+# scripts/dependency_map.py — добавлены карты звеньев линии следования
+# Трекера 6 (issue_trackers.py): SHABLON_ALGORITM (шаблоны ↔ алгоритмы,
+# звено 1) и ALGORITM_SKRIPTY (алгоритмы ↔ скрипты, звено 2) — оба звена
+# проверяются в обоих направлениях; правила задач R1–R12 этого воркфлоу
+# не изменились (звенья — сводная отчётность Трекера 6 §1/§2, задачами
+# не дублируются). Режимы, аргументы и path-фильтры без изменений.
