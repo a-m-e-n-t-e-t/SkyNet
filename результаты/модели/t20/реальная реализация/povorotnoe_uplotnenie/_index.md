@@ -53,7 +53,7 @@ id: izdelie_povorotnoe_uplotnenie
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_povorotnoe_uplotnenie` → [_index](../../../../../реальные данные/изделия/приводная_система/povorotnoe_uplotnenie/_index.md)
+- `izdelie_povorotnoe_uplotnenie` → [_index](../../../../../реальные данные/изделия/povorotnoe_uplotnenie.md)
 
 **Технологии:**
 - `tokarnaya_obrabotka_chpu` → [tokarnaya_obrabotka_chpu](../../../../../реальные данные/технологии/tokarnaya_obrabotka_chpu.md)

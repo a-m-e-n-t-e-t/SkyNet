@@ -1,0 +1,219 @@
+---
+id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
+тип: изделие
+категория: оптика
+уровень_иерархии: верхний
+уровень_номер: 1
+подсистема: сенсоры
+подтип: прочее
+стандарты:
+- MIL-STD-810
+- IEC 60068
+исследовательская_группа: flir_l3
+родитель: null
+дочерние_части:
+- часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+- часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+- часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+материалы_частей:
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+  материал: 22398-80-7
+  форма: пластина
+  доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: inp_монокристаллический
+    обоснование_выбора: основной вариант материала inp
+    источник_обоснования: web_search
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+  материал: 7440-21-3
+  форма: кристалл (die)
+  доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: si-monokristallicheskaia-plastina
+    обоснование_выбора: основной вариант материала si
+    источник_обоснования: web_search
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+  материал: 25068-38-6
+  форма: микролинзовый рельеф
+  доля_массы: 0.01
+  оптимальная_структура:
+    вариант_id: epoxy-dgeba-отверждённый
+    обоснование_выбора: 'аморфная DGEBA-сетка: заливка/пропитка/склейка при комнатной
+      температуре, электроизоляция'
+    источник_обоснования: web_search
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+  материал: 1344-28-1
+  форма: корпус LCC/LGA
+  доля_массы: 0.93
+  оптимальная_структура:
+    вариант_id: alumina-96-спечённая
+    обоснование_выбора: 'жёсткая электроизоляционная пластина: поликристаллическая
+      спечённая керамика отводит тепло при сохранении изоляции'
+    источник_обоснования: web_search
+наследуемые_материалы:
+- материал: 22398-80-7
+  форма: пластина
+  суммарная_доля_массы: 0.03
+  источники_частей:
+  - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+- материал: 7440-21-3
+  форма: кристалл (die)
+  суммарная_доля_массы: 0.03
+  источники_частей:
+  - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- материал: 25068-38-6
+  форма: микролинзовый рельеф
+  суммарная_доля_массы: 0.01
+  источники_частей:
+  - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+- материал: 1344-28-1
+  форма: корпус LCC/LGA
+  суммарная_доля_массы: 0.93
+  источники_частей:
+  - часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+scaling_type: количественный
+соединители: []
+основные:
+  масса_kg: 0.5
+  габариты_mm:
+    l: 100
+    w: 100
+    h: 50
+  выработка_энергии_W: 0
+  выработка_тепла_W: 2
+наследуемые: {}
+дополнительные:
+  цена_usd: null
+метаданные:
+  версия_схемы: 11.1
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html;
+      https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E; https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
+    дата: '2026-11-29'
+  создано: '2026-11-03'
+  обновлено: 2026-11-30
+технологии_частей:
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+  технология: cvd
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ingaas
+    роль: эпитаксиальные фотодиодные слои In0,53Ga0,47As
+  - материал: 22398-80-7
+    роль: подложка InP, прозрачная в SWIR-диапазоне
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+  технология: cu-cu_gibridnoe_soedinenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 7440-21-3
+    роль: КМОП-структуры схемы считывания
+  - материал: 7440-50-8
+    роль: медные площадки Cu-Cu соединения
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+  технология: cmp
+  доля_использования: 1.0
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+  технология: reflou_mikrolinz
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 25068-38-6
+    роль: сферические микролинзы из отверждаемой смолы
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+  технология: bare-die_integration
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 1344-28-1
+    роль: керамический корпус с выводами
+  - материал: 14808-60-7
+    роль: окно-крышка, прозрачное до ~2,5 мкм
+- часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+  технология: soglasovanie_ktr
+  доля_использования: 1.0
+---
+
+# Изделие: Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-матрица видимого и ИК (SWIR) диапазона 0,4–1,7 мкм (гибрид InGaAs/InP + кремниевый ROIC, соединение Cu-Cu)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
+## Описание
+
+Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-матрица видимого и ИК (SWIR) диапазона 0,4–1,7 мкм (гибрид InGaAs/InP + кремниевый ROIC, соединение Cu-Cu). Точное серийное соответствие названию — КМОП-матрица с ИК-диапазоном Sony IMX990 SenSWIR: 1,31 Мп, пиксель 5 мкм, спектр 0,4–1,7 мкм (видимый + коротковолновый ИК, т. е. мультиспектральная). Конструктивно это гибридный сенсор: фотодиоды InGaAs на подложке InP соединены медь-медь (Cu-Cu DBI) с кремниевой схемой считывания (IEDM 2019), что подтверждено teardown TechInsights. Упомянутый в описании FLIR Boson — тепловой модуль LWIR на неохлаждаемом VOx-микроболометре (12 мкм, 640×512, модуль от 7,5 г), а не КМОП-матрица; его данные учтены как контекст класса ИК-модулей. Промышленная поставка матрицы — в герметичном керамическом корпусе, который даёт основную массу упакованного изделия. Предложены новые id: материалы ingaas, inp; технологии cu-cu_gibridnoe_soedinenie, reflou_mikrolinz.
+
+## Состав
+
+Изделие верхнего уровня (уровень 1), состоит из 4 частей:
+
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas` — фотоприёмник;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi` — микросхема_считывания;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz` — микрооптика;
+- `часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom` — корпус_чипа;
+
+## Используемые материалы
+
+- `inp` (форма: пластина) → [`inp`](../материалы/22398-80-7.md)
+- `si` (форма: кристалл (die)) → [`si`](../материалы/7440-21-3.md)
+- `epoxy` (форма: микролинзовый рельеф) → [`epoxy`](../материалы/25068-38-6.md)
+- `alumina` (форма: корпус LCC/LGA) → [`alumina`](../материалы/1344-28-1.md)
+
+## Используемые технологии
+
+- [`bare-die_integration`](../технологии/bare-die_integration.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+- [`cmp`](../технологии/cmp.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- [`cu-cu_gibridnoe_soedinenie`](../технологии/cu-cu_gibridnoe_soedinenie.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi
+- [`cvd`](../технологии/cvd.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
+- [`reflou_mikrolinz`](../технологии/reflou_mikrolinz.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz
+- [`soglasovanie_ktr`](../технологии/soglasovanie_ktr.md) — части: multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom
+
+## Принцип работы
+
+Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-матрица видимого и ИК (SWIR) диапазона 0,4–1,7 мкм (гибрид InGaAs/InP + кремниевый ROIC, соединение Cu-Cu): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (геометрия кристалла из teardown TechInsights (фотоприёмная область ~7,4×6,0 мм) плюс инженерная оценка по типовым толщинам кристалла и керамического корпуса; взвешиваний узлов в открытых источниках нет).
+
+## Варианты реализации
+
+- Мульти/гиперспектральные матрицы с SWIR/NIR-диапазонами.
+- Разные числа полос (4–25+).
+
+## Источники
+
+- Sony Semiconductor — SWIR Image Sensor IMX990/IMX991 (спецификации) — https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html
+- Sony press-release: SWIR Image Sensors... Across Both the Visible and Invisible Light Spectrums, 5 µm pixel (2020) — https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E
+- TechInsights — Groundbreaking SenSWIR Image Sensors by Sony: IMX990/IMX991 (teardown) — https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
+- Image Sensors World — Sony SenSWIR Reverse Engineered — http://image-sensors-world.blogspot.com/2021/05/sony-senswir-reverse-engineering.html
+- Teledyne FLIR — Boson: неохлаждаемый LWIR-модуль, 12 мкм VOx-микроболометр (контекст) — https://oem.flir.com/products/boson
+- FLIR Boson 640×512 — вес модуля от 7,5 г (контекст) — https://flircameras.com/products/flir-boson-640x480-18mm-htm
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom["izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom"]
+    n1["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n1
+    n2["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_roic_kremnievyi"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n2
+    n3["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n3
+    n4["часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom"]
+    izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom --> n4
+```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

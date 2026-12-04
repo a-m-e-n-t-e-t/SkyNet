@@ -1,0 +1,235 @@
+---
+id: izdelie_alyuminievo-vozdushnye_toplivnye_elementy
+тип: изделие
+категория: энергетика
+уровень_иерархии: верхний
+уровень_номер: 1
+подсистема: энергетическая
+подтип: алюминиево-воздушный_ТЭ
+стандарты:
+- IEC 62282
+исследовательская_группа: phiotech
+родитель: null
+дочерние_части:
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
+материалы_частей:
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+  материал: 7429-90-5
+  форма: плита/сетка
+  доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: al-chistyi-ototzhzhennyi
+    обоснование_выбора: основной вариант материала aluminum
+    источник_обоснования: web_search
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+  материал: carbon_paper
+  форма: GDL-лист
+  доля_массы: 0.1667
+  оптимальная_структура:
+    вариант_id: tgp-h-060
+    обоснование_выбора: основной вариант материала carbon_paper
+    источник_обоснования: web_search
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+  материал: koh_aqueous
+  форма: водный раствор
+  доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: rastvor-koh-30
+    обоснование_выбора: основной вариант материала koh_aqueous
+    источник_обоснования: web_search
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+  материал: al_6061-t6
+  форма: корпус
+  доля_массы: 0.1667
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: основной вариант материала al_6061-t6
+    источник_обоснования: web_search
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
+  материал: aluminum_1100
+  доля_массы: 0.1666
+  оптимальная_структура:
+    вариант_id: al1100-o-ototzhzhennyi
+    обоснование_выбора: основной вариант материала aluminum_1100
+    источник_обоснования: web_search
+технологии_частей:
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 7429-90-5
+    роль: анод
+  - материал: aluminum_1100
+    роль: чистый Al-класс
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+  технология: mokroe_osazhdenie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: carbon_paper
+    роль: газодиффузионная подложка
+  - материал: pt_carbon
+    роль: каталитический слой (Pt/C класс)
+  - материал: 9002-84-0
+    роль: гидрофобный слой
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+  технология: aktivnaya_matritsa
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: koh_aqueous
+    роль: электролит
+  - материал: tedlar_pet
+    роль: сепарационные мембраны
+- часть: часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус и кассеты
+  - материал: 7440-50-8
+    роль: токосъёмные шины
+  - материал: fkm-silikon
+    роль: уплотнения электролита
+наследуемые_материалы:
+- материал: 7429-90-5
+  форма: плита/сетка
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode
+- материал: carbon_paper
+  форма: GDL-лист
+  суммарная_доля_массы: 0.1667
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+- материал: koh_aqueous
+  форма: водный раствор
+  суммарная_доля_массы: 0.25
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- материал: al_6061-t6
+  форма: корпус
+  суммарная_доля_массы: 0.1667
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- материал: aluminum_1100
+  форма: null
+  суммарная_доля_массы: 0.1666
+  источники_частей:
+  - часть_alyuminievo-vozdushnye_toplivnye_elementy_anode
+scaling_type: количественный
+соединители: []
+основные:
+  масса_kg: 5
+  габариты_mm:
+    l: 420
+    w: 310
+    h: 300
+  выработка_энергии_W: 100
+  выработка_тепла_W: 100
+наследуемые: {}
+дополнительные:
+  T_рабочая_C: 60
+  КПД_процентов: 40
+  обоснование_габаритов: 'модуль = корпус ячейки 420×300×250 (часть_housing) + воздушный
+    коллектор с крышкой и заливочной горловиной сверху (+50 мм по h, +10 мм по w на
+    подвод электролита) — компоновка типовых Al-air модулей: пакет пластин + верхняя
+    крышка + система электролита (патент CN112542637B); V(bbox)=420×310×300=39 060
+    000 мм³ ≥ ΣV(детей)×1.15=37 538 520 мм³ (Σ V детей=32 642 191, запас ×1.04); оси:
+    l 420 ≥ max_child 420 (housing), w 310 ≥ 300 (housing), h 300 ≥ 250 (housing)'
+  источник: Al-air fuel cell research
+метаданные:
+  версия_схемы: 11.1
+  версия: реальная
+  статус_реальности: real
+  доступность: промышленный
+  статус: извлечено
+  ии_перепроектирован: нет
+  источник:
+    тип: web_search
+    url: https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery; https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf;
+      https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
+    дата: '2026-11-29'
+  создано: '2026-11-03'
+  обновлено: '2026-11-29'
+---
+
+# Изделие: Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
+## Описание
+
+Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит). Реальная конструкция подтверждена: Al-air — первичный элемент: алюминиевый анод реагирует с кислородом воздуха на катоде в водном электролите с образованием гидроксида алюминия (Wikipedia); три главных компонента — анод (Al), электролит (KOH в воде), катод (воздушный) (scibridge); воздушный катод — GDE с катализатором, ключевой узел ресурса (Xue 2025).
+
+## Состав
+
+Изделие верхнего уровня (уровень 1), состоит из 5 частей:
+
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode` — газодиффузионный_электрод;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde` — воздушный_катод;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi` — щелочной_электролит;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami` — корпус;
+- `часть_alyuminievo-vozdushnye_toplivnye_elementy_anode` — Al_анод;
+
+## Используемые материалы
+
+- `aluminum` (форма: плита/сетка) → [`aluminum`](../материалы/7429-90-5.md)
+- `carbon_paper` (форма: GDL-лист) → [`carbon_paper`](../материалы/carbon_paper.md)
+- `koh_aqueous` (форма: водный раствор) → [`koh_aqueous`](../материалы/koh_aqueous.md)
+- `al_6061-t6` (форма: корпус) → [`al_6061-t6`](../материалы/al_6061-t6.md)
+- `aluminum_1100` → [`aluminum_1100`](../материалы/aluminum_1100.md)
+
+## Используемые технологии
+
+- [`aktivnaya_matritsa`](../технологии/aktivnaya_matritsa.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_air_electrode, alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami
+- [`mokroe_osazhdenie`](../технологии/mokroe_osazhdenie.md) — части: alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde
+
+## Принцип работы
+
+Алюминий-воздушные топливные элементы (Al-air primary cells: Al-анод + воздушный катод + щелочной электролит): назначение и принцип — см. карточки частей; состав подтверждён
+веб-ресёрчем 2026-11-29 (частичная замена 4 заглушек; существующие узлы (анод, катод, электролит, сепаратор, газодиффузионный электрод) сохранены; доли пересчитаны по реальной конструкции Al-air).
+
+## Варианты реализации
+
+- Al-air элементы с солевым и щелочным электролитами.
+- Механически перезаряжаемые (замена анода) и регенерируемые.
+
+## Источники
+
+- Wikipedia — Aluminium-air battery (первичный, Al + O2 в водном электролите) — https://en.wikipedia.org/wiki/Aluminium%E2%80%93air_battery
+- SciBridge — Al/air experiment (анод Al + KOH + воздушный катод) — https://www.scibridge.org/uploads/2/4/4/6/24462278/scibridge_al_air_manual.pdf
+- Xue 2025 — Air-breathing cathode for Al-air battery (ScienceDirect) — https://www.sciencedirect.com/science/article/abs/pii/S0927796X25000191
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy["izdelie_alyuminievo-vozdushnye_toplivnye_elementy"]
+    n1["часть_alyuminievo-vozdushnye_toplivnye_elementy_air_electrode"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n1
+    n2["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_vozdushnyi_katod_gde"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n2
+    n3["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n3
+    n4["часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_korpus_s_vozduhoprovodami"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n4
+    n5["часть_alyuminievo-vozdushnye_toplivnye_elementy_anode"]
+    izdelie_alyuminievo-vozdushnye_toplivnye_elementy --> n5
+```
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8); совпадают с папкой-классификатором.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части.
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] доли_массы частей = реальная пропорция по ресёрчу; Σ = 1.0 (F29).
+
+<!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->

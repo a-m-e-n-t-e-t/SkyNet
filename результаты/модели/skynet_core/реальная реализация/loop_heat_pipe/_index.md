@@ -54,7 +54,7 @@ id: izdelie_loop_heat_pipe
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_loop_heat_pipe` → [_index](../../../../../реальные данные/изделия/система_охлаждения/loop_heat_pipe/_index.md)
+- `izdelie_loop_heat_pipe` → [_index](../../../../../реальные данные/изделия/loop_heat_pipe.md)
 
 **Технологии:**
 - `tokarnaya_obrabotka_chpu` → [tokarnaya_obrabotka_chpu](../../../../../реальные данные/технологии/tokarnaya_obrabotka_chpu.md)

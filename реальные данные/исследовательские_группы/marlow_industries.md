@@ -42,8 +42,8 @@ id: group_marlow_industries
 ## Связанные материалы и изделия
 
 **Изделия:**
-- [termomoduli_pelte](../изделия/система_охлаждения/termomoduli_pelte/_index.md)
-- [termoelektricheskii_postoyannyi_magnit](../изделия/энергетическая/termoelektricheskii_postoyannyi_magnit/_index.md)
+- [termomoduli_pelte](../изделия/termomoduli_pelte.md)
+- [termoelektricheskii_postoyannyi_magnit](../изделия/termoelektricheskii_postoyannyi_magnit.md)
 
 > Материалов с этой группой нет (F7 проверяется по материалам). Список — только обратные ссылки.
 
@@ -59,3 +59,4 @@ id: group_marlow_industries
 - [x] Вычисляемых счётчиков в карточке нет (v11.0).
 
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+<!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона (уплощение зон изделий: ссылки на изделия — ../изделия/<имя>.md и <изделие>_часть_<имя>.md; миграция scripts/migrate_ploskie_izdeliya.py) — структура карточки не затронута, соответствует шаблону зоны -->

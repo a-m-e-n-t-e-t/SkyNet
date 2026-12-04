@@ -52,7 +52,7 @@ id: izdelie_razryvnye_mufty_iso_16028
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_razryvnye_mufty_iso_16028` → [_index](../../../../../реальные данные/изделия/система_связи/razryvnye_mufty_iso_16028/_index.md)
+- `izdelie_razryvnye_mufty_iso_16028` → [_index](../../../../../реальные данные/изделия/razryvnye_mufty_iso_16028.md)
 
 **Технологии:**
 - `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)

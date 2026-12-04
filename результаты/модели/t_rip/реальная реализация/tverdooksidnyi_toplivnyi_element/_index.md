@@ -53,7 +53,7 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_tverdooksidnyi_toplivnyi_element` → [_index](../../../../../реальные данные/изделия/энергетическая/tverdooksidnyi_toplivnyi_element/_index.md)
+- `izdelie_tverdooksidnyi_toplivnyi_element` → [_index](../../../../../реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md)
 
 **Технологии:**
 - (не указаны)

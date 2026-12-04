@@ -57,7 +57,7 @@ id: izdelie_kondensatory_keramicheskie
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_kondensatory_keramicheskie` → [_index](../../../../../реальные данные/изделия/вычислительная/kondensatory_keramicheskie/_index.md)
+- `izdelie_kondensatory_keramicheskie` → [_index](../../../../../реальные данные/изделия/kondensatory_keramicheskie.md)
 
 **Технологии:**
 - `vakuumnoe_spekanie` → [vakuumnoe_spekanie](../../../../../реальные данные/технологии/vakuumnoe_spekanie.md)

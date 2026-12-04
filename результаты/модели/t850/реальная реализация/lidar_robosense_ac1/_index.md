@@ -56,7 +56,7 @@ id: izdelie_lidar_robosense_ac1
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_lidar_robosense_ac1` → [_index](../../../../../реальные данные/изделия/сенсоры/lidar_robosense_ac1/_index.md)
+- `izdelie_lidar_robosense_ac1` → [_index](../../../../../реальные данные/изделия/lidar_robosense_ac1.md)
 
 **Технологии:**
 - `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)

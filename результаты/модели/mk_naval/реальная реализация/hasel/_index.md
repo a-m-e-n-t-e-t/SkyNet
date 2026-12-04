@@ -51,7 +51,7 @@ id: izdelie_hasel
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_hasel` → [_index](../../../../../реальные данные/изделия/приводная_система/hasel/_index.md)
+- `izdelie_hasel` → [_index](../../../../../реальные данные/изделия/hasel.md)
 
 **Технологии:**
 - `termosvarka_plenok` → [termosvarka_plenok](../../../../../реальные данные/технологии/termosvarka_plenok.md)

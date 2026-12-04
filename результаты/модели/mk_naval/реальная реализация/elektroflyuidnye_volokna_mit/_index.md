@@ -52,7 +52,7 @@ id: izdelie_elektroflyuidnye_volokna_mit
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_elektroflyuidnye_volokna_mit` → [_index](../../../../../реальные данные/изделия/приводная_система/elektroflyuidnye_volokna_mit/_index.md)
+- `izdelie_elektroflyuidnye_volokna_mit` → [_index](../../../../../реальные данные/изделия/elektroflyuidnye_volokna_mit.md)
 
 **Технологии:**
 - (не указаны)

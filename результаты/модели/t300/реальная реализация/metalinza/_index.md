@@ -50,7 +50,7 @@ id: izdelie_metalinza
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_metalinza` → [_index](../../../../../реальные данные/изделия/сенсоры/metalinza/_index.md)
+- `izdelie_metalinza` → [_index](../../../../../реальные данные/изделия/metalinza.md)
 
 **Технологии:**
 - (не указаны)

@@ -58,7 +58,7 @@ id: izdelie_nasa_asc-e_srsc
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_nasa_asc-e_srsc` → [_index](../../../../../реальные данные/изделия/энергетическая/nasa_asc-e_srsc/_index.md)
+- `izdelie_nasa_asc-e_srsc` → [_index](../../../../../реальные данные/изделия/nasa_asc-e_srsc.md)
 
 **Технологии:**
 - `ebw` → [ebw](../../../../../реальные данные/технологии/ebw.md)

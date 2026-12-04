@@ -60,7 +60,7 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` → [_index](../../../../../реальные данные/изделия/система_связи/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
+- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` → [_index](../../../../../реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md)
 
 **Технологии:**
 - `cmos_7nm_intel4` → [cmos_7nm_intel4](../../../../../реальные данные/технологии/cmos_7nm_intel4.md)

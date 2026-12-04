@@ -119,7 +119,7 @@ cas: null   # раствор LiPF₆ в EC/DMC (электролит-смесь)
 ## Применение в изделиях
 
 **Прямых обратных ссылок нет** (смежные): литий-ионные элементы;
-твердотельная альтернатива — [tverdotelnye_akkumulyatory](../изделия/система_питания/tverdotelnye_akkumulyatory/_index.md).
+твердотельная альтернатива — [tverdotelnye_akkumulyatory](../изделия/tverdotelnye_akkumulyatory.md).
 
 ## Аналоги и заменители
 

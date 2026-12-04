@@ -50,7 +50,7 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_kapillyarnaya_teplovaya_trubka` → [_index](../../../../../реальные данные/изделия/система_охлаждения/kapillyarnaya_teplovaya_trubka/_index.md)
+- `izdelie_kapillyarnaya_teplovaya_trubka` → [_index](../../../../../реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md)
 
 **Технологии:**
 - (не указаны)

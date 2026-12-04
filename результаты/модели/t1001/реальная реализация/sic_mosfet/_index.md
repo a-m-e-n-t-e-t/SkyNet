@@ -55,7 +55,7 @@ id: izdelie_sic_mosfet
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_sic_mosfet` → [_index](../../../../../реальные данные/изделия/вычислительная/sic_mosfet/_index.md)
+- `izdelie_sic_mosfet` → [_index](../../../../../реальные данные/изделия/sic_mosfet.md)
 
 **Технологии:**
 - `ion_implantation_si` → [ion_implantation_si](../../../../../реальные данные/технологии/ion_implantation_si.md)

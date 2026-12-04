@@ -55,7 +55,7 @@ id: izdelie_superkondensatory
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_superkondensatory` → [_index](../../../../../реальные данные/изделия/система_питания/superkondensatory/_index.md)
+- `izdelie_superkondensatory` → [_index](../../../../../реальные данные/изделия/superkondensatory.md)
 
 **Технологии:**
 - `spiralnaya_navivka` → [spiralnaya_navivka](../../../../../реальные данные/технологии/spiralnaya_navivka.md)

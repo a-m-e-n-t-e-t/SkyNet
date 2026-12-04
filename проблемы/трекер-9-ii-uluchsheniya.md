@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-04 06:45:23 UTC
+> **Метка генерации:** 2026-12-04 07:41:51 UTC
 
 Изделий (тип: изделие): **190**; с кандидатами: **52**; материалов с полем «альтернативы»: **25** из 253; кандидатов: **127** (прогноз «улучшение»: **0**, «хуже по значимым»: **1** — v11.1, значимые_параметры частей); записей BOM без значимые_параметры: **548** (очередь — раздел 5); обёрток §12.7 изделий: **2**.
 
@@ -280,45 +280,29 @@
 
 | Изделие | Часть | Материал | Альтернатива | Прогноз |
 |---|---|---|---|---|
-| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_encapsulant | `epoksid_epon_828_teta` | `epoxy` | нет данных по значимым |
-| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_pcb | `fr4` | `bt_resin` | нет данных по значимым |
-| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_pcb | `fr4` | `stekloplastik` | хуже по значимым (отклонить) |
-| `izdelie_gr801_noel-v_risc-v` | часть_gr801_noel-v_risc-v_package | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_gr801_noel-v_risc-v` | часть_gr801_noel-v_risc-v_substrate | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_halve` | часть_halve_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_halve` | часть_halve_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_halve` | часть_halve_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_ibm_northpole` | часть_ibm_northpole_package | `emc_underfill` | `epoxy_molding` | без поля (очередь заполнения) |
-| `izdelie_ibm_northpole` | часть_ibm_northpole_package | `emc_underfill` | `epotek_301-2` | без поля (очередь заполнения) |
-| `izdelie_ibm_northpole` | часть_ibm_northpole_substrate | `bt_abf_substrate` | `fr4` | без поля (очередь заполнения) |
-| `izdelie_intel_loihi_2` | часть_intel_loihi_2_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_intel_loihi_2` | часть_intel_loihi_2_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_intel_loihi_2` | часть_intel_loihi_2_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_storage | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_storage | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pmic | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_wifi_bt | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_wifi_bt | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_polyimide_fpc` | часть_polyimide_fpc_kontakty_usiliteli | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_polyimide_fpc` | часть_polyimide_fpc_kontakty_usiliteli | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_sic_mosfet` | часть_sic_mosfet_wire_bonds | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
-| `izdelie_sic_mosfet` | часть_sic_mosfet_encapsulant | `epotek_301-2` | `emc_underfill` | без поля (очередь заполнения) |
-| `izdelie_sic_mosfet` | часть_sic_mosfet_encapsulant | `epotek_301-2` | `epoksid_epon_828_teta` | без поля (очередь заполнения) |
-| `izdelie_sic_mosfet` | часть_sic_mosfet_gate_terminal | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
-| `izdelie_stm32` | часть_stm32_epoksidnyi_kompauend | `epoxy_molding` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_stm32h743` | часть_stm32h743_bond_mezhsoedineniya | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
-| `izdelie_stm32h743` | часть_stm32h743_kompauend_termo | `epoxy_molding` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_4h-sic_betavoltaik` | часть_4h-sic_betavoltaik_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_SkyNet-PowerBackpack` | часть_SkyNet-PowerBackpack_bms_плата | `25068-38-6` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_ads-b_priemnik` | часть_ads-b_priemnik_ads_b_plata_usb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_ads-b_priemnik` | часть_ads-b_priemnik_ads_b_plata_usb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_aesa_radar` | часть_aesa_radar_aesa_cifrovaya_plata | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_aesa_radar` | часть_aesa_radar_aesa_cifrovaya_plata | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `h2so4_aqueous` | без поля (очередь заполнения) |
+| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `tebabf4_acn` | без поля (очередь заполнения) |
+| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `acetonitrile_teabf4` | без поля (очередь заполнения) |
+| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_anode | `aluminum_1100` | `aluminum` | без поля (очередь заполнения) |
+| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_anode | `aluminum_1100` | `al_6061-t6` | без поля (очередь заполнения) |
+| `izdelie_asrg` | часть_asrg_heater_head | `pu-238` | `12059-95-9` | без поля (очередь заполнения) |
+| `izdelie_asrg` | часть_asrg_heater_head | `pu-238` | `14596-10-2` | без поля (очередь заполнения) |
+| `izdelie_asrg` | часть_asrg_uzly_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_asrg` | часть_asrg_uzly_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_betavoltaiki` | часть_betavoltaiki_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
 | `izdelie_bldc` | часть_bldc_datchiki_holla | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_bldc` | часть_bldc_datchiki_holla | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_bldc_enkoder` | часть_bldc_enkoder_plata_s_chteniem | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_bldc_enkoder` | часть_bldc_enkoder_plata_s_chteniem | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_hasel` | часть_hasel_elektrody | `ionogel` | `ionnaya_zhidkost_emim_tfsi` | без поля (очередь заполнения) |
-| `izdelie_aesa_radar` | часть_aesa_radar_aesa_cifrovaya_plata | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_aesa_radar` | часть_aesa_radar_aesa_cifrovaya_plata | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_encapsulant | `epoksid_epon_828_teta` | `epoxy` | нет данных по значимым |
+| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_pcb | `fr4` | `bt_resin` | нет данных по значимым |
+| `izdelie_brainchip_akida_2` | часть_brainchip_akida_2_pcb | `fr4` | `stekloplastik` | хуже по значимым (отклонить) |
 | `izdelie_cw-lazer` | часть_cw-lazer_cw_lazer_plata_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_cw-lazer` | часть_cw-lazer_cw_lazer_plata_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_dvs` | часть_dvs_dvs240_plata_elektroniki_imu | `fr4` | `bt_resin` | без поля (очередь заполнения) |
@@ -335,18 +319,37 @@
 | `izdelie_flir_boson_640` | часть_flir_boson_640_boson_640_plata_obrabotki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_flir_lwir_2` | часть_flir_lwir_2_vue_tz20_plata_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_flir_lwir_2` | часть_flir_lwir_2_vue_tz20_plata_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_gr801_noel-v_risc-v` | часть_gr801_noel-v_risc-v_package | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_gr801_noel-v_risc-v` | часть_gr801_noel-v_risc-v_substrate | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_halve` | часть_halve_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_halve` | часть_halve_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_halve` | часть_halve_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_hasel` | часть_hasel_elektrody | `ionogel` | `ionnaya_zhidkost_emim_tfsi` | без поля (очередь заполнения) |
+| `izdelie_ibm_northpole` | часть_ibm_northpole_package | `emc_underfill` | `epoxy_molding` | без поля (очередь заполнения) |
+| `izdelie_ibm_northpole` | часть_ibm_northpole_package | `emc_underfill` | `epotek_301-2` | без поля (очередь заполнения) |
+| `izdelie_ibm_northpole` | часть_ibm_northpole_substrate | `bt_abf_substrate` | `fr4` | без поля (очередь заполнения) |
+| `izdelie_intel_loihi_2` | часть_intel_loihi_2_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_intel_loihi_2` | часть_intel_loihi_2_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_intel_loihi_2` | часть_intel_loihi_2_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_ipg_yls-eco` | часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_ipg_yls-eco` | часть_ipg_yls-eco_ipg_yls_eco_blok_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_lidar` | часть_lidar_os1_plata_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_lidar` | часть_lidar_os1_plata_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_lidar_robosense_ac1` | часть_lidar_robosense_ac1_plata_fuzii | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_lidar_robosense_ac1` | часть_lidar_robosense_ac1_plata_fuzii | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `ptfe` | без поля (очередь заполнения) |
+| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `carbon_black` | без поля (очередь заполнения) |
+| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `carbon_paper` | без поля (очередь заполнения) |
+| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_separator | `agm_steklovolokno` | `pp_membrane` | без поля (очередь заполнения) |
 | `izdelie_lwir_boson_1024` | часть_lwir_boson_1024_boson_sx8_plata_obrabotki | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_lwir_boson_1024` | часть_lwir_boson_1024_boson_sx8_plata_obrabotki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_mems-imu` | часть_mems-imu_mems_imu_podlozhka_lga | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_mems-imu` | часть_mems-imu_mems_imu_podlozhka_lga | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_mems-mikrofonov` | часть_mems-mikrofonov_mems_mikrofon_korpus_lga | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_mems-mikrofonov` | часть_mems-mikrofonov_mems_mikrofon_korpus_lga | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `cnt` | без поля (очередь заполнения) |
+| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `carbon_black` | без поля (очередь заполнения) |
+| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `e-steklo` | без поля (очередь заполнения) |
 | `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` | часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_massiv_mikrolinz | `25068-38-6` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` | часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom | `1344-28-1` | `sapfir_ar` | без поля (очередь заполнения) |
 | `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` | часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_korpus_s_oknom | `1344-28-1` | `aln` | без поля (очередь заполнения) |
@@ -355,6 +358,15 @@
 | `izdelie_mwir_2` | часть_mwir_2_plata_obrabotki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_mwir_nbn_640` | часть_mwir_nbn_640_plata_elektroniki | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_mwir_nbn_640` | часть_mwir_nbn_640_plata_elektroniki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_ni-63_betavoltaik_4h-sic` | часть_ni-63_betavoltaik_4h-sic_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_storage | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_storage | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pmic | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_wifi_bt | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_wifi_bt | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pcb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_nvidia_jetson_orin_nano` | часть_nvidia_jetson_orin_nano_pcb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_perovskite_tandem` | часть_perovskite_tandem_front_glass | `low_iron_glass` | `tedlar_pet` | без поля (очередь заполнения) |
 | `izdelie_pezo-mems` | часть_pezo-mems_pezo_mems_korpus | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_pezo-mems` | часть_pezo-mems_pezo_mems_korpus | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_pezo-sensor` | часть_pezo-sensor_pezo_sensor_icp_predusilitel | `fr4` | `bt_resin` | без поля (очередь заполнения) |
@@ -363,44 +375,32 @@
 | `izdelie_pezoelektricheskie_mems` | часть_pezoelektricheskie_mems_korpus_lga | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_pmut` | часть_pmut_korpus_chip | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_pmut` | часть_pmut_korpus_chip | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_polyimide_fpc` | часть_polyimide_fpc_kontakty_usiliteli | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_polyimide_fpc` | часть_polyimide_fpc_kontakty_usiliteli | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_quantum_cascade_laser` | часть_quantum_cascade_laser_qcl_plata_drayvera | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_quantum_cascade_laser` | часть_quantum_cascade_laser_qcl_plata_drayvera | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_sensora_volnovogo_fronta` | часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_sensora_volnovogo_fronta` | часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_tverdotelnyi_mmwave_radar` | часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_tverdotelnyi_mmwave_radar` | часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_ultrakorotkoimpulsnye_lazery` | часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_ultrakorotkoimpulsnye_lazery` | часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_SkyNet-PowerBackpack` | часть_SkyNet-PowerBackpack_bms_плата | `25068-38-6` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `ptfe` | без поля (очередь заполнения) |
-| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `carbon_black` | без поля (очередь заполнения) |
-| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_cathode | `carbon_ptfe` | `carbon_paper` | без поля (очередь заполнения) |
-| `izdelie_litii-tionilhloridnye_batarei` | часть_litii-tionilhloridnye_batarei_separator | `agm_steklovolokno` | `pp_membrane` | без поля (очередь заполнения) |
-| `izdelie_superkondensatory` | часть_superkondensatory_electrode_pos | `7440-44-0` | `carbon_black` | без поля (очередь заполнения) |
-| `izdelie_superkondensatory` | часть_superkondensatory_electrode_pos | `7440-44-0` | `graphite` | без поля (очередь заполнения) |
 | `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` | часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie | `1344-28-1` | `sapfir_ar` | без поля (очередь заполнения) |
 | `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` | часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie | `1344-28-1` | `aln` | без поля (очередь заполнения) |
 | `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` | часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_radiacionno_stoikoe_korpusirovanie | `1344-28-1` | `beo` | без поля (очередь заполнения) |
+| `izdelie_sensora_volnovogo_fronta` | часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_sensora_volnovogo_fronta` | часть_sensora_volnovogo_fronta_wfs40_plata_interfeisa_usb | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_sic_mosfet` | часть_sic_mosfet_wire_bonds | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
+| `izdelie_sic_mosfet` | часть_sic_mosfet_encapsulant | `epotek_301-2` | `emc_underfill` | без поля (очередь заполнения) |
+| `izdelie_sic_mosfet` | часть_sic_mosfet_encapsulant | `epotek_301-2` | `epoksid_epon_828_teta` | без поля (очередь заполнения) |
+| `izdelie_sic_mosfet` | часть_sic_mosfet_gate_terminal | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
 | `izdelie_starlink_mini` | часть_starlink_mini_fazirovannaya_reshetka | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_starlink_mini` | часть_starlink_mini_fazirovannaya_reshetka | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_starlink_mini` | часть_starlink_mini_modul_wifi_i_bpp | `fr4` | `bt_resin` | без поля (очередь заполнения) |
 | `izdelie_starlink_mini` | часть_starlink_mini_modul_wifi_i_bpp | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_4h-sic_betavoltaik` | часть_4h-sic_betavoltaik_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `h2so4_aqueous` | без поля (очередь заполнения) |
-| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `tebabf4_acn` | без поля (очередь заполнения) |
-| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_al_air_elektrolit_shelochnoi | `koh_aqueous` | `acetonitrile_teabf4` | без поля (очередь заполнения) |
-| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_anode | `aluminum_1100` | `aluminum` | без поля (очередь заполнения) |
-| `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` | часть_alyuminievo-vozdushnye_toplivnye_elementy_anode | `aluminum_1100` | `al_6061-t6` | без поля (очередь заполнения) |
-| `izdelie_asrg` | часть_asrg_heater_head | `pu-238` | `12059-95-9` | без поля (очередь заполнения) |
-| `izdelie_asrg` | часть_asrg_heater_head | `pu-238` | `14596-10-2` | без поля (очередь заполнения) |
-| `izdelie_asrg` | часть_asrg_uzly_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
-| `izdelie_asrg` | часть_asrg_uzly_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
-| `izdelie_betavoltaiki` | часть_betavoltaiki_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `cnt` | без поля (очередь заполнения) |
-| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `carbon_black` | без поля (очередь заполнения) |
-| `izdelie_mikroreaktor_deleniya` | часть_mikroreaktor_deleniya_fuel | `karbon` | `e-steklo` | без поля (очередь заполнения) |
-| `izdelie_ni-63_betavoltaik_4h-sic` | часть_ni-63_betavoltaik_4h-sic_encapsulant | `epoksid_epon_828_teta` | `epoxy` | без поля (очередь заполнения) |
-| `izdelie_perovskite_tandem` | часть_perovskite_tandem_front_glass | `low_iron_glass` | `tedlar_pet` | без поля (очередь заполнения) |
+| `izdelie_stm32` | часть_stm32_epoksidnyi_kompauend | `epoxy_molding` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_stm32h743` | часть_stm32h743_bond_mezhsoedineniya | `al_bondwire` | `aluminum` | без поля (очередь заполнения) |
+| `izdelie_stm32h743` | часть_stm32h743_kompauend_termo | `epoxy_molding` | `epoxy` | без поля (очередь заполнения) |
+| `izdelie_superkondensatory` | часть_superkondensatory_electrode_pos | `7440-44-0` | `carbon_black` | без поля (очередь заполнения) |
+| `izdelie_superkondensatory` | часть_superkondensatory_electrode_pos | `7440-44-0` | `graphite` | без поля (очередь заполнения) |
+| `izdelie_tverdotelnyi_mmwave_radar` | часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_tverdotelnyi_mmwave_radar` | часть_tverdotelnyi_mmwave_radar_ars408_plata_obrabotki | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
+| `izdelie_ultrakorotkoimpulsnye_lazery` | часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya | `fr4` | `bt_resin` | без поля (очередь заполнения) |
+| `izdelie_ultrakorotkoimpulsnye_lazery` | часть_ultrakorotkoimpulsnye_lazery_uspl_plata_upravleniya | `fr4` | `stekloplastik` | без поля (очередь заполнения) |
 | `izdelie_vodorodnye_toplivnye_elementy` | часть_vodorodnye_toplivnye_elementy_gdl_anode | `carbon_ptfe` | `ptfe` | без поля (очередь заполнения) |
 | `izdelie_vodorodnye_toplivnye_elementy` | часть_vodorodnye_toplivnye_elementy_gdl_anode | `carbon_ptfe` | `carbon_black` | без поля (очередь заполнения) |
 | `izdelie_vodorodnye_toplivnye_elementy` | часть_vodorodnye_toplivnye_elementy_gdl_anode | `carbon_ptfe` | `carbon_paper` | без поля (очередь заполнения) |
@@ -412,149 +412,149 @@
 
 | Изделие | Путь | Материалы BOM без поля «альтернативы» |
 |---|---|---|
-| `izdelie_3d-pechatnye_dea` | `реальные данные/изделия/приводная_система/3d-pechatnye_dea/_index.md` | `63394-02-5`, `1333-86-4`, `32131-17-2` |
-| `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` | `реальные данные/изделия/энергетическая/3d_sic-mikropillarnyi_tritii-betavoltaik/_index.md` | `sct`, `409-21-2`, `409-21-2`, `ti-6al-4v` |
-| `izdelie_SkyNet-LegActuator` | `реальные данные/изделия/система_передвижения/SkyNet-LegActuator/_index.md` | `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel`, `al_6061-t6`, `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel`, `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel` |
-| `izdelie_aerogel` | `реальные данные/изделия/компоненты/термические/aerogel/_index.md` | — |
-| `izdelie_ag_pena` | `реальные данные/изделия/компоненты/термические/ag_pena/_index.md` | — |
-| `izdelie_agm_steklovolokno` | `реальные данные/изделия/компоненты/термические/agm_steklovolokno/_index.md` | — |
-| `izdelie_akusticheskaya_linza` | `реальные данные/изделия/компоненты/механические/akusticheskaya_linza/_index.md` | — |
-| `izdelie_al_bondwire` | `реальные данные/изделия/компоненты/электромеханические/al_bondwire/_index.md` | — |
-| `izdelie_aluminum_electrolytic` | `реальные данные/изделия/компоненты/электронные/aluminum_electrolytic/_index.md` | — |
-| `izdelie_anodisc_47` | `реальные данные/изделия/компоненты/мембраны/anodisc_47/_index.md` | — |
-| `izdelie_apa` | `реальные данные/изделия/приводная_система/apa/_index.md` | `12626-81-2`, `spring_steel`, `7440-50-8` |
-| `izdelie_barium_titanate` | `реальные данные/изделия/компоненты/электронные/barium_titanate/_index.md` | — |
-| `izdelie_bearing_steel_52100` | `реальные данные/изделия/компоненты/механические/bearing_steel_52100/_index.md` | — |
-| `izdelie_belleville_shaiby` | `реальные данные/изделия/компоненты/механические/belleville_shaiby/_index.md` | — |
-| `izdelie_bt_abf_substrate` | `реальные данные/изделия/компоненты/электронные/bt_abf_substrate/_index.md` | — |
-| `izdelie_carbon_ptfe` | `реальные данные/изделия/компоненты/мембраны/carbon_ptfe/_index.md` | — |
-| `izdelie_ceramic_capacitors` | `реальные данные/изделия/компоненты/электронные/ceramic_capacitors/_index.md` | — |
-| `izdelie_ceramic_mlcc` | `реальные данные/изделия/компоненты/электронные/ceramic_mlcc/_index.md` | — |
-| `izdelie_cfrp_t1100g` | `реальные данные/изделия/компоненты/композитные/cfrp_t1100g/_index.md` | — |
-| `izdelie_cfrp_t800s` | `реальные данные/изделия/компоненты/композитные/cfrp_t800s/_index.md` | — |
-| `izdelie_cnt_kompozit` | `реальные данные/изделия/компоненты/композитные/cnt_kompozit/_index.md` | — |
-| `izdelie_cnt_volokno` | `реальные данные/изделия/компоненты/композитные/cnt_volokno/_index.md` | — |
-| `izdelie_coilgun` | `реальные данные/изделия/встроенное_оружие/coilgun/_index.md` | `stal_st3`, `7440-50-8`, `aluminum_electrolytic`, `becu`, `7440-50-8`, `stal_st3` |
-| `izdelie_composite_material` | `реальные данные/изделия/компоненты/механические/composite_material/_index.md` | — |
-| `izdelie_copper_wire` | `реальные данные/изделия/компоненты/электромеханические/copper_wire/_index.md` | — |
-| `izdelie_copv` | `реальные данные/изделия/система_питания/copv/_index.md` | `al_6061-t6`, `carbon_fiber_composite`, `ss_316l` |
-| `izdelie_cu_aerogel_regenerator` | `реальные данные/изделия/компоненты/термические/cu_aerogel_regenerator/_index.md` | — |
-| `izdelie_cu_pena_duocel` | `реальные данные/изделия/компоненты/термические/cu_pena_duocel/_index.md` | — |
-| `izdelie_dea` | `реальные данные/изделия/приводная_система/dea/_index.md` | `elastomernaya_matritsa`, `1333-86-4`, `al_6061-t6`, `7440-50-8` |
-| `izdelie_dielektricheskie_elastomernye_datchiki` | `реальные данные/изделия/сенсоры/dielektricheskie_elastomernye_datchiki/_index.md` | `elastomernaya_matritsa`, `1333-86-4`, `al_6061-t6` |
-| `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` | `реальные данные/изделия/приводная_система/dvoinaya_sshitaya_magnitnaya_myshtsa_unist/_index.md` | `silikon_40_50_shore_a`, `ndfeb`, `7440-50-8`, `spring_steel` |
-| `izdelie_elastomernyh_dempferah` | `реальные данные/изделия/каркас/elastomernyh_dempferah/_index.md` | `epdm-kevlar`, `stal_st3`, `steel_1045` |
-| `izdelie_elektroflyuidnye_volokna_mit` | `реальные данные/изделия/приводная_система/elektroflyuidnye_volokna_mit/_index.md` | `silikon_40_50_shore_a`, `7440-50-8`, `aramid` |
-| `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` | `реальные данные/изделия/приводная_система/elektromagnitnye_poroshkovye_mufty_i_tormoza/_index.md` | `7439-89-6`, `stal_st3`, `7440-50-8`, `stal_st3`, `stal_st3` |
-| `izdelie_emc_underfill` | `реальные данные/изделия/компоненты/электронные/emc_underfill/_index.md` | — |
-| `izdelie_emi-generator` | `реальные данные/изделия/встроенное_оружие/emi-generator/_index.md` | `stal_st3`, `ss_aisi_304`, `al_6061-t6`, `7440-33-7`, `7440-50-8`, `7440-50-8` |
-| `izdelie_epoksid_epon_828_teta` | `реальные данные/изделия/компоненты/композитные/epoksid_epon_828_teta/_index.md` | — |
-| `izdelie_epotek_301_2` | `реальные данные/изделия/компоненты/композитные/epotek_301_2/_index.md` | — |
-| `izdelie_epoxy_molding` | `реальные данные/изделия/компоненты/электронные/epoxy_molding/_index.md` | — |
-| `izdelie_ferritovye_klinya_na_kabelyah_sensorov` | `реальные данные/изделия/сенсоры/ferritovye_klinya_na_kabelyah_sensorov/_index.md` | `nizn_ferrit`, `32131-17-2` |
-| `izdelie_flat-face_couplings_iso_16028` | `реальные данные/изделия/система_связи/flat-face_couplings_iso_16028/_index.md` | `steel_1045`, `steel_1045`, `32131-17-2` |
-| `izdelie_fleksury_8_diskov_po_0_15_mm` | `реальные данные/изделия/приводная_система/fleksury_8_diskov_po_0_15_mm/_index.md` | `spring_steel`, `al_6061-t6`, `steel_1045` |
-| `izdelie_fotonnyi_kristall_filtr` | `реальные данные/изделия/компоненты/композитные/fotonnyi_kristall_filtr/_index.md` | — |
-| `izdelie_fr4` | `реальные данные/изделия/компоненты/электронные/fr4/_index.md` | — |
-| `izdelie_fto_steklo` | `реальные данные/изделия/компоненты/электронные/fto_steklo/_index.md` | — |
-| `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` | `реальные данные/изделия/приводная_система/gidravlicheskie_iskusstvennye_myshtsy_makkibbena/_index.md` | `silikon_40_50_shore_a`, `aramid`, `al_6061-t6` |
-| `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` | `реальные данные/изделия/приводная_система/gidrostaticheskie_gazovye_podshipniki_na_gelii/_index.md` | `copper_alloy`, `stainless_steel_440c`, `ss_316l` |
-| `izdelie_gold_coating` | `реальные данные/изделия/компоненты/механические/gold_coating/_index.md` | — |
-| `izdelie_grafen_aerogel` | `реальные данные/изделия/компоненты/термические/grafen_aerogel/_index.md` | — |
-| `izdelie_granatomet_m320` | `реальные данные/изделия/встроенное_оружие/granatomet_m320/_index.md` | `steel_4140`, `al_6061-t6`, `32131-17-2`, `al_6061-t6`, `32131-17-2`, `al_6061-t6` |
-| `izdelie_gst_chalcogenide` | `реальные данные/изделия/компоненты/электронные/gst_chalcogenide/_index.md` | — |
-| `izdelie_induktivnyi_nakopitel` | `реальные данные/изделия/система_питания/induktivnyi_nakopitel/_index.md` | `ss_aisi_304`, `7440-50-8`, `107539-20-8`, `7440-50-8`, `7440-50-8` |
-| `izdelie_ipmc` | `реальные данные/изделия/приводная_система/ipmc/_index.md` | `66796-30-3`, `7440-06-4`, `al_6061-t6` |
-| `izdelie_iridium_sbd` | `реальные данные/изделия/система_связи/iridium_sbd/_index.md` | `7440-21-3`, `7440-21-3`, `stal_st3` |
-| `izdelie_iron_powder` | `реальные данные/изделия/компоненты/механические/iron_powder/_index.md` | — |
-| `izdelie_kapillyarnaya_teplovaya_trubka` | `реальные данные/изделия/система_охлаждения/kapillyarnaya_teplovaya_trubka/_index.md` | `7440-50-8`, `7732-18-5`, `7440-50-8` |
-| `izdelie_karbon` | `реальные данные/изделия/компоненты/композитные/karbon/_index.md` | — |
-| `izdelie_kaskadnyi_stirling-kriokuler` | `реальные данные/изделия/сенсоры/kaskadnyi_stirling-kriokuler/_index.md` | `stal_st3`, `stal_st3`, `spring_steel` |
-| `izdelie_kevlar_49` | `реальные данные/изделия/компоненты/композитные/kevlar_49/_index.md` | — |
-| `izdelie_kompensatory` | `реальные данные/изделия/каркас/kompensatory/_index.md` | `ss_aisi_304`, `ss_316l`, `ss_aisi_304` |
-| `izdelie_kondensatory_keramicheskie` | `реальные данные/изделия/вычислительная/kondensatory_keramicheskie/_index.md` | `12047-27-7`, `7440-02-0`, `7440-50-8`, `7440-50-8`, `25583-20-4` |
-| `izdelie_lithium_metal` | `реальные данные/изделия/компоненты/электронные/lithium_metal/_index.md` | — |
-| `izdelie_loop_heat_pipe` | `реальные данные/изделия/система_охлаждения/loop_heat_pipe/_index.md` | `al_6061-t6`, `al_6061-t6`, `al_6061-t6` |
-| `izdelie_low_iron_glass` | `реальные данные/изделия/компоненты/композитные/low_iron_glass/_index.md` | — |
-| `izdelie_lt-sofc` | `реальные данные/изделия/энергетическая/lt-sofc/_index.md` | `ni-ysz`, `8ysz`, `lsm_cathode`, `crofer_22_apu`, `glass_ceramic_bcas`, `ss_aisi_304` |
-| `izdelie_lumotive_metasurface` | `реальные данные/изделия/компоненты/композитные/lumotive_metasurface/_index.md` | — |
-| `izdelie_marx_generator` | `реальные данные/изделия/энергетическая/marx_generator/_index.md` | `stal_st3`, `12047-27-7`, `oksid_alyuminiya`, `nichrome`, `7440-50-8`, `oksid_alyuminiya` |
-| `izdelie_mednyi_provod` | `реальные данные/изделия/система_питания/mednyi_provod/_index.md` | `7440-50-8`, `25036-53-7` |
-| `izdelie_memristornye_matritsy` | `реальные данные/изделия/вычислительная/memristornye_matritsy/_index.md` | `12055-23-1`, `7440-21-3`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
-| `izdelie_metalinza` | `реальные данные/изделия/сенсоры/metalinza/_index.md` | `metapoverhnost`, `borosilikatnoe_steklo`, `7631-86-9` |
-| `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` | `реальные данные/изделия/система_охлаждения/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md` | `7440-50-8`, `7440-50-8`, `ss_aisi_304` |
-| `izdelie_mikrokapsuly_dcpd` | `реальные данные/изделия/компоненты/композитные/mikrokapsuly_dcpd/_index.md` | — |
-| `izdelie_mikrokapsuly_dcpd_v_elastomere` | `реальные данные/изделия/компоненты/композитные/mikrokapsuly_dcpd_v_elastomere/_index.md` | — |
-| `izdelie_minigun_m134` | `реальные данные/изделия/встроенное_оружие/minigun_m134/_index.md` | `steel_4150`, `steel_4340`, `steel_4340`, `7440-50-8`, `al_6061-t6` |
-| `izdelie_mmrtg` | `реальные данные/изделия/энергетическая/mmrtg/_index.md` | `12059-95-9`, `pbte_teg`, `al_6061-t6`, `7439-98-7`, `al_6063-t5`, `inconel_625`, `7631-86-9` |
-| `izdelie_mnogosloinoe_dlar` | `реальные данные/изделия/компоненты/термические/mnogosloinoe_dlar/_index.md` | — |
-| `izdelie_monocrystalline_si` | `реальные данные/изделия/компоненты/электронные/monocrystalline_si/_index.md` | — |
-| `izdelie_mptm` | `реальные данные/изделия/энергетическая/mptm/_index.md` | `inconel_625`, `7440-50-8`, `ss_316l`, `stal_st3` |
-| `izdelie_mylar` | `реальные данные/изделия/компоненты/композитные/mylar/_index.md` | — |
-| `izdelie_nafion_117` | `реальные данные/изделия/компоненты/мембраны/nafion_117/_index.md` | — |
-| `izdelie_nasa_asc-e_srsc` | `реальные данные/изделия/энергетическая/nasa_asc-e_srsc/_index.md` | `inconel_625`, `ss_316l`, `al_6061-t6`, `inconel_718`, `inconel_718`, `7440-50-8` |
-| `izdelie_ndfeb_magnity` | `реальные данные/изделия/компоненты/электромеханические/ndfeb_magnity/_index.md` | — |
-| `izdelie_neilonovaya_nit` | `реальные данные/изделия/компоненты/композитные/neilonovaya_nit/_index.md` | — |
-| `izdelie_neodimovye_magnitnye_diski` | `реальные данные/изделия/компоненты/электромеханические/neodimovye_magnitnye_diski/_index.md` | — |
-| `izdelie_ni63_metal` | `реальные данные/изделия/компоненты/композитные/ni63_metal/_index.md` | — |
-| `izdelie_obd-ii` | `реальные данные/изделия/система_связи/obd-ii/_index.md` | `copper_alloy`, `7440-21-3`, `32131-17-2` |
-| `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` | `реальные данные/изделия/приводная_система/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov/_index.md` | `7440-50-8`, `tedlar_pet`, `aramid`, `copper_alloy` |
-| `izdelie_optovolokonnaya_shina` | `реальные данные/изделия/система_связи/optovolokonnaya_shina/_index.md` | `1303-00-0`, `ingaas`, `stal_st3`, `14808-60-7` |
-| `izdelie_pcm` | `реальные данные/изделия/вычислительная/pcm/_index.md` | `gst`, `gst`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
-| `izdelie_pcm_rt35` | `реальные данные/изделия/компоненты/композитные/pcm_rt35/_index.md` | — |
-| `izdelie_pcm_thermal` | `реальные данные/изделия/компоненты/композитные/pcm_thermal/_index.md` | — |
-| `izdelie_pe_separator` | `реальные данные/изделия/компоненты/мембраны/pe_separator/_index.md` | — |
-| `izdelie_peek_volokno` | `реальные данные/изделия/компоненты/композитные/peek_volokno/_index.md` | — |
-| `izdelie_pezoelektricheskii_gromkogovoritel` | `реальные данные/изделия/приводная_система/pezoelektricheskii_gromkogovoritel/_index.md` | `12047-27-7`, `latun_c36000`, `32131-17-2`, `7440-50-8` |
-| `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami` | `реальные данные/изделия/приводная_система/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami/_index.md` | `steel_1045`, `100cr6`, `ndfeb`, `al_6061-t6` |
-| `izdelie_plastic_qfp` | `реальные данные/изделия/компоненты/электронные/plastic_qfp/_index.md` | — |
-| `izdelie_pof` | `реальные данные/изделия/компоненты/композитные/pof/_index.md` | — |
-| `izdelie_poristyi_gazovyi_podshipnik_iz_sic` | `реальные данные/изделия/сенсоры/poristyi_gazovyi_podshipnik_iz_sic/_index.md` | `sic_b4c_nanostrukturirovannyi_gibrid`, `ss_316l`, `ss_316l` |
-| `izdelie_povorotnoe_uplotnenie` | `реальные данные/изделия/приводная_система/povorotnoe_uplotnenie/_index.md` | `ss_316l`, `steel_1045`, `sic_b4c_nanostrukturirovannyi_gibrid`, `100cr6` |
-| `izdelie_pp_membrane` | `реальные данные/изделия/компоненты/мембраны/pp_membrane/_index.md` | — |
-| `izdelie_pt_carbon` | `реальные данные/изделия/компоненты/композитные/pt_carbon/_index.md` | — |
-| `izdelie_ptfe_kompozit_du_vtulki` | `реальные данные/изделия/компоненты/композитные/ptfe_kompozit_du_vtulki/_index.md` | — |
-| `izdelie_ptfe_kompozit_vtulki` | `реальные данные/изделия/компоненты/композитные/ptfe_kompozit_vtulki/_index.md` | — |
-| `izdelie_pu238_oxide` | `реальные данные/изделия/компоненты/механические/pu238_oxide/_index.md` | — |
-| `izdelie_razryvnye_mufty_iso_16028` | `реальные данные/изделия/система_связи/razryvnye_mufty_iso_16028/_index.md` | `steel_1045`, `steel_1045`, `stainless_steel_440c` |
-| `izdelie_reshetchatyi_karkas` | `реальные данные/изделия/каркас/reshetchatyi_karkas/_index.md` | `al_6061-t6`, `al_6061-t6`, `al_6061-t6` |
-| `izdelie_reversivnye_pelte` | `реальные данные/изделия/система_охлаждения/reversivnye_pelte/_index.md` | `1304-82-1`, `oksid_alyuminiya`, `7440-50-8`, `splav_sn-pb` |
-| `izdelie_sacnt_sf` | `реальные данные/изделия/компоненты/композитные/sacnt_sf/_index.md` | — |
-| `izdelie_sapfir_ar` | `реальные данные/изделия/компоненты/термические/sapfir_ar/_index.md` | — |
-| `izdelie_silan_praimer` | `реальные данные/изделия/компоненты/композитные/silan_praimer/_index.md` | — |
-| `izdelie_silica_aerogel_blanket` | `реальные данные/изделия/компоненты/термические/silica_aerogel_blanket/_index.md` | — |
-| `izdelie_silicon_carbide` | `реальные данные/изделия/компоненты/электронные/silicon_carbide/_index.md` | — |
-| `izdelie_silicon_wafer` | `реальные данные/изделия/компоненты/электронные/silicon_wafer/_index.md` | — |
-| `izdelie_silicone_textile_composite` | `реальные данные/изделия/компоненты/композитные/silicone_textile_composite/_index.md` | — |
-| `izdelie_sot-mram` | `реальные данные/изделия/вычислительная/sot-mram/_index.md` | `coefeb_mgo`, `7440-21-3`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
-| `izdelie_spectra` | `реальные данные/изделия/компоненты/композитные/spectra/_index.md` | — |
-| `izdelie_stainless_steel_304` | `реальные данные/изделия/компоненты/механические/stainless_steel_304/_index.md` | — |
-| `izdelie_svintsovo-kislotnye_akb` | `реальные данные/изделия/система_питания/svintsovo-kislotnye_akb/_index.md` | `1309-60-0`, `7439-92-1`, `h2so4_aqueous`, `7631-86-9`, `pb_sb_alloy`, `9003-07-0`, `latun_c36000` |
-| `izdelie_svobodnoporshnevoi_stirling` | `реальные данные/изделия/энергетическая/svobodnoporshnevoi_stirling/_index.md` | `inconel_718`, `ss_316l`, `ss_aisi_304`, `al_6061-t6`, `ndfeb`, `ss_aisi_304` |
-| `izdelie_tcp` | `реальные данные/изделия/приводная_система/tcp/_index.md` | `32131-17-2`, `nichrome`, `copper_alloy` |
-| `izdelie_tedlar` | `реальные данные/изделия/компоненты/композитные/tedlar/_index.md` | — |
-| `izdelie_tedlar_pet` | `реальные данные/изделия/компоненты/композитные/tedlar_pet/_index.md` | — |
-| `izdelie_termoelektricheskii_postoyannyi_magnit` | `реальные данные/изделия/энергетическая/termoelektricheskii_postoyannyi_magnit/_index.md` | `1304-82-1`, `al_6061-t6`, `al_6061-t6`, `ss_aisi_304`, `7631-86-9` |
-| `izdelie_termomoduli_pelte` | `реальные данные/изделия/система_охлаждения/termomoduli_pelte/_index.md` | `1304-82-1`, `oksid_alyuminiya`, `7440-50-8`, `splav_sn-pb`, `7440-50-8` |
-| `izdelie_tin_metal` | `реальные данные/изделия/компоненты/механические/tin_metal/_index.md` | — |
-| `izdelie_tpv` | `реальные данные/изделия/энергетическая/tpv/_index.md` | `7440-33-7`, `ingaas`, `7631-86-9`, `7782-42-5` |
-| `izdelie_tpv-lenty` | `реальные данные/изделия/энергетическая/tpv-lenty/_index.md` | `7440-33-7`, `ingaassb`, `al_6061-t6`, `7440-50-8` |
-| `izdelie_tsa` | `реальные данные/изделия/приводная_система/tsa/_index.md` | `7440-50-8`, `9002-88-4`, `al_6061-t6` |
-| `izdelie_tungsten_electrodes` | `реальные данные/изделия/компоненты/электромеханические/tungsten_electrodes/_index.md` | — |
-| `izdelie_tverdooksidnyi_toplivnyi_element` | `реальные данные/изделия/энергетическая/tverdooksidnyi_toplivnyi_element/_index.md` | `ni-ysz`, `8ysz`, `lsm_cathode`, `crofer_22_apu`, `glass_ceramic_bcas`, `ss_aisi_304` |
-| `izdelie_tverdotelnye_akkumulyatory` | `реальные данные/изделия/система_питания/tverdotelnye_akkumulyatory/_index.md` | `7782-42-5`, `lini_mn_co_o2`, `li7la3zr2o12`, `25036-53-7`, `7440-50-8`, `7429-90-5`, `al_6061-t6` |
-| `izdelie_uhmwpe_dyneema` | `реальные данные/изделия/компоненты/композитные/uhmwpe_dyneema/_index.md` | — |
-| `izdelie_uo2_pellets` | `реальные данные/изделия/компоненты/механические/uo2_pellets/_index.md` | — |
-| `izdelie_usb-c` | `реальные данные/изделия/система_связи/usb-c/_index.md` | `stainless_steel_440c`, `copper_alloy`, `tedlar_pet`, `stainless_steel_440c` |
-| `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` | `реальные данные/изделия/приводная_система/vysokotemperaturnyi_sverhprovodyaschii_podshipnik/_index.md` | `107539-20-8`, `ndfeb`, `100cr6`, `107539-20-8`, `ndfeb`, `ss_aisi_304`, `ss_aisi_304` |
-| `izdelie_ybco_bulk` | `реальные данные/изделия/компоненты/композитные/ybco_bulk/_index.md` | — |
-| `izdelie_zeno_power_am-241` | `реальные данные/изделия/энергетическая/zeno_power_am-241/_index.md` | `al_6061-t6`, `7440-06-4`, `7440-33-7`, `1304-82-1` |
-| `izdelie_zubchataya_mufta` | `реальные данные/изделия/приводная_система/zubchataya_mufta/_index.md` | `stal_st3`, `steel_1045`, `fkm-silikon`, `steel_1045` |
+| `izdelie_3d-pechatnye_dea` | `реальные данные/изделия/3d-pechatnye_dea.md` | `63394-02-5`, `1333-86-4`, `32131-17-2` |
+| `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` | `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md` | `sct`, `409-21-2`, `409-21-2`, `ti-6al-4v` |
+| `izdelie_SkyNet-LegActuator` | `реальные данные/изделия/SkyNet-LegActuator.md` | `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel`, `al_6061-t6`, `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel`, `7440-50-8`, `100cr6`, `al_6061-t6`, `spring_steel` |
+| `izdelie_aerogel` | `реальные данные/изделия/aerogel.md` | — |
+| `izdelie_ag_pena` | `реальные данные/изделия/ag_pena.md` | — |
+| `izdelie_agm_steklovolokno` | `реальные данные/изделия/agm_steklovolokno.md` | — |
+| `izdelie_akusticheskaya_linza` | `реальные данные/изделия/akusticheskaya_linza.md` | — |
+| `izdelie_al_bondwire` | `реальные данные/изделия/al_bondwire.md` | — |
+| `izdelie_aluminum_electrolytic` | `реальные данные/изделия/aluminum_electrolytic.md` | — |
+| `izdelie_anodisc_47` | `реальные данные/изделия/anodisc_47.md` | — |
+| `izdelie_apa` | `реальные данные/изделия/apa.md` | `12626-81-2`, `spring_steel`, `7440-50-8` |
+| `izdelie_barium_titanate` | `реальные данные/изделия/barium_titanate.md` | — |
+| `izdelie_bearing_steel_52100` | `реальные данные/изделия/bearing_steel_52100.md` | — |
+| `izdelie_belleville_shaiby` | `реальные данные/изделия/belleville_shaiby.md` | — |
+| `izdelie_bt_abf_substrate` | `реальные данные/изделия/bt_abf_substrate.md` | — |
+| `izdelie_carbon_ptfe` | `реальные данные/изделия/carbon_ptfe.md` | — |
+| `izdelie_ceramic_capacitors` | `реальные данные/изделия/ceramic_capacitors.md` | — |
+| `izdelie_ceramic_mlcc` | `реальные данные/изделия/ceramic_mlcc.md` | — |
+| `izdelie_cfrp_t1100g` | `реальные данные/изделия/cfrp_t1100g.md` | — |
+| `izdelie_cfrp_t800s` | `реальные данные/изделия/cfrp_t800s.md` | — |
+| `izdelie_cnt_kompozit` | `реальные данные/изделия/cnt_kompozit.md` | — |
+| `izdelie_cnt_volokno` | `реальные данные/изделия/cnt_volokno.md` | — |
+| `izdelie_coilgun` | `реальные данные/изделия/coilgun.md` | `stal_st3`, `7440-50-8`, `aluminum_electrolytic`, `becu`, `7440-50-8`, `stal_st3` |
+| `izdelie_composite_material` | `реальные данные/изделия/composite_material.md` | — |
+| `izdelie_copper_wire` | `реальные данные/изделия/copper_wire.md` | — |
+| `izdelie_copv` | `реальные данные/изделия/copv.md` | `al_6061-t6`, `carbon_fiber_composite`, `ss_316l` |
+| `izdelie_cu_aerogel_regenerator` | `реальные данные/изделия/cu_aerogel_regenerator.md` | — |
+| `izdelie_cu_pena_duocel` | `реальные данные/изделия/cu_pena_duocel.md` | — |
+| `izdelie_dea` | `реальные данные/изделия/dea.md` | `elastomernaya_matritsa`, `1333-86-4`, `al_6061-t6`, `7440-50-8` |
+| `izdelie_dielektricheskie_elastomernye_datchiki` | `реальные данные/изделия/dielektricheskie_elastomernye_datchiki.md` | `elastomernaya_matritsa`, `1333-86-4`, `al_6061-t6` |
+| `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` | `реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md` | `silikon_40_50_shore_a`, `ndfeb`, `7440-50-8`, `spring_steel` |
+| `izdelie_elastomernyh_dempferah` | `реальные данные/изделия/elastomernyh_dempferah.md` | `epdm-kevlar`, `stal_st3`, `steel_1045` |
+| `izdelie_elektroflyuidnye_volokna_mit` | `реальные данные/изделия/elektroflyuidnye_volokna_mit.md` | `silikon_40_50_shore_a`, `7440-50-8`, `aramid` |
+| `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` | `реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md` | `7439-89-6`, `stal_st3`, `7440-50-8`, `stal_st3`, `stal_st3` |
+| `izdelie_emc_underfill` | `реальные данные/изделия/emc_underfill.md` | — |
+| `izdelie_emi-generator` | `реальные данные/изделия/emi-generator.md` | `stal_st3`, `ss_aisi_304`, `al_6061-t6`, `7440-33-7`, `7440-50-8`, `7440-50-8` |
+| `izdelie_epoksid_epon_828_teta` | `реальные данные/изделия/epoksid_epon_828_teta.md` | — |
+| `izdelie_epotek_301_2` | `реальные данные/изделия/epotek_301_2.md` | — |
+| `izdelie_epoxy_molding` | `реальные данные/изделия/epoxy_molding.md` | — |
+| `izdelie_ferritovye_klinya_na_kabelyah_sensorov` | `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md` | `nizn_ferrit`, `32131-17-2` |
+| `izdelie_flat-face_couplings_iso_16028` | `реальные данные/изделия/flat-face_couplings_iso_16028.md` | `steel_1045`, `steel_1045`, `32131-17-2` |
+| `izdelie_fleksury_8_diskov_po_0_15_mm` | `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md` | `spring_steel`, `al_6061-t6`, `steel_1045` |
+| `izdelie_fotonnyi_kristall_filtr` | `реальные данные/изделия/fotonnyi_kristall_filtr.md` | — |
+| `izdelie_fr4` | `реальные данные/изделия/fr4.md` | — |
+| `izdelie_fto_steklo` | `реальные данные/изделия/fto_steklo.md` | — |
+| `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` | `реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md` | `silikon_40_50_shore_a`, `aramid`, `al_6061-t6` |
+| `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` | `реальные данные/изделия/gidrostaticheskie_gazovye_podshipniki_na_gelii.md` | `copper_alloy`, `stainless_steel_440c`, `ss_316l` |
+| `izdelie_gold_coating` | `реальные данные/изделия/gold_coating.md` | — |
+| `izdelie_grafen_aerogel` | `реальные данные/изделия/grafen_aerogel.md` | — |
+| `izdelie_granatomet_m320` | `реальные данные/изделия/granatomet_m320.md` | `steel_4140`, `al_6061-t6`, `32131-17-2`, `al_6061-t6`, `32131-17-2`, `al_6061-t6` |
+| `izdelie_gst_chalcogenide` | `реальные данные/изделия/gst_chalcogenide.md` | — |
+| `izdelie_induktivnyi_nakopitel` | `реальные данные/изделия/induktivnyi_nakopitel.md` | `ss_aisi_304`, `7440-50-8`, `107539-20-8`, `7440-50-8`, `7440-50-8` |
+| `izdelie_ipmc` | `реальные данные/изделия/ipmc.md` | `66796-30-3`, `7440-06-4`, `al_6061-t6` |
+| `izdelie_iridium_sbd` | `реальные данные/изделия/iridium_sbd.md` | `7440-21-3`, `7440-21-3`, `stal_st3` |
+| `izdelie_iron_powder` | `реальные данные/изделия/iron_powder.md` | — |
+| `izdelie_kapillyarnaya_teplovaya_trubka` | `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md` | `7440-50-8`, `7732-18-5`, `7440-50-8` |
+| `izdelie_karbon` | `реальные данные/изделия/karbon.md` | — |
+| `izdelie_kaskadnyi_stirling-kriokuler` | `реальные данные/изделия/kaskadnyi_stirling-kriokuler.md` | `stal_st3`, `stal_st3`, `spring_steel` |
+| `izdelie_kevlar_49` | `реальные данные/изделия/kevlar_49.md` | — |
+| `izdelie_kompensatory` | `реальные данные/изделия/kompensatory.md` | `ss_aisi_304`, `ss_316l`, `ss_aisi_304` |
+| `izdelie_kondensatory_keramicheskie` | `реальные данные/изделия/kondensatory_keramicheskie.md` | `12047-27-7`, `7440-02-0`, `7440-50-8`, `7440-50-8`, `25583-20-4` |
+| `izdelie_lithium_metal` | `реальные данные/изделия/lithium_metal.md` | — |
+| `izdelie_loop_heat_pipe` | `реальные данные/изделия/loop_heat_pipe.md` | `al_6061-t6`, `al_6061-t6`, `al_6061-t6` |
+| `izdelie_low_iron_glass` | `реальные данные/изделия/low_iron_glass.md` | — |
+| `izdelie_lt-sofc` | `реальные данные/изделия/lt-sofc.md` | `ni-ysz`, `8ysz`, `lsm_cathode`, `crofer_22_apu`, `glass_ceramic_bcas`, `ss_aisi_304` |
+| `izdelie_lumotive_metasurface` | `реальные данные/изделия/lumotive_metasurface.md` | — |
+| `izdelie_marx_generator` | `реальные данные/изделия/marx_generator.md` | `stal_st3`, `12047-27-7`, `oksid_alyuminiya`, `nichrome`, `7440-50-8`, `oksid_alyuminiya` |
+| `izdelie_mednyi_provod` | `реальные данные/изделия/mednyi_provod.md` | `7440-50-8`, `25036-53-7` |
+| `izdelie_memristornye_matritsy` | `реальные данные/изделия/memristornye_matritsy.md` | `12055-23-1`, `7440-21-3`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
+| `izdelie_metalinza` | `реальные данные/изделия/metalinza.md` | `metapoverhnost`, `borosilikatnoe_steklo`, `7631-86-9` |
+| `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` | `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md` | `7440-50-8`, `7440-50-8`, `ss_aisi_304` |
+| `izdelie_mikrokapsuly_dcpd` | `реальные данные/изделия/mikrokapsuly_dcpd.md` | — |
+| `izdelie_mikrokapsuly_dcpd_v_elastomere` | `реальные данные/изделия/mikrokapsuly_dcpd_v_elastomere.md` | — |
+| `izdelie_minigun_m134` | `реальные данные/изделия/minigun_m134.md` | `steel_4150`, `steel_4340`, `steel_4340`, `7440-50-8`, `al_6061-t6` |
+| `izdelie_mmrtg` | `реальные данные/изделия/mmrtg.md` | `12059-95-9`, `pbte_teg`, `al_6061-t6`, `7439-98-7`, `al_6063-t5`, `inconel_625`, `7631-86-9` |
+| `izdelie_mnogosloinoe_dlar` | `реальные данные/изделия/mnogosloinoe_dlar.md` | — |
+| `izdelie_monocrystalline_si` | `реальные данные/изделия/monocrystalline_si.md` | — |
+| `izdelie_mptm` | `реальные данные/изделия/mptm.md` | `inconel_625`, `7440-50-8`, `ss_316l`, `stal_st3` |
+| `izdelie_mylar` | `реальные данные/изделия/mylar.md` | — |
+| `izdelie_nafion_117` | `реальные данные/изделия/nafion_117.md` | — |
+| `izdelie_nasa_asc-e_srsc` | `реальные данные/изделия/nasa_asc-e_srsc.md` | `inconel_625`, `ss_316l`, `al_6061-t6`, `inconel_718`, `inconel_718`, `7440-50-8` |
+| `izdelie_ndfeb_magnity` | `реальные данные/изделия/ndfeb_magnity.md` | — |
+| `izdelie_neilonovaya_nit` | `реальные данные/изделия/neilonovaya_nit.md` | — |
+| `izdelie_neodimovye_magnitnye_diski` | `реальные данные/изделия/neodimovye_magnitnye_diski.md` | — |
+| `izdelie_ni63_metal` | `реальные данные/изделия/ni63_metal.md` | — |
+| `izdelie_obd-ii` | `реальные данные/изделия/obd-ii.md` | `copper_alloy`, `7440-21-3`, `32131-17-2` |
+| `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` | `реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md` | `7440-50-8`, `tedlar_pet`, `aramid`, `copper_alloy` |
+| `izdelie_optovolokonnaya_shina` | `реальные данные/изделия/optovolokonnaya_shina.md` | `1303-00-0`, `ingaas`, `stal_st3`, `14808-60-7` |
+| `izdelie_pcm` | `реальные данные/изделия/pcm.md` | `gst`, `gst`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
+| `izdelie_pcm_rt35` | `реальные данные/изделия/pcm_rt35.md` | — |
+| `izdelie_pcm_thermal` | `реальные данные/изделия/pcm_thermal.md` | — |
+| `izdelie_pe_separator` | `реальные данные/изделия/pe_separator.md` | — |
+| `izdelie_peek_volokno` | `реальные данные/изделия/peek_volokno.md` | — |
+| `izdelie_pezoelektricheskii_gromkogovoritel` | `реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md` | `12047-27-7`, `latun_c36000`, `32131-17-2`, `7440-50-8` |
+| `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami` | `реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md` | `steel_1045`, `100cr6`, `ndfeb`, `al_6061-t6` |
+| `izdelie_plastic_qfp` | `реальные данные/изделия/plastic_qfp.md` | — |
+| `izdelie_pof` | `реальные данные/изделия/pof.md` | — |
+| `izdelie_poristyi_gazovyi_podshipnik_iz_sic` | `реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md` | `sic_b4c_nanostrukturirovannyi_gibrid`, `ss_316l`, `ss_316l` |
+| `izdelie_povorotnoe_uplotnenie` | `реальные данные/изделия/povorotnoe_uplotnenie.md` | `ss_316l`, `steel_1045`, `sic_b4c_nanostrukturirovannyi_gibrid`, `100cr6` |
+| `izdelie_pp_membrane` | `реальные данные/изделия/pp_membrane.md` | — |
+| `izdelie_pt_carbon` | `реальные данные/изделия/pt_carbon.md` | — |
+| `izdelie_ptfe_kompozit_du_vtulki` | `реальные данные/изделия/ptfe_kompozit_du_vtulki.md` | — |
+| `izdelie_ptfe_kompozit_vtulki` | `реальные данные/изделия/ptfe_kompozit_vtulki.md` | — |
+| `izdelie_pu238_oxide` | `реальные данные/изделия/pu238_oxide.md` | — |
+| `izdelie_razryvnye_mufty_iso_16028` | `реальные данные/изделия/razryvnye_mufty_iso_16028.md` | `steel_1045`, `steel_1045`, `stainless_steel_440c` |
+| `izdelie_reshetchatyi_karkas` | `реальные данные/изделия/reshetchatyi_karkas.md` | `al_6061-t6`, `al_6061-t6`, `al_6061-t6` |
+| `izdelie_reversivnye_pelte` | `реальные данные/изделия/reversivnye_pelte.md` | `1304-82-1`, `oksid_alyuminiya`, `7440-50-8`, `splav_sn-pb` |
+| `izdelie_sacnt_sf` | `реальные данные/изделия/sacnt_sf.md` | — |
+| `izdelie_sapfir_ar` | `реальные данные/изделия/sapfir_ar.md` | — |
+| `izdelie_silan_praimer` | `реальные данные/изделия/silan_praimer.md` | — |
+| `izdelie_silica_aerogel_blanket` | `реальные данные/изделия/silica_aerogel_blanket.md` | — |
+| `izdelie_silicon_carbide` | `реальные данные/изделия/silicon_carbide.md` | — |
+| `izdelie_silicon_wafer` | `реальные данные/изделия/silicon_wafer.md` | — |
+| `izdelie_silicone_textile_composite` | `реальные данные/изделия/silicone_textile_composite.md` | — |
+| `izdelie_sot-mram` | `реальные данные/изделия/sot-mram.md` | `coefeb_mgo`, `7440-21-3`, `7440-21-3`, `7440-21-3`, `7440-21-3` |
+| `izdelie_spectra` | `реальные данные/изделия/spectra.md` | — |
+| `izdelie_stainless_steel_304` | `реальные данные/изделия/stainless_steel_304.md` | — |
+| `izdelie_svintsovo-kislotnye_akb` | `реальные данные/изделия/svintsovo-kislotnye_akb.md` | `1309-60-0`, `7439-92-1`, `h2so4_aqueous`, `7631-86-9`, `pb_sb_alloy`, `9003-07-0`, `latun_c36000` |
+| `izdelie_svobodnoporshnevoi_stirling` | `реальные данные/изделия/svobodnoporshnevoi_stirling.md` | `inconel_718`, `ss_316l`, `ss_aisi_304`, `al_6061-t6`, `ndfeb`, `ss_aisi_304` |
+| `izdelie_tcp` | `реальные данные/изделия/tcp.md` | `32131-17-2`, `nichrome`, `copper_alloy` |
+| `izdelie_tedlar` | `реальные данные/изделия/tedlar.md` | — |
+| `izdelie_tedlar_pet` | `реальные данные/изделия/tedlar_pet.md` | — |
+| `izdelie_termoelektricheskii_postoyannyi_magnit` | `реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md` | `1304-82-1`, `al_6061-t6`, `al_6061-t6`, `ss_aisi_304`, `7631-86-9` |
+| `izdelie_termomoduli_pelte` | `реальные данные/изделия/termomoduli_pelte.md` | `1304-82-1`, `oksid_alyuminiya`, `7440-50-8`, `splav_sn-pb`, `7440-50-8` |
+| `izdelie_tin_metal` | `реальные данные/изделия/tin_metal.md` | — |
+| `izdelie_tpv` | `реальные данные/изделия/tpv.md` | `7440-33-7`, `ingaas`, `7631-86-9`, `7782-42-5` |
+| `izdelie_tpv-lenty` | `реальные данные/изделия/tpv-lenty.md` | `7440-33-7`, `ingaassb`, `al_6061-t6`, `7440-50-8` |
+| `izdelie_tsa` | `реальные данные/изделия/tsa.md` | `7440-50-8`, `9002-88-4`, `al_6061-t6` |
+| `izdelie_tungsten_electrodes` | `реальные данные/изделия/tungsten_electrodes.md` | — |
+| `izdelie_tverdooksidnyi_toplivnyi_element` | `реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md` | `ni-ysz`, `8ysz`, `lsm_cathode`, `crofer_22_apu`, `glass_ceramic_bcas`, `ss_aisi_304` |
+| `izdelie_tverdotelnye_akkumulyatory` | `реальные данные/изделия/tverdotelnye_akkumulyatory.md` | `7782-42-5`, `lini_mn_co_o2`, `li7la3zr2o12`, `25036-53-7`, `7440-50-8`, `7429-90-5`, `al_6061-t6` |
+| `izdelie_uhmwpe_dyneema` | `реальные данные/изделия/uhmwpe_dyneema.md` | — |
+| `izdelie_uo2_pellets` | `реальные данные/изделия/uo2_pellets.md` | — |
+| `izdelie_usb-c` | `реальные данные/изделия/usb-c.md` | `stainless_steel_440c`, `copper_alloy`, `tedlar_pet`, `stainless_steel_440c` |
+| `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` | `реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md` | `107539-20-8`, `ndfeb`, `100cr6`, `107539-20-8`, `ndfeb`, `ss_aisi_304`, `ss_aisi_304` |
+| `izdelie_ybco_bulk` | `реальные данные/изделия/ybco_bulk.md` | — |
+| `izdelie_zeno_power_am-241` | `реальные данные/изделия/zeno_power_am-241.md` | `al_6061-t6`, `7440-06-4`, `7440-33-7`, `1304-82-1` |
+| `izdelie_zubchataya_mufta` | `реальные данные/изделия/zubchataya_mufta.md` | `stal_st3`, `steel_1045`, `fkm-silikon`, `steel_1045` |
 
 ## 4. Обёртки §12.7 и покрытие кандидатами
 
-- `izdelie_akusticheskaya_linza` → `работа и и/изделия/сенсоры/zvukovaya_linza__ии/_index.md` (созданная обёртка ИИ-улучшения изделия)
-- `izdelie_asrg` → `работа и и/изделия/энергетическая/asrg__ии/_index.md` (созданная обёртка ИИ-улучшения изделия)
+- `izdelie_akusticheskaya_linza` → `работа и и/изделия/zvukovaya_linza__ии.md` (созданная обёртка ИИ-улучшения изделия)
+- `izdelie_asrg` → `работа и и/изделия/asrg__ии.md` (созданная обёртка ИИ-улучшения изделия)
 
 Изделий без обёртки и без кандидатов: **137** (сначала поле «альтернативы» — раздел 1, затем кандидаты); изделий с обёрткой, но без новых кандидатов: **1** (обёртка создана; дальнейший подбор — по мере заполнения поля).
 

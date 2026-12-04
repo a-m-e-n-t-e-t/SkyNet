@@ -123,7 +123,7 @@ cas: null   # стекло с низким содержанием железа (
 **Используется в частях/изделиях:**
 - `perovskite_tandem` — переднее стекло (доля массы 0.55;
   `часть_perovskite_tandem_front_glass`, доля 1.0) —
-  [perovskite_tandem](../изделия/энергетическая/perovskite_tandem/_index.md)
+  [perovskite_tandem](../изделия/perovskite_tandem.md)
 
 ## Аналоги и заменители
 

@@ -55,7 +55,7 @@ id: izdelie_mikrokanalnye_ohlazhdayuschie_plastiny
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` → [_index](../../../../../реальные данные/изделия/система_охлаждения/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md)
+- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` → [_index](../../../../../реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md)
 
 **Технологии:**
 - `frezervanie_chpu` → [frezervanie_chpu](../../../../../реальные данные/технологии/frezervanie_chpu.md)
