@@ -34,19 +34,19 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
     обоснование_выбора: основной вариант материала tedlar_pet
     источник_обоснования: web_search
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
-  материал: aramid
+  материал: 25035-37-4
   форма: плетёный чулок
   доля_массы: 0.1
   оптимальная_структура:
-    вариант_id: aramid-volokno-kevlar
+    вариант_id: ppta-volokno-kevlar
     обоснование_выбора: основной вариант материала aramid
     источник_обоснования: web_search
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
-  материал: copper_alloy
+  материал: cuchr1zr
   форма: штампованные контакты
   доля_массы: 0.05
   оптимальная_структура:
-    вариант_id: copper-alloy-cw106c
+    вариант_id: cuchr1zr-поликристаллический
     обоснование_выбора: основной вариант материала copper_alloy
     источник_обоснования: web_search
 технологии_частей:
@@ -70,7 +70,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aramid
+  - материал: 25035-37-4
     роль: чулок/оплётка
   - материал: 9002-84-0
     роль: лента
@@ -78,7 +78,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: наконечники
   - материал: 25583-20-4
     роль: покрытие
@@ -93,12 +93,12 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov
-- материал: aramid
+- материал: 25035-37-4
   форма: плетёный чулок
   суммарная_доля_массы: 0.1
   источники_частей:
   - часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
-- материал: copper_alloy
+- материал: cuchr1zr
   форма: штампованные контакты
   суммарная_доля_массы: 0.05
   источники_частей:
@@ -179,8 +179,8 @@ scaling_type: количественный
 
 - `copper` (форма: плетёные проволоки) → [`copper`](../материалы/7440-50-8.md)
 - `tedlar_pet` (форма: плёнки) → [`tedlar_pet`](../материалы/tedlar_pet.md)
-- `aramid` (форма: плетёный чулок) → [`aramid`](../материалы/aramid.md)
-- `copper_alloy` (форма: штампованные контакты) → [`copper_alloy`](../материалы/copper_alloy.md)
+- `25035-37-4` (форма: плетёный чулок) → [`25035-37-4`](../материалы/25035-37-4.md)
+- `cuchr1zr` (форма: штампованные контакты) → [`cuchr1zr`](../материалы/cuchr1zr.md)
 
 ## Используемые технологии
 

@@ -117,7 +117,7 @@ id: izdelie_intel_loihi_2
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: обрабатываемый
 - часть: часть_intel_loihi_2_thermal_spreader
   технология: frezervanie_chpu

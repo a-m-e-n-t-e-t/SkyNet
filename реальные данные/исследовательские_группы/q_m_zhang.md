@@ -51,7 +51,7 @@ id: group_q_m_zhang
 
 **Материалы (поле `исследовательская_группа` в карточке материала, F7):**
 - [p_vdf-trfe-cfe](../материалы/p_vdf-trfe-cfe.md) — релаксорный терполимер P(VDF-TrFE-CFE)
-- [halve_p_vdf-trfe-cfe](../материалы/halve_p_vdf-trfe-cfe.md) — ИИ-материал на базе P(VDF-TrFE-CFE)
+- [halve_p_vdf-trfe-cfe](../материалы/p_vdf-trfe-cfe.md) — ИИ-материал на базе P(VDF-TrFE-CFE)
 
 ## Источники
 

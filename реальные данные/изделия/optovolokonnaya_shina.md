@@ -95,7 +95,7 @@ scaling_type: количественный
     роль: экраны-корпуса
   - материал: fr4
     роль: платы модулей
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: разъёмы и контакты
 - часть: часть_optovolokonnaya_shina_volokonnyi_trakt
   технология: splavlenie_opticheskih_volokon

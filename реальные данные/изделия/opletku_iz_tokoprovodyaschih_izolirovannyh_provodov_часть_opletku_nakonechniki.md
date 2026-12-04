@@ -14,7 +14,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakon
 дочерние_части: []
 материалы_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
-  материал: copper_alloy
+  материал: cuchr1zr
   форма: штампованные контакты
   доля_массы: 0.8
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: наконечники
   - материал: 25583-20-4
     роль: покрытие
@@ -99,7 +99,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper_alloy` (доля в части: 0,8; роль: наконечники; форма: штампованные контакты)
+- `cuchr1zr` (доля в части: 0,8; роль: наконечники; форма: штампованные контакты)
 - `tin` (доля в части: 0,2; роль: покрытие; форма: лужение)
 
 ## Используемые технологии

@@ -65,7 +65,7 @@ id: izdelie_halve
 **Материалы:**
 - `silicon_wafer`
 - `bt_resin` → [bt_resin](../../../../../реальные данные/материалы/bt_resin.md)
-- `copper_alloy` → [copper_alloy](../../../../../реальные данные/материалы/copper_alloy.md)
+- `cuchr1zr` → [copper_alloy](../../../../../реальные данные/материалы/cuchr1zr.md)
 - `copper` → [copper](../../../../../реальные данные/материалы/7440-50-8.md)
 - `epoxy_molding` → [epoxy_molding](../../../../../реальные данные/материалы/epoxy_molding.md)
 - `ceramic_mlcc` → [ceramic_mlcc](../../../../../реальные данные/материалы/ceramic_mlcc.md)

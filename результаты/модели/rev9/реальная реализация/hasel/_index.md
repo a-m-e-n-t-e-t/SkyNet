@@ -60,7 +60,7 @@ id: izdelie_hasel
 - `lite_pod_davleniem` → [lite_pod_davleniem](../../../../../реальные данные/технологии/lite_pod_davleniem.md)
 
 **Материалы:**
-- `halve_p_vdf-trfe-cfe` → [halve_p_vdf-trfe-cfe](../../../../../реальные данные/материалы/halve_p_vdf-trfe-cfe.md)
+- `p_vdf-trfe-cfe` → [halve_p_vdf-trfe-cfe](../../../../../реальные данные/материалы/p_vdf-trfe-cfe.md)
 - `al_6061-t6` → [al_6061-t6](../../../../../реальные данные/материалы/al_6061-t6.md)
 - `poliimid` → [poliimid](../../../../../реальные данные/материалы/25036-53-7.md)
 - `peek` → [peek](../../../../../реальные данные/материалы/31694-16-3.md)
@@ -125,7 +125,7 @@ id: izdelie_hasel
 
 ## Используемые материалы
 
-- `halve_p_vdf-trfe-cfe` → [`halve_p_vdf-trfe-cfe.md`](../../../../../реальные данные/материалы/halve_p_vdf-trfe-cfe.md) — P(VDF-TrFE-CFE) релаксорный ферроэлектрик, форма electroactive_actuator (ядро)
+- `p_vdf-trfe-cfe` → [`halve_p_vdf-trfe-cfe.md`](../../../../../реальные данные/материалы/p_vdf-trfe-cfe.md) — P(VDF-TrFE-CFE) релаксорный ферроэлектрик, форма electroactive_actuator (ядро)
 - `al_6061-t6` → [`al_6061-t6.md`](../../../../../реальные данные/материалы/al_6061-t6.md) — алюминиевый сплав 6061-T6, форма корпуса_электроники (housing)
 - `poliimid` → [`poliimid.md`](../../../../../реальные данные/материалы/25036-53-7.md) — полиимид (Kapton), форма изоляция_проводов (жгут, HV-изоляция)
 - `peek` → [`peek.md`](../../../../../реальные данные/материалы/31694-16-3.md) — PEEK 450G, форма инжекционные_детали_450g (HV клеммные колодки)

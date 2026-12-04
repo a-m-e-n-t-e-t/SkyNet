@@ -73,7 +73,7 @@ real_check:
 
 **Материалы:**
 - `ti-6al-4v` → [ti-6al-4v](../../../../реальные данные/материалы/ti-6al-4v.md)
-- `tungsten_alloy` → [tungsten_alloy](../../../../реальные данные/материалы/tungsten_alloy.md)
+- `w-ni-fe` → [tungsten_alloy](../../../../реальные данные/материалы/w-ni-fe.md)
 - `silicone-textile_composite` → [silicone-textile_composite](../../../../реальные данные/материалы/silicone-textile_composite.md)
 
 ## Расчёт параметров
@@ -127,7 +127,7 @@ Wrapper-изделие для модели `SkyNet-TX` (тип: гуманоид
 ## Используемые материалы
 
 - `ti-6al-4v` (форма: планер_и_космические_изделия) → [`ti-6al-4v`](../../../../реальные данные/материалы/ti-6al-4v.md)
-- `tungsten_alloy` (форма: высокотемпературные_узлы_плазменных_устройств) → [`tungsten_alloy`](../../../../реальные данные/материалы/tungsten_alloy.md)
+- `w-ni-fe` (форма: высокотемпературные_узлы_плазменных_устройств) → [`w-ni-fe`](../../../../реальные данные/материалы/w-ni-fe.md)
 - `silicone-textile_composite` (форма: протезная_кожа_силиконовая) → [`silicone-textile_composite`](../../../../реальные данные/материалы/silicone-textile_composite.md)
 
 

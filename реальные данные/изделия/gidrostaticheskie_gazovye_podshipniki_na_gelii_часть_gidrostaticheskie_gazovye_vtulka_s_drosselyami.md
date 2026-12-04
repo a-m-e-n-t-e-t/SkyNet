@@ -13,7 +13,7 @@ id: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_
 дочерние_части: []
 материалы_частей:
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
-  материал: copper_alloy
+  материал: cuchr1zr
   форма: точёная втулка
   доля_массы: 0.6
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
@@ -50,7 +50,7 @@ scaling_type: количественный
   технология: honing_plateau_finish
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: бронзовая втулка
   - материал: ss_aisi_304
     роль: корпус и каналы
@@ -100,7 +100,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper_alloy` (доля в части: 0,6; роль: бронзовая втулка; форма: точёная втулка)
+- `cuchr1zr` (доля в части: 0,6; роль: бронзовая втулка; форма: точёная втулка)
 - `ss_aisi_304` (доля в части: 0,4; роль: корпус и каналы; форма: точёные детали)
 
 ## Используемые технологии

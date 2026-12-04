@@ -93,7 +93,7 @@ real_check:
 
 **Материалы:**
 - `carbon_fiber_composite` → [carbon_fiber_composite](../../../../реальные данные/материалы/carbon_fiber_composite.md)
-- `liquid_metal_polyalloy` → [liquid_metal_polyalloy](../../../../реальные данные/материалы/liquid_metal_polyalloy.md)
+- `zhidkometallicheskii_elastomer` → [liquid_metal_polyalloy](../../../../реальные данные/материалы/zhidkometallicheskii_elastomer.md)
 
 ## Расчёт параметров
 
@@ -138,7 +138,7 @@ Wrapper-изделие для модели `SkyNet-Rev9` (тип: гуманои
 ## Используемые материалы
 
 - `carbon_fiber_composite` (форма: силовые_элементы_эндоскелета) → [`carbon_fiber_composite`](../../../../реальные данные/материалы/carbon_fiber_composite.md)
-- `liquid_metal_polyalloy` (форма: эластомерная_оболочка_для_инфильтрации) → [`liquid_metal_polyalloy`](../../../../реальные данные/материалы/liquid_metal_polyalloy.md)
+- `zhidkometallicheskii_elastomer` (форма: эластомерная_оболочка_для_инфильтрации) → [`zhidkometallicheskii_elastomer`](../../../../реальные данные/материалы/zhidkometallicheskii_elastomer.md)
 
 
 ## Ограничения

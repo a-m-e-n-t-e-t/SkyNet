@@ -25,11 +25,11 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
     обоснование_выбора: основной вариант материала silikon_40_50_shore_a
     источник_обоснования: web_search
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_pletenaya_obolochka
-  материал: aramid
+  материал: 25035-37-4
   форма: плетёный чулок
   доля_массы: 0.45
   оптимальная_структура:
-    вариант_id: aramid-volokno-kevlar
+    вариант_id: ppta-volokno-kevlar
     обоснование_выбора: основной вариант материала aramid
     источник_обоснования: web_search
 - часть: часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_fittingi
@@ -51,7 +51,7 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aramid
+  - материал: 25035-37-4
     роль: плетёные волокна
   - материал: 32131-17-2
     роль: плетёные волокна
@@ -113,7 +113,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.25
   источники_частей:
   - часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr
-- материал: aramid
+- материал: 25035-37-4
   форма: плетёный чулок
   суммарная_доля_массы: 0.45
   источники_частей:
@@ -161,7 +161,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `silikon_40_50_shore_a` (форма: экструзионная трубка) → [`silikon_40_50_shore_a`](../материалы/silikon_40_50_shore_a.md)
-- `aramid` (форма: плетёный чулок) → [`aramid`](../материалы/aramid.md)
+- `25035-37-4` (форма: плетёный чулок) → [`25035-37-4`](../материалы/25035-37-4.md)
 - `al_6061-t6` (форма: точёные детали) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 
 ## Используемые технологии

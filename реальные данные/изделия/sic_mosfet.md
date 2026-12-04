@@ -94,7 +94,7 @@ id: izdelie_sic_mosfet
   технология: galvanika
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: обрабатываемый
 - часть: часть_sic_mosfet_wire_bonds
   технология: diffuzionnaya_svarka

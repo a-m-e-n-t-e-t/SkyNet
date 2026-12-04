@@ -14,7 +14,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashc
 дочерние_части: []
 материалы_частей:
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
-  материал: aramid
+  материал: 25035-37-4
   форма: плетёный чулок
   доля_массы: 0.5
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_zashchitnaya_obmotka
@@ -49,7 +49,7 @@ scaling_type: количественный
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aramid
+  - материал: 25035-37-4
     роль: чулок/оплётка
   - материал: 9002-84-0
     роль: лента
@@ -97,7 +97,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `aramid` (доля в части: 0,5; роль: чулок/оплётка; форма: плетёный чулок)
+- `25035-37-4` (доля в части: 0,5; роль: чулок/оплётка; форма: плетёный чулок)
 - `ptfe` (доля в части: 0,5; роль: лента; форма: обмоточная лента)
 
 ## Используемые технологии

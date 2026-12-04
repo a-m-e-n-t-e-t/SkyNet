@@ -109,7 +109,7 @@ Half-structure (hollow chest+head). Polyallyo заполняет cavities. Extre
 
 ## Используемые материалы
 
-- `cfrp_t1100g` → [`cnt.md`](../../../../../реальные данные/материалы/cnt.md)
+- `cfrp_t1100g` → [`carbon_fiber_composite.md`](../../../../../реальные данные/материалы/carbon_fiber_composite.md)   <!-- правка 2026-12-04: ссылка ошибочно вела на cnt (CFRP-композит ≠ углеродные нанотрубки) -->
 
 ## Ограничения
 

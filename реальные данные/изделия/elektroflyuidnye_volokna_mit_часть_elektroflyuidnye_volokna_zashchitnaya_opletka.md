@@ -14,7 +14,7 @@ id: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnay
 дочерние_части: []
 материалы_частей:
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
-  материал: aramid
+  материал: 25035-37-4
   форма: плетёная оплётка
   доля_массы: 0.5
 - часть: часть_elektroflyuidnye_volokna_mit_elektroflyuidnye_volokna_zashchitnaya_opletka
@@ -49,7 +49,7 @@ scaling_type: количественный
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: aramid
+  - материал: 25035-37-4
     роль: силовые нити
   - материал: tedlar_pet
     роль: полиэфирные волокна
@@ -97,7 +97,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `aramid` (доля в части: 0,5; роль: силовые нити; форма: плетёная оплётка)
+- `25035-37-4` (доля в части: 0,5; роль: силовые нити; форма: плетёная оплётка)
 - `tedlar_pet` (доля в части: 0,5; роль: полиэфирные волокна; форма: текстильная оплётка)
 
 ## Используемые технологии
