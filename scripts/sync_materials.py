@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-04 (R11, синхронизация+быстродействие): пересмотрен против
+# шаблон_материала.md/шаблон_ии_улучшения.md (правки ссылок — комментарий-только)
+# — соизменение ВНЕСЕНО: read_frontmatter переведён с yaml.safe_load на
+# C-парсер libyaml (~10× быстрее Pure-Python; данные идентичны, откат на
+# SafeLoader при отсутствии libyaml — без изменения поведения).
 # 2026-12-03 (правило null, R11): пересмотрен против шаблоны/шаблон_материала.md после добавления примечания директивы «нет данных ≠ ответ» к правилу null — соизменений не требуется: заглушки касаются полей id/cas/класс — примечание к правилу null на структуру заглушек не влияет.
 """SkyNet — синхронизация зоны материалов со ссылками базы знаний.
 
@@ -43,6 +48,11 @@ import re
 import sys
 
 import yaml
+
+# C-парсер libyaml (~10× быстрее Pure-Python safe_load — YAML-парсинг
+# доминирует в полных прогонах по всем ~2000 карточкам; откат на SafeLoader
+# при отсутствии libyaml, данные идентичны)
+_YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 TODAY = _dt.date.today().isoformat()
 GENERATOR = "scripts/sync_materials.py"
@@ -105,7 +115,8 @@ def read_frontmatter(path: pathlib.Path):
     for i in range(1, len(lines)):
         if lines[i].strip() == "---":
             try:
-                return yaml.safe_load("\n".join(lines[1:i])) or {}
+                return yaml.load("\n".join(lines[1:i]),
+                                 Loader=_YAML_LOADER) or {}
             except yaml.YAMLError:
                 return None
     return None

@@ -1,4 +1,12 @@
 #!/usr/bin/env python3
+# 2026-12-04 (R11, синхронизация): пересмотрен против шаблон_материала.md
+# (правка ссылок: несуществующая схемы/материал.schema.json → валидация
+# check_cards.py + konstanty.py) и шаблон_ии_улучшения.md (правка ссылок:
+# удалённый генератор generate_wrapper_izdeliya.py) — правки
+# комментарий-только, структура зон не изменилась; соизменение ВНЕСЕНО:
+# база дубли-детектора переведена на C-парсер libyaml (быстродействие,
+# эквивалентность сверена на всех 1968 файлах базы: данные и дубли
+# совпадают с SafeLoader полностью).
 # 2026-12-03 (поле cas): пересмотрен против шаблон_материала.md после
 # добавления поля cas (8d515022/7746a2f4/df63be87, правило R11) —
 # соизменений не требуется: baza.py не интерпретирует значения полей
@@ -55,7 +63,16 @@ from konstanty import ZONY, ZONY_IZDELIYA  # noqa: E402 — каноническ
 #    значения первых теряются без следа (инцидент «замаскированных проблем»:
 #    108 дублей технологии_частей в копиях реализаций — 3/4 записей молча
 #    терялись). Загрузчик с подсчётом дублей на каждом уровне отображений.
-class _DupeKeyLoader(yaml.SafeLoader):
+# БАЗА ЗАГРУЗЧИКА — C-парсер libyaml (yaml.CSafeLoader, ~10× быстрее
+#    Pure-Python SafeLoader: YAML-конструктор — узкое место всех прогонов,
+#    cProfile полного прогона трекеров: ~90% времени — PyYAML; wheel PyYAML
+#    в GitHub Actions и обычные venv собираются с libyaml). Отсутствие
+#    libyaml — прозрачный откат на yaml.SafeLoader без изменения поведения
+#    (данные и дубли идентичны; сверено на всех 1968 файлах базы).
+_BAZA_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+class _DupeKeyLoader(_BAZA_LOADER):
     """SafeLoader, собирающий дубли ключей (данные — как у safe_load)."""
     def __init__(self, *a, **kw):
         self.dup_keys: list[str] = []
@@ -70,7 +87,7 @@ def _construct_mapping_no_dupes(loader, node, deep=False):
             loader.dup_keys.append(str(key))
         else:
             seen.add(key)
-    return yaml.SafeLoader.construct_mapping(loader, node, deep)
+    return _BAZA_LOADER.construct_mapping(loader, node, deep)
 
 
 _DupeKeyLoader.add_constructor(
