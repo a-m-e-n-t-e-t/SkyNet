@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-04 (плоские изделия, запрос пользователя): пересмотрен по
+# «файлы изделий и их частей нужно переместить в 1 папку и автоматически
+# переименовать файлы (формат имени файла части <имя_изделия>_часть_<имя
+# части>)» — ВНЕСЕНЫ соизменения: сбор карточек зон изделий — плоский
+# glob (изделие — <имя>.md, часть/сборка — <изделие>_часть_<имя>.md,
+# обёртки — <оригинал>__ии.md и <изделие>__ии_часть_<имя>__ии.md;
+# миграция scripts/migrate_ploskie_izdeliya.py); признак части — маркер
+# «_часть_» в имени файла (раньше — «p.name != _index.md»); host_of —
+# только тип «изделие» (папок _index.md больше нет); цитата списка
+# изделий и путь частей в сводном реестре — плоская зона.
 # 2026-12-04 (R11, синхронизация+быстродействие): пересмотрен против
 # шаблон_материала.md/шаблон_ии_улучшения.md (правки ссылок — комментарий-только)
 # — соизменение ВНЕСЕНО: парсинг front matter (read_frontmatter → baza.read_fm)
@@ -146,17 +156,19 @@ def collect_cards(root: pathlib.Path) -> dict:
 
     izd = rd / "изделия"
     if izd.is_dir():
-        for p in sorted(izd.rglob("*.md")):
-            if p.name.startswith("_") and p.name != "_index.md":
+        # зона плоская с 2026-12-04 (миграция migrate_ploskie_izdeliya.py):
+        # изделие — <имя>.md, часть/сборка — <изделие>_часть_<имя>.md
+        for p in sorted(izd.glob("*.md")):
+            if p.name.startswith("_"):
                 continue
             fm = read_frontmatter(p)
             if not isinstance(fm, dict):
                 continue
             rid = str(fm.get("id") or "")
             # часть — по любому признаку (§12.6): id-префикс, родитель, уровень 2–4
-            # или плоский файл <часть>.md; изделие верхнего уровня — _index.md без родителя
+            # или маркер «_часть_» в имени плоского файла; изделие — без них
             is_part = (rid.startswith("часть_") or bool(fm.get("родитель"))
-                       or to_int(fm.get("уровень_номер")) > 1 or p.name != "_index.md")
+                       or to_int(fm.get("уровень_номер")) > 1 or "_часть_" in p.name)
             cards["часть" if is_part else "изделие"].append(
                 {"path": p, "fm": fm, "domain": "реальные данные",
                  "id": rid, "title": h1_title(p)})
@@ -182,10 +194,11 @@ def collect_cards(root: pathlib.Path) -> dict:
                 if not p.name.startswith("_"):
                     add(kind, p, "работа и и")
     if (wii / "изделия").is_dir():
-        # обёртки и части — папки с _index.md (+ плоские файлы часть_*.md);
+        # обёртки и копии их частей — плоские файлы (<оригинал>__ии.md,
+        # <изделие>__ии_часть_<имя>__ии.md; до уплощения — папки с _index.md);
         # сгенерированные списки (_список_*.md) карточками НЕ считаются
-        for p in sorted((wii / "изделия").rglob("*.md")):
-            if p.name.startswith("_") and p.name != "_index.md":
+        for p in sorted((wii / "изделия").glob("*.md")):
+            if p.name.startswith("_"):
                 continue
             fm = read_frontmatter(p)
             if not isinstance(fm, dict):
@@ -356,7 +369,7 @@ def build_products(recs, zone_dir, mirror=False):
     else:
         front = fm_block("реальные данные/изделия/", "реальные данные", schet)
         quote = ("**Единый источник данных.** Классификация, B-BOM и масса — в карточках изделий "
-                 "(`_index.md`); GitHub отрендерит front matter таблицей. Список — только "
+                 "(`<имя>.md`, плоская зона); GitHub отрендерит front matter таблицей. Список — только "
                  "навигация: id, название, путь (F26).")
         title = "SkyNet — Список изделий (плоский индекс)"
     return front, page(title, quote, sections)
@@ -375,7 +388,7 @@ def build_parts(cards, zone_dir):
                 return None
             seen.add(parent)
             cur = by_id[parent]
-            if cur["fm"].get("тип") == "изделие" or cur["path"].name == "_index.md":
+            if cur["fm"].get("тип") == "изделие":
                 return cur
 
     parts = sorted(cards["часть"], key=lambda r: r["id"])
@@ -650,7 +663,7 @@ def build_registry(cards, root, list_paths):
     """Сводный реестр: счётчики доменов × типы + покрытие списками."""
     rows = [
         ("реальные данные", "изделие", cards["изделие"], "реальные данные/изделия/"),
-        ("реальные данные", "часть", cards["часть"], "реальные данные/изделия/ (папки часть_*)"),
+        ("реальные данные", "часть", cards["часть"], "реальные данные/изделия/ (<изделие>_часть_<имя>.md)"),
         ("реальные данные", "материал", cards["материал"], "реальные данные/материалы/"),
         ("реальные данные", "технология", cards["технология"], "реальные данные/технологии/"),
         ("реальные данные", "стандарт", cards["стандарт"], "реальные данные/стандарты/"),

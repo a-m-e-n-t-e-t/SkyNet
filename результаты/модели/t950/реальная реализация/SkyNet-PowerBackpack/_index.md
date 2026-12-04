@@ -60,7 +60,7 @@ id: izdelie_SkyNet-PowerBackpack
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_SkyNet-PowerBackpack` → [_index](../../../../../реальные данные/изделия/система_питания/SkyNet-PowerBackpack/_index.md)
+- `izdelie_SkyNet-PowerBackpack` → [_index](../../../../../реальные данные/изделия/SkyNet-PowerBackpack.md)
 
 **Технологии:**
 - `tape_casting` → [tape_casting](../../../../../реальные данные/технологии/tape_casting.md)

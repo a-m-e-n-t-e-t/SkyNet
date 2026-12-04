@@ -122,7 +122,7 @@ Tsukada, процесс SBB, 1992). Сильные стороны: низкие 
 **Используется в частях/изделиях:**
 - `ibm_northpole` — инкапсуляция кристаллов (доля массы 1.0;
   `часть_ibm_northpole_package`) —
-  [ibm_northpole](../изделия/вычислительная/ibm_northpole/_index.md)
+  [ibm_northpole](../изделия/ibm_northpole.md)
 
 ## Аналоги и заменители
 

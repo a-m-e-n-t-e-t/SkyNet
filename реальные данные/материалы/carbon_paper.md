@@ -158,7 +158,7 @@ Paper»): стандартный газодиффузионный слой (GDL)
 **Используется в частях/изделиях:**
 - `alyuminievo-vozdushnye_toplivnye_elementy` — воздушный катод GDE (доля массы
   0.1667, `часть_..._al_air_vozdushnyi_katod_gde`, форма «GDL-лист») —
-  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/энергетическая/alyuminievo-vozdushnye_toplivnye_elementy/_index.md)
+  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/alyuminievo-vozdushnye_toplivnye_elementy.md)
 
 ## Аналоги и заменители
 

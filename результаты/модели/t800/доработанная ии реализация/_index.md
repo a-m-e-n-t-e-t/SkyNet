@@ -6,7 +6,7 @@ id: izdelie_SkyNet-T800
 используемые_технологии: [vakuumnoe_spekanie, ion_implantation_si, galvanika, frezervanie_chpu, parylene_c, pol-lwir, bare-die_integration, anodirovanie]
 используемые_материалы: [hyperalloy_t800, silicon_neural_net, lithium_hydrogen_cell, living_tissue_clone, si, poliimid, al_6061-t6]
 предок: izdelie_reshetchatyi_karkas
-предок_путь: реальные данные/изделия/каркас/reshetchatyi_karkas/
+предок_путь: реальные данные/изделия/reshetchatyi_karkas.md
 улучшения:
   - тип: замена_материала
     что: "Алюминиевая решётка (Al 6061-T6) → hyperalloy-эндоскелет (canon); реальный аналог сплава — Tribaloy T-800 (Co-Mo-Cr-Si, Laves-фаза)"

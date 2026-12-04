@@ -120,7 +120,7 @@ P(VDF-TrFE-CTFE)
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 - Wikipedia, «Polyvinylidene fluoride» (PVDF, β-фаза, пьезо/электроактивные сополимеры и терполимеры P(VDF-TrFE-CFE/CTFE)): <https://en.wikipedia.org/wiki/Polyvinylidene_fluoride> (проверено 2026-12-01)
-- Карточка базы: tedlar_pet — PVDF (Kynar, Arkema) в фторполимерных ламинах: реальные данные/изделия/компоненты/композитные/tedlar_pet/ (проверено 2026-12-01)
+- Карточка базы: tedlar_pet — PVDF (Kynar, Arkema) в фторполимерных ламинах: реальные данные/изделия/tedlar_pet.md (проверено 2026-12-01)
 
 ## Химический состав
 

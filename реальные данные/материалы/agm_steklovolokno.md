@@ -157,7 +157,7 @@ AGM (Absorbent Glass Mat) — нетканое полотно из ультра�
 **Используется в частях/изделиях:**
 - `litii-tionilhloridnye_batarei` — сепаратор
   (`часть_litii-tionilhloridnye_batarei_separator`, доля массы 0.0009) —
-  [litii-tionilhloridnye_batarei](../изделия/система_питания/litii-tionilhloridnye_batarei/_index.md)
+  [litii-tionilhloridnye_batarei](../изделия/litii-tionilhloridnye_batarei.md)
 
 ## Аналоги и заменители
 

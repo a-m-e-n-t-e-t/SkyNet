@@ -54,9 +54,9 @@ id: group_boyd_corp
 ## Связанные материалы и изделия
 
 **Карточки, ссылающиеся на группу полем `исследовательская_группа`:**
-- [kapillyarnaya_teplovaya_trubka](../изделия/система_охлаждения/kapillyarnaya_teplovaya_trubka/_index.md) — капиллярная тепловая труба
-- [mikrokanalnye_ohlazhdayuschie_plastiny](../изделия/система_охлаждения/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md) — микроканальные пластины
-- [loop_heat_pipe](../изделия/система_охлаждения/loop_heat_pipe/_index.md) — контурная тепловая труба
+- [kapillyarnaya_teplovaya_trubka](../изделия/kapillyarnaya_teplovaya_trubka.md) — капиллярная тепловая труба
+- [mikrokanalnye_ohlazhdayuschie_plastiny](../изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md) — микроканальные пластины
+- [loop_heat_pipe](../изделия/loop_heat_pipe.md) — контурная тепловая труба
 
 
 > Список — только обратные ссылки. Сводные счётчики по группам ведёт CI в индексе
@@ -78,3 +78,4 @@ id: group_boyd_corp
 - [x] Вычисляемых счётчиков в карточке нет (v11.0).
 
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+<!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона (уплощение зон изделий: ссылки на изделия — ../изделия/<имя>.md и <изделие>_часть_<имя>.md; миграция scripts/migrate_ploskie_izdeliya.py) — структура карточки не затронута, соответствует шаблону зоны -->

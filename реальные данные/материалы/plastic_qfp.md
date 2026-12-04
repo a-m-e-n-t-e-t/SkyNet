@@ -121,7 +121,7 @@ CEL) и Sumitomo Bakelite (SUMIKON). Свойства компаунда см. �
 
 **Используется в частях/изделиях:**
 - `epoxy_molding` (компонент) — формовочные компаунды и корпуса —
-  [epoxy_molding](../изделия/компоненты/электронные/epoxy_molding/_index.md)
+  [epoxy_molding](../изделия/epoxy_molding.md)
 
 ## Аналоги и заменители
 

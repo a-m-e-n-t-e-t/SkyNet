@@ -192,7 +192,7 @@ cas: '7429-90-5'   # марка 1100 — Al ≥ 99,0 % (серия 1xxx); Wikipe
 **Используется в частях/изделиях:**
 - `alyuminievo-vozdushnye_toplivnye_elementy` — анод (доля массы 0.1666;
   `часть_..._anode`, доля 1.0, материал canon/ASTM B209) —
-  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/энергетическая/alyuminievo-vozdushnye_toplivnye_elementy/_index.md)
+  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/alyuminievo-vozdushnye_toplivnye_elementy.md)
 
 ## Аналоги и заменители
 

@@ -128,7 +128,7 @@ cas: null   # водный раствор (смесь); чистый KOH — CAS
 - `alyuminievo-vozdushnye_toplivnye_elementy` — щелочной электролит (доля массы
   0.8; `часть_..._al_air_elektrolit_shelochnoi`, форма «водный раствор», роль
   «электролит») —
-  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/энергетическая/alyuminievo-vozdushnye_toplivnye_elementy/_index.md)
+  [alyuminievo-vozdushnye_toplivnye_elementy](../изделия/alyuminievo-vozdushnye_toplivnye_elementy.md)
 
 ## Аналоги и заменители
 

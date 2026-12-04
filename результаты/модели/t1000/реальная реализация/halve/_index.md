@@ -52,7 +52,7 @@ id: izdelie_halve
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_halve` → [_index](../../../../../реальные данные/изделия/вычислительная/halve/_index.md)
+- `izdelie_halve` → [_index](../../../../../реальные данные/изделия/halve.md)
 
 **Технологии:**
 - `ion_implantation_si` → [ion_implantation_si](../../../../../реальные данные/технологии/ion_implantation_si.md)

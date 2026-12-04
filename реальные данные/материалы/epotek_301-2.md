@@ -119,7 +119,7 @@ cas: null   # торговая марка компаунда EPO-TEK 301-2
 
 **Используется в частях/изделиях:**
 - `sic_mosfet` — инкапсулянт (доля массы 1.0; `часть_sic_mosfet_encapsulant`) —
-  [sic_mosfet](../изделия/вычислительная/sic_mosfet/_index.md)
+  [sic_mosfet](../изделия/sic_mosfet.md)
 
 ## Аналоги и заменители
 

@@ -69,7 +69,7 @@ id: izdelie_flat-face_couplings_iso_16028
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_flat-face_couplings_iso_16028` → [_index](../../../../../реальные данные/изделия/система_связи/flat-face_couplings_iso_16028/_index.md)
+- `izdelie_flat-face_couplings_iso_16028` → [_index](../../../../../реальные данные/изделия/flat-face_couplings_iso_16028.md)
 
 **Технологии:**
 - (не указаны)
