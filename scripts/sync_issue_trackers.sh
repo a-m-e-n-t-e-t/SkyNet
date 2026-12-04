@@ -17,6 +17,14 @@
 # менять), затем — по названию (lib_issues.sh find_issue_number). Issues с
 # меткой «трекер» исключены из close-all-issues.yml.
 #
+# Пробел после маркера (2026-12-04, инцидент): поиск по ПОДСТРОКЕ
+# «skynet-tracker:1» совпадал и с «skynet-tracker:11» (jq contains) —
+# Трекер 1 находил свежий issue Трекера 11 (#3316) и затирал его тело
+# телом Трекера 1; восстановление — только поиском по заголовку. Приём
+# sync_dependency_issues.sh («пробел отсекает префиксы», «skynet-dep:КЛЮЧ »):
+# маркер передаётся с конечным пробелом — «skynet-tracker:1 » не совпадает
+# с «skynet-tracker:11 -->».
+#
 # Использование: scripts/sync_issue_trackers.sh <каталог_с_tracker-N.md_и_manifest.json>
 # Окружение: GH_TOKEN, GITHUB_REPOSITORY (в Actions задаются автоматически).
 #
@@ -66,8 +74,12 @@ for N in $(jq -r 'keys[]' "$OUT_DIR/manifest.json" | sort -n); do
   MARKER=$(jq -r --arg n "$N" '.[$n].marker' "$OUT_DIR/manifest.json")
   BODY="$OUT_DIR/tracker-$N.md"
 
-  # создать / переоткрыть / обновить тело; keep-label — метку могли снять
-  if ! REZ=$(upsert_issue "$ISSUES_JSON" "$BODY" "$MARKER" "$TITLE" \
+  # создать / переоткрыть / обновить тело; keep-label — метку могли снять.
+  # Маркер — с конечным пробелом: «skynet-tracker:1 » не совпадает с
+  # «skynet-tracker:11 -->» (пробел отсекает числовые префиксы — приём
+  # sync_dependency_issues.sh «skynet-dep:КЛЮЧ »); без него Трекер 1
+  # затирал тело свежего issue Трекера 10/11 (подстрока маркера)
+  if ! REZ=$(upsert_issue "$ISSUES_JSON" "$BODY" "$MARKER " "$TITLE" \
         "$LABEL" "${UPD_LABEL:-}" "трекер обновлён" "keep-label"); then
     echo "::error::трекер $N ($MARKER) не создан"
     NEUDACHI=$((NEUDACHI + 1))
