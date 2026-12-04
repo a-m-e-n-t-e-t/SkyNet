@@ -13,7 +13,7 @@ id: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_
 дочерние_части: []
 материалы_частей:
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
-  материал: elastomernaya_matritsa
+  материал: pdms_elastomer
   форма: предрастянутая плёнка
   доля_массы: 0.6
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
@@ -92,7 +92,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `elastomernaya_matritsa` (доля в части: 0,6; роль: VHB-класс; форма: предрастянутая плёнка)
+- `pdms_elastomer` (доля в части: 0,6; роль: VHB-класс; форма: предрастянутая плёнка)
 - `silikon_20_30_shore_a` (доля в части: 0,4; роль: силиконовые мембраны; форма: литьевая плёнка)
 
 ## Используемые технологии

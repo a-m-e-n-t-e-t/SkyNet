@@ -142,7 +142,7 @@ id: izdelie_SkyNet-PowerBackpack
     роль: корпус
   - материал: silikon_40_50_shore_a
     роль: термопрокладки
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: силовой разъём
 - часть: часть_SkyNet-PowerBackpack_powerbackpack_nesushchaya_rama
   технология: frezervanie_chpu

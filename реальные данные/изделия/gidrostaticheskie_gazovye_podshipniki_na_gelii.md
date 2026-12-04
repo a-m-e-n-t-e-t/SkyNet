@@ -16,11 +16,11 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
 - часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_sistema_podachi
 материалы_частей:
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_vtulka_s_drosselyami
-  материал: copper_alloy
+  материал: cuchr1zr
   форма: точёная втулка
   доля_массы: 0.5
   оптимальная_структура:
-    вариант_id: copper-alloy-cw106c
+    вариант_id: cuchr1zr-поликристаллический
     обоснование_выбора: основной вариант материала copper_alloy
     источник_обоснования: web_search
 - часть: часть_gidrostaticheskie_gazovye_podshipniki_na_gelii_gidrostaticheskie_gazovye_val
@@ -40,7 +40,7 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
     обоснование_выбора: основной вариант материала ss_316l
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: copper_alloy
+- материал: cuchr1zr
   форма: точёная втулка
   суммарная_доля_массы: 0.5
   источники_частей:
@@ -87,7 +87,7 @@ scaling_type: количественный
   технология: honing_plateau_finish
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: бронзовая втулка
   - материал: ss_aisi_304
     роль: корпус и каналы
@@ -127,7 +127,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `copper_alloy` (форма: точёная втулка) → [`copper_alloy`](../материалы/copper_alloy.md)
+- `cuchr1zr` (форма: точёная втулка) → [`cuchr1zr`](../материалы/cuchr1zr.md)
 - `stainless_steel_440c` (форма: точёный вал) → [`stainless_steel_440c`](../материалы/stainless_steel_440c.md)
 - `ss_316l` (форма: обвязка) → [`ss_316l`](../материалы/ss_316l.md)
 

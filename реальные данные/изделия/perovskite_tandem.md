@@ -41,10 +41,10 @@ id: izdelie_perovskite_tandem
     обоснование_выбора: основной вариант материала tedlar_pet
     источник_обоснования: web_search
 - часть: часть_perovskite_tandem_frame
-  материал: aluminum_6063
+  материал: al_6063-t5
   доля_массы: 0.2
   оптимальная_структура:
-    вариант_id: aluminum_6063-поликрис
+    вариант_id: al_6063_t5-поликрис
     обоснование_выбора: основной вариант материала aluminum_6063
     источник_обоснования: web_search
 - часть: часть_perovskite_tandem_junction_box
@@ -74,7 +74,7 @@ id: izdelie_perovskite_tandem
   суммарная_доля_массы: 0.09
   источники_частей:
   - часть_perovskite_tandem_backsheet
-- материал: aluminum_6063
+- материал: al_6063-t5
   суммарная_доля_массы: 0.2
   источники_частей:
   - часть_perovskite_tandem_frame
@@ -197,7 +197,7 @@ Perovskite tandem (солнечная ячейка)
 - `si` → [`si`](../материалы/7440-21-3.md)
 - `low_iron_glass` → [`low_iron_glass`](../материалы/low_iron_glass.md)
 - `tedlar_pet` → [`tedlar_pet`](../материалы/tedlar_pet.md)
-- `aluminum_6063` → [`aluminum_6063`](../материалы/aluminum_6063.md)
+- `al_6063-t5` → [`al_6063-t5`](../материалы/al_6063-t5.md)
 - `peek` → [`peek`](../материалы/31694-16-3.md)
 - `etfe` → [`etfe`](../материалы/25038-71-5.md)
 

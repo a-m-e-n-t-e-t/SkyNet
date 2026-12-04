@@ -61,7 +61,7 @@ id: часть_rev9_полисплав_оболочка
 - (не указаны)
 
 **Материалы:**
-- `liquid_metal_polyalloy` → [liquid_metal_polyalloy](../../../../../реальные данные/материалы/liquid_metal_polyalloy.md)
+- `zhidkometallicheskii_elastomer` → [liquid_metal_polyalloy](../../../../../реальные данные/материалы/zhidkometallicheskii_elastomer.md)
 
 ## Расчёт параметров
 

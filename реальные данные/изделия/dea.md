@@ -18,11 +18,11 @@ id: izdelie_dea
 - часть_dea_vysokovoltnye_vyvody
 материалы_частей:
 - часть: часть_dea_elastomernaya_membrana
-  материал: elastomernaya_matritsa
+  материал: pdms_elastomer
   форма: предрастянутая плёнка
   доля_массы: 0.35
   оптимальная_структура:
-    вариант_id: elastomer-silicone
+    вариант_id: pdms-elastomer-аморфный
     обоснование_выбора: основной вариант материала elastomernaya_matritsa
     источник_обоснования: web_search
 - часть: часть_dea_podatlivye_elektrody
@@ -88,7 +88,7 @@ scaling_type: количественный
 дополнительные:
   цена_usd: null
 наследуемые_материалы:
-- материал: elastomernaya_matritsa
+- материал: pdms_elastomer
   форма: предрастянутая плёнка
   суммарная_доля_массы: 0.35
   источники_частей:
@@ -177,7 +177,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../материалы/elastomernaya_matritsa.md)
+- `pdms_elastomer` (форма: предрастянутая плёнка) → [`pdms_elastomer`](../материалы/pdms_elastomer.md)
 - `carbon_black` (форма: паста) → [`carbon_black`](../материалы/1333-86-4.md)
 - `al_6061-t6` (форма: фрезерованные профильные детали) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 - `copper` (форма: гибкий провод) → [`copper`](../материалы/7440-50-8.md)

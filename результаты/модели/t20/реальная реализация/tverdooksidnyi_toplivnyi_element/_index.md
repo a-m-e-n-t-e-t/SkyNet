@@ -60,7 +60,7 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 
 **Материалы:**
 - `ni-ysz` → [ni-ysz](../../../../../реальные данные/материалы/ni-ysz.md)
-- `ysz_electrolyte` → [ysz_electrolyte](../../../../../реальные данные/материалы/ysz_electrolyte.md)
+- `8ysz` → [ysz_electrolyte](../../../../../реальные данные/материалы/8ysz.md)
 - `lsm_cathode` → [lsm_cathode](../../../../../реальные данные/материалы/lsm_cathode.md)
 - `crofer_22_apu` → [crofer_22_apu](../../../../../реальные данные/материалы/crofer_22_apu.md)
 

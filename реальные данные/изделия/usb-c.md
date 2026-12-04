@@ -26,11 +26,11 @@ id: izdelie_usb-c
     обоснование_выбора: основной вариант материала stainless_steel_440c
     источник_обоснования: web_search
 - часть: часть_usb-c_usb_c_yazychok_s_kontaktami
-  материал: copper_alloy
+  материал: cuchr1zr
   форма: штампованные контакты
   доля_массы: 0.25
   оптимальная_структура:
-    вариант_id: copper-alloy-cw106c
+    вариант_id: cuchr1zr-поликристаллический
     обоснование_выбора: основной вариант материала copper_alloy
     источник_обоснования: web_search
 - часть: часть_usb-c_usb_c_nesushchaya_izolyaciya
@@ -94,7 +94,7 @@ scaling_type: количественный
   технология: shtampovka_listovaya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: контакты
   - материал: tedlar_pet
     роль: изолятор язычка (LCP-класс)
@@ -116,7 +116,7 @@ scaling_type: количественный
   суммарная_доля_массы: 0.5
   источники_частей:
   - часть_usb-c_usb_c_metallicheskie_shell
-- материал: copper_alloy
+- материал: cuchr1zr
   форма: штампованные контакты
   суммарная_доля_массы: 0.25
   источники_частей:
@@ -199,7 +199,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `stainless_steel_440c` (форма: штампованный корпус) → [`stainless_steel_440c`](../материалы/stainless_steel_440c.md)
-- `copper_alloy` (форма: штампованные контакты) → [`copper_alloy`](../материалы/copper_alloy.md)
+- `cuchr1zr` (форма: штампованные контакты) → [`cuchr1zr`](../материалы/cuchr1zr.md)
 - `tedlar_pet` (форма: литьё под давлением) → [`tedlar_pet`](../материалы/tedlar_pet.md)
 - `stainless_steel_440c` (форма: штампованные элементы) → [`stainless_steel_440c`](../материалы/stainless_steel_440c.md)
 

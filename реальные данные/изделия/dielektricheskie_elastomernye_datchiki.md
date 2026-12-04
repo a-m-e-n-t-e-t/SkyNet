@@ -16,11 +16,11 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
 - часть_dielektricheskie_elastomernye_datchiki_de_datchiki_rama_s_kontaktami
 материалы_частей:
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_elastomernaya_membrana
-  материал: elastomernaya_matritsa
+  материал: pdms_elastomer
   форма: предрастянутая плёнка
   доля_массы: 0.35
   оптимальная_структура:
-    вариант_id: elastomer-silicone
+    вариант_id: pdms-elastomer-аморфный
     обоснование_выбора: основной вариант материала elastomernaya_matritsa
     источник_обоснования: web_search
 - часть: часть_dielektricheskie_elastomernye_datchiki_de_datchiki_podatlivye_elektrody
@@ -40,7 +40,7 @@ id: izdelie_dielektricheskie_elastomernye_datchiki
     обоснование_выбора: основной вариант материала al_6061-t6
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: elastomernaya_matritsa
+- материал: pdms_elastomer
   форма: предрастянутая плёнка
   суммарная_доля_массы: 0.35
   источники_частей:
@@ -96,7 +96,7 @@ scaling_type: количественный
     роль: рама
   - материал: fr4
     роль: плата схемы
-  - материал: copper_alloy
+  - материал: cuchr1zr
     роль: контакты
 ---
 
@@ -120,7 +120,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `elastomernaya_matritsa` (форма: предрастянутая плёнка) → [`elastomernaya_matritsa`](../материалы/elastomernaya_matritsa.md)
+- `pdms_elastomer` (форма: предрастянутая плёнка) → [`pdms_elastomer`](../материалы/pdms_elastomer.md)
 - `carbon_black` (форма: паста/композит) → [`carbon_black`](../материалы/1333-86-4.md)
 - `al_6061-t6` (форма: фрезерованная рама) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 
