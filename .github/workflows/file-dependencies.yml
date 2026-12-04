@@ -1,4 +1,8 @@
 name: Взаимосвязи файлов — задачи на соизменения
+# R12 (2026-12-04, v11.1): пересмотрен вместе с scripts/dependency_map.py
+# (SKRIPTY_SHABLONOV: ai_improvements.py ← шаблон_изделия.md;
+# описание issue_trackers.py — трекеры 1–9; шаги и аргументы запуска
+# не изменились).
 # R12 (2026-12-04, поле альтернативы + алгоритм 13): пересмотрен вместе с
 # scripts/dependency_map.py (соизменение ВНЕСЕНО: SKRIPTY_SHABLONOV —
 # описание потребителя sync_materials.py дополнено сбором YAML-поля

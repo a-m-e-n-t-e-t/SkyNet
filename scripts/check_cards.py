@@ -1,5 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-04 (v11.1, неделимые части, R11): пересмотрен против
+# шаблон_изделия.md (правило неделимости + опц. поля значимые_параметры /
+# отбрасывание_при_интеграции / полнота_состава) — ВНЕСЕНО соизменение:
+# новые проверки — лист-часть с меткой «промежуточный» = «неделимый»;
+# значимые_параметры (только собственная запись неделимой части; канон
+# PARAMETRY_MATERIALA; направления увеличение|уменьшение);
+# отбрасывание_при_интеграции (enum да|нет|при_условии; причина при
+# да/при_условии; только карточки без дочерних_частей); полнота_состава
+# (enum статусов; «проверено» — только с источником и датой сверки);
+# сквозная (cross_check_errors): материалы_частей → только неделимые части
+# (запись о промежуточном узле — ошибка). Категории линт-долга —
+# lint_backlog.py (D: структура изделий).
 # 2026-12-04 (поле альтернативы, R11): пересмотрен против
 # шаблон_материала.md (добавлено опц. YAML-поле «альтернативы» —
 # машиночитаемый перечень аналогов: KAS-номер или стем файла; комментарий-только)
@@ -93,6 +105,10 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     KATEGORII_STANDARTOV,
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
+    NAPRAVLENIYA_ULUCHSHENIYA,
+    OTBRASYVAEMOST,
+    PARAMETRY_MATERIALA,
+    POLNOTA_SOSTAVA,
     PRICHINA_NEZAPOLNENIYA,
     SINGONII,
     SREDY_DETAILNO,
@@ -365,16 +381,23 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
         card["варианты"] = {str(v.get("id")) for v in data["структурные_варианты"]
                             if isinstance(v, dict) and v.get("id")}
     # F62: ссылки BOM «материал + вариант_id» (резолвятся в cross_check_errors)
+    # + v11.1: ссылки «часть» для сквозной проверки «материалы — только у
+    # неделимых частей» (cross_check_errors)
     if data.get("материалы_частей") and isinstance(data["материалы_частей"], list):
         refs = []
+        mf_chasti = []
         for x in data["материалы_частей"]:
             if not isinstance(x, dict):
                 continue
             opt = x.get("оптимальная_структура")
             if isinstance(opt, dict) and opt.get("вариант_id") and x.get("материал"):
                 refs.append((str(x["материал"]), str(opt["вариант_id"])))
+            if x.get("часть"):
+                mf_chasti.append(str(x["часть"]))
         if refs:
             card["_f62"] = refs
+        if mf_chasti:
+            card["_mf_chasti"] = mf_chasti
     if not cid or not str(cid).strip():
         errors.append(f"{tag}: нет поля id")
     elif re.search(r"[\s<>]", str(cid)):
@@ -604,6 +627,102 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
             errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
                           f"({'|'.join(KATEGORII_IZDELI)})")
 
+        # ── v11.1 (запрос пользователя 2026-12-04): правило неделимости ──
+        # лист дерева (дочерних_частей нет) = «неделимый»; «промежуточный» —
+        # только узлы с дочерними частями. Материалы привязаны только к
+        # неделимым частям; состав сборок наследуется (наследуемые_материалы)
+        docher = data.get("дочерние_части")
+        uroven = str(data.get("уровень_иерархии"))
+        # для сквозной проверки (cross_check_errors): у каких узлов есть дети
+        card["_docher"] = docher or []
+        if str(data.get("тип")) in ("часть", "сборка") and not docher \
+                and uroven == "промежуточный":
+            errors.append(f"{tag}: лист-часть с меткой «промежуточный» — лист "
+                          "дерева помечается «неделимый» (v11.1; материалы — "
+                          "только у неделимых частей)")
+
+        # значимые_параметры — машиночитаемый контекст части для подбора
+        # альтернатив (алгоритм 13): ТОЛЬКО в собственной записи материала
+        # неделимой части (часть = собственный id); имена — канон
+        # PARAMETRY_MATERIALA; значения — направление улучшения
+        for zapis in (data.get("материалы_частей") or []):
+            if not isinstance(zapis, dict):
+                continue
+            zp = zapis.get("значимые_параметры")
+            if zp is None:
+                continue
+            if str(zapis.get("часть")) != str(cid):
+                errors.append(
+                    f"{tag}: значимые_параметры — только в собственной записи "
+                    f"материала неделимой части (часть = {cid!r}; запись о "
+                    f"{zapis.get('часть')!r}, v11.1; единый источник — карточка "
+                    "самой части)")
+                continue
+            if not isinstance(zp, dict):
+                errors.append(f"{tag}: значимые_параметры — блок "
+                              "{параметр: увеличение|уменьшение}, а не значение: "
+                              f"{str(zp)[:60]!r} (v11.1)")
+                continue
+            for param, napr in zp.items():
+                if param not in PARAMETRY_MATERIALA:
+                    errors.append(
+                        f"{tag}: значимые_параметры.{param!r} не входит в "
+                        "канонический энум PARAMETRY_MATERIALA (v11.1 — "
+                        "сначала расширьте энум в konstanty.py)")
+                if str(napr) not in NAPRAVLENIYA_ULUCHSHENIYA:
+                    errors.append(
+                        f"{tag}: значимые_параметры.{param} = {napr!r} — "
+                        "направление улучшения (увеличение|уменьшение, v11.1)")
+
+        # отбрасывание_при_интеграции — можно ли отбросить часть при
+        # интеграции изделий в одно (типовой случай — корпус)
+        otbr = data.get("отбрасывание_при_интеграции")
+        if otbr is not None:
+            if docher:
+                errors.append(f"{tag}: отбрасывание_при_интеграции — только у "
+                              "карточек без дочерних_частей (неделимых, v11.1)")
+            elif not isinstance(otbr, dict):
+                errors.append(f"{tag}: отбрасывание_при_интеграции — блок "
+                              "(отбрасываема/причина), а не значение: "
+                              f"{str(otbr)[:60]!r} (v11.1)")
+            else:
+                if str(otbr.get("отбрасываема")) not in OTBRASYVAEMOST:
+                    errors.append(f"{tag}: отбрасывание_при_интеграции."
+                                  f"отбрасываема = {otbr.get('отбрасываема')!r}"
+                                  " вне enum (да|нет|при_условии, v11.1)")
+                if str(otbr.get("отбрасываема")) in ("да", "при_условии") \
+                        and not str(otbr.get("причина") or "").strip():
+                    errors.append(f"{tag}: отбрасывание_при_интеграции без "
+                                  "причины — для да/при_условии обязательна "
+                                  "физика и условие (v11.1)")
+
+        # полнота_состава — сверка перечня материалов с внешним источником
+        # (требования к ии/правила_полноты_состава.md); верхний уровень
+        psost = data.get("полнота_состава")
+        if psost is not None:
+            if str(data.get("тип")) != "изделие":
+                errors.append(f"{tag}: полнота_состава — поле карточки изделия "
+                              "верхнего уровня, не части (v11.1)")
+            elif not isinstance(psost, dict):
+                errors.append(f"{tag}: полнота_состава — блок "
+                              "(статус/источник/проверено), а не значение: "
+                              f"{str(psost)[:60]!r} (v11.1)")
+            else:
+                if str(psost.get("статус")) not in POLNOTA_SOSTAVA:
+                    errors.append(f"{tag}: полнота_состава.статус = "
+                                  f"{psost.get('статус')!r} вне enum "
+                                  "(проверено|не_проверено, v11.1)")
+                if str(psost.get("статус")) == "проверено":
+                    if not str(psost.get("источник") or "").strip():
+                        errors.append(f"{tag}: полнота_состава.статус = "
+                                      "проверено без источника (URL teardown/"
+                                      "BOM обязателен — требования к ии/"
+                                      "правила_полноты_состава.md, v11.1)")
+                    if not RE_ISO.match(str(psost.get("проверено") or "")):
+                        errors.append(f"{tag}: полнота_состава.проверено = "
+                                      f"{psost.get('проверено')!r} — дата "
+                                      "сверки в формате ГГГГ-ММ-ДД (v11.1)")
+
     if kind == "технология":
         if str(data.get("категория")) not in KATEGORII_TEHNOLOGII:
             errors.append(f"{tag}: категория = {data.get('категория')!r} вне enum "
@@ -781,6 +900,26 @@ def cross_check_errors(cards: list[dict], root: pathlib.Path) -> list[str]:
                 errors.append(f"{rel}: оптимальная_структура.вариант_id «{vid}» "
                               f"не найден в вариантах материала «{mat_ref}» "
                               f"(доступны: {', '.join(sorted(vary)[:5])}…) (F62)")
+
+    # v11.1 (запрос пользователя 2026-12-04): материалы_частей — записи
+    # ТОЛЬКО о НЕДЕЛИМЫХ частях (листьях дерева). Запись о промежуточном
+    # узле (сборе) — упрощённая «узел → один материал», противоречащая
+    # собственному BOM узла; состав узла наследуется от его неделимых
+    # потомков (наследуемые_материалы, F29)
+    docher: set[str] = set()
+    for card in cards:
+        if card.get("_docher"):
+            cid = str(card.get("id") or "")
+            if cid:
+                docher.add(cid)
+    for card in cards:
+        for chast in card.get("_mf_chasti") or []:
+            if chast in docher:
+                rel = str(card["path"].relative_to(root))
+                errors.append(f"{rel}: материалы_частей → не-неделимая часть "
+                              f"«{chast}» (запись о промежуточном узле с "
+                              "дочерними_частями; состав узла наследуется от его "
+                              "неделимых потомков — наследуемые_материалы, v11.1)")
     return errors
 
 
