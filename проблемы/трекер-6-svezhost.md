@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-04 10:07:29 UTC
+> **Метка генерации:** 2026-12-04 23:40:16 UTC
 
 ## Линия следования (запрос 2026-12-03)
 
@@ -100,7 +100,7 @@
 | `.github/workflows/ai-improvements.yml` | 2026-12-04 | 5 | 1 | `konstanty.py` |
 | `.github/workflows/ci.yml` | 2026-12-04 | 2 | 0 | — |
 | `.github/workflows/file-dependencies.yml` | 2026-12-04 | 2 | 1 | `dependency_map.py` |
-| `.github/workflows/issue-trackers.yml` | 2026-12-04 | 9 | 0 | — |
+| `.github/workflows/issue-trackers.yml` | 2026-12-04 | 9 | 1 | `sync_issue_trackers.sh` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-04 | 5 | 1 | `konstanty.py` |
 | `.github/workflows/lint-cards.yml` | 2026-12-04 | 4 | 1 | `konstanty.py` |
 | `.github/workflows/realizations.yml` | 2026-12-04 | 5 | 1 | `konstanty.py` |
