@@ -1,4 +1,12 @@
 name: Взаимосвязи файлов — задачи на соизменения
+# R12 (2026-12-04, поле альтернативы + алгоритм 13): пересмотрен вместе с
+# scripts/dependency_map.py (соизменение ВНЕСЕНО: SKRIPTY_SHABLONOV —
+# описание потребителя sync_materials.py дополнено сбором YAML-поля
+# «альтернативы», добавлен scripts/ai_improvements.py — сбор кандидатов
+# ИИ-улучшений изделий; ALGORITM_SKRIPTY — звено 2: 13_алгоритм ↔
+# ai_improvements.py + issue_trackers.py (Трекер 9)) и scripts/issue_trackers.py
+# (Трекер 9; импорт ai_improvements) — шаги, аргументы и path-фильтры этого
+# воркфлоу без изменений.
 # R12 (2026-12-04, альтернативы): пересмотрен вместе с
 # scripts/dependency_map.py (описание потребителя sync_materials.py
 # в SKRIPTY_SHABLONOV дополнено сбором машиночитаемых ссылок альтернатив
