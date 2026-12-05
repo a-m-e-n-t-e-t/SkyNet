@@ -134,7 +134,7 @@ id: izdelie_superkondensatory
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: cnt
+  - материал: mwcnt
     роль: обрабатываемый
 - часть: часть_superkondensatory_separator
   технология: spiralnaya_navivka
