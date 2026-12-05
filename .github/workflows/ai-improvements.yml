@@ -1,4 +1,12 @@
 name: ИИ-улучшения изделий — реестр кандидатов
+# R12 (2026-12-05, полный цикл): пересмотрен вместе с scripts/konstanty.py
+# (3bd3bc154 — новый блок констант STADII_POLNOGO_TSIKLA: стадии С1–С8
+# алгоритма 16; потребители — master_cycle.py и issue_trackers.py со своими
+# воркфлоу master-cycle.yml и issue-trackers.yml, соизменёнными тем же
+# коммитом; запускаемые здесь scripts/ai_improvements.py константу не
+# потребляют) — шаги, аргументы и path-фильтры без изменений
+# (scripts/konstanty.py остаётся в path-фильтрах: изменение констант
+# перезапускает конвейер — так и задумано).
 # R12 (2026-12-04, плоские изделия, запрос пользователя): пересмотрен вместе с
 # scripts/ai_improvements.py, scripts/baza.py,
 #   scripts/issue_trackers.py, scripts/konstanty.py,
