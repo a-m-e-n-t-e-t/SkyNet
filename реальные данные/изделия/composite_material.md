@@ -8,8 +8,8 @@ id: izdelie_composite_material
 исследовательская_группа: null
 стандарты: []
 дополнительные: {}
-# legacy v9: canonical_inherits: material_cnt
-# legacy v9: канонический_id: material_cnt
+# legacy v9: canonical_inherits: cnt (карточка разбита на swcnt + mwcnt, CAS-аудит 2026-12-04)
+# legacy v9: канонический_id: cnt (разбита на swcnt + mwcnt)
 # legacy v9: класс: композит
 # legacy v9 (материал-данные до миграции в карточку материала):
 # оптимальная_структура:
