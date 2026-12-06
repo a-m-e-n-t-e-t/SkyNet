@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 17:25:04 UTC
+> **Метка генерации:** 2026-12-06 17:26:58 UTC
 
 ## Линия следования (запрос 2026-12-03)
 
@@ -108,7 +108,7 @@
 | `.github/workflows/issue-trackers.yml` | 2026-12-06 | 12 | 1 | `sync_materials.py` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-06 | 5 | 0 | — |
 | `.github/workflows/lint-cards.yml` | 2026-12-06 | 4 | 0 | — |
-| `.github/workflows/master-cycle.yml` | 2026-12-06 | 9 | 1 | `sync_materials.py` |
+| `.github/workflows/master-cycle.yml` | 2026-12-06 | 9 | 0 | — |
 | `.github/workflows/realizations.yml` | 2026-12-06 | 5 | 1 | `sync_materials.py` |
 | `.github/workflows/requirements.yml` | 2026-12-06 | 6 | 1 | `sync_materials.py` |
 | `.github/workflows/update-lists.yml` | 2026-12-06 | 5 | 1 | `sync_materials.py` |
