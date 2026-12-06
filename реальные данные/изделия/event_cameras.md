@@ -98,7 +98,11 @@ scaling_type: количественный
       https://www.prophesee.ai/wp-content/uploads/2024/05/IMX636-Product-Brief-2024-v3.0.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.prophesee.ai/event-camera-evk4'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_event_cameras_evk4_sensornyi_modul_imx636
   технология: event-driven_arhitektura
@@ -191,6 +195,7 @@ Prophesee Metavision EVK4 HD — событийная USB-камера на ст
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Prophesee EVK4 HD (официальная спецификация + Brief 2026): stacked event-сенсор IMX636 (Sony+Prophesee, Si), USB3-плата интерфейса (FR4), корпус из алюминиевого сплава (40 г, 30×30×36 мм), крепление оптики C/CS (латунный байонет) — все 4 части BOM подтверждены, упущенных материалов нет: https://www.prophesee.ai/event-camera-evk4
 - Prophesee EVK4 HD — страница продукта (40 г, алюминиевый корпус, C/CS-mount) — https://www.prophesee.ai/event-camera-evk4
 - PROPHESEE EVALUATION KIT 4 — HD, бриф 2026 (30×30×36 мм, 40 г, IMX636, aluminum alloy casing) — https://www.prophesee.ai/wp-content/uploads/2026/03/EVK4-HD-Prophesee-Evaluation-Kit-Brief-2026.pdf
 - Sony IMX636-AAMR-C Product Brief (1280×720, 1/2,5", 3,0 В) — https://www.prophesee.ai/wp-content/uploads/2024/05/IMX636-Product-Brief-2024-v3.0.pdf
@@ -225,3 +230,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->

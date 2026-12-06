@@ -75,6 +75,10 @@ id: izdelie_mmrtg
     вариант_id: sio2-amorfnyi
     обоснование_выбора: основной вариант материала sio2_amorphous
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_mmrtg_isotope
   технология: aktivnaya_matritsa
@@ -178,7 +182,7 @@ scaling_type: количественный
       https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термопары PbTe/TAGS, 4,8 кг PuO2)
@@ -233,6 +237,7 @@ MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термоп�
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): DOE (Powering Curiosity) + NASA Mars/MMRTG + MIT review (Wang 2020): 8 GPHS-модулей с PuO2 (Pu-238, 4.8 кг), термоэлектрические пары PbTe/TAGS, алюминиевый корпус-радиатор с рёбрами, изоляция Mo-фольгами/аэрогелем, горячая/холодная стороны (жаропрочный сплав/Al) — все 7 частей BOM (изотоп: Pu-238; термопары: PbTe; корпус-радиатор: Al; Mo-узлы; холодная сторона: Al 6063; горячая сторона: Inconel 625; аэрогель-изоляция: SiO2) подтверждены, упущенных материалов нет: https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
 - NASA Mars — MMRTG (8 GPHS modules) — https://mars.nasa.gov/internal_resources/788/
 - Wikipedia — MMRTG (PbTe/TAGS, Teledyne, 2 кВт) — https://en.wikipedia.org/wiki/Multi-mission_radioisotope_thermoelectric_generator
 - DOE — Powering Curiosity (4,8 кг PuO2) — https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
@@ -268,3 +273,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
