@@ -92,7 +92,11 @@ scaling_type: количественный
       https://summit-hydraulics.com/product-category/quick-disconnect-couplers/hydraulic-flat-face-iso-16028-quick-couplers/
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.specialtymfg.com/products/quick-couplings/flush-face-iso-16028'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_flat-face_couplings_iso_16028_flat_face_korpus_gnezdo
   технология: tokarnaya_obrabotka_chpu
@@ -160,6 +164,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Specialty Mfg FFEC49 (плоские муфты ISO 16028) — корпус 316L/сталь, уплотнения Viton (FKM, низкотемпературные), пружины клапанов, пластиковые пыльники с пружинными фиксаторами — все материалы имеют неделимые части-носители (корпус-гнездо: steel_1045+FKM; штуцер: steel_1045+spring_steel; крышки: PA66+spring_steel) — упущенных материалов нет; доп. источник — Connector Specialists FEM/FEC (сталь, уплотнения Nitrile/EPR/Fluorocarbon): https://www.connectorspecialists.com/non-spill-flat-face-iso-16028-htma-hydraulic-quick-couplings-fem-and-fec-series
 - Parker — FEM/IF Flat-Face Quick Coupling ISO 16028 (до 450 бар) — https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling
 - Stucchi — ISO 16028 glossary (flat face quick couplers) — https://www.stucchiusa.com/blog/glossary/iso-16028
 - Summit Hydraulics — flat face valve design (минимальные потери среды) — https://summit-hydraulics.com/product-category/quick-disconnect-couplers/hydraulic-flat-face-iso-16028-quick-couplers/
@@ -187,3 +192,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет — каждый материал источника имеет неделимую часть-носитель в BOM; check_cards.py: 0 ошибок -->

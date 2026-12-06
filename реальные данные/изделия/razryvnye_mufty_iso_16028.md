@@ -40,6 +40,10 @@ id: izdelie_razryvnye_mufty_iso_16028
     вариант_id: 440c-martensitnyi
     обоснование_выбора: основной вариант материала stainless_steel_440c
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://manuli-hydraulics.com/wp-content/uploads/2020/03/Q-Safe-section.pdf'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_razryvnye_mufty_iso_16028_razryvnye_mufty_polukorpusa_s_klapanami
   технология: tokarnaya_obrabotka_chpu
@@ -143,7 +147,7 @@ scaling_type: количественный
       https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Разрывные (аварийные отрывные) муфты профиля ISO 16028 (breakaway, класс стандарта ISO 16028)
@@ -188,6 +192,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Manuli Hydraulics Q-Safe (быстроразъёмные муфты ISO 16028) — материалы: стальные корпуса и клапаны, уплотнения FKM (Viton), тросы и звенья возврата из нержавеющей стали 440C, пластиковые пыльники — все материалы имеют неделимые части-носители (полукорпуса с клапанами: steel_1045+FKM; разрывной узел: steel_1045; тросы возврата: 440C+PA66) — упущенных материалов нет: https://manuli-hydraulics.com/wp-content/uploads/2020/03/Q-Safe-section.pdf
 - Stucchi — ISO 16028 glossary (flat face hydraulic quick couplers) — https://www.stucchiusa.com/blog/glossary/iso-16028
 - Faster — ISO 16028 couplers review — https://www.fastercouplings.com/blog/iso-16028-coupler-297
 - Parker — FEM/IF Safety (leakage free disconnection, safety locking) — https://ph.parker.com/us/en/product-list/series-fem-if-quick-coupling
@@ -215,3 +220,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет — каждый материал источника имеет неделимую часть-носитель в BOM; check_cards.py: 0 ошибок -->
