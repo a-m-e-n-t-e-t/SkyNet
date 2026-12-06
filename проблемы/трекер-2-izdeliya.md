@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:13:44 UTC
+> **Метка генерации:** 2026-12-06 03:17:49 UTC
 
 ## Сводка
 
@@ -649,7 +649,7 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **115** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **111** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -679,7 +679,6 @@
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
 - `izdelie_event_cameras` — `реальные данные/изделия/event_cameras.md`
 - `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
-- `izdelie_flat-face_couplings_iso_16028` — `реальные данные/изделия/flat-face_couplings_iso_16028.md`
 - `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
 - `izdelie_flir` — `реальные данные/изделия/flir.md`
 - `izdelie_flir_boson_640` — `реальные данные/изделия/flir_boson_640.md`
@@ -739,7 +738,6 @@
 - `izdelie_povorotnoe_uplotnenie` — `реальные данные/изделия/povorotnoe_uplotnenie.md`
 - `izdelie_quantum_cascade_laser` — `реальные данные/изделия/quantum_cascade_laser.md`
 - `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`
-- `izdelie_razryvnye_mufty_iso_16028` — `реальные данные/изделия/razryvnye_mufty_iso_16028.md`
 - `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
 - `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
@@ -748,7 +746,6 @@
 - `izdelie_starlink_mini` — `реальные данные/изделия/starlink_mini.md`
 - `izdelie_stm32` — `реальные данные/изделия/stm32.md`
 - `izdelie_stm32h743` — `реальные данные/изделия/stm32h743.md`
-- `izdelie_superkondensatory` — `реальные данные/изделия/superkondensatory.md`
 - `izdelie_svintsovo-kislotnye_akb` — `реальные данные/изделия/svintsovo-kislotnye_akb.md`
 - `izdelie_svobodnoporshnevoi_stirling` — `реальные данные/изделия/svobodnoporshnevoi_stirling.md`
 - `izdelie_tcp` — `реальные данные/изделия/tcp.md`
@@ -757,7 +754,6 @@
 - `izdelie_tpv` — `реальные данные/изделия/tpv.md`
 - `izdelie_tpv-lenty` — `реальные данные/изделия/tpv-lenty.md`
 - `izdelie_tsa` — `реальные данные/изделия/tsa.md`
-- `izdelie_tverdooksidnyi_toplivnyi_element` — `реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md`
 - `izdelie_tverdotelnye_akkumulyatory` — `реальные данные/изделия/tverdotelnye_akkumulyatory.md`
 - `izdelie_tverdotelnyi_mmwave_radar` — `реальные данные/изделия/tverdotelnyi_mmwave_radar.md`
 - `izdelie_ultrakorotkoimpulsnye_lazery` — `реальные данные/изделия/ultrakorotkoimpulsnye_lazery.md`
