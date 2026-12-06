@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:45:49 UTC
+> **Метка генерации:** 2026-12-06 03:49:03 UTC
 
 ## Сводка
 
@@ -650,13 +650,11 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **92** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **89** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
 - `izdelie_4h-sic_betavoltaik` — `реальные данные/изделия/4h-sic_betavoltaik.md`
-- `izdelie_SkyNet-LegActuator` — `реальные данные/изделия/SkyNet-LegActuator.md`
-- `izdelie_SkyNet-PowerBackpack` — `реальные данные/изделия/SkyNet-PowerBackpack.md`
 - `izdelie_aesa_radar` — `реальные данные/изделия/aesa_radar.md`
 - `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` — `реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
 - `izdelie_apa` — `реальные данные/изделия/apa.md`
@@ -684,7 +682,6 @@
 - `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` — `реальные данные/изделия/gidrostaticheskie_gazovye_podshipniki_na_gelii.md`
 - `izdelie_gr801_noel-v_risc-v` — `реальные данные/изделия/gr801_noel-v_risc-v.md`
 - `izdelie_granatomet_m320` — `реальные данные/изделия/granatomet_m320.md`
-- `izdelie_halve` — `реальные данные/изделия/halve.md`
 - `izdelie_ibm_northpole` — `реальные данные/изделия/ibm_northpole.md`
 - `izdelie_induktivnyi_nakopitel` — `реальные данные/изделия/induktivnyi_nakopitel.md`
 - `izdelie_intel_loihi_2` — `реальные данные/изделия/intel_loihi_2.md`
