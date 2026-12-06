@@ -1,4 +1,10 @@
 name: Трекеры базы — постоянные issues
+# R12 (2026-12-06, заголовок issue): пересмотрен вместе с scripts/lib_issues.sh
+# (upsert_issue обновляет и заголовок существующего issue, не только тело;
+# PR #3362) — шаги и аргументы без изменений; в path-фильтры добавлены
+# запускаемые этим воркфлоу библиотеки синхронизации (sync_issue_trackers.sh,
+# lib_issues.sh, lib_labels.sh): их изменение перезапускает синхронизацию
+# трекеров (как konstanty.py — конвейер).
 # R12 (2026-12-06, гонка push-авто-коммитов): пересмотрен вместе с
 # scripts/commit_if_changed.sh (единственная повторная попытка push
 # заменена циклом до 5 попыток с паузами 3–15 с — конкурентные
@@ -287,6 +293,9 @@ on:
       - 'scripts/check_cards.py'
       - 'scripts/baza.py'
       - 'scripts/konstanty.py'
+      - 'scripts/sync_issue_trackers.sh'
+      - 'scripts/lib_issues.sh'
+      - 'scripts/lib_labels.sh'
       - 'scripts/sync_materials.py'
       - 'scripts/dependency_map.py'
       - 'scripts/requirements.txt'
