@@ -66,6 +66,10 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
+полнота_состава:
+  статус: проверено
+  источник: 'https://olegkutkov.me/2025/06/15/how-to-modify-starlink-mini-to-run-without-the-built-in-wifi-router/'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_starlink_mini_fazirovannaya_reshetka
   технология: aktivnaya_matritsa
@@ -169,7 +173,7 @@ scaling_type: количественный
       https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых формирователя луча, GNSS)
@@ -215,6 +219,7 @@ Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых форм
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): разборка Starlink Mini (Oleg Kutkov 2025, X-teardown 2024-07) + ZONG (антенна): Catapult SoC (Si: встроенное защищённое ядро, 8 ГБ RAM, 2 цифровых формирователя луча, GNSS-приёмник), фазированная антенная решётка (многослойная FR4 PCB с патч-антеннами), модуль WiFi-роутера и BPP (FR4), металлическая теплораспреде-ляющая плита/корпус-радиатор (Al) — все 4 части BOM подтверждены, упущенных материалов нет: https://olegkutkov.me/2025/06/15/how-to-modify-starlink-mini-to-run-without-the-built-in-wifi-router/
 - Oleg Kutkov — Starlink Mini teardown (SoC Catapult, 8 Gb, 2 beamformer, GNSS) — https://x.com/olegkutkov/status/1817929594902585421
 - Starlink — Mini Specifications (1,10 kg; 1,16 kg with kickstand) — https://starlink.com/public-files/specification_sheet_mini.pdf
 - Payload — Starlink Mini impact (12×10 in, 2.5 lb) — https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
@@ -244,3 +249,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
