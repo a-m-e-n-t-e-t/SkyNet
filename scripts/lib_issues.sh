@@ -1,4 +1,8 @@
 #!/usr/bin/env bash
+# 2026-12-06 (заголовок issue, единый алгоритм 17): upsert_issue обновляет
+# и ЗАГОЛОВОК существующего issue (ранее — только тело: заголовок
+# оставался от создания; Трекер 12 переименован в «Единый цикл базы»,
+# тело обновилось, заголовок — нет).
 # lib_issues.sh — общие функции синхронизации issues базы знаний SkyNet.
 #
 # Потребители: sync_issue_trackers.sh (постоянные трекеры, issue-trackers.yml)
@@ -92,6 +96,20 @@ upsert_issue() {
   if [[ "$mode" == "keep-label" ]]; then
     gh issue edit "$number" --repo "$GITHUB_REPOSITORY" \
       --add-label "$label" >/dev/null
+  fi
+
+  # заголовок issue тоже синхронизируется (ревизия 2026-12-06, единый
+  # алгоритм 17): заголовок менялся (Трекер 12 — «Единый цикл базы»), а
+  # upsert обновлял только тело — заголовок оставался от создания
+  current_title=$(jq -r --arg n "$number" \
+    '.[] | select(.number == ($n|tonumber)) | .title // ""' "$json")
+  if [[ -n "$title" && "$current_title" != "$title" ]]; then
+    if gh issue edit "$number" --repo "$GITHUB_REPOSITORY" \
+        --title "$title" >/dev/null; then
+      echo "==> Issue #$number: заголовок обновлён" >&2
+    else
+      echo "::warning::не удалось обновить заголовок issue #$number" >&2
+    fi
   fi
 
   current=$(jq -r --arg n "$number" \
