@@ -65,6 +65,9 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
+- izdelie_kapillyarnaya_teplovaya_trubka
+- izdelie_reshetchatyi_karkas
+- izdelie_halve
 - izdelie_tverdooksidnyi_toplivnyi_element
 - izdelie_nasa_asc-e_srsc
 - izdelie_superkondensatory
@@ -92,7 +95,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Hydrobot
     дата: '2026-11-11'
-  обновлено: '2026-11-11'
+  обновлено: '2026-12-06'
 ---
 
 # SkyNet-Hydrobot
@@ -219,3 +222,4 @@ graph TD
 - [ ] реализации и произведения ссылаются на существующие карточки.
 
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+<!-- AI review: 2026-12-06 — стадия С6 (Трекер 12, алгоритм 14 этап 5): реализация_промышленная дополнена изделиями непокрытых подсистем (копии в реальная реализация/); процент модели пересчитает realizations.py -->
