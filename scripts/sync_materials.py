@@ -106,6 +106,7 @@ BACKTICK_RE = re.compile(r"`([^`\n]+)`")
 ALIASES = {
     "barium_titanate": "12047-27-7",             # BaTiO₃ — титанат бария
     "bearing_steel_52100": "100cr6",          # 52100 (ASTM A295) = 100Cr6 (DIN/EN)
+    "cp-ti": "7440-32-6",                     # CP-Ti — тот же CAS, что титан (партия 1 слияния дублей, 2026-12-06)
     "gst_chalcogenide": "gst",                # Ge₂Sb₂Te₅ (GST-225), халькогенид
     "lithium_metal": "7439-93-2",               # металлический литий
     "monocrystalline_si": "7440-21-3",               # моно-CZ/FZ — структурный вариант si
