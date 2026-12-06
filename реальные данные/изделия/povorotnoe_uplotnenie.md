@@ -49,6 +49,10 @@ id: izdelie_povorotnoe_uplotnenie
     вариант_id: 100cr6-ototzhzhennyi
     обоснование_выбора: основной вариант материала 100cr6
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.vulcanseals.com/material-information/mechanical-seal-materials'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_povorotnoe_uplotnenie_korpus
   технология: frezervanie_chpu
@@ -159,7 +163,7 @@ scaling_type: количественный
       https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Поворотное уплотнение (rotary union) класса Deublin
@@ -206,6 +210,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Vulcan Seals + Johnson-Fluiten — механические уплотнения вращающихся валов: карбидкремниевые твёрдые грани (SiC — основной материал пар трения), эластомерные вторичные уплотнения (FKM), подшипниковая сталь — все 4 части BOM (корпус: SS316L+St3; вал: steel_1045; механические уплотнения: SiC/B4C-гибрид+FKM; подшипники: 100Cr6+St3) подтверждены, упущенных материалов нет: https://www.vulcanseals.com/material-information/mechanical-seal-materials
 - Maco — Deublin Rotary Union (balanced mechanical seals, SiC) — https://www.macocorporation.com/deublin-rotary-union/product-detalis/1116-319-248
 - Maco — Deublin Rotary Union (keyed rotor seal, ball bearings) — https://www.macocorporation.com/deublin-rotary-union/product-detalis/157-000-001
 
@@ -234,3 +239,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->

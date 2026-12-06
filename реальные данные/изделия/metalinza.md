@@ -82,7 +82,11 @@ scaling_type: количественный
       https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://seas.harvard.edu/news/two-layer-metalens-optical-devices'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_metalinza_metapoverhnostnyi_sloy
   технология: duv_fotolitografiya
@@ -154,6 +158,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Harvard SEAS (Capasso group) — двухслойная TiO2-метаповерхность с точечными антиотражающими свойствами; Politecnico di Torino (Evangelista 2024) — металинзы: TiO2 и аморфный кремний на подложке — все 3 части BOM (метаповерхностный слой: metapoverhnost+Si; стеклянная подложка: боросиликатное стекло; просветляющее покрытие: SiO2+TiO2) подтверждены, упущенных материалов нет: https://seas.harvard.edu/news/two-layer-metalens-optical-devices
 - Hu T. et al. CMOS-compatible a-Si metalenses on a 12-inch glass wafer for fingerprint imaging (Nanophotonics, 2019) — https://onlinelibrary.wiley.com/doi/10.1515/nanoph-2019-0470
 - Hu T. et al. Demonstration of a-Si metalenses on a 12-inch glass wafer by CMOS-compatible technology (arXiv, 2019) — https://arxiv.org/pdf/1906.11764
 - Metalenz Launches its Metasurface Optics on the Open Market in Partnership with UMC (12-дюймовая фабрика UMC) — https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
@@ -183,3 +188,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->

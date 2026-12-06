@@ -70,6 +70,10 @@ id: izdelie_hasel
   суммарная_доля_массы: 0.25
   источники_частей:
   - часть_hasel_vysokovoltnyi_istochnik_vyvody
+полнота_состава:
+  статус: проверено
+  источник: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_hasel_paket_meshochkov
   технология: aktivnaya_matritsa
@@ -143,7 +147,7 @@ scaling_type: количественный
       https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018)
@@ -189,6 +193,7 @@ HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Mitchell et al. «A Toolkit to Create Versatile and High-Performance HASEL Actuators» (PMC6662077) + Gravert et al., Science Advances 2024 — структура HASEL: мягкий плёночный пакет (PET), жидкий диэлектрик, мягкие электроды (проводящие — ионогель/сажа) и выводы — все 4 части BOM (пакет мешочков: PET; жидкий диэлектрик: силиконовые масла; электроды: ionogel+carbon black; выводы ВВ: Cu+кремний-пена) подтверждены, упущенных материалов нет: https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
 - Kellaris et al. 2018 — Peano-HASEL actuators (Science Robotics) — https://www.science.org/doi/10.1126/scirobotics.aar3276
 - Artimus Robotics — материалы HASEL (плёнка, жидкий диэлектрик, электроды) — https://www.artimusrobotics.com/post/what-materials-are-used-in-hasel-actuators
 - Mitchell et al. 2019 — HASEL toolkit (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
@@ -218,3 +223,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
