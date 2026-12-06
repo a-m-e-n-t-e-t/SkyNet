@@ -52,6 +52,10 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
+полнота_состава:
+  статус: проверено
+  источник: 'https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_kapillyarnaya_teplovaya_trubka_kapillyarnaya_trubka_obolochka_s_fitlem
   технология: izgotovlenie_natrievyh_heat_trub
@@ -131,7 +135,7 @@ scaling_type: количественный
       https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Капиллярная тепловая трубка (медная, вода: спечённый фитиль + рабочее тело)
@@ -175,6 +179,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Celsia Heat Pipes 101 + Wikipedia (Heat pipe) — доминирующая конфигурация: медная оболочка со спечённым медным фитилем + деионизированная вода (рабочее тело), медные торцевые крышки с заваркой — все 3 части BOM подтверждены, упущенных материалов нет: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/
 - Celsia — How Do Heat Pipes Work (sintered copper powder wick, working fluid) — https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/
 - NASA TFAWS — Heat Pipes Short Course (жидкость полностью в фитиле) — https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
 
@@ -201,3 +206,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
