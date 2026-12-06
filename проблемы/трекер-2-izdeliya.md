@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 04:19:15 UTC
+> **Метка генерации:** 2026-12-06 04:20:46 UTC
 
 ## Сводка
 
@@ -651,7 +651,7 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **82** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **79** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -666,13 +666,10 @@
 - `izdelie_dea` — `реальные данные/изделия/dea.md`
 - `izdelie_dielektricheskie_elastomernye_datchiki` — `реальные данные/изделия/dielektricheskie_elastomernye_datchiki.md`
 - `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` — `реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md`
-- `izdelie_dvs` — `реальные данные/изделия/dvs.md`
 - `izdelie_elastomernyh_dempferah` — `реальные данные/изделия/elastomernyh_dempferah.md`
-- `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` — `реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md`
 - `izdelie_emi-generator` — `реальные данные/изделия/emi-generator.md`
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
 - `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
-- `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
 - `izdelie_flir_boson_640` — `реальные данные/изделия/flir_boson_640.md`
 - `izdelie_flir_lwir_2` — `реальные данные/изделия/flir_lwir_2.md`
 - `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — `реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md`
