@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 04:20:46 UTC
+> **Метка генерации:** 2026-12-06 05:10:53 UTC
 
 ## Сводка
 
@@ -649,9 +649,9 @@
 - `часть_zubchataya_mufta_uplotneniya` — `реальные данные/изделия/zubchataya_mufta_часть_uplotneniya.md`
 - `часть_zubchataya_mufta_vtulki` — `реальные данные/изделия/zubchataya_mufta_часть_vtulki.md`
 
-## Полнота состава (v11.1) — очередь сверки с источником
+## Полнота состава (v11.1, доп. 2026-12-06) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **79** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **79** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **33** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -732,6 +732,42 @@
 - `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` — `реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md`
 - `izdelie_zeno_power_am-241` — `реальные данные/изделия/zeno_power_am-241.md`
 - `izdelie_zubchataya_mufta` — `реальные данные/изделия/zubchataya_mufta.md`
+
+Пересверка (охват «материалы» / без поля):
+
+- `izdelie_ads-b_priemnik` — `реальные данные/изделия/ads-b_priemnik.md`
+- `izdelie_apa` — `реальные данные/изделия/apa.md`
+- `izdelie_asrg` — `реальные данные/изделия/asrg.md`
+- `izdelie_bldc` — `реальные данные/изделия/bldc.md`
+- `izdelie_copv` — `реальные данные/изделия/copv.md`
+- `izdelie_dvs` — `реальные данные/изделия/dvs.md`
+- `izdelie_elektroflyuidnye_volokna_mit` — `реальные данные/изделия/elektroflyuidnye_volokna_mit.md`
+- `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` — `реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md`
+- `izdelie_event_cameras` — `реальные данные/изделия/event_cameras.md`
+- `izdelie_flat-face_couplings_iso_16028` — `реальные данные/изделия/flat-face_couplings_iso_16028.md`
+- `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
+- `izdelie_flir` — `реальные данные/изделия/flir.md`
+- `izdelie_hasel` — `реальные данные/изделия/hasel.md`
+- `izdelie_iridium_sbd` — `реальные данные/изделия/iridium_sbd.md`
+- `izdelie_kapillyarnaya_teplovaya_trubka` — `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`
+- `izdelie_kondensatory_keramicheskie` — `реальные данные/изделия/kondensatory_keramicheskie.md`
+- `izdelie_lidar_robosense_ac1` — `реальные данные/изделия/lidar_robosense_ac1.md`
+- `izdelie_loop_heat_pipe` — `реальные данные/изделия/loop_heat_pipe.md`
+- `izdelie_metalinza` — `реальные данные/изделия/metalinza.md`
+- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`
+- `izdelie_mmrtg` — `реальные данные/изделия/mmrtg.md`
+- `izdelie_mwir_nbn_640` — `реальные данные/изделия/mwir_nbn_640.md`
+- `izdelie_nasa_asc-e_srsc` — `реальные данные/изделия/nasa_asc-e_srsc.md`
+- `izdelie_nvidia_jetson_orin_nano` — `реальные данные/изделия/nvidia_jetson_orin_nano.md`
+- `izdelie_povorotnoe_uplotnenie` — `реальные данные/изделия/povorotnoe_uplotnenie.md`
+- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`
+- `izdelie_razryvnye_mufty_iso_16028` — `реальные данные/изделия/razryvnye_mufty_iso_16028.md`
+- `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
+- `izdelie_sic_mosfet` — `реальные данные/изделия/sic_mosfet.md`
+- `izdelie_starlink_mini` — `реальные данные/изделия/starlink_mini.md`
+- `izdelie_stm32h743` — `реальные данные/изделия/stm32h743.md`
+- `izdelie_superkondensatory` — `реальные данные/изделия/superkondensatory.md`
+- `izdelie_tverdooksidnyi_toplivnyi_element` — `реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md`
 
 ## Зеркала в реализациях моделей (информативно)
 
