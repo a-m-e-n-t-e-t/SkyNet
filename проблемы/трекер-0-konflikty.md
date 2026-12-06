@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 02:28:44 UTC
+> **Метка генерации:** 2026-12-06 02:43:45 UTC
 
 ## 1. Повреждённый front matter (YAML)
 
@@ -17,7 +17,7 @@
 
 ## 2. Дубликаты id
 
-**Копии реализаций моделей (штатный механизм, не ошибка): 20 id × 527 копий.** Карточка изделия копируется в `результаты/модели/<модель>/реальная реализация/` с сохранением id — это заявленный дизайн ведомости реализаций.
+**Копии реализаций моделей (штатный механизм, не ошибка): 22 id × 563 копий.** Карточка изделия копируется в `результаты/модели/<модель>/реальная реализация/` с сохранением id — это заявленный дизайн ведомости реализаций.
 
 - `izdelie_flat-face_couplings_iso_16028` — 39 копий (оригинал: `реальные данные/изделия/flat-face_couplings_iso_16028.md`)
 - `izdelie_nasa_asc-e_srsc` — 39 копий (оригинал: `реальные данные/изделия/nasa_asc-e_srsc.md`)
@@ -31,12 +31,14 @@
 - `izdelie_metalinza` — 36 копий (оригинал: `реальные данные/изделия/metalinza.md`)
 - `izdelie_mwir_nbn_640` — 36 копий (оригинал: `реальные данные/изделия/mwir_nbn_640.md`)
 - `izdelie_povorotnoe_uplotnenie` — 36 копий (оригинал: `реальные данные/изделия/povorotnoe_uplotnenie.md`)
-- `izdelie_halve` — 20 копий (оригинал: `реальные данные/изделия/halve.md`)
+- `izdelie_halve` — 31 копий (оригинал: `реальные данные/изделия/halve.md`)
 - `izdelie_kondensatory_keramicheskie` — 20 копий (оригинал: `реальные данные/изделия/kondensatory_keramicheskie.md`)
 - `izdelie_sic_mosfet` — 20 копий (оригинал: `реальные данные/изделия/sic_mosfet.md`)
+- `izdelie_reshetchatyi_karkas` — 11 копий (оригинал: `реальные данные/изделия/reshetchatyi_karkas.md`)
+- `izdelie_kapillyarnaya_teplovaya_trubka` — 9 копий (оригинал: `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`)
+- `izdelie_ads-b_priemnik` — 8 копий (оригинал: `реальные данные/изделия/ads-b_priemnik.md`)
 - `izdelie_SkyNet-LegActuator` — 4 копий (оригинал: `реальные данные/изделия/SkyNet-LegActuator.md`)
 - `izdelie_SkyNet-PowerBackpack` — 4 копий (оригинал: `реальные данные/изделия/SkyNet-PowerBackpack.md`)
-- `izdelie_kapillyarnaya_teplovaya_trubka` — 3 копий (оригинал: `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`)
 - `izdelie_loop_heat_pipe` — 3 копий (оригинал: `реальные данные/изделия/loop_heat_pipe.md`)
 - `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — 3 копий (оригинал: `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`)
 
