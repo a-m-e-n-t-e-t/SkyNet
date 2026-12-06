@@ -40,6 +40,10 @@ id: izdelie_fleksury_8_diskov_po_0_15_mm
     вариант_id: steel1045-ototzhzhennyi
     обоснование_выбора: основной вариант материала steel_1045
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.lovejoy-inc.com/products/disc-couplings'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_fleksury_8_diskov_po_0_15_mm_fleksury_8_diskov_paket_diskov
   технология: shtampovka_listovaya
@@ -140,7 +144,7 @@ scaling_type: количественный
       https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Гибкая дисковая муфта (flexible disc coupling) с пакетом тонких стальных дисков
@@ -185,6 +189,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Lovejoy (disc couplings: «disc packs are manufactured using high grade stainless steel (AISI-301)», исполнения 4/6/8 болтов) + Candy Controls («two aluminum or steel hubs and stainless steel plate springs or disc packs») + Americas Industries (гибкая муфта: алюминиевые ступицы с нерж. стальными дисками): гибкая дисковая муфта — пакет тонких пружинных нерж. дисков (AISI-301-класс), алюминиевые ступицы, стальной крепёж — все 3 части BOM (пакет дисков: spring_steel; ступицы: Al 6061; крепёж: сталь 1045) подтверждены, упущенных материалов нет: https://www.lovejoy-inc.com/products/disc-couplings
 - GTM Europe — Flexible disc shaft coupling (high precision, aluminum) — https://gmteurope.de/en-us/flexible-disc-shaft-coupling-high-precision-alumin-50202020050
 - IndiaMART — Metal Beam Style Flexible Disc Coupling (bore 25 mm, 100 Nm) — https://www.indiamart.com/proddetail/metal-beam-style-flexible-disc-coupling-2860025224862.html
 
@@ -211,3 +216,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
