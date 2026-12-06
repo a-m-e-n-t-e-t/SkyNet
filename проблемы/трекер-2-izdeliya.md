@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:40:07 UTC
+> **Метка генерации:** 2026-12-06 03:44:02 UTC
 
 ## Сводка
 
@@ -650,7 +650,7 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **98** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **92** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -662,7 +662,6 @@
 - `izdelie_apa` — `реальные данные/изделия/apa.md`
 - `izdelie_asrg` — `реальные данные/изделия/asrg.md`
 - `izdelie_betavoltaiki` — `реальные данные/изделия/betavoltaiki.md`
-- `izdelie_bldc` — `реальные данные/изделия/bldc.md`
 - `izdelie_bldc_enkoder` — `реальные данные/изделия/bldc_enkoder.md`
 - `izdelie_brainchip_akida_2` — `реальные данные/изделия/brainchip_akida_2.md`
 - `izdelie_coilgun` — `реальные данные/изделия/coilgun.md`
@@ -676,7 +675,6 @@
 - `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` — `реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md`
 - `izdelie_emi-generator` — `реальные данные/изделия/emi-generator.md`
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
-- `izdelie_event_cameras` — `реальные данные/изделия/event_cameras.md`
 - `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
 - `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
 - `izdelie_flir` — `реальные данные/изделия/flir.md`
@@ -706,7 +704,6 @@
 - `izdelie_mems-mikrofonov` — `реальные данные/изделия/mems-mikrofonov.md`
 - `izdelie_mikroreaktor_deleniya` — `реальные данные/изделия/mikroreaktor_deleniya.md`
 - `izdelie_minigun_m134` — `реальные данные/изделия/minigun_m134.md`
-- `izdelie_mmrtg` — `реальные данные/изделия/mmrtg.md`
 - `izdelie_mptm` — `реальные данные/изделия/mptm.md`
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
 - `izdelie_mwir_2` — `реальные данные/изделия/mwir_2.md`
@@ -726,14 +723,11 @@
 - `izdelie_polyimide_fpc` — `реальные данные/изделия/polyimide_fpc.md`
 - `izdelie_poristyi_gazovyi_podshipnik_iz_sic` — `реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md`
 - `izdelie_quantum_cascade_laser` — `реальные данные/изделия/quantum_cascade_laser.md`
-- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`
 - `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
 - `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
 - `izdelie_sot-mram` — `реальные данные/изделия/sot-mram.md`
-- `izdelie_starlink_mini` — `реальные данные/изделия/starlink_mini.md`
 - `izdelie_stm32` — `реальные данные/изделия/stm32.md`
-- `izdelie_stm32h743` — `реальные данные/изделия/stm32h743.md`
 - `izdelie_svintsovo-kislotnye_akb` — `реальные данные/изделия/svintsovo-kislotnye_akb.md`
 - `izdelie_svobodnoporshnevoi_stirling` — `реальные данные/изделия/svobodnoporshnevoi_stirling.md`
 - `izdelie_tcp` — `реальные данные/изделия/tcp.md`
