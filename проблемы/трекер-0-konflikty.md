@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 02:45:34 UTC
+> **Метка генерации:** 2026-12-06 02:48:33 UTC
 
 ## 1. Повреждённый front matter (YAML)
 
@@ -17,27 +17,27 @@
 
 ## 2. Дубликаты id
 
-**Копии реализаций моделей (штатный механизм, не ошибка): 22 id × 563 копий.** Карточка изделия копируется в `результаты/модели/<модель>/реальная реализация/` с сохранением id — это заявленный дизайн ведомости реализаций.
+**Копии реализаций моделей (штатный механизм, не ошибка): 22 id × 617 копий.** Карточка изделия копируется в `результаты/модели/<модель>/реальная реализация/` с сохранением id — это заявленный дизайн ведомости реализаций.
 
-- `izdelie_flat-face_couplings_iso_16028` — 39 копий (оригинал: `реальные данные/изделия/flat-face_couplings_iso_16028.md`)
-- `izdelie_nasa_asc-e_srsc` — 39 копий (оригинал: `реальные данные/изделия/nasa_asc-e_srsc.md`)
-- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — 39 копий (оригинал: `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`)
-- `izdelie_razryvnye_mufty_iso_16028` — 39 копий (оригинал: `реальные данные/изделия/razryvnye_mufty_iso_16028.md`)
-- `izdelie_superkondensatory` — 39 копий (оригинал: `реальные данные/изделия/superkondensatory.md`)
-- `izdelie_tverdooksidnyi_toplivnyi_element` — 39 копий (оригинал: `реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md`)
-- `izdelie_elektroflyuidnye_volokna_mit` — 36 копий (оригинал: `реальные данные/изделия/elektroflyuidnye_volokna_mit.md`)
-- `izdelie_hasel` — 36 копий (оригинал: `реальные данные/изделия/hasel.md`)
-- `izdelie_lidar_robosense_ac1` — 36 копий (оригинал: `реальные данные/изделия/lidar_robosense_ac1.md`)
-- `izdelie_metalinza` — 36 копий (оригинал: `реальные данные/изделия/metalinza.md`)
-- `izdelie_mwir_nbn_640` — 36 копий (оригинал: `реальные данные/изделия/mwir_nbn_640.md`)
-- `izdelie_povorotnoe_uplotnenie` — 36 копий (оригинал: `реальные данные/изделия/povorotnoe_uplotnenie.md`)
-- `izdelie_halve` — 31 копий (оригинал: `реальные данные/изделия/halve.md`)
+- `izdelie_flat-face_couplings_iso_16028` — 41 копий (оригинал: `реальные данные/изделия/flat-face_couplings_iso_16028.md`)
+- `izdelie_nasa_asc-e_srsc` — 41 копий (оригинал: `реальные данные/изделия/nasa_asc-e_srsc.md`)
+- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — 41 копий (оригинал: `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`)
+- `izdelie_razryvnye_mufty_iso_16028` — 41 копий (оригинал: `реальные данные/изделия/razryvnye_mufty_iso_16028.md`)
+- `izdelie_superkondensatory` — 41 копий (оригинал: `реальные данные/изделия/superkondensatory.md`)
+- `izdelie_tverdooksidnyi_toplivnyi_element` — 41 копий (оригинал: `реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md`)
+- `izdelie_halve` — 39 копий (оригинал: `реальные данные/изделия/halve.md`)
+- `izdelie_elektroflyuidnye_volokna_mit` — 38 копий (оригинал: `реальные данные/изделия/elektroflyuidnye_volokna_mit.md`)
+- `izdelie_hasel` — 38 копий (оригинал: `реальные данные/изделия/hasel.md`)
+- `izdelie_lidar_robosense_ac1` — 38 копий (оригинал: `реальные данные/изделия/lidar_robosense_ac1.md`)
+- `izdelie_metalinza` — 38 копий (оригинал: `реальные данные/изделия/metalinza.md`)
+- `izdelie_mwir_nbn_640` — 38 копий (оригинал: `реальные данные/изделия/mwir_nbn_640.md`)
+- `izdelie_povorotnoe_uplotnenie` — 38 копий (оригинал: `реальные данные/изделия/povorotnoe_uplotnenie.md`)
+- `izdelie_reshetchatyi_karkas` — 21 копий (оригинал: `реальные данные/изделия/reshetchatyi_karkas.md`)
 - `izdelie_kondensatory_keramicheskie` — 20 копий (оригинал: `реальные данные/изделия/kondensatory_keramicheskie.md`)
 - `izdelie_sic_mosfet` — 20 копий (оригинал: `реальные данные/изделия/sic_mosfet.md`)
-- `izdelie_reshetchatyi_karkas` — 11 копий (оригинал: `реальные данные/изделия/reshetchatyi_karkas.md`)
+- `izdelie_ads-b_priemnik` — 18 копий (оригинал: `реальные данные/изделия/ads-b_priemnik.md`)
 - `izdelie_kapillyarnaya_teplovaya_trubka` — 9 копий (оригинал: `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`)
-- `izdelie_ads-b_priemnik` — 8 копий (оригинал: `реальные данные/изделия/ads-b_priemnik.md`)
-- `izdelie_SkyNet-LegActuator` — 4 копий (оригинал: `реальные данные/изделия/SkyNet-LegActuator.md`)
+- `izdelie_SkyNet-LegActuator` — 6 копий (оригинал: `реальные данные/изделия/SkyNet-LegActuator.md`)
 - `izdelie_SkyNet-PowerBackpack` — 4 копий (оригинал: `реальные данные/изделия/SkyNet-PowerBackpack.md`)
 - `izdelie_loop_heat_pipe` — 3 копий (оригинал: `реальные данные/изделия/loop_heat_pipe.md`)
 - `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — 3 копий (оригинал: `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`)
