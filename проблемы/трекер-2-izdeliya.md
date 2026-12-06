@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:50:47 UTC
+> **Метка генерации:** 2026-12-06 04:17:25 UTC
 
 ## Сводка
 
@@ -20,7 +20,7 @@
 | Без декомпозиции — настоящие (не компоненты) | 0 |
 | Без декомпозиции — компоненты (штатно) | 75 |
 | Сборки (промежуточные узлы) | 5 |
-| Части | 555 |
+| Части | 556 |
 
 ## Декомпозиция по подсистемам
 
@@ -53,9 +53,9 @@
 
 ## Связь «часть → структурный вариант материала» (F62)
 
-Записей `материалы_частей` без `оптимальная_структура.вариант_id`: **0 из 573** в 0 изделиях — без неё связь «применение → структура материала» (P062, порог 0.90) невозможна.
+Записей `материалы_частей` без `оптимальная_структура.вариант_id`: **1 из 574** в 1 изделиях — без неё связь «применение → структура материала» (P062, порог 0.90) невозможна.
 
-Все записи ссылаются на вариант структуры.
+- `izdelie_asrg` — 1 из 8 записей
 
 ## вариант_id резолвится в варианты материала (F62, висячие)
 
@@ -79,7 +79,7 @@
 
 ## Глубина декомпозиции (уровень_номер узлов)
 
-уровень 2 — 542, уровень 3 — 18.
+уровень 2 — 543, уровень 3 — 18.
 
 ## Неделимость (v11.1): материалы — только у неделимых частей
 
@@ -93,7 +93,7 @@
 
 ## Отбрасывание при интеграции (v11.1) — очередь заполнения
 
-Неделимых частей без поля: **552**.
+Неделимых частей без поля: **553**.
 
 - `часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie` — `реальные данные/изделия/3d-pechatnye_dea_часть_3d-pechatnyi_korpus_napryavlenie.md`
 - `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik_часть_case.md`
@@ -200,6 +200,7 @@
 - `часть_asrg_heater_head` — `реальные данные/изделия/asrg_часть_heater_head.md`
 - `часть_asrg_isotope` — `реальные данные/изделия/asrg_часть_isotope.md`
 - `часть_asrg_piston` — `реальные данные/изделия/asrg_часть_piston.md`
+- `часть_asrg_rabochee_telo` — `реальные данные/изделия/asrg_часть_rabochee_telo.md`
 - `часть_asrg_regenerator` — `реальные данные/изделия/asrg_часть_regenerator.md`
 - `часть_asrg_uzly_upravleniya` — `реальные данные/изделия/asrg_часть_uzly_upravleniya.md`
 - `часть_betavoltaiki_encapsulant` — `реальные данные/изделия/betavoltaiki_часть_encapsulant.md`
@@ -650,20 +651,17 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **88** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **82** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
 - `izdelie_4h-sic_betavoltaik` — `реальные данные/изделия/4h-sic_betavoltaik.md`
 - `izdelie_aesa_radar` — `реальные данные/изделия/aesa_radar.md`
 - `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` — `реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
-- `izdelie_apa` — `реальные данные/изделия/apa.md`
-- `izdelie_asrg` — `реальные данные/изделия/asrg.md`
 - `izdelie_betavoltaiki` — `реальные данные/изделия/betavoltaiki.md`
 - `izdelie_bldc_enkoder` — `реальные данные/изделия/bldc_enkoder.md`
 - `izdelie_brainchip_akida_2` — `реальные данные/изделия/brainchip_akida_2.md`
 - `izdelie_coilgun` — `реальные данные/изделия/coilgun.md`
-- `izdelie_copv` — `реальные данные/изделия/copv.md`
 - `izdelie_cw-lazer` — `реальные данные/изделия/cw-lazer.md`
 - `izdelie_dea` — `реальные данные/изделия/dea.md`
 - `izdelie_dielektricheskie_elastomernye_datchiki` — `реальные данные/изделия/dielektricheskie_elastomernye_datchiki.md`
@@ -675,7 +673,6 @@
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
 - `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
 - `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
-- `izdelie_flir` — `реальные данные/изделия/flir.md`
 - `izdelie_flir_boson_640` — `реальные данные/изделия/flir_boson_640.md`
 - `izdelie_flir_lwir_2` — `реальные данные/изделия/flir_lwir_2.md`
 - `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — `реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md`
@@ -687,7 +684,6 @@
 - `izdelie_intel_loihi_2` — `реальные данные/изделия/intel_loihi_2.md`
 - `izdelie_ipg_yls-eco` — `реальные данные/изделия/ipg_yls-eco.md`
 - `izdelie_ipmc` — `реальные данные/изделия/ipmc.md`
-- `izdelie_iridium_sbd` — `реальные данные/изделия/iridium_sbd.md`
 - `izdelie_kaskadnyi_stirling-kriokuler` — `реальные данные/изделия/kaskadnyi_stirling-kriokuler.md`
 - `izdelie_kompensatory` — `реальные данные/изделия/kompensatory.md`
 - `izdelie_lidar` — `реальные данные/изделия/lidar.md`
@@ -705,7 +701,6 @@
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
 - `izdelie_mwir_2` — `реальные данные/изделия/mwir_2.md`
 - `izdelie_ni-63_betavoltaik_4h-sic` — `реальные данные/изделия/ni-63_betavoltaik_4h-sic.md`
-- `izdelie_nvidia_jetson_orin_nano` — `реальные данные/изделия/nvidia_jetson_orin_nano.md`
 - `izdelie_obd-ii` — `реальные данные/изделия/obd-ii.md`
 - `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` — `реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md`
 - `izdelie_optovolokonnaya_shina` — `реальные данные/изделия/optovolokonnaya_shina.md`
