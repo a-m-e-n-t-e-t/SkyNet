@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:21:22 UTC
+> **Метка генерации:** 2026-12-06 03:38:33 UTC
 
 ## Сводка
 
@@ -20,7 +20,7 @@
 | Без декомпозиции — настоящие (не компоненты) | 0 |
 | Без декомпозиции — компоненты (штатно) | 75 |
 | Сборки (промежуточные узлы) | 5 |
-| Части | 554 |
+| Части | 555 |
 
 ## Декомпозиция по подсистемам
 
@@ -53,7 +53,7 @@
 
 ## Связь «часть → структурный вариант материала» (F62)
 
-Записей `материалы_частей` без `оптимальная_структура.вариант_id`: **0 из 572** в 0 изделиях — без неё связь «применение → структура материала» (P062, порог 0.90) невозможна.
+Записей `материалы_частей` без `оптимальная_структура.вариант_id`: **0 из 573** в 0 изделиях — без неё связь «применение → структура материала» (P062, порог 0.90) невозможна.
 
 Все записи ссылаются на вариант структуры.
 
@@ -79,7 +79,7 @@
 
 ## Глубина декомпозиции (уровень_номер узлов)
 
-уровень 2 — 541, уровень 3 — 18.
+уровень 2 — 542, уровень 3 — 18.
 
 ## Неделимость (v11.1): материалы — только у неделимых частей
 
@@ -93,7 +93,7 @@
 
 ## Отбрасывание при интеграции (v11.1) — очередь заполнения
 
-Неделимых частей без поля: **551**.
+Неделимых частей без поля: **552**.
 
 - `часть_3d-pechatnye_dea_3d-pechatnyi_korpus_napryavlenie` — `реальные данные/изделия/3d-pechatnye_dea_часть_3d-pechatnyi_korpus_napryavlenie.md`
 - `часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik_часть_case.md`
@@ -385,6 +385,7 @@
 - `часть_loop_heat_pipe_lhp_isparitel_s_fitlem` — `реальные данные/изделия/loop_heat_pipe_часть_lhp_isparitel_s_fitlem.md`
 - `часть_loop_heat_pipe_lhp_kondensator` — `реальные данные/изделия/loop_heat_pipe_часть_lhp_kondensator.md`
 - `часть_loop_heat_pipe_lhp_parovaya_i_zhidkostnaya_linii` — `реальные данные/изделия/loop_heat_pipe_часть_lhp_parovaya_i_zhidkostnaya_linii.md`
+- `часть_loop_heat_pipe_lhp_rabochee_telo` — `реальные данные/изделия/loop_heat_pipe_часть_lhp_rabochee_telo.md`
 - `часть_lt-sofc_anode` — `реальные данные/изделия/lt-sofc_часть_anode.md`
 - `часть_lt-sofc_cathode` — `реальные данные/изделия/lt-sofc_часть_cathode.md`
 - `часть_lt-sofc_electrolyte` — `реальные данные/изделия/lt-sofc_часть_electrolyte.md`
@@ -649,14 +650,13 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **105** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **98** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
 - `izdelie_4h-sic_betavoltaik` — `реальные данные/изделия/4h-sic_betavoltaik.md`
 - `izdelie_SkyNet-LegActuator` — `реальные данные/изделия/SkyNet-LegActuator.md`
 - `izdelie_SkyNet-PowerBackpack` — `реальные данные/изделия/SkyNet-PowerBackpack.md`
-- `izdelie_ads-b_priemnik` — `реальные данные/изделия/ads-b_priemnik.md`
 - `izdelie_aesa_radar` — `реальные данные/изделия/aesa_radar.md`
 - `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` — `реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
 - `izdelie_apa` — `реальные данные/изделия/apa.md`
@@ -693,13 +693,10 @@
 - `izdelie_ipg_yls-eco` — `реальные данные/изделия/ipg_yls-eco.md`
 - `izdelie_ipmc` — `реальные данные/изделия/ipmc.md`
 - `izdelie_iridium_sbd` — `реальные данные/изделия/iridium_sbd.md`
-- `izdelie_kapillyarnaya_teplovaya_trubka` — `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`
 - `izdelie_kaskadnyi_stirling-kriokuler` — `реальные данные/изделия/kaskadnyi_stirling-kriokuler.md`
 - `izdelie_kompensatory` — `реальные данные/изделия/kompensatory.md`
-- `izdelie_kondensatory_keramicheskie` — `реальные данные/изделия/kondensatory_keramicheskie.md`
 - `izdelie_lidar` — `реальные данные/изделия/lidar.md`
 - `izdelie_litii-tionilhloridnye_batarei` — `реальные данные/изделия/litii-tionilhloridnye_batarei.md`
-- `izdelie_loop_heat_pipe` — `реальные данные/изделия/loop_heat_pipe.md`
 - `izdelie_lt-sofc` — `реальные данные/изделия/lt-sofc.md`
 - `izdelie_lwir_boson_1024` — `реальные данные/изделия/lwir_boson_1024.md`
 - `izdelie_marx_generator` — `реальные данные/изделия/marx_generator.md`
@@ -707,14 +704,12 @@
 - `izdelie_memristornye_matritsy` — `реальные данные/изделия/memristornye_matritsy.md`
 - `izdelie_mems-imu` — `реальные данные/изделия/mems-imu.md`
 - `izdelie_mems-mikrofonov` — `реальные данные/изделия/mems-mikrofonov.md`
-- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`
 - `izdelie_mikroreaktor_deleniya` — `реальные данные/изделия/mikroreaktor_deleniya.md`
 - `izdelie_minigun_m134` — `реальные данные/изделия/minigun_m134.md`
 - `izdelie_mmrtg` — `реальные данные/изделия/mmrtg.md`
 - `izdelie_mptm` — `реальные данные/изделия/mptm.md`
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
 - `izdelie_mwir_2` — `реальные данные/изделия/mwir_2.md`
-- `izdelie_nasa_asc-e_srsc` — `реальные данные/изделия/nasa_asc-e_srsc.md`
 - `izdelie_ni-63_betavoltaik_4h-sic` — `реальные данные/изделия/ni-63_betavoltaik_4h-sic.md`
 - `izdelie_nvidia_jetson_orin_nano` — `реальные данные/изделия/nvidia_jetson_orin_nano.md`
 - `izdelie_obd-ii` — `реальные данные/изделия/obd-ii.md`
@@ -735,7 +730,6 @@
 - `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
 - `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
-- `izdelie_sic_mosfet` — `реальные данные/изделия/sic_mosfet.md`
 - `izdelie_sot-mram` — `реальные данные/изделия/sot-mram.md`
 - `izdelie_starlink_mini` — `реальные данные/изделия/starlink_mini.md`
 - `izdelie_stm32` — `реальные данные/изделия/stm32.md`
