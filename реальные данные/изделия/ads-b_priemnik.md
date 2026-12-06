@@ -92,7 +92,11 @@ scaling_type: количественный
       https://www.tryflightdeck.com/build-ads-b-receiver/
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://flightaware.com/adsb/prostick/'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_ads-b_priemnik_ads_b_tuner_front_sdr
   технология: aktivnaya_matritsa
@@ -167,6 +171,7 @@ ADS-B приёмник (класс FlightAware Pro Stick Plus: RTL-SDR на 1090
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): FlightAware Pro Stick / Pro Stick Plus (RTL-SDR 1090 МГц) — кремниевые БИС тракта (R820T2 тюнер + RTL2832U демодулятор; полосовой фильтр 1090 МГц Pro Stick Plus — компонент тракта фронтенда), плата FR4 с USB-интерфейсом, металлический (алюминиевый) корпус RTL-SDR-класса (дискуссии FlightAware «Prostick metal case») — все 3 части BOM (фронтенд: Si; плата: FR4; корпус: Al) подтверждены, упущенных материалов нет: https://flightaware.com/adsb/prostick/
 - FlightAware — Pro Stick Plus (встроенный фильтр 1090 МГц) — https://flightaware.com/adsb/prostick/
 - FlightAware Engineering — Inside the SDR (аппаратная архитектура) — https://flightaware.engineering/sdr-hardware-software-architecture/
 - tryflightdeck — ADS-B receiver: Pi + RTL-SDR + антенна 1090 МГц — https://www.tryflightdeck.com/build-ads-b-receiver/
@@ -194,3 +199,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
