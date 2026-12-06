@@ -137,14 +137,21 @@ def sobrat_dannye(b: Baza) -> dict:
     modeli = b.tip("модель_SkyNet")
     bez_funkciy: list[str] = []
     bez_kanona_massy: list[str] = []
+    null_kanon_massa = 0      # терминальное «нет в каноне» (алгоритм 04-3)
     for m in modeli:
         mid = m["id"] or m["path"].stem
         fm = m["fm"] or {}
         if not _spisok(fm.get("функции")):
             bez_funkciy.append(mid)
         fk = fm.get("физика_канон")
-        if not (isinstance(fk, dict) and _chislo(fk.get("масса_kg"))
-                and fk["масса_kg"] > 0):
+        if isinstance(fk, dict) and fk.get("масса_kg") is None \
+                and str(fk.get("примечание") or "").strip():
+            # алгоритм 04, этап 3: «нет в каноне → null (обоснование в
+            # примечании)» — исследование канона завершено: терминальное
+            # состояние, НЕ очередь (прецедент П1: очередь = сигнал, не шум)
+            null_kanon_massa += 1
+        elif not (isinstance(fk, dict) and _chislo(fk.get("масса_kg"))
+                  and fk["масса_kg"] > 0):
             bez_kanona_massy.append(mid)
 
     # ── С4/С5: изделия (типы зоны: изделие|часть|сборка, §12.6) ──
@@ -236,7 +243,10 @@ def sobrat_dannye(b: Baza) -> dict:
                          ("карточки реализаций без карточки модели (сироты)",
                           [f"`{x}`" for x in d_rlz["сироты"]])]}
     st_s3 = {"значения": [("моделей с «функции»", len(modeli) - len(bez_funkciy)),
-                           ("с канонной массой", len(modeli) - len(bez_kanona_massy)),
+                           ("с канонной массой", len(modeli) - len(bez_kanona_massy)
+                            - null_kanon_massa),
+                           ("масса null по канону (обоснование)",
+                            null_kanon_massa),
                            ("с expected_subsystems", s_rlz["_с_ожидаемыми"])],
              "очереди": [("модели без «функции»",
                           [f"`{x}`" for x in bez_funkciy]),
@@ -318,6 +328,7 @@ def sobrat_dannye(b: Baza) -> dict:
         "_моделей_без_expected": s_rlz["_без_ожидаемых"],
         "_моделей_без_функций": len(bez_funkciy),
         "_моделей_без_канона_массы": len(bez_kanona_massy),
+        "_моделей_null_канона_массы": null_kanon_massa,
         "_изделий": len(verhnie),
         "_частей": len(chasti),
         "_категорий_с_изделиями": len(KATEGORII_IZDELI) - len(pustye_kategorii),
