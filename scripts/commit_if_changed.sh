@@ -78,12 +78,23 @@ case "$MSG" in
 esac
 git commit -m "$MSG"
 
-# push; при отклонении — пересоздание поверх свежего origin (см. шапку)
-if ! git push; then
+# push; при отклонении — пересоздание поверх свежего origin (см. шапку).
+# До 5 попыток с паузой 3-15 с: одновременные push-триггеры нескольких
+# воркфлоу (push-фильтры сборщиков оживлены 2026-12-06) коммитят
+# регенерируемые файлы конкурентно — единственная повторная попытка
+# проигрывала гонку (инцидент issue-trackers.yml 06:36 UTC 2026-12-06).
+POPYTKA=0
+until git push; do
+  POPYTKA=$((POPYTKA + 1))
+  if (( POPYTKA > 5 )); then
+    echo "::error::push отклонён после 5 попыток — конкурентные коммиты; запустить воркфлоу заново (workflow_dispatch) или дождаться расписания"
+    exit 1
+  fi
   VETKA="$(git rev-parse --abbrev-ref HEAD)"
+  echo "::warning::push отклонён (попытка $POPYTKA) — подтягиваю origin/$VETKA, пересоздаю и повторяю"
+  sleep $((3 + RANDOM % 12))
+  git fetch origin "$VETKA"
   if [[ ${#REDO_CMD[@]} -gt 0 && "$VETKA" != "HEAD" ]]; then
-    echo "::warning::push отклонён — подтягиваю origin/$VETKA, пересоздаю изменения и повторяю"
-    git fetch origin "$VETKA"
     git reset --hard "origin/$VETKA"
     "${REDO_CMD[@]}"
     if [[ ${#PATHS[@]} -gt 0 ]]; then
@@ -96,10 +107,7 @@ if ! git push; then
       exit 0
     fi
     git commit -m "$MSG"
-    git push
   else
-    echo "::warning::push отклонён — подтягиваю изменения и повторяю"
     git pull --rebase --autostash
-    git push
   fi
-fi
+done
