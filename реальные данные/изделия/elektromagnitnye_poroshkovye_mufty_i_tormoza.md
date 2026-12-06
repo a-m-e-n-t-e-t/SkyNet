@@ -56,6 +56,10 @@ id: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
     вариант_id: st3-ferrito-perlitnyi
     обоснование_выбора: основной вариант материала stal_st3
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://placidindustries.com/products/clutches/magnetic-particle-clutches'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_poroshkovye_mufty_poroshkovyi_zazor
   технология: karbonilnyi_sintez_poroshka_zheleza
@@ -151,7 +155,7 @@ scaling_type: количественный
       https://en.wikipedia.org/wiki/Magnetic_particle_clutch; https://placidindustries.com/products/clutches/magnetic-particle-clutches
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: Электромагнитная порошковая муфта/тормоз (magnetic particle clutch, класс Placid Industries)
@@ -200,6 +204,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Placid Industries (magnetic particle clutches/brakes: момент пропорционален току катушки; без возбуждения валы свободны, с возбуждением — плавное сцепление через порошковый зазор) + iron-powder.com (электромагнитные муфты: «The most common magnetic powders used in EM clutches are IRON325 iron powder»): магнитно-порошковая муфта/тормоз — стальные ротор и статор-магнитопровод, катушка возбуждения (Cu), железный порошок в зазоре (IRON325-класс), стальной корпус — все 5 частей BOM (порошковый зазор: Fe; ротор: сталь; катушка: Cu; корпус-магнитопровод: сталь; статор: сталь) подтверждены, упущенных материалов нет: https://placidindustries.com/products/clutches/magnetic-particle-clutches
 - Placid Industries — How Magnetic Particle Clutches Work (dry stainless steel powder, stationary coil) — https://placidindustries.com/engineering-resources/how-magnetic-particle-clutches-work
 - Wikipedia — Magnetic particle clutch — https://en.wikipedia.org/wiki/Magnetic_particle_clutch
 - Placid Industries — Magnetic Particle Clutches (variable torque) — https://placidindustries.com/products/clutches/magnetic-particle-clutches
@@ -231,3 +236,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
