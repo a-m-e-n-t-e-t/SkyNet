@@ -18,11 +18,12 @@ id: izdelie_asrg
 - часть_asrg_regenerator
 - часть_asrg_piston
 - часть_asrg_alternator
+- часть_asrg_rabochee_telo
 материалы_частей:
 - часть: часть_asrg_isotope
   материал: inconel_625
   форма: точёные узлы
-  доля_массы: 0.245
+  доля_массы: 0.2449
   оптимальная_структура:
     вариант_id: in625-tverdonapovyi
     обоснование_выбора: основной вариант материала inconel_625
@@ -74,6 +75,14 @@ id: izdelie_asrg
     вариант_id: smco-поликрис
     обоснование_выбора: основной вариант материала smco
     источник_обоснования: web_search
+- часть: часть_asrg_rabochee_telo
+  материал: 7440-59-7
+  форма: дозированный заряд
+  доля_массы: 0.0001
+полнота_состава:
+  статус: проверено
+  источник: 'https://en.wikipedia.org/wiki/Advanced_Stirling_radioisotope_generator'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_asrg_isotope
   технология: frezervanie_chpu
@@ -120,7 +129,7 @@ id: izdelie_asrg
 наследуемые_материалы:
 - материал: inconel_625
   форма: точёные узлы
-  суммарная_доля_массы: 0.245
+  суммарная_доля_массы: 0.2449
   источники_частей:
   - часть_asrg_isotope
 - материал: pu-238
@@ -153,6 +162,11 @@ id: izdelie_asrg
   суммарная_доля_массы: 0.1
   источники_частей:
   - часть_asrg_alternator
+- материал: 7440-59-7
+  форма: дозированный заряд
+  суммарная_доля_массы: 0.0001
+  источники_частей:
+  - часть_asrg_rabochee_telo
 scaling_type: количественный
 соединители: []
 основные:
@@ -183,7 +197,7 @@ scaling_type: количественный
       http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стирлинг-конверторы + GPHS)
@@ -237,6 +251,7 @@ ASRG — Advanced Stirling Radioisotope Generator (NASA/DOE: 2×80 Вт Стир
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Wikipedia ASRG (Pu-238 — 1,2 кг PuO2 в двух модулях GPHS; 2 Stirling-конвертора Sunpower; система 32 кг) + NTRS 20120013822 (Wang 2012, ASRG Thermal Power Model: «The GPHS provides the heat to the heater head of the ASC. Helium is used as the working fluid that is hermetically contained within the converter pressure vessel») + NTRS 20080034882 / 19900013290 (головка нагревателя ASC — IN718): GPHS-источник питает головку нагревателя, гелий — рабочее тело в герметичном конверторе; упущенная часть найдена: рабочее тело (гелий) без неделимой части-носителя — создана карточка `часть_asrg_rabochee_telo` (правила п. 5, доля 0.0001 — честная оценка: граммы заряда двух ASC против 24 кг), доля isotope пересчитана 0.245 → 0.2449 (сумма 1.0), карточка части синхронизирована; материалы узлов (Al 6061, fr4, 304, SmCo, inconel_625) — класс ASC без прямого ASRG-источника (правила п. 6 — не удаляются): https://en.wikipedia.org/wiki/Advanced_Stirling_radioisotope_generator
 - NASA NTRS Schmitz 2016 — Modular SRG (two 80-W Stirling convertors + GPHS) — https://ntrs.nasa.gov/api/citations/20160005725/downloads/20160005725.pdf
 - NASA — ASRG Information Summary (GPHS-RTG контекст) — https://discovery.larc.nasa.gov/PDF_FILES/ASRGInformationSummaryJuly2010.pdf
 - Stanford — ASRG (130 Вт, четверть Pu-238) — http://large.stanford.edu/courses/2018/ph241/long1/docs/nf-2013-07-586-hq.pdf
@@ -272,3 +287,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка с внешним источником (правила_полноты_состава.md): упущенная часть (рабочее тело — гелий) создана по правилам п. 5, доля isotope пересчитана 0.245 → 0.2449, карточка части синхронизирована; check_cards.py: 0 ошибок -->

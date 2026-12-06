@@ -78,7 +78,11 @@ scaling_type: количественный
       https://telemetry.groupcls.com/wp-content/uploads/2018/12/Iridium-9603-9603N_Developers-Guide.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://www.iridium.com/products/iridium-9603-module'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_iridium_sbd_transformer_l_diapazona
   технология: aktivnaya_matritsa
@@ -150,6 +154,7 @@ Iridium 9603 SBD-трансивер (самый малый коммерческ�
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Iridium 9603 (официальная страница: «Single Board Module», 31,5×29,6×8,1 мм, 11,4 г, RoHS/FCC) + Developers Guide (9603/9603N: L-band SBD-трансивер для интеграции в host-систему, внешний антенный разъём): одноплатный модуль — L-band трансивер, базовый процессор на плате, экранирующий корпус — все 3 части BOM (трансформер L-диапазона: Si+Cu+PTFE-подложка; базовый процессор: Si+FR4; экранированный корпус: сталь) подтверждены, упущенных материалов нет: https://www.iridium.com/products/iridium-9603-module
 - Iridium — 9603 Module (smallest commercially available) — https://www.iridium.com/products/iridium-9603-module
 - Maxtena — Iridium 9603 SBD Transceiver (11,4 г, single board) — https://maxtena.com/Products/SATCOM-Solutions/Iridium-Solutions/Iridium-Modems-and-Transceivers/M9603G
 - Iridium 9603 Developers Guide (FL-коннектор под pigtail) — https://telemetry.groupcls.com/wp-content/uploads/2018/12/Iridium-9603-9603N_Developers-Guide.pdf
@@ -177,3 +182,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->

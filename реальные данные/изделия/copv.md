@@ -52,6 +52,10 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
+полнота_состава:
+  статус: проверено
+  источник: 'https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_copv_lainer_6061
   технология: goryachaya_shtampovka
@@ -139,7 +143,7 @@ scaling_type: количественный
       https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна)
@@ -184,6 +188,7 @@ COPV Type III — композитный баллон высокого давл�
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): AST Forgetech (COPV Ultimate Guide: Type 3 — «thin and lightweight 6061 aluminum liner, fully overwrapped with carbon», кованые 6061-лайнеры) + Steelhead Composites (Type III aerospace: aluminum-lined composite overwrapped pressure vessels) + IACMI (Type 3: металлический лайнер — оправа при намотке и барьер диффузии + композитная обмотка) — все 3 части BOM (лайнер: Al 6061-T6 кованая обечайка; углеволоконная намотка: CFRP; горловина/шатцер: SS 316L — босс/фитинг горловины) подтверждены, упущенных материалов нет: https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide
 - ScienceDirect — filament wound COPV design (liner, Alam 2020) — https://www.sciencedirect.com/science/article/pii/S2666682020300451
 - Astforgetech — COPV guide (Type 3 = 6061 forged liners) — https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/
 - Steelhead Composites — Type III aerospace COPV — https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
@@ -211,3 +216,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
