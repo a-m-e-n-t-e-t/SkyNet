@@ -9,9 +9,9 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:08:50 UTC
+> **Метка генерации:** 2026-12-06 03:11:57 UTC
 
-Стадий: **8** (С1–С8, `konstanty.py: STADII_POLNOGO_TSIKLA`); моделей: **41** (средний процент 73%, полный цикл прошли **0**); **следующий шаг: С5 — декомпозиция изделий: изделия без декомпозиции (уровень не «неделимый»)**. Снимок цикла: произведений 52 (висячих ссылок 0), моделей без expected_subsystems 0, без канонной массы 0 (null по канону с обоснованием: 3), изделий 190 (без декомпозиции 73, частей 559), кандидатов улучшений 127 (без обёрток 51), нарушений Т01–Т12 **4454** (критических — 1067).
+Стадий: **8** (С1–С8, `konstanty.py: STADII_POLNOGO_TSIKLA`); моделей: **41** (средний процент 73%, полный цикл прошли **0**); **следующий шаг: С5 — декомпозиция изделий: полнота состава не проверена (сверка с внешним источником)**. Снимок цикла: произведений 52 (висячих ссылок 0), моделей без expected_subsystems 0, без канонной массы 0 (null по канону с обоснованием: 3), изделий 190 (без декомпозиции 0, частей 559), кандидатов улучшений 127 (без обёрток 51), нарушений Т01–Т12 **4454** (критических — 1067).
 
 ## 1. Сводка по стадиям
 
@@ -21,7 +21,7 @@
 | **С2** модели техники | найти все модели техники Скайнет | моделей (тип: модель_SkyNet): 41; с expected_subsystems: 41 | 0 |
 | **С3** функции и ограничения моделей | найти все функции и ограничения каждой модели | моделей с «функции»: 41; с канонной массой: 38; масса null по канону (обоснование): 3; с expected_subsystems: 41 | 0 |
 | **С4** пул реальных изделий | найти реальные изделия, выполняющие похожие или те же функции | карточек изделий (верхний уровень): 190; занято категорий: 5 из 5; моделей со ссылками на изделия в реализациях: 41 | 0 |
-| **С5** декомпозиция изделий | выполнить декомпозицию всех изделий | изделий верхнего уровня: 190; из них с декомпозицией (дочерние_части): 115; неделимых целиком (уровень «неделимый»): 2; карточек частей: 559; полнота состава проверена: 0 | 263 |
+| **С5** декомпозиция изделий | выполнить декомпозицию всех изделий | изделий верхнего уровня: 190; из них с декомпозицией (дочерние_части): 115; неделимых целиком (уровень «неделимый»): 75; карточек частей: 559; полнота состава проверена: 0 | 190 |
 | **С6** реализации моделей | на основе изделий создать реализацию каждой модели на основе реальных изделий, материалов и технологий (модель должна иметь схожие параметры и выполнять те же функции, что и в произведениях) | средний процент выполнения: 73; моделей со 100% подсистем: 0; карточек реализаций: 703; нарушений Т01–Т12: 4454; — из них критических: 1067 | 10 |
 | **С7** ии-улучшения изделий | попытаться улучшить каждое изделие путём изменения материалов и добавления или изменения технологий производства изделий | кандидатов в очереди: 127; изделий-предков с обёртками §12.7: 2; кандидатов без обёрток: 51 | 599 |
 | **С8** итерация цикла | на основе улучшенных изделий повторить шаг 6 | моделей с ии-вариантом реализаций: 11; моделей с полным циклом (100% + ии): 0; моделей на повторной сборке С6: 0 | 0 |
@@ -29,82 +29,6 @@
 ## 2. Очередь С5 — декомпозиция изделий
 
 Шаг: «выполнить декомпозицию всех изделий». Алгоритмы стадии: `02_алгоритм_изделия.md`.
-
-### изделия без декомпозиции (уровень не «неделимый») (73)
-
-- `izdelie_aerogel`
-- `izdelie_ag_pena`
-- `izdelie_agm_steklovolokno`
-- `izdelie_al_bondwire`
-- `izdelie_aluminum_electrolytic`
-- `izdelie_anodisc_47`
-- `izdelie_barium_titanate`
-- `izdelie_bearing_steel_52100`
-- `izdelie_bt_abf_substrate`
-- `izdelie_carbon_ptfe`
-- `izdelie_ceramic_capacitors`
-- `izdelie_ceramic_mlcc`
-- `izdelie_cfrp_t1100g`
-- `izdelie_cfrp_t800s`
-- `izdelie_cnt_kompozit`
-- `izdelie_cnt_volokno`
-- `izdelie_composite_material`
-- `izdelie_copper_wire`
-- `izdelie_cu_aerogel_regenerator`
-- `izdelie_cu_pena_duocel`
-- `izdelie_emc_underfill`
-- `izdelie_epoksid_epon_828_teta`
-- `izdelie_epotek_301_2`
-- `izdelie_epoxy_molding`
-- `izdelie_fotonnyi_kristall_filtr`
-- `izdelie_fr4`
-- `izdelie_fto_steklo`
-- `izdelie_gold_coating`
-- `izdelie_grafen_aerogel`
-- `izdelie_gst_chalcogenide`
-- `izdelie_iron_powder`
-- `izdelie_karbon`
-- `izdelie_kevlar_49`
-- `izdelie_lithium_metal`
-- `izdelie_low_iron_glass`
-- `izdelie_lumotive_metasurface`
-- `izdelie_mikrokapsuly_dcpd`
-- `izdelie_mikrokapsuly_dcpd_v_elastomere`
-- `izdelie_mnogosloinoe_dlar`
-- `izdelie_monocrystalline_si`
-- `izdelie_mylar`
-- `izdelie_nafion_117`
-- `izdelie_ndfeb_magnity`
-- `izdelie_neilonovaya_nit`
-- `izdelie_neodimovye_magnitnye_diski`
-- `izdelie_ni63_metal`
-- `izdelie_pcm_rt35`
-- `izdelie_pcm_thermal`
-- `izdelie_pe_separator`
-- `izdelie_peek_volokno`
-- `izdelie_plastic_qfp`
-- `izdelie_pof`
-- `izdelie_pp_membrane`
-- `izdelie_pt_carbon`
-- `izdelie_ptfe_kompozit_du_vtulki`
-- `izdelie_ptfe_kompozit_vtulki`
-- `izdelie_pu238_oxide`
-- `izdelie_sacnt_sf`
-- `izdelie_sapfir_ar`
-- `izdelie_silan_praimer`
-- `izdelie_silica_aerogel_blanket`
-- `izdelie_silicon_carbide`
-- `izdelie_silicon_wafer`
-- `izdelie_silicone_textile_composite`
-- `izdelie_spectra`
-- `izdelie_stainless_steel_304`
-- `izdelie_tedlar`
-- `izdelie_tedlar_pet`
-- `izdelie_tin_metal`
-- `izdelie_tungsten_electrodes`
-- `izdelie_uhmwpe_dyneema`
-- `izdelie_uo2_pellets`
-- `izdelie_ybco_bulk`
 
 ### полнота состава не проверена (сверка с внешним источником) (190)
 

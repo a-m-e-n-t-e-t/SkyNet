@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:08:50 UTC
+> **Метка генерации:** 2026-12-06 03:11:57 UTC
 
 ## Линия следования (запрос 2026-12-03)
 
@@ -65,9 +65,9 @@
 | `15_алгоритм_требований_к_реализации.md` | 2026-12-04 10:03 | `check_requirements.py` | 2026-12-04 10:03 | соизменены (равные даты) |
 | `15_алгоритм_требований_к_реализации.md` | 2026-12-04 10:03 | `issue_trackers.py` | 2026-12-06 03:06 | **алгоритм не пересматривался** после изменения скрипта, старее на 1 дн. |
 | `16_алгоритм_полного_цикла.md` | 2026-12-06 03:06 | `issue_trackers.py` | 2026-12-06 03:06 | соизменены (равные даты) |
-| `16_алгоритм_полного_цикла.md` | 2026-12-06 03:06 | `master_cycle.py` | 2026-12-06 03:06 | соизменены (равные даты) |
+| `16_алгоритм_полного_цикла.md` | 2026-12-06 03:06 | `master_cycle.py` | 2026-12-06 03:11 | **алгоритм не пересматривался** после изменения скрипта, старее менее суток |
 
-Нарушений звена: **6** из 10 — пересмотреть отстающую сторону каждой пары (соизменить или подтвердить пересмотр коммитом)
+Нарушений звена: **7** из 10 — пересмотреть отстающую сторону каждой пары (соизменить или подтвердить пересмотр коммитом)
 
 ## 3. Шаблоны → скрипты-потребители (правило R11 — сквозное звено линии)
 
@@ -102,9 +102,9 @@
 | `.github/workflows/ai-improvements.yml` | 2026-12-05 | 5 | 2 | `konstanty.py`, `sync_materials.py` |
 | `.github/workflows/ci.yml` | 2026-12-04 | 2 | 0 | — |
 | `.github/workflows/file-dependencies.yml` | 2026-12-05 | 2 | 0 | — |
-| `.github/workflows/issue-trackers.yml` | 2026-12-06 | 9 | 2 | `issue_trackers.py`, `konstanty.py` |
+| `.github/workflows/issue-trackers.yml` | 2026-12-06 | 9 | 3 | `check_cards.py`, `issue_trackers.py`, `konstanty.py` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-05 | 5 | 2 | `check_cards.py`, `konstanty.py` |
-| `.github/workflows/lint-cards.yml` | 2026-12-06 | 4 | 1 | `konstanty.py` |
+| `.github/workflows/lint-cards.yml` | 2026-12-06 | 4 | 2 | `check_cards.py`, `konstanty.py` |
 | `.github/workflows/master-cycle.yml` | 2026-12-05 | 8 | 3 | `konstanty.py`, `master_cycle.py`, `sync_materials.py` |
 | `.github/workflows/realizations.yml` | 2026-12-05 | 5 | 2 | `konstanty.py`, `sync_materials.py` |
 | `.github/workflows/requirements.yml` | 2026-12-05 | 6 | 2 | `konstanty.py`, `sync_materials.py` |
