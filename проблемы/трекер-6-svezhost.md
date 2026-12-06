@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 06:59:05 UTC
+> **Метка генерации:** 2026-12-06 17:05:09 UTC
 
 ## Линия следования (запрос 2026-12-03)
 
@@ -102,16 +102,16 @@
 
 | воркфлоу | изменён | запускает скриптов | новее воркфлоу | какие |
 |---|---|---|---|---|
-| `.github/workflows/ai-improvements.yml` | 2026-12-06 | 5 | 0 | — |
+| `.github/workflows/ai-improvements.yml` | 2026-12-06 | 5 | 1 | `sync_materials.py` |
 | `.github/workflows/ci.yml` | 2026-12-04 | 2 | 1 | `validate_templates.py` |
 | `.github/workflows/file-dependencies.yml` | 2026-12-06 | 2 | 0 | — |
-| `.github/workflows/issue-trackers.yml` | 2026-12-06 | 12 | 0 | — |
+| `.github/workflows/issue-trackers.yml` | 2026-12-06 | 12 | 1 | `sync_materials.py` |
 | `.github/workflows/lint-backlog.yml` | 2026-12-06 | 5 | 0 | — |
 | `.github/workflows/lint-cards.yml` | 2026-12-06 | 4 | 0 | — |
-| `.github/workflows/master-cycle.yml` | 2026-12-06 | 9 | 0 | — |
-| `.github/workflows/realizations.yml` | 2026-12-06 | 5 | 0 | — |
-| `.github/workflows/requirements.yml` | 2026-12-06 | 6 | 0 | — |
-| `.github/workflows/update-lists.yml` | 2026-12-06 | 5 | 0 | — |
+| `.github/workflows/master-cycle.yml` | 2026-12-06 | 9 | 1 | `sync_materials.py` |
+| `.github/workflows/realizations.yml` | 2026-12-06 | 5 | 1 | `sync_materials.py` |
+| `.github/workflows/requirements.yml` | 2026-12-06 | 6 | 1 | `sync_materials.py` |
+| `.github/workflows/update-lists.yml` | 2026-12-06 | 5 | 1 | `sync_materials.py` |
 
 ## 5. Шаблоны → карточки зоны (правило R7 — финальное звено линии: шаблоны → … → карточки)
 
@@ -120,7 +120,7 @@
 | `шаблон_изделия.md` | 2026-12-06 | 751 | 0 | 751 |
 | `шаблон_ии_улучшения.md` | 2026-12-04 | 31 | 31 | 0 |
 | `шаблон_исследовательской_группы.md` | 2026-12-04 | 84 | 84 | 0 |
-| `шаблон_материала.md` | 2026-12-06 | 246 | 16 | 230 |
+| `шаблон_материала.md` | 2026-12-06 | 238 | 8 | 230 |
 | `шаблон_модели.md` | 2026-12-03 | 41 | 41 | 0 |
 | `шаблон_произведения.md` | 2026-12-03 | 52 | 52 | 0 |
 | `шаблон_реализации_модели.md` | 2026-12-03 | 703 | 703 | 0 |
