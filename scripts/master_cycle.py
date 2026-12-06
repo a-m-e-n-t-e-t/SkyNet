@@ -314,10 +314,11 @@ def sobrat_dannye(b: Baza) -> dict:
         stadii.append(s)
 
     # ── следующий шаг: первая стадия (С1→С8) с непустой очередью ──
-    sleduyushchiy = next((f"{s['id']} — {s['стадия']}: "
-                          f"{s['очереди'][0][0]}"
+    # (внутри стадии — первая НЕПУСТАЯ очередь: имя пустой очереди
+    # вводило в заблуждение — «изделия без декомпозиции» при 0 строк)
+    sleduyushchiy = next((f"{s['id']} — {s['стадия']}: {q[0]}"
                           for s in stadii
-                          if any(o[1] for o in s["очереди"])), None)
+                          for q in s["очереди"] if q[1]), None)
 
     svodka = {
         "_дата": TODAY,
