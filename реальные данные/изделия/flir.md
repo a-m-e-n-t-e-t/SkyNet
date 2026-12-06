@@ -141,7 +141,11 @@ scaling_type: количественный
       https://oem.flir.com/en-150/products/tau-2?model=46640001X
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: '2026-12-06'
+полнота_состава:
+  статус: проверено
+  источник: 'https://oem.flir.com/en-hk/products/tau-2/?model=46640001X'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_flir_tau2_fpu
   технология: mems_mikrobolometr
@@ -269,6 +273,7 @@ FLIR Tau 2 640×512 — неохлаждаемая LWIR тепловизионн
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): Teledyne FLIR OEM (Tau 2 640×512: детектор — uncooled VOx microbolometer, шаг 17 мкм; FFC (flat-field correction) < 0,5 с — затвор; разъём 50-pin Hirose; lensed/lensless конфигурации — ИК-оптика) + брошюры Tau 2 (apliter, Acal BFI: LWIR 7,5–13,5 мкм, VOx 640×512): неохлаждаемая LWIR-камера — все 7 частей BOM (FPU: Si+VOx микроболометр; объектив: Ge — оптика LWIR; плата электроники: FR4; затвор FFC: Al; корпус: Al 6061; монтажный фланец: Al+SS; разъёмы: BeCu) подтверждены, упущенных материалов нет: https://oem.flir.com/en-hk/products/tau-2/?model=46640001X
 - FLIR Tau 2 Brochure (Unmanned Systems Technology) — https://www.unmannedsystemstechnology.com/wp-content/uploads/2012/04/FLIR-Tau2-Brochure.pdf
 - FLIR Tau 2 Datasheet (дистрибьютор APLITER) — https://www.apliter.com/wp-content/uploads/2020/09/01-flir-tau-2-Datasheet.pdf
 - Tau 2 640 — продукт Teledyne FLIR OEM — https://oem.flir.com/en-150/products/tau-2?model=46640001X
@@ -307,3 +312,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->

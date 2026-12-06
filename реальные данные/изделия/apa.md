@@ -40,6 +40,10 @@ id: izdelie_apa
     вариант_id: cu-etp-polikristallichesnnyi
     обоснование_выбора: основной вариант материала copper
     источник_обоснования: web_search
+полнота_состава:
+  статус: проверено
+  источник: 'https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators'
+  проверено: '2026-12-06'
 технологии_частей:
 - часть: часть_apa_piezostek_mla
   технология: goryachaya_shtampovka
@@ -135,7 +139,7 @@ scaling_type: количественный
       https://www.mmech.com/cedrat-actuators/selection-guide-apas; https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-06'
 ---
 
 # Изделие: APA — Amplified Piezo Actuator (CEDRAT Technologies)
@@ -180,6 +184,7 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies): назначение и 
 
 ## Источники
 
+- Сверка полноты состава (2026-12-06): CEDRAT Technologies (официальное описание APA®: «mechanical magnified preloaded stack of low voltage piezoelectric ceramics (MLA)» с «external elliptical shell made of stainless steel», оболочка также защищает MLA от растяжения и даёт механические интерфейсы) + Claeyssen 2003 (Aero India / SPIE 540781: «The shells and the central moving frame were made in one stainless steel part»): пьезоактюатор — преднапряжённый пакет низковольтной пьезокерамики MLA в эллиптической оболочке из нержавеющей стали — все 3 части BOM (пьезостек MLA: PZT; деформируемая оболочка: пружинная нерж. сталь — оболочка и рамка одной деталью; выводы/крепёж: Cu) подтверждены, упущенных материалов нет: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators
 - CEDRAT — Amplified Piezo Actuators (MLA + shell, patented) — https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators
 - mmech — Selection Guide APAs (piezo stack + deformable shell, до 10×) — https://www.mmech.com/cedrat-actuators/selection-guide-apas
 - CEDRAT — Micro Piezo Actuators (shell amplifies and pre-stresses stack) — https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
@@ -207,3 +212,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
