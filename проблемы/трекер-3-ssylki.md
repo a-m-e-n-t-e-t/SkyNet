@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 06:59:05 UTC
+> **Метка генерации:** 2026-12-06 17:01:55 UTC
 
 ## 1. Ссылки на несуществующие материалы
 
@@ -29,7 +29,24 @@
 
 ## 5. Битые Markdown-ссылки на файлы .md
 
-Проверено ссылок: **1694**, битых: **0**.
+Проверено ссылок: **1693**, битых: **18**.
 
-**Вне зоны реализаций (настоящие ошибки): 0.**
-Вне реализаций битых ссылок нет.
+**Вне зоны реализаций (настоящие ошибки): 18.**
+- `../материалы/aluminum_1100.md ← реальные данные/исследовательские_группы/aluminum_association.md`
+- `../материалы/epon_828.md ← реальные данные/исследовательские_группы/group_westlake_epoxy.md`
+- `../материалы/aluminum_1100.md ← реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
+- `../материалы/aluminum_1100.md ← реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy_часть_anode.md`
+- `../материалы/pdms_elastomer.md ← реальные данные/изделия/dea.md`
+- `../материалы/pdms_elastomer.md ← реальные данные/изделия/dielektricheskie_elastomernye_datchiki.md`
+- `../материалы/silikon_40_50_shore_a.md ← реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md`
+- `../материалы/silikon_40_50_shore_a.md ← реальные данные/изделия/elektroflyuidnye_volokna_mit.md`
+- `../материалы/silikon_40_50_shore_a.md ← реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md`
+- `../материалы/silikon_40_50_shore_a.md ← реальные данные/изделия/gr801_noel-v_risc-v.md`
+- `../материалы/silikon_40_50_shore_a.md ← реальные данные/изделия/gr801_noel-v_risc-v_часть_thermal_pad.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/marx_generator.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/marx_generator_часть_insulator.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/marx_generator_часть_spark_gaps.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/reversivnye_pelte.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/reversivnye_pelte_часть_ceramic_top.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/termomoduli_pelte.md`
+- `../материалы/oksid_alyuminiya.md ← реальные данные/изделия/termomoduli_pelte_часть_ceramic_top.md`
