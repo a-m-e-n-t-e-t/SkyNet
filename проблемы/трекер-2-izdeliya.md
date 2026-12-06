@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:19:33 UTC
+> **Метка генерации:** 2026-12-06 03:21:22 UTC
 
 ## Сводка
 
@@ -649,7 +649,7 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **111** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **105** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -673,7 +673,6 @@
 - `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` — `реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md`
 - `izdelie_dvs` — `реальные данные/изделия/dvs.md`
 - `izdelie_elastomernyh_dempferah` — `реальные данные/изделия/elastomernyh_dempferah.md`
-- `izdelie_elektroflyuidnye_volokna_mit` — `реальные данные/изделия/elektroflyuidnye_volokna_mit.md`
 - `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza` — `реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md`
 - `izdelie_emi-generator` — `реальные данные/изделия/emi-generator.md`
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
@@ -688,7 +687,6 @@
 - `izdelie_gr801_noel-v_risc-v` — `реальные данные/изделия/gr801_noel-v_risc-v.md`
 - `izdelie_granatomet_m320` — `реальные данные/изделия/granatomet_m320.md`
 - `izdelie_halve` — `реальные данные/изделия/halve.md`
-- `izdelie_hasel` — `реальные данные/изделия/hasel.md`
 - `izdelie_ibm_northpole` — `реальные данные/изделия/ibm_northpole.md`
 - `izdelie_induktivnyi_nakopitel` — `реальные данные/изделия/induktivnyi_nakopitel.md`
 - `izdelie_intel_loihi_2` — `реальные данные/изделия/intel_loihi_2.md`
@@ -700,7 +698,6 @@
 - `izdelie_kompensatory` — `реальные данные/изделия/kompensatory.md`
 - `izdelie_kondensatory_keramicheskie` — `реальные данные/изделия/kondensatory_keramicheskie.md`
 - `izdelie_lidar` — `реальные данные/изделия/lidar.md`
-- `izdelie_lidar_robosense_ac1` — `реальные данные/изделия/lidar_robosense_ac1.md`
 - `izdelie_litii-tionilhloridnye_batarei` — `реальные данные/изделия/litii-tionilhloridnye_batarei.md`
 - `izdelie_loop_heat_pipe` — `реальные данные/изделия/loop_heat_pipe.md`
 - `izdelie_lt-sofc` — `реальные данные/изделия/lt-sofc.md`
@@ -710,7 +707,6 @@
 - `izdelie_memristornye_matritsy` — `реальные данные/изделия/memristornye_matritsy.md`
 - `izdelie_mems-imu` — `реальные данные/изделия/mems-imu.md`
 - `izdelie_mems-mikrofonov` — `реальные данные/изделия/mems-mikrofonov.md`
-- `izdelie_metalinza` — `реальные данные/изделия/metalinza.md`
 - `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`
 - `izdelie_mikroreaktor_deleniya` — `реальные данные/изделия/mikroreaktor_deleniya.md`
 - `izdelie_minigun_m134` — `реальные данные/изделия/minigun_m134.md`
@@ -718,7 +714,6 @@
 - `izdelie_mptm` — `реальные данные/изделия/mptm.md`
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
 - `izdelie_mwir_2` — `реальные данные/изделия/mwir_2.md`
-- `izdelie_mwir_nbn_640` — `реальные данные/изделия/mwir_nbn_640.md`
 - `izdelie_nasa_asc-e_srsc` — `реальные данные/изделия/nasa_asc-e_srsc.md`
 - `izdelie_ni-63_betavoltaik_4h-sic` — `реальные данные/изделия/ni-63_betavoltaik_4h-sic.md`
 - `izdelie_nvidia_jetson_orin_nano` — `реальные данные/изделия/nvidia_jetson_orin_nano.md`
@@ -735,7 +730,6 @@
 - `izdelie_pmut` — `реальные данные/изделия/pmut.md`
 - `izdelie_polyimide_fpc` — `реальные данные/изделия/polyimide_fpc.md`
 - `izdelie_poristyi_gazovyi_podshipnik_iz_sic` — `реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md`
-- `izdelie_povorotnoe_uplotnenie` — `реальные данные/изделия/povorotnoe_uplotnenie.md`
 - `izdelie_quantum_cascade_laser` — `реальные данные/изделия/quantum_cascade_laser.md`
 - `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`
 - `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
