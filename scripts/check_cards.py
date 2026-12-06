@@ -136,6 +136,7 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     OTBRASYVAEMOST,
     PARAMETRY_MATERIALA,
     POLNOTA_SOSTAVA,
+    OXVATY_POLNOTY_SOSTAVA,
     PRICHINA_NEZAPOLNENIYA,
     SINGONII,
     SREDY_DETAILNO,
@@ -744,8 +745,9 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                                   "причины — для да/при_условии обязательна "
                                   "физика и условие (v11.1)")
 
-        # полнота_состава — сверка перечня материалов с внешним источником
-        # (требования к ии/правила_полноты_состава.md); верхний уровень
+        # полнота_состава — сверка перечня материалов и технологий с внешним
+        # источником, от полного перечня источника (требования к ии/
+        # правила_полноты_состава.md; доп. 2026-12-06 — охват); верхний уровень
         psost = data.get("полнота_состава")
         if psost is not None:
             if str(data.get("тип")) != "изделие":
@@ -760,6 +762,13 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                     errors.append(f"{tag}: полнота_состава.статус = "
                                   f"{psost.get('статус')!r} вне enum "
                                   "(проверено|не_проверено, v11.1)")
+                oxvat = psost.get("охват")
+                if oxvat is not None and str(oxvat) not in OXVATY_POLNOTY_SOSTAVA:
+                    errors.append(f"{tag}: полнота_состава.охват = "
+                                  f"{oxvat!r} вне enum (материалы_и_"
+                                  "технологии|материалы, доп. 2026-12-06); "
+                                  "охват — опц.: сверки по редакции до "
+                                  "2026-12-06 — без поля (= «материалы»)")
                 if str(psost.get("статус")) == "проверено":
                     if not str(psost.get("источник") or "").strip():
                         errors.append(f"{tag}: полнота_состава.статус = "
