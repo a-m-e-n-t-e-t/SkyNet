@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-06 03:49:03 UTC
+> **Метка генерации:** 2026-12-06 03:50:47 UTC
 
 ## Сводка
 
@@ -650,7 +650,7 @@
 
 ## Полнота состава (v11.1) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **89** (приоритет — изделия с публичными teardown/спецификациями).
+Изделий с декомпозицией без поля: **88** (приоритет — изделия с публичными teardown/спецификациями).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -720,7 +720,6 @@
 - `izdelie_polyimide_fpc` — `реальные данные/изделия/polyimide_fpc.md`
 - `izdelie_poristyi_gazovyi_podshipnik_iz_sic` — `реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md`
 - `izdelie_quantum_cascade_laser` — `реальные данные/изделия/quantum_cascade_laser.md`
-- `izdelie_reshetchatyi_karkas` — `реальные данные/изделия/reshetchatyi_karkas.md`
 - `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
 - `izdelie_sot-mram` — `реальные данные/изделия/sot-mram.md`
