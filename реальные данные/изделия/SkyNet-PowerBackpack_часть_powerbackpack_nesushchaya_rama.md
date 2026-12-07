@@ -8,8 +8,8 @@ id: часть_SkyNet-PowerBackpack_powerbackpack_nesushchaya_rama
 подтип: крепление
 стандарты:
 - UN 38.3
-- IEC 62133-2 (безопасность Li-ion)
-- IEEE 1625 (многоэлементные сборки)
+- IEC 62133-2
+- IEEE 1625
 исследовательская_группа: null
 родитель: izdelie_SkyNet-PowerBackpack
 дочерние_части: []
