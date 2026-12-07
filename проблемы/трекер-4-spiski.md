@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 00:58:54 UTC
+> **Метка генерации:** 2026-12-07 01:02:53 UTC
 
 ## 1. Сверка сводных списков (generate_lists.py --check)
 
@@ -22,8 +22,8 @@
   ? izdelie_barium_titanate: «EIA RS-198 (класс I/II керамических диэлектриков)»
   ? izdelie_bearing_steel_52100: «ASTM A295 (high-carbon bearing quality steel)»
   ? izdelie_bearing_steel_52100: «ISO 683-17 (ball and roller bearing steels)»
-  ? izdelie_bearing_steel_52100: «ГОСТ 801-78 (ШХ15)»
   ? izdelie_bt_abf_substrate: «IPC-4101 (ламинаты)»
+  ? izdelie_bt_abf_substrate: «IPC-6012 (жёсткие платы)»
 
 ## 2. Счётчики шапок списков vs фактические карточки
 
