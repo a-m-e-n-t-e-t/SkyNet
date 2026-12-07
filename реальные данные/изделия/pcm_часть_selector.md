@@ -7,8 +7,8 @@ id: часть_pcm_selector
 подсистема: вычислительная
 подтип: селектор_устройство
 стандарты:
-  - IMEC OTS-Only Memory (2024)
-  - TechInsights 3D XPoint Teardown (2017)
+  - IMEC OTS-Only Memory
+  - TechInsights 3D XPoint Teardown
 исследовательская_группа: null
 родитель: izdelie_pcm
 дочерние_части: []

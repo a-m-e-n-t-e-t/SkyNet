@@ -7,7 +7,7 @@ id: часть_pcm_controller
 подсистема: вычислительная
 подтип: контроллер
 стандарты:
-  - TechInsights 3D XPoint Teardown (2017)
+  - TechInsights 3D XPoint Teardown
   - Intel Optane PM Guide
 исследовательская_группа: null
 родитель: izdelie_pcm

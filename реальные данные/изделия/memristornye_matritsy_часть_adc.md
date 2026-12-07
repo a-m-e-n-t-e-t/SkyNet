@@ -7,7 +7,7 @@ id: часть_memristornye_matritsy_adc
 подсистема: вычислительная
 подтип: АЦП
 стандарты:
-- Aguirre 2024 (ADC area 70-90%)
+- Aguirre 2024
 - Jülich Kuriakose 2024
 исследовательская_группа: null
 родитель: izdelie_memristornye_matritsy

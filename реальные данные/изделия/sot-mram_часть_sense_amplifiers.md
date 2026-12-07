@@ -7,7 +7,7 @@ id: часть_sot-mram_sense_amplifiers
 подсистема: вычислительная
 подтип: sense_amplifiers
 стандарты:
-- IMEC SOT-MRAM LL-Cache (2023)
+- IMEC SOT-MRAM LL-Cache
 - IEEE SSCS 7nm SOT-MRAM
 исследовательская_группа: null
 родитель: izdelie_sot-mram
