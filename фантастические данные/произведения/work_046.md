@@ -8,6 +8,7 @@ id: SkyNet-Work-046
 каноничность: apocrypha
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-MKNaval", "SkyNet-MKSub", "SkyNet-T100Wheeled", "SkyNet-T200", "SkyNet-T202", "SkyNet-T204", "SkyNet-T300", "SkyNet-T400", "SkyNet-T500", "SkyNet-T700", "SkyNet-T7T", "SkyNet-T900", "SkyNet-T950"]
+материалы_в_произведении: ["material_mimeticheskii_polisplav", "material_gipersplav"]
 
 метаданные:
   версия_схемы: 11.0
@@ -62,7 +63,9 @@ PC/PS4/PS5/Xbox.
 
 ## Материалы и технологии произведения
 
-Поля `материалы_в_произведении` / `технологии_в_произведении` front matter пусты — прямых отсылок к карточкам материалов и технологий не зафиксировано. Заполнить при верификации канона (какие материалы и технологии показаны или упомянуты в произведении). Модели, появляющиеся в произведении, — поле `модели_в_произведении` front matter.
+- Материалы: `material_mimeticheskii_polisplav` → [материалы/material_mimeticheskii_polisplav.md](../материалы/material_mimeticheskii_polisplav.md)
+- Материалы: `material_gipersplav` → [материалы/material_gipersplav.md](../материалы/material_gipersplav.md)
+- Технологии: — прямых отсылок к карточкам технологий не зафиксировано.
 
 ## Источники
 

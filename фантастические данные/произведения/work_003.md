@@ -8,6 +8,7 @@ id: SkyNet-Work-003
 каноничность: canon
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T1", "SkyNet-T800", "SkyNet-T850", "SkyNet-TX"]
+материалы_в_произведении: ["material_mimeticheskii_polisplav", "material_gipersplav"]
 
 метаданные:
   версия_схемы: 11.0
@@ -53,7 +54,9 @@ T-850 против T-X; Судный день неизбежен.
 
 ## Материалы и технологии произведения
 
-Поля `материалы_в_произведении` / `технологии_в_произведении` front matter пусты — прямых отсылок к карточкам материалов и технологий не зафиксировано. Заполнить при верификации канона (какие материалы и технологии показаны или упомянуты в произведении). Модели, появляющиеся в произведении, — поле `модели_в_произведении` front matter.
+- Материалы: `material_mimeticheskii_polisplav` → [материалы/material_mimeticheskii_polisplav.md](../материалы/material_mimeticheskii_polisplav.md)
+- Материалы: `material_gipersplav` → [материалы/material_gipersplav.md](../материалы/material_gipersplav.md)
+- Технологии: — прямых отсылок к карточкам технологий не зафиксировано.
 
 ## Источники
 

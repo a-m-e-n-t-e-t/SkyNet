@@ -8,6 +8,7 @@ id: SkyNet-Work-004
 каноничность: canon
 источник_вселенная: SkyNet
 модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Aerostat", "SkyNet-AerostatBomber", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-Hydrobot", "SkyNet-MarcusWright", "SkyNet-MotoTerminator", "SkyNet-T600Early", "SkyNet-T900", "SkyNet-TRIP", "SkyNet-Turret"]
+материалы_в_произведении: ["material_gipersplav"]
 
 метаданные:
   версия_схемы: 11.0
@@ -61,7 +62,8 @@ id: SkyNet-Work-004
 
 ## Материалы и технологии произведения
 
-Поля `материалы_в_произведении` / `технологии_в_произведении` front matter пусты — прямых отсылок к карточкам материалов и технологий не зафиксировано. Заполнить при верификации канона (какие материалы и технологии показаны или упомянуты в произведении). Модели, появляющиеся в произведении, — поле `модели_в_произведении` front matter.
+- Материалы: `material_gipersplav` → [материалы/material_gipersplav.md](../материалы/material_gipersplav.md)
+- Технологии: — прямых отсылок к карточкам технологий не зафиксировано.
 
 ## Источники
 
