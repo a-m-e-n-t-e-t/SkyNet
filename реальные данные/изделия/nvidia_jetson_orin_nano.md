@@ -126,8 +126,9 @@ id: izdelie_nvidia_jetson_orin_nano
   - часть_nvidia_jetson_orin_nano_enclosure
 полнота_состава:
   статус: проверено
-  источник: 'https://static.generation-robots.com/media/jetson-orin-datasheet-nano-modules.pdf'
-  проверено: '2026-12-06'
+  охват: материалы_и_технологии
+  источник: 'https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl'
+  проверено: '2026-12-07'
 технологии_частей:
 - часть: часть_nvidia_jetson_orin_nano_memory
   технология: aktivnaya_matritsa
@@ -159,6 +160,16 @@ id: izdelie_nvidia_jetson_orin_nano
     роль: радиатор и корпус
   - материал: silikon_40_50_shore_a
     роль: термопрокладки
+- часть: часть_nvidia_jetson_orin_nano_pcb
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы модуля
+  - материал: 7440-21-3
+    роль: БИС модуля (SoC, память, PMIC, WiFi)
+  - материал: 7440-50-8
+    роль: проводящие слои и паяные соединения
 масштабируемость:
   режим: фиксированная
   параметры:
@@ -201,7 +212,7 @@ scaling_type: количественный
     url: https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/; https://connecttech.com/ftp/pdf/nvidia_jetson_orin_datasheet.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-07'
 ---
 
 # Изделие: NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плате
@@ -255,6 +266,7 @@ NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плат
 
 ## Источники
 
+- Сверка полноты состава (2026-12-07, пересверка по редакции 2026-12-06: материалы И технологии, от перечня источника): NVIDIA Jetson Orin NX/Nano Supported Components List (состав модуля — SoC + LPDDR5, eMMC, PMIC, модуль WiFi/BT, плата модуля; 260-контактный SO-DIMM-разъём SMT 9.2 мм, референсный радиатор с креплением) + Developer Kit Carrier Board Specification (модуль на несущей плате, коннектор SO-DIMM 1.27 мм, слоты M.2, DC-баррел) + ConnectTech Orin Nano datasheet (габариты модуля, питание): плата-модуль — SoC и LPDDR5 (Si), eMMC (Si/FR4), PMIC, WiFi/BT, многослойная FR4-плата с SMT-монтажом оплавлением, алюминиевый радиатор (фрезеровка ЧПУ), SO-DIMM-коннектор — 8 частей BOM подтверждены; упущенная по источнику запись технологии добавлена: smd_montazh_oplavleniem → часть_nvidia_jetson_orin_nano_pcb (SMT в списке компонентов SCL); упущенных материалов нет: https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl
 - Сверка полноты состава (2026-12-06): NVIDIA Jetson Orin Nano Series Modules Data Sheet (DS-11105: модуль — SoC (архитектура Ampere, 1024 CUDA-ядра, 6-ядерный ARM CPU) + 8 ГБ 128-bit LPDDR5 + бортовой PMIC) + Developer Kit Data Sheet (SparkFun CDN r2: модуль + плата-носитель + радиатор, M.2/WiFi-плата): модуль на несущей плате с БИС памяти, SoC и PMIC, плата-носитель с беспроводным модулем, алюминиевый радиатор — все 8 частей BOM (память: Si; хранилище: FR4; радиатор-корпус: Al 6061; PMIC: эпоксид; WiFi/BT: FR4; радиатор: Al 6063; PCB: FR4; корпус: Al 6061) подтверждены, упущенных материалов нет: https://static.generation-robots.com/media/jetson-orin-datasheet-nano-modules.pdf
 - AES Techno — Jetson carrier board design (SoC+LPDDR5 на модуле; питание/накопитель на несущей) — https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/
 - ConnectTech — NVIDIA Jetson Orin Nano Series datasheet (SoC Orin, GPU Ampere) — https://connecttech.com/ftp/pdf/nvidia_jetson_orin_datasheet.pdf
@@ -294,3 +306,5 @@ graph TD
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-07 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня МАТЕРИАЛОВ И ТЕХНОЛОГИЙ с внешним источником от полного перечня источника (правила_полноты_состава.md, редакция 2026-12-06, веб-поиск 2026-12-07): статус «проверено», охват «материалы_и_технологии», источник и дата; упущенного по источнику не осталось; check_cards.py: 0 ошибок -->

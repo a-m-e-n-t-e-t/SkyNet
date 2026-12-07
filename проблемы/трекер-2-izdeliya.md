@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 04:37:50 UTC
+> **Метка генерации:** 2026-12-07 04:38:45 UTC
 
 ## Сводка
 
@@ -651,7 +651,7 @@
 
 ## Полнота состава (v11.1, доп. 2026-12-06) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **79** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **33** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
+Изделий с декомпозицией без поля: **77** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **32** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
 
 - `izdelie_3d-pechatnye_dea` — `реальные данные/изделия/3d-pechatnye_dea.md`
 - `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
@@ -670,7 +670,6 @@
 - `izdelie_emi-generator` — `реальные данные/изделия/emi-generator.md`
 - `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
 - `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
-- `izdelie_flir_boson_640` — `реальные данные/изделия/flir_boson_640.md`
 - `izdelie_flir_lwir_2` — `реальные данные/изделия/flir_lwir_2.md`
 - `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — `реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md`
 - `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` — `реальные данные/изделия/gidrostaticheskie_gazovye_podshipniki_na_gelii.md`
@@ -715,7 +714,6 @@
 - `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
 - `izdelie_sot-mram` — `реальные данные/изделия/sot-mram.md`
-- `izdelie_stm32` — `реальные данные/изделия/stm32.md`
 - `izdelie_svintsovo-kislotnye_akb` — `реальные данные/изделия/svintsovo-kislotnye_akb.md`
 - `izdelie_svobodnoporshnevoi_stirling` — `реальные данные/изделия/svobodnoporshnevoi_stirling.md`
 - `izdelie_tcp` — `реальные данные/изделия/tcp.md`
@@ -758,7 +756,6 @@
 - `izdelie_mmrtg` — `реальные данные/изделия/mmrtg.md`
 - `izdelie_mwir_nbn_640` — `реальные данные/изделия/mwir_nbn_640.md`
 - `izdelie_nasa_asc-e_srsc` — `реальные данные/изделия/nasa_asc-e_srsc.md`
-- `izdelie_nvidia_jetson_orin_nano` — `реальные данные/изделия/nvidia_jetson_orin_nano.md`
 - `izdelie_povorotnoe_uplotnenie` — `реальные данные/изделия/povorotnoe_uplotnenie.md`
 - `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr` — `реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md`
 - `izdelie_razryvnye_mufty_iso_16028` — `реальные данные/изделия/razryvnye_mufty_iso_16028.md`
