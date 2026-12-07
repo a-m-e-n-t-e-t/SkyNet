@@ -1,6 +1,6 @@
 <!-- skynet-tracker:12 — полный список проблемных файлов -->
 
-# Трекер 12 — единый цикл базы: фундамент Б1–Б3 (справочники → материалы → технологии) + полный цикл С1–С8 (произведения → модели и фантастические материалы → функции/ограничения → пул реальных изделий → декомпозиция → реализации (ворота Т01–Т12) → ии-улучшения → итерация до сходимости) — конвейер — алгоритм 17 (единый) и 16 (С1–С8), запросы 2026-12-05/06)
+# Трекер 12 — единый цикл базы: фундамент Б1–Б3 (справочники → материалы → технологии) + полный цикл С1–С8 (произведения → модели и фантастические материалы → функции/ограничения → пул реальных изделий → декомпозиция → реализации (ворота Т01–Т12) → ии-улучшения → итерация до сходимости) — конвейер — единый алгоритм — алгоритмы/00_единый_алгоритм.md (запросы 2026-12-05/06/07: объединение 00–17; фундамент Б1–Б3 между С5 и С6))
 
 > **Полный список файлов с проблемами: без усечения и без прозы —**
 > **только списки, таблицы и короткие статусы.**
@@ -9,29 +9,232 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 03:39:32 UTC
+> **Метка генерации:** 2026-12-07 04:16:40 UTC
 
-Стадий: **11** (Б1–Б3 фундамент + С1–С8 полный цикл, `konstanty.py: EDINYI_TSIKL`); моделей: **41** (средний процент 73%, полный цикл прошли **0**); **следующий шаг: Б1 — справочники базы: висячие ссылки на стандарты (создать карточку по алгоритму 06)**. Снимок фундамента: стандартов 108 (висячих ссылок 233), групп 84 (висячих 0), материалов 238 (cas заполнен 92, без номера 146; null-долг свойств 1585 полей — блокирующая очередь Б2: без заполненных свойств корректное выполнение С7 невозможно (директива 2026-12-07; партиями Трекера 1); дублей по CAS 0 групп), технологий 140 (висячих 0). Снимок цикла: произведений 52 (висячих ссылок 0), моделей без expected_subsystems 0, без канонной массы 0 (null по канону с обоснованием: 3), фантастических материалов канона 0, изделий 190 (без декомпозиции 0, частей 561), кандидатов улучшений 142 (без обёрток 56), нарушений Т01–Т12 **4134** (критических — 747).
+Стадий: **11** (С1–С8 полный цикл + фундамент Б1–Б3 между С5 и С6, `konstanty.py: EDINYI_TSIKL`); моделей: **41** (средний процент 73%, полный цикл прошли **0**); **следующий шаг: С2 — модели техники и фантастические материалы: фантастические материалы не извлечены из произведений (канон — раздел 3.9)**. Снимок фундамента: стандартов 108 (висячих ссылок 233), групп 84 (висячих 0), материалов 238 (cas заполнен 92, без номера 146; null-долг свойств 1585 полей — блокирующая очередь Б2: без заполненных свойств корректное выполнение С7 невозможно (директива 2026-12-07; партиями Трекера 1); дублей по CAS 0 групп), технологий 140 (висячих 0). Снимок цикла: произведений 52 (висячих ссылок 0), моделей без expected_subsystems 0, без канонной массы 0 (null по канону с обоснованием: 3), фантастических материалов канона 0, изделий 190 (без декомпозиции 0, частей 561), кандидатов улучшений 142 (без обёрток 56), нарушений Т01–Т12 **4134** (критических — 747).
 
 ## 1. Сводка по стадиям
 
 | Стадия | Что делает | Метрики | В очереди |
 |---|---|---|---:|
-| **Б1** справочники базы | создать справочники: стандарты и исследовательские группы (на них ссылаются материалы, технологии, изделия) | карточек стандартов: 108; карточек исследовательских групп: 84 | 233 |
-| **Б2** материалы | найти и заполнить карточки материалов (вещества реальных изделий: свойства с источниками, CAS, цены, дедупликация) | карточек материалов: 238; заглушек (пустой_шаблон + заглушка): 0; cas заполнен (N-N-N): 92; cas null — без номера (смеси/сплавы; обоснование — комментарий поля): 146; null-долг свойств (без причины — блокирует С7, директива 2026-12-07; Трекер 1): 1585 полей / 106 карточек; дублей по CAS (лишних карточек): 0 | 106 |
-| **Б3** технологии | найти и заполнить карточки технологий (процессы обработки, сборки, покрытия; материалы и оборудование с источниками) | карточек технологий: 140 | 0 |
 | **С1** канон произведений | найти все произведения по вселенной Скайнет | карточек произведений: 52; ссылок моделей резолвится: 52 | 0 |
-| **С2** модели техники и фантастические материалы | найти все модели техники Скайнет и фантастические материалы канона | моделей (тип: модель_SkyNet): 41; с expected_subsystems: 41; фантастических материалов (канон, алгоритм 09): 0 | 1 |
+| **С2** модели техники и фантастические материалы | найти все модели техники Скайнет и фантастические материалы канона | моделей (тип: модель_SkyNet): 41; с expected_subsystems: 41; фантастических материалов (канон, раздел 3.9): 0 | 1 |
 | **С3** функции и ограничения моделей | найти все функции и ограничения каждой модели | моделей с «функции»: 41; с канонной массой: 38; масса null по канону (обоснование): 3; с expected_subsystems: 41 | 0 |
 | **С4** пул реальных изделий | найти реальные изделия, выполняющие похожие или те же функции | карточек изделий (верхний уровень): 190; занято категорий: 5 из 5; моделей со ссылками на изделия в реализациях: 41 | 0 |
 | **С5** декомпозиция изделий | выполнить декомпозицию всех изделий | изделий верхнего уровня: 190; из них с декомпозицией (дочерние_части): 115; неделимых целиком (уровень «неделимый»): 75; карточек частей: 561; полнота состава проверена (материалы и технологии, охват): 0; сверено только по материалам (охват «материалы» — пересверка): 33; полнота не требует сверки (не_проверено с причиной): 3 | 187 |
+| **Б1** справочники базы | создать справочники: стандарты и исследовательские группы (на них ссылаются материалы, технологии, изделия) | карточек стандартов: 108; карточек исследовательских групп: 84 | 233 |
+| **Б2** материалы | найти и заполнить карточки материалов (вещества реальных изделий: свойства с источниками, CAS, цены, дедупликация) | карточек материалов: 238; заглушек (пустой_шаблон + заглушка): 0; cas заполнен (N-N-N): 92; cas null — без номера (смеси/сплавы; обоснование — комментарий поля): 146; null-долг свойств (без причины — блокирует С7, директива 2026-12-07; Трекер 1): 1585 полей / 106 карточек; дублей по CAS (лишних карточек): 0 | 106 |
+| **Б3** технологии | найти и заполнить карточки технологий (процессы обработки, сборки, покрытия; материалы и оборудование с источниками) | карточек технологий: 140 | 0 |
 | **С6** реализации моделей | на основе изделий создать реализацию каждой модели на основе реальных изделий, материалов и технологий (модель должна иметь схожие параметры и выполнять те же функции, что и в произведениях) | средний процент выполнения: 73; моделей со 100% подсистем: 0; карточек реализаций: 703; нарушений Т01–Т12: 4134; — из них критических: 747 | 10 |
 | **С7** ии-улучшения изделий | попытаться улучшить каждое изделие путём изменения материалов и добавления или изменения технологий производства изделий | кандидатов в очереди: 142; изделий-предков с обёртками §12.7: 2; кандидатов без обёрток: 56 | 606 |
 | **С8** итерация цикла | на основе улучшенных изделий повторить шаг 6 | моделей с ии-вариантом реализаций: 11; моделей с полным циклом (100% + ии): 0; моделей на повторной сборке С6: 0 | 0 |
 
-## 2. Очередь Б1 — справочники базы
+## 2. Очередь С2 — модели техники и фантастические материалы
 
-### висячие ссылки на стандарты (создать карточку по алгоритму 06) (233)
+### фантастические материалы не извлечены из произведений (канон — раздел 3.9) (1)
+
+- канон: материалы, упомянутые в произведениях, — карточки по единому алгоритму, раздел 3.9 (сейчас их 0); например миметический полисплав T-1000
+
+## 3. Очередь С5 — декомпозиция изделий
+
+Шаг: «выполнить декомпозицию всех изделий». Алгоритмы стадии: `00_единый_алгоритм.md`.
+
+### полнота состава не проверена (сверка с внешним источником; без поля или без причины) (154)
+
+- `izdelie_3d-pechatnye_dea`
+- `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik`
+- `izdelie_4h-sic_betavoltaik`
+- `izdelie_aerogel`
+- `izdelie_aesa_radar`
+- `izdelie_ag_pena`
+- `izdelie_agm_steklovolokno`
+- `izdelie_akusticheskaya_linza`
+- `izdelie_al_bondwire`
+- `izdelie_aluminum_electrolytic`
+- `izdelie_alyuminievo-vozdushnye_toplivnye_elementy`
+- `izdelie_anodisc_47`
+- `izdelie_barium_titanate`
+- `izdelie_bearing_steel_52100`
+- `izdelie_belleville_shaiby`
+- `izdelie_betavoltaiki`
+- `izdelie_bldc_enkoder`
+- `izdelie_brainchip_akida_2`
+- `izdelie_bt_abf_substrate`
+- `izdelie_carbon_ptfe`
+- `izdelie_ceramic_capacitors`
+- `izdelie_ceramic_mlcc`
+- `izdelie_cfrp_t1100g`
+- `izdelie_cfrp_t800s`
+- `izdelie_cnt_kompozit`
+- `izdelie_cnt_volokno`
+- `izdelie_coilgun`
+- `izdelie_composite_material`
+- `izdelie_copper_wire`
+- `izdelie_cu_aerogel_regenerator`
+- `izdelie_cu_pena_duocel`
+- `izdelie_cw-lazer`
+- `izdelie_dea`
+- `izdelie_dielektricheskie_elastomernye_datchiki`
+- `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist`
+- `izdelie_elastomernyh_dempferah`
+- `izdelie_emc_underfill`
+- `izdelie_emi-generator`
+- `izdelie_eo_ir_kamera`
+- `izdelie_epoksid_epon_828_teta`
+- `izdelie_epotek_301_2`
+- `izdelie_epoxy_molding`
+- `izdelie_ferritovye_klinya_na_kabelyah_sensorov`
+- `izdelie_flir_boson_640`
+- `izdelie_flir_lwir_2`
+- `izdelie_fotonnyi_kristall_filtr`
+- `izdelie_fr4`
+- `izdelie_fto_steklo`
+- `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena`
+- `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii`
+- `izdelie_gold_coating`
+- `izdelie_gr801_noel-v_risc-v`
+- `izdelie_grafen_aerogel`
+- `izdelie_granatomet_m320`
+- `izdelie_gst_chalcogenide`
+- `izdelie_ibm_northpole`
+- `izdelie_induktivnyi_nakopitel`
+- `izdelie_intel_loihi_2`
+- `izdelie_ipg_yls-eco`
+- `izdelie_ipmc`
+- `izdelie_iron_powder`
+- `izdelie_karbon`
+- `izdelie_kaskadnyi_stirling-kriokuler`
+- `izdelie_kevlar_49`
+- `izdelie_kompensatory`
+- `izdelie_lidar`
+- `izdelie_lithium_metal`
+- `izdelie_litii-tionilhloridnye_batarei`
+- `izdelie_low_iron_glass`
+- `izdelie_lt-sofc`
+- `izdelie_lumotive_metasurface`
+- `izdelie_lwir_boson_1024`
+- `izdelie_marx_generator`
+- `izdelie_mednyi_provod`
+- `izdelie_memristornye_matritsy`
+- `izdelie_mems-imu`
+- `izdelie_mems-mikrofonov`
+- `izdelie_mikrokapsuly_dcpd`
+- `izdelie_mikrokapsuly_dcpd_v_elastomere`
+- `izdelie_mikroreaktor_deleniya`
+- `izdelie_minigun_m134`
+- `izdelie_mnogosloinoe_dlar`
+- `izdelie_monocrystalline_si`
+- `izdelie_mptm`
+- `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom`
+- `izdelie_mwir_2`
+- `izdelie_mylar`
+- `izdelie_nafion_117`
+- `izdelie_ndfeb_magnity`
+- `izdelie_neilonovaya_nit`
+- `izdelie_neodimovye_magnitnye_diski`
+- `izdelie_ni-63_betavoltaik_4h-sic`
+- `izdelie_ni63_metal`
+- `izdelie_obd-ii`
+- `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov`
+- `izdelie_optovolokonnaya_shina`
+- `izdelie_pcm`
+- `izdelie_pcm_rt35`
+- `izdelie_pcm_thermal`
+- `izdelie_pe_separator`
+- `izdelie_peek_volokno`
+- `izdelie_perovskite_tandem`
+- `izdelie_pezo-mems`
+- `izdelie_pezo-sensor`
+- `izdelie_pezoelektricheskie_mems`
+- `izdelie_pezoelektricheskii_gromkogovoritel`
+- `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami`
+- `izdelie_plastic_qfp`
+- `izdelie_pmut`
+- `izdelie_pof`
+- `izdelie_polyimide_fpc`
+- `izdelie_poristyi_gazovyi_podshipnik_iz_sic`
+- `izdelie_pp_membrane`
+- `izdelie_pt_carbon`
+- `izdelie_ptfe_kompozit_du_vtulki`
+- `izdelie_ptfe_kompozit_vtulki`
+- `izdelie_pu238_oxide`
+- `izdelie_quantum_cascade_laser`
+- `izdelie_reversivnye_pelte`
+- `izdelie_sacnt_sf`
+- `izdelie_sapfir_ar`
+- `izdelie_sensora_volnovogo_fronta`
+- `izdelie_silan_praimer`
+- `izdelie_silica_aerogel_blanket`
+- `izdelie_silicon_carbide`
+- `izdelie_silicon_wafer`
+- `izdelie_silicone_textile_composite`
+- `izdelie_sot-mram`
+- `izdelie_spectra`
+- `izdelie_stainless_steel_304`
+- `izdelie_stm32`
+- `izdelie_svintsovo-kislotnye_akb`
+- `izdelie_svobodnoporshnevoi_stirling`
+- `izdelie_tcp`
+- `izdelie_tedlar`
+- `izdelie_tedlar_pet`
+- `izdelie_termoelektricheskii_postoyannyi_magnit`
+- `izdelie_termomoduli_pelte`
+- `izdelie_tin_metal`
+- `izdelie_tpv-lenty`
+- `izdelie_tpv`
+- `izdelie_tsa`
+- `izdelie_tungsten_electrodes`
+- `izdelie_tverdotelnye_akkumulyatory`
+- `izdelie_tverdotelnyi_mmwave_radar`
+- `izdelie_uhmwpe_dyneema`
+- `izdelie_ultrakorotkoimpulsnye_lazery`
+- `izdelie_uo2_pellets`
+- `izdelie_usb-c`
+- `izdelie_vodorodnye_toplivnye_elementy`
+- `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik`
+- `izdelie_ybco_bulk`
+- `izdelie_zeno_power_am-241`
+- `izdelie_zubchataya_mufta`
+
+### сверены только материалы (охват «материалы» или без поля — редакция правил до 2026-12-06; пересверка: материалы и технологии, от перечня источника) (33)
+
+- `izdelie_ads-b_priemnik`
+- `izdelie_apa`
+- `izdelie_asrg`
+- `izdelie_bldc`
+- `izdelie_copv`
+- `izdelie_dvs`
+- `izdelie_elektroflyuidnye_volokna_mit`
+- `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza`
+- `izdelie_event_cameras`
+- `izdelie_flat-face_couplings_iso_16028`
+- `izdelie_fleksury_8_diskov_po_0_15_mm`
+- `izdelie_flir`
+- `izdelie_hasel`
+- `izdelie_iridium_sbd`
+- `izdelie_kapillyarnaya_teplovaya_trubka`
+- `izdelie_kondensatory_keramicheskie`
+- `izdelie_lidar_robosense_ac1`
+- `izdelie_loop_heat_pipe`
+- `izdelie_metalinza`
+- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny`
+- `izdelie_mmrtg`
+- `izdelie_mwir_nbn_640`
+- `izdelie_nasa_asc-e_srsc`
+- `izdelie_nvidia_jetson_orin_nano`
+- `izdelie_povorotnoe_uplotnenie`
+- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`
+- `izdelie_razryvnye_mufty_iso_16028`
+- `izdelie_reshetchatyi_karkas`
+- `izdelie_sic_mosfet`
+- `izdelie_starlink_mini`
+- `izdelie_stm32h743`
+- `izdelie_superkondensatory`
+- `izdelie_tverdooksidnyi_toplivnyi_element`
+
+## 4. Очередь Б1 — справочники базы
+
+### висячие ссылки на стандарты (создать карточку по единому алгоритму, раздел 3.6) (233)
 
 - `JEDEC J-STD-020` — 5 ссылок
 - `ASTM A240` — 3 ссылок
@@ -267,7 +470,7 @@
 - `ASTM F648` — 1 ссылок
 - `ASTM A240 (AISI 304)` — 1 ссылок
 
-## 3. Очередь Б2 — материалы
+## 5. Очередь Б2 — материалы
 
 ### null-долг свойств — БЛОКИРУЮЩАЯ очередь (директива 2026-12-07: без заполненных свойств прогноз С7 по значимым_параметрам и «альтернативы» некорректны — «нет данных по значимым» (ai_improvements.py); до нуля null-долга С7 не выполняется; cas-без-номера и дубли по CAS — фоновые, не блокируют) (106)
 
@@ -377,209 +580,6 @@
 - `7440-74-6` — 1 null-полей
 - `epoksid_epon_828_teta` — 1 null-полей
 - `fr4` — 1 null-полей
-
-## 4. Очередь С2 — модели техники и фантастические материалы
-
-### фантастические материалы не извлечены из произведений (канон — алгоритм 09) (1)
-
-- канон: материалы, упомянутые в произведениях, — карточки по алгоритму 09 (сейчас их 0); например миметический полисплав T-1000
-
-## 5. Очередь С5 — декомпозиция изделий
-
-Шаг: «выполнить декомпозицию всех изделий». Алгоритмы стадии: `02_алгоритм_изделия.md`.
-
-### полнота состава не проверена (сверка с внешним источником; без поля или без причины) (154)
-
-- `izdelie_3d-pechatnye_dea`
-- `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik`
-- `izdelie_4h-sic_betavoltaik`
-- `izdelie_aerogel`
-- `izdelie_aesa_radar`
-- `izdelie_ag_pena`
-- `izdelie_agm_steklovolokno`
-- `izdelie_akusticheskaya_linza`
-- `izdelie_al_bondwire`
-- `izdelie_aluminum_electrolytic`
-- `izdelie_alyuminievo-vozdushnye_toplivnye_elementy`
-- `izdelie_anodisc_47`
-- `izdelie_barium_titanate`
-- `izdelie_bearing_steel_52100`
-- `izdelie_belleville_shaiby`
-- `izdelie_betavoltaiki`
-- `izdelie_bldc_enkoder`
-- `izdelie_brainchip_akida_2`
-- `izdelie_bt_abf_substrate`
-- `izdelie_carbon_ptfe`
-- `izdelie_ceramic_capacitors`
-- `izdelie_ceramic_mlcc`
-- `izdelie_cfrp_t1100g`
-- `izdelie_cfrp_t800s`
-- `izdelie_cnt_kompozit`
-- `izdelie_cnt_volokno`
-- `izdelie_coilgun`
-- `izdelie_composite_material`
-- `izdelie_copper_wire`
-- `izdelie_cu_aerogel_regenerator`
-- `izdelie_cu_pena_duocel`
-- `izdelie_cw-lazer`
-- `izdelie_dea`
-- `izdelie_dielektricheskie_elastomernye_datchiki`
-- `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist`
-- `izdelie_elastomernyh_dempferah`
-- `izdelie_emc_underfill`
-- `izdelie_emi-generator`
-- `izdelie_eo_ir_kamera`
-- `izdelie_epoksid_epon_828_teta`
-- `izdelie_epotek_301_2`
-- `izdelie_epoxy_molding`
-- `izdelie_ferritovye_klinya_na_kabelyah_sensorov`
-- `izdelie_flir_boson_640`
-- `izdelie_flir_lwir_2`
-- `izdelie_fotonnyi_kristall_filtr`
-- `izdelie_fr4`
-- `izdelie_fto_steklo`
-- `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena`
-- `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii`
-- `izdelie_gold_coating`
-- `izdelie_gr801_noel-v_risc-v`
-- `izdelie_grafen_aerogel`
-- `izdelie_granatomet_m320`
-- `izdelie_gst_chalcogenide`
-- `izdelie_ibm_northpole`
-- `izdelie_induktivnyi_nakopitel`
-- `izdelie_intel_loihi_2`
-- `izdelie_ipg_yls-eco`
-- `izdelie_ipmc`
-- `izdelie_iron_powder`
-- `izdelie_karbon`
-- `izdelie_kaskadnyi_stirling-kriokuler`
-- `izdelie_kevlar_49`
-- `izdelie_kompensatory`
-- `izdelie_lidar`
-- `izdelie_lithium_metal`
-- `izdelie_litii-tionilhloridnye_batarei`
-- `izdelie_low_iron_glass`
-- `izdelie_lt-sofc`
-- `izdelie_lumotive_metasurface`
-- `izdelie_lwir_boson_1024`
-- `izdelie_marx_generator`
-- `izdelie_mednyi_provod`
-- `izdelie_memristornye_matritsy`
-- `izdelie_mems-imu`
-- `izdelie_mems-mikrofonov`
-- `izdelie_mikrokapsuly_dcpd`
-- `izdelie_mikrokapsuly_dcpd_v_elastomere`
-- `izdelie_mikroreaktor_deleniya`
-- `izdelie_minigun_m134`
-- `izdelie_mnogosloinoe_dlar`
-- `izdelie_monocrystalline_si`
-- `izdelie_mptm`
-- `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom`
-- `izdelie_mwir_2`
-- `izdelie_mylar`
-- `izdelie_nafion_117`
-- `izdelie_ndfeb_magnity`
-- `izdelie_neilonovaya_nit`
-- `izdelie_neodimovye_magnitnye_diski`
-- `izdelie_ni-63_betavoltaik_4h-sic`
-- `izdelie_ni63_metal`
-- `izdelie_obd-ii`
-- `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov`
-- `izdelie_optovolokonnaya_shina`
-- `izdelie_pcm`
-- `izdelie_pcm_rt35`
-- `izdelie_pcm_thermal`
-- `izdelie_pe_separator`
-- `izdelie_peek_volokno`
-- `izdelie_perovskite_tandem`
-- `izdelie_pezo-mems`
-- `izdelie_pezo-sensor`
-- `izdelie_pezoelektricheskie_mems`
-- `izdelie_pezoelektricheskii_gromkogovoritel`
-- `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami`
-- `izdelie_plastic_qfp`
-- `izdelie_pmut`
-- `izdelie_pof`
-- `izdelie_polyimide_fpc`
-- `izdelie_poristyi_gazovyi_podshipnik_iz_sic`
-- `izdelie_pp_membrane`
-- `izdelie_pt_carbon`
-- `izdelie_ptfe_kompozit_du_vtulki`
-- `izdelie_ptfe_kompozit_vtulki`
-- `izdelie_pu238_oxide`
-- `izdelie_quantum_cascade_laser`
-- `izdelie_reversivnye_pelte`
-- `izdelie_sacnt_sf`
-- `izdelie_sapfir_ar`
-- `izdelie_sensora_volnovogo_fronta`
-- `izdelie_silan_praimer`
-- `izdelie_silica_aerogel_blanket`
-- `izdelie_silicon_carbide`
-- `izdelie_silicon_wafer`
-- `izdelie_silicone_textile_composite`
-- `izdelie_sot-mram`
-- `izdelie_spectra`
-- `izdelie_stainless_steel_304`
-- `izdelie_stm32`
-- `izdelie_svintsovo-kislotnye_akb`
-- `izdelie_svobodnoporshnevoi_stirling`
-- `izdelie_tcp`
-- `izdelie_tedlar`
-- `izdelie_tedlar_pet`
-- `izdelie_termoelektricheskii_postoyannyi_magnit`
-- `izdelie_termomoduli_pelte`
-- `izdelie_tin_metal`
-- `izdelie_tpv-lenty`
-- `izdelie_tpv`
-- `izdelie_tsa`
-- `izdelie_tungsten_electrodes`
-- `izdelie_tverdotelnye_akkumulyatory`
-- `izdelie_tverdotelnyi_mmwave_radar`
-- `izdelie_uhmwpe_dyneema`
-- `izdelie_ultrakorotkoimpulsnye_lazery`
-- `izdelie_uo2_pellets`
-- `izdelie_usb-c`
-- `izdelie_vodorodnye_toplivnye_elementy`
-- `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik`
-- `izdelie_ybco_bulk`
-- `izdelie_zeno_power_am-241`
-- `izdelie_zubchataya_mufta`
-
-### сверены только материалы (охват «материалы» или без поля — редакция правил до 2026-12-06; пересверка: материалы и технологии, от перечня источника) (33)
-
-- `izdelie_ads-b_priemnik`
-- `izdelie_apa`
-- `izdelie_asrg`
-- `izdelie_bldc`
-- `izdelie_copv`
-- `izdelie_dvs`
-- `izdelie_elektroflyuidnye_volokna_mit`
-- `izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza`
-- `izdelie_event_cameras`
-- `izdelie_flat-face_couplings_iso_16028`
-- `izdelie_fleksury_8_diskov_po_0_15_mm`
-- `izdelie_flir`
-- `izdelie_hasel`
-- `izdelie_iridium_sbd`
-- `izdelie_kapillyarnaya_teplovaya_trubka`
-- `izdelie_kondensatory_keramicheskie`
-- `izdelie_lidar_robosense_ac1`
-- `izdelie_loop_heat_pipe`
-- `izdelie_metalinza`
-- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny`
-- `izdelie_mmrtg`
-- `izdelie_mwir_nbn_640`
-- `izdelie_nasa_asc-e_srsc`
-- `izdelie_nvidia_jetson_orin_nano`
-- `izdelie_povorotnoe_uplotnenie`
-- `izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`
-- `izdelie_razryvnye_mufty_iso_16028`
-- `izdelie_reshetchatyi_karkas`
-- `izdelie_sic_mosfet`
-- `izdelie_starlink_mini`
-- `izdelie_stm32h743`
-- `izdelie_superkondensatory`
-- `izdelie_tverdooksidnyi_toplivnyi_element`
 
 ## 6. Очередь С6 — реализации моделей
 
