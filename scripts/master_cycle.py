@@ -91,7 +91,9 @@
 следования — одним коммитом):
 
   С1 произведения (тип: произведение; фантастические данные/произведения)
-  С2 модели (тип: модель_SkyNet; expected_subsystems — realizations.py)
+  С2 модели (тип: модель_SkyNet; expected_subsystems — realizations.py;
+    канон_изделия — изделия канона, части моделей на уровне устройств —
+    запрос 2026-12-07: состав канона не только материалы и технологии)
   С3 функции и ограничения (функции, физика_канон.масса_kg)
   С4 пул реальных изделий (тип: изделие; категории KATEGORII_IZDELI)
   С5 декомпозиция (дочерние_части, полнота_состава)
@@ -128,6 +130,7 @@ from baza import Baza  # noqa: E402 — единый скан базы
 from konstanty import (  # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
     KATEGORII_IZDELI,
+    PRICHINA_NEZAPOLNENIYA,
 )
 
 TODAY = _dt.date.today().isoformat()
@@ -217,6 +220,24 @@ def sobrat_dannye(b: Baza) -> dict:
         elif not (isinstance(fk, dict) and _chislo(fk.get("масса_kg"))
                   and fk["масса_kg"] > 0):
             bez_kanona_massy.append(mid)
+
+    # ── С2: канон_изделия (изделия канона — части моделей на уровне
+    # устройств; запрос 2026-12-07: «в С2 ищутся и оцениваются только
+    # материалы и технологии, но не изделия — как части модели, например
+    # сервоприводы T-800, аудио и видео датчики») ──
+    bez_kanona_izdeliy: list[str] = []
+    kanon_izdeliy_po_prichine = 0   # терминальное «не заполняется по
+    # причине» (канон устройства не описывает) — не очередь
+    for m in modeli:
+        mid = m["id"] or m["path"].stem
+        ki = (m["fm"] or {}).get("канон_изделия")
+        if isinstance(ki, str) and ki.strip().startswith(PRICHINA_NEZAPOLNENIYA):
+            kanon_izdeliy_po_prichine += 1
+        elif isinstance(ki, dict) and ki:
+            # непустой dict подсистема → [изделия канона]
+            continue
+        else:
+            bez_kanona_izdeliy.append(mid)
 
     # ── С4/С5: изделия (типы зоны: изделие|часть|сборка, §12.6) ──
     izdeliya_vse = [c for c in b.zone("реальные данные/изделия")
@@ -319,11 +340,23 @@ def sobrat_dannye(b: Baza) -> dict:
                           [f"`{w}`" for w in bez_modeley])]}
     st_s2 = {"значения": [("моделей (тип: модель_SkyNet)", len(modeli)),
                            ("с expected_subsystems", s_rlz["_с_ожидаемыми"]),
+                           ("с канон_изделия (изделия канона — части "
+                            "моделей: устройства)",
+                            len(modeli) - len(bez_kanona_izdeliy)
+                            - kanon_izdeliy_po_prichine),
+                           ("канон-изделия по причине (канон устройства "
+                            "не описывает)", kanon_izdeliy_po_prichine),
                            ("фантастических материалов (канон, раздел 3.9)",
                             len(d_fond["детально"]["фант_материалы"]))],
              "очереди": [("модели без expected_subsystems (канон)",
                           [f"`{m['id']}`" for m in d_rlz["модели"]
                            if not m["ожидаемые"]]),
+                         ("модели без канон_изделия (веб-поиск изделий "
+                          "канона — устройств-частей модели: сервоприводы, "
+                          "аудио/видео датчики и так далее; состав канона — "
+                          "не только материалы и технологии — запрос "
+                          "2026-12-07)",
+                          [f"`{x}`" for x in bez_kanona_izdeliy]),
                          ("карточки реализаций без карточки модели (сироты)",
                           [f"`{x}`" for x in d_rlz["сироты"]]),
                          ("фантастические материалы не извлечены из "
@@ -446,6 +479,9 @@ def sobrat_dannye(b: Baza) -> dict:
         "_произведений_без_моделей": len(bez_modeley),
         "_моделей": len(modeli),
         "_моделей_без_expected": s_rlz["_без_ожидаемых"],
+        "_моделей_с_канон_изделий": len(modeli) - len(bez_kanona_izdeliy)
+        - kanon_izdeliy_po_prichine,
+        "_моделей_без_канон_изделий": len(bez_kanona_izdeliy),
         "_моделей_без_функций": len(bez_funkciy),
         "_моделей_без_канона_массы": len(bez_kanona_massy),
         "_моделей_null_канона_массы": null_kanon_massa,
