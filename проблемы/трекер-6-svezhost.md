@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 05:15:33 UTC
+> **Метка генерации:** 2026-12-07 05:17:56 UTC
 
 ## Линия следования (запрос 2026-12-03)
 
@@ -97,16 +97,16 @@
 
 | воркфлоу | изменён | запускает скриптов | новее воркфлоу | какие |
 |---|---|---|---|---|
-| `.github/workflows/ai-improvements.yml` | 2026-12-07 | 5 | 2 | `baza.py`, `konstanty.py` |
+| `.github/workflows/ai-improvements.yml` | 2026-12-07 | 5 | 0 | — |
 | `.github/workflows/ci.yml` | 2026-12-07 | 2 | 0 | — |
 | `.github/workflows/file-dependencies.yml` | 2026-12-07 | 2 | 0 | — |
 | `.github/workflows/issue-trackers.yml` | 2026-12-07 | 12 | 0 | — |
-| `.github/workflows/lint-backlog.yml` | 2026-12-07 | 5 | 3 | `baza.py`, `check_cards.py`, `konstanty.py` |
+| `.github/workflows/lint-backlog.yml` | 2026-12-07 | 5 | 0 | — |
 | `.github/workflows/lint-cards.yml` | 2026-12-07 | 4 | 0 | — |
 | `.github/workflows/master-cycle.yml` | 2026-12-07 | 9 | 0 | — |
 | `.github/workflows/realizations.yml` | 2026-12-07 | 5 | 0 | — |
 | `.github/workflows/requirements.yml` | 2026-12-07 | 6 | 0 | — |
-| `.github/workflows/update-lists.yml` | 2026-12-07 | 5 | 2 | `baza.py`, `konstanty.py` |
+| `.github/workflows/update-lists.yml` | 2026-12-07 | 5 | 0 | — |
 
 ## 5. Шаблоны → карточки зоны (правило R7 — финальное звено линии: шаблоны → … → карточки)
 
