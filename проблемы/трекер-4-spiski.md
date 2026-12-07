@@ -9,20 +9,20 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 00:25:34 UTC
+> **Метка генерации:** 2026-12-07 00:29:05 UTC
 
 ## 1. Сверка сводных списков (generate_lists.py --check)
 
 Выходной код: 0 (0 — расхождений нет). Списков актуально: **14**.
 
 **Диагностика скрипта** (ссылки на стандарты без карточек и т.п.):
-  ? izdelie_4h-sic_betavoltaik: «ISO 2919»
   ? izdelie_SkyNet-LegActuator: «IEC 60034-1 (вращающиеся машины)»
   ? izdelie_SkyNet-LegActuator: «ISO 9283 (промышленные роботы — точность позы)»
   ? izdelie_SkyNet-PowerBackpack: «IEC 62133-2 (безопасность Li-ion)»
   ? izdelie_SkyNet-PowerBackpack: «IEEE 1625 (многоэлементные сборки)»
   ? izdelie_SkyNet-PowerBackpack: «UN 38.3 (транспорт литий-ионных батарей)»
   ? izdelie_agm_steklovolokno: «VRLA separator practice»
+  ? izdelie_asrg__ii: «IEEE 1159 (power quality monitoring)»
 
 ## 2. Счётчики шапок списков vs фактические карточки
 
