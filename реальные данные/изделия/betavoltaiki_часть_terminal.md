@@ -7,7 +7,6 @@ id: часть_betavoltaiki_terminal
 подсистема: энергетическая
 подтип: вывод
 стандарты:
-  - City Labs NanoTritium P100
   - JEDEC MS-001 (DIP)
 исследовательская_группа: null
 родитель: izdelie_betavoltaiki

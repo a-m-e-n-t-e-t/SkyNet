@@ -7,7 +7,6 @@ id: часть_emi-generator_capacitor_bank
 подсистема: встроенное_оружие
 подтип: батарея_конденсаторов
 стандарты:
-- CDE WL-Series Datasheet
 исследовательская_группа: null
 родитель: izdelie_emi-generator
 дочерние_части: []

@@ -7,8 +7,6 @@ id: часть_mmrtg_hot_side
 подсистема: энергетическая
 подтип: горячий_узел
 стандарты:
-- NASA Mars 2020 MMRTG Fact Sheet
-- DOE GPHS Rev.5
 исследовательская_группа: null
 родитель: izdelie_mmrtg
 дочерние_части: []

@@ -7,7 +7,6 @@ id: часть_termoelektricheskii_postoyannyi_magnit_teg_modules
 подсистема: энергетическая
 подтип: ТЕГ_модули
 стандарты:
-  - TXL-127-25Q datasheet
   - RoHS
 исследовательская_группа: null
 родитель: izdelie_termoelektricheskii_postoyannyi_magnit

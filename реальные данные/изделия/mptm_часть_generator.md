@@ -7,7 +7,6 @@ id: часть_mptm_generator
 подсистема: энергетическая
 подтип: генератор
 стандарты:
-- Microgen Engine Corporation Specs
 - EN 50598
 исследовательская_группа: null
 родитель: izdelie_mptm

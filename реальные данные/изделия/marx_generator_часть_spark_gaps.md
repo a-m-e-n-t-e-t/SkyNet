@@ -7,7 +7,6 @@ id: часть_marx_generator_spark_gaps
 подсистема: энергетическая
 подтип: искровые_промежутки
 стандарты:
-- DMP Photonics Spark Gaps
 исследовательская_группа: null
 родитель: izdelie_marx_generator
 дочерние_части: []

@@ -7,7 +7,6 @@ id: izdelie_agm_steklovolokno
 подсистема: компоненты
 исследовательская_группа: null
 стандарты:
-  - VRLA separator practice
 дополнительные:
   класс_компонента: термические
   цена_usd_kg: null

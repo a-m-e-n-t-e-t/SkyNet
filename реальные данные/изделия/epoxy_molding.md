@@ -7,7 +7,6 @@ id: izdelie_epoxy_molding
 подсистема: компоненты
 исследовательская_группа: group_sumitomo_bakelite
 стандарты:
-- SUMIKON EME-G700LA Type L-A — datasheet Sumitomo Bakelite (doc. 120495, rev. Feb 2012)
 - UL 94
 - J-STD-020 (MSL-классификация корпусов — влагопоглощение/popcorning)
 - SB-U-01…04 — внутренние методики испытаний Sumitomo Bakelite

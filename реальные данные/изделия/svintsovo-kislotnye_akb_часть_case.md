@@ -7,7 +7,6 @@ id: часть_svintsovo-kislotnye_akb_case
 подсистема: система_питания
 подтип: корпус_PP
 стандарты:
-- battery-component.com Container Spec
 - IEC 60095
 исследовательская_группа: null
 родитель: izdelie_svintsovo-kislotnye_akb

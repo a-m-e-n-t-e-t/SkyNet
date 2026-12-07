@@ -7,7 +7,6 @@ id: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
 подсистема: приводная_система
 подтип: электромагнит
 стандарты:
-- Mitsubishi SH-170030ENG
 - IEC 60317 (обмоточный провод)
 исследовательская_группа: null
 родитель: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza

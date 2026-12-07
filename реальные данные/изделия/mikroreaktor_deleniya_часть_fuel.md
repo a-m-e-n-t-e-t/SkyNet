@@ -7,7 +7,6 @@ id: часть_mikroreaktor_deleniya_fuel
 подсистема: энергетическая
 подтип: U-235_топливо
 стандарты:
-  - PBMR Fuel Specification
 исследовательская_группа: null
 родитель: izdelie_mikroreaktor_deleniya
 дочерние_части: []

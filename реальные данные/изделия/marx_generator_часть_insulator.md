@@ -7,7 +7,6 @@ id: часть_marx_generator_insulator
 подсистема: энергетическая
 подтип: изоляторы_SF6
 стандарты:
-- Royal C4-250III Datasheet
 исследовательская_группа: null
 родитель: izdelie_marx_generator
 дочерние_части: []
