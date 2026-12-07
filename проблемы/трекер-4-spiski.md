@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-07 02:22:47 UTC
+> **Метка генерации:** 2026-12-07 02:25:52 UTC
 
 ## 1. Сверка сводных списков (generate_lists.py --check)
 
@@ -18,12 +18,11 @@
 **Диагностика скрипта** (ссылки на стандарты без карточек и т.п.):
   ? izdelie_agm_steklovolokno: «VRLA separator practice»
   ? izdelie_asrg__ii: «IEEE 1159 (power quality monitoring)»
-  ? izdelie_barium_titanate: «AEC-Q200 (пассивные компоненты — BaTiO3-MLCC automotive)»
   ? izdelie_barium_titanate: «EIA RS-198 (класс I/II керамических диэлектриков)»
   ? izdelie_bearing_steel_52100: «ASTM A295 (high-carbon bearing quality steel)»
   ? izdelie_bt_abf_substrate: «IPC-6012 (жёсткие платы)»
-  ? izdelie_ceramic_mlcc: «AEC-Q200 — квалификация пассивных компонентов для automotive»
   ? izdelie_ceramic_mlcc: «BME/PME — технологии внутренних электродов (Ni vs Ag/Pd)»
+  ? izdelie_ceramic_mlcc: «EIA-198 — классы температурных характеристик керамических диэлектриков»
 
 ## 2. Счётчики шапок списков vs фактические карточки
 
