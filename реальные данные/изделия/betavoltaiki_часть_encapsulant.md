@@ -7,8 +7,8 @@ id: часть_betavoltaiki_encapsulant
 подсистема: энергетическая
 подтип: инкапсулянт
 стандарты:
-  - JEDEC JESD47
-  - MIL-STD-883 Method 1010 (термоциклирование)
+- JEDEC JESD47
+- mil-std-883
 исследовательская_группа: city_labs
 родитель: izdelie_betavoltaiki
 дочерние_части: []

@@ -65,9 +65,9 @@ cas: null   # ламинат BOPET + Tedlar PVF; PVF — CAS 24981-14-4, PET —
     применение: 'авиация, космос (MIL-W-22759 wire insulation), электротехника'
 исследовательская_группа: null
 стандарты:
-  - IEC 61730 (PV module safety)
-  - IEC 61215 (PV module design qualification)
-  - MIL-W-22759 (aerospace wire)
+- IEC 61730 (PV module safety)
+- IEC 61215
+- MIL-W-22759 (aerospace wire)
 метаданные:
   версия_схемы: 10.3
   версия_данных: 'реальная'

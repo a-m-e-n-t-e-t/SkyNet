@@ -69,8 +69,8 @@ cas: null   # торговая марка PCM RT35 (парафиновый со�
     применение: 'серверы, datacenters, power electronics'
 исследовательская_группа: null
 стандарты:
-  - ASTM E794 (DSC для phase transitions)
-  - IEC 62619 (промышленные Li-ion)
+- ASTM E794 (DSC для phase transitions)
+- IEC 62619
 метаданные:
   версия_схемы: 10.3
   версия_данных: 'реальная'

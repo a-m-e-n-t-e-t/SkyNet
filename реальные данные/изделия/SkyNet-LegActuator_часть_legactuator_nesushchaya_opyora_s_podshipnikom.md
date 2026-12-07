@@ -7,8 +7,8 @@ id: часть_SkyNet-LegActuator_legactuator_nesushchaya_opyora_s_podshipnikom
 подсистема: система_передвижения
 подтип: опора
 стандарты:
-- ISO 9283 (промышленные роботы — точность позы)
-- IEC 60034-1 (вращающиеся машины)
+- ISO 9283
+- IEC 60034-1
 исследовательская_группа: null
 родитель: izdelie_SkyNet-LegActuator
 дочерние_части: []

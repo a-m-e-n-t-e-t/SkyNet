@@ -7,8 +7,8 @@ id: часть_vodorodnye_toplivnye_elementy_catalyst_anode
 подсистема: энергетическая
 подтип: Pt_анод
 стандарты:
-  - IEC 62282-2
-  - ISO 14687
+- IEC 62282
+- ISO 14687
 исследовательская_группа: null
 родитель: izdelie_vodorodnye_toplivnye_elementy
 дочерние_части: []
