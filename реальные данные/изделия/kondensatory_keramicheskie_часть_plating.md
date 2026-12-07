@@ -9,7 +9,7 @@ id: часть_kondensatory_keramicheskie_plating
 стандарты:
   - IEC 60384-10
   - JIS C 5101-11
-  - RoHS 2011/65/EU
+  - RoHS
 исследовательская_группа: null
 родитель: izdelie_kondensatory_keramicheskie
 дочерние_части: []

@@ -8,7 +8,7 @@ id: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 подтип: гайка
 стандарты:
 - Schaeffler TPI 291
-- DIN 17230 (100Cr6)
+- DIN 17230
 исследовательская_группа: null
 родитель: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 дочерние_части: []

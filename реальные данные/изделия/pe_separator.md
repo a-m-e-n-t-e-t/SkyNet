@@ -7,7 +7,7 @@ id: izdelie_pe_separator
 подсистема: компоненты
 исследовательская_группа: null
 стандарты:
-  - EN 50342
+  - EN 50342-1
   - JIS D 5301
   - BCI specifications
 дополнительные:

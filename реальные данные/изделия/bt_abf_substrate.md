@@ -7,7 +7,7 @@ id: izdelie_bt_abf_substrate
 подсистема: компоненты
 исследовательская_группа: group_mitsubishi_gas_chemical
 стандарты:
-  - IPC-4101 (ламинаты)
+  - IPC-4101
   - IPC-6012 (жёсткие платы)
   - JEDEC JESD22-A104
 дополнительные:
