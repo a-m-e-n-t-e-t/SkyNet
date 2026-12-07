@@ -108,7 +108,7 @@ cas: null   # магнитный сплав SmCo — единого CAS-номе
 исследовательская_группа: null
 стандарты:
 - IEC 60404-5
-- IEC 60404-8-1 (листовые и блочные магнитотвёрдые материалы)
+- IEC 60404-8-1
 - MMPA 0100-00 (Standard Specifications for Permanent Magnet Materials)
 - IEC 60068
 метаданные:

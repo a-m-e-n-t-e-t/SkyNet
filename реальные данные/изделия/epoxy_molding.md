@@ -8,7 +8,7 @@ id: izdelie_epoxy_molding
 исследовательская_группа: group_sumitomo_bakelite
 стандарты:
 - UL 94
-- J-STD-020 (MSL-классификация корпусов — влагопоглощение/popcorning)
+- JEDEC J-STD-020
 - SB-U-01…04 — внутренние методики испытаний Sumitomo Bakelite
 дополнительные:
   класс_компонента: электронные

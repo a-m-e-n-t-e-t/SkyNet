@@ -7,7 +7,7 @@ id: izdelie_emc_underfill
 подсистема: компоненты
 исследовательская_группа: group_ibm_research
 стандарты:
-  - JEDEC J-STD-020 (классификация MSL/reflow)
+  - JEDEC J-STD-020
   - JEDEC JESD22-A104
 дополнительные:
   класс_компонента: электронные

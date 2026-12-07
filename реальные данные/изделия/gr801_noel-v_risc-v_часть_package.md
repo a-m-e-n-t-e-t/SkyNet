@@ -7,7 +7,7 @@ id: часть_gr801_noel-v_risc-v_package
 подсистема: вычислительная
 подтип: корпус_FCTEBGA
 стандарты:
-  - JEDEC J-STD-020D
+  - JEDEC J-STD-020
   - JEDEC JESD22-A104
 исследовательская_группа: cobham_gaisler
 родитель: izdelie_gr801_noel-v_risc-v

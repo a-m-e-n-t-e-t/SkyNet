@@ -7,7 +7,7 @@ id: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil
 подсистема: приводная_система
 подтип: электромагнит
 стандарты:
-- IEC 60317 (обмоточный провод)
+- IEC 60317
 исследовательская_группа: null
 родитель: izdelie_elektromagnitnye_poroshkovye_mufty_i_tormoza
 дочерние_части: []

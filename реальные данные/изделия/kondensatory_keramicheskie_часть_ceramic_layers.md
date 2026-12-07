@@ -7,7 +7,7 @@ id: часть_kondensatory_keramicheskie_ceramic_layers
 подсистема: вычислительная
 подтип: керамические_слои
 стандарты:
-  - EIA RS-198 (X7R)
+  - EIA RS-198
   - AEC-Q200
 исследовательская_группа: null
 родитель: izdelie_kondensatory_keramicheskie
