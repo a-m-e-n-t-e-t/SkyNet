@@ -9,7 +9,6 @@ id: izdelie_al_bondwire
 стандарты:
 - mil-std-883
 - чистота 4N/5N (99.99 %/99.999 % Al) — товарные классы heavy bonding wire (Inseto IKB-037)
-- {'спецификации производителей': 'Heraeus Al-H11 / Al-H11 CR, Tanaka TANW'}
 дополнительные:
   класс_компонента: электромеханические
   цена_usd_kg: 6
