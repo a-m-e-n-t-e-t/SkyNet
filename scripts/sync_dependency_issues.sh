@@ -98,8 +98,12 @@ while IFS= read -r KEY; do
   BODY="$OUT_DIR/$(jq -r --arg k "$KEY" '.[$k].file' "$OUT_DIR/manifest.json")"
 
   # поиск по маркеру «skynet-dep:КЛЮЧ » (пробел отсекает префиксы)
+  # title_fb=0 — резервный поиск по названию для задач ЗАПРЕЩЁН: у задач
+  # одной категории заголовки совпадают (инцидент 2026-12-08: 6 из 8 задач
+  # R7 не создавались, склеиваясь в один issue); идентичность задачи —
+  # маркер skynet-dep: в теле
   if ! REZ=$(upsert_issue "$ISSUES_JSON" "$BODY" "skynet-dep:$KEY " \
-        "$TITLE" "$LABEL" "${UPD_LABEL:-}" "задача обновлена"); then
+        "$TITLE" "$LABEL" "${UPD_LABEL:-}" "задача обновлена" "" "0"); then
     NEUDACHI=$((NEUDACHI + 1))
     continue
   fi

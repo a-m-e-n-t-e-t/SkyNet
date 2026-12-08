@@ -1,5 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-08 (волна «соизменения не накапливаются», запрос пользователя:
+#   «проверь, мне кажется, что соизменения при работе с трекером 12 не
+#   происходят, а накапливаются»): пересмотрен против
+#   алгоритмы/00_единый_алгоритм.md (§5.2/§6 — задачи-взаимосвязи
+#   первоочередные) — ВНЕСЕНЫ соизменения: (а) заголовки задач R7/R11/R12
+#   уникальны (имя шаблона/скриптов в заголовке — коллизия одинаковых
+#   заголовков склеивала задачи в один issue, 6 из 8 задач R7 не
+#   создавались); (б) диф-режим R7 создаёт задачу только при фактическом
+#   нарушении (структурные ошибки ИЛИ карточки старее шаблона) — зеркально
+#   условию закрытия; волна равных дат задачу не порождает.
 # 2026-12-07 (вечер, поле канон_изделия, R11): пересмотрен против
 #   шаблоны/шаблон_модели.md (добавлено опц. YAML-поле «канон_изделия» —
 #   изделия канона, части моделей на уровне устройств; запрос 2026-12-07:
@@ -933,7 +943,8 @@ def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
                        if ochibok else "") + ".")
     return Narushenie(
         key=f"shablon:{sh}",
-        title="шаблон изменён — привести карточки типа в соответствие",
+        title=f"шаблон {pathlib.Path(sh).name} изменён — привести "
+              "карточки типа в соответствие",
         kategoriya="Шаблон → карточки",
         prichina=prichina,
         trebuetsya=[
@@ -957,11 +968,21 @@ def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
 
 def pravilo_shablon(root: pathlib.Path, izmenennye: set) -> list:
     """Изменён шаблон → карточки зоны должны соответствовать (check_cards)
-    и быть пересмотренными после изменения (свежесть по датам, R7)."""
-    shablony = sorted(
-        rel for rel in izmenennye
-        if rel in TEMPLATY_ZONY)
-    return [shablon_narushenie(root, sh, diff=True) for sh in shablony]
+    и быть пересмотренными после изменения (свежесть по датам, R7).
+
+    Диф-режим создаёт задачу только при фактическом нарушении (структурные
+    ошибки ИЛИ карточки старее шаблона) — зеркально условию закрытия
+    (инцидент 2026-12-08 «соизменения накапливаются»: соизменённая волна
+    равных дат порождала задачи, которые закрывала ближайшая
+    перепроверка)."""
+    n = []
+    for sh in sorted(rel for rel in izmenennye if rel in TEMPLATY_ZONY):
+        osh = check_cards_oshibki(root)
+        ochibok = sum(osh.get(z, 0) for z in TEMPLATY_ZONY[sh])
+        if ochibok == 0 and not ustarevshie_kartochki(root, sh):
+            continue
+        n.append(shablon_narushenie(root, sh, diff=True))
+    return n
 
 
 def pravilo_shablon_sostoyanie(root: pathlib.Path) -> list:
@@ -1109,8 +1130,8 @@ def shablon_skripty_narushenie(sh: str, starye: list[str],
         starye_str.append(f"`{skr}` ({d}) — {poc}")
     return Narushenie(
         key=f"shablon-skripty:{sh}",
-        title=f"шаблон изменён — пересмотреть {len(starye)} "
-              f"скриптов-потребителей",
+        title=f"шаблон {pathlib.Path(sh).name} изменён — пересмотреть "
+              f"{len(starye)} скриптов-потребителей",
         kategoriya="Шаблон → скрипты",
         prichina=(f"Изменён `{sh}` (правило R11): в перечисленные скрипты "
                   f"зашита структура шаблона (enum'ы, структурные правила, "
@@ -1161,10 +1182,13 @@ def vorkflou_narushenie(wf: str, skripty: list[str],
     """Задача R12: скрипты новее запускающего их воркфлоу."""
     spisok = [f"`{skr}` ({daty.get(skr, 'нет коммитов')})"
               for skr in skripty]
+    imena = [pathlib.Path(s).name for s in skripty]
+    if len(imena) > 3:
+        imena = imena[:3] + [f"и ещё {len(skripty) - 3}"]
     return Narushenie(
         key=f"vorkflou:{wf}",
         title=f"скрипты новее воркфлоу — пересмотреть запуск "
-              f"({len(skripty)} скриптов)",
+              f"({', '.join(imena)})",
         kategoriya="Скрипт → воркфлоу",
         prichina=(f"Изменены скрипты, которые запускает `{wf}` "
                   f"(правило R12): шаги, аргументы и path-фильтры воркфлоу "

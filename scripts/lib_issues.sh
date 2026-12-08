@@ -24,16 +24,22 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck source=lib_labels.sh
 source "$SCRIPT_DIR/lib_labels.sh"
 
-# ── find_issue_number JSON MARKER TITLE ──────────────────────────────────
+# ── find_issue_number JSON MARKER TITLE [TITLE_FB] ────────────────────────
 # Поиск issue по маркеру в теле (заголовок можно менять), затем — по
 # названию, в конце — поиск GitHub по маркеру в теле любого issue (метку
 # могли снять). Печатает номер или пустую строку; ошибок не порождает.
+# TITLE_FB (по умолчанию "1") — разрешить резервный поиск по названию;
+# "0" — запретить: у задач-взаимосвязей ОДНОЙ категории заголовки
+# совпадают («шаблон изменён — привести карточки типа в соответствие»),
+# и резерв склеивал разные задачи в один issue — 6 из 8 задач R7
+# не создавались, их тела перезаписывали чужие issues (инцидент
+# 2026-12-08; идентичность задачи — маркер skynet-dep: в теле).
 find_issue_number() {
-  local json="$1" marker="$2" title="$3"
+  local json="$1" marker="$2" title="$3" title_fb="${4:-1}"
   local number
   number=$(jq -r --arg m "$marker" \
     '.[] | select((.body // "") | contains($m)) | .number' "$json" | head -1)
-  if [[ -z "$number" ]]; then
+  if [[ -z "$number" && "$title_fb" == "1" ]]; then
     number=$(jq -r --arg t "$title" \
       '.[] | select((.title // "") == $t) | .number' "$json" | head -1)
   fi
@@ -45,8 +51,11 @@ find_issue_number() {
   echo "${number:-}"
 }
 
-# ── upsert_issue JSON BODY_FILE MARKER TITLE LABEL UPD_LABEL SERIYA MODE ─
-# Синхронизация одного issue по маркеру:
+# ── upsert_issue JSON BODY_FILE MARKER TITLE LABEL UPD_LABEL SERIYA MODE
+#        [TITLE_FB] ─────────────────────────────────────────────────────────
+# Синхронизация одного issue по маркеру (TITLE_FB → find_issue_number;
+# задачи-взаимосвязи передают "0" — коллизия заголовков, инцидент
+# 2026-12-08):
 #   нет            → создать (тело из BODY_FILE, метка LABEL), закрепить метку
 #                   даты-времени;
 #   закрыт         → переоткрыть (взаимосвязь всё ещё нарушена / трекер
@@ -64,10 +73,10 @@ find_issue_number() {
 # и логов вызывающего скрипта). Возвращает 1 при отказе создания.
 upsert_issue() {
   local json="$1" body_file="$2" marker="$3" title="$4" label="$5"
-  local upd_label="$6" series="$7" mode="${8:-}"
+  local upd_label="$6" series="$7" mode="${8:-}" title_fb="${9:-1}"
   local number state current action
 
-  number=$(find_issue_number "$json" "$marker" "$title")
+  number=$(find_issue_number "$json" "$marker" "$title" "$title_fb")
 
   if [[ -z "$number" ]]; then
     local url
