@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-08 03:00:22 UTC
+> **Метка генерации:** 2026-12-08 03:15:45 UTC
 
 ## 1. Сверка сводных списков (generate_lists.py --check)
 
@@ -17,14 +17,14 @@
 
 **Диагностика скрипта** (ссылки на стандарты без карточек и т.п.):
   ? izdelie_asrg__ii: «IEEE 1159 (power quality monitoring)»
-  ? izdelie_bearing_steel_52100: «ASTM A295 (high-carbon bearing quality steel)»
   ? izdelie_bt_abf_substrate: «IPC-6012 (жёсткие платы)»
   ? izdelie_ceramic_mlcc: «BME/PME — технологии внутренних электродов (Ni vs Ag/Pd)»
-  ? izdelie_ceramic_mlcc: «EIA-198 — классы температурных характеристик керамических диэлектриков»
   ? izdelie_cfrp_t1100g: «ASTM D2344 (короткопролётный изгиб)»
   ? izdelie_cfrp_t1100g: «ASTM D3039 (растяжение полимерных композитов)»
   ? izdelie_cfrp_t1100g: «ASTM D6641 (сжатие UD-композитов)»
   ? izdelie_cfrp_t1100g: «TORAYCA T1100G fiber spec / prepreg 3960 (отверждение 177 °C)»
+  ? izdelie_epoxy_molding: «SB-U-01…04 — внутренние методики испытаний Sumitomo Bakelite»
+  ? izdelie_gst_chalcogenide: «AEC-Q100 — квалификация ePCM-компонентов automotive»
 
 ## 2. Счётчики шапок списков vs фактические карточки
 
