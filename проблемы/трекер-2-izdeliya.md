@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-08 02:52:25 UTC
+> **Метка генерации:** 2026-12-08 02:54:25 UTC
 
 ## Сводка
 
@@ -652,24 +652,12 @@
 
 ## Полнота состава (v11.1, доп. 2026-12-06) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **0** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **24** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
+Изделий с декомпозицией без поля: **0** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **12** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
 
 Сверка зафиксирована у всех изделий с декомпозицией.
 
 Пересверка (охват «материалы» / без поля):
 
-- `izdelie_event_cameras` — `реальные данные/изделия/event_cameras.md`
-- `izdelie_flat-face_couplings_iso_16028` — `реальные данные/изделия/flat-face_couplings_iso_16028.md`
-- `izdelie_fleksury_8_diskov_po_0_15_mm` — `реальные данные/изделия/fleksury_8_diskov_po_0_15_mm.md`
-- `izdelie_flir` — `реальные данные/изделия/flir.md`
-- `izdelie_hasel` — `реальные данные/изделия/hasel.md`
-- `izdelie_iridium_sbd` — `реальные данные/изделия/iridium_sbd.md`
-- `izdelie_kapillyarnaya_teplovaya_trubka` — `реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md`
-- `izdelie_kondensatory_keramicheskie` — `реальные данные/изделия/kondensatory_keramicheskie.md`
-- `izdelie_lidar_robosense_ac1` — `реальные данные/изделия/lidar_robosense_ac1.md`
-- `izdelie_loop_heat_pipe` — `реальные данные/изделия/loop_heat_pipe.md`
-- `izdelie_metalinza` — `реальные данные/изделия/metalinza.md`
-- `izdelie_mikrokanalnye_ohlazhdayuschie_plastiny` — `реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md`
 - `izdelie_mmrtg` — `реальные данные/изделия/mmrtg.md`
 - `izdelie_mwir_nbn_640` — `реальные данные/изделия/mwir_nbn_640.md`
 - `izdelie_nasa_asc-e_srsc` — `реальные данные/изделия/nasa_asc-e_srsc.md`
