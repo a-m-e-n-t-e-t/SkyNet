@@ -3,7 +3,7 @@ id: standart_astm_c1259
 тип: стандарт
 категория: промышленный_стандарт
 обозначение: 'ASTM C1259'
-название: 'Standard Test Method for Dynamic Young's Modulus, Shear Modulus, and Poisson's Ratio for Advanced Ceramics by Impulse Excitation of Vibration'
+название: "Standard Test Method for Dynamic Young's Modulus, Shear Modulus, and Poisson's Ratio for Advanced Ceramics by Impulse Excitation of Vibration"
 организация: 'ASTM International'
 издание: 'C1259-21'
 статус_действия: действует
