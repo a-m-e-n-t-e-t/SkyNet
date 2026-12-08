@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-08 02:37:20 UTC
+> **Метка генерации:** 2026-12-08 02:40:01 UTC
 
 ## Сводка
 
@@ -653,7 +653,7 @@
 
 ## Полнота состава (v11.1, доп. 2026-12-06) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **14** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **32** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
+Изделий с декомпозицией без поля: **10** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **32** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
 
 - `izdelie_brainchip_akida_2` — `реальные данные/изделия/brainchip_akida_2.md`
 - `izdelie_gr801_noel-v_risc-v` — `реальные данные/изделия/gr801_noel-v_risc-v.md`
@@ -661,13 +661,9 @@
 - `izdelie_intel_loihi_2` — `реальные данные/изделия/intel_loihi_2.md`
 - `izdelie_ipg_yls-eco` — `реальные данные/изделия/ipg_yls-eco.md`
 - `izdelie_kaskadnyi_stirling-kriokuler` — `реальные данные/изделия/kaskadnyi_stirling-kriokuler.md`
-- `izdelie_lwir_boson_1024` — `реальные данные/изделия/lwir_boson_1024.md`
-- `izdelie_mednyi_provod` — `реальные данные/изделия/mednyi_provod.md`
-- `izdelie_mems-imu` — `реальные данные/изделия/mems-imu.md`
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
 - `izdelie_tverdotelnyi_mmwave_radar` — `реальные данные/изделия/tverdotelnyi_mmwave_radar.md`
-- `izdelie_usb-c` — `реальные данные/изделия/usb-c.md`
 - `izdelie_zeno_power_am-241` — `реальные данные/изделия/zeno_power_am-241.md`
 
 Пересверка (охват «материалы» / без поля):
