@@ -542,7 +542,7 @@ def reestr_md(d: dict) -> str:
         "`konstanty.py: STADII_POLNOGO_TSIKLA + STADII_FUNDAMENTA = EDINYI_TSIKL` "
         "(порядок «Следующего шага»: С1→С5 → Б1→Б3 → С6→С8); конвейер — "
         "`алгоритмы/00_единый_алгоритм.md`; очереди по стадиям — "
-        "issue «Трекер 12 — Единый цикл базы» (`scripts/issue_trackers.py`). "
+        "раздел «Трекер 12» единого трекера проблемы/единый_трекер.md (`scripts/ediny_treker.py`). "
         "Сборщики стадий: `fond_bazy.py` (Б1–Б3), `realizations.py` (С6), "
         "`check_requirements.py` (С6), `ai_improvements.py` (С7)._",
         "",

@@ -1,5 +1,30 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-08 (протокол анализа прежде соизменения — запрос-директива
+#   пользователя: «соизменение возможно выполняется как заглушка, проверь
+#   и исправь чтобы сначала проводился анализ что изменилось и взаимосвязи
+#   а только потом соизменение»; подтверждение — «волна равных дат»
+#   c4382b571: 2262 карточки, 21 шаблон, 14 скриптов и 12 воркфлоу
+#   «пересмотрены» одним коммитом с равными датами БЕЗ содержательного
+#   анализа — протокол дат подтверждал сроки, но не содержание): ВНЕСЁН
+#   протокол анализа — тела задач перестроены на два шага (Шаг 1 — Анализ:
+#   факты «что изменилось» собирает анализатор (chto_izmenilos), вывод
+#   публикуется комментарием к задаче с маркером skynet-dep-анализ:КЛЮЧ;
+#   Шаг 2 — Соизменение по результату анализа); закрытие задачи требует
+#   восстановления взаимосвязи И протокола анализа (—protokoly,
+#   pereproverit); решённые-без-протокола остаются открытыми с
+#   напоминанием (zhdyt_protokola.json → sync_dependency_issues.sh);
+#   факты «что изменилось» добавлены в задачи R7/R11/R12. Соизменено с
+#   алгоритмы/00_единый_алгоритм.md (§5.2), scripts/sync_dependency_
+#   issues.sh и .github/workflows/file-dependencies.yml — линия следования
+#   одним коммитом.
+# 2026-12-08 (единый трекер — ЗАМЕНА трекеров 0–12, директива пользователя:
+#   «единый трекер должен был стать заменой существующим трекерам а не
+#   агрегатором»): упоминания трекеров в текстах задач и отчётов остаются
+#   валидными — разделы единого трекера (проблемы/единый_трекер.md,
+#   scripts/ediny_treker.py, воркфлоу ediny-treker.yml) названы по
+#   трекерам 0–12; воркфлоу issue-trackers.yml и scripts/sync_issue_
+#   trackers.sh удалены.
 # 2026-12-08 (волна консолидации статуса, звено 2/R11/R12): пересмотрен против алгоритмы/00_единый_алгоритм.md (§1.5/§5.1 — единый трекер ediny_treker.py, аудиты cascade_invalidate.py) — реализуемые конвейеры и зашитые структуры не затронуты, изменений не требуется.
 # 2026-12-08 (волна «соизменения не накапливаются», запрос пользователя:
 #   «проверь, мне кажется, что соизменения при работе с трекером 12 не
@@ -314,7 +339,8 @@ class Narushenie:
     def __init__(self, key: str, title: str, kategoriya: str, prichina: str,
                  trebuetsya: list[str], files: list[str], kak: str,
                  vazhnost: str = "средняя",
-                 algoritmy: list[str] | None = None):
+                 algoritmy: list[str] | None = None,
+                 analiz: list[str] | None = None):
         self.key = key
         self.title = title
         self.kategoriya = kategoriya
@@ -325,14 +351,52 @@ class Narushenie:
         self.vazhnost = vazhnost
         # алгоритмы, которыми выполнять задачу (имена файлов алгоритмы/)
         self.algoritmy = [a for a in (algoritmy or []) if a in ALGORITMY]
+        # факты «что изменилось» для Шага 1 (анализ прежде соизменения,
+        # директива 2026-12-08): анализатор собирает их сам — даты,
+        # коммиты, зашитые структуры; вывод публикует исполнитель
+        self.analiz = analiz or []
 
     def body(self) -> str:
+        """Тело задачи: Шаг 1 — Анализ (ДО правок), Шаг 2 — Соизменение.
+
+        Директива 2026-12-08 (запрос пользователя: «сначала анализ что
+        изменилось и взаимосвязи, а только потом соизменение»): задача
+        выполняется в два шага; закрытие требует восстановления
+        взаимосвязи И опубликованного протокола анализа (маркер
+        skynet-dep-анализ:КЛЮЧ в комментарии — заглушки-волны равных
+        дат задачу больше не закрывают)."""
         lines = [
             f"<!-- skynet-dep:{self.key} -->",
             f"## {self.kategoriya} — {self.title}",
             "",
             f"**Важность:** {self.vazhnost} · **Категория:** {self.kategoriya} "
             f"· **последнее обновление:** {METKA_OTCHETA}",
+            "",
+            "## Шаг 1 — Анализ (выполнить ДО правок)",
+            "",
+            "Прежде чем соизменять, проанализируйте, ЧТО изменилось и какие "
+            "взаимосвязи это затрагивает (директива 2026-12-08: сначала "
+            "анализ, потом соизменение). Соизменение без записанного "
+            "анализа — заглушка и задачу не закрывает (инцидент «волна "
+            "равных дат» c4382b571: равные даты закрыли задачи без "
+            "анализа).",
+            "",
+        ]
+        if self.analiz:
+            lines += ["**Факты для анализа** (собрано анализатором):"]
+            lines += [f"- {a}" for a in self.analiz]
+            lines.append("")
+        lines += [
+            "**Протокол анализа** — вывод опубликуйте комментарием к этой "
+            "задаче (до или вместе с правками), заполнив шаблон:",
+            "",
+            f"<!-- skynet-dep-анализ:{self.key} -->",
+            "- что изменилось в X: <факты по диффу>",
+            "- взаимосвязи: <что связывает X и Y / что зашито в Y>",
+            "- что проверено в Y: <какие места Y сверены с изменениями>",
+            "- вывод: <что изменено / правки не требуются, потому что …>",
+            "",
+            "## Шаг 2 — Соизменение (правки по результату анализа)",
             "",
             "### Почему задача возникла (взаимосвязь)",
             "",
@@ -353,8 +417,10 @@ class Narushenie:
         lines += algo_blok(self.algoritmy)
         lines += ["", "### Как выполнить", "", self.kak, "",
                   "_Задача создана автоматически воркфлоу "
-                  "«Взаимосвязи файлов» (file-dependencies.yml) и закроется "
-                  "самостоятельно, когда взаимосвязь будет восстановлена._"]
+                  "«Взаимосвязи файлов» (file-dependencies.yml). Закроется "
+                  "самостоятельно, когда взаимосвязь будет восстановлена "
+                  "И протокол анализа опубликован комментарием с маркером "
+                  f"`skynet-dep-анализ:{self.key}`._"]
         return "\n".join(lines)[:GITHUB_LIMIT]
 
 
@@ -363,6 +429,15 @@ def git(root: pathlib.Path, *args: str) -> str:
     r = subprocess.run(["git", "-c", "core.quotepath=false", "-C", str(root), *args],
                        capture_output=True, text=True, timeout=120)
     return r.stdout if r.returncode == 0 else ""
+
+
+def chto_izmenilos(root: pathlib.Path, put: str, top: int = 5) -> list[str]:
+    """Коммиты, изменившие путь (свежие сверху) — факты «что изменилось
+    в X» для Шага 1 задач (анализ прежде соизменения, директива
+    2026-12-08): исполнитель видит, ЧТО именно менялось, и анализирует
+    затронутые взаимосвязи, вместо выравнивания дат вслепую."""
+    vyvod = git(root, "log", "--format=%h %ad %s", "--date=short", "--", put)
+    return [s.strip() for s in vyvod.splitlines() if s.strip()][:top]
 
 
 # ─────────────────────────── R10: переименования ───────────────────────────
@@ -929,6 +1004,20 @@ def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
     osh = check_cards_oshibki(root)
     ochibok = sum(osh.get(z, 0) for z in zony)
     ustarevshie = ustarevshie_kartochki(root, sh)
+    # факты «что изменилось» (Шаг 1 — анализ прежде соизменения): коммиты
+    # шаблона — исполнитель анализирует их диффы, а не равняет даты волной
+    komity = chto_izmenilos(root, sh)
+    analiz = [f"изменения `{sh}` — последние коммиты (дифф каждого: "
+              f"`git diff <хэш>^ -- '{sh}'`):"]
+    if komity:
+        analiz += [f"- {k}" for k in komity]
+    else:
+        analiz.append("- коммитов нет (файл не запушен) — анализ по локальному диффу")
+    analiz.append(
+        f"взаимосвязь: в карточках зон "
+        f"{', '.join(f'`{z}`' for z in zony)} структура обязана следовать "
+        f"шаблону; карточек, не обновлявшихся после его изменения: "
+        f"**{len(ustarevshie)}**")
     if diff:
         prichina = (f"Изменён `{sh}` (правило R7): карточки зон "
                     f"{', '.join(f'`{z}`' for z in zony)} обязаны "
@@ -962,9 +1051,10 @@ def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
         kak="Изменение шаблона обязывает все карточки типа следовать новой "
             "структуре. Проверьте прогон CI «Карточки — соответствие "
             "шаблонам» и правьте карточки зоны; подтверждение пересмотра "
-            "карточки — её соизменение (дата файла не старее даты шаблона).",
+            "карточки — её соизменение (дата файла не старее даты шаблона)",
         vazhnost="средняя",
-        algoritmy=["00_единый_алгоритм.md"])
+        algoritmy=["00_единый_алгоритм.md"],
+        analiz=analiz)
 
 
 def pravilo_shablon(root: pathlib.Path, izmenennye: set) -> list:
@@ -1121,7 +1211,7 @@ def pravilo_skripty(root: pathlib.Path, izmenennye: set,
 
 # ─────────────────── R11: шаблон → скрипты-потребители ───────────────────
 
-def shablon_skripty_narushenie(sh: str, starye: list[str],
+def shablon_skripty_narushenie(root: pathlib.Path, sh: str, starye: list[str],
                                daty: dict[str, str]) -> Narushenie:
     """Задача R11: шаблон изменён, а скрипты-потребители не пересмотрены."""
     starye_str = []
@@ -1129,6 +1219,17 @@ def shablon_skripty_narushenie(sh: str, starye: list[str],
         d = daty.get(skr, "нет коммитов")
         poc = SKRIPTY_SHABLONOV[skr][1]
         starye_str.append(f"`{skr}` ({d}) — {poc}")
+    # факты «что изменилось» (Шаг 1 — анализ прежде соизменения)
+    komity = chto_izmenilos(root, sh)
+    analiz = [f"изменения шаблона `{sh}` — последние коммиты (что именно "
+              f"менялось — дифф каждого):"]
+    if komity:
+        analiz += [f"- {k}" for k in komity]
+    else:
+        analiz.append("- коммитов нет (файл не запушен) — анализ по локальному диффу")
+    analiz += ["что зашито в каждом скрипте-потребителе (карта "
+               "SKRIPTY_SHABLONOV — сверить дифф шаблона с этими местами):"]
+    analiz += [f"- `{skr}` — {SKRIPTY_SHABLONOV[skr][1]}" for skr in starye]
     return Narushenie(
         key=f"shablon-skripty:{sh}",
         title=f"шаблон {pathlib.Path(sh).name} изменён — пересмотреть "
@@ -1158,7 +1259,8 @@ def shablon_skripty_narushenie(sh: str, starye: list[str],
             "зашито»), обновить их под новую структуру; изменение скрипта "
             "потребует пересмотра запускающих его воркфлоу (правило R12).",
         vazhnost="высокая",
-        algoritmy=["00_единый_алгоритм.md"])
+        algoritmy=["00_единый_алгоритм.md"],
+        analiz=analiz)
 
 
 def pravilo_shablon_skripty(root: pathlib.Path, izmenennye: set) -> list:
@@ -1172,13 +1274,13 @@ def pravilo_shablon_skripty(root: pathlib.Path, izmenennye: set) -> list:
                   if skr not in izmenennye]
         if not starye:
             continue
-        n.append(shablon_skripty_narushenie(sh, starye, daty))
+        n.append(shablon_skripty_narushenie(root, sh, starye, daty))
     return n
 
 
 # ─────────────────── R12: скрипт → запускающие воркфлоу ───────────────────
 
-def vorkflou_narushenie(wf: str, skripty: list[str],
+def vorkflou_narushenie(root: pathlib.Path, wf: str, skripty: list[str],
                         daty: dict[str, str]) -> Narushenie:
     """Задача R12: скрипты новее запускающего их воркфлоу."""
     spisok = [f"`{skr}` ({daty.get(skr, 'нет коммитов')})"
@@ -1186,6 +1288,12 @@ def vorkflou_narushenie(wf: str, skripty: list[str],
     imena = [pathlib.Path(s).name for s in skripty]
     if len(imena) > 3:
         imena = imena[:3] + [f"и ещё {len(skripty) - 3}"]
+    # факты «что изменилось» (Шаг 1 — анализ прежде соизменения)
+    analiz = ["изменения каждого скрипта (свежие коммиты — сверить шаги, "
+              "аргументы и path-фильтры воркфлоу с диффами):"]
+    for skr in skripty:
+        for k in chto_izmenilos(root, skr, top=3):
+            analiz.append(f"- `{pathlib.Path(skr).name}`: {k}")
     return Narushenie(
         key=f"vorkflou:{wf}",
         title=f"скрипты новее воркфлоу — пересмотреть запуск "
@@ -1219,7 +1327,7 @@ def pravilo_skripty_vorkflou(root: pathlib.Path, izmenennye: set) -> list:
     for skr in sorted(izmenennye):
         for wf in sorted(upominaniya.get(skr, set()) - izmenennye):
             zatryonutye.setdefault(wf, []).append(skr)
-    return [vorkflou_narushenie(wf, skrs, daty)
+    return [vorkflou_narushenie(root, wf, skrs, daty)
             for wf, skrs in sorted(zatryonutye.items())]
 
 
@@ -1239,7 +1347,7 @@ def pravilo_svezhest_sostoyanie(root: pathlib.Path) -> list:
         starye = [skr for skr in SHABLON_SKRIPTY[sh]
                   if daty.get(skr, "") and daty[skr] < d_sh]
         if starye:
-            n.append(shablon_skripty_narushenie(sh, starye, daty))
+            n.append(shablon_skripty_narushenie(root, sh, starye, daty))
     # R12: скрипт → запускающие воркфлоу (обратная карта воркфлоу → скрипты)
     wf_na_skripty: dict[str, set[str]] = {}
     for skr, gde in wf_skripty(root).items():
@@ -1252,7 +1360,7 @@ def pravilo_svezhest_sostoyanie(root: pathlib.Path) -> list:
         noveye = [skr for skr in sorted(skripty)
                   if daty.get(skr, "") and daty[skr] > d_wf]
         if noveye:
-            n.append(vorkflou_narushenie(wf, noveye, daty))
+            n.append(vorkflou_narushenie(root, wf, noveye, daty))
     return n
 
 
@@ -1349,42 +1457,48 @@ def pravilo_skripty_sostoyanie(root: pathlib.Path) -> list:
 # ─────────────────── перепроверка открытых задач (закрытие) ───────────────────
 
 def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
-                 spiski_ok: bool | None) -> tuple[list[str], list[str]]:
-    """Ключи открытых задач: (решённые — закрыть, всё ещё нарушенные).
+                 spiski_ok: bool | None,
+                 protokoly: set[str] | None = None
+                 ) -> tuple[list[str], list[str], list[str]]:
+    """Ключи открытых задач: (решённые — закрыть, решённые-без-протокола —
+    напоминание, всё ещё нарушенные).
 
     Перепроверка построена на текущем состоянии базы, а не на дифе:
     задача закрывается, когда её взаимосвязь физически восстановлена
     (нет битых ссылок/несоответствий) — независимо от того, каким
-    коммитом это сделано."""
-    resheny, otkrytye_vse = [], []
+    коммитом это сделано.
+
+    Протокол анализа прежде соизменения (директива 2026-12-08; инцидент
+    «волна равных дат» c4382b571 — соизменение-заглушка с равными
+    датами закрывало задачи без анализа): восстановленной взаимосвязи
+    МАЛО — закрытие требует и опубликованного протокола анализа (маркер
+    skynet-dep-анализ:КЛЮЧ в комментарии задачи, передаётся через
+    --protokoly). Решённые без протокола остаются открытыми (второй
+    список; sync_dependency_issues.sh публикует напоминание). Без
+    протокола закрываются только задачи автоматического устранения
+    (spiski: — перегенерация списков воркфлоу update-lists.yml) и задачи
+    снятых правил (else-ветка)."""
+    protokoly = protokoly or set()
+    resheny, zhdyt_protokola, otkrytye_vse = [], [], []
     # подграфы для перепроверки считаем лениво (только если есть ключи)
     mat_keys = tech_keys = None
     osh_kesh: dict[str, int] | None = None        # кэш прогона check_cards
     for key in otkrytye:
         if key.startswith("md:"):
             # цель вернулась на старый путь или ссылок больше нет — восстановлено
-            if key[3:] not in after.md_links \
-                    or (after.root / key[3:]).exists():
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = (key[3:] not in after.md_links
+                    or (after.root / key[3:]).exists())
         elif key.startswith("id:"):
             k = key[3:]
             if mat_keys is None:
                 mat_keys = after.material_stems()
                 tech_keys = after.tech_stems()
             # ссылок на ключ нет ИЛИ ключ снова резолвится карточкой
-            if k not in after.id_refs or k in after.by_id \
-                    or k in mat_keys or k in tech_keys:
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = (k not in after.id_refs or k in after.by_id
+                    or k in mat_keys or k in tech_keys)
         elif key.startswith("bom:"):
             treb, _ = bom_problemy(after, key[4:])
-            if not treb:
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = not treb
         elif key.startswith("shablon:"):
             # R7: закрытие = нет ошибок check_cards И нет карточек старее
             # шаблона (протокол дат: соответствие каждой карточки
@@ -1392,25 +1506,20 @@ def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
             sh = key[8:]
             zony = TEMPLATY_ZONY.get(sh, ())
             if not zony:
-                resheny.append(key)
-                continue
-            if osh_kesh is None:
-                osh_kesh = check_cards_oshibki(root)
-            ochibok = sum(osh_kesh.get(z, 0) for z in zony)
-            if not ochibok and not ustarevshie_kartochki(root, sh):
-                resheny.append(key)
+                vost = True
             else:
-                otkrytye_vse.append(key)
+                if osh_kesh is None:
+                    osh_kesh = check_cards_oshibki(root)
+                ochibok = sum(osh_kesh.get(z, 0) for z in zony)
+                vost = not ochibok and not ustarevshie_kartochki(root, sh)
         elif key.startswith("shablon-skripty:"):
             # R11: закрытие = все скрипты-потребители шаблона не старее его
             sh = key[len("shablon-skripty:"):]
             daty = daty_failov(root)
             d_sh = daty.get(sh, "")
             potreb = SHABLON_SKRIPTY.get(sh, [])
-            if d_sh and all(daty.get(skr, "") >= d_sh for skr in potreb):
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = bool(d_sh) and all(daty.get(skr, "") >= d_sh
+                                      for skr in potreb)
         elif key.startswith("vorkflou:"):
             # R12: закрытие = все запускаемые скрипты не новее воркфлоу
             # (воркфлоу удалён из дерева — задач больше нет)
@@ -1423,34 +1532,33 @@ def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
             d_wf = daty.get(wf_key, "")
             noveye = sorted(skr for skr in wf_na_skripty.get(wf_key, ())
                             if d_wf and daty.get(skr, "") > d_wf)
-            if not noveye:
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = not noveye
         elif key.startswith("skript:"):
             rel = key[7:]
             upom = wf_skripty(root)
-            if rel not in upom or (root / rel).exists():
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = rel not in upom or (root / rel).exists()
         elif key.startswith("spiski:"):
-            if spiski_ok:
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = bool(spiski_ok)
         elif key == "skripty:requirements":
             vse = skripty_importy(list((root / "scripts").glob("*.py")))
             req = requirements(root)
-            if not {i for i in vse
-                    if i.lower() not in req and i.lower() != "yaml"}:
-                resheny.append(key)
-            else:
-                otkrytye_vse.append(key)
+            vost = not {i for i in vse
+                        if i.lower() not in req and i.lower() != "yaml"}
         else:
             # неизвестное правило — правило удалено/переименовано: закрыть честно
+            vost = True
+        if not vost:
+            otkrytye_vse.append(key)
+        elif key in protokoly or key.startswith("spiski:") or not \
+                key.startswith(("md:", "id:", "bom:", "shablon:",
+                               "shablon-skripty:", "vorkflou:",
+                               "skript:", "skripty:")):
             resheny.append(key)
-    return resheny, otkrytye_vse
+        else:
+            # восстановлено, но протокола анализа нет — задача ждёт
+            # (заглушка-волна равных дат её больше не закрывает)
+            zhdyt_protokola.append(key)
+    return resheny, zhdyt_protokola, otkrytye_vse
 
 
 # ═══════════════════════════ выгрузка задач ═══════════════════════════
@@ -1523,6 +1631,12 @@ def main() -> int:
                    help="карта взаимосвязей в stdout")
     ap.add_argument("--open-keys", metavar="FILE",
                    help="маркеры открытых задач (keys.txt/json)")
+    ap.add_argument("--protokoly", metavar="FILE",
+                   help="маркеры протоколов анализа "
+                        "(skynet-dep-анализ:КЛЮЧ, по одному в строке); "
+                        "решённая задача без протокола НЕ закрывается — "
+                        "остаётся открытой с напоминанием (директива "
+                        "2026-12-08: анализ прежде соизменения)")
     ap.add_argument("--out", metavar="DIR", help="каталог выгрузки задач")
     args = ap.parse_args()
 
@@ -1530,6 +1644,15 @@ def main() -> int:
     after = Baza(root)
     otkrytye = read_open_keys(pathlib.Path(args.open_keys)
                                if args.open_keys else None)
+    # протоколы анализа (маркеры skynet-dep-анализ:КЛЮЧ из комментариев
+    # задач — извлекает file-dependencies.yml); без них решённые задачи
+    # не закрываются (инцидент-заглушка «волна равных дат» c4382b571:
+    # равные даты закрыли задачи без содержательного анализа)
+    protokoly: set[str] = set()
+    if args.protokoly and pathlib.Path(args.protokoly).is_file():
+        protokoly = {ln.strip() for ln
+                     in pathlib.Path(args.protokoly).read_text(
+                         encoding="utf-8").splitlines() if ln.strip()}
 
     if args.graph:
         print(graph(after))
@@ -1604,10 +1727,14 @@ def main() -> int:
         dedup.setdefault(nv.key, nv)
     nar = sorted(dedup.values(), key=lambda x: x.key)
 
-    # перепроверка открытых задач: решённые — в отчёт на закрытие
+    # перепроверка открытых задач: решённые — в отчёт на закрытие;
+    # решённые-без-протокола — остаются открытыми с напоминанием
+    # (директива 2026-12-08: соизменение без анализа — заглушка)
     resheny: list[str] = []
+    zhdyt: list[str] = []
     if otkrytye:
-        resheny, _ = pereproverit(root, after, otkrytye, spiski_ok)
+        resheny, zhdyt, _ = pereproverit(root, after, otkrytye, spiski_ok,
+                                         protokoly)
         # задачи, которые всё ещё нарушены, но не пойманы текущим режимом
         # (например, id-задача в state-режиме), остаются открытыми — sync
         # не закрывает то, что не подтверждено перепроверкой
@@ -1621,6 +1748,10 @@ def main() -> int:
         (out / "keep_keys.json").write_text(
             json.dumps([k for k in otkrytye if k not in resheny],
                        ensure_ascii=False), encoding="utf-8")
+        # решённые-без-протокола: sync не закрывает и публикует напоминание
+        # «опубликуйте протокол анализа» (zhdyt_protokola.json)
+        (out / "zhdyt_protokola.json").write_text(
+            json.dumps(zhdyt, ensure_ascii=False), encoding="utf-8")
     else:
         for nv in nar:
             print(f"! [{nv.kategoriya}] {nv.title}  ({nv.key})")
@@ -1628,6 +1759,9 @@ def main() -> int:
             print("==> Нарушенных соизменений нет.")
         if resheny:
             print("==> Решены (закрыть):", ", ".join(resheny))
+        if zhdyt:
+            print("==> Восстановлены, но ЖДУТ протокола анализа "
+                  "(не закрываются):", ", ".join(zhdyt))
     return 0
 
 

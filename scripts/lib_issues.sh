@@ -5,8 +5,9 @@
 # тело обновилось, заголовок — нет).
 # lib_issues.sh — общие функции синхронизации issues базы знаний SkyNet.
 #
-# Потребители: sync_issue_trackers.sh (постоянные трекеры, issue-trackers.yml)
-# и sync_dependency_issues.sh (задачи взаимосвязей, file-dependencies.yml).
+# Потребители: sync_ediny_treker.sh (единый трекер — замена трекеров
+# 0–12, ediny-treker.yml) и sync_dependency_issues.sh (задачи взаимосвязей,
+# file-dependencies.yml; бывший sync_issue_trackers.sh удалён 2026-12-08).
 # Унификация: поиск issue по маркеру (затем по названию, затем по поиску
 # GitHub), создание/переоткрытие/обновление тела и метка даты-времени
 # последнего обновления — один и тот же блок в обоих скриптах.

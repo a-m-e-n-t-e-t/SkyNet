@@ -94,8 +94,8 @@
   python3 scripts/lint_backlog.py --json                # машинночитаемо
 
 Полный отчёт коммитит в main воркфлоу lint-backlog.yml; сводка (те же
-категории, топ файлов) — тело постоянного issue «Трекер 5 — Линт-долг»
-(scripts/issue_trackers.py, build_5). Маркер
+категории, топ файлов) — раздел «Трекер 5» единого трекера
+проблемы/единый_трекер.md (scripts/issue_trackers.py, build_5). Маркер
 <!-- lint-backlog:counts {...} --> в начале отчёта хранит счётчики
 прошлого прогона — отчёт и трекер показывают динамику (+новые/−исправлено).
 """
@@ -514,7 +514,7 @@ def full_report_md(data: dict) -> str:
         f"_Сгенерирован `scripts/lint_backlog.py` {data['дата']}; обновляется "
         "воркфлоу `lint-backlog.yml` (пуш карточек в main, ежедневно "
         "23:00 по Омску — UTC+6, вручную). Правила — `scripts/check_cards.py`; "
-        "сводка и приоритеты — issue «Трекер 5 — Линт-долг» (issue_trackers.py)._",
+        "сводка и приоритеты — раздел «Трекер 5» единого трекера проблемы/единый_трекер.md (issue_trackers.py)._",
         "",
     ]
     return "\n".join(golova) + "\n" + svodka_md(data) + "\n" + \
