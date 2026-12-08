@@ -1,4 +1,20 @@
 #!/usr/bin/env python3
+# 2026-12-08 (улучшения из анализа другого ИИ, запрос пользователя:
+#   «проанализируй работу другого ии по анализу репозитория скайнет
+#   и выполни то что необходимо по улучшению репозитория»; анализ —
+#   анализ/2026-12-08_анализ_аудита_другого_ии.md, проблемы П1/П2):
+#   П1 (двойное чтение файлов — подтверждено) — устранено: скан базы
+#   читает файл ОДИН раз, текст хранится в карточке (кэш «text»);
+#   parse_fm выделен из read_fm; collect_material_refs и md_links
+#   работают по кэшу (было: до трёх повторных read_text на карточку —
+#   рост времени CI на каждом запросе тел карточек);
+#   П2 (YAML-искажения типов — подтверждено) — защита: значения
+#   полей-ссылок (id, родитель, ref, технология, исследовательская_
+#   группа, элементы дочерние_части/модели_в_произведении/альтернативы/
+#   стандарты) обязаны быть строками; булево/число там — повреждение
+#   (инвариант: PyYAML молча делает on→True, 007→7); сверено сканом:
+#   0 нарушений на 2262 карточках, 610 легитимных булевых значений —
+#   все вне ссылочных полей (ии_перепроектирован.статус и др.).
 # 2026-12-08 (волна «соизменения не накапливаются», запрос пользователя:
 #   «проверь, мне кажется, что соизменения при работе с трекером 12
 #   не происходят, а накапливаются»): пересмотрен против
@@ -150,18 +166,75 @@ def load_fm_dupes(text: str):
     return data, loader.dup_keys
 
 
-def read_fm(path: pathlib.Path):
-    """front matter карточки; (None, причина) при повреждении.
+# ── защита от YAML-искажений типов (анализ другого ИИ 2026-12-07, П2;
+#    подтверждено кодом): PyYAML (YAML 1.1) молча превращает строковые
+#    значения в другие типы — on/off/yes/no → bool, 007 → 7 (восьмеричное),
+#    1.0 → float. ИИ-сессия, написавшая `id: on` или `ref: 007`, получает
+#    булево/число вместо строки — ссылки на карточку тихо ломаются
+#    (str(True)="True", str(7)="7" — стем не резолвится). Инвариант базы:
+#    ЗНАЧЕНИЯ ПОЛЕЙ-ССЫЛОК — ВСЕГДА СТРОКИ; числа и булевы легитимны
+#    только в свойствах (масса_kg, ии_перепроектирован.статус —
+#    сверено сканом 2026-12-08: 610 булевых значений базы — все в
+#    не-ссылочных полях, 0 не-строковых id). Нарушение — повреждение
+#    (как дубли ключей): файл попадает в broken, Трекер 0 показывает
+#    причину; чинится заключением значения в кавычки: id: "007".
+SSYLOCHNYE_KLYUCHI = {"id", "родитель", "ref", "технология",
+                      "исследовательская_группа"}
+SSYLOCHNYE_SPISKI = {"дочерние_части", "модели_в_произведении",
+                     "альтернативы", "стандарты"}
+
+
+def _iskazhenie_tipov(fm) -> str | None:
+    """YAML-искажение типа в полях-ссылках → причина повреждения; None — чисто."""
+    if not isinstance(fm, dict):
+        return None
+    id_ = fm.get("id")
+    if id_ is not None and not isinstance(id_, str):
+        return (f"YAML-искажение типа: id — {type(id_).__name__} {id_!r} "
+                "(PyYAML превратил строку в булево/число: id: on → True, "
+                "id: 007 → 7; строковые значения ссылок заключайте в кавычки)")
+
+    def walk(node, put: str) -> str | None:
+        if isinstance(node, dict):
+            for k, v in node.items():
+                sled = f"{put}.{k}" if put else str(k)
+                if isinstance(v, bool) and k in SSYLOCHNYE_KLYUCHI:
+                    return (f"YAML-искажение типа: {sled} — булево {v!r} "
+                            "(PyYAML: on/off/yes/no → bool; строковые значения "
+                            "ссылок заключайте в кавычки)")
+                if k in SSYLOCHNYE_SPISKI and isinstance(v, list):
+                    for j, el in enumerate(v):
+                        if isinstance(el, bool):
+                            return (f"YAML-искажение типа: {sled}[{j}] — булево "
+                                    f"{el!r} (PyYAML: on/off/yes/no → bool; "
+                                    "строковые значения ссылок заключайте в кавычки)")
+                r = walk(v, sled)
+                if r:
+                    return r
+        elif isinstance(node, list):
+            for i, el in enumerate(node):
+                r = walk(el, f"{put}[{i}]")
+                if r:
+                    return r
+        return None
+
+    return walk(fm, "")
+
+
+def parse_fm(text: str):
+    """front matter из ТЕКСТА файла; (None, причина) при повреждении.
+
+    Выделено из read_fm (2026-12-08, анализ другого ИИ П1 — двойное
+    чтение): скан базы читает файл один раз и передаёт текст сюда;
+    тело (кэш карточки «text») используется поиском ссылок без повторных
+    обращений к диску.
 
     Дубли YAML-ключей — повреждение (PyYAML молча берёт последнее
     вхождение, значения первых теряются — см. категорию I линт-долга):
     такие файлы попадают в broken и не индексируются, пока дубли
-    не устранены.
+    не устранены. YAML-искажения типов полей-ссылок — повреждение
+    (см. _iskazhenie_tipov выше).
     """
-    try:
-        text = path.read_text(encoding="utf-8")
-    except OSError as e:
-        return None, f"не читается: {e}"
     lines = text.splitlines()
     if not lines or lines[0].strip() != "---":
         return None, "нет «---» в первой строке"
@@ -177,10 +250,29 @@ def read_fm(path: pathlib.Path):
                     return None, (f"дубликат YAML-ключа — {spisok} (парсер молча "
                                   "берёт последнее вхождение, значения остальных "
                                   "теряются; категория I линт-долга)")
+                if fm is not None:
+                    iskazhenie = _iskazhenie_tipov(fm)
+                    if iskazhenie:
+                        return None, iskazhenie
                 return fm or {}, None
             except yaml.YAMLError as e:
                 return None, f"YAML не парсится: {str(e).splitlines()[0]}"
     return None, "нет закрывающего «---»"
+
+
+def read_fm(path: pathlib.Path):
+    """front matter карточки; (None, причина) при повреждении.
+
+    Обёртка parse_fm: читает файл и парсит его текст. Внутри скана базы
+    (Baza) текст читается один раз и хранится в карточке (кэш «text»,
+    анализ другого ИИ П1); этот вход — для точечных чтений (трекеры,
+    списки).
+    """
+    try:
+        text = path.read_text(encoding="utf-8")
+    except OSError as e:
+        return None, f"не читается: {e}"
+    return parse_fm(text)
 
 
 def find_minmaxnominal(node, prefix=""):
@@ -229,7 +321,17 @@ class Baza:
                 # вырождается в отсечение сводных списков _*.md
                 if p.name.startswith("_") and p.name != "_index.md":
                     continue                                   # сводные списки
-                fm, err = read_fm(p)
+                try:
+                    text = p.read_text(encoding="utf-8")
+                except OSError as e:
+                    self.broken.append((p.relative_to(root).as_posix(),
+                                         f"не читается: {e}"))
+                    continue
+                # файл читается ОДИН раз (анализ другого ИИ 2026-12-07, П1 —
+                # двойное чтение): front matter и тело (кэш «text») — из
+                # одного чтения; поиск ссылок (collect_material_refs,
+                # md_links) работает по кэшу, без обращений к диску
+                fm, err = parse_fm(text)
                 if fm is None:
                     self.broken.append((p.relative_to(root).as_posix(), err))
                     continue
@@ -241,6 +343,7 @@ class Baza:
                     "fm": fm,
                     "id": mid if mid and mid != "None" else "",
                     "тип": str(fm.get("тип") or ""),
+                    "text": text,
                 })
         # индексы
         self.by_rel = {c["rel"]: c for c in self.cards}
@@ -326,7 +429,9 @@ class Baza:
                 sm.walk_struct_refs(c["fm"], "", struct)
                 for r in struct:
                     add(r["ref"], c["rel"])
-                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                # кэш «text» — файл уже прочитан сканом (П1); повторных
+                # чтений с диска нет
+                for m in sm.REF_RE.findall(c["text"].lower()):
                     add(m, c["rel"])
         for zone in ("реальные данные/технологии", "работа и и/технологии",
                      "реальные данные/материалы", "работа и и/материалы"):
@@ -336,7 +441,7 @@ class Baza:
                 for r in struct:
                     add(r["ref"], c["rel"])
                 own = str((c["fm"] or {}).get("id") or "")
-                for m in sm.REF_RE.findall(c["path"].read_text(encoding="utf-8").lower()):
+                for m in sm.REF_RE.findall(c["text"].lower()):
                     if sm.ref_to_stem(m) != sm.ref_to_stem(own):
                         add(m, c["rel"])
         return refs
@@ -360,11 +465,9 @@ class Baza:
             self._md_links = {}
             RE_MD = re.compile(r"\]\(([^)#\s]+?\.md)\)")
             for c in self.cards:
-                try:
-                    txt = c["path"].read_text(encoding="utf-8", errors="replace")
-                except OSError:
-                    continue
-                for m in RE_MD.finditer(txt):
+                # кэш «text» — файл уже прочитан сканом (П1, без повторных
+                # чтений с диска); ошибки чтения невозможны (скан отсеял)
+                for m in RE_MD.finditer(c["text"]):
                     t = m.group(1)
                     if t.lower().startswith(("http://", "https://", "/")):
                         continue
