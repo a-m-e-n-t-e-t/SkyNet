@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-08 01:27:25 UTC
+> **Метка генерации:** 2026-12-08 02:06:17 UTC
 
 ## Сводка
 
@@ -651,82 +651,26 @@
 
 ## Полнота состава (v11.1, доп. 2026-12-06) — очередь сверки с источником
 
-Изделий с декомпозицией без поля: **76** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **32** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
+Изделий с декомпозицией без поля: **20** (приоритет — изделия с публичными teardown/спецификациями); сверены только по материалам (охват «материалы» или без поля — редакция до 2026-12-06): **32** — пересверка по текущей редакции (материалы и технологии, от перечня источника).
 
-- `izdelie_3d_sic-mikropillarnyi_tritii-betavoltaik` — `реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md`
-- `izdelie_4h-sic_betavoltaik` — `реальные данные/изделия/4h-sic_betavoltaik.md`
-- `izdelie_aesa_radar` — `реальные данные/изделия/aesa_radar.md`
-- `izdelie_alyuminievo-vozdushnye_toplivnye_elementy` — `реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
-- `izdelie_betavoltaiki` — `реальные данные/изделия/betavoltaiki.md`
-- `izdelie_bldc_enkoder` — `реальные данные/изделия/bldc_enkoder.md`
 - `izdelie_brainchip_akida_2` — `реальные данные/изделия/brainchip_akida_2.md`
-- `izdelie_coilgun` — `реальные данные/изделия/coilgun.md`
-- `izdelie_cw-lazer` — `реальные данные/изделия/cw-lazer.md`
-- `izdelie_dea` — `реальные данные/изделия/dea.md`
-- `izdelie_dielektricheskie_elastomernye_datchiki` — `реальные данные/изделия/dielektricheskie_elastomernye_datchiki.md`
-- `izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist` — `реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md`
-- `izdelie_elastomernyh_dempferah` — `реальные данные/изделия/elastomernyh_dempferah.md`
-- `izdelie_emi-generator` — `реальные данные/изделия/emi-generator.md`
-- `izdelie_eo_ir_kamera` — `реальные данные/изделия/eo_ir_kamera.md`
-- `izdelie_ferritovye_klinya_na_kabelyah_sensorov` — `реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md`
 - `izdelie_flir_lwir_2` — `реальные данные/изделия/flir_lwir_2.md`
-- `izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — `реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md`
-- `izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii` — `реальные данные/изделия/gidrostaticheskie_gazovye_podshipniki_na_gelii.md`
 - `izdelie_gr801_noel-v_risc-v` — `реальные данные/изделия/gr801_noel-v_risc-v.md`
 - `izdelie_granatomet_m320` — `реальные данные/изделия/granatomet_m320.md`
 - `izdelie_ibm_northpole` — `реальные данные/изделия/ibm_northpole.md`
-- `izdelie_induktivnyi_nakopitel` — `реальные данные/изделия/induktivnyi_nakopitel.md`
 - `izdelie_intel_loihi_2` — `реальные данные/изделия/intel_loihi_2.md`
 - `izdelie_ipg_yls-eco` — `реальные данные/изделия/ipg_yls-eco.md`
-- `izdelie_ipmc` — `реальные данные/изделия/ipmc.md`
 - `izdelie_kaskadnyi_stirling-kriokuler` — `реальные данные/изделия/kaskadnyi_stirling-kriokuler.md`
-- `izdelie_kompensatory` — `реальные данные/изделия/kompensatory.md`
 - `izdelie_lidar` — `реальные данные/изделия/lidar.md`
-- `izdelie_litii-tionilhloridnye_batarei` — `реальные данные/изделия/litii-tionilhloridnye_batarei.md`
-- `izdelie_lt-sofc` — `реальные данные/изделия/lt-sofc.md`
 - `izdelie_lwir_boson_1024` — `реальные данные/изделия/lwir_boson_1024.md`
-- `izdelie_marx_generator` — `реальные данные/изделия/marx_generator.md`
 - `izdelie_mednyi_provod` — `реальные данные/изделия/mednyi_provod.md`
-- `izdelie_memristornye_matritsy` — `реальные данные/изделия/memristornye_matritsy.md`
 - `izdelie_mems-imu` — `реальные данные/изделия/mems-imu.md`
 - `izdelie_mems-mikrofonov` — `реальные данные/изделия/mems-mikrofonov.md`
-- `izdelie_mikroreaktor_deleniya` — `реальные данные/изделия/mikroreaktor_deleniya.md`
 - `izdelie_minigun_m134` — `реальные данные/изделия/minigun_m134.md`
-- `izdelie_mptm` — `реальные данные/изделия/mptm.md`
 - `izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom` — `реальные данные/изделия/multispektralnye_cmos-matritsy_s_ik-diapazonom.md`
-- `izdelie_mwir_2` — `реальные данные/изделия/mwir_2.md`
-- `izdelie_ni-63_betavoltaik_4h-sic` — `реальные данные/изделия/ni-63_betavoltaik_4h-sic.md`
-- `izdelie_obd-ii` — `реальные данные/изделия/obd-ii.md`
-- `izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` — `реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md`
-- `izdelie_optovolokonnaya_shina` — `реальные данные/изделия/optovolokonnaya_shina.md`
-- `izdelie_pcm` — `реальные данные/изделия/pcm.md`
-- `izdelie_perovskite_tandem` — `реальные данные/изделия/perovskite_tandem.md`
-- `izdelie_pezo-mems` — `реальные данные/изделия/pezo-mems.md`
-- `izdelie_pezo-sensor` — `реальные данные/изделия/pezo-sensor.md`
-- `izdelie_pezoelektricheskie_mems` — `реальные данные/изделия/pezoelektricheskie_mems.md`
-- `izdelie_pezoelektricheskii_gromkogovoritel` — `реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md`
-- `izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami` — `реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md`
-- `izdelie_pmut` — `реальные данные/изделия/pmut.md`
-- `izdelie_polyimide_fpc` — `реальные данные/изделия/polyimide_fpc.md`
-- `izdelie_poristyi_gazovyi_podshipnik_iz_sic` — `реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md`
-- `izdelie_quantum_cascade_laser` — `реальные данные/изделия/quantum_cascade_laser.md`
-- `izdelie_reversivnye_pelte` — `реальные данные/изделия/reversivnye_pelte.md`
 - `izdelie_sensora_volnovogo_fronta` — `реальные данные/изделия/sensora_volnovogo_fronta.md`
-- `izdelie_sot-mram` — `реальные данные/изделия/sot-mram.md`
-- `izdelie_svintsovo-kislotnye_akb` — `реальные данные/изделия/svintsovo-kislotnye_akb.md`
-- `izdelie_svobodnoporshnevoi_stirling` — `реальные данные/изделия/svobodnoporshnevoi_stirling.md`
-- `izdelie_tcp` — `реальные данные/изделия/tcp.md`
-- `izdelie_termoelektricheskii_postoyannyi_magnit` — `реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md`
-- `izdelie_termomoduli_pelte` — `реальные данные/изделия/termomoduli_pelte.md`
-- `izdelie_tpv` — `реальные данные/изделия/tpv.md`
-- `izdelie_tpv-lenty` — `реальные данные/изделия/tpv-lenty.md`
-- `izdelie_tsa` — `реальные данные/изделия/tsa.md`
-- `izdelie_tverdotelnye_akkumulyatory` — `реальные данные/изделия/tverdotelnye_akkumulyatory.md`
 - `izdelie_tverdotelnyi_mmwave_radar` — `реальные данные/изделия/tverdotelnyi_mmwave_radar.md`
-- `izdelie_ultrakorotkoimpulsnye_lazery` — `реальные данные/изделия/ultrakorotkoimpulsnye_lazery.md`
 - `izdelie_usb-c` — `реальные данные/изделия/usb-c.md`
-- `izdelie_vodorodnye_toplivnye_elementy` — `реальные данные/изделия/vodorodnye_toplivnye_elementy.md`
-- `izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik` — `реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md`
 - `izdelie_zeno_power_am-241` — `реальные данные/изделия/zeno_power_am-241.md`
 - `izdelie_zubchataya_mufta` — `реальные данные/изделия/zubchataya_mufta.md`
 
