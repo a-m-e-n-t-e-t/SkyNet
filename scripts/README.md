@@ -67,7 +67,7 @@ cascade_invalidate — в едином трекере `ediny_treker.py`; дет�
 | `migrate_chem_numeric_v103.py` | химстойкость: текст → числа 0–5 (v10.2 → v10.3) | 2026-12-02 |
 | `migrate_ploskie_izdeliya.py` | уплощение зон изделий (`<изделие>_часть_<имя>.md` в корне зоны) | 2026-12-04 |
 | `decompose_fix.py`, `decompose_new_parts.py`, `decomposition_audit.py`, `decomposition_budgets.py`, `make_tech_cards.py` | декомпозиция и техкарты под СТАРУЮ структуру `подсистема/изделие/часть/_index.md` (до уплощения) | 2026-12-01 |
-| `s5_polnota_sverki_partiya1–4,6–8.py`, `s5_polnota_sostavnye_partiya5.py`, `s5_nedelimye_komponenty.py` | стадия С5 — сверка полноты состава (материалы и технологии, от перечня источника) партиями 1–8 (PR #3352–#3357) | 2026-12-06 |
+| `s5_polnota_sverki_partiya1–4,6–8.py`, `s5_polnota_sverki_partiya9.py`, `s5_polnota_sostavnye_partiya5.py`, `s5_nedelimye_komponenty.py` | стадия С5 — сверка полноты состава (материалы и технологии, от перечня источника) партиями 1–9 (партии 1–8 — PR #3352–#3357; партия 9 — 2026-12-07, de6ec9326: stm32, flir_boson_640, nvidia_jetson_orin_nano) | 2026-12-06/07 |
 
 Данные миграций: `cas_mapping_1..4.json` — таблицы «материал → CAS» (внешних
 ссылок нет; значения уже внесены в карточки; хранятся как источник данных).
@@ -90,5 +90,7 @@ cascade_invalidate — в едином трекере `ediny_treker.py`; дет�
 4. Скрипты друг друга запускают процессом только через документированные CLI
    (`dependency_map.py → generate_lists.py --check`); логика — импортом.
 
-_Состав на 2026-12-08: 39 py (16 живых, 23 исторических), 6 sh, 4 json,
+_Состав на 2026-12-08 (пересчитан фактическим ls — партия 9 была пропущена
+в таблице выше, счётчик sh был завышен): 40 py (16 живых, 24 исторических),
+5 sh, 4 json,
 `requirements.txt`, composite action `python-setup`._
