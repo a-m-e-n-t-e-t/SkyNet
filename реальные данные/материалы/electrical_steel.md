@@ -81,7 +81,7 @@ cas: null   # электротехническая сталь Fe-Si (сплав)
     применение: 'якоря и статоры электродвигателей, генераторов, синхронных компенсаторов'
 исследовательская_группа: null
 стандарты:
-  - ASTM A677 (M-19, non-oriented fully processed electrical steel)
+  - ASTM A677  # M-19, non-oriented fully processed electrical steel
   - IEC 60404
 метаданные:
   версия_схемы: 10.3

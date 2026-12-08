@@ -7,7 +7,7 @@ id: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
 подсистема: приводная_система
 подтип: вал
 стандарты:
-- ASTM A240 (AISI 304)
+- ASTM A240  # AISI 304
 исследовательская_группа: null
 родитель: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 дочерние_части: []

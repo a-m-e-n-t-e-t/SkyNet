@@ -7,7 +7,7 @@ id: izdelie_bearing_steel_52100
 подсистема: компоненты
 исследовательская_группа: null
 стандарты:
-  - ASTM A295 (high-carbon bearing quality steel)
+  - ASTM A295  # high-carbon bearing quality steel
   - ISO 683-17
   - ГОСТ 801-78
 дополнительные:
