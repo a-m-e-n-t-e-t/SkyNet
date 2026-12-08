@@ -65,7 +65,6 @@
 | `scripts/validate_templates.py` | валидация папки `шаблоны/` | после изменения шаблонов |
 | `scripts/sync_materials.py` | заглушки материалов; `--check` — отчёт | перед списками (встроен в CI) |
 | `scripts/generate_lists.py` | 13 списков + сводный реестр; `--check` — CI-сверка | после коммита карточек (встроен в CI) |
-| `scripts/pre-commit-hook.py` | валидация карточек развёрнутой базы | перед коммитом карточек |
 
 Полная классификация скриптов — [`scripts/README.md`](../scripts/README.md).
 
