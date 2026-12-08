@@ -16,6 +16,9 @@ id: часть_mikroreaktor_deleniya_control_rods
   - часть: часть_mikroreaktor_deleniya_control_rods
     материал: 12069-32-8
     доля_массы: 0.55
+  - часть: часть_mikroreaktor_deleniya_control_rods
+    материал: ss_316l
+    доля_массы: 0.45
 
 scaling_type: количественный
 соединители: []

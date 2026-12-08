@@ -116,9 +116,10 @@ id: izdelie_mikroreaktor_deleniya
   источники_частей:
   - часть_mikroreaktor_deleniya_moderator
 - материал: ss_316l
-  суммарная_доля_массы: 0.28
+  суммарная_доля_массы: 0.285
   источники_частей:
   - часть_mikroreaktor_deleniya_heat_exchanger
+  - часть_mikroreaktor_deleniya_control_rods
   - часть_mikroreaktor_deleniya_vessel
 - материал: 12069-32-8
   суммарная_доля_массы: 0.012
