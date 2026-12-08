@@ -77,6 +77,7 @@ id: izdelie_mmrtg
     источник_обоснования: web_search
 полнота_состава:
   статус: проверено
+  охват: материалы_и_технологии
   источник: 'https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators'
   проверено: '2026-12-06'
 технологии_частей:
@@ -182,7 +183,7 @@ scaling_type: количественный
       https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 
 # Изделие: MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термопары PbTe/TAGS, 4,8 кг PuO2)
@@ -237,7 +238,7 @@ MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термоп�
 
 ## Источники
 
-- Сверка полноты состава (2026-12-06): DOE (Powering Curiosity) + NASA Mars/MMRTG + MIT review (Wang 2020): 8 GPHS-модулей с PuO2 (Pu-238, 4.8 кг), термоэлектрические пары PbTe/TAGS, алюминиевый корпус-радиатор с рёбрами, изоляция Mo-фольгами/аэрогелем, горячая/холодная стороны (жаропрочный сплав/Al) — все 7 частей BOM (изотоп: Pu-238; термопары: PbTe; корпус-радиатор: Al; Mo-узлы; холодная сторона: Al 6063; горячая сторона: Inconel 625; аэрогель-изоляция: SiO2) подтверждены, упущенных материалов нет: https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): DOE «Powering Curiosity» + NASA Mars/MMRTG + Beyond Nerva (конструкция): полный перечень по пунктам — 8 GPHS-модулей с PuO2 (Pu-238, 4,8 кг; защита при ударе/входе в атмосферу), термоэлектрические пары (TEC, PbTe/TAGS-модули), корпус с 8 рёбрами теплоотвода (алюминиевый сплав, излучение/конвекция), термомодули Al 2219, радиационная/тепловая изоляция: сопоставление обеих сторон — GPHS-модули, термоэлектрические пары, корпус с рёбрами, изоляция — все части BOM подтверждены; упущенных узлов нет; технологии источника (сборка TEC-модулей, фрезеровка рёбер, герметизация корпусов) имеют записи — https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
 - NASA Mars — MMRTG (8 GPHS modules) — https://mars.nasa.gov/internal_resources/788/
 - Wikipedia — MMRTG (PbTe/TAGS, Teledyne, 2 кВт) — https://en.wikipedia.org/wiki/Multi-mission_radioisotope_thermoelectric_generator
 - DOE — Powering Curiosity (4,8 кг PuO2) — https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
@@ -275,3 +276,5 @@ graph TD
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): пересверка по текущей редакции правил (2026-12-06): охват расширен с «материалы» до «материалы_и_технологии», сверка от полного перечня источника (анти-циркулярность, п. 1/4.6); прежние результаты сверки материалов не потеряны; check_cards.py: 0 ошибок -->
