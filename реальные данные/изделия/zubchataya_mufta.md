@@ -132,6 +132,11 @@ scaling_type: количественный
 наследуемые: {}
 дополнительные:
   цена_usd: null
+полнота_состава:
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'https://www.rexnord.com/products-services/process-motion-control/couplings/coupling-parts-kits/gear-coupling-parts-kits'
+  проверено: '2026-12-08'
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -147,6 +152,8 @@ scaling_type: количественный
   создано: '2026-11-03'
   обновлено: '2026-11-29'
 ---
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): сверка полноты состава от перечня Rexnord Falk Lifelign (hubs, sleeves, seals, gaskets, fastener kits): все 4 части подтверждены; seals+gaskets — одна часть «уплотнение» (осознанное решение, один kit поставщика); упущенных частей нет. check_cards.py: 0 ошибок -->
 
 # Изделие: Зубчатая муфта класса Falk Lifelign (Rexnord)
 
@@ -193,6 +200,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника): Rexnord — Gear Coupling Parts & Kits для Falk Lifelign, полный перечень источника: валовые втулки с наружными зубьями (shaft hubs; гибкие и жёсткие исполнения flexible/rigid hubs), обоймы с внутренними зубьями (sleeves), уплотнения (seals), прокладки (gaskets), комплекты крепежа (fastener kits: крепёж, гайки, стопорные шайбы): сопоставление в обе стороны — все 4 части BOM подтверждены (валовые втулки → втулки; обоймы → обойма; уплотнения → уплотнение; крепёж/гайки/шайбы → крепёж); ОСОЗНАННОЕ РЕШЕНИЕ: seals и gaskets источника покрыты одной частью «уплотнение» (комплект эластомерных уплотнителей: кольца + прокладки — один класс материалов FKM/силикон, одна функция герметизации; Rexnord поставляет их одним seal & gasket kit); материалы: источник не указывает (поковки с механообработкой базы — Ст3/1045 — не противоречат зубчатым муфтам промышленного класса); технологии источником не описаны — записи базы (фрезерование ЧПУ, горячая штамповка/поковка, хонингование plateau) не противоречат производству зубчатых муфт: https://www.rexnord.com/products-services/process-motion-control/couplings/coupling-parts-kits/gear-coupling-parts-kits
 - Rexnord — Gear Coupling Parts & Kits (hubs, sleeves, seals, gaskets, fastener kits) — https://www.rexnord.com/products-services/process-motion-control/couplings/coupling-parts-kits/gear-coupling-parts-kits
 - Regal Rexnord — Falk Lifelign Gear Couplings (трёхкоронные зубья) — https://www.regalrexnord.com/products/couplings/gear-couplings-overview
 

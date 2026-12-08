@@ -17,6 +17,7 @@ id: izdelie_lidar
 - часть_lidar_os1_priemnik_spad
 - часть_lidar_os1_plata_upravleniya
 - часть_lidar_os1_korpus
+- часть_lidar_os1_modul_pelte
 - часть_lidar_os1_montazhnaya_kryshka
 - часть_lidar_os1_razemy
 материалы_частей:
@@ -44,6 +45,14 @@ id: izdelie_lidar
     вариант_id: si-monokristallicheskaia-plastina
     обоснование_выбора: основной вариант материала si
     источник_обоснования: web_search
+- часть: часть_lidar_os1_modul_pelte
+  материал: 1304-82-1
+  форма: термоэлектрические пеллеты
+  доля_массы: 0.03
+  оптимальная_структура:
+    вариант_id: bi2te3-poli-kristallichesnyi
+    обоснование_выбора: основной вариант материала 1304-82-1
+    источник_обоснования: web_search
 - часть: часть_lidar_os1_plata_upravleniya
   материал: fr4
   форма: многослойные печатные платы
@@ -57,7 +66,7 @@ id: izdelie_lidar
 - часть: часть_lidar_os1_korpus
   материал: al_6061-t6
   форма: фрезерованные корпусные детали
-  доля_массы: 0.26
+  доля_массы: 0.23
   оптимальная_структура:
     вариант_id: al6061-t6-polikristallichnnyi
     обоснование_выбора: основной вариант материала al_6061-t6
@@ -105,6 +114,14 @@ scaling_type: количественный
 - часть: часть_lidar_os1_vrashchayushiysya_skaniyushchiy_uzel
   технология: frezervanie_chpu
   доля_использования: 1.0
+- часть: часть_lidar_os1_modul_pelte
+  технология: payka_silovyh_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 1304-82-1
+    роль: паяные термоэлектрические пеллеты
+  - материал: 1344-28-1
+    роль: керамические пластины пакета
 - часть: часть_lidar_os1_lazernyi_peredatchik
   технология: mocvd_epitaksiya
   доля_использования: 1.0
@@ -166,6 +183,11 @@ scaling_type: количественный
   - материал: 32131-17-2
     роль: изоляторы разъёмов
 наследуемые_материалы:
+- материал: 1304-82-1
+  форма: термоэлектрические пеллеты
+  суммарная_доля_массы: 0.03
+  источники_частей:
+  - часть_lidar_os1_modul_pelte
 - материал: al_6061-t6
   форма: точёные корпусные детали
   суммарная_доля_массы: 0.19
@@ -188,7 +210,7 @@ scaling_type: количественный
   - часть_lidar_os1_plata_upravleniya
 - материал: al_6061-t6
   форма: фрезерованные корпусные детали
-  суммарная_доля_массы: 0.26
+  суммарная_доля_массы: 0.23
   источники_частей:
   - часть_lidar_os1_korpus
 - материал: al_6061-t6
@@ -237,6 +259,11 @@ scaling_type: количественный
   - часть_lidar_core (905 nm laser + APD array — критическая зависимость от Velodyne/Ouster
     поставок)
   - часть_lidar_housing (aluminum + anodizing MIL-A-8625 — стандартное производство)
+полнота_состава:
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor'
+  проверено: '2026-12-08'
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -253,6 +280,8 @@ scaling_type: количественный
   создано: '2026-11-03'
   обновлено: 2026-11-30
 ---
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): сверка полноты состава от перечня источника (TechInsights teardown, архив) — упущенная часть «модуль Пельтье» добавлена (новая карточка части + записи материалы_частей/наследуемые_материалы/технологии_частей; доля корпуса 0.26 → 0.23); статус полнота_состава = проверено, охват материалы_и_технологии; check_cards.py: 0 ошибок -->
 
 # Изделие: Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарная камера; типовой представитель класса «LIDAR» по условию чанка
 
@@ -309,6 +338,7 @@ Ouster OS-1 (OS1-64) — цифровая вращающаяся лидарна�
 
 ## Источники
 
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника): TechInsights teardown Ouster OS1-64 (Electronics360, архивная копия): полный перечень источника — электроника трёх плат (SoC Xilinx dual-core ARM Cortex-A9/Zynq, FPGA Xilinx Artix-7, DDR3L SDRAM 512 МБ Micron ×2, NAND MLC 8 ГБ Micron, NOR flash 16 МБ Macronix, EEPROM 2 КБ Microchip, АЦП Maxim 12-бит, Ethernet-трансивер Marvell, CMOS MEMS осциллятор 125 МГц Microchip, приёмопередатчик Nexperia, компенсатор/регуляторы/шунт-мониторы TI, MOSFET TI + драйвер ON Semi, RF-детектор мощности AD) + оптико-механика по перечню стоимости (основание крепления, малый активный VCSEL-массив, модуль Пельтье, SPAD-массив, объективы №2 и №3 по 2 шт., нижний корпус, плата мотора): сопоставление в обе стороны — все 7 прежних частей BOM подтверждены (VCSEL-массив → лазерный передатчик; SPAD-массив + объективы №2/№3 → приёмник SPAD с приёмной оптикой; SoC/FPGA/память/трансиверы/АЦП → плата управления; нижний и верхний корпус → корпус; основание крепления → монтажная крышка; Ethernet/питание → разъёмы; двигатель + плата мотора + подшипники + окно → вращающийся сканирующий узел); УПУЩЕННОЕ ДОБАВЛЕНО: модуль Пельтье ($7,53 в перечне) — новая часть «часть_lidar_os1_modul_pelte» (BiTe 1304-82-1 + керамика 1344-28-1, доля 0.03, пайка) по п. 5 правил сверки; доля корпуса 0.26 → 0.23 (сумма долей = 1.00); база → источник: материалы Al 6061-T6/100Cr6/NdFeB/BeCu/FR4/AlGaAs/Si не противоречат источнику (teardown не перечисляет материалы корпуса и подшипников, только компоненты): https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor
 - TechInsights Teardown: Ouster OS1-64 lidar sensor (Electronics360) — https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor
 - STMicroelectronics Ouster OS1 LiDAR SPAD Array Sensor — L3 Chip (TechInsights) — https://www.techinsights.com/blog/stmicroelectronics-ouster-os1-lidar-spad-array-sensor-l3-chip-process-flow-analysis
 - Ouster OS1 Mid-Range High-Resolution Imaging Lidar, datasheet rev D v2.0 — https://data.ouster.io/downloads/datasheets/datasheet-revd-v2p0-os1.pdf
