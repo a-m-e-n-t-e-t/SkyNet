@@ -350,7 +350,7 @@ jobs:
         # карта дат вырождается, Трекер 6 показывает «всё свежо» (маскировка,
         # инцидент 2026-12-02); daty_failov теперь громко отказывается
         # работать в мелком клоне — этот checkout и есть исполнение правила.
-        uses: actions/checkout@v4
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
         with:
           fetch-depth: 0
 
