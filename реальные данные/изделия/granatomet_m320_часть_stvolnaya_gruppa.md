@@ -45,10 +45,10 @@ scaling_type: количественный
   факт_5: оружейная сталь класса AISI 4140
   факт_6: 1,62 кг (базовая конфигурация), 2,2 кг с прикладом
 дата_создания: '2026-11-29'
-дата_обновления: '2026-11-29'
+дата_обновления: '2026-12-08'
 источник: web_search
-источник_разбора: веб-ресёрч декомпозиции
-источник_url: https://en.wikipedia.org/wiki/M320_grenade_launcher; https://en.wikipedia.org/wiki/AG36
+источник_разбора: веб-ресёрч декомпозиции; сверка полноты состава (стадия С5, 2026-12-08)
+источник_url: https://en.wikipedia.org/wiki/M320_grenade_launcher; https://en.wikipedia.org/wiki/AG36; https://smallarmsreview.com/hk-ag36-40x46mm-grenade-launcher
 технологии_частей:
 - часть: часть_granatomet_m320_stvolnaya_gruppa
   технология: volochenie
