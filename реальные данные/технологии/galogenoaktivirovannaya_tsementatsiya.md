@@ -39,6 +39,7 @@ id: tekhnologia_galogenoaktivirovannaya_tsementatsiya
     тип: 'user_input'
   создано: '2026-11-03'
   обновлено: '2026-11-03'
+проверка_на_галлюцинации: 2026-12-08   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # galogenoaktivirovannaya_tsementatsiya
 
