@@ -58,6 +58,7 @@ expected_subsystems:
 - система_охлаждения
 - система_питания
 - система_передвижения
+канон_изделия: 'не заполняется по причине: юнит в заявленном канон-источнике (The Terminator, 1984) устройственно не описан — подводных HK в фильме нет; статьи «Hunter-Killer Submarine» на фэндом-вики нет (категория Submarines: Kraken, HK-Hydrofoil, ASW Bot, Aquatic Work Bot и др.); заявленные SONAR и ракетное вооружение источниками не подтверждаются; до реклассификации/слияния с канонными морскими машинами F13/F33'  # канон устройства не описывает — терминальное состояние (шаблон модели 3.4; очередь С2 не включает)
 relations:
   successor_of: null
   variation_of: null
@@ -94,7 +95,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Hunter-Killer
     дата: '2026-11-11'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 
 # SkyNet-HKSubmarine
@@ -116,6 +117,7 @@ Hunter-Killer Submarine — подводный охотник; SONAR; ракет
 
 ## Источники
 
+- https://terminator.fandom.com/wiki/Hunter-Killer — канон-изделия не заполняются (терминальное состояние): юнит устройствено не описан в заявленном каноне (T1, 1984), статья на вики отсутствует; канонные морские машины — Kraken/ASW Bot/HK-Hydrofoil/Aquatic Work Bot (проверено 2026-12-08)
 - Канон: The Terminator (1984) [mentioned]
 
 ## Декомпозиция

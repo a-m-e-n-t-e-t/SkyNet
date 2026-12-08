@@ -25,6 +25,7 @@ id: SkyNet-T100Wheeled
   тип_брони: наземный_колёсный
   соответствует_типу_модели: true  # F74, max_mass_percent: 40, min_layers: 3
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "сенсоры", "приводная_система", "система_связи", "навигация", "система_питания", "система_передвижения"]
+канон_изделия: 'не заполняется по причине: юнит в заявленном канон-источнике (Terminator: Resistance, 2019) отсутствует — колесных дронов в игре нет (программный генерат, см. РАСХОЖДЕНИЕ в теле); ближайшие канонные колесные машины — Moto-Terminator/Snowminator (Salvation); до реклассификации F13/F33'  # канон устройства не описывает — терминальное состояние (шаблон модели 3.4; очередь С2 не включает)
 relations:
   successor_of: null
   variation_of: null
@@ -60,7 +61,7 @@ relations:
   источник:
     тип: web_search
     url: https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TerminatorResistance
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
 
@@ -162,6 +163,7 @@ T-100 (колёсный) — лёгкий разведывательный др�
 
 ## Источники
 
+- Канон-изделия не заполняются (терминальное состояние): юнит в каноне отсутствует — программный артефакт генерации, ожидает реклассификации F13/F33 (см. РАСХОЖДЕНИЕ в теле; проверено 2026-12-08)
 - Канон: Terminator: Resistance (2019) — опровергается верификацией: в игре нет юнита T-100 и колесных машин
 - [Terminator: Resistance (Video Game) — TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TerminatorResistance) — полный разбор состава врагов игры: Spider Scout (Goomba-первый враг), Silverfish, Armored Spider, Scout/Armored Scout Drone (Airborne Mook), HK-Tank, HK-Aerial, T-800/T-808/T-820/T-825V, T-850 Infiltrator, T-600 (DLC) — колесных и T-100 нет (проверено 2026-11-06)
 - [Moto-Terminator | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Moto-Terminator) — канонический колесный юнит Skynet: автоматический мотоцикл-охотник (Salvation 2009), до 200 mph (~320 км/ч), Ducati, двойные плазменные эмиттеры/GE M134; Harvester-носитель; взломан Коннором; Snowminator (проверено 2026-11-06 через web.archive.org)

@@ -29,6 +29,12 @@ id: SkyNet-T600Early
   тип_брони: наземный_гусеничный
   соответствует_типу_модели: true  # F74, max_mass_percent: 50, min_layers: 4
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "броня", "сенсоры", "приводная_система", "система_связи", "навигация", "система_питания", "система_передвижения"]
+канон_изделия:                # изделия канона — части модели на уровне устройств (запрос 2026-12-07); канон сверен веб-поиском — см. «Источники» тела
+  каркас:
+    - эндоскелет из титанового сплава (гуманоидная двуногая платформа)
+  броня:
+    - гладкая синтетическая латексная кожа (вариант «Skin Job»; прозвище «Rubbers» — «We spotted them
+      easy», Кайл Риз)
 relations:
   successor_of: null
   variation_of: null
@@ -64,7 +70,7 @@ relations:
   источник:
     тип: web_search
     url: https://terminator.fandom.com/wiki/T-600  # wayback: web.archive.org/web/20260731063644
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
 
@@ -172,6 +178,7 @@ T-600 (Series 600) — ранняя модель-инфильтратор Skynet
 
 ## Источники
 
+- Канон-изделия (устройственный уровень): титановый эндоскелет, синтетическая латексная кожа («Rubbers»/«Skin Job») — извлечены из верифицированных данных тела карточки (проверено 2026-11-06), повторная сверка для поля канон_изделия — 2026-12-08
 - Канон: T: Salvation (2009) [early variant]
 - T-600 — Terminator Wiki (Fandom): https://terminator.fandom.com/wiki/T-600 (снимок web.archive.org/web/20260731063644)
 - Terminator Salvation (video game) — Terminator Wiki (Fandom): https://terminator.fandom.com/wiki/Terminator_Salvation_(video_game) (снимок web.archive.org/web/20251104165828)

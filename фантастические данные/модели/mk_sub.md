@@ -29,6 +29,7 @@ id: SkyNet-MKSub
   тип_брони: водный_подводный
   соответствует_типу_модели: true  # F74, max_mass_percent: 35, min_layers: 4
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "броня", "маскировка", "сенсоры", "приводная_система", "система_связи", "навигация", "система_охлаждения", "система_питания", "система_передвижения"]
+канон_изделия: 'не заполняется по причине: обозначение «MK-Sub» в канонных источниках франшизы отсутствует (программный артефакт, см. РАСХОЖДЕНИЕ в теле); канонные подводные машины — Kraken, ASW Bot, HK-Hydrofoil, Aquatic Work Bot; до реклассификации/слияния F13/F33'  # канон устройства не описывает — терминальное состояние (шаблон модели 3.4; очередь С2 не включает)
 relations:
   successor_of: SkyNet-HKSubmarine
   variation_of: null
@@ -65,7 +66,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Category:Submarines
     дата: '2026-11-06'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
 
@@ -168,6 +169,7 @@ MK-Sub — усовершенствованная подводная лодка 
 
 ## Источники
 
+- Канон-изделия не заполняются (терминальное состояние): обозначение в каноне отсутствует — программный артефакт, до реклассификации/слияния с Kraken/ASW Bot/HK-Hydrofoil (F13/F33; см. РАСХОЖДЕНИЕ в теле; проверено 2026-12-08)
 - Канон: Terminator: Resistance (2019) — атрибуция опровергнута: в игре нет подводных/морских юнитов (см. описание)
 - [Category:Submarines | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Category:Submarines) — полный список подводных машин франшизы (10 позиций, без «MK»); проверено 2026-11-06 через web-архив
 - [Terminator: Resistance/Enemies — StrategyWiki](https://strategywiki.org/wiki/Terminator:_Resistance/Enemies) — полный список врагов игры (Spider Scout, Silverfish, Scout/Armored Drone, Armored Spider, Plasma Turret, T-47, T-800, HK-Aerial, HK-Tank; DLC: HK-Centurion, T-600, T-650) (проверено 2026-11-06)

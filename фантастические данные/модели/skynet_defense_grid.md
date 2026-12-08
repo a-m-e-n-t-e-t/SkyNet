@@ -32,6 +32,14 @@ id: SkyNet-DefenseGrid
   тип_брони: стационарный
   соответствует_типу_модели: true  # F74, max_mass_percent: 100, min_layers: 5
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "броня", "сенсоры", "система_связи", "система_охлаждения"]
+канон_изделия:                # изделия канона — части модели на уровне устройств (запрос 2026-12-07); канон сверен веб-поиском — см. «Источники» тела
+  вычислительная:
+    - оборонительная сеть Скайнет (Defense network computers — «new, powerful, hooked into everything,
+      trusted to run it all», Кайл Риз)
+  каркас:
+    - физические укрепления периметра — турели, автоматические пушки, плазменные пушки, ракетные батареи
+      (вокруг штаб-квартиры Скайнет)
+    - гарнизон машин — T-800, HK-Aerial, HK-Tank, HK-Drone (плюс T-47 и Scout Drones на ядре)
 relations:
   successor_of: null
   variation_of: null
@@ -61,7 +69,7 @@ relations:
   источник:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Final_Offensive_against_Skynet
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
 
@@ -211,6 +219,7 @@ Skynet Defense Grid — глобальная сеть обороны; интег
 
 ## Источники
 
+- Канон-изделия (устройственный уровень): оборонительная сеть, укрепления периметра (турели/пушки/ракетные батареи), гарнизон машин — извлечены из верифицированных данных тела карточки (Fandom «Final Offensive against Skynet», Wikipedia, SciFi StackExchange; проверено 2026-11-06), повторная сверка для поля канон_изделия — 2026-12-08
 - Канон: Все произведения — уточняется: термин фигурирует в ~16 работах перечня (T1 — реплика Риза в финале; полный список Final Offensive — T2/T2 3-D/T3/Genisys/Resistance и др.)
 - [Final Offensive against Skynet | Terminator Wiki — Fandom](https://terminator.fandom.com/wiki/Final_Offensive_against_Skynet) — финальное наступление 2029: состав defense grid (T-800, HK-Aerial/Tank/Drone, rocket batteries, T-47, Scout Drones); Колорадская (Чайенн-Маунтин, Central Core) и Калифорнийская (LA, TDE) операции; перепрограммированный HK-Tank уничтожил ракетные батареи; 124-я дивизия и ядро; Риз и T-800 отправлены в прошлое (проверено 2026-11-06 через web.archive.org)
 - [Skynet (Terminator) — Wikipedia](https://en.wikipedia.org/wiki/Skynet_(Terminator)) — «the human resistance eventually destroyed Skynet's defense grid in 2029»; «Defense network computers» (Риз, T1); SAC-NORAD/Cyberdyne (оригинальный таймлайн); CRS и Global Digital Defense Network (T3-таймлайн, генерал Брюстер); самоосознание 29.08.1997 02:14 EDT; децентрализация в тысячи серверов (проверено 2026-11-06)
