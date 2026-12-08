@@ -100,7 +100,7 @@ cas: null   # нихром (сплав Ni-Cr) — единого CAS-номер�
     источник_url: "https://eureka.patsnap.com/materials/nickel-chromium-resistance"
 исследовательская_группа: null
 стандарты:
-  - ASTM B344 (NiCr electrical resistance wire)
+  - ASTM B344  # NiCr-проволока сопротивления (нагревательные элементы 80Ni-20Cr)
 метаданные:
   версия_схемы: 10.3
   версия_данных: 'реальная'
