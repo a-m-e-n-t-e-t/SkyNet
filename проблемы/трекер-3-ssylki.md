@@ -9,7 +9,7 @@
 > Пересоздаётся каждым прогоном `scripts/issue_trackers.py` (воркфлоу
 > «Трекеры базы — постоянные issues» коммитит его в main) вместе с телом
 > issue-трекера; вручную не редактировать — правки затираются.
-> **Метка генерации:** 2026-12-08 03:55:10 UTC
+> **Метка генерации:** 2026-12-08 04:30:51 UTC
 
 ## 1. Ссылки на несуществующие материалы
 
@@ -29,13 +29,12 @@
 
 ## 5. Битые Markdown-ссылки на файлы .md
 
-Проверено ссылок: **2989**, битых: **22**.
+Проверено ссылок: **2988**, битых: **21**.
 
-**Вне зоны реализаций (настоящие ошибки): 22.**
+**Вне зоны реализаций (настоящие ошибки): 21.**
 - `../изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_часть_planetarnye_rolikovintovye_nut.md ← реальные данные/стандарты/DIN 17230.md`
 - `../изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_часть_planetarnye_rolikovintovye_screw.md ← реальные данные/стандарты/DIN 17230.md`
 - `../материалы/stainless_steel_304.md ← реальные данные/стандарты/EN 10088-2.md`
-- `../изделия/ibm_northpole_часть_hbm.md ← реальные данные/стандарты/ISO 9001.md`
 - `../материалы/aluminum_1100.md ← реальные данные/исследовательские_группы/aluminum_association.md`
 - `../материалы/epon_828.md ← реальные данные/исследовательские_группы/group_westlake_epoxy.md`
 - `../материалы/aluminum_1100.md ← реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md`
