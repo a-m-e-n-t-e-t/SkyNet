@@ -98,7 +98,12 @@ scaling_type: количественный
       https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E; https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: 2026-12-08
+полнота_состава:
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'https://www.sony-semicon.com/en/technology/industry/senswir.html'
+  проверено: '2026-12-08'
 технологии_частей:
 - часть: часть_multispektralnye_cmos-matritsy_s_ik-diapazonom_cmos_matrica_fotopriemnyi_sloi_ingaas
   технология: cvd
@@ -185,6 +190,7 @@ Sony IMX990/IMX991 SenSWIR — мультиспектральная КМОП-м�
 
 ## Источники
 
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника): Sony Semiconductor SenSWIR (технологическая страница + флаер IMX990/991 + teardown TechInsights): полный перечень по пунктам — фотодиоды на слое InGaAs (фотоприёмник, 0,4–1,7 мкм), кремниевая схема считывания (Si ROIC), соединение Cu-Cu (гибридная структура), пиксель 5 мкм, 1,34 Мп; teardown TechInsights: структура кристалла, on-chip микролинзы, корпус с окном: сопоставление обеих сторон — фотоприёмный слой InGaAs, ROIC кремниевый, массив микролинз, корпус с окном — все 4 части BOM подтверждены; упущенных по источнику узлов нет; материалы (InP-подложка InGaAs, Si, микролинзовый рельеф, керамика корпуса) — классы подтверждены teardown, доли — оценки; технологии источника (гибридная сборка Cu-Cu, литография) имеют записи — https://www.sony-semicon.com/en/technology/industry/senswir.html
 - Sony Semiconductor — SWIR Image Sensor IMX990/IMX991 (спецификации) — https://www.sony-semicon.com/en/products/is/industry/swir/imx990-991.html
 - Sony press-release: SWIR Image Sensors... Across Both the Visible and Invisible Light Spectrums, 5 µm pixel (2020) — https://www.sony.com/en/SonyInfo/News/Press/202005/20-036E
 - TechInsights — Groundbreaking SenSWIR Image Sensors by Sony: IMX990/IMX991 (teardown) — https://www.techinsights.com/blog/image-sensor/groundbreaking-senswir-image-sensors-sony-imx990-imx991
@@ -217,3 +223,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня МАТЕРИАЛОВ И ТЕХНОЛОГИЙ с внешним источником от полного перечня источника (правила_полноты_состава.md, редакция 2026-12-06, веб-поиск 2026-12-08): статус «проверено», охват «материалы_и_технологии», источник и дата; все части BOM подтверждены; check_cards.py: 0 ошибок -->

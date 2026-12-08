@@ -109,7 +109,12 @@ scaling_type: количественный
       https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: 2026-12-08
+полнота_состава:
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'http://www.citoon.com/Upload/image/202109/6141a9ca478a6.pdf'
+  проверено: '2026-12-08'
 технологии_частей:
 - часть: часть_tverdotelnyi_mmwave_radar_ars408_rf_plata_s_antennami
   технология: fotolitografiya
@@ -208,6 +213,7 @@ Continental ARS408-21 — твердотельный радар большой �
 
 ## Источники
 
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника): ARS 408-21 Data Sheet (Continental/дистрибьюторы): полный перечень по пунктам даташита — корпус передняя/задняя крышка PBT GF 30 black, габариты 138×91×31 мм, ~320 г, интерфейс 1× CAN high-speed, крепление, радарные платы (77 ГГц, digital beam-forming); teardown TechInsights/Yole ARS4xx (в списке источников): RF-плата с антеннами + плата обработки: сопоставление обеих сторон — RF-плата с антеннами (PTFE-подложка), плата обработки (FR4), передняя крышка-радом (PBT-GF30), задняя крышка с разъёмом (PBT-GF30, CAN), крепление — все 5 частей BOM подтверждены; материал корпуса PBT GF30 подтверждён даташитом дословно; упущенных по источнику узлов нет; технологии источника (микрополосковые платы, SMT-монтаж, литьё корпуса) имеют записи — http://www.citoon.com/Upload/image/202109/6141a9ca478a6.pdf
 - ARS 408-21 Long Range Radar Sensor 77 GHz — Data Sheet (Hexagon/Autonomoustuff) — https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf
 - ARS 408-21 datasheet (320 г, PBT GF 30, CAN 500 кбит/с) — http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf
 - Continental ARS 4-B Radar Sensor Teardown & Cost Analysis (Advanced Structures) — https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
@@ -244,3 +250,5 @@ graph TD
 <!-- AI review: 2026-12-03 — пересмотр после соизменения шаблона (PR #3301: комментарий пересмотра §1, без структурных изменений) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня МАТЕРИАЛОВ И ТЕХНОЛОГИЙ с внешним источником от полного перечня источника (правила_полноты_состава.md, редакция 2026-12-06, веб-поиск 2026-12-08): статус «проверено», охват «материалы_и_технологии», источник и дата; все части BOM подтверждены; check_cards.py: 0 ошибок -->
