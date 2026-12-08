@@ -9,7 +9,7 @@ id: izdelie_silicone_textile_composite
 стандарты:
   - ASTM D6413
   - ASTM D751
-  - ASTM D3786 (разрывное давление Mullen burst)
+  - ASTM D3786  # разрывное давление Mullen burst
   - ISO 2286-2 (поверхностная плотность и толщина покрытых тканей)
   - ASTM D578 (стеклоткань E-типа)
 дополнительные:
