@@ -1,0 +1,110 @@
+name: Единый трекер базы — консолидированный статус (трекеры 0–12 + цикл)
+# 2026-12-08 (создан — задача пользователя: «так как алгоритм серьезно
+#   изменился необходимо создать новые скрипты, воркфлоу и трекер (трекер
+#   скорее всего 1 общий содержащий все данные которые сейчас разбросаны
+#   по разным трекерам)»; единый алгоритм — алгоритмы/
+#   00_единый_алгоритм.md: 18 алгоритмов объединены в один, порядок
+#   С1→С5→Б1→Б3→С6→С8). Создан вместе со скриптами scripts/ediny_treker.py
+#   (генератор: дайджест issue + полная форма файлом), scripts/
+#   cascade_invalidate.py (аудиты: рёбра зависимостей, осиротевшие
+#   карточки, каскадная перепроверка — улучшения из анализа другого ИИ
+#   П3/П5, анализ/2026-12-08_анализ_аудита_другого_ии.md) и
+#   scripts/sync_ediny_treker.sh (синхронизация issue с маркером
+#   skynet-tracker:13) — линия следования одним коммитом.
+#
+# Что делает: пересоздаёт проблемы/единый_трекер.md (полная форма:
+# дайджест + выжимки тел трекеров 0–12 без прозы — все данные трекеров в
+# одном файле), коммитит его в main, синхронизирует issue «Единый
+# трекер» (тело — дайджест со ссылками на полные списки). Трекеры 0–12
+# НЕ заменяются: их issue и файлы — источники детальных списков (1490
+# ссылок «Трекер N» по базе); единый трекер — консолидация над ними.
+#
+# Запуски: пуш карточек всех зон, скриптов-сборщиков и самого
+# ediny_treker.py/cascade_invalidate.py в main; ежедневно 23:20 по Омску
+# (UTC+6) = 17:20 UTC — после трекеров (23:00, issue-trackers.yml — их
+# тела и списки консолидируются) и до реестра реализаций (23:40,
+# realizations.yml); вручную (workflow_dispatch). Push от GITHUB_TOKEN
+# не порождает событий push/workflow_run — циклов нет; маркер [skip ci]
+# в авто-коммите — дополнительная страховка (единственное разрешённое
+# место маркера — scripts/commit_if_changed.sh; правила:
+# требования к ии/правила_коммитов.md).
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 17 * * *"          # ежедневно 23:20 по Омску (UTC+6) = 17:20 UTC
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/ediny_treker.py'
+      - 'scripts/cascade_invalidate.py'
+      - 'scripts/issue_trackers.py'
+      - 'scripts/master_cycle.py'
+      - 'scripts/fond_bazy.py'
+      - 'scripts/realizations.py'
+      - 'scripts/check_requirements.py'
+      - 'scripts/ai_improvements.py'
+      - 'scripts/baza.py'
+      - 'scripts/konstanty.py'
+      - 'scripts/sync_materials.py'
+      - 'scripts/sync_ediny_treker.sh'
+      - 'scripts/lib_issues.sh'
+      - 'scripts/lib_labels.sh'
+      - 'scripts/requirements.txt'
+      - 'scripts/commit_if_changed.sh'
+      - '.github/workflows/ediny-treker.yml'
+
+permissions:
+  issues: write            # синхронизация issue «Единый трекер»
+  contents: write          # коммит проблемы/единый_трекер.md в main
+
+# Повторные прогоны не отменяют друг друга: обновления ложатся по порядку
+# (единый трекер агрегирует выходные данные — гонка с трекерами не
+# конфликтует: каждый прогон собирает всё сам).
+concurrency:
+  group: ediny-treker
+  cancel-in-progress: false
+
+jobs:
+  ediny:
+    name: ediny_treker.py + коммит файла + синхронизация issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout (полная история — тела трекеров несут протокол дат R7/R11/R12)
+        # fetch-depth: 0 как у issue-trackers.yml: Трекер 6 (свежесть)
+        # строится dependency_map.py по датам git-истории файлов; в мелком
+        # клоне карта дат вырождается — маскировка свежести (инцидент
+        # 2026-12-02, см. шапку issue-trackers.yml)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          fetch-depth: 0
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Единый трекер — полная форма (дайджест + выжимки трекеров 0–12)
+        # идемпотентно внутри дня: метка файловой формы — дата
+        # (как реестр результаты/_полный_цикл.md)
+        run: python3 scripts/ediny_treker.py --out
+
+      - name: Коммит файла (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # пересоздание вместо rebase при гонке push — файл генерируемый
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(единый трекер): пересоздан консолидированный статус базы" \
+            "проблемы/единый_трекер.md" \
+            -- python3 scripts/ediny_treker.py --out
+
+      - name: Синхронизация issue «Единый трекер» (создать/обновить/закрепить)
+        # тело issue — дайджест (генерируется в скрипте --report); полная
+        # форма не влезает в лимит тела GitHub 65536
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: bash scripts/sync_ediny_treker.sh
