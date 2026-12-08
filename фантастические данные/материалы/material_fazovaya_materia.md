@@ -80,3 +80,5 @@ Skynet (в теле аватара T-5000) конвертировал Джона
 - [T-3000 — Wikipedia](https://en.wikipedia.org/wiki/T-3000) — «machine-phase matter (essentially, programmable matter) held together by a magnetic field» (проверено 2026-12-07).
 - [Machine-Phase Matter — Terminator Wiki (Fandom)](https://terminator.fandom.com/wiki/Machine-Phase_Matter) — рой наномашин, подавление регенерации магнитным полем (проверено 2026-12-07).
 - Карточки моделей базы: [t3000.md](../модели/t3000.md), [t5000.md](../модели/t5000.md).
+
+<!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра шаблонов против 00_единый_алгоритм.md); структура соответствует, соизменений полей не требуется -->

@@ -88,3 +88,5 @@ combat chassis, microprocessor-controlled». Материал эндоскеле
 - [Hyperalloy — Terminator Wiki (Fandom)](https://terminator.fandom.com/wiki/Hyperalloy) — «durable metallic alloy of unknown composition», серии-носители (проверено 2026-12-07).
 - [T-800 — Terminator Wiki (Fandom)](https://terminator.fandom.com/wiki/T-800) — «triple-armored hyper-alloy combat chassis», стойкость к оружию, Carl (проверено 2026-12-07).
 - Карточки моделей базы: [t800.md](../модели/t800.md), [t850.md](../модели/t850.md), [t888.md](../модели/t888.md), [t900.md](../модели/t900.md), [t_rip.md](../модели/t_rip.md), [rev9.md](../модели/rev9.md), [t200.md](../модели/t200.md), [t400.md](../модели/t400.md).
+
+<!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра шаблонов против 00_единый_алгоритм.md); структура соответствует, соизменений полей не требуется -->
