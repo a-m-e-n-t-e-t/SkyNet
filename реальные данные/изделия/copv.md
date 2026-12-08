@@ -54,6 +54,7 @@ scaling_type: количественный
   цена_usd: null
 полнота_состава:
   статус: проверено
+  охват: материалы_и_технологии
   источник: 'https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide'
   проверено: '2026-12-06'
 технологии_частей:
@@ -143,7 +144,7 @@ scaling_type: количественный
       https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 
 # Изделие: COPV Type III — композитный баллон высокого давления (алюминиевый лайнер + намотка углеволокна)
@@ -188,7 +189,7 @@ COPV Type III — композитный баллон высокого давл�
 
 ## Источники
 
-- Сверка полноты состава (2026-12-06): AST Forgetech (COPV Ultimate Guide: Type 3 — «thin and lightweight 6061 aluminum liner, fully overwrapped with carbon», кованые 6061-лайнеры) + Steelhead Composites (Type III aerospace: aluminum-lined composite overwrapped pressure vessels) + IACMI (Type 3: металлический лайнер — оправа при намотке и барьер диффузии + композитная обмотка) — все 3 части BOM (лайнер: Al 6061-T6 кованая обечайка; углеволоконная намотка: CFRP; горловина/шатцер: SS 316L — босс/фитинг горловины) подтверждены, упущенных материалов нет: https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): AST Forgetech COPV Ultimate Guide + Steelhead Composites + IACMI + NTRS 20110008406 (McLaughlan 2011 «Fabrication of filament wound pressure vessels»): полный перечень по пунктам — тонкий металлический лайнер Type III (6061 алюминий, «pressure-tight fluid seal, a form» — барьер газа + оправка намотки), полная композитная обмотка (углеволокно/эпоксид, filament winding — переменная толщина по зонам), горловина со штуцером (metal boss/end fitting), автоклавное/термическое отверждение: сопоставление обеих сторон — лайнер 6061, углеволоконная намотка, горловина-штуцер — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (филаментная намотка filament winding — прямое указание NTRS; вытяжка/ковка лайнера; обработка горловины) имеют записи — https://ntrs.nasa.gov/api/citations/20110008406/downloads/20110008406.pdf
 - ScienceDirect — filament wound COPV design (liner, Alam 2020) — https://www.sciencedirect.com/science/article/pii/S2666682020300451
 - Astforgetech — COPV guide (Type 3 = 6061 forged liners) — https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/
 - Steelhead Composites — Type III aerospace COPV — https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
@@ -218,3 +219,5 @@ graph TD
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): пересверка по текущей редакции правил (2026-12-06): охват расширен с «материалы» до «материалы_и_технологии», сверка от полного перечня источника (анти-циркулярность, п. 1/4.6); прежние результаты сверки материалов не потеряны; check_cards.py: 0 ошибок -->

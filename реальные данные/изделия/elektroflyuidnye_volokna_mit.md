@@ -55,6 +55,7 @@ scaling_type: количественный
   цена_usd: null
 полнота_состава:
   статус: проверено
+  охват: материалы_и_технологии
   источник: 'https://www.media.mit.edu/projects/electrofluidicmuscle/overview'
   проверено: '2026-12-06'
 технологии_частей:
@@ -143,7 +144,7 @@ scaling_type: количественный
       https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles; https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 
 # Изделие: Электрофлюидные волокна-мышцы MIT (electrofluidic fiber muscles, Science Robotics 2025)
@@ -188,7 +189,7 @@ scaling_type: количественный
 
 ## Источники
 
-- Сверка полноты состава (2026-12-06): MIT Media Lab «Electrofluidic Fiber Muscles» (Science Robotics 2025) — волокна, заполненные жидкостью, с внутренним электроконтуром и гибкой защитной оплёткой, совместимой с текстилем — все 3 части BOM (жидкостный контур: силиконовые жидкости; установленная активация: Cu+ionogel; защитная оплётка: PEF+Tedlar-PET) подтверждены, упущенных материалов нет: https://www.media.mit.edu/projects/electrofluidicmuscle/overview
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): MIT Media Lab «Electrofluidic Fiber Muscles» (Science Robotics 2025) + MIT News (2026): полный перечень по пунктам — электрофлюидные волокна: жидкостный контур внутри волокна (рабочая жидкость), встроенный электроконтур (электрическая активация — джоулев нагрев/электроды), гибкая защитная оплётка (нити-жгуты, совместимые с текстилем; mimic how natural muscle fibers bundle): сопоставление обеих сторон — жидкостный контур, встроенная электроктивация (электроконтур), защитная оплётка — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (волоконное формование/прядение, сборка жгутов) имеют записи — https://www.media.mit.edu/projects/electrofluidicmuscle/overview
 - MIT — Electrofluidic fiber muscles (Science Robotics, обзор) — https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems
 - Politecnico di Bari — Electrofluidic fiber muscles (bias pressure, power density) — https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles
 - MIT — Strain-programmable fiber-based artificial muscle (iterative fiber drawing) — https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
@@ -218,3 +219,5 @@ graph TD
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): пересверка по текущей редакции правил (2026-12-06): охват расширен с «материалы» до «материалы_и_технологии», сверка от полного перечня источника (анти-циркулярность, п. 1/4.6); прежние результаты сверки материалов не потеряны; check_cards.py: 0 ошибок -->

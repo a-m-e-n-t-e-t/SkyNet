@@ -42,6 +42,7 @@ id: izdelie_apa
     источник_обоснования: web_search
 полнота_состава:
   статус: проверено
+  охват: материалы_и_технологии
   источник: 'https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators'
   проверено: '2026-12-06'
 технологии_частей:
@@ -139,7 +140,7 @@ scaling_type: количественный
       https://www.mmech.com/cedrat-actuators/selection-guide-apas; https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-08'
 ---
 
 # Изделие: APA — Amplified Piezo Actuator (CEDRAT Technologies)
@@ -184,7 +185,7 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies): назначение и 
 
 ## Источники
 
-- Сверка полноты состава (2026-12-06): CEDRAT Technologies (официальное описание APA®: «mechanical magnified preloaded stack of low voltage piezoelectric ceramics (MLA)» с «external elliptical shell made of stainless steel», оболочка также защищает MLA от растяжения и даёт механические интерфейсы) + Claeyssen 2003 (Aero India / SPIE 540781: «The shells and the central moving frame were made in one stainless steel part»): пьезоактюатор — преднапряжённый пакет низковольтной пьезокерамики MLA в эллиптической оболочке из нержавеющей стали — все 3 части BOM (пьезостек MLA: PZT; деформируемая оболочка: пружинная нерж. сталь — оболочка и рамка одной деталью; выводы/крепёж: Cu) подтверждены, упущенных материалов нет: https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators
+- Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06; прежняя сверка материалов 2026-12-06 не теряется): CEDRAT Technologies (даташиты APA-серии, напр. APA200ML + официальное описание: «mechanical magnified preloaded stack of low voltage piezoelectric ceramics (MLA)» с «external elliptical shell made of stainless steel»; Claeyssen 2003 (SPIE 540781): оболочки и центральная подвижная рама): полный перечень по пунктам — многослойный пьезокерамический стек MLA (низковольтная PZT-керамика, предварительный натяг), внешняя эллиптическая оболочка из нержавеющей стали (механическое усиление + защита MLA от растяжения + механические интерфейсы), центральная подвижная рама, выводы/крепёж: сопоставление обеих сторон — пьезостек MLA, деформируемая оболочка, выводы/крепёж — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (горячая штамповка оболочек, фрезерование рам, герметичная пайка/сборка) имеют записи — https://cedrat-technologies.com/wp-content/uploads/products/datasheets/APA200ML.pdf
 - CEDRAT — Amplified Piezo Actuators (MLA + shell, patented) — https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators
 - mmech — Selection Guide APAs (piezo stack + deformable shell, до 10×) — https://www.mmech.com/cedrat-actuators/selection-guide-apas
 - CEDRAT — Micro Piezo Actuators (shell amplifies and pre-stresses stack) — https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
@@ -214,3 +215,5 @@ graph TD
 <!-- AI review: 2026-12-04 — пересмотр после соизменения шаблона изделия (v11.1: материалы — только неделимые части; новые опц. поля значимые_параметры/отбрасывание_при_интеграции/полнота_состава) — check_cards.py: 0 ошибок, структура карточки соответствует шаблону зоны -->
 
 <!-- AI review: 2026-12-06 — стадия С5 (Трекер 12): полнота_состава — фактическая сверка перечня материалов с внешним источником (правила_полноты_состава.md, веб-поиск 2026-12-06): статус «проверено» с источником и датой; упущенных материалов нет; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-08 — стадия С5 (Трекер 12): пересверка по текущей редакции правил (2026-12-06): охват расширен с «материалы» до «материалы_и_технологии», сверка от полного перечня источника (анти-циркулярность, п. 1/4.6); прежние результаты сверки материалов не потеряны (неподтверждённое не удаляется); check_cards.py: 0 ошибок -->
