@@ -37,6 +37,7 @@ id: tekhnologia_nitinolovye_mikropruzhiny_v_podlozhke
     дата: '2026-11-28'
   создано: '2026-11-03'
   обновлено: '2026-11-28'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # nitinolovye_mikropruzhiny_v_podlozhke
