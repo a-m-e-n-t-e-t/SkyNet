@@ -36,7 +36,8 @@ id: izdelie_uhmwpe_dyneema
     url: https://www.fabdigit.com/materials/composite-uhmwpe-fiber-dyneema-spectra
     дата: '2026-11-06'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Материал: UHMWPE Dyneema
 

@@ -9,7 +9,7 @@ id: izdelie_spectra
 стандарты:
   - ASTM D2256
   - ISO 2062
-  - ASTM D885 (текстильные тросы и верёвки из промышленных волокон)
+  - ASTM D885
   - Honeywell Spectra fiber spec AFC-SP-012 (Capability Guide, S-900/S-1000/HT)
 дополнительные:
   класс_компонента: композитные
@@ -49,7 +49,8 @@ id: izdelie_spectra
     url: https://prod-edam.honeywell.com/content/dam/honeywell-edam/pmt/oneam/en-us/high-performance-fibers/documents/honeywell-SpectraFiber-PhysicalProperties-chart.pdf
     дата: '2026-11-06'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Материал: Spectra
 
