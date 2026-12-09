@@ -1,5 +1,24 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-09 (аудит соответствия — запрос пользователя: «в трекере
+#   существуют очереди проблем не включенные в единый цикл. включи все
+#   очереди проблем даже пустые в оптимальные стадии»): очередь Б2
+#   дополнена ВСЕМИ материальными очередями Трекера 1 (висячие ссылки на
+#   материалы — «упомянуты, карточки нет вовсе»; класс «прочее»; без
+#   химического состава; верификация извлечено → верифицировано;
+#   авто-варианты; качественные данные; причины-«нет данных»;
+#   причины-«изделие/габариты»; варианты без цены;
+#   исследовательская_группа: требует_верификации; пара моно↔поли без
+#   ответа; дубли по CAS) и инвариантами пар моно↔поли (Трекер 8 §1–§6 —
+#   перенос сбора из issue_trackers.py: mp_*-хелперы и
+#   sobrat_mono_poli() живут здесь, Трекер 8 импортирует — одно место
+#   логики, F26); вне стадий остаются только ворота CI (порог 0 —
+#   Трекеры 0.1–0.3/4.1/5/7.1–7.2) и дисциплина соизменений
+#   (Трекеры 6.1–6.4 — [взаимосвязь], п. 1 «Порядка работ»). Соизменения
+#   тем же коммитом: konstanty.py (описания очередей стадий Б2/С1/С5/С6/
+#   С7/С8), master_cycle.py (вычисляемые очереди стадий), issue_trackers.py
+#   (Трекер 8 — импорт mp_*), алгоритмы/00_единый_алгоритм.md (§4.5–4.10,
+#   §4.12, §10).
 # 2026-12-09 (аудит соответствия — запрос пользователя: «проверь полное
 #   соответствие алгоритма, скриптов, воркфлоу и трекера, возможно ещё
 #   где-то есть не попадающие в единый цикл очереди; если да — исправь»):
@@ -207,6 +226,204 @@ def material_bez_chisel(fm: dict) -> bool:
         if schisla(v):
             return False
     return True
+
+
+# ═══════════ моно↔поли: хелперы пар и инвариантов (Трекер 8) ═══════════
+# Перенесены из issue_trackers.py (2026-12-09, аудит соответствия — запрос
+# пользователя: «в трекере существуют очереди проблем не включенные в единый
+# цикл; включи все очереди проблем даже пустые в оптимальные стадии»):
+# инварианты пар — свойство карточек материалов (домен фундамента Б2), а
+# очередь Б2 «пары с нарушенными инвариантами» и раздел «Трекер 8»
+# используют ОДИН сбор — одно место логики, F26.
+#
+# Правила согласования пар моно↔поли (веб-поиск 2026-12-03): физика границ
+# зёрен (ГЗ) задаёт, какие параметры пары инвариантны, а какие — направлены.
+#   Инварианты (химия и термодинамика фазы не зависят от зеренной структуры):
+#     Tпл (±5 K — примеси/Гиббс-Томсон), теплоёмкость (±2 %), твёрдость
+#     Мооса (±0.5), Пуассон (±5 %), плотность (±0.5 % беспористые; поли-
+#     спечённая ниже на пористость — поле `пористость_pct`), 8 сред
+#     химической_стойкости (зеркально: химия инвариантна).
+#   Моно ≥ поли: теплопроводность (рассеяние фононов/электронов на ГЗ:
+#     Si 148/133, 4H-SiC 490/120, AlN 290/170, PbTe ×5 — Bagieva 2012),
+#     высокотемпературное_окисление (ГЗ-диффузия кислорода, максимум +1),
+#     электропроводность полупроводников (ГЗ-барьеры: поли-Si на порядки),
+#     ползучесть/длительная прочность при T ≥ 0.5·Tпл (моно-лопатки ГТД),
+#     цена (моно дороже).
+#   Поли ≥ моно: предел текучести при 20 °C пластичных металлов
+#     (Холл–Петч: σ_поли = σ_моно + k·d^−1/2; Cu: CRSS 0.5 МПа → моно —
+#     единицы МПа против ~70 МПа отожжённого поли), вязкость ВЦТ-металлов
+#     (W: поли жёстче при T < T рекристаллизации).
+#   Класс-зависимые: прочность хрупких (Si, керамика, A3B5) — моно ≥ поли
+#     (ГЗ = слабые пути: поли-Si слабее моно — Borrero-López 2015); модуль
+#     Юнга/КТР моно анизотропны (Si 130…188 по осям), поли — изотропное
+#     среднее внутри диапазона (Cu 66…191 → поли 117).
+#   Допустимое расхождение: радиация ±1 (ГЗ-стоки дефектов против
+#     ГЗ-охрупчивания — оба эффекта реальны); теплопроводность — допуск
+#     ±10 % на неопределённость источников (8YSZ 1.8/2.0 — перекрытие
+#     источников, не ошибка).
+
+MP_ZERKALO = ("вода_и_влажность", "кислоты", "щёлочи", "солевой_туман",
+              "растворители_и_топливо", "биоповреждения", "уф_излучение")
+# инварианты фазы (блок, поле, отн. допуск, абс. допуск)
+MP_INVARIANT = (("термические", "температура_плавления_C", 0.0, 5.0),
+                ("термические", "теплоёмкость_Дж_кг_К", 0.02, 0.0),
+                ("механические", "твердость_мооса", 0.0, 0.5),
+                ("механические", "коэффициент_пуассона", 0.05, 0.0),
+                ("механические", "коэффициент_демпфирования", 0.25, 0.0))
+# направление моно ≥ поли (блок, поле, допуск пограничности)
+MP_MONO_GE = (("термические", "теплопроводность_вт_м_к", 0.10),
+              ("химическая_стойкость", "высокотемпературное_окисление", 0.0),
+              ("экономика", "цена_usd_kg", 0.0))
+
+
+def mp_chislo(v: dict, blok: str, pole: str):
+    """Число из блока варианта (строки-причины/null/булевы → None)."""
+    d = v.get(blok)
+    if not isinstance(d, dict):
+        return None
+    x = d.get(pole)
+    if isinstance(x, bool) or not isinstance(x, (int, float)):
+        return None
+    return float(x)
+
+
+def mp_para(fm: dict):
+    """Реальная пара моно↔поли (оба `существует: да`) → (моно, поли) / None."""
+    sv = [v for v in (fm.get("структурные_варианты") or []) if isinstance(v, dict)]
+    mono = next((v for v in sv if str(v.get("вариант")) == "монокристаллический"
+                 and str(v.get("существует")) == "да"), None)
+    poly = next((v for v in sv if str(v.get("вариант")) == "поликристаллический"
+                 and str(v.get("существует")) == "да"), None)
+    return (mono, poly) if mono and poly else None
+
+
+def mp_osnovnoy(fm: dict) -> str:
+    """Какой из пары моно/поли основной (для приоритета при зеркалировании)."""
+    sv = [v for v in (fm.get("структурные_варианты") or []) if isinstance(v, dict)]
+    for v in sv:
+        if str(v.get("вариант")) in ("монокристаллический", "поликристаллический") \
+                and str(v.get("основной")) == "да":
+            return str(v.get("вариант"))
+    return "поликристаллический"
+
+
+def mp_obyasneno(c: dict) -> bool:
+    """Маркер «источники сверены» в комментарии поля карточки (сверка §2а
+    выполнена — источники обоих вариантов названы в комментарии)."""
+    try:
+        txt = c["path"].read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return False
+    return any("источники сверены" in ln for ln in txt.splitlines())
+
+
+def sobrat_mono_poli(karty: list[dict]) -> dict:
+    """Инварианты и направления пар моно↔поли (Трекер 8; единый сбор для
+    раздела трекера и очереди Б2 единого цикла — F26).
+
+    karty — карточки материалов (реальные + фантастические); возвращает:
+      pary            — число проверенных реальных пар;
+      pary_fant       — число фантастических пар;
+      zerkalo/napravl/pogran/pogran_ok/invar/plotn/plotn_ok/radiaciya/
+      prochn          — списки строк-нарушений (§1–§6 Трекера 8).
+    """
+    pary = []
+    for c in karty:
+        pr = mp_para(c["fm"])
+        if pr:
+            pary.append((c, pr[0], pr[1]))
+
+    zerkalo: list[str] = []     # §1 химия не зеркальна
+    napravl: list[str] = []     # §2 моно < поли
+    pogran: list[str] = []      # §2а погранично (±10 %)
+    pogran_ok: list[str] = []   # §2а источники сверены
+    invar: list[str] = []       # §3 инварианты фазы
+    plotn: list[str] = []       # §4 плотность вне допуска
+    plotn_ok: list[str] = []    # §4 объяснено пористостью/сортаментом
+    radiaciya: list[str] = []   # §5 радиация ≥ 2
+    prochn: list[str] = []      # §6 прочность против направления класса
+    for c, mono, poly in pary:
+        stem = c["path"].stem
+        kl = str(c["fm"].get("класс") or "—")
+        for sreda in MP_ZERKALO:
+            a = mp_chislo(mono, "химическая_стойкость", sreda)
+            p = mp_chislo(poly, "химическая_стойкость", sreda)
+            if a is not None and p is not None and a != p:
+                zerkalo.append(f"- `{stem}`: {sreda} — моно {a:.0f} / поли "
+                               f"{p:.0f} (основной — {mp_osnovnoy(c['fm'])[:4]}; "
+                               "химия инвариантна — зеркалировать на основной)")
+        for blok, pole, dop in MP_MONO_GE:
+            a = mp_chislo(mono, blok, pole)
+            p = mp_chislo(poly, blok, pole)
+            if a is None or p is None or a >= p:
+                continue
+            if dop and (p - a) <= dop * max(abs(a), abs(p)):
+                if mp_obyasneno(c):
+                    pogran_ok.append(f"- `{stem}`: {pole} — моно {a:g} / поли {p:g} "
+                                     "(источники обоих вариантов сверены: "
+                                     "расхождение в пределах неопределённости "
+                                     "источников — маркер «источники сверены» "
+                                     "в комментарии поля)")
+                else:
+                    pogran.append(f"- `{stem}`: {pole} — моно {a:g} / поли {p:g} "
+                                  "(перекрытие источников ±10 % — проверить "
+                                  "источники обоих вариантов; сверка — "
+                                  "маркер «источники сверены» в комментарии "
+                                  "поля)")
+            else:
+                napravl.append(f"- `{stem}`: {pole} — моно {a:g} < поли {p:g} "
+                               "(ГЗ-рассеяние/ГЗ-диффузия: моно не может быть ниже)")
+        for blok, pole, rtol, atol in MP_INVARIANT:
+            a = mp_chislo(mono, blok, pole)
+            p = mp_chislo(poly, blok, pole)
+            if a is None or p is None:
+                continue
+            if abs(a - p) > max(atol, rtol * max(abs(a), abs(p))):
+                invar.append(f"- `{stem}`: {pole} — моно {a:g} / поли {p:g} "
+                             "(инвариант фазы — должно совпадать)")
+        a = mp_chislo(mono, "механические", "плотность_кг_м3")
+        p = mp_chislo(poly, "механические", "плотность_кг_м3")
+        if a is not None and p is not None:
+            dev = abs(a - p) / max(abs(a), abs(p))
+            por = mp_chislo(poly, "прочее", "пористость_pct")
+            por_strokoy = isinstance((poly.get("прочее") or {}).get("пористость_pct"), str)
+            klass_por = kl in ("керамика", "стеклокерамика", "углерод", "графит") or stem == "7782-42-5"
+            dop = 0.005
+            if por is not None and por >= 0.5:
+                dop = max(0.07, (por + 3) / 100)
+            elif por_strokoy:
+                dop = 0.07            # причина-сортамент (96–99.5 % плотности)
+            if klass_por:
+                dop = max(dop, 0.25)  # графит/углерод: структурная пористость
+            if dev > dop:
+                plotn.append(f"- `{stem}`: моно {a:g} / поли {p:g} — {dev * 100:.1f} % "
+                             "(допуск {d:.1f} %; беспористая фаза — одинаково)".format(d=dop * 100))
+            elif dev > 0.005:
+                plotn_ok.append(f"- `{stem}`: {dev * 100:.1f} % — объяснено "
+                                f"{'пористостью ' + str(por) + ' %' if por is not None else 'сортаментом/пористостью'}")
+        a = mp_chislo(mono, "химическая_стойкость", "радиация")
+        p = mp_chislo(poly, "химическая_стойкость", "радиация")
+        if a is not None and p is not None and abs(a - p) > 1:
+            radiaciya.append(f"- `{stem}`: моно {a:.0f} / поли {p:.0f} "
+                             "(±1 — физика ГЗ-стоков/охрупчивания; больше — проверить)")
+        for pole in ("предел_прочности_МПа", "предел_текучести_МПа"):
+            a = mp_chislo(mono, "механические", pole)
+            p = mp_chislo(poly, "механические", pole)
+            if a is None or p is None:
+                continue
+            if kl == "металл" and p < a:
+                prochn.append(f"- `{stem}` ({kl}): {pole} — поли {p:g} < моно {a:g} "
+                              "(Холл–Петч: пластичный поли не слабее моно при 20 °C)")
+            elif kl != "металл" and a < p:
+                prochn.append(f"- `{stem}` ({kl}): {pole} — моно {a:g} < поли {p:g} "
+                              "(хрупкие: ГЗ — слабые пути, моно не слабее поли)")
+
+    return {"pary": len(pary),
+            "pary_fant": sum(1 for c, _, _ in pary
+                             if "фантастические" in c["zone"]),
+            "zerkalo": zerkalo, "napravl": napravl, "pogran": pogran,
+            "pogran_ok": pogran_ok, "invar": invar, "plotn": plotn,
+            "plotn_ok": plotn_ok, "radiaciya": radiaciya, "prochn": prochn}
 
 
 # ── заполненность значений полей (директива пользователя 2026-12-02):
@@ -536,6 +753,73 @@ def sobrat_dannye(b: Baza) -> dict:
     tehnologii = b.zone("реальные данные/технологии")
     vis_teh = _visyachie_na_tehnologii(b)
 
+    # ── Б2: материальные очереди Трекера 1 и инварианты Трекера 8
+    #    (аудит 2026-12-09: все очереди трекера — в оптимальные стадии;
+    #    формулировки списков — как в разделах Трекеров 1/8, сбор — здесь,
+    #    одно место логики F26; порядок: блокирующие → верификация →
+    #    качество свойств → фоновые долги партиями) ──
+    known_mat = b.material_stems()
+    visyachie_mat = {st: src for st, src in refs.items()
+                     if st not in known_mat}
+    stroki_visyachih = [
+        f"`{s}` — {len(src)} ссылок" for s, src in
+        sorted(visyachie_mat.items(), key=lambda kv: -len(kv[1]))]
+    izvlecheny = [c["path"].stem for c in real
+                  if status_of(c["fm"]) == "извлечено"]
+    klass_proch = [c["path"].stem for c in real
+                   if status_of(c["fm"]) not in STUB_STATUSES
+                   and status_of(c["fm"]) != ""
+                   and str(c["fm"].get("класс")) == "прочее"]
+    bez_sostava = [c["path"].stem for c in real
+                   if status_of(c["fm"]) not in STUB_STATUSES
+                   and (c["fm"].get("химический_состав") in (None, "", "null"))]
+    avto_var: list[tuple[str, str]] = []
+    for c in real:
+        for v in c["fm"].get("структурные_варианты") or []:
+            if isinstance(v, dict) and variant_bez_dannyh(v):
+                avto_var.append((c["path"].stem, str(v.get("id")
+                                                     or v.get("вариант"))))
+                break
+    kachestvennye = [c["path"].stem for c in real
+                     if status_of(c["fm"]) not in STUB_STATUSES
+                     and status_of(c["fm"]) != ""
+                     and material_bez_chisel(c["fm"])]
+    bez_tseny_var: list[tuple[str, str]] = []
+    for c in real:
+        for v in c["fm"].get("структурные_варианты") or []:
+            if isinstance(v, dict) and variant_bez_ceny(v):
+                bez_tseny_var.append((c["path"].stem, str(v.get("id") or "")))
+    gruppy_trev = [c["path"].stem for c in real
+                   if str(c["fm"].get("исследовательская_группа") or "")
+                   == "требует_верификации"]
+    bez_mono = [c for c in real if poly_bez_mono(c["fm"])]
+    bez_poly = [c for c in real if mono_bez_poly(c["fm"])]
+    # инварианты пар моно↔поли (Трекер 8 §1–§6): уникальные стемы-нарушители
+    mp = sobrat_mono_poli(real + fant)
+    mp_narushiteli: dict[str, list[str]] = {}
+    for vid in ("zerkalo", "napravl", "invar", "plotn", "radiaciya", "prochn"):
+        for line in mp[vid]:
+            mp_narushiteli.setdefault(line.split("`")[1], []).append(vid)
+    stroki_mp = [f"`{stem}` — {', '.join(sorted(set(vidy)))}"
+                 for stem, vidy in sorted(mp_narushiteli.items())]
+    # причины-«нет данных» / «изделие» / «габариты» (фоновые — партиями)
+    def _stroki_prichin(karty_prichin: dict) -> list[str]:
+        return [f"`{stem}` — {len({p for s in po_blokam.values() for p in s})}"
+                " полей"
+                for stem, po_blokam in sorted(
+                    karty_prichin.items(),
+                    key=lambda x: (-len({p for s in x[1].values()
+                                         for p in s}), x[0]))]
+    stroki_netd = _stroki_prichin(nd["netd_karty"])
+    stroki_izd_gab = [
+        f"`{stem}` — изделие {len({p for s in nd['izd_karty'].get(stem, {}).values() for p in s})} / "
+        f"габариты {len({p for s in nd['gab_karty'].get(stem, {}).values() for p in s})}"
+        for stem in sorted(set(nd["izd_karty"]) | set(nd["gab_karty"]))]
+    stroki_dubley = [
+        f"CAS `{cas}` — {len(stems)} карточки: " + ", ".join(f"`{s}`" for s in stems)
+        for cas, stems in sorted(dc["dubli_cas"].items(),
+                                 key=lambda kv: (-len(kv[1]), kv[0]))]
+
     # ── сборка стадий (формулировки — STADII_FUNDAMENTA в konstanty.py) ──
     st_b1 = {"значения": [("карточек стандартов", len(standardy)),
                            ("карточек исследовательских групп", len(gruppy))],
@@ -561,7 +845,15 @@ def sobrat_dannye(b: Baza) -> dict:
                             f"{nd['null_vsego']} полей / "
                             f"{len(nd['karty_null'])} карточек"),
                            ("дублей по CAS (лишних карточек)",
-                            len(dc["dubli_cas"]))],
+                            len(dc["dubli_cas"])),
+                           ("верификация: извлечено → верифицировано "
+                            "(Трекер 1)", len(izvlecheny)),
+                           ("причин-«нет данных» полей (долг поиска; "
+                            "Трекер 1)", nd["netd_vsego"]),
+                           ("причин-«изделие/габариты» полей (переписать; "
+                            "Трекер 1)", nd["izd_vsego"] + nd["gab_vsego"]),
+                           ("пар моно↔поли с нарушенными инвариантами "
+                            "(Трекер 8 §1–§6)", len(mp_narushiteli))],
              "очереди": [("заглушки материалов с обратными ссылками "
                           "(приоритет заполнения — Трекер 1)",
                           [f"`{s}` — {n} ссылок"
@@ -576,7 +868,58 @@ def sobrat_dannye(b: Baza) -> dict:
                           [f"`{stem}` — "
                            f"{sum(len(p) for p in bloki.values())} "
                            "null-полей"
-                           for stem, bloki in nd["karty_null"]])]}
+                           for stem, bloki in nd["karty_null"]]),
+                         ("висячие ссылки на материалы — упомянуты в базе, "
+                          "карточки нет вовсе (Трекер 3/1; Т03 — "
+                          "критический; ссылки из BOM закроет прогон "
+                          "update-lists заглушками, ссылки из реализаций — "
+                          "курирование: карточка по разделу 3.1, алиас "
+                          "или правка поля)",
+                          stroki_visyachih[:15]),
+                         ("верификация: извлечено → верифицировано — сверка "
+                          "со вторым независимым источником (Трекер 1; "
+                          "заодно числа качественных карточек и цены "
+                          "вариантов)",
+                          [f"`{s}`" for s in izvlecheny[:15]]),
+                         ("заполненные с классом «прочее» — уточнить класс "
+                          "(Трекер 1)",
+                          [f"`{s}`" for s in klass_proch[:15]]),
+                         ("заполненные без химического состава (Трекер 1)",
+                          [f"`{s}`" for s in bez_sostava[:15]]),
+                         ("варианты без блоков данных — авто-варианты, "
+                          "заполнить при верификации (Трекер 1)",
+                          [f"`{s}` → `{v}`" for s, v in avto_var[:15]]),
+                         ("только качественные данные — числа к следующему "
+                          "циклу (Трекер 1)",
+                          [f"`{s}`" for s in kachestvennye[:15]]),
+                         ("варианты без цены без обоснования — фоновая, "
+                          "партиями (Трекер 1)",
+                          [f"`{s}` → `{v}`" for s, v in bez_tseny_var[:15]]),
+                         ("исследовательская_группа: требует_верификации — "
+                          "определить по источникам (Трекер 1)",
+                          [f"`{s}`" for s in gruppy_trev[:15]]),
+                         ("пара моно↔поли — вариант без ответа о втором "
+                          "(Трекер 1; поли без моно + моно без поли)",
+                          [f"`{c['path'].stem}` ({c['fm'].get('класс') or '—'})"
+                           for c in bez_mono + bez_poly][:15]),
+                         ("пары моно↔поли с нарушенными инвариантами "
+                          "(Трекер 8 §1–§6: zerkalo стойкость / napravl "
+                          "направление / invar инварианты / plotn "
+                          "плотность / radiaciya радиация / prochn "
+                          "прочность; полный разбор пары — раздел "
+                          "«Трекер 8» единого трекера)",
+                          stroki_mp[:15]),
+                         ("причины «нет данных» — долг поиска в других "
+                          "источниках, фоновая партиями (Трекер 1; "
+                          "директива 2026-12-03)",
+                          stroki_netd[:15]),
+                         ("причины «изделие/габариты части» — переписать на "
+                          "вещество/вариант, фоновая партиями (Трекер 1; "
+                          "директива 2026-12-06)",
+                          stroki_izd_gab[:15]),
+                         ("дубли по CAS — слить в одну карточку, фоновая "
+                          "партиями (Трекер 1; запрос 2026-12-06)",
+                          stroki_dubley[:15])]}
     st_b3 = {"значения": [("карточек технологий", len(tehnologii))],
              "очереди": [("висячие ссылки на технологии (создать карточку "
                           "по единому алгоритму, раздел 3.3)",
@@ -598,6 +941,18 @@ def sobrat_dannye(b: Baza) -> dict:
         "_null_dolg_kartochek": len(nd["karty_null"]),
         "_dubley_cas_grupp": len(dc["dubli_cas"]),
         "_dubley_cas_lishnih": dc["lishnih"],
+        "_visyachih_materialov": len(visyachie_mat),
+        "_izvlecheny": len(izvlecheny),
+        "_klass_prochee": len(klass_proch),
+        "_bez_sostava": len(bez_sostava),
+        "_avto_variantov": len(avto_var),
+        "_kachestvennyh": len(kachestvennye),
+        "_variantov_bez_tseny": len(bez_tseny_var),
+        "_grupp_trebuet_verifikacii": len(gruppy_trev),
+        "_par_bez_otveta": len(bez_mono) + len(bez_poly),
+        "_mp_narushiteley": len(mp_narushiteli),
+        "_prichin_netd_poley": nd["netd_vsego"],
+        "_prichin_izd_gab_poley": nd["izd_vsego"] + nd["gab_vsego"],
         "_fant_materialov": len(fant),
         "_tehnologiy": len(tehnologii),
         "_visyachih_na_tehnologii": len(vis_teh),

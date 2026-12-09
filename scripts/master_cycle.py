@@ -1,5 +1,34 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# 2026-12-09 (аудит соответствия — запрос пользователя: «в трекере
+#   существуют очереди проблем не включенные в единый цикл. включи все
+#   очереди проблем даже пустые в оптимальные стадии»): вычисляемые
+#   очереди всех стадий дополнены ВСЕМИ очередями проблем единого
+#   трекера, которым они принадлежат по зоне/работе закрытия (вне
+#   стадий — только ворота CI с порогом 0, неспособные накапливаться:
+#   Трекеры 0.1–0.3/4.1/5/7.1–7.2, и дисциплина соизменений Трекеров
+#   6.1–6.4 — задачи [взаимосвязь], п. 1 «Порядка работ»):
+#   С1 — модели без карточки в «модели_в_произведении» (Трекер 3 §4);
+#   С5 — целостность BOM-дерева (Трекер 0 §4–§6: рассинхроны/циклы/
+#   уровни) и очереди Трекера 2 (части без массы, суммы долей, F62
+#   записи/висячие вариант_id, нечисловые доли, без наследуемых, без
+#   технологий, неделимость, отбрасывание при интеграции) + битые
+#   md-ссылки зоны изделий (Трекер 3 §5); Б1 — битые md-ссылки зон
+#   стандартов/групп; Б2 — разделы тела материалов (Трекер 7 §4);
+#   Б2 остальное (Трекеры 1/8) — fond_bazy.py тем же коммитом; С6 —
+#   непокрытые подсистемы/подсистемы вне expected/карточки без
+#   подсистемы_покрыты (Трекер 10) и нарушители «высокий»/«средний»/
+#   «низкий» (Трекер 11 — прежде была только «критический»); С7 —
+#   материалы без «альтернативы»/некорректные значения/изделия без
+#   кандидатов (Трекер 9); С8 (последняя стадия — аудиты не перебивают
+#   контентные очереди, п. 5 «Порядка работ») — осиротевшие и каскадная
+#   перепроверка (аудиты трекера) + дрейф схемы (Трекеры 6.5/7.3/7.5:
+#   поля вне шаблона, версия схемы, R7-свежесть). Соизменения тем же
+#   коммитом: konstanty.py (описания очередей стадий), fond_bazy.py
+#   (Б2 — материальные очереди Трекеров 1/8, перенос mp_*),
+#   issue_trackers.py (Трекер 8 — импорт сбора из fond_bazy),
+#   алгоритмы/00_единый_алгоритм.md (§4.1–4.12, §10), воркфлоу
+#   master-cycle.yml/ediny-treker.yml (R12 — не старее скриптов).
 # 2026-12-09 (аудит соответствия — запрос пользователя: «проверь полное
 #   соответствие алгоритма, скриптов, воркфлоу и трекера, возможно ещё
 #   где-то есть не попадающие в единый цикл очереди; если да — исправь»):
@@ -187,18 +216,27 @@ from __future__ import annotations
 import datetime as _dt
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import ai_improvements as aim  # noqa: E402 — С7: кандидаты ИИ-улучшений
+import cascade_invalidate as kaskad  # noqa: E402 — С8: аудиты (осиротевшие, каскадная)
 import check_requirements as treq  # noqa: E402 — С6: соответствие Т01–Т12
+import dependency_map as dm  # noqa: E402 — С8: даты файлов (R7 — Трекер 6 §5)
 import fond_bazy as fb  # noqa: E402 — Б1–Б3: фундамент (единый алгоритм)
+import issue_trackers as it  # noqa: E402 — С8/Б2: razbor_shablona/razdely_tela
+#   (Трекеры 7.3–7.5 — дрейф схемы; Трекер 7 §4 — разделы тела материалов);
+#   импорт безопасен: issue_trackers не зависит от master_cycle (его
+#   запускает ediny_treker.py — дерево импортов ациклично)
 import realizations as rlz  # noqa: E402 — С6/С8: проценты выполнения моделей
+import sync_materials as sm  # noqa: E402 — С5: ref_to_stem/resolve_alias (F62)
 from baza import Baza  # noqa: E402 — единый скан базы
 from konstanty import (  # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
     KATEGORII_IZDELI,
     PRICHINA_NEZAPOLNENIYA,
+    SHABLONY_SOOTVETSTVIYA,
 )
 
 TODAY = _dt.date.today().isoformat()
@@ -268,6 +306,22 @@ def sobrat_dannye(b: Baza) -> dict:
                 visyachie.append(f"`{m['id'] or m['path'].stem}` → `{w}`")
     bez_modeley = sorted(set(po_stemam) - ssylki_na)
 
+    # ── С1 (дополнение 2026-12-09 — аудит «все очереди трекера в
+    #    оптимальные стадии»): модели без карточки в
+    #    «модели_в_произведении» (Трекер 3 §4) — произведение называет
+    #    модель, карточки которой нет (создать по 3.4 или поправить
+    #    ссылку) ──
+    vse_modeli = b.model_ids()
+    modeli_v_proizvedeniyah: dict[str, int] = {}
+    for c in proizvedeniya:
+        for m in _spisok((c["fm"] or {}).get("модели_в_произведении")):
+            if m not in vse_modeli:
+                modeli_v_proizvedeniyah[m] = \
+                    modeli_v_proizvedeniyah.get(m, 0) + 1
+    stroki_modeley_bez_kart = [
+        f"`{m}` — {n} упоминаний" for m, n in
+        sorted(modeli_v_proizvedeniyah.items(), key=lambda kv: -kv[1])]
+
     # ── С2/С3: модели × функции и ограничения ──
     modeli = b.tip("модель_SkyNet")
     bez_funkciy: list[str] = []
@@ -314,6 +368,160 @@ def sobrat_dannye(b: Baza) -> dict:
                     if c["тип"] in ("изделие", "часть", "сборка")]
     verhnie = [c for c in izdeliya_vse if not _eto_chast(c)]
     chasti = [c for c in izdeliya_vse if _eto_chast(c)]
+
+    # ── С5 (дополнение 2026-12-09 — аудит «все очереди трекера в
+    #    оптимальные стадии»): целостность BOM-дерева и очереди состава
+    #    (Трекер 0 §4–§6 + Трекер 2; сбор — как в сборщиках разделов
+    #    трекера, формулировки строк — verbatim) ──
+    uzly = [c for c in b.zone("реальные данные/изделия", "работа и и/изделия")
+            if c["тип"] in it.TIPY_UZLOV]
+    id_uzla = {c["id"]: c for c in uzly if c["id"]}
+    bom_visyachie: list[str] = []      # §4: карточки нет
+    bom_rassinhrony: list[str] = []    # §4: двусторонние рассинхроны
+    for c in uzly:
+        for d in _spisok((c["fm"] or {}).get("дочерние_части")):
+            child = id_uzla.get(d)
+            if child is None:
+                bom_visyachie.append(f"`{c['id']}` числит `{d}`, "
+                                     "но такой карточки нет")
+            elif str((child["fm"] or {}).get("родитель")) != c["id"]:
+                bom_rassinhrony.append(
+                    f"`{d}`: родитель `{(child['fm'] or {}).get('родитель')}`, "
+                    f"а `{c['id']}` числит его в дочерних")
+    for c in uzly:
+        rod = str((c["fm"] or {}).get("родитель") or "")
+        if rod in ("", "None", "null"):
+            continue
+        parent = id_uzla.get(rod)
+        if parent is None:
+            bom_visyachie.append(f"`{c['id']}` ссылается на несуществующего "
+                                  f"родителя `{rod}`")
+        elif c["id"] not in _spisok((parent["fm"] or {}).get("дочерние_части")):
+            bom_rassinhrony.append(f"`{c['id']}`: родитель `{rod}` "
+                                   "не числит его в дочерних")
+    bom_cikly: set[tuple[str, str]] = set()   # §5: циклы в иерархии
+    for start in uzly:
+        seen, cur = set(), start
+        while True:
+            rod = str((cur["fm"] or {}).get("родитель") or "")
+            if rod in ("", "None", "null"):
+                break
+            if rod in seen:
+                bom_cikly.add((start["id"], rod))
+                break
+            seen.add(rod)
+            nxt = id_uzla.get(rod)
+            if nxt is None:
+                break
+            cur = nxt
+    bom_urovni: list[str] = []        # §6: уровень_номер ≠ родитель + 1
+    for c in uzly:
+        rod = str((c["fm"] or {}).get("родитель") or "")
+        if rod in ("", "None", "null"):
+            continue
+        parent = id_uzla.get(rod)
+        if not parent:
+            continue
+        try:
+            u_cur = int((c["fm"] or {}).get("уровень_номер"))
+            u_rod = int((parent["fm"] or {}).get("уровень_номер"))
+        except (TypeError, ValueError):
+            continue
+        if u_cur != u_rod + 1:
+            bom_urovni.append(f"`{c['id']}`: уровень {u_cur}, "
+                              f"у родителя `{rod}` — {u_rod}")
+
+    # Трекер 2: части/массы/доли/F62/наследуемые/технологии/неделимость
+    izd_r = b.tip("изделие", zones={"реальные данные/изделия"})
+    sborki_r = b.tip("сборка", zones={"реальные данные/изделия"})
+    chasti_r = b.tip("часть", zones={"реальные данные/изделия"})
+    chasti_bez_massy = [c for c in chasti_r
+                        if not (((c["fm"] or {}).get("основные") or {})
+                                .get("масса_kg") not in (None, "", "null"))]
+    nedo_doli: list[str] = []         # сумма долей < 0.95
+    pere_doli: list[str] = []         # сумма долей > 1.05
+    f62_bez_varianta: list[str] = []  # записи BOM без вариант_id (F62)
+    f62_visyachie: list[str] = []     # вариант_id не резолвится (F62)
+    nechisl_doli: list[str] = []      # доля_массы не числом
+    for c in izd_r + sborki_r:
+        mf = (c["fm"] or {}).get("материалы_частей") or []
+        if not mf:
+            continue
+        try:
+            s_doli = sum(float(x.get("доля_массы") or 0) for x in mf)
+        except (TypeError, ValueError):
+            continue
+        if s_doli < 0.95:
+            nedo_doli.append(f"`{c['id']}` — сумма {s_doli:.2f} "
+                             f"по {len(mf)} записям")
+        elif s_doli > 1.05:
+            pere_doli.append(f"`{c['id']}` — сумма {s_doli:.2f} "
+                             f"по {len(mf)} записям")
+        n_bad = sum(1 for x in mf
+                    if not (isinstance(x.get("оптимальная_структура"), dict)
+                            and x["оптимальная_структура"].get("вариант_id")))
+        if n_bad:
+            f62_bez_varianta.append(f"`{c['id']}` — {n_bad} из {len(mf)} записей")
+        for x in mf:
+            if not isinstance(x, dict):
+                continue
+            d = x.get("доля_массы")
+            if d in (None, "", "null"):
+                continue
+            try:
+                float(d)
+            except (TypeError, ValueError):
+                nechisl_doli.append(f"`{c['id']}`: {d!r}")
+    vary_po_stemu: dict[str, set[str]] = {}
+    for c in b.zone("реальные данные/материалы"):
+        ids_var = {str(v.get("id"))
+                   for v in (c["fm"] or {}).get("структурные_варианты") or []
+                   if isinstance(v, dict) and v.get("id")}
+        if ids_var:
+            vary_po_stemu[c["path"].stem] = ids_var
+    for c in izd_r + sborki_r:
+        for x in (c["fm"] or {}).get("материалы_частей") or []:
+            if not isinstance(x, dict):
+                continue
+            opt = x.get("оптимальная_структура")
+            mat = str(x.get("материал") or "")
+            vid = str((opt or {}).get("вариант_id") or "")
+            if not vid or not mat:
+                continue
+            stem = sm.ref_to_stem(mat)
+            vary = vary_po_stemu.get(sm.resolve_alias(stem))
+            if vary is not None and vid not in vary:
+                f62_visyachie.append(f"`{c['id']}`: `{mat}` → `{vid}`")
+    bez_nasleduemyh = [c["id"] for c in izd_r
+                       if (c["fm"] or {}).get("материалы_частей")
+                       and not (c["fm"] or {}).get("наследуемые_материалы")]
+    bez_tehnologiy = [c["id"] for c in izd_r
+                      if (c["fm"] or {}).get("дочерние_части")
+                      and not (c["fm"] or {}).get("технологии_частей")]
+    # неделимость v11.1: листья-«промежуточные» + записи BOM о сборках
+    listya_promezhutochnye = [c for c in chasti_r + sborki_r
+                              if not (c["fm"] or {}).get("дочерние_части")
+                              and (c["fm"] or {}).get("уровень_иерархии")
+                              == "промежуточный"]
+    by_id_izd = {c["id"]: c for c in izd_r + sborki_r + chasti_r}
+    bom_na_sborkah: list[str] = []
+    for c in izd_r + sborki_r + chasti_r:
+        for z in (c["fm"] or {}).get("материалы_частей") or []:
+            if not isinstance(z, dict):
+                continue
+            t = by_id_izd.get(str(z.get("часть") or ""))
+            if t is not None and (t["fm"] or {}).get("дочерние_части"):
+                bom_na_sborkah.append(f"`{c['id']}` → `{z.get('часть')}` "
+                                      "(состав сборки — в её неделимых потомках)")
+    bez_otbrasyvaniya = [c for c in chasti_r
+                         if not (c["fm"] or {}).get("дочерние_части")
+                         and "отбрасывание_при_интеграции" not in (c["fm"] or {})]
+
+    def _ves_korpusa(c: dict) -> int:
+        n = str(c["id"]).lower()
+        return 0 if ("korpus" in n or "case" in n or "package" in n
+                     or "enclosure" in n) else 1
+    bez_otbrasyvaniya.sort(key=lambda c: (_ves_korpusa(c), str(c["id"])))
 
     # ── С4: пул реальных изделий (верхний уровень, по категориям) ──
     po_kategoriyam: dict[str, int] = {}
@@ -375,18 +583,20 @@ def sobrat_dannye(b: Baza) -> dict:
     d_treq = treq.sobrat_dannye(b)
     s_rlz, s_treq = d_rlz["сводка"], d_treq["сводка"]
 
-    # ── С6: критические нарушители Т02/Т03/Т12 по карточкам (ворота С6 —
-    # «ноль критических», §4.9/§4.11; агрегация очередей требований
-    # критической категории; полные перечни — реестр
-    # _требования_реализаций.md и раздел «Трекер 11» единого трекера) ──
-    krit_narushiteli: dict[str, list[str]] = {}
+    # ── С6: нарушители Т01–Т12 по категориям (ворота С6/С8 — §4.9/§4.11;
+    # агрегация очередей требований; полные перечни — реестр
+    # _требования_реализаций.md и раздел «Трекер 11» единого трекера;
+    # дополнение 2026-12-09 — аудит «все очереди трекера в оптимальные
+    # стадии»: прежде вычислялся только «критический», очереди «высокий»/
+    # «средний»/«низкий» (порядок устранения 4.11) были невидимы циклу) ──
+    narushiteli_po_kategoriyam: dict[str, dict[str, list[str]]] = {}
     for t in d_treq["требования"]:
-        if t["категория"] != "критический":
-            continue
         for rel, _detal in t["очередь"]:
-            krit_narushiteli.setdefault(rel, []).append(t["id"])
-    krit_top = sorted(krit_narushiteli.items(),
-                      key=lambda kv: (-len(kv[1]), kv[0]))
+            narushiteli_po_kategoriyam.setdefault(
+                t["категория"], {}).setdefault(rel, []).append(t["id"])
+    kat_top = {kat: sorted(k.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+               for kat, k in narushiteli_po_kategoriyam.items()}
+    krit_top = kat_top.get("критический", [])
 
     # ── С7: кандидаты ИИ-улучшений ──
     d_aim = aim.sobrat_dannye(b)
@@ -415,12 +625,177 @@ def sobrat_dannye(b: Baza) -> dict:
     na_povtor = [m for m in po_modelyam if m["процент"] == 100
                  and m["карточек_ии"] == 0]
 
+    # ── дополнение 2026-12-09 (аудит «все очереди трекера в оптимальные
+    #    стадии»): очереди Трекеров 9/10 для С6/С7, битые md-ссылки
+    #    (Трекер 3 §5 — по зонам-источникам: Б1 — стандарты/группы,
+    #    С5 — изделия), аудиты С8 (осиротевшие/каскадная — разделы 3–4
+    #    единого трекера) и дрейф схемы (Трекеры 6.5/7.3–7.5) ──
+    # С6/Трекер 10: непокрытые подсистемы (веб-поиск кандидатов —
+    # конвейер 4.9, этап 4), подсистемы вне expected (ошибка ⊆),
+    # карточки без подсистемы_покрыты
+    nepokrytye_podsis = [f"`{m['id']}` — {len(m['непокрыто'])}: "
+                         + ", ".join(f"`{p}`" for p in m["непокрыто"])
+                         for m in d_rlz["модели"] if m["непокрыто"]]
+    vne_expected = [f"`{m['id']}` — "
+                     + ", ".join(f"`{p}`" for p in m["вне_expected"])
+                     for m in d_rlz["модели"] if m["вне_expected"]]
+    kartochki_bez_podsistem = [f"`{mid}`: `{rel}`"
+                               for m in d_rlz["модели"]
+                               for rel in m["карточки_без_подсистем"]]
+    # С7/Трекер 9: материалы без поля «альтернативы» (приоритет —
+    # использований в BOM), некорректные значения, изделия без кандидатов
+    bez_polya_alt = sorted(
+        d_aim["без_поля"] or [],
+        key=lambda t: -len((d_aim["использований"] or {}).get(t[1], ())))
+    stroki_bez_polya_alt = [
+        f"`{stem}` — использований в BOM: "
+        f"{len((d_aim['использований'] or {}).get(stem, ()))}"
+        for _rel, stem in bez_polya_alt]
+    stroki_nekorrektnyh_alt = [
+        f"`{rel}` — `{raw}` ({pon})"
+        for rel, raw, pon in (d_aim["некорректные"] or [])]
+    stroki_bez_kandidatov = [
+        f"`{z['изделие']}` — материалов BOM без поля: {len(z['материалы'])}"
+        for z in sorted(d_aim["без_кандидатов"] or [],
+                        key=lambda x: x["изделие"])]
+
+    # Трекер 3 §5: битые Markdown-ссылки (вне зоны реализаций — очереди
+    # стадий по зонам карточек-источников; в зоне реализаций —
+    # перегенерация путей при пересборке С6, не стадийная очередь)
+    RE_MD = re.compile(r"\]\(([^)#\s]+?\.md)\)")
+    md_po_zonam: dict[str, list[str]] = {}
+    md_v_realizaciyah = 0
+    for c in b.cards:
+        try:
+            txt = c["path"].read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        for m in RE_MD.finditer(txt):
+            if m.group(1).lower().startswith(("http://", "https://", "/")):
+                continue
+            tgt = (c["path"].parent / m.group(1)).resolve()
+            try:
+                tgt.relative_to(b.root)
+            except ValueError:
+                continue
+            if not tgt.exists():
+                if b.in_rezultaty(c):
+                    md_v_realizaciyah += 1
+                else:
+                    md_po_zonam.setdefault(c["zone"], []).append(
+                        f"`{m.group(1)}` ← `{c['rel']}`")
+    md_b1 = (md_po_zonam.get("реальные данные/стандарты", [])
+             + md_po_zonam.get("реальные данные/исследовательские_группы", []))
+    md_s5 = (md_po_zonam.get("реальные данные/изделия", [])
+             + md_po_zonam.get("работа и и/изделия", []))
+
+    # С8: аудиты единого трекера (разделы 3–4) — осиротевшие карточки
+    # (по зонам) и каскадная перепроверка (top оснований; полные
+    # перечни — cascade_invalidate.py --report / единый трекер)
+    d_kaskad = kaskad.sobrat_dannye(b)
+    osirotevshie = [c for c in b.cards
+                    if c["zone"] != "результаты/модели"
+                    and d_kaskad["vhozhdeniya"].get(c["rel"], 0) == 0]
+    osirotevshie_po_zonam: dict[str, int] = {}
+    for c in osirotevshie:
+        osirotevshie_po_zonam[c["zone"]] = \
+            osirotevshie_po_zonam.get(c["zone"], 0) + 1
+    stroki_osirotevshih = [
+        f"`{zona}` — {n} карточек"
+        for zona, n in sorted(osirotevshie_po_zonam.items(),
+                              key=lambda kv: -kv[1])]
+    stroki_kaskada = [f"`{osn}` — {n} устаревших зависимых"
+                      for osn, n in d_kaskad["svodka"]["top_osnovaniy"][:15]]
+
+    # С8: дрейф схемы (Трекеры 6.5/7.3/7.5) — сверка карточек с
+    # шаблонами зон (razbor_shablona — как в Трекере 7) и свежесть R7
+    shablony_zon = {}
+    for zona, imja in SHABLONY_SOOTVETSTVIYA.items():
+        put_sh = b.root / "шаблоны" / imja
+        if put_sh.exists():
+            shablony_zon[zona] = it.razbor_shablona(put_sh)
+    polya_vne: dict[str, dict[str, int]] = {}   # зона → поле → карточек
+    kartochek_vne: dict[str, int] = {}          # зона → карточек с ними
+    versiya_drift: list[str] = []               # версия_схемы ≠ шаблону
+    razdely_net_mat = []                        # Трекер 7 §4: материалы
+    for c in b.cards:
+        zona = c["zone"]
+        sh = shablony_zon.get(zona)
+        if sh is None:
+            continue
+        if zona == "реальные данные/изделия" and c["тип"] in ("часть", "сборка"):
+            continue                  # плоский формат v9 — вне сверки (Трекер 7)
+        ozhidaemye = set(sh["ключи"])
+        if zona.startswith("работа и и/"):
+            # обёртка §12.7 = поля обёртки + полная карточка предка
+            imja_tipa = {"материал": "шаблон_материала.md",
+                         "изделие": "шаблон_изделия.md",
+                         "технология": "шаблон_технологии.md",
+                         "часть": "шаблон_изделия.md",
+                         "сборка": "шаблон_изделия.md"}.get(
+                            str((c["fm"] or {}).get("тип") or ""))
+            if imja_tipa:
+                put_tipa = b.root / "шаблоны" / imja_tipa
+                if put_tipa.exists():
+                    ozhidaemye |= set(it.razbor_shablona(put_tipa)["ключи"])
+        fm = c["fm"] or {}
+        lish = set(map(str, fm.keys())) - ozhidaemye
+        if lish:
+            kartochek_vne[zona] = kartochek_vne.get(zona, 0) + 1
+            for k in lish:
+                polya_vne.setdefault(zona, {})[k] = \
+                    polya_vne.setdefault(zona, {}).get(k, 0) + 1
+        meta = fm.get("метаданные")
+        vers = meta.get("версия_схемы") if isinstance(meta, dict) else None
+        if vers in (None, "", "None"):
+            versiya_drift.append(f"`{c['rel']}` — версия_схемы: нет")
+        elif sh["версия_схемы"] not in (None, "", "None") \
+                and str(vers) != str(sh["версия_схемы"]):
+            versiya_drift.append(f"`{c['rel']}` — версия_схемы: {vers} "
+                                 f"(шаблон: {sh['версия_схемы']})")
+        if zona == "реальные данные/материалы":
+            try:
+                text = c["path"].read_text(encoding="utf-8")
+            except OSError:
+                text = ""
+            razdely = it.razdely_tela(text)
+            net_razd = [r for r in sh["разделы"] if r not in razdely]
+            if net_razd:
+                razdely_net_mat.append(f"`{c['path'].stem}` — нет разделов: "
+                                       + ", ".join(net_razd))
+    stroki_polya_vne = [
+        f"**{zona}** ({kartochek_vne[zona]} карточек): "
+        + ", ".join(f"`{k}` ({n})"
+                    for k, n in sorted(v.items(), key=lambda kv: -kv[1])[:6])
+        for zona, v in sorted(polya_vne.items())]
+    # R7: карточки старее шаблона зоны (Трекер 6 §5; протокол дат)
+    daty = dm.daty_failov(b.root)
+    stroki_r7 = []
+    r7_vsego = 0
+    for sh_put, zony in sorted(dm.TEMPLATY_ZONY.items()):
+        d_sh = daty.get(sh_put, "")
+        if not d_sh:
+            continue
+        kart = sorted({r for z in zony
+                       for r in dm.kartochki_zony(b.root, z)})
+        stalevshie = [r for r in kart
+                     if daty.get(r, "") and daty[r] < d_sh]
+        r7_vsego += len(stalevshie)
+        if stalevshie:
+            stroki_r7.append(f"`{sh_put.split('/')[-1]}` — не пересматривалось "
+                              f"{len(stalevshie)} из {len(kart)} карточек")
+
     # ── сборка стадий (порядок и формулировки — EDINYI_TSIKL: С1–С5, Б1–Б3, С6–С8) ──
     st_s1 = {"значения": [("карточек произведений", len(proizvedeniya)),
                            ("ссылок моделей резолвится", len(ssylki_na))],
              "очереди": [("висячие ссылки моделей на произведения", visyachie),
                          ("произведения без ссылок от моделей",
-                          [f"`{w}`" for w in bez_modeley])]}
+                          [f"`{w}`" for w in bez_modeley]),
+                         ("модели без карточки в «модели_в_произведении» "
+                          "(Трекер 3 §4 — произведение называет модель, "
+                          "карточки которой нет; создать по разделу 3.4 "
+                          "или поправить ссылку)",
+                          stroki_modeley_bez_kart)]}
     st_s2 = {"значения": [("моделей (тип: модель_SkyNet)", len(modeli)),
                            ("с expected_subsystems", s_rlz["_с_ожидаемыми"]),
                            ("с канон_изделия (изделия канона — части "
@@ -495,7 +870,11 @@ def sobrat_dannye(b: Baza) -> dict:
                             "«материалы» — пересверка)",
                             len(svereno_tolko_materialy)),
                            ("полнота не требует сверки (не_проверено "
-                            "с причиной)", ne_trebuet_sverki)],
+                            "с причиной)", ne_trebuet_sverki),
+                           ("частей без отбрасывания_при_интеграции",
+                            len(bez_otbrasyvaniya)),
+                           ("записей BOM без вариант_id (F62)",
+                            len(f62_bez_varianta))],
              "очереди": [("изделия без декомпозиции (уровень не «неделимый»)",
                           [f"`{x}`" for x in bez_dekompozitsii]),
                          ("полнота состава не проверена (сверка с внешним "
@@ -505,14 +884,63 @@ def sobrat_dannye(b: Baza) -> dict:
                           "без поля — редакция правил до 2026-12-06; "
                           "пересверка: материалы и технологии, от перечня "
                           "источника)",
-                          [f"`{x}`" for x in svereno_tolko_materialy])]}
+                          [f"`{x}`" for x in svereno_tolko_materialy]),
+                         ("рассинхроны иерархии BOM: родитель ↔ "
+                          "дочерние_части (Трекер 0 §4 — висячие связи "
+                          "и двусторонние рассинхроны)",
+                          (bom_visyachie + bom_rassinhrony)[:15]),
+                         ("циклы в иерархии BOM (Трекер 0 §5)",
+                          [f"цикл достигается из `{s}` через `{r}`"
+                           for s, r in sorted(bom_cikly)]),
+                         ("номера уровней: уровень_номер ≠ родительский + 1 "
+                          "(Трекер 0 §6)",
+                          bom_urovni[:15]),
+                         ("части без массы — основные.масса_kg (Трекер 2)",
+                          [f"`{c['id']}`" for c in chasti_bez_massy][:15]),
+                         ("сумма долей массы вне 0.95–1.05 (Трекер 2; "
+                          "недоучёт + переучёт)",
+                          (nedo_doli + pere_doli)[:15]),
+                         ("записи материалы_частей без оптимальная_структура."
+                          "вариант_id — связь F62 (Трекер 2)",
+                          f62_bez_varianta[:15]),
+                         ("висячие вариант_id — не резолвятся в варианты "
+                          "материала, F62 (Трекер 2)",
+                          f62_visyachie[:15]),
+                         ("доля_массы не числом — молча выпадает из суммы "
+                          "(Трекер 2)",
+                          nechisl_doli[:15]),
+                         ("изделия с материалами частей, но без "
+                          "наследуемых_материалов (Трекер 2)",
+                          [f"`{x}`" for x in bez_nasleduemyh][:15]),
+                         ("изделия с частями, но без технологий обработки "
+                          "(Трекер 2)",
+                          [f"`{x}`" for x in bez_tehnologiy][:15]),
+                         ("материалы у промежуточных (не неделимых) узлов — "
+                          "неделимость v11.1 (Трекер 2: листья-"
+                          "«промежуточные» + записи BOM о сборках)",
+                          ([f"`{c['id']}` — лист с меткой «промежуточный»"
+                            for c in listya_promezhutochnye]
+                           + bom_na_sborkah)[:15]),
+                         ("неделимые части без отбрасывания_при_интеграции "
+                          "(Трекер 2; сверху — корпуса korpus/case/package/"
+                          "enclosure — типовой случай «да»; несущие/защитные "
+                          "— «нет» с причиной; раздел 3.2, этап 3a)",
+                          [f"`{c['id']}`" for c in bez_otbrasyvaniya][:15]),
+                         ("битые Markdown-ссылки в зонах изделий (Трекер 3 "
+                          "§5 — правка тел карточек зоны; в зоне "
+                          "реализаций — перегенерация путей при пересборке "
+                          "С6, не стадийная очередь)",
+                          md_s5[:15])]}
     st_s6 = {"значения": [("средний процент выполнения", s_rlz["_средний_процент"]),
                            ("моделей со 100% подсистем", s_rlz["_моделей_100"]),
                            ("карточек реализаций", s_rlz["_карточек"]),
                            ("карточек с привязкой реализует_канонное_изделие",
                             s_rlz["_карточек_с_привязкой"]),
                            ("нарушений Т01–Т12", s_treq["_нарушений"]),
-                           ("— из них критических", s_treq["_критический"])],
+                           ("— из них критических", s_treq["_критический"]),
+                           ("— высокий / средний / низкий",
+                            f"{s_treq['_высокий']} / "
+                            f"{s_treq['_средний']} / {s_treq['_низкий']}")],
              "очереди": [("модели без expected_subsystems (возврат к С2 — "
                           "канон, разделы 3.4/4.9: процент неопределим, "
                           "сначала разбор канона)",
@@ -531,6 +959,41 @@ def sobrat_dannye(b: Baza) -> dict:
                           [f"`{rel}` — {len(ids)} критических "
                            f"({', '.join(sorted(set(ids)))})"
                            for rel, ids in krit_top[:15]]),
+                         ("нарушители категории «высокий» (Т01/Т04/Т05 — "
+                          "Трекер 11 §3; порядок устранения 4.11; первые "
+                          "15 карточек, полные перечни — реестр "
+                          "_требования_реализаций.md)",
+                          [f"`{rel}` — {len(ids)} высоких "
+                           f"({', '.join(sorted(set(ids)))})"
+                           for rel, ids in
+                           kat_top.get("высокий", [])[:15]]),
+                         ("нарушители категории «средний» (Т06/Т07/Т08 — "
+                          "Трекер 11 §4; Т07-агрегат — масса против "
+                          "канона; первые 15 карточек)",
+                          [f"`{rel}` — {len(ids)} средних "
+                           f"({', '.join(sorted(set(ids)))})"
+                           for rel, ids in
+                           kat_top.get("средний", [])[:15]]),
+                         ("нарушители категории «низкий» (Т09/Т10/Т11 — "
+                          "Трекер 11 §5; закрываются вместе с "
+                          "верификацией; первые 15 карточек)",
+                          [f"`{rel}` — {len(ids)} низких "
+                           f"({', '.join(sorted(set(ids)))})"
+                           for rel, ids in
+                           kat_top.get("низкий", [])[:15]]),
+                         ("непокрытые подсистемы по моделям — веб-поиск "
+                          "кандидатов (Трекер 10 §2; конвейер 4.9, этап 4: "
+                          "сначала база, затем веб-поиск; полный перечень "
+                          "— реестр _реализации_моделей.md, раздел 3)",
+                          nepokrytye_podsis[:15]),
+                         ("подсистемы вне expected_subsystems — ошибка ⊆ "
+                          "(Трекер 10 §4: подсистемы_покрыты обязаны быть "
+                          "подмножеством expected — сначала expected, "
+                          "потом покрытие)",
+                          vne_expected[:15]),
+                         ("карточки реализаций без подсистемы_покрыты "
+                          "(Трекер 10 §5 — не участвуют в проценте модели)",
+                          kartochki_bez_podsistem[:15]),
                          ("канонные устройства без реального покрытия "
                           "(изменение 2026-12-09: привязка карточек полем "
                           "реализует_канонное_изделие — одна фантастическая "
@@ -550,25 +1013,82 @@ def sobrat_dannye(b: Baza) -> dict:
                            for m in d_rlz["модели"] if m["заглушки"]])]}
     st_s7 = {"значения": [("кандидатов в очереди", len(kandidaty)),
                            ("изделий-предков с обёртками §12.7", len(obertki)),
-                           ("кандидатов без обёрток", len(bez_obertok))],
+                           ("кандидатов без обёрток", len(bez_obertok)),
+                           ("материалов без поля «альтернативы»",
+                            len(bez_polya_alt)),
+                           ("изделий без кандидатов", len(stroki_bez_kandidatov))],
              "очереди": [("изделия с кандидатами улучшений, но без обёрток",
                           [f"`{x}`" for x in bez_obertok]),
                          ("записи BOM без значимые_параметры (прогноз "
                           "заблокирован)",
                           [f"`{ch}` — материал `{st}`"
-                           for ch, st, _izd in bez_parametrov])]}
+                           for ch, st, _izd in bez_parametrov]),
+                         ("материалы без поля «альтернативы» — очередь "
+                          "заполнения (Трекер 9 §1; приоритет — "
+                          "использований в BOM изделий: чем больше изделий "
+                          "применяют материал, тем раньше заполнение даёт "
+                          "кандидатов)",
+                          stroki_bez_polya_alt[:15]),
+                         ("некорректные значения поля «альтернативы» "
+                          "(Трекер 9 §1 — канонический формат: CAS-номер "
+                          "или стем файла)",
+                          stroki_nekorrektnyh_alt[:15]),
+                         ("изделия без кандидатов — материалы BOM без "
+                          "«альтернатив» (Трекер 9 §3)",
+                          stroki_bez_kandidatov[:15])]}
     st_s8 = {"значения": [("моделей с ии-вариантом реализаций",
                            sum(1 for m in po_modelyam if m["карточек_ии"] > 0)),
                            ("моделей с полным циклом (100% + ии)",
                             len(s_polnym_tiklom)),
-                           ("моделей на повторной сборке С6", len(na_povtor))],
+                           ("моделей на повторной сборке С6", len(na_povtor)),
+                           ("осиротевших карточек (аудит)", len(osirotevshie)),
+                           ("устаревших пар перепроверки (аудит)",
+                            d_kaskad["svodka"]["ustarevshih_par"])],
              "очереди": [("модели со 100% подсистем без ии-варианта — "
                           "повторная сборка С6 на улучшенных изделиях",
-                          [f"`{m['id']}`" for m in na_povtor])]}
+                          [f"`{m['id']}`" for m in na_povtor]),
+                         ("осиротевшие карточки по зонам (аудит единого "
+                          "трекера, раздел 3: без входящих ссылок — не "
+                          "приговор, а сигнал «кто должен был сослаться и "
+                          "не сослал»; заполнить недостающие связи или "
+                          "осознать одиночество; полный список — "
+                          "cascade_invalidate.py --report)",
+                          stroki_osirotevshih),
+                         ("каскадная перепроверка зависимых (аудит единого "
+                          "трекера, раздел 4: основание новее зависимого — "
+                          "пересверить партиями; топ-15 оснований, полный "
+                          "отчёт — cascade_invalidate.py --report)",
+                          stroki_kaskada),
+                         ("дрейф схемы: поля front matter вне шаблона зоны "
+                          "(Трекер 7 §3 — наследие v9; закрытие — "
+                          "соизменение шаблонов или миграция карточек "
+                          "партиями; полный разбор по зонам — раздел "
+                          "«Трекер 7» единого трекера)",
+                          stroki_polya_vne),
+                         ("дрейф схемы: версия_схемы карточек ≠ шаблону "
+                          "зоны (Трекер 7 §5; полные перечни — раздел "
+                          "«Трекер 7»)",
+                          versiya_drift[:15]),
+                         ("свежесть R7: карточки, не пересматривавшиеся "
+                          "после изменения шаблона зоны (Трекер 6 §5; "
+                          "задачи R7 не закрываются, пока есть "
+                          f"непересмотренные карточки; всего — {r7_vsego})",
+                          stroki_r7)]}
 
     sborki = {"Б1": st_b1, "Б2": st_b2, "Б3": st_b3,
               "С1": st_s1, "С2": st_s2, "С3": st_s3, "С4": st_s4,
               "С5": st_s5, "С6": st_s6, "С7": st_s7, "С8": st_s8}
+    # Б1: битые md-ссылки зон стандартов/групп (Трекер 3 §5 — правка тел
+    # карточек-источников зоны справочников; дополнение 2026-12-09)
+    st_b1["очереди"].append(
+        ("битые Markdown-ссылки в зонах стандартов/групп (Трекер 3 §5 — "
+         "правка тел карточек зоны)", md_b1[:15]))
+    # Б2: карточки материалов без разделов тела шаблона (Трекер 7 §4;
+    # остальная материальная очередь Б2 — fond_bazy.py, тот же коммит)
+    st_b2["очереди"].append(
+        ("карточки материалов без разделов тела шаблона (Трекер 7 §4 — "
+         "долг текстовой части карточки, не ошибка данных)",
+         razdely_net_mat[:15]))
     stadii: list[dict] = []
     for opis in EDINYI_TSIKL:
         s = dict(opis)                       # id, стадия, шаг, метрика,
@@ -624,12 +1144,45 @@ def sobrat_dannye(b: Baza) -> dict:
         "_моделей_100": s_rlz["_моделей_100"],
         "_нарушений": s_treq["_нарушений"],
         "_нарушений_критических": s_treq["_критический"],
+        "_нарушений_высоких": s_treq["_высокий"],
+        "_нарушений_средних": s_treq["_средний"],
+        "_нарушений_низких": s_treq["_низкий"],
         "_кандидатов": len(kandidaty),
         "_изделий_с_обёртками": len(obertki),
         "_кандидатов_без_обёрток": len(bez_obertok),
         "_моделей_с_ии": sum(1 for m in po_modelyam if m["карточек_ии"] > 0),
         "_моделей_полный_цикл": len(s_polnym_tiklom),
         "_моделей_повтор_с6": len(na_povtor),
+        # ── дополнение 2026-12-09 (аудит «все очереди трекера — в стадии»):
+        # счётчики новых очередей — сверяются с разделами единого трекера ──
+        "_моделей_без_карточки_в_произведении": len(modeli_v_proizvedeniyah),
+        "_битых_md_ссылок_вне_реализаций": sum(len(v) for v in
+                                                md_po_zonam.values()),
+        "_битых_md_ссылок_в_реализациях": md_v_realizaciyah,
+        "_bom_рассинхронов": len(bom_visyachie) + len(bom_rassinhrony),
+        "_bom_циклов": len(bom_cikly),
+        "_bom_уровней_несогласовано": len(bom_urovni),
+        "_частей_без_массы": len(chasti_bez_massy),
+        "_сумм_долей_вне_нормы": len(nedo_doli) + len(pere_doli),
+        "_записей_bom_без_варианта_f62": len(f62_bez_varianta),
+        "_висячих_вариантов_f62": len(f62_visyachie),
+        "_нечисловых_долей": len(nechisl_doli),
+        "_изделий_без_наследуемых": len(bez_nasleduemyh),
+        "_изделий_без_технологий": len(bez_tehnologiy),
+        "_листьев_промежуточных": len(listya_promezhutochnye),
+        "_bom_записей_о_сборках": len(bom_na_sborkah),
+        "_частей_без_отбрасывания": len(bez_otbrasyvaniya),
+        "_моделей_с_непокрытыми": len(nepokrytye_podsis),
+        "_подсистем_вне_expected": len(vne_expected),
+        "_карточек_без_подсистем_покрыты": len(kartochki_bez_podsistem),
+        "_материалов_без_альтернатив": len(bez_polya_alt),
+        "_некорректных_альтернатив": len(stroki_nekorrektnyh_alt),
+        "_изделий_без_кандидатов": len(stroki_bez_kandidatov),
+        "_осиротевших": len(osirotevshie),
+        "_устаревших_пар": d_kaskad["svodka"]["ustarevshih_par"],
+        "_дрейф_полей_вне_шаблона": sum(kartochek_vne.values()),
+        "_дрейф_версий_схемы": len(versiya_drift),
+        "_r7_несвежих": r7_vsego,
         "_следующий_шаг": sleduyushchiy or "все очереди пусты",
     }
     return {"стадии": stadii, "модели": po_modelyam, "сводка": svodka}
