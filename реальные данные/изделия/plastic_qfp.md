@@ -9,7 +9,7 @@ id: izdelie_plastic_qfp
 стандарты:
 - Resonac CEL-9240 ZHF10HT3W / HF10, CEL-8240 HF10, CEL-9200 HF10 / HF9 — марки leadframe EMC
 - JEDEC J-STD-020
-- JEDEC MS-024 (QFP размеры тела/шаг выводов семейство)
+- JEDEC MS-026
 - UL 94
 дополнительные:
   класс_компонента: электронные
@@ -47,7 +47,8 @@ id: izdelie_plastic_qfp
     url: https://www.resonac.com/products/semi-backend-process/76/011.html
     дата: '2026-11-08'
   создано: '2026-11-08'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # material_plastic_qfp — Корпусной пластик QFP (алиас EMC)

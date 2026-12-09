@@ -7,8 +7,8 @@ id: izdelie_gst_chalcogenide
 подсистема: компоненты
 исследовательская_группа: group_intel_micron
 стандарты:
-- JEDEC JESD22 — методы надёжностных испытаний памяти (endurance/retention/TID-квалификация PCM)
-- AEC-Q100 — квалификация ePCM-компонентов automotive
+- JEDEC JESD22
+- AEC-Q100
 - mil-std-883
 дополнительные:
   класс_компонента: электронные
@@ -38,7 +38,7 @@ id: izdelie_gst_chalcogenide
     url: https://www.techinsights.com/blog/intel-3d-xpoint-memory-die-removed-intel-optanetm-pcm-phase-change-memory
     дата: '2026-11-08'
   создано: '2026-11-08'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
 ---
 # material_gst_chalcogenide — Халькогенид GST для PCM-ячеек (алиас Ge2Sb2Te5)
 

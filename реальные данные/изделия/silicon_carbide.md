@@ -7,8 +7,7 @@ id: izdelie_silicon_carbide
 подсистема: компоненты
 исследовательская_группа: group_wolfspeed
 стандарты:
-  - JEDEC JEP180 (guideline for SiC power device qualification)
-  - AQG 324 (автомобильная квалификация силовых модулей, включая SiC)
+  - AQG 324
   - SEMI M55
 дополнительные:
   класс_компонента: электронные
