@@ -159,6 +159,9 @@ def sobrat_dannye(b: Baza) -> dict:
         bez_podsystem: list[str] = []
         zaglushki: dict[str, set[str]] = {}
         pokrytiy_funkciy: list[float] = []
+        s_kanon_ustroistvom = 0          # карточек с реализует_канонное_изделие
+        privyazki: set[str] = set()      # строки канонных устройств из карточек
+        ne_privyazano: list[str] = []    # карточки с полем вне канона модели
         for rc in po_modelyam.get(mid, []):
             rfm = rc["fm"] or {}
             kartocek += 1
@@ -170,6 +173,12 @@ def sobrat_dannye(b: Baza) -> dict:
                 pokryto |= {str(p) for p in pods if p}
             else:
                 bez_podsystem.append(rc["rel"])
+            # 2026-12-09: привязка карточки к канонному устройству
+            # (одна фантастическая часть → набор реальных изделий)
+            rk = rfm.get("реализует_канонное_изделие")
+            if isinstance(rk, str) and rk.strip():
+                s_kanon_ustroistvom += 1
+                privyazki.add(rk.strip())
             pf = rfm.get("покрытие_функций_pct")
             if isinstance(pf, (int, float)) and not isinstance(pf, bool):
                 pokrytiy_funkciy.append(float(pf))
@@ -179,8 +188,6 @@ def sobrat_dannye(b: Baza) -> dict:
                 if karta and _status_karty(karta["fm"] or {}) in STUB_STATUSES:
                     zaglushki.setdefault(stem, set()).add(rc["rel"])
 
-        pokryto_ozh = pokryto & set(ozhidaemye)
-        vne = sorted(pokryto - set(ozhidaemye))
         # ── канон_изделия → подсистемы найденных канонных устройств ──
         # (изменение 2026-12-09: expected выводится из канона; очередь
         # «expected без опоры на канон» — пересборка по разделу 3.4 п.4)
@@ -190,6 +197,18 @@ def sobrat_dannye(b: Baza) -> dict:
         expected_bez_kanona = ([e for e in ozhidaemye
                                 if e not in kanon_podsystemy]
                                if kanon_podsystemy else [])
+        # канонные устройства модели (значения канон_изделия; изменение
+        # 2026-12-09: одна фантастическая часть → набор реальных изделий)
+        kanon_ustroistva = (sorted({str(u).strip()
+                                    for spisok in kanon.values()
+                                    for u in (spisok or []) if str(u).strip()})
+                            if isinstance(kanon, dict) else [])
+        # привязки карточек, не совпавшие ни с одним канонным устройством
+        ne_privyazano = sorted(p for p in privyazki
+                               if p not in kanon_ustroistva)
+        kanon_ne_pokryto = [u for u in kanon_ustroistva if u not in privyazki]
+        pokryto_ozh = pokryto & set(ozhidaemye)
+        vne = sorted(pokryto - set(ozhidaemye))
         modeli.append({
             "id": mid,
             "путь": c["rel"],
@@ -207,6 +226,11 @@ def sobrat_dannye(b: Baza) -> dict:
             "покрытий_функций": sorted(set(pokrytiy_funkciy)),
             "канон_подсистемы": kanon_podsystemy,
             "expected_без_канона": expected_bez_kanona,
+            "канонных_устройств": len(kanon_ustroistva),
+            "карточек_с_привязкой": s_kanon_ustroistvom,
+            "канон_покрыто": [u for u in kanon_ustroistva if u in privyazki],
+            "канон_не_покрыто": kanon_ne_pokryto,
+            "привязки_вне_канона": ne_privyazano,
         })
 
     # ── карточки реализаций у модели без карточки модели (сироты) ──
@@ -239,6 +263,11 @@ def sobrat_dannye(b: Baza) -> dict:
                                             if m["expected_без_канона"]),
         "_expected_без_канона_подсистем": sum(len(m["expected_без_канона"])
                                               for m in modeli),
+        "_канонных_устройств": sum(m["канонных_устройств"] for m in modeli),
+        "_карточек_с_привязкой": sum(m["карточек_с_привязкой"] for m in modeli),
+        "_канонных_покрыто": sum(len(m["канон_покрыто"]) for m in modeli),
+        "_привязок_вне_канона": sum(len(m["привязки_вне_канона"])
+                                    for m in modeli),
     }
     return {"модели": modeli, "сводка": svodka, "сироты": siroty}
 
@@ -288,6 +317,10 @@ def reestr_md(d: dict) -> str:
         f"| Моделей с разбором канона до устройств (канон_изделия) | {s['_моделей_с_каноном']} |",
         f"| — моделей с expected БЕЗ опоры на канон (пересборка — раздел 10) | {s['_expected_без_канона_моделей']} |",
         f"| — expected-подсистем без канонных устройств | {s['_expected_без_канона_подсистем']} |",
+        f"| Канонных устройств моделей (значения канон_изделия) | {s['_канонных_устройств']} |",
+        f"| — покрыто привязками карточек (реализует_канонное_изделие) | {s['_канонных_покрыто']} |",
+        f"| Карточек реализаций с привязкой к канонному устройству | {s['_карточек_с_привязкой']} |",
+        f"| Привязок вне канона модели (ошибка — раздел 11) | {s['_привязок_вне_канона']} |",
         "",
     ]
 
@@ -440,6 +473,45 @@ def reestr_md(d: dict) -> str:
                                        for p in m["expected_без_канона"])
                           + f" | {len(m['канон_подсистемы'])} |")
         chasti.append("")
+
+    # ── 11. канонные устройства без реального покрытия (изменение 2026-12-09) ──
+    chasti += ["## 11. Канонные устройства без реального покрытия (привязка карточек)", "",
+               "Изменение 2026-12-09 (запрос пользователя: «одна фантастическая "
+               "часть модели может соответствовать набору из нескольких "
+               "реальных изделий»): карточка реализации может нести поле "
+               "`реализует_канонное_изделие` — ТОЧНУЮ строку-значение из "
+               "`канон_изделия` базовой модели (машиночитаемая связь «канонная "
+               "часть → реальные изделия»; несколько карточек с одной строкой — "
+               "набор изделий на одну фантастическую часть; карточка с набором "
+               "`используемые_изделия` — сборка канонного устройства — разделы 3.5 "
+               "и 4.9 этапы 4–5). Ниже — канонные устройства, на которые не "
+               "ссылается ни одна карточка модели (заполнить привязку при "
+               "создании/итерации реализации — раздел 4.9, этап 5), и привязки, "
+               "не совпавшие с каноном модели (опечатка или несверенный канон).", ""]
+    s_s_kanonom = [m for m in d["модели"] if m["канонных_устройств"]]
+    if not s_s_kanonom:
+        chasti += ["Канонных устройств в карточках моделей нет (канон не "
+                   "разобран — очередь раздела 4).", ""]
+    else:
+        chasti.append("| Модель | Канонных устройств | Покрыто привязками | "
+                      "Без покрытия (очередь) |")
+        chasti.append("|---|---:|---:|---|")
+        for m in s_s_kanonom:
+            spisok = ("; ".join(f"«{u[:60]}{'…' if len(u) > 60 else ''}»"
+                                for u in m["канон_не_покрыто"][:6])
+                      + (f" и ещё {len(m['канон_не_покрыто']) - 6}"
+                         if len(m["канон_не_покрыто"]) > 6 else ""))
+            chasti.append(f"| `{m['id']}` | {m['канонных_устройств']} | "
+                          f"{len(m['канон_покрыто'])} | {spisok or '—'} |")
+        chasti.append("")
+        vne_privyazki = [(m["id"], u) for m in d["модели"]
+                         for u in m["привязки_вне_канона"]]
+        if vne_privyazki:
+            chasti += ["Привязки вне канона модели (реализует_канонное_изделие "
+                       "не совпало ни с одним значением канон_изделия — "
+                       "опечатка или канон не сверен):", ""]
+            chasti += [f"- `{mid}`: «{u[:80]}…»" for mid, u in vne_privyazki]
+            chasti.append("")
 
     chasti += [f"_Реестр пересоздаётся `{GENERATOR}`; изменение карточек "
                "моделей (expected_subsystems) или реализаций "
