@@ -191,7 +191,8 @@ cas: null   # сплав Ti-6Al-4V — единого CAS-номера нет
 стандарты:
 - ASTM B265
 - ASTM B348
-- ASTM F136 / ISO 5832-3 (имплантабельный Ti-6Al-4V ELI)
+- ASTM F136
+- ISO 5832-3
 - AMS 4928
 - AMS 4911
 - AMS 4965
@@ -231,7 +232,7 @@ cas: null   # сплав Ti-6Al-4V — единого CAS-номера нет
     url: 'https://kyocera-sgstool.co.uk/titanium-resources/titanium-information-everything-you-need-to-know/ti-6al-4v-grade-5-titanium-alloy-data-sheet'
     проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-12-05'
+  обновлено: '2026-12-09'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # ti-6al-4v
