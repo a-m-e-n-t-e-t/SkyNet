@@ -45,6 +45,7 @@ id: izdelie_povorotnoe_uplotnenie
 - sic_b4c_nanostrukturirovannyi_gibrid
 - ss_316l
 - steel_1045
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 
