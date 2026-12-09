@@ -9,7 +9,7 @@ id: izdelie_silicon_carbide
 стандарты:
   - JEDEC JEP180 (guideline for SiC power device qualification)
   - AQG 324 (автомобильная квалификация силовых модулей, включая SiC)
-  - SEMI M106 (SiC substrate specification)
+  - SEMI M55
 дополнительные:
   класс_компонента: электронные
   ширина_запрещённой_зоны_эВ: '4H: 3.26; 6H: 3.03 (Si: 1.12)'
@@ -42,7 +42,8 @@ id: izdelie_silicon_carbide
     url: https://www.sciencedirect.com/science/article/pii/S1369800124002439
     дата: '2026-11-08'
   создано: '2026-11-08'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # material_silicon_carbide — Рабочий SiC приборных применений (алиас)

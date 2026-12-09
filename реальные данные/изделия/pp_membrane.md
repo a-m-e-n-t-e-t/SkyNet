@@ -7,7 +7,7 @@ id: izdelie_pp_membrane
 подсистема: компоненты
 исследовательская_группа: null
 стандарты:
-  - ГОСТ 26996-86 (полипропилен и сополимеры пропилена — марки сырья)
+  - ГОСТ 26996-86
   - ASTM F316 (поровые характеристики мембранных фильтров — bubble point / пористость)
   - IEC 60086-2
 дополнительные:
@@ -38,7 +38,8 @@ id: izdelie_pp_membrane
     url: https://www.ineos.com/globalassets/ineos-group/businesses/ineos-olefins-and-polymers-usa/products/technical-information--patents/ineos-engineering-properties-of-pp.pdf
     дата: '2026-11-08'
   создано: '2026-11-08'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # material_pp_membrane — Микропористая полипропиленовая мембрана-сепаратор
 
