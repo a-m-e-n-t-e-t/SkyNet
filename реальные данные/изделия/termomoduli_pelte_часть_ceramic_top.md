@@ -56,6 +56,7 @@ scaling_type: количественный
 источник: web_search
 источник_url: https://thermal.ferrotec.com/products/peltier-thermoelectric-cooler-modules/9500_127_060-b
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_termomoduli_pelte_ceramic_top
 

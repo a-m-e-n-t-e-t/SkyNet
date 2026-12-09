@@ -46,6 +46,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://www.fushunspecialsteel.com/astm-a228-music-wire
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_dvoinaya_sshitaya_magnitnaya_myshtsa_unist_spring

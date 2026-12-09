@@ -43,6 +43,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://citylabs.net/technology-overview
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_micropillars
 

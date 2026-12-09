@@ -52,6 +52,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.jsap.or.jp/jsapi/Pdf/Number08/04_InvitedReviewPaper.pdf
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_kondensatory_keramicheskie_inner_electrodes
 

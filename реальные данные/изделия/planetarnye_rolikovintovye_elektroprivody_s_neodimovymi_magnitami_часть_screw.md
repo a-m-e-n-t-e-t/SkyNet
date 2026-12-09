@@ -42,6 +42,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/tpi/downloads_8/tpi_291_de_en.pdf
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami_screw

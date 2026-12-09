@@ -49,6 +49,7 @@ scaling_type: количественный
 источник_url: https://shop.nanografi.com/blog/how-to-use-mesocarbon-microbeads-graphite-micron-powders-in-the-battery-industry
 источник_дата: 2026-11-06
 источник_разбора: веб-верификация
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_tverdotelnye_akkumulyatory_anode

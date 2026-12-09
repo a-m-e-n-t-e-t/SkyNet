@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_url: https://www.sameskydevices.com/blog/arctec-structure-improved-performance-and-longer-life-in-peltier-modules
 источник_дата: 2026-11-05
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_reversivnye_pelte_solder
 

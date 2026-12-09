@@ -195,6 +195,7 @@ scaling_type: количественный
   статус: не_проверено
   причина: 'Akida 2.0 распространяется BrainChip как IP для лицензирования; физический чип AKD2000 не выпущен («the AKD2000 hardware has not yet been released» — open-neuromorphic; подтверждено отсутствием продуктовой страницы AKD2000 у BrainChip): публичных данных о корпусе/составе нет; пробованные запросы: BrainChip Akida 2 physical chip AKD2000 package / AKD2000 available purchase / Akida 2 hardware specifications'
   проверено: '2026-12-08'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Изделие: BrainChip Akida 2
 

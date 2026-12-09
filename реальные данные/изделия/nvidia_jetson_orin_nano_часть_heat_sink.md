@@ -49,6 +49,7 @@ scaling_type: количественный
 источник_url: https://connecttech.com/product/nvidia-jetson-orin-nano-passive-heat-sink
 источник_дата: 2026-11-05
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_nvidia_jetson_orin_nano_heat_sink

@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_url: https://www.vdm-metals.com/fileadmin/user_upload/Downloads/Data_Sheets/Data_Sheet_VDM_Crofer_22_APU.pdf
 источник_дата: 2026-11-05
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_tverdooksidnyi_toplivnyi_element_interconnect
 

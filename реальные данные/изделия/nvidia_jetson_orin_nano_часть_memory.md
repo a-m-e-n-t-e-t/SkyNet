@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://esys.ir/images/img_Item/2776/Files/Jetson-Orin-Nano-Series-Modules-Data-Sheet_DS-11105-001_v1.2.pdf
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_nvidia_jetson_orin_nano_memory

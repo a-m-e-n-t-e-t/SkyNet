@@ -120,6 +120,7 @@ scaling_type: количественный
     от cell suppliers)
   - часть_SkyNet-PowerBackpack_cells_шины (nickel bus bars — стандартное производство)
   - часть_SkyNet-PowerBackpack_cells_термопрокладки (PCM RT35 phase-change material — критическая терморегуляция)
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 

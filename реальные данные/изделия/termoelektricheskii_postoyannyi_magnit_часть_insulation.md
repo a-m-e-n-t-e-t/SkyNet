@@ -58,6 +58,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.aerogel.com/product/pyrogel-xte
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_termoelektricheskii_postoyannyi_magnit_insulation

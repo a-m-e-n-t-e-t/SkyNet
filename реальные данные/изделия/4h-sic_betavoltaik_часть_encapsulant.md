@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.westlakeepoxy.com/sites/default/files/downloads/gfqy40X24W.pdf
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_4h-sic_betavoltaik_encapsulant

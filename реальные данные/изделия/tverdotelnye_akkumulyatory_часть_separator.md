@@ -47,6 +47,7 @@ scaling_type: количественный
 источник_url: https://www.ube.com/ube/en/contents/chemical/battery_materials/separator.html
 источник_дата: 2026-11-05
 источник_разбора: веб-верификация
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_tverdotelnye_akkumulyatory_separator

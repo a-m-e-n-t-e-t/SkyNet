@@ -47,6 +47,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://www.researchgate.net/publication/341134434_Characteristics_of_Separator_Materials_for_Supercapacitors
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_superkondensatory_separator
 

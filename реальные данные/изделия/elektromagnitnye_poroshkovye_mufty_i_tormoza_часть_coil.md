@@ -41,6 +41,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/clutch/sh-170030eng/sh170030eng-a.pdf
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_elektromagnitnye_poroshkovye_mufty_i_tormoza_coil

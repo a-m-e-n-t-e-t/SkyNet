@@ -102,6 +102,7 @@ scaling_type: количественный
 источник_url: https://www.research-collection.ethz.ch/entities/publication/bc88006b-0e7d-438b-a778-04177cf7dfef
 источник_дата: 2026-11-05
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_tverdotelnye_akkumulyatory_electrolyte

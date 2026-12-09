@@ -46,6 +46,7 @@ scaling_type: количественный
 источник_url: https://www.sunpowerinc.com/Cryocoolers-Products/CryoTel-Cryocoolers-Products/CryoTel-GT-and-GTLT
 источник_дата: 2026-11-05
 источник_разбора: веб-верификация
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_svobodnoporshnevoi_stirling_cooler

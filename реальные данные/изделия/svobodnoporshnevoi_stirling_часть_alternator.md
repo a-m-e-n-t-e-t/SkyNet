@@ -43,6 +43,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://people.ohio.edu/urieli/thermo/Intro/Chapt.1_6/StirlCogen/StirlCogen.html
 источник_дата: 2026-11-08
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_svobodnoporshnevoi_stirling_alternator
 

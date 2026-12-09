@@ -98,6 +98,7 @@ scaling_type: количественный
 источник_url: https://en.zz-zirconia.com/8ysz-yttria-stabilized-zirconia-properties-applications-selection-guide
 источник_дата: 2026-11-04
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_tverdooksidnyi_toplivnyi_element_electrolyte

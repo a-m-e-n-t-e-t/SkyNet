@@ -43,6 +43,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.imec-int.com/en/articles/promise-ots-only-memories-next-gen-compute-system-architectures-0
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_pcm_selector
 

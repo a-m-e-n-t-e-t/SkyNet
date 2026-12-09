@@ -47,6 +47,7 @@ scaling_type: количественный
 источник: web_search
 источник_url: https://science.nasa.gov/resource/radioisotope-power-systems-general-purpose-heat-source-pull-apart-animation
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 

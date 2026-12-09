@@ -46,6 +46,7 @@ scaling_type: количественный
 источник_url: https://tadiranbatteries.de/lithium-thionyl-chloride
 источник_дата: 2026-11-05
 источник_разбора: веб-верификация
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_litii-tionilhloridnye_batarei_electrolyte

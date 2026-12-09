@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.mouser.com/en/c/passive-components/capacitors/aluminum-electrolytic-capacitors/aluminum-electrolytic-capacitors-screw-terminal
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_coilgun_capacitor_bank

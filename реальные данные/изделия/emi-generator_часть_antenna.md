@@ -48,6 +48,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://maximinstruments.com/products/ets_lindgren_3162_01_field_generating_horn_antenna_1_2_ghz___1_4_ghz
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_emi-generator_antenna

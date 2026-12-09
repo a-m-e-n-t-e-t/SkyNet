@@ -48,6 +48,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://borosilrenewables.com/images/products/Borosil-Glass-Specification-01.05.24.pdf
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_perovskite_tandem_front_glass
 

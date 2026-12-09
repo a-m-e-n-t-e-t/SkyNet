@@ -49,6 +49,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Americium-241 + https://www.zenopower.com/tech + https://www.cdc.gov/radiation-emergencies/hcp/isotopes/americium-241.html
 источник_дата: 2026-11-04
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 

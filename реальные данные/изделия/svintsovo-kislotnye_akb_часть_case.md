@@ -46,6 +46,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.battery-component.com/lead-acid-battery-container.html
 источник_дата: 2026-11-08
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_svintsovo-kislotnye_akb_case
 

@@ -57,6 +57,7 @@ scaling_type: количественный
 источник_url: https://www.eenewseurope.com/en/brainchip-announces-neuromorphic-ai-on-the-m-2-form-factor
 источник_дата: 2026-11-05
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_brainchip_akida_2_die
 

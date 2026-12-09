@@ -46,6 +46,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://toshiba.semicon-storage.com/us/semiconductor/design-development/package/detail.TO-247.html
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_sic_mosfet_lead_frame
 

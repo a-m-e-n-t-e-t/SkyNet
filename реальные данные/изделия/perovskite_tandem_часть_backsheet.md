@@ -43,6 +43,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://taiyangnews.info/technology/renewsys-offers-pvdf-and-tedlar-backsheets-with-multiple-thickness-options
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_perovskite_tandem_backsheet
 

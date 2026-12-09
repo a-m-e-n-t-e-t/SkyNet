@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Tritium + https://citylabs.net/technology-overview + https://ieeexplore.ieee.org/iel8/23/4689328/10904919.pdf + https://link.aps.org/doi/10.1103/PhysRev.121.232
 источник_дата: 2026-11-08
 источник_разбора: канон
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_3d_sic-mikropillarnyi_tritii-betavoltaik_isotope

@@ -141,6 +141,7 @@ scaling_type: количественный
   охват: материалы_и_технологии
   источник: 'https://www.scribd.com/document/833798759/Polymer-Composites-2024-Zhang-Fully-3D-printed-dielectric-elastomer-actuators-based-on-silicone-and-its-composites'
   проверено: '2026-12-08'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Изделие: 3D-печатные DEA (печатные силиконовые диэлектрические актуаторы)

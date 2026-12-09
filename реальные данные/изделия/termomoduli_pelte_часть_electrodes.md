@@ -51,6 +51,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.sameskydevices.com/blog/reliability-considerations-for-peltier-modules
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_termomoduli_pelte_electrodes
 

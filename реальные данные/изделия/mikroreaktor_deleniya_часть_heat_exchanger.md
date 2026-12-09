@@ -97,6 +97,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.alfalaval.us/products/heat-transfer/plate-heat-exchangers/printed-circuit-heat-exchangers/printed-circuit-heat-exchangers
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_mikroreaktor_deleniya_heat_exchanger
 

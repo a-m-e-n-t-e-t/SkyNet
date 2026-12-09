@@ -54,6 +54,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://polymerinnovationblog.com/polymers-electronic-packaging-part-one-introduction-mold-compounds
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_intel_loihi_2_encapsulant
 

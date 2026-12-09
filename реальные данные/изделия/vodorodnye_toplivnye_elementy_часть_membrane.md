@@ -50,6 +50,7 @@ scaling_type: количественный
 источник_url: https://www.canrud.com/knowledge/testing-analysis/nafion-membrane-comparison-115-vs-117-vs-211-vs-212-202
 источник_дата: 2026-11-06
 источник_разбора: веб-верификация
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_vodorodnye_toplivnye_elementy_membrane

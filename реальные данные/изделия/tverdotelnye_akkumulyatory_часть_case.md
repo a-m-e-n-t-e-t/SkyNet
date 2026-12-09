@@ -47,6 +47,7 @@ scaling_type: количественный
 источник_разбора: веб-верификация
 источник_url: https://www.tmaxcn.com/113-um-thickness-aluminium-laminated-pe-film-for-pouch-cell-case_p944.html
 источник_дата: 2026-11-08
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_tverdotelnye_akkumulyatory_case

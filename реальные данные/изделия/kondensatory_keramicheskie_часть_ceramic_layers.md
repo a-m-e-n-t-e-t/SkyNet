@@ -56,6 +56,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.tme.eu/rs/en/details/gcg21br71h105ma01k/mlcc-smd-capacitors/murata
 источник_дата: 2026-11-06
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Часть: часть_kondensatory_keramicheskie_ceramic_layers
 

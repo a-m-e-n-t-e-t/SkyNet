@@ -41,6 +41,7 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.magneticbearings.org/app/uploads/publications/ismb7/ismb7_submission_101.pdf
 источник_дата: 2026-11-05
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # Часть: часть_vysokotemperaturnyi_sverhprovodyaschii_podshipnik_shaft
