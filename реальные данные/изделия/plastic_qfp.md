@@ -7,7 +7,7 @@ id: izdelie_plastic_qfp
 подсистема: компоненты
 исследовательская_группа: group_resonac
 стандарты:
-- Resonac CEL-9240 ZHF10HT3W / HF10, CEL-8240 HF10, CEL-9200 HF10 / HF9 — марки leadframe EMC
+- Resonac CEL leadframe EMC   # марки CEL-9240 ZHF10HT3W/HF10, CEL-8240 HF10, CEL-9200 HF10/HF9 (нормализовано 2026-12-09)
 - JEDEC J-STD-020
 - JEDEC MS-026
 - UL 94

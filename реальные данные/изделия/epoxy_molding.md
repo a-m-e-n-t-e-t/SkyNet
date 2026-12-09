@@ -9,7 +9,7 @@ id: izdelie_epoxy_molding
 стандарты:
 - UL 94
 - JEDEC J-STD-020
-- SB-U-01…04 — внутренние методики испытаний Sumitomo Bakelite
+- SB-U-01…04   # внутренние методики испытаний Sumitomo Bakelite (нормализовано 2026-12-09)
 дополнительные:
   класс_компонента: электронные
   температура_стеклования_C: 125
@@ -49,7 +49,8 @@ id: izdelie_epoxy_molding
     url: https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/G700L.pdf
     дата: '2026-11-08'
   создано: '2026-11-08'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-09'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # material_epoxy_molding — Эпоксидная формовочная смола (EMC, epoxy molding compound)

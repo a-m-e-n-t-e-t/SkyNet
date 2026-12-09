@@ -10,7 +10,7 @@ id: izdelie_spectra
   - ASTM D2256
   - ISO 2062
   - ASTM D885
-  - Honeywell Spectra fiber spec AFC-SP-012 (Capability Guide, S-900/S-1000/HT)
+  - Honeywell Spectra AFC-SP-012   # Capability Guide, серии S-900/S-1000/HT (нормализовано 2026-12-09)
 дополнительные:
   класс_компонента: композитные
   примечание_относительное_удлинение_процентов: '3.4 — номинал; диапазон 2.9–3.9 (v6: одно значение — одно свойство)'
