@@ -82,6 +82,7 @@ cas: null   # покрытие MoSi₂ + TaSi₂ (смесь) — единого
     url: 'https://en.wikipedia.org/wiki/Molybdenum_disilicide'
   создано: '2026-11-03'
   обновлено: '2026-12-02'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # mosi2_tasi2_keramicheskoe_pokrytie
 

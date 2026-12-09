@@ -80,6 +80,7 @@ cas: null   # компаунд быстрой полимеризации (сме
     url: 'https://www.freemansupply.com/brochures/fmscurethane.pdf'
   создано: '2026-11-03'
   обновлено: '2026-12-02'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # skoropolimerizuyuschiisya_poliuretan
 

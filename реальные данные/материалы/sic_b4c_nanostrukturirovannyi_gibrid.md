@@ -83,6 +83,7 @@ cas: null   # гибрид SiC/B₄C (композит) — единого CAS-�
     url: 'https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings'
   создано: '2026-11-03'
   обновлено: '2026-12-02'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # sic_b4c_nanostrukturirovannyi_gibrid
 

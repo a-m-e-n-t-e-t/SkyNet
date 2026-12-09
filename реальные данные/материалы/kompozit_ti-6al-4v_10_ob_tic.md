@@ -79,6 +79,7 @@ cas: null   # металлокерамический композит Ti-6Al-4V 
     url: 'https://www.researchgate.net/publication/233634690_Microstructure_and_mechanical_properties_of_TiCTi-6Al-4V_composites_processed_by_in_situ_casting_route'
   создано: '2026-11-03'
   обновлено: '2026-12-02'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # kompozit_ti-6al-4v_10_ob_tic
 
