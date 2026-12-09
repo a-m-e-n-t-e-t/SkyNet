@@ -34,7 +34,7 @@ id: SkyNet-MotoTerminator
       min: 2
       target: 10
   - номер: 2
-    материал: ti6al4v
+    материал: ti-6al-4v
     толщина_мм:
       min: 2
       target: 10
@@ -101,6 +101,7 @@ relations:
     url: https://terminator.fandom.com/wiki/Moto-Terminator
     дата: '2026-11-11'
   обновлено: '2026-12-07'
+проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # SkyNet-MotoTerminator
@@ -182,7 +183,7 @@ graph TD
 Минимум слоёв по типу: 3 (§11.6). Макс. доля массы брони: 40%.
 
 1. B₄C (`b4c`)
-2. Ti-6Al-4V (`ti6al4v`)
+2. Ti-6Al-4V (`ti-6al-4v`)
 3. UHMWPE (`uhmwpe_dyneema`)
 
 ## Произведения, где появляется
