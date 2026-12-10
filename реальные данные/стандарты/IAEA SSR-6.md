@@ -55,7 +55,7 @@ id: standart_iaea_ssr-6
 
 - Сайт МАГАТЭ — страница издания (2018 Edition, Safety Standards Series No. SSR-6): https://www.iaea.org/publications/12288/regulations-for-the-safe-transport-of-radioactive-material (проверено 2026-12-09)
 - Полный текст SSR-6 (2012 Edition, пересмотрен изданием 2018): https://gnssn.iaea.org/CSN/Trainings%20and%20Workshops/National%20Training%20Course%20on%20Safety%20Assessment%20in%20O/Bibliography/IAEA%20SSR-6.pdf (проверено 2026-12-09)
-- Ближайшая карточка серии в базе — IAEA SSR-4 (безопасность АЭС): [IAEA SSR-4](IAEA%20SSR-4.md) (проверено 2026-12-09)
+- Ближайшая карточка серии в базе — IAEA SSR-4 (безопасность АЭС): [IAEA SSR-4](IAEA SSR-4.md) (проверено 2026-12-09)
 
 ## Чек-лист перед коммитом
 

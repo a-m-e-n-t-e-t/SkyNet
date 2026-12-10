@@ -88,7 +88,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: stainless_steel_440c
     роль: корпус-экран
-  - материал: 25583-20-4
+  - материал: tin
     роль: лужение
 - часть: часть_usb-c_usb_c_yazychok_s_kontaktami
   технология: shtampovka_listovaya

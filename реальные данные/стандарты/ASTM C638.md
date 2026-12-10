@@ -46,7 +46,7 @@ ASTM International, комитет C09 «Concrete and Concrete Aggregates».
 **Материалы (2):**
 
 - [`concrete_barite`](../материалы/concrete_barite.md)
-- [`mikroreaktor_deleniya_часть_shielding`](../материалы/mikroreaktor_deleniya_часть_shielding.md)
+- [`mikroreaktor_deleniya_часть_shielding`](../изделия/mikroreaktor_deleniya_часть_shielding.md)
 
 > Список обратных ссылок собирается по полю `стандарты` карточек; дублировать его в теле карточек-источников не нужно (F26). Актуальность ссылок пересчитывает CI: `generate_lists.py` ведёт счётчик N_ссылок списка стандартов, `fond_bazy.py` — очередь Б1 единого трекера (issue №3375). Значения-варианты (с квалификаторами и годами) нормализованы к каноническому обозначению (снимок 2026-12-09).
 

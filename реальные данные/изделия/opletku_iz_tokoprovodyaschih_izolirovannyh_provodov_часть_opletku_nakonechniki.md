@@ -18,7 +18,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakon
   форма: штампованные контакты
   доля_массы: 0.8
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_nakonechniki
-  материал: 25583-20-4
+  материал: tin
   форма: лужение
   доля_массы: 0.2
 scaling_type: количественный
@@ -52,7 +52,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: cuchr1zr
     роль: наконечники
-  - материал: 25583-20-4
+  - материал: tin
     роль: покрытие
 масштабируемость:
   режим: фиксированная

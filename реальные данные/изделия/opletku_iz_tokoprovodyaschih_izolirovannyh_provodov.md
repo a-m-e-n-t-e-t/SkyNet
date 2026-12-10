@@ -56,7 +56,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   материалы_для_процесса:
   - материал: 7440-50-8
     роль: оплётка
-  - материал: 25583-20-4
+  - материал: tin
     роль: лужение
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_izolyaciya_provodov
   технология: aktivnaya_matritsa
@@ -80,7 +80,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
   материалы_для_процесса:
   - материал: cuchr1zr
     роль: наконечники
-  - материал: 25583-20-4
+  - материал: tin
     роль: покрытие
 наследуемые_материалы:
 - материал: 7440-50-8

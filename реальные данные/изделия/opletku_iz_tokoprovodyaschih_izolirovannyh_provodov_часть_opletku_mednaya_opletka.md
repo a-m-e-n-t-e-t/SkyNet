@@ -18,7 +18,7 @@ id: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_medna
   форма: плетёные проволоки
   доля_массы: 0.9
 - часть: часть_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov_opletku_mednaya_opletka
-  материал: 25583-20-4
+  материал: tin
   форма: покрытие
   доля_массы: 0.1
 scaling_type: количественный
@@ -53,7 +53,7 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: 7440-50-8
     роль: оплётка
-  - материал: 25583-20-4
+  - материал: tin
     роль: лужение
 масштабируемость:
   режим: фиксированная
