@@ -1,3 +1,11 @@
+# R12 (2026-12-10, интеграция анализа Алисы, п. 14 «автотест
+#   консистентности» + аудит триггеров): НОВЫЙ job audit-konsistentsii
+#   (scripts/audit_konsistentsii.py — алгоритм ↔ konstanty.py ↔
+#   воркфлоу: стадии, число воркфлоу, ссылочная дисциплина §/раздел,
+#   форма триггеров; инцидент-класс: шапка «Трекер 12» после замены
+#   единым трекером); path-фильтры дополнены ('алгоритмы/**',
+#   '.github/workflows/**' — объекты сверки аудита); запуски
+#   validate_templates и generate_lists --check без изменений.
 name: CI — шаблоны и списки
 # R12 (2026-12-09, С2/С3 из канона + иерархия источников 2.3.1 + С6:
 #   запрос пользователя: expected_subsystems из найденных канонных
@@ -83,23 +91,25 @@ on:
   push:
     branches: [main]
     paths:
+      - 'алгоритмы/**'
+      - '.github/workflows/**'
       - 'шаблоны/**'
       - 'scripts/**'
       - 'реальные данные/**'
       - 'фантастические данные/**'
       - 'работа и и/**'
       - 'результаты/**'
-      - '.github/workflows/ci.yml'
   pull_request:
     branches: [main]
     paths:
+      - 'алгоритмы/**'
+      - '.github/workflows/**'
       - 'шаблоны/**'
       - 'scripts/**'
       - 'реальные данные/**'
       - 'фантастические данные/**'
       - 'работа и и/**'
       - 'результаты/**'
-      - '.github/workflows/ci.yml'
 
 permissions:
   contents: read
@@ -144,6 +154,21 @@ jobs:
             exit 0
           fi
           python3 scripts/generate_lists.py --check
+
+
+  audit-konsistentsii:
+    name: Аудит консистентности (алгоритм ↔ константы ↔ воркфлоу)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: audit_konsistentsii.py
+        run: python3 scripts/audit_konsistentsii.py
 
 # AI review: confirmed template/script freshness (унификация: python-setup)
 

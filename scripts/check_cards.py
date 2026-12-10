@@ -198,6 +198,40 @@ RE_TODO = re.compile(r"\b(TBD|FIXME|XXX)\b")
 # null с причиной в комментарии (аудит зоны 2026-12-03: 94 номера /
 # 156 null с причиной — 0 проблем)
 RE_CAS = re.compile(r"^\d{2,7}-\d{2}-\d$")
+RE_STEM = re.compile(r"^[a-z0-9][a-z0-9_\-]*$")
+
+# 2026-12-10 (интеграция анализа Алисы, п. 16 «валидация идентификаторов
+# и форматов линтером», анализ/2026-12-10_анализ_полного_прочтения.md):
+# (а) даты-семантика — не в будущем и не раньше рождения базы
+# (репозиторий создан 2026-11; пол — 2026-10-01, аудит всех зон —
+# 0 нарушений); (б) контрольная сумма CAS (check digit CAS — легко
+# опечататься/выдумать; аудит: 92 номера — 0 нарушений); (в) формат
+# «альтернативы» — CAS-номер или стем файла (аудит: 0 нарушений).
+DATA_MIN = (2026, 10, 1)
+
+
+def _kontrolnaya_summa_cas(cas: str) -> bool:
+    """Check digit CAS: сумма произведений цифр (справа налево, без
+    контрольной) на 1,2,3… ≡ последняя цифра (mod 10)."""
+    digits = re.sub(r"\D", "", cas)
+    if not digits or not digits.isdigit():
+        return False
+    total = sum(int(ch) * i for i, ch in enumerate(reversed(digits[:-1]), 1))
+    return total % 10 == int(digits[-1])
+
+
+def _data_v_diapazone(value: str) -> str | None:
+    """'' если дата в допустимом диапазоне, иначе текст причины."""
+    try:
+        import datetime as _dt
+        d = _dt.date.fromisoformat(str(value).strip())
+    except ValueError:
+        return "несуществующая дата (календарь)"
+    if d > _dt.date.today():
+        return "дата в будущем"
+    if d < _dt.date(*DATA_MIN):
+        return f"дата раньше рождения базы ({DATA_MIN[0]}-10-01)"
+    return ""
 
 
 def ne_zapolnyaetsya_po_prichine(val) -> bool:
@@ -503,6 +537,11 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                 if field in meta and not RE_ISO.match(str(meta[field]).strip()):
                     errors.append(f"{tag}: метаданные.{field} = {meta[field]!r} — дата должна быть "
                                   "в формате ГГГГ-ММ-ДД")
+                elif field in meta:
+                    prich = _data_v_diapazone(meta[field])
+                    if prich:
+                        errors.append(f"{tag}: метаданные.{field} = {meta[field]!r} — "
+                                      f"{prich} (аудит-2026-12-10)")
 
     # тело карточки
     body_text = "\n".join(body)
@@ -528,6 +567,30 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                     and not RE_CAS.match(str(cas_v).strip().strip("'\"")):
                 errors.append(f"{tag}: cas = {cas_v!r} — не формат CAS "
                               "N-N-N (v10.3)")
+            elif cas_v is not None and not _kontrolnaya_summa_cas(
+                    str(cas_v).strip().strip("'\"")):
+                # выдуманный/опечатанный номер — phantom-значение (§22):
+                # контрольная сумма не сходится
+                errors.append(f"{tag}: cas = {cas_v!r} — контрольная сумма "
+                              "CAS не сходится (check digit; выдуманный или "
+                              "опечатанный номер — проверить источник, "
+                              "аудит-2026-12-10)")
+        # 2026-12-10 (интеграция анализа Алисы, п. 16): альтернативы —
+        # каждая запись CAS-номер (N-N-N) или стем файла (id-подобная
+        # строка); семантика поля (сущности базы, не заменители-текст) —
+        # алгоритм 13 / ai_improvements.py, здесь только формат
+        alts_v = data.get("альтернативы")
+        if alts_v is not None:
+            spisok = alts_v if isinstance(alts_v, list) else [alts_v]
+            for e in spisok:
+                s = str(e).strip().strip("'\"")
+                if not s:
+                    errors.append(f"{tag}: альтернативы — пустая запись "
+                                  "(список непустых строк, аудит-2026-12-10)")
+                elif not (RE_CAS.match(s) or RE_STEM.match(s)):
+                    errors.append(f"{tag}: альтернативы = {s!r} — CAS-номер "
+                                  "(N-N-N) или стем файла латиницей, не "
+                                  "свободный текст (аудит-2026-12-10)")
         # v10.4 (запрос пользователя 2026-12-06): cas и названия — в card для
         # сквозной проверки «дубль по имени» (cross_check_errors); cas — только
         # валидный номер (null/причина = «»): карточки без номера в группы
