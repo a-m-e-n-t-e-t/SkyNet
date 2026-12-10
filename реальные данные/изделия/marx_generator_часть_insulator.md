@@ -71,7 +71,7 @@ scaling_type: количественный
 | габариты (Д×Ш×В) | 560×184×184 | mm | Royal C4-250III station post insulator — H=560 мм, D=184 мм, BIL 250 кВ, 18.5 кг (техкерамика/фарфор) |
 | выработка энергии | 0 | W | canon |
 | выработка тепла | 1 | W | canon |
-| материал | oksid_alyuminiya | — | oksid_alyuminiya.md |
+| материал | oksid_alyuminiya | — | 1344-28-1.md |
 
 ## Принцип работы
 
@@ -83,7 +83,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `oksid_alyuminiya` (форма: высоковольтные_изоляторы) → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` (форма: высоковольтные_изоляторы) → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 
 ## Источники
 

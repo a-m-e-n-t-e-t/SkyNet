@@ -219,7 +219,7 @@ scaling_type: количественный
 
 - `stal_st3` (форма: листовая штамповка, сварной короб) → [`stal_st3`](../материалы/stal_st3.md)
 - `batio3` (форма: керамические N4700 Class I) → [`batio3`](../материалы/12047-27-7.md)
-- `oksid_alyuminiya` (форма: высоковольтные изоляторы) → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` (форма: высоковольтные изоляторы) → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 - `nichrome` (форма: провод Nikrothal 80) → [`nichrome`](../материалы/nichrome.md)
 - `copper` (форма: шины и заземление) → [`copper`](../материалы/7440-50-8.md)
 

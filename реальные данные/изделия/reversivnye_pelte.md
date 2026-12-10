@@ -154,7 +154,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `bi2te3` → [`bi2te3`](../материалы/1304-82-1.md)
-- `oksid_alyuminiya` → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 - `copper` → [`copper`](../материалы/7440-50-8.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../материалы/splav_sn-pb.md)
 

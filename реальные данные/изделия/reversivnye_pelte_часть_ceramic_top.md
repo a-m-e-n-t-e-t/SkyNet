@@ -89,7 +89,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `oksid_alyuminiya` → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 
 ## Источники
 

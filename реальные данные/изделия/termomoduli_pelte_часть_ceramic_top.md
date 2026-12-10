@@ -95,7 +95,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 
 ## Источники
 

@@ -257,7 +257,7 @@ GR801 — радиационно-стойкий SoC Frontgrade Gaisler: одно
 - `si` → [`si`](../материалы/7440-21-3.md)
 - `epoksid_epon_828_teta` → [`epoksid_epon_828_teta`](../материалы/epoksid_epon_828_teta.md)
 - `quartz` → [`quartz`](../материалы/14808-60-7.md)
-- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../материалы/silikon_40_50_shore_a.md)
+- `silikon_40_50_shore_a` → [`silikon_40_50_shore_a`](../материалы/63394-02-5.md)
 - `splav_sn-pb` → [`splav_sn-pb`](../материалы/splav_sn-pb.md)
 - `batio3` → [`batio3`](../материалы/12047-27-7.md)
 - `poliimid` → [`poliimid`](../материалы/25036-53-7.md)

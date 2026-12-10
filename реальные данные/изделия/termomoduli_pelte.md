@@ -203,7 +203,7 @@ scaling_type: количественный
 ## Используемые материалы
 
 - `bi2te3` (форма: модуль_пельтье) → [`bi2te3`](../материалы/1304-82-1.md)
-- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../материалы/oksid_alyuminiya.md)
+- `oksid_alyuminiya` (форма: electronic_substrate) → [`oksid_alyuminiya`](../материалы/1344-28-1.md)
 - `copper` (форма: шины_и_заземление) → [`copper`](../материалы/7440-50-8.md)
 - `splav_sn-pb` (форма: smt_tht_пайка_pcb) → [`splav_sn-pb`](../материалы/splav_sn-pb.md)
 

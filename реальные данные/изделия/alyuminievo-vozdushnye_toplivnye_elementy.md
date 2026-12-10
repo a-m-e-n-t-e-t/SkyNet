@@ -187,7 +187,7 @@ scaling_type: количественный
 - `carbon_paper` (форма: GDL-лист) → [`carbon_paper`](../материалы/carbon_paper.md)
 - `koh_aqueous` (форма: водный раствор) → [`koh_aqueous`](../материалы/koh_aqueous.md)
 - `al_6061-t6` (форма: корпус) → [`al_6061-t6`](../материалы/al_6061-t6.md)
-- `aluminum_1100` → [`aluminum_1100`](../материалы/aluminum_1100.md)
+- `aluminum_1100` → [`aluminum_1100`](../материалы/7429-90-5.md)
 
 ## Используемые технологии
 
