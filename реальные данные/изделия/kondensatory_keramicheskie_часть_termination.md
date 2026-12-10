@@ -52,7 +52,10 @@ scaling_type: количественный
 источник_разбора: канон
 источник_url: https://www.tdk-electronics.tdk.com/en/374108/tech-library/articles/products-technologies/products-technologies/tdk-expands-mlcc-lineup-with-new-state-of-the-art-low-resistance-soft-termination-types/3181946
 источник_дата: 2026-11-05
-проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
+проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
+отбрасывание_при_интеграции:
+  отбрасываема: нет
+  причина: 'функциональный — Cu-терминация: контакт электродов и припоя'
 ---
 # Часть: часть_kondensatory_keramicheskie_termination
 
