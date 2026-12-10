@@ -252,12 +252,23 @@ import check_requirements as treq  # noqa: E402 — С6: соответстви�
 import dependency_map as dm  # noqa: E402 — С8: даты файлов (R7 — Трекер 6 §5)
 import fond_bazy as fb  # noqa: E402 — Б1–Б3: фундамент (единый алгоритм)
 import issue_trackers as it  # noqa: E402 — С8/Б2: razbor_shablona/razdely_tela
-#   (Трекеры 7.3–7.5 — дрейф схемы; Трекер 7 §4 — разделы тела материалов);
-#   импорт безопасен: issue_trackers не зависит от master_cycle (его
-#   запускает ediny_treker.py — дерево импортов ациклично)
+#   (Трекеры 7.3–7.5 — дрейф схемы; Трекер 7 §4 — разделы тела материалов).
+#   2026-12-10 (аудит скриптов — анализ/2026-12-10_анализ_слияния_
+#   воркфлоу.md): комментарий «issue_trackers не зависит от master_cycle —
+#   дерево импортов ациклично» был устаревшим (с Трекера 12,
+#   commit 3bd3bc154): issue_trackers импортирует master_cycle для
+#   build_12 — цикл ЕСТЬ, но разрешается лениво (каждое перекрёстное
+#   использование — внутри тел функций, не на уровне модуля), поэтому
+#   работает; осторожнее при рефакторинге импортов
 import realizations as rlz  # noqa: E402 — С6/С8: проценты выполнения моделей
 import sync_materials as sm  # noqa: E402 — С5: ref_to_stem/resolve_alias (F62)
-from baza import Baza  # noqa: E402 — единый скан базы
+# 2026-12-10 (П6 — мемоизация сборщиков; аудит скриптов,
+# анализ/2026-12-10_анализ_слияния_воркфлоу.md): сбор
+# кэшируется декоратором baza.kesh_sobralki — один прогон
+# ediny_treker.py звал sobrat_dannye дважды (напрямую и из
+# build_12 Трекера 12), каждый вызов пересчитывал и всех
+# вложенных сборщиков (aim/rlz/treq/fb/кaskad).
+from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
 from konstanty import (  # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
     KATEGORII_IZDELI,
@@ -299,6 +310,7 @@ def _eto_chast(c: dict) -> bool:
 
 # ═══════════════════════ сбор данных (Трекер 12 + реестр) ═══════════════════════
 
+@kesh_sobralki
 def sobrat_dannye(b: Baza) -> dict:
     """Снимок единого цикла базы по стадиям С1–С8 + Б1–Б3 (EDINYI_TSIKL).
 

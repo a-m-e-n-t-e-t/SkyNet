@@ -136,6 +136,7 @@ material_keys, tech_known ↔ tech_keys) и РАЗНЫМ отношением к
 """
 from __future__ import annotations
 
+import functools
 import pathlib
 import re
 import sys
@@ -144,7 +145,191 @@ from collections import defaultdict
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-import sync_materials as sm  # noqa: E402 — утилиты ссылок (walk_struct_refs, …)
+# 2026-12-10 (П5 — закрытие инверсии слоёв; аудит скриптов,
+#   анализ/2026-12-10_анализ_слияния_воркфлоу.md): утилиты ссылок
+#   (ID_RE, REF_RE, ALIASES, PARENT_KEYS, COMPANION_KEYS, ref_to_stem,
+#   resolve_alias, is_id_shaped, heading_stem, backtick_stem,
+#   iter_analog_bodies, walk_struct_refs, scan_zone_files) переехали
+#   сюда из sync_materials.py — baza.py (слой 1, базовый сканер) больше
+#   НЕ импортирует sync_materials (инверсия «baza → sync_materials»
+#   была открытой проблемой П5 с 2026-12-05); sync_materials реэкспортирует
+#   их для потребителей (*), у себя парсит front matter строгим
+#   baza.parse_fm/read_fm (мягкий парсер удалён).
+
+# id-подобная ссылка: строчные латиница/цифры/._- (§15a.1, конвенция имён)
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{1,78}[a-z0-9]$|^[a-z0-9]$")
+# ссылка вида material_<имя> в тексте карточки (front matter + тело)
+REF_RE = re.compile(r"material_[a-z0-9][a-z0-9._-]*")
+# заголовки разделов тела карточки, где альтернативы/аналоги — машиночитаемые
+# ссылки в бэктиках (конвенция шаблона материала, раздел «Аналоги и
+# заменители»); «## …» — до следующего заголовка того же уровня
+ANALOG_TITLE_RE = re.compile(r"аналог|заменител|альтернатив", re.I)
+HEADING2_RE = re.compile(r"^##[^\n]*$", re.M)
+BACKTICK_RE = re.compile(r"`([^`\n]+)`")
+
+# Подтверждённые синонимы ссылок → канонические карточки (образец:
+# migrate_aliases.py старой системы; пары «старая система» помечены).
+# Ссылка-синоним НЕ создаёт пустой шаблон, а резолвится в каноническую
+# карточку; если канонической карточки тоже нет — шаблон создаётся для
+# канонического имени.
+ALIASES = {
+    "barium_titanate": "12047-27-7",             # BaTiO₃ — титанат бария
+    "bearing_steel_52100": "100cr6",          # 52100 (ASTM A295) = 100Cr6 (DIN/EN)
+    "cp-ti": "7440-32-6",                     # CP-Ti — тот же CAS, что титан (партия 1 слияния дублей, 2026-12-06)
+    "gst_chalcogenide": "gst",                # Ge₂Sb₂Te₅ (GST-225), халькогенид
+    "lithium_metal": "7439-93-2",               # металлический литий
+    "monocrystalline_si": "7440-21-3",               # моно-CZ/FZ — структурный вариант si
+    "silicon": "7440-21-3",                          # кремний — обобщающая ссылка
+    "silicon_wafer": "7440-21-3",                    # пластина — форма поставки si
+    "silicon_carbide": "409-21-2",   # SiC — карточка 4H-SiC/политипы
+    "nafion_117": "nafion",                   # Nafion 117 — марка/толщина
+    "ni63_metal": "ni-63",                    # металлический Ni-63
+    "ni_ysz_cermet": "ni-ysz",                # пара migrate_aliases (старая система)
+    "pcm": "pcm_rt35",                        # в базе один PCM — RT35
+    "pvdf-trfe-ctfe": "p_vdf-trfe-ctfe",      # пара migrate_aliases (старая система)
+    "pp_membrane": "9003-07-0",           # канонический_id старой карточки
+    "stainless_steel_304": "ss_aisi_304",     # нержавеющая AISI 304
+    "stainless_steel_316": "ss_316l",         # 316 → карточка 316L
+    "uo2_pellets": "1344-57-6",                      # пеллеты — форма поставки UO₂
+    "ybco_bulk": "107539-20-8",                      # bulk-керамика — форма
+    "uglevolokno": "karbon",                  # пара migrate_aliases (старая система):
+    #   углеволокно PAN Toray T300 — канонический пары karbon; обе карточки
+    #   отсутствуют в базе → создаётся один шаблон karbon
+    # партия 2 слияния дублей по CAS (запрос 2026-12-06, прецедент cp-ti → 7440-32-6):
+    # слитые карточки-имена резолвятся в канонические карточки субстанций
+    "oksid_alyuminiya": "1344-28-1",          # Al₂O₃ 99.5 % — вариант карточки оксида алюминия
+    "sapfir_ar": "1344-28-1",                 # сапфир (монокристалл α-Al₂O₃) — вариант той же субстанции
+    "epon_828": "25068-38-6",                 # марка EPON 828 — DGEBA, тот же CAS
+    "mwcnt": "308068-56-6",                   # многостенные УНТ — карточка субстанции CNT
+    "swcnt": "308068-56-6",                   # одностенные УНТ — карточка субстанции CNT
+    "pdms_elastomer": "63148-62-9",           # PDMS-эластомер (Sylgard 184) — сшитая форма ПДМС
+    "silikon_40_50_shore_a": "63394-02-5",    # VMQ 40–50 Shore A — вариант силиконовой резины
+    "aluminum_1100": "7429-90-5",             # марка 1100 — алюминий, тот же CAS
+    "pe": "9002-88-4",                        # PE-мембраны — вариант полиэтилена
+    "aluminum": "7429-90-5",                  # алюминий — обобщающая ссылка (CSV-имя)
+}
+
+# родительские ключи YAML, под которыми живут списки ссылок на материалы
+PARENT_KEYS = {
+    "материалы_частей",                 # BOM изделия/части (§12.6)
+    "материалы_для_процесса",           # материалы процесса в части и технологии
+    "типичные_материалы_процесса",      # вариант написания в старых карточках
+    "типичные_материалы_для_процесса",
+    "наследуемые_материалы",            # агрегат по частям (§12.6)
+    "материалы",                        # обобщённый список
+}
+# ключи-спутники, подтверждающие, что «материал: …» — ссылка (а не описание)
+COMPANION_KEYS = {"часть", "роль", "форма", "доля_массы", "суммарная_доля_массы",
+                  "источники_частей", "форма_хранения"}
+
+
+def ref_to_stem(ref) -> str:
+    """Ссылка → стем файла: нижний регистр, пробелы → _, без префикса material_."""
+    s = str(ref).strip().lower().replace(" ", "_").rstrip("._-")
+    return s[len("material_"):] if s.startswith("material_") else s
+
+
+def resolve_alias(stem: str) -> str:
+    """Стем → канонический стем по ALIASES (цепочки ограничены глубиной 3)."""
+    for _ in range(3):
+        nxt = ALIASES.get(stem)
+        if not nxt or nxt == stem:
+            return stem
+        stem = nxt
+    return stem
+
+
+def is_id_shaped(ref) -> bool:
+    return bool(ID_RE.match(ref_to_stem(ref)))
+
+
+def heading_stem(text: str) -> str:
+    """Стем заголовка «# <имя>» — публичное имя карточки: заголовок ≠ стем
+    файла («# batio3» в 12047-27-7.md, «# ptfe» в 9002-84-0.md). Пусто, если
+    заголовок не id-подобный («# Активированный уголь …» — свободный текст)."""
+    m = re.search(r"^# (.+)$", text, re.M)
+    if not m:
+        return ""
+    h = ref_to_stem(m.group(1))
+    return h if ID_RE.match(h) else ""
+
+
+def backtick_stem(tok: str) -> str:
+    """Токен из бэктиков → стем: `путь/id.md` → последний сегмент пути,
+    суффикс .md и префикс material_ отрезаются (см. ref_to_stem)."""
+    t = tok.strip().lower()
+    if "/" in t:
+        t = t.rsplit("/", 1)[-1]
+    if t.endswith(".md"):
+        t = t[:-3]
+    return ref_to_stem(t)
+
+
+def iter_analog_bodies(text: str):
+    """Тела альтернативных разделов «## …» (заголовок матчит ANALOG_TITLE_RE:
+    «Аналоги и заменители» и вариации) — до следующего заголовка уровня 2."""
+    heads = [(m.start(), m.end()) for m in HEADING2_RE.finditer(text)]
+    for i, (s, e) in enumerate(heads):
+        if ANALOG_TITLE_RE.search(text[s:e]):
+            end = heads[i + 1][0] if i + 1 < len(heads) else len(text)
+            yield text[e:end]
+
+
+def walk_struct_refs(node, parent_key: str, out: list):
+    """Рекурсивный обход front matter: словари с ключом «материал» — ссылки.
+
+    Условие: значение id-подобное И (родительский ключ из PARENT_KEYS
+    или в словаре есть ключ-спутник). Свободный текст («Ti-6Al-4V (Grade 5)»)
+    отсекается проверкой формы id.
+    """
+    if isinstance(node, dict):
+        if "материал" in node and isinstance(node["материал"], (str, int, float)):
+            ref = str(node["материал"]).strip()
+            if ref and is_id_shaped(ref) and (
+                    parent_key in PARENT_KEYS or (COMPANION_KEYS & set(node.keys()))):
+                out.append({"ref": ref, "поле": parent_key or "материал",
+                            "часть": str(node.get("часть") or "")})
+        for key, val in node.items():
+            if key == "материал":
+                continue
+            walk_struct_refs(val, str(key), out)
+    elif isinstance(node, list):
+        for item in node:
+            walk_struct_refs(item, parent_key, out)
+
+
+def scan_zone_files(zone: pathlib.Path, recursive: bool):
+    """Карточки зоны: файлы *.md, кроме сводных _*.md (кроме _index.md — карточки)."""
+    if not zone.is_dir():
+        return []
+    it = zone.rglob("*.md") if recursive else zone.glob("*.md")
+    return [p for p in sorted(it)
+            if not (p.name.startswith("_") and p.name != "_index.md")]
+
+
+def kesh_sobralki(func):
+    """Декоратор-кэш сборщика sobrat_dannye(b) по корню базы (П6, 2026-12-10,
+    аудит скриптов — анализ/2026-12-10_анализ_слияния_воркфлоу.md).
+
+    Один прогон ediny_treker.py собирал одни и те же данные 2–3 раза:
+    aim/rlz/treq — в build_9/10/11 и дважды внутри mcyc.sobrat_dannye
+    (её зовут ediny_treker и build_12); fond_bazy — 2 раза; каскад — 3 раза
+    (ediny_treker + 2 раза master_cycle). Мемоизирован был только
+    lint_backlog.collect. Результат детерминирован состоянием базы и
+    потребителями не мутируется (проверено ревью всех вызовов) — кэш по
+    корню безопасен. Слой 1 (baza) — доступен всем сборщикам.
+    """
+    kesh: dict = {}
+
+    @functools.wraps(func)
+    def obertka(b):
+        kl = str(b.root)
+        if kl not in kesh:
+            kesh[kl] = func(b)
+        return kesh[kl]
+
+    return obertka
+
 
 from konstanty import ZONY, ZONY_IZDELIYA  # noqa: E402 — каноническая карта зон
 
@@ -408,7 +593,7 @@ class Baza:
             for c in self.zone(zone):
                 known.add(c["path"].stem)
                 if c["id"]:
-                    known.add(sm.ref_to_stem(c["id"]))
+                    known.add(ref_to_stem(c["id"]))
         return known
 
     def tech_stems(self) -> set[str]:
@@ -418,7 +603,7 @@ class Baza:
             for c in self.zone(zone):
                 known.add(c["path"].stem)
                 if c["id"]:
-                    known.add(sm.ref_to_stem(c["id"]))
+                    known.add(ref_to_stem(c["id"]))
         return known
 
     def group_stems(self) -> set[str]:
@@ -445,32 +630,32 @@ class Baza:
         refs: dict[str, set[str]] = defaultdict(set)
 
         def add(ref, src_rel):
-            stem = sm.ref_to_stem(ref)
-            if not stem or not sm.is_id_shaped(ref):
+            stem = ref_to_stem(ref)
+            if not stem or not is_id_shaped(ref):
                 return
-            stem = sm.resolve_alias(stem)
+            stem = resolve_alias(stem)
             refs[stem].add(src_rel)
 
         for zone in ZONY_IZDELIYA:
             for c in self.zone(zone):
                 struct: list = []
-                sm.walk_struct_refs(c["fm"], "", struct)
+                walk_struct_refs(c["fm"], "", struct)
                 for r in struct:
                     add(r["ref"], c["rel"])
                 # кэш «text» — файл уже прочитан сканом (П1); повторных
                 # чтений с диска нет
-                for m in sm.REF_RE.findall(c["text"].lower()):
+                for m in REF_RE.findall(c["text"].lower()):
                     add(m, c["rel"])
         for zone in ("реальные данные/технологии", "работа и и/технологии",
                      "реальные данные/материалы", "работа и и/материалы"):
             for c in self.zone(zone):
                 struct = []
-                sm.walk_struct_refs(c["fm"], "", struct)
+                walk_struct_refs(c["fm"], "", struct)
                 for r in struct:
                     add(r["ref"], c["rel"])
                 own = str((c["fm"] or {}).get("id") or "")
-                for m in sm.REF_RE.findall(c["text"].lower()):
-                    if sm.ref_to_stem(m) != sm.ref_to_stem(own):
+                for m in REF_RE.findall(c["text"].lower()):
+                    if ref_to_stem(m) != ref_to_stem(own):
                         add(m, c["rel"])
         # 2026-12-09 (аудит соответствия — «не попадающие в единый цикл
         # очереди»): используемые_материалы реализаций (результаты/
@@ -541,19 +726,19 @@ class Baza:
                 add(par, "родитель")
             # материалы и технологии — стемы (резолвинг как в трекере 3)
             struct: list = []
-            sm.walk_struct_refs(fm, "", struct)
+            walk_struct_refs(fm, "", struct)
             for r in struct:
-                stem = sm.ref_to_stem(str(r["ref"]))
+                stem = ref_to_stem(str(r["ref"]))
                 if stem:
-                    add(sm.resolve_alias(stem), "материалы (BOM/процессы)")
+                    add(resolve_alias(stem), "материалы (BOM/процессы)")
             for tp in fm.get("технологии_частей") or []:
                 t = str(tp.get("технология") or "")
-                if t and sm.is_id_shaped(t):
-                    add(sm.ref_to_stem(t).removeprefix("tekhnologia_"),
+                if t and is_id_shaped(t):
+                    add(ref_to_stem(t).removeprefix("tekhnologia_"),
                         "технологии_частей")
             g = str(fm.get("исследовательская_группа") or "")
             if g not in ("", "None", "null", "требует_верификации") \
-                    and sm.is_id_shaped(g):
+                    and is_id_shaped(g):
                 add(g, "исследовательская_группа")
         if c["zone"] == "фантастические данные/произведения":
             for m in fm.get("модели_в_произведении") or []:

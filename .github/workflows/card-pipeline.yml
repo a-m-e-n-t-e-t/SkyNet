@@ -1,0 +1,146 @@
+# Конвейер карточек — автоисправление и сводные списки
+#
+# 2026-12-10 (слияние воркфлоу — запрос пользователя: «проанализируй все
+#   скрипты и воркфлоу, возможно требуется их слияние»; анализ
+#   анализ/2026-12-10_анализ_слияния_воркфлоу.md): объединены ДВА
+#   воркфлоу, запускавшиеся одними и теми же пушами карточек ПАРАЛЛЕЛЬНО
+#   и конфликтовавшие коммитами (гонка push маскировалась ретраями
+#   commit_if_changed.sh):
+#     • «Карточки — соответствие шаблонам и автоисправление» (lint-cards.yml)
+#       — check_cards.py --fix, коммит исправлений;
+#     • «Сводные списки — автогенерация» (update-lists.yml) — sync_materials.py
+#       + generate_lists.py, коммит 14 списков.
+#   Теперь это ЦЕПОЧКА двух джоб: fix-cards (правка формата) → lists
+#   (синхронизация + списки по УЖЕ исправленным карточкам — checkout
+#   ref: main видит коммит джобы fix-cards). Гонка устранена порядком,
+#   а не ретраями. Ссылки workflow_run у потребителей (ediny-treker.yml,
+#   file-dependencies.yml, nightly-registries.yml) переведены на имя
+#   этого воркфлоу; прежние имена удалены вместе со старыми файлами.
+#   PR-поведение lint-cards сохранено: fix-cards коммитит в ветку PR
+#   (не из форка), lists на PR не выполняется (у update-lists триггера
+#   pull_request не было). Отмена идущего прогона НЕ включена
+#   (cancel-in-progress: false — семантика update-lists: коммиты строго
+#   по порядку).
+name: Конвейер карточек — автоисправление и сводные списки
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/check_cards.py'
+      - 'scripts/sync_materials.py'
+      - 'scripts/generate_lists.py'
+      - 'scripts/baza.py'
+      - 'scripts/konstanty.py'
+      - 'scripts/requirements.txt'
+      - 'scripts/commit_if_changed.sh'
+      - '.github/workflows/card-pipeline.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'реальные данные/**'
+      - 'фантастические данные/**'
+      - 'работа и и/**'
+      - 'результаты/**'
+      - 'scripts/check_cards.py'
+      - 'scripts/baza.py'
+      - 'scripts/konstanty.py'
+      - 'scripts/requirements.txt'
+      - '.github/workflows/card-pipeline.yml'
+
+permissions:
+  contents: write
+
+# Не отменять идущий прогон: коммиты должны ложиться строго по порядку
+# (семантика update-lists; прежний cancel-in-progress: true у lint-cards
+# больше не применим — за одним прогоном стоит цепочка fix → lists).
+concurrency:
+  group: card-pipeline
+  cancel-in-progress: false
+
+jobs:
+  fix-cards:
+    name: check_cards.py --fix + коммит
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # PR из того же репозитория — ветка автора (чтобы коммитить исправления
+          # в неё); PR из форка и push — обычный ref события
+          ref: ${{ github.event_name == 'pull_request' &&
+                  !github.event.pull_request.head.repo.fork &&
+                  github.head_ref || github.ref }}
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Проверка и автоисправление карточек
+        id: lint
+        continue-on-error: true   # сначала коммитим исправления, итог — отдельным шагом
+        run: python3 scripts/check_cards.py --fix
+
+      - name: Коммит исправлений (если есть)
+        run: |
+          # PR из форка: ветка автора недоступна для push из базового репозитория
+          if [ "${{ github.event_name }}" = "pull_request" ] && \
+             [ "${{ github.event.pull_request.head.repo.fork }}" = "true" ]; then
+            echo "::notice::PR из форка — автоисправление недоступно. Локально: python3 scripts/check_cards.py --fix"
+            exit 0
+          fi
+          # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+          # git config github-actions[bot], [skip ci], ретрай push через пересоздание
+          bash scripts/commit_if_changed.sh \
+            "fix(карточки): автоисправление формата — check_cards.py --fix" \
+            -- bash -c "python3 scripts/check_cards.py --fix || true"
+
+      - name: Итог (ошибки, которые нельзя исправить автоматически)
+        if: steps.lint.outcome == 'failure'
+        run: |
+          echo "::error::Остались ошибки карточек, требующие ручного исправления — см. шаг «Проверка и автоисправление карточек»"
+          exit 1
+
+  lists:
+    name: sync_materials.py + generate_lists.py + коммит
+    needs: fix-cards
+    # у update-lists триггера pull_request не было — списки только для
+    # main; always(): джоба fix-cards могла закончиться failure
+    # (неисправимые карточки), списки при этом пересоздаются — как было
+    # при раздельных воркфлоу
+    if: >-
+      always() &&
+      github.event_name != 'pull_request' &&
+      needs.fix-cards.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (голова main — включая исправления джобы fix-cards)
+        # ref: main — голова ветки В МОМЕНТ старта джобы (после needs):
+        # коммит исправлений fix-cards уже в origin/main; обычный checkout
+        # события взял бы SHA пуша ДО исправлений
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Синхронизация материалов (ссылки изделий/технологий/альтернатив → пустые шаблоны)
+        run: python3 scripts/sync_materials.py
+
+      - name: Генерация 14 сводных списков
+        run: python3 scripts/generate_lists.py
+
+      - name: Коммит и push (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # git config github-actions[bot], [skip ci], ретрай push через пересоздание
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(материалы,списки): синхронизация ссылок на материалы + автогенерация сводных списков" \
+            -- bash -c "python3 scripts/sync_materials.py && python3 scripts/generate_lists.py"

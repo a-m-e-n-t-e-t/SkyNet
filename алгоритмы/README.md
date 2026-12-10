@@ -57,11 +57,11 @@
 
 | Скрипт | Что делает | Когда запускать |
 |---|---|---|
-| `scripts/master_cycle.py` | реестр единого цикла `результаты/_полный_цикл.md` (стадии С1–С8 + Б1–Б3, «Следующий шаг») | после коммита карточек (встроен в CI; воркфлоу `master-cycle.yml`) |
+| `scripts/master_cycle.py` | реестр единого цикла `результаты/_полный_цикл.md` (стадии С1–С8 + Б1–Б3, «Следующий шаг») | после коммита карточек (встроен в CI; ночная цепочка реестров `nightly-registries.yml`, джоба `polnyi-cikl` — слияние 2026-12-10) |
 | `scripts/fond_bazy.py` | сбор фундамента Б1–Б3 (null-долг, дубли CAS, висячие ссылки) | внутри `master_cycle.py` |
-| `scripts/realizations.py` | проценты выполнения моделей (С6) | воркфлоу `realizations.yml` |
-| `scripts/check_requirements.py` | соответствие Т01–Т12 (С6/С8) | воркфлоу `requirements.yml` |
-| `scripts/ai_improvements.py` | очередь кандидатов ИИ-улучшений (С7) | воркфлоу `ai-improvements.yml` |
+| `scripts/realizations.py` | проценты выполнения моделей (С6) | ночная цепочка реестров `nightly-registries.yml` (джоба `realizacii`) |
+| `scripts/check_requirements.py` | соответствие Т01–Т12 (С6/С8) | ночная цепочка реестров `nightly-registries.yml` (джоба `trebovaniya`) |
+| `scripts/ai_improvements.py` | очередь кандидатов ИИ-улучшений (С7) | ночная цепочка реестров `nightly-registries.yml` (джоба `ii-uluchsheniya`) |
 | `scripts/validate_templates.py` | валидация папки `шаблоны/` | после изменения шаблонов |
 | `scripts/sync_materials.py` | заглушки материалов; `--check` — отчёт | перед списками (встроен в CI) |
 | `scripts/generate_lists.py` | 13 списков + сводный реестр; `--check` — CI-сверка | после коммита карточек (встроен в CI) |

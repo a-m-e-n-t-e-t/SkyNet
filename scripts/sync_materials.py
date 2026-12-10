@@ -75,7 +75,7 @@
 упомянут. Затем `scripts/generate_lists.py` включает шаблон в список материалов:
 список дополняется автоматически, «висячих» ссылок в BOM не остаётся.
 
-В CI конвейер встроен в `.github/workflows/update-lists.yml` (пуш карточек →
+В CI конвейер встроен в конвейер карточек `.github/workflows/card-pipeline.yml` (пуш карточек →
 синхронизация → генерация списков → коммит). Скрипт идемпотентен: повторный
 запрос ничего не меняет.
 
@@ -91,189 +91,30 @@ import pathlib
 import re
 import sys
 
-import yaml
-
-# C-парсер libyaml (~10× быстрее Pure-Python safe_load — YAML-парсинг
-# доминирует в полных прогонах по всем ~2000 карточкам; откат на SafeLoader
-# при отсутствии libyaml, данные идентичны)
-_YAML_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 
 TODAY = _dt.date.today().isoformat()
 GENERATOR = "scripts/sync_materials.py"
 
-# id-подобная ссылка: строчные латиница/цифры/._- (§15a.1, конвенция имён)
-ID_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{1,78}[a-z0-9]$|^[a-z0-9]$")
-# ссылка вида material_<имя> в тексте карточки (front matter + тело)
-REF_RE = re.compile(r"material_[a-z0-9][a-z0-9._-]*")
-# заголовки разделов тела карточки, где альтернативы/аналоги — машиночитаемые
-# ссылки в бэктиках (конвенция шаблона материала, раздел «Аналоги и
-# заменители»); «## …» — до следующего заголовка того же уровня
-ANALOG_TITLE_RE = re.compile(r"аналог|заменител|альтернатив", re.I)
-HEADING2_RE = re.compile(r"^##[^\n]*$", re.M)
-BACKTICK_RE = re.compile(r"`([^`\n]+)`")
-
-# Подтверждённые синонимы ссылок → канонические карточки (образец: migrate_aliases.py
-# старой системы; пары «старая система» помечены). Ссылка-синоним НЕ создаёт
-# пустой шаблон, а резолвится в каноническую карточку; если канонической
-# карточки тоже нет — шаблон создаётся для канонического имени.
-ALIASES = {
-    "barium_titanate": "12047-27-7",             # BaTiO₃ — титанат бария
-    "bearing_steel_52100": "100cr6",          # 52100 (ASTM A295) = 100Cr6 (DIN/EN)
-    "cp-ti": "7440-32-6",                     # CP-Ti — тот же CAS, что титан (партия 1 слияния дублей, 2026-12-06)
-    "gst_chalcogenide": "gst",                # Ge₂Sb₂Te₅ (GST-225), халькогенид
-    "lithium_metal": "7439-93-2",               # металлический литий
-    "monocrystalline_si": "7440-21-3",               # моно-CZ/FZ — структурный вариант si
-    "silicon": "7440-21-3",                          # кремний — обобщающая ссылка
-    "silicon_wafer": "7440-21-3",                    # пластина — форма поставки si
-    "silicon_carbide": "409-21-2",   # SiC — карточка 4H-SiC/политипы
-    "nafion_117": "nafion",                   # Nafion 117 — марка/толщина
-    "ni63_metal": "ni-63",                    # металлический Ni-63
-    "ni_ysz_cermet": "ni-ysz",                # пара migrate_aliases (старая система)
-    "pcm": "pcm_rt35",                        # в базе один PCM — RT35
-    "pvdf-trfe-ctfe": "p_vdf-trfe-ctfe",      # пара migrate_aliases (старая система)
-    "pp_membrane": "9003-07-0",           # канонический_id старой карточки
-    "stainless_steel_304": "ss_aisi_304",     # нержавеющая AISI 304
-    "stainless_steel_316": "ss_316l",         # 316 → карточка 316L
-    "uo2_pellets": "1344-57-6",                      # пеллеты — форма поставки UO₂
-    "ybco_bulk": "107539-20-8",                      # bulk-керамика — форма
-    "uglevolokno": "karbon",                  # пара migrate_aliases (старая система):
-    #   углеволокно PAN Toray T300 — канонический пары karbon; обе карточки
-    #   отсутствуют в базе → создаётся один шаблон karbon
-    # партия 2 слияния дублей по CAS (запрос 2026-12-06, прецедент cp-ti → 7440-32-6):
-    # слитые карточки-имена резолвятся в канонические карточки субстанций
-    "oksid_alyuminiya": "1344-28-1",          # Al₂O₃ 99.5 % — вариант карточки оксида алюминия
-    "sapfir_ar": "1344-28-1",                 # сапфир (монокристалл α-Al₂O₃) — вариант той же субстанции
-    "epon_828": "25068-38-6",                 # марка EPON 828 — DGEBA, тот же CAS
-    "mwcnt": "308068-56-6",                   # многостенные УНТ — карточка субстанции CNT
-    "swcnt": "308068-56-6",                   # одностенные УНТ — карточка субстанции CNT
-    "pdms_elastomer": "63148-62-9",           # PDMS-эластомер (Sylgard 184) — сшитая форма ПДМС
-    "silikon_40_50_shore_a": "63394-02-5",    # VMQ 40–50 Shore A — вариант силиконовой резины
-    "aluminum_1100": "7429-90-5",             # марка 1100 — алюминий, тот же CAS
-    "pe": "9002-88-4",                        # PE-мембраны — вариант полиэтилена
-    "aluminum": "7429-90-5",                  # алюминий — обобщающая ссылка (CSV-имя)
-}
-
-# родительские ключи YAML, под которыми живут списки ссылок на материалы
-PARENT_KEYS = {
-    "материалы_частей",                 # BOM изделия/части (§12.6)
-    "материалы_для_процесса",           # материалы процесса в части и технологии
-    "типичные_материалы_процесса",      # вариант написания в старых карточках
-    "типичные_материалы_для_процесса",
-    "наследуемые_материалы",            # агрегат по частям (§12.6)
-    "материалы",                        # обобщённый список
-}
-# ключи-спутники, подтверждающие, что «материал: …» — ссылка (а не описание)
-COMPANION_KEYS = {"часть", "роль", "форма", "доля_массы", "суммарная_доля_массы",
-                  "источники_частей", "форма_хранения"}
-
-
-def parse_frontmatter(text: str):
-    """YAML front matter из текста карточки (блок между 1-й и 2-й строкой
-    «---»); None при ошибке формата. Выделен из read_frontmatter — текст
-    читается один раз и используется повторно (заголовок, REF_RE, разделы)."""
-    lines = text.splitlines()
-    if not lines or lines[0].strip() != "---":
-        return None
-    for i in range(1, len(lines)):
-        if lines[i].strip() == "---":
-            try:
-                return yaml.load("\n".join(lines[1:i]),
-                                 Loader=_YAML_LOADER) or {}
-            except yaml.YAMLError:
-                return None
-    return None
-
-
-def read_frontmatter(path: pathlib.Path):
-    """YAML front matter карточки по пути; None при ошибке чтения."""
-    try:
-        return parse_frontmatter(path.read_text(encoding="utf-8"))
-    except OSError:
-        return None
-
-
-def ref_to_stem(ref) -> str:
-    """Ссылка → стем файла: нижний регистр, пробелы → _, без префикса material_."""
-    s = str(ref).strip().lower().replace(" ", "_").rstrip("._-")
-    return s[len("material_"):] if s.startswith("material_") else s
-
-
-def resolve_alias(stem: str) -> str:
-    """Стем → канонический стем по ALIASES (цепочки ограничены глубиной 3)."""
-    for _ in range(3):
-        nxt = ALIASES.get(stem)
-        if not nxt or nxt == stem:
-            return stem
-        stem = nxt
-    return stem
-
-
-def is_id_shaped(ref) -> bool:
-    return bool(ID_RE.match(ref_to_stem(ref)))
-
-
-def heading_stem(text: str) -> str:
-    """Стем заголовка «# <имя>» — публичное имя карточки: заголовок ≠ стем
-    файла («# batio3» в 12047-27-7.md, «# ptfe» в 9002-84-0.md). Пусто, если
-    заголовок не id-подобный («# Активированный уголь …» — свободный текст)."""
-    m = re.search(r"^# (.+)$", text, re.M)
-    if not m:
-        return ""
-    h = ref_to_stem(m.group(1))
-    return h if ID_RE.match(h) else ""
-
-
-def backtick_stem(tok: str) -> str:
-    """Токен из бэктиков → стем: `путь/id.md` → последний сегмент пути,
-    суффикс .md и префикс material_ отрезаются (см. ref_to_stem)."""
-    t = tok.strip().lower()
-    if "/" in t:
-        t = t.rsplit("/", 1)[-1]
-    if t.endswith(".md"):
-        t = t[:-3]
-    return ref_to_stem(t)
-
-
-def iter_analog_bodies(text: str):
-    """Тела альтернативных разделов «## …» (заголовок матчит ANALOG_TITLE_RE:
-    «Аналоги и заменители» и вариации) — до следующего заголовка уровня 2."""
-    heads = [(m.start(), m.end()) for m in HEADING2_RE.finditer(text)]
-    for i, (s, e) in enumerate(heads):
-        if ANALOG_TITLE_RE.search(text[s:e]):
-            end = heads[i + 1][0] if i + 1 < len(heads) else len(text)
-            yield text[e:end]
-
-
-def walk_struct_refs(node, parent_key: str, out: list):
-    """Рекурсивный обход front matter: словари с ключом «материал» — ссылки.
-
-    Условие: значение id-подобное И (родительский ключ из PARENT_KEYS
-    или в словаре есть ключ-спутник). Свободный текст («Ti-6Al-4V (Grade 5)»)
-    отсекается проверкой формы id.
-    """
-    if isinstance(node, dict):
-        if "материал" in node and isinstance(node["материал"], (str, int, float)):
-            ref = str(node["материал"]).strip()
-            if ref and is_id_shaped(ref) and (
-                    parent_key in PARENT_KEYS or (COMPANION_KEYS & set(node.keys()))):
-                out.append({"ref": ref, "поле": parent_key or "материал",
-                            "часть": str(node.get("часть") or "")})
-        for key, val in node.items():
-            if key == "материал":
-                continue
-            walk_struct_refs(val, str(key), out)
-    elif isinstance(node, list):
-        for item in node:
-            walk_struct_refs(item, parent_key, out)
-
-
-def scan_zone_files(zone: pathlib.Path, recursive: bool):
-    """Карточки зоны: файлы *.md, кроме сводных _*.md (кроме _index.md — карточки)."""
-    if not zone.is_dir():
-        return []
-    it = zone.rglob("*.md") if recursive else zone.glob("*.md")
-    return [p for p in sorted(it)
-            if not (p.name.startswith("_") and p.name != "_index.md")]
+# 2026-12-10 (П5 — закрытие инверсии слоёв; аудит скриптов,
+#   анализ/2026-12-10_анализ_слияния_воркфлоу.md): утилиты ссылок
+#   (ID_RE, REF_RE, ALIASES, PARENT_KEYS, COMPANION_KEYS, ref_to_stem,
+#   resolve_alias, is_id_shaped, heading_stem, backtick_stem,
+#   iter_analog_bodies, walk_struct_refs, scan_zone_files) переехали
+#   в baza.py — слой 1 (baza.py больше НЕ импортирует sync_materials:
+#   инверсия «базовый сканер → генератор списков» закрыта); здесь они
+#   реэкспортированы для совместимости потребителей (sm.ref_to_stem и др.).
+#   МЯГКИЙ парсер front matter (parse_frontmatter/read_frontmatter,
+#   молча парсил дубли YAML-ключей) удалён: единственный парсер —
+#   СТРОГИЙ baza.parse_fm/read_fm (дубли ключей и искажения типов —
+#   повреждение); повреждённые карточки ниже пропускаются как
+#   непрочитанные (повреждённых в базе нет — 0 в Трекере 0, линт гейтит).
+from baza import (  # noqa: F401 — реэкспорт для потребителей sm.*
+    ALIASES, ANALOG_TITLE_RE, BACKTICK_RE, COMPANION_KEYS, HEADING2_RE,
+    ID_RE, PARENT_KEYS, REF_RE,
+    backtick_stem, heading_stem, is_id_shaped, iter_analog_bodies,
+    parse_fm, read_fm, ref_to_stem, resolve_alias, scan_zone_files,
+    walk_struct_refs,
+)
 
 
 def main() -> int:
@@ -293,7 +134,8 @@ def main() -> int:
     for p in scan_zone_files(mat_dir, recursive=False):
         known.add(p.stem)
         text = p.read_text(encoding="utf-8")
-        fm = parse_frontmatter(text) or {}
+        fm, _prichina = parse_fm(text)
+        fm = fm or {}
         mid = str(fm.get("id") or "")
         if mid:
             known.add(mid)
@@ -308,7 +150,8 @@ def main() -> int:
                  root / "работа и и" / "материалы"):
         for p in scan_zone_files(zone, recursive=False):
             known.add(ref_to_stem(p.stem))
-            fm_w = read_frontmatter(p) or {}
+            fm_w, _prichina = read_fm(p)
+            fm_w = fm_w or {}
             wid = str(fm_w.get("id") or "")
             if wid:
                 known.add(wid)
@@ -324,7 +167,8 @@ def main() -> int:
         for p in sorted(izd_zone.glob("*.md")):
             if p.name.startswith("_"):
                 continue
-            fm_k = read_frontmatter(p) or {}
+            fm_k, _prichina = read_fm(p)
+            fm_k = fm_k or {}
             if str(fm_k.get("подсистема")) != "компоненты":
                 continue
             komponenty.setdefault(p.stem, str(p.relative_to(root)))
@@ -358,7 +202,7 @@ def main() -> int:
     # 2а. изделия и части: структурные ссылки BOM + material_* в тексте
     for zone in (root / "реальные данные" / "изделия", root / "работа и и" / "изделия"):
         for p in scan_zone_files(zone, recursive=True):
-            fm = read_frontmatter(p)
+            fm, _prichina = read_fm(p)
             if fm is None:
                 continue
             struct: list = []
@@ -371,7 +215,7 @@ def main() -> int:
     # 2б. технологии: материалы процессов + material_* в тексте
     for zone in (root / "реальные данные" / "технологии", root / "работа и и" / "технологии"):
         for p in scan_zone_files(zone, recursive=False):
-            fm = read_frontmatter(p)
+            fm, _prichina = read_fm(p)
             if fm is None:
                 continue
             struct: list = []
@@ -390,7 +234,8 @@ def main() -> int:
     for zone in (mat_dir, root / "работа и и" / "материалы"):
         for p in scan_zone_files(zone, recursive=False):
             text = p.read_text(encoding="utf-8")
-            fm = parse_frontmatter(text) or {}
+            fm, _prichina = parse_fm(text)
+            fm = fm or {}
             own = str(fm.get("id") or "")
             for m in REF_RE.findall(text.lower()):
                 if ref_to_stem(m) == ref_to_stem(own):

@@ -100,7 +100,12 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402 — ref_to_stem/resolve_alias
-from baza import Baza  # noqa: E402 — единый скан базы
+# 2026-12-10 (П6 — мемоизация сборщиков; аудит скриптов,
+# анализ/2026-12-10_анализ_слияния_воркфлоу.md): сбор
+# кэшируется декоратором baza.kesh_sobralki — один прогон
+# ediny_treker.py звал этот сборщик 3 раза (build_10 + 2 раза
+# внутри mcyc.sobrat_dannye: ediny_treker и build_12).
+from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
 from konstanty import STUB_STATUSES  # noqa: E402 — статусы заглушек (единый источник)
 
 TODAY = _dt.date.today().isoformat()
@@ -122,6 +127,7 @@ def _status_karty(fm: dict) -> str:
 
 # ═══════════════════════ сбор данных (Трекер 10 + реестр) ═══════════════════════
 
+@kesh_sobralki
 def sobrat_dannye(b: Baza) -> dict:
     """Прогресс реализаций: expected_subsystems моделей × подсистемы_покрыты.
 

@@ -1,0 +1,220 @@
+# Ночной цикл реестров — линт-долг, ИИ-улучшения, реализации, требования, единый цикл
+#
+# 2026-12-10 (слияние воркфлоу — запрос пользователя: «проанализируй все
+#   скрипты и воркфлоу, возможно требуется их слияние»; анализ
+#   анализ/2026-12-10_анализ_слияния_воркфлоу.md): объединены ПЯТЬ
+#   структурно одинаковых одноджобовых воркфлоу реестров, которые раньше
+#   держали порядок СТЭГГЕРОМ cron по 10 минут (23:00 → 23:30 → 23:40 →
+#   23:50 → 00:10 по Омску) и гонялись по пушам карточек параллельно
+#   (path-фильтры почти совпадают — 4 из 5 срабатывали на один пуш):
+#     • «Линт-долг — полный реестр ошибок» (lint-backlog.yml, 23:00);
+#     • «ИИ-улучшения изделий — реестр кандидатов» (ai-improvements.yml, 23:30);
+#     • «Реализации моделей — реестр прогресса» (realizations.yml, 23:40);
+#     • «Требования к реализациям — реестр соответствия» (requirements.yml, 23:50);
+#     • «Единый цикл — реестр стадий С1–С8 + фундамент Б1–Б3»
+#       (master-cycle.yml, 00:10 — агрегирует четыре предыдущих, потому
+#       последний в цепочке).
+#   Теперь порядок задан needs: (цепочка джоб), cron один — 23:00 по
+#   Омску; джобы идут строго по порядку, без гонок коммитов и без
+#   арифметики cron. Реагирование на пуш карточек сохранилось через
+#   workflow_run после «Конвейер карточек» (запуск по ПОСЛЕ-исправленному
+#   состоянию — раньше реестры считались по до-исправленному); на пуш
+#   самих скриптов-сборщиков этот воркфлоу отвечает прямым push-триггером
+#   (фильтр — только скрипты, зоны убраны: их покрывает workflow_run).
+name: Ночной цикл реестров — линт-долг, ИИ-улучшения, реализации, требования, единый цикл
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 17 * * *"          # ежедневно 23:00 по Омску (UTC+6) — вся цепочка сразу
+  workflow_run:
+    workflows: ["Конвейер карточек — автоисправление и сводные списки"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      # только скрипты-сборщики реестров и их зависимости; зоны и карточки
+      # убраны из фильтра — их покрывает workflow_run после конвейера
+      # карточек (реестры пересоздаются по после-исправленному состоянию);
+      # дубли запусков (push + workflow_run) по одному пушу исключены
+      - 'scripts/lint_backlog.py'
+      - 'scripts/ai_improvements.py'
+      - 'scripts/realizations.py'
+      - 'scripts/check_requirements.py'
+      - 'scripts/master_cycle.py'
+      - 'scripts/fond_bazy.py'
+      - 'scripts/requirements.txt'
+      - 'scripts/commit_if_changed.sh'
+      - '.github/workflows/nightly-registries.yml'
+
+permissions:
+  contents: write          # коммиты реестров в main
+
+# Повторные прогоны не отменяют друг друга: коммиты реестров ложатся по порядку.
+concurrency:
+  group: nightly-registries
+  cancel-in-progress: false
+
+# Общий предохранитель всех джоб: не реагировать на завершение прогона
+# «Конвейера карточек» по pull_request (PR-ветка): реестры считаются и
+# коммитятся только в main. Без предохранителя checkout события взял бы
+# SHA ветки PR, а push из отсоединённого HEAD падает (шум красных прогонов).
+# Условие одинаково во всех пяти джобах — менять только сразу во всех.
+jobs:
+  lint-dolg:
+    name: lint_backlog.py + коммит
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (голова main — включая автоисправления конвейера карточек)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Генерация полного реестра линт-долга
+        run: python3 scripts/lint_backlog.py --out "результаты/_линт_долг.md"
+
+      - name: Коммит и push (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу);
+        # путь — только реестр линт-долга, остальное не трогаем
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(линт): полный реестр линт-долга по категориям A–I (lint_backlog.py)" \
+            "результаты/_линт_долг.md" \
+            -- python3 scripts/lint_backlog.py --out "результаты/_линт_долг.md"
+
+  ii-uluchsheniya:
+    name: ai_improvements.py + коммит реестра
+    needs: lint-dolg
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (голова main — предыдущие джобы уже закоммитили реестры)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Реестр кандидатов ИИ-улучшений изделий
+        # идемпотентно: повторный прогон генерирует тот же реестр
+        run: python3 scripts/ai_improvements.py
+
+      - name: Коммит реестра (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # пересоздание при отклонении push — регенерируемый файл, rebase по
+        # нему конфликтует (см. шапку scripts/commit_if_changed.sh)
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(ии-улучшения): пересоздан реестр кандидатов ИИ-улучшений изделий" \
+            "результаты/_ии_улучшения_изделий.md" \
+            -- python3 scripts/ai_improvements.py
+
+  realizacii:
+    name: realizations.py + коммит реестра
+    needs: ii-uluchsheniya
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (голова main — предыдущие джобы уже закоммитили реестры)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Реестр прогресса реализаций моделей
+        # идемпотентно: повторный прогон генерирует тот же реестр
+        run: python3 scripts/realizations.py
+
+      - name: Коммит реестра (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # пересоздание при отклонении push — регенерируемый файл, rebase по
+        # нему конфликтует (см. шапку scripts/commit_if_changed.sh)
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(реализации): пересоздан реестр прогресса реализаций моделей" \
+            "результаты/_реализации_моделей.md" \
+            -- python3 scripts/realizations.py
+
+  trebovaniya:
+    name: check_requirements.py + коммит реестра
+    needs: realizacii
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (голова main — предыдущие джобы уже закоммитили реестры)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Реестр соответствия требованиям Т01–Т12
+        # идемпотентно: повторный прогон генерирует тот же реестр
+        run: python3 scripts/check_requirements.py
+
+      - name: Коммит реестра (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # пересоздание при отклонении push — регенерируемый файл, rebase по
+        # нему конфликтует (см. шапку scripts/commit_if_changed.sh)
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(требования): пересоздан реестр соответствия реализаций Т01–Т12" \
+            "результаты/_требования_реализаций.md" \
+            -- python3 scripts/check_requirements.py
+
+  polnyi-cikl:
+    name: master_cycle.py + коммит реестра
+    # последним: агрегирует четыре предыдущих реестра (как было 00:10
+    # последним в стэггере cron)
+    needs: trebovaniya
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (полная история — протоколу дат R7/R11/R12 нужна git-история)
+        # fetch-depth: 0: master_cycle.py вызывает dependency_map.daty_failov —
+        # мелкий клон маскирует даты мержем HEAD (daty_failov отказывается
+        # работать); ref: main — голова ветки на момент старта джобы
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: Единый цикл С1–С8 — реестр стадий
+        # идемпотентно: повторный прогон генерирует тот же реестр
+        run: python3 scripts/master_cycle.py
+
+      - name: Коммит реестра (если есть изменения)
+        # единый блок «закоммитить и запушить» (унификация всех воркфлоу):
+        # пересоздание при отклонении push — регенерируемый файл, rebase по
+        # нему конфликтует (см. шапку scripts/commit_if_changed.sh)
+        run: |
+          bash scripts/commit_if_changed.sh \
+            "chore(полный цикл): пересоздан реестр единого цикла (Б1–Б3, С1–С8)" \
+            "результаты/_полный_цикл.md" \
+            -- python3 scripts/master_cycle.py

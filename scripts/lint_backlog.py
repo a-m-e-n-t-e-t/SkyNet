@@ -105,7 +105,8 @@
                                                         # полный отчёт-реестр
   python3 scripts/lint_backlog.py --json                # машинночитаемо
 
-Полный отчёт коммитит в main воркфлоу lint-backlog.yml; сводка (те же
+Полный отчёт коммитит в main ночная цепочка реестров
+(nightly-registries.yml, джоба lint-dolg; слияние 2026-12-10); сводка (те же
 категории, топ файлов) — раздел «Трекер 5» единого трекера
 проблемы/единый_трекер.md (scripts/issue_trackers.py, build_5). Маркер
 <!-- lint-backlog:counts {...} --> в начале отчёта хранит счётчики
@@ -524,7 +525,8 @@ def full_report_md(data: dict) -> str:
         "# Линт-долг базы знаний — полный реестр ошибок",
         "",
         f"_Сгенерирован `scripts/lint_backlog.py` {data['дата']}; обновляется "
-        "воркфлоу `lint-backlog.yml` (пуш карточек в main, ежедневно "
+        "ночная цепочка реестров `nightly-registries.yml`, джоба "
+        "`lint-dolg` (пуш карточек — workflow_run после конвейера; ежедневно "
         "23:00 по Омску — UTC+6, вручную). Правила — `scripts/check_cards.py`; "
         "сводка и приоритеты — раздел «Трекер 5» единого трекера проблемы/единый_трекер.md (issue_trackers.py)._",
         "",
@@ -569,7 +571,7 @@ def main() -> int:
         return 0
     print(svodka_md(data))
     print("Полный реестр: python3 scripts/lint_backlog.py --out "
-          f"'{PUT_OTCHYOTA}' (коммитит воркфлоу lint-backlog.yml)")
+          f"'{PUT_OTCHYOTA}' (коммитит ночная цепочка реестров — джоба lint-dolg)")
     return 0
 
 

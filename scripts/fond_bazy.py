@@ -127,7 +127,12 @@ from __future__ import annotations
 import re
 from collections import Counter
 
-from baza import Baza  # noqa: F401 — единый скан базы (тип для подсказок)
+# 2026-12-10 (П6 — мемоизация сборщиков; аудит скриптов,
+# анализ/2026-12-10_анализ_слияния_воркфлоу.md): сбор
+# кэшируется декоратором baza.kesh_sobralki — один прогон
+# ediny_treker.py звал этот сборщик 2 раза (дважды внутри
+# mcyc.sobrat_dannye: ediny_treker и build_12).
+from baza import Baza, kesh_sobralki  # noqa: F401 — единый скан базы (тип для подсказок)
 from konstanty import PRICHINA_NEZAPOLNENIYA, STUB_STATUSES
 
 
@@ -718,6 +723,7 @@ def _visyachie_na_tehnologii(b: Baza) -> dict[str, list[str]]:
     return visyachie
 
 
+@kesh_sobralki
 def sobrat_dannye(b: Baza) -> dict:
     """Снимок фундамента базы по стадиям Б1–Б3 (STADII_FUNDAMENTA).
 
@@ -876,7 +882,8 @@ def sobrat_dannye(b: Baza) -> dict:
                          ("висячие ссылки на материалы — упомянуты в базе, "
                           "карточки нет вовсе (Трекер 3/1; Т03 — "
                           "критический; ссылки из BOM закроет прогон "
-                          "update-lists заглушками, ссылки из реализаций — "
+                          "конвейером карточек (card-pipeline.yml) "
+                          "заглушками, ссылки из реализаций — "
                           "курирование: карточка по разделу 3.1, алиас "
                           "или правка поля)",
                           stroki_visyachih[:15]),
