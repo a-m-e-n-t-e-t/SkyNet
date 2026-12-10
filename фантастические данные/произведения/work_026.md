@@ -17,7 +17,7 @@ id: SkyNet-Work-026
     разбор: 'канон'
   создано: '2026-11-03'
   обновлено: '2026-11-03'
-проверка_на_галлюцинации: 2026-12-08   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
+проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
 # SkyNet-Work-026: Terminator/Robocop: Kill Your Machine
@@ -28,7 +28,8 @@ id: SkyNet-Work-026
 
 Кроссовер.
 
-<!-- проверка на галлюцинации (2026-12-08; отдельный цикл — не цикл свежести/пересмотра): название «Terminator/Robocop: Kill Your Machine» в открытых источниках не найдено; известный кроссовер RoboCop/Terminator — «RoboCop Versus The Terminator» (Dark Horse, 1992, Frank Miller/Walt Simonson) — см. карточку work_027. Запись не изменена, требуется уточнение владельца -->
+<!-- проверка на галлюцинации (2026-12-08; отдельный цикл — не цикл свежести/пересмотра): название «Terminator/Robocop: Kill Your Machine» в открытых источниках не найдено; известный кроссовер RoboCop/Terminator — «RoboCop Versus The Terminator» (Dark Horse, 1992, Frank Miller/Walt Simonson) — см. карточку work_027. Запись не изменена, требуется уточнение владельца
+<!-- проверка на галлюцинации (2026-12-10; отдельный цикл — не цикл свежести/пересмотра): повторная проверка: Wikipedia «List of Terminator comics» — кроссоверы RoboCop/Terminator: «RoboCop Versus The Terminator» (Dark Horse, 1992, Frank Miller/Walt Simonson — см. work_027) и «Terminator/RoboCop: Kill Human» (Dynamite, 2011); «Kill Your Machine» 1992 в списках отсутствует. Запись остаётся без изменений — решение за владельцем. -->-->
 
 ## Метаданные
 
