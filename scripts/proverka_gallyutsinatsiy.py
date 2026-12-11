@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# 2026-12-11 (автоматизация отбора кандидатов — шаг 9 задачи цикла, Job ID
+#   565564): вынесен из локальных скриптов сессий цикла в репозиторий, чтобы
+#   любая ИИ-сессия отбирала кандидатов воспроизводимо, без песочницы.
+#   Цикл «проверка на галлюцинации» — ОТДЕЛЬНАЯ петля поддержки базы (не цикл
+#   свежести и не пересмотр по трекеру): каждая карточка несёт YAML-поле
+#   «проверка_на_галлюцинации» (дата проверки + комментарий «отдельный цикл»).
+#   Кандидаты: карточка БЕЗ даты проверки ИЛИ дата изменения карточки (последний
+#   коммит файла) новее даты проверки. Очередь — от старых к новым по дате
+#   изменения (п. 3–4 задачи цикла). Сами проверки содержимого (сверка
+#   утверждений с источниками и базой, исправление галлюцинаций) выполняет
+#   ИИ-сессия цикла; этот скрипт — только отбор кандидатов (пп. 2–4).
+"""Очередь кандидатов цикла «проверка на галлюцинации» (отдельный цикл).
+
+Отбор карточек базы знаний SkyNet для проверки на галлюцинации:
+  - у карточки нет поля «проверка_на_галлюцинации» (даты проверки нет вообще),
+    ИЛИ
+  - дата изменения карточки (последний коммит файла) новее даты проверки.
+Очередь сортируется от старых к новым по дате изменения.
+
+Запуск (из корня репозитория или любой папки):
+    python3 scripts/proverka_gallyutsinatsiy.py              # сводка + превью 40
+    python3 scripts/proverka_gallyutsinatsiy.py --json       # JSON в stdout
+    python3 scripts/proverka_gallyutsinatsiy.py --out файл.json
+    python3 scripts/proverka_gallyutsinatsiy.py --limit 20
+
+Формат поля в карточке:
+    проверка_на_галлюцинации: ГГГГ-ММ-ДД   # проверка на галлюцинации —
+                                           # отдельный цикл (не цикл свежести
+                                           # и не пересмотр по трекеру)
+
+Только stdlib; зоны — ZONY_PLANO из konstanty.py (единый источник констант),
+реализации — результаты/модели глубины 4 (как check_cards.collect_cards).
+"""
+import argparse
+import json
+import pathlib
+import re
+import subprocess
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from konstanty import ZONY_PLANO  # noqa: E402 — единый источник зон
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+# Поле «проверка на галлюцинации» — дата отдельного цикла (см. шапку).
+RE_PROVERKA = re.compile(r"^проверка_на_галлюцинации:\s*(\d{4}-\d{2}-\d{2})", re.M)
+
+
+def collect_cards() -> list[dict]:
+    """Все карточки базы: плоские зоны ZONY_PLANO + реализации глубины 4."""
+    cards: list[dict] = []
+    for rel, tip, _id_tip, _shablon in ZONY_PLANO:
+        zone_dir = ROOT / rel
+        if not zone_dir.is_dir():
+            continue
+        for p in sorted(zone_dir.glob("*.md")):
+            if p.name.startswith("_"):
+                continue
+            cards.append({"path": p, "зона": rel, "тип": tip})
+    res = ROOT / "результаты" / "модели"
+    if res.is_dir():
+        # результаты/модели/<модель>/<тип реализация>/<имя>/_index.md — глубина 4
+        for p in sorted(res.rglob("_index.md")):
+            if len(p.relative_to(res).parts) == 4:
+                cards.append({"path": p, "зона": "результаты/модели",
+                              "тип": "реализация_модели"})
+    return cards
+
+
+def git_dates(paths: list[pathlib.Path]) -> dict[str, str]:
+    """Дата последнего коммита, коснувшегося каждого файла (ГГГГ-ММ-ДД)."""
+    rel_set = {str(p.relative_to(ROOT)) for p in paths}
+    out = subprocess.run(
+        ["git", "-c", "core.quotepath=false", "log", "--name-only",
+         "--format=@%ad", "--date=short", "--"],
+        cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    dates: dict[str, str] = {}
+    cur = None
+    for line in out.splitlines():
+        line = line.strip()
+        if line.startswith("@"):
+            cur = line[1:]
+        elif line and line in rel_set and line not in dates:
+            dates[line] = cur
+    return dates
+
+
+def build_queue() -> tuple[dict, list[dict], list[dict]]:
+    """Собирает карточки; возвращает (статистика, очередь, все_строки)."""
+    cards = collect_cards()
+    dates = git_dates([c["path"] for c in cards])
+    rows: list[dict] = []
+    missing: list[dict] = []
+    stale: list[dict] = []
+    unknown: list[dict] = []
+    for c in cards:
+        rel = str(c["path"].relative_to(ROOT))
+        text = c["path"].read_text(encoding="utf-8", errors="replace")
+        m = RE_PROVERKA.search(text)
+        check = m.group(1) if m else None
+        mod = dates.get(rel)
+        row = {"файл": rel, "тип": c["тип"], "зона": c["зона"],
+               "изменён": mod, "проверка": check}
+        rows.append(row)
+        if check is None:
+            missing.append(row)
+        elif mod is not None and mod > check:
+            stale.append(row)
+        elif mod is None:
+            unknown.append(row)
+    queue = sorted(missing + stale,
+                   key=lambda r: (r["изменён"] or "", r["файл"]))
+    stats = {
+        "всего_карточек": len(rows),
+        "с_датой_проверки": len(rows) - len(missing),
+        "без_даты_проверки": len(missing),
+        "устаревших_проверок": len(stale),
+        "к_проверке": len(queue),
+        "дата_изменения_неизвестна": len(unknown),
+    }
+    return stats, queue, rows
+
+
+def report(stats: dict, queue: list[dict], limit: int) -> None:
+    """Человекочитаемая сводка + превью очереди."""
+    print(json.dumps(stats, ensure_ascii=False))
+    print()
+    if not queue:
+        print("Очередь пуста: у всех карточек дата проверки не старее даты "
+              "изменения (проверка на галлюцинации — отдельный цикл).")
+        return
+    print("ОЧЕРЕДЬ ПРОВЕРКИ НА ГАЛЛЮЦИНАЦИИ (от старых к новым), "
+          f"первые {min(limit, len(queue))}:")
+    for r in queue[:limit]:
+        prov = r["проверка"] or "нет даты"
+        izm = r["изменён"] or "неизвестно"
+        print(f"  {izm} | проверка: {prov:10s} | {r['тип']:19s} | {r['файл']}")
+    if len(queue) > limit:
+        print(f"  ... и ещё {len(queue) - limit}")
+    print()
+    print("Правило цикла: проверка на галлюцинации — ОТДЕЛЬНЫЙ цикл поддержки "
+          "базы (не цикл свежести и не пересмотр по трекеру); обработка — от "
+          "старых к новым; после проверки обновить поле "
+          "«проверка_на_галлюцинации» датой проверки.")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(
+        description="Очередь кандидатов цикла «проверка на галлюцинации» "
+                    "(отдельный цикл, не цикл свежести и не пересмотр по трекеру)")
+    ap.add_argument("--json", action="store_true",
+                    help="машиночитаемый JSON (статистика + очередь) в stdout")
+    ap.add_argument("--out", metavar="ФАЙЛ",
+                    help="записать JSON (статистика + очередь) в файл")
+    ap.add_argument("--limit", type=int, default=40,
+                    help="сколько строк превью печатать (по умолчанию 40)")
+    args = ap.parse_args()
+
+    stats, queue, _rows = build_queue()
+    payload = {"статистика": stats, "очередь": queue}
+    if args.out:
+        out = pathlib.Path(args.out)
+        out.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n",
+                       encoding="utf-8")
+        print(f"Очередь записана: {out}", file=sys.stderr)
+    if args.json:
+        print(json.dumps(payload, ensure_ascii=False, indent=1))
+    else:
+        report(stats, queue, args.limit)
+
+
+if __name__ == "__main__":
+    main()
