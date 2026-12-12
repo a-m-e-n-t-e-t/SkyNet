@@ -16,7 +16,7 @@ cas: null   # пружинная сталь (сплав) — единого CAS-
     предел_текучести_МПа: 1900   # 1900 — номинал; диапазон 1400–2400 (v6: одно значение — одно свойство)
     модуль_юна_ГПа: 207
     коэффициент_пуассона: 0.3
-    относительное_удлинение_pct: 'не заполняется по причине: холоднотянутая патентированная проволока — удлинение до разрыва минимально и нормируется по диаметрам ASTM A228 (для готовых пружин рабочая деформация — упругая); единый номинал не публикуется'
+    относительное_удлинение_pct: 12   # MakeItFrom (ASTM A228/SWP-A, K08500, состояние strain hardened): удлинение при разрыве 12 %; в стандарте ASTM A228 нормируется по диаметрам (тонкая проволока ниже) — 12 % как номинал базы данных
     ударная_вязкость_Дж_см2: 'не заполняется по причине: A228 не рекомендуется для ударных нагрузок (Optimum Spring: not suitable for shock/impact); для ударных применений — маслоотпущенная A229'
     усталостная_прочность_МПа: 'не заполняется по причине: допускаемые напряжения при циклике нормируются для конструкции пружины (индекс, число циклов, характер нагружения — растяжение/сжатие/кручение), а не для материала; A228 несёт более высокие повторные напряжения, чем любая другая пружинная проволока (Optimum Spring)'
     твердость_hv: 'не заполняется по причине: нормируется по Роквеллу C (41–60); пересчёт в HV зависит от таблицы ASTM E140 и состояния проволоки'
@@ -115,7 +115,7 @@ cas: null   # пружинная сталь (сплав) — единого CAS-
     url: 'https://sakymetal.com/astm-a228-music-wire-properties'
     проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-12-09'
+  обновлено: '2026-12-12'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # spring_steel
@@ -196,7 +196,7 @@ cas: null   # пружинная сталь (сплав) — единого CAS-
 
 - [Optimum Spring: Music Wire ASTM A228 (E 30×10⁶ psi, G 11.5×10⁶ psi, HRC 41–60, Tmax 250 °F = 121 °C; not suitable for high/low temperatures and shock loading)](https://optimumspring.com/technical_resources/materials/carbon_steels/music_wire_228_spring_wire.aspx) (проверено 2026-12-09 — заполнение HRC 41–60 и причины Tmin/ударной)
 - Fushun Special Steel — ASTM A228 Music Wire (состав, прочность 230–399 ksi, E = 30×10⁶ psi, HRC 41–60, 121°C): https://www.fushunspecialsteel.com/astm-a228-music-wire
-- MakeItFrom — ASTM A228 (SWP-A, K08500) Music Wire: https://www.makeitfrom.com/material-properties/ASTM-A228-SWP-A-K08500-Music-Wire
+- MakeItFrom — ASTM A228 (SWP-A, K08500) Music Wire: https://www.makeitfrom.com/material-properties/ASTM-A228-SWP-A-K08500-Music-Wire (проверено 2026-12-12 — заполнение удлинения при разрыве 12 %, состояние cold drawn/strain hardened)
 - Lee Spring — spring materials table (A228 230-399 ksi/250°F; A229 Cl I-II; A231/A232 190-300 ksi/425°F; A401 224-300 ksi/475°F; A313-302 130-325 ksi/550°F): https://www.leespring.com/spring-materials
 - Cambridge phase-transformation — patenting: cold drawn 98% RA to >2 GPa: http://www.phase-trans.msm.cam.ac.uk/2017/patented/patented.html
 - EP0232558B1 — fine pearlite by lead patenting is the most suitable structure for high-tensile cold-worked wire: https://patents.google.com/patent/EP0232558B1/en
