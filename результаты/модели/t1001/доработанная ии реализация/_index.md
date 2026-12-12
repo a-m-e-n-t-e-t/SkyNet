@@ -3,7 +3,7 @@ id: izdelie_SkyNet-T1001
 тип: реализация_модели
 базовая_модель: SkyNet-T1001
 используемые_технологии: [tekhnologia_lite_pod_davleniem]
-используемые_материалы: [mimetic_polyalloy]
+используемые_материалы: [gallinstan]
 предок: material_gallinstan
 предок_путь: реальные данные/материалы/gallinstan.md
 улучшения:
@@ -71,7 +71,7 @@ real_check:
 - `tekhnologia_lite_pod_davleniem` → [lite_pod_davleniem](../../../../реальные данные/технологии/lite_pod_davleniem.md)
 
 **Материалы:**
-- `mimetic_polyalloy`
+- `gallinstan` → [gallinstan](../../../../реальные данные/материалы/gallinstan.md) — реальный носитель после замены (canon-прототип mimetic polyalloy — блок «улучшения»)
 
 ## Расчёт параметров
 
