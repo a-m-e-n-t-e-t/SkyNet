@@ -3,7 +3,7 @@ id: izdelie_SkyNet-T800
 тип: реализация_модели
 базовая_модель: SkyNet-T800
 используемые_технологии: [vakuumnoe_spekanie, ion_implantation_si, galvanika, frezervanie_chpu, parylene_c, pol-lwir, bare-die_integration, anodirovanie]
-используемые_материалы: [hyperalloy_t800, silicon_neural_net, lithium_hydrogen_cell, living_tissue_clone, si, poliimid, al_6061-t6]
+используемые_материалы: [ti-6al-4v, si, pt, poliimid, al_6061-t6]
 предок: izdelie_reshetchatyi_karkas
 предок_путь: реальные данные/изделия/reshetchatyi_karkas.md
 улучшения:
@@ -78,11 +78,9 @@ real_check:
 - `anodirovanie` → [anodirovanie](../../../../реальные данные/технологии/anodirovanie.md)
 
 **Материалы:**
-- `hyperalloy_t800`
-- `silicon_neural_net`
-- `lithium_hydrogen_cell`
-- `living_tissue_clone`
-- `si` → [si](../../../../реальные данные/материалы/7440-21-3.md)
+- `ti-6al-4v` → [ti-6al-4v](../../../../реальные данные/материалы/ti-6al-4v.md) — носитель частей эндоскелета (canon: hyperalloy; реальный аналог сплава — Tribaloy T-800, см. блок «улучшения»)
+- `si` → [si](../../../../реальные данные/материалы/7440-21-3.md) — носитель CPU (canon: neural net CPU) и кожного слоя
+- `pt` → [pt](../../../../реальные данные/материалы/7440-06-4.md) — носитель энергоячейки (canon: ядерная/водородная ячейка — реализует_канонное_изделие части)
 - `poliimid` → [poliimid](../../../../реальные данные/материалы/25036-53-7.md)
 - `al_6061-t6` → [al_6061-t6](../../../../реальные данные/материалы/al_6061-t6.md)
 
