@@ -234,6 +234,9 @@ ALIASES = {
     "liquid_metal_polyalloy": "zhidkometallicheskii_elastomer",  # Galinstan+silicone (H1 карточки)
     "rha_steel_class_a": "rha_steel",         # RHA класс A — та же сталь, классы — термообработка
     "rha_steel_class_b": "rha_steel",         # RHA класс B — та же сталь (MIL-DTL-12560)
+    "si": "7440-21-3",                        # кремний — двухсимвольный id не проходит is_id_shaped
+    # (сбор ссылок его игнорирует, а Т03 показывает «карточки нет»; резолв в
+    # карточку Si CAS 7440-21-3 — та же субстанция, что и алиас silicon)
 }
 
 # родительские ключи YAML, под которыми живут списки ссылок на материалы
