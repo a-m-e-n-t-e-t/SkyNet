@@ -181,8 +181,16 @@ def sobrat_dannye(b: Baza) -> dict:
     def narushit(tid: str, rel: str, detal: str) -> None:
         narusheniya[tid].append((rel, detal))
 
-    # ── агрегат Т07: модели с канонной массой ──
-    massy: dict[str, float] = {}
+    # ── агрегат Т07: модели с канонной массой, учёт ПО ВАРИАНТАМ ──
+    # Изменение 2026-12-13 (партия 8а, устранение «двойного счёта»):
+    # пром и ии-варианты — два независимых воплощения одной машины,
+    # поэтому Σ ведётся отдельно по каждому варианту; масса сборочного
+    # корня ии-ветки («доработанная ии реализация/_index.md») в Σ состава
+    # не входит — она равна Σ масс частей (конвенция корня-агрегата:
+    # Т06 — энергия корня = Σ частей; Т01 — покрытие корня = объединение
+    # частей; партия 1 2026-12-13: Cameron 54.84 = «Σ масс 8 частей»),
+    # и её учёт дублировал машину; «одна карточка ≠ модель» (4.11).
+    massy: dict[tuple[str, str], float] = {}
 
     for c in realizacii:
         fm = c["fm"] or {}
@@ -233,7 +241,12 @@ def sobrat_dannye(b: Baza) -> dict:
         if not (_chislo(massa) and massa > 0):
             narushit("Т05", rel, f"основные.масса_kg = {massa!r} не число > 0")
         elif model:
-            massy[mid] = massy.get(mid, 0.0) + float(massa)
+            if (var == "ии-улучшенный"
+                    and c["path"].parent.name == "доработанная ии реализация"):
+                pass                # сборочный корень ии-ветки — вне Σ состава
+            else:
+                kluch = (mid, var)
+                massy[kluch] = massy.get(kluch, 0.0) + float(massa)
 
         # Т06 — энергия и тепло: числа ≥ 0
         osn = fm.get("основные") or {}
@@ -281,24 +294,30 @@ def sobrat_dannye(b: Baza) -> dict:
                         else "реализация_ии")
                 narushit("Т12", rel, f"`{cid}` нет в {kuda} модели {mid}")
 
-    # ── Т07 — массо-габаритный допуск: агрегат по модели ──
+    # ── Т07 — массо-габаритный допуск: агрегат по модели, per-вариант ──
     agregaty = []
     for mid, model in sorted(modeli_po_id.items()):
         mfm = model["fm"] or {}
         kanon = (mfm.get("физика_канон") or {}).get("масса_kg")
         if not _chislo(kanon) or kanon <= 0:
             continue                       # без канона допуск неопределим
-        suma = massy.get(mid, 0.0)
         predel = float(kanon) * DOPUSK_MASSY_KANONA
-        ok = suma <= predel
         primenimo["Т07"] += 1
+        varianty_summ = {var: massy.get((mid, var), 0.0)
+                         for var in VARIANTY if (mid, var) in massy}
+        var_bind = max(varianty_summ, key=varianty_summ.get, default="")
+        suma = varianty_summ.get(var_bind, 0.0)
+        ok = suma <= predel
         agregaty.append({"модель": mid, "канон_kg": float(kanon),
                          "сумма_kg": round(suma, 3),
+                         "вариант": var_bind or "—",
                          "предел_kg": round(predel, 3), "ok": ok})
-        if not ok:
-            narusheniya["Т07"].append(
-                (f"модель {mid}", f"Σ масса_kg = {suma:g} > канон {kanon:g} "
-                                  f"× {DOPUSK_MASSY_KANONA} = {predel:g}"))
+        for var, suma_var in sorted(varianty_summ.items()):
+            if suma_var > predel:
+                narusheniya["Т07"].append(
+                    (f"модель {mid}",
+                     f"вариант {var}: Σ масса_kg = {suma_var:g} > канон "
+                     f"{kanon:g} × {DOPUSK_MASSY_KANONA} = {predel:g}"))
 
     # ── требования: сортировка вывода (категория → id) ──
     trebovaniya = []
@@ -414,15 +433,20 @@ def reestr_md(d: dict) -> str:
 
     # ── 7. агрегат Т07 ──
     chasti += ["## 7. Агрегат Т07: масса реализаций против канона", "",
-               f"Σ масса_kg карточек реализации модели ≤ физика_канон.масса_kg "
-               f"× {DOPUSK_MASSY_KANONA} (без канонной массы модели допуск "
-               "неопределим — очередь канона, Трекер 10 раздел 3).", ""]
+               f"Σ масса_kg карточек КАЖДОГО варианта (промышленный; "
+               "ии-улучшенный — части, сборочный корень-обёртка вне Σ: "
+               "его масса = Σ частей) ≤ физика_канон.масса_kg "
+               f"× {DOPUSK_MASSY_KANONA}; в таблице — вариант с наибольшей Σ "
+               "(нарушение — любой вариант сверх предела; без канонной массы "
+               "модели допуск неопределим — очередь канона, Трекер 10 "
+               "раздел 3).", ""]
     if d["модели"]:
-        chasti.append("| Модель | Канон, кг | Σ реализаций, кг | Предел, кг | Статус |")
-        chasti.append("|---|---:|---:|---:|---|")
+        chasti.append("| Модель | Канон, кг | Σ варианта, кг | Вариант | Предел, кг | Статус |")
+        chasti.append("|---|---:|---:|---|---:|---|")
         for m in d["модели"]:
             chasti.append(f"| `{m['модель']}` | {m['канон_kg']:g} | "
-                          f"{m['сумма_kg']:g} | {m['предел_kg']:g} | "
+                          f"{m['сумма_kg']:g} | {m['вариант']} | "
+                          f"{m['предел_kg']:g} | "
                           f"{'ok' if m['ok'] else 'ПРЕВЫШЕН'} |")
     else:
         chasti.append("Моделей с канонной массой нет — сначала канон "
