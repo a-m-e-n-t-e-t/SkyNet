@@ -100,6 +100,7 @@ relations:
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
+  - izdelie_zhivaya_inzhenernaya_kozha_apligraf
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -314,6 +315,7 @@ graph TD
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/cameron_phillips/реальная реализация/flat-face_couplings_iso_16028/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/cameron_phillips/реальная реализация/ads-b_priemnik/_index.md)
 - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/cameron_phillips/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_zhivaya_inzhenernaya_kozha_apligraf`](../../результаты/модели/cameron_phillips/реальная реализация/zhivaya_inzhenernaya_kozha_apligraf/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -339,3 +341,4 @@ graph TD
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-10 — стадия С2, пересборка expected_subsystems (№3375, реестр раздел 10): 6 подсистем без опоры перепроверены (fandom Cameron/TOK715, кадры TSCC; проверено 2026-12-10); энергетическая/питание — питание живой ткани едой (элементы поведения TOK-715, опосредованно); приводная — сервоприводы компактного эндоскелета; связь — речь и имитация поведения; навигация — миссия защиты; передвижение — визуально. Подсистемы из expected не убирались. Проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра). check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия G2 «веб-поиск носителей оболочек»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «броня» (izdelie_zhivaya_inzhenernaya_kozha_apligraf, копия в реальная реализация/); процент модели пересчитает realizations.py -->
