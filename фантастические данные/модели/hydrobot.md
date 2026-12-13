@@ -91,27 +91,27 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
-- izdelie_kapillyarnaya_teplovaya_trubka
-- izdelie_reshetchatyi_karkas
-- izdelie_halve
-- izdelie_tverdooksidnyi_toplivnyi_element
-- izdelie_nasa_asc-e_srsc
-- izdelie_superkondensatory
-- izdelie_SkyNet-HKAerial
-- izdelie_SkyNet-Rev9
-- izdelie_SkyNet-Cameron
-- izdelie_metalinza
-- izdelie_mwir_nbn_640
-- izdelie_lidar_robosense_ac1
-- izdelie_hasel
-- izdelie_povorotnoe_uplotnenie
-- izdelie_elektroflyuidnye_volokna_mit
-- izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
-- izdelie_razryvnye_mufty_iso_16028
-- izdelie_flat-face_couplings_iso_16028
-- izdelie_mems-imu
-- izdelie_anehoichnye_plitki
-- izdelie_podvodnyi_dvizhitel_t500
+  - izdelie_kapillyarnaya_teplovaya_trubka
+  - izdelie_reshetchatyi_karkas
+  - izdelie_halve
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_nasa_asc-e_srsc
+  - izdelie_superkondensatory
+  - izdelie_SkyNet-HKAerial
+  - izdelie_SkyNet-Rev9
+  - izdelie_SkyNet-Cameron
+  - izdelie_metalinza
+  - izdelie_mwir_nbn_640
+  - izdelie_lidar_robosense_ac1
+  - izdelie_hasel
+  - izdelie_povorotnoe_uplotnenie
+  - izdelie_elektroflyuidnye_volokna_mit
+  - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
+  - izdelie_razryvnye_mufty_iso_16028
+  - izdelie_flat-face_couplings_iso_16028
+  - izdelie_mems-imu
+  - izdelie_anehoichnye_plitki
+  - izdelie_podvodnyi_dvizhitel_t500
 
 реализация_ии: []
 метаданные:

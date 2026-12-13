@@ -88,24 +88,25 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
-- izdelie_tverdooksidnyi_toplivnyi_element
-- izdelie_nasa_asc-e_srsc
-- izdelie_superkondensatory
-- izdelie_SkyNet-HKAerial
-- izdelie_SkyNet-Rev9
-- izdelie_SkyNet-Cameron
-- izdelie_metalinza
-- izdelie_mwir_nbn_640
-- izdelie_lidar_robosense_ac1
-- izdelie_hasel
-- izdelie_povorotnoe_uplotnenie
-- izdelie_elektroflyuidnye_volokna_mit
-- izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
-- izdelie_razryvnye_mufty_iso_16028
-- izdelie_flat-face_couplings_iso_16028
-- izdelie_halve
-- izdelie_reshetchatyi_karkas
-- izdelie_ads-b_priemnik
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_nasa_asc-e_srsc
+  - izdelie_superkondensatory
+  - izdelie_SkyNet-HKAerial
+  - izdelie_SkyNet-Rev9
+  - izdelie_SkyNet-Cameron
+  - izdelie_metalinza
+  - izdelie_mwir_nbn_640
+  - izdelie_lidar_robosense_ac1
+  - izdelie_hasel
+  - izdelie_povorotnoe_uplotnenie
+  - izdelie_elektroflyuidnye_volokna_mit
+  - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
+  - izdelie_razryvnye_mufty_iso_16028
+  - izdelie_flat-face_couplings_iso_16028
+  - izdelie_halve
+  - izdelie_reshetchatyi_karkas
+  - izdelie_ads-b_priemnik
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -294,6 +295,7 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/hk_aerial/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/hk_aerial/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/hk_aerial/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/hk_aerial/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
 - [`izdelie_halve`](../../результаты/модели/hk_aerial/реальная реализация/halve/_index.md)
 - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/hk_aerial/реальная реализация/ads-b_priemnik/_index.md)

@@ -83,26 +83,27 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
-- izdelie_halve
-- izdelie_kondensatory_keramicheskie
-- izdelie_sic_mosfet
-- izdelie_tverdooksidnyi_toplivnyi_element
-- izdelie_nasa_asc-e_srsc
-- izdelie_superkondensatory
-- izdelie_SkyNet-HKAerial
-- izdelie_SkyNet-Rev9
-- izdelie_SkyNet-Cameron
-- izdelie_metalinza
-- izdelie_mwir_nbn_640
-- izdelie_lidar_robosense_ac1
-- izdelie_hasel
-- izdelie_povorotnoe_uplotnenie
-- izdelie_elektroflyuidnye_volokna_mit
-- izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
-- izdelie_razryvnye_mufty_iso_16028
-- izdelie_flat-face_couplings_iso_16028
+  - izdelie_halve
+  - izdelie_kondensatory_keramicheskie
+  - izdelie_sic_mosfet
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_nasa_asc-e_srsc
+  - izdelie_superkondensatory
+  - izdelie_SkyNet-HKAerial
+  - izdelie_SkyNet-Rev9
+  - izdelie_SkyNet-Cameron
+  - izdelie_metalinza
+  - izdelie_mwir_nbn_640
+  - izdelie_lidar_robosense_ac1
+  - izdelie_hasel
+  - izdelie_povorotnoe_uplotnenie
+  - izdelie_elektroflyuidnye_volokna_mit
+  - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
+  - izdelie_razryvnye_mufty_iso_16028
+  - izdelie_flat-face_couplings_iso_16028
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
+  - izdelie_keramo_titanovaya_broneplita
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -312,6 +313,7 @@ graph TD
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t_x/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_ads-b_priemnik`](../../результаты/модели/t_x/реальная реализация/ads-b_priemnik/_index.md)
   - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/t_x/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_keramo_titanovaya_broneplita`](../../результаты/модели/t_x/реальная реализация/keramo_titanovaya_broneplita/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
