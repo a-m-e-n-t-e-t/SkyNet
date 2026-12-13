@@ -55,6 +55,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_vodometnyi_dvizhitel_castoldi_td490hct
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -191,6 +192,7 @@ MK-Naval — надводный корабль-охотник; винт; пла�
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/mk_naval/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/mk_naval/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/mk_naval/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_vodometnyi_dvizhitel_castoldi_td490hct`](../../результаты/модели/mk_naval/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -216,3 +218,4 @@ MK-Naval — надводный корабль-охотник; винт; пла�
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра шаблонов против 00_единый_алгоритм.md); структура соответствует, соизменений полей не требуется -->
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия G1 «веб-поиск носителей передвижения»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_vodometnyi_dvizhitel_castoldi_td490hct, копия в реальная реализация/); процент модели пересчитает realizations.py -->

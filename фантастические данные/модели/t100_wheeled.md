@@ -51,6 +51,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_patrulnyi_kolesnyi_ugv_guardium
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -190,6 +191,7 @@ T-100 (колёсный) — лёгкий разведывательный др�
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/t100_wheeled/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t100_wheeled/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t100_wheeled/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_patrulnyi_kolesnyi_ugv_guardium`](../../результаты/модели/t100_wheeled/реальная реализация/patrulnyi_kolesnyi_ugv_guardium/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -215,3 +217,4 @@ T-100 (колёсный) — лёгкий разведывательный др�
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра шаблонов против 00_единый_алгоритм.md); структура соответствует, соизменений полей не требуется -->
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия G1 «веб-поиск носителей передвижения»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_patrulnyi_kolesnyi_ugv_guardium, копия в реальная реализация/); процент модели пересчитает realizations.py -->
