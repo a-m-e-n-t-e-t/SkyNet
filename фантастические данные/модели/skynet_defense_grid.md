@@ -72,6 +72,8 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_bronevaya_plita_rha
+  - izdelie_aesa_radar
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -256,6 +258,8 @@ Skynet Defense Grid — глобальная сеть обороны; интег
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/skynet_defense_grid/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/skynet_defense_grid/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/skynet_defense_grid/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_bronevaya_plita_rha`](../../результаты/модели/skynet_defense_grid/реальная реализация/bronevaya_plita_rha/_index.md)
+  - [`izdelie_aesa_radar`](../../результаты/модели/skynet_defense_grid/реальная реализация/aesa_radar/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости

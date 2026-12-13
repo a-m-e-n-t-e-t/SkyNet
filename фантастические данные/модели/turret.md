@@ -70,6 +70,8 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_bronevaya_plita_rha
+  - izdelie_tverdotelnyi_mmwave_radar
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -194,6 +196,8 @@ Turret — стационарная плазменная пушка; устан�
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/turret/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/turret/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/turret/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_bronevaya_plita_rha`](../../результаты/модели/turret/реальная реализация/bronevaya_plita_rha/_index.md)
+  - [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/turret/реальная реализация/tverdotelnyi_mmwave_radar/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
