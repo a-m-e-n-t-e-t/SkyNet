@@ -81,24 +81,20 @@ relations:
 реализация_промышленная:
   - izdelie_kapillyarnaya_teplovaya_trubka
   - izdelie_ads-b_priemnik
-  - izdelie_reshetchatyi_karkas
   - izdelie_halve
-  - izdelie_tverdooksidnyi_toplivnyi_element
-  - izdelie_nasa_asc-e_srsc
   - izdelie_superkondensatory
   - izdelie_SkyNet-HKAerial
   - izdelie_SkyNet-Rev9
   - izdelie_SkyNet-Cameron
   - izdelie_metalinza
   - izdelie_mwir_nbn_640
-  - izdelie_lidar_robosense_ac1
-  - izdelie_hasel
-  - izdelie_povorotnoe_uplotnenie
-  - izdelie_elektroflyuidnye_volokna_mit
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
-  - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
-  - izdelie_kanalnoventilyatornaya_platforma_thawk
+  - izdelie_iridium_sbd
+  - izdelie_betavoltaiki
+  - izdelie_bldc
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_legkaya_rama_kvadrokoptera_f450
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -206,22 +202,22 @@ graph TD
 ## Реализации
 
 - Промышленные (`реализация_промышленная`):
-  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/aerostat/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
-  - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/aerostat/реальная реализация/nasa_asc-e_srsc/_index.md)
+  - [`izdelie_kapillyarnaya_teplovaya_trubka`](../../результаты/модели/aerostat/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md)
+  - [`izdelie_ads-b_priemnik`](../../результаты/модели/aerostat/реальная реализация/ads-b_priemnik/_index.md)
+  - [`izdelie_halve`](../../результаты/модели/aerostat/реальная реализация/halve/_index.md)
   - [`izdelie_superkondensatory`](../../результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md)
   - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
   - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
   - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
   - [`izdelie_metalinza`](../../результаты/модели/aerostat/реальная реализация/metalinza/_index.md)
   - [`izdelie_mwir_nbn_640`](../../результаты/модели/aerostat/реальная реализация/mwir_nbn_640/_index.md)
-  - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/aerostat/реальная реализация/lidar_robosense_ac1/_index.md)
-  - [`izdelie_hasel`](../../результаты/модели/aerostat/реальная реализация/hasel/_index.md)
-  - [`izdelie_povorotnoe_uplotnenie`](../../результаты/модели/aerostat/реальная реализация/povorotnoe_uplotnenie/_index.md)
-  - [`izdelie_elektroflyuidnye_volokna_mit`](../../результаты/модели/aerostat/реальная реализация/elektroflyuidnye_volokna_mit/_index.md)
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/aerostat/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
-  - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/aerostat/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/aerostat/реальная реализация/flat-face_couplings_iso_16028/_index.md)
-  - [`izdelie_kanalnoventilyatornaya_platforma_thawk`](../../результаты/модели/aerostat/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md)
+  - [`izdelie_iridium_sbd`](../../результаты/модели/aerostat/реальная реализация/iridium_sbd/_index.md)
+  - [`izdelie_betavoltaiki`](../../результаты/модели/aerostat/реальная реализация/betavoltaiki/_index.md)
+  - [`izdelie_bldc`](../../результаты/модели/aerostat/реальная реализация/bldc/_index.md)
+  - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/aerostat/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
+  - [`izdelie_legkaya_rama_kvadrokoptera_f450`](../../результаты/модели/aerostat/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -248,3 +244,4 @@ graph TD
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-10 — стадия С2, пересборка expected_subsystems (№3375, реестр раздел 10): 8 подсистем без опоры перепроверены (fandom Aerostat, проверено 2026-12-10); вычислительная — ПО распознавания лиц (опосредованно через сенсоры); приводная — турбовентилятор; навигация — наведение Харвестеров; броня — компактный корпус (всё опосредованно); энергетическая/охлаждение/питание — не названы (помечено); маскировка УБРАНА из expected с причиной (канон не описывает, не обусловлена, реализациями не используется — причина в теле). Проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра). check_cards.py: 0 ошибок -->
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия F3-1 «веб-поиск носителей»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_kanalnoventilyatornaya_platforma_thawk, копия в реальная реализация/; веб-поиск — Vision 60/T-Hawk/Raven/H2R); процент модели пересчитает realizations.py -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 11 §4, партия 7b «массо-габаритный допуск»): соизменение Т12 тем же коммитом — пересборка состава под канон 5 кг (размер 0,5 м): удалены несоразмерные носители reshetchatyi_karkas (50 кг), kanalnoventilyatornaya_platforma_thawk (8,4), tverdooksidnyi_toplivnyi_element (5), nasa_asc-e_srsc (3), hasel, elektroflyuidnye_volokna_mit, povorotnoe_uplotnenie, lidar_robosense_ac1, razryvnye_mufty; добавлены iridium_sbd (связь), betavoltaiki (энергетическая), bldc (приводная), naklonnyi_elektorrotornyj_dvizhitel_u15ii (передвижение), legkaya_rama_kvadrokoptera_f450 (каркас+броня, новое изделие — веб-поиск DJI F450 282 г); Σ модели 73,08 → 6,30 кг ≤ 7,5 — Т07 закрыт; покрытие подсистем 11 из 11 сохранено -->
