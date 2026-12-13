@@ -102,7 +102,16 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-MarcusWright
+  - часть_marcus_топливная_ячейка
+  - часть_marcus_эндоскелет
+  - часть_marcus_человеческая_кожа
+  - часть_marcus_человеческий_мозг
+  - часть_marcus_нога_левая
+  - часть_marcus_человеческое_сердце
+  - часть_marcus_сердце_гибрид
+  - часть_marcus_рука_левая
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -285,7 +294,7 @@ graph TD
     marcus_нога_правая["servo_leg<br/>7.0 kg (7.8%)"]
     MarcusWright --> marcus_нога_правая
     end
-    subgraph прочее
+    subgraph броня
     marcus_человеческая_кожа["human_tissue<br/>3.0 kg (3.3%)"]
     MarcusWright --> marcus_человеческая_кожа
     end
@@ -316,7 +325,16 @@ graph TD
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/marcus_wright/реальная реализация/ads-b_priemnik/_index.md)
 - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/marcus_wright/реальная реализация/SkyNet-LegActuator/_index.md)
   - [`izdelie_zhivaya_inzhenernaya_kozha_apligraf`](../../результаты/модели/marcus_wright/реальная реализация/zhivaya_inzhenernaya_kozha_apligraf/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-MarcusWright`](../../результаты/модели/marcus_wright/доработанная ии реализация/_index.md)
+  - [`часть_marcus_топливная_ячейка`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_топливная_ячейка/_index.md)
+  - [`часть_marcus_эндоскелет`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_эндоскелет/_index.md)
+  - [`часть_marcus_человеческая_кожа`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_человеческая_кожа/_index.md)
+  - [`часть_marcus_человеческий_мозг`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_человеческий_мозг/_index.md)
+  - [`часть_marcus_нога_левая`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_нога_левая/_index.md)
+  - [`часть_marcus_человеческое_сердце`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_человеческое_сердце/_index.md)
+  - [`часть_marcus_сердце_гибрид`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_сердце_гибрид/_index.md)
+  - [`часть_marcus_рука_левая`](../../результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_рука_левая/_index.md)
 
 ## Уязвимости
 

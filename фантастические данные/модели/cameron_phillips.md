@@ -88,7 +88,6 @@ relations:
   - izdelie_superkondensatory
   - izdelie_SkyNet-HKAerial
   - izdelie_SkyNet-Rev9
-  - izdelie_SkyNet-Cameron
   - izdelie_metalinza
   - izdelie_mwir_nbn_640
   - izdelie_lidar_robosense_ac1
@@ -101,7 +100,16 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-Cameron
+  - часть_cameron_топливная_ячейка_1
+  - часть_cameron_cpu
+  - часть_cameron_рука_левая
+  - часть_cameron_сенсоры
+  - часть_cameron_эндоскелет
+  - часть_cameron_топливная_ячейка_2
+  - часть_cameron_ткань_кожа
+  - часть_cameron_нога_левая
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -286,7 +294,7 @@ graph TD
     cameron_сенсоры["optical_audio_array<br/>0.5 kg (0.8%)"]
     Cameron --> cameron_сенсоры
     end
-    subgraph прочее
+    subgraph броня
     cameron_ткань_кожа["living_tissue_female<br/>2.0 kg (3.1%)"]
     Cameron --> cameron_ткань_кожа
     end
@@ -303,7 +311,6 @@ graph TD
   - [`izdelie_superkondensatory`](../../результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md)
   - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
   - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
-  - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
   - [`izdelie_metalinza`](../../результаты/модели/cameron_phillips/реальная реализация/metalinza/_index.md)
   - [`izdelie_mwir_nbn_640`](../../результаты/модели/cameron_phillips/реальная реализация/mwir_nbn_640/_index.md)
   - [`izdelie_lidar_robosense_ac1`](../../результаты/модели/cameron_phillips/реальная реализация/lidar_robosense_ac1/_index.md)
@@ -316,7 +323,16 @@ graph TD
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/cameron_phillips/реальная реализация/ads-b_priemnik/_index.md)
 - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/cameron_phillips/реальная реализация/SkyNet-LegActuator/_index.md)
   - [`izdelie_zhivaya_inzhenernaya_kozha_apligraf`](../../результаты/модели/cameron_phillips/реальная реализация/zhivaya_inzhenernaya_kozha_apligraf/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-Cameron`](../../результаты/модели/cameron_phillips/доработанная ии реализация/_index.md)
+  - [`часть_cameron_топливная_ячейка_1`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_1/_index.md)
+  - [`часть_cameron_cpu`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_cpu/_index.md)
+  - [`часть_cameron_рука_левая`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_рука_левая/_index.md)
+  - [`часть_cameron_сенсоры`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_сенсоры/_index.md)
+  - [`часть_cameron_эндоскелет`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_эндоскелет/_index.md)
+  - [`часть_cameron_топливная_ячейка_2`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_2/_index.md)
+  - [`часть_cameron_ткань_кожа`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_ткань_кожа/_index.md)
+  - [`часть_cameron_нога_левая`](../../результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_нога_левая/_index.md)
 
 ## Уязвимости
 

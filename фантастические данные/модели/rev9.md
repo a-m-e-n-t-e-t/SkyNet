@@ -89,7 +89,6 @@ relations:
   - izdelie_nasa_asc-e_srsc
   - izdelie_superkondensatory
   - izdelie_SkyNet-HKAerial
-  - izdelie_SkyNet-Rev9
   - izdelie_SkyNet-Cameron
   - izdelie_metalinza
   - izdelie_mwir_nbn_640
@@ -104,7 +103,10 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhidkometallicheskaya_obolochka_galinstan
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-Rev9
+  - часть_rev9_endoskeleton
+  - часть_rev9_полисплав_оболочка
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -273,7 +275,6 @@ graph TD
   - [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/rev9/реальная реализация/nasa_asc-e_srsc/_index.md)
   - [`izdelie_superkondensatory`](../../результаты/модели/rev9/реальная реализация/superkondensatory/_index.md)
   - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
-  - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)
   - `izdelie_SkyNet-Cameron` (карточка реализации не найдена)
   - [`izdelie_metalinza`](../../результаты/модели/rev9/реальная реализация/metalinza/_index.md)
   - [`izdelie_mwir_nbn_640`](../../результаты/модели/rev9/реальная реализация/mwir_nbn_640/_index.md)
@@ -288,7 +289,10 @@ graph TD
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/rev9/реальная реализация/ads-b_priemnik/_index.md)
 - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/rev9/реальная реализация/SkyNet-LegActuator/_index.md)
   - [`izdelie_zhidkometallicheskaya_obolochka_galinstan`](../../результаты/модели/rev9/реальная реализация/zhidkometallicheskaya_obolochka_galinstan/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-Rev9`](../../результаты/модели/rev9/доработанная ии реализация/_index.md)
+  - [`часть_rev9_endoskeleton`](../../результаты/модели/rev9/доработанная ии реализация/часть_rev9_endoskeleton/_index.md)
+  - [`часть_rev9_полисплав_оболочка`](../../результаты/модели/rev9/доработанная ии реализация/часть_rev9_полисплав_оболочка/_index.md)
 
 ## Уязвимости
 

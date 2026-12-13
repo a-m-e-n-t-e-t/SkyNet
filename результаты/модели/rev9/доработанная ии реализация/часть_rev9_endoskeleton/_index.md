@@ -2,7 +2,7 @@
 id: часть_rev9_endoskeleton
 тип: реализация_модели
 базовая_модель: SkyNet-Rev9
-используемые_изделия: [часть_rev9_endoskeleton]
+используемые_изделия: []
 используемые_технологии: [spiralnaya_navivka]
 используемые_материалы: [carbon_fiber_composite]
 подсистемы_покрыты: [каркас]
@@ -57,8 +57,7 @@ id: часть_rev9_endoskeleton
 ## Состав реализации
 
 **Изделия:**
-- `часть_rev9_endoskeleton` → [_index](_index.md)
-
+- (не указаны)
 **Технологии:**
 - `spiralnaya_navivka` → [spiralnaya_navivka](../../../../../реальные данные/технологии/spiralnaya_navivka.md)
 
