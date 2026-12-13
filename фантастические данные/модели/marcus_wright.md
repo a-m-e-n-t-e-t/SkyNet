@@ -98,6 +98,9 @@ relations:
 - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 - izdelie_razryvnye_mufty_iso_16028
 - izdelie_flat-face_couplings_iso_16028
+- izdelie_reshetchatyi_karkas
+- izdelie_ads-b_priemnik
+- izdelie_SkyNet-LegActuator
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -308,6 +311,9 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/marcus_wright/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/marcus_wright/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/marcus_wright/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md)
+- [`izdelie_ads-b_priemnik`](../../результаты/модели/marcus_wright/реальная реализация/ads-b_priemnik/_index.md)
+- [`izdelie_SkyNet-LegActuator`](../../результаты/модели/marcus_wright/реальная реализация/SkyNet-LegActuator/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости

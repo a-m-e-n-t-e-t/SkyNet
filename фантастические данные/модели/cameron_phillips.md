@@ -98,6 +98,8 @@ relations:
 - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 - izdelie_razryvnye_mufty_iso_16028
 - izdelie_flat-face_couplings_iso_16028
+- izdelie_ads-b_priemnik
+- izdelie_SkyNet-LegActuator
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -310,6 +312,8 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/cameron_phillips/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/cameron_phillips/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/cameron_phillips/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- [`izdelie_ads-b_priemnik`](../../результаты/модели/cameron_phillips/реальная реализация/ads-b_priemnik/_index.md)
+- [`izdelie_SkyNet-LegActuator`](../../результаты/модели/cameron_phillips/реальная реализация/SkyNet-LegActuator/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости

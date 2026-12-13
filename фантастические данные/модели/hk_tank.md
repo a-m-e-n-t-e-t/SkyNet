@@ -108,6 +108,10 @@ relations:
 - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 - izdelie_razryvnye_mufty_iso_16028
 - izdelie_flat-face_couplings_iso_16028
+- izdelie_halve
+- izdelie_reshetchatyi_karkas
+- izdelie_ads-b_priemnik
+- izdelie_bronevaya_plita_rha
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -296,6 +300,10 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/hk_tank/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/hk_tank/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/hk_tank/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+- [`izdelie_halve`](../../результаты/модели/hk_tank/реальная реализация/halve/_index.md)
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_tank/реальная реализация/reshetchatyi_karkas/_index.md)
+- [`izdelie_ads-b_priemnik`](../../результаты/модели/hk_tank/реальная реализация/ads-b_priemnik/_index.md)
+- [`izdelie_bronevaya_plita_rha`](../../результаты/модели/hk_tank/реальная реализация/bronevaya_plita_rha/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
