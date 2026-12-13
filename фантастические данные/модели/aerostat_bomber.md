@@ -75,6 +75,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_kanalnoventilyatornaya_platforma_thawk
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -224,6 +225,7 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/aerostat_bomber/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_kanalnoventilyatornaya_platforma_thawk`](../../результаты/модели/aerostat_bomber/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -251,3 +253,4 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
 
 <!-- AI review: 2026-12-10 — стадия С2, пересборка expected_subsystems (№3375, реестр раздел 10): 9 подсистем без опоры перепроверены (fandom Aerostat, кадры Salvation; проверено 2026-12-10); вычислительная/навигация/сенсоры — наведение машин (опосредованно); приводная — турбовентилятор; броня — планер (опосредованно); энергетическая/охлаждение/питание — не названы (помечено); маскировка УБРАНА из expected с причиной (канон не описывает, не обусловлена, реализациями не используется). Проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра). check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия F3-1 «веб-поиск носителей»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_kanalnoventilyatornaya_platforma_thawk, копия в реальная реализация/; веб-поиск — Vision 60/T-Hawk/Raven/H2R); процент модели пересчитает realizations.py -->

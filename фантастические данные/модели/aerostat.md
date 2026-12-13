@@ -98,6 +98,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_kanalnoventilyatornaya_platforma_thawk
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -220,6 +221,7 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/aerostat/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/aerostat/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/aerostat/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_kanalnoventilyatornaya_platforma_thawk`](../../результаты/модели/aerostat/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -245,3 +247,4 @@ graph TD
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-10 — стадия С2, пересборка expected_subsystems (№3375, реестр раздел 10): 8 подсистем без опоры перепроверены (fandom Aerostat, проверено 2026-12-10); вычислительная — ПО распознавания лиц (опосредованно через сенсоры); приводная — турбовентилятор; навигация — наведение Харвестеров; броня — компактный корпус (всё опосредованно); энергетическая/охлаждение/питание — не названы (помечено); маскировка УБРАНА из expected с причиной (канон не описывает, не обусловлена, реализациями не используется — причина в теле). Проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра). check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия F3-1 «веб-поиск носителей»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_kanalnoventilyatornaya_platforma_thawk, копия в реальная реализация/; веб-поиск — Vision 60/T-Hawk/Raven/H2R); процент модели пересчитает realizations.py -->

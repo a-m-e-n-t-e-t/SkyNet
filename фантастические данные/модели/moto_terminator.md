@@ -100,6 +100,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
+  - izdelie_kolesnoe_shassi_ninja_h2r
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -222,6 +223,7 @@ graph TD
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/moto_terminator/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/moto_terminator/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/moto_terminator/реальная реализация/flat-face_couplings_iso_16028/_index.md)
+  - [`izdelie_kolesnoe_shassi_ninja_h2r`](../../результаты/модели/moto_terminator/реальная реализация/kolesnoe_shassi_ninja_h2r/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 
 ## Уязвимости
@@ -247,3 +249,4 @@ graph TD
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-10 — стадия С2, пересборка expected_subsystems (№3375, реестр раздел 10): 5 подсистем без опоры перепроверены (fandom Moto-Terminator, кадры Salvation; проверено 2026-12-10); приводная — привод колёсного шасси (опосредованно); связь/навигация — стайное патрулирование (опосредованно); энергетическая/питание — не названы (помечено). Подсистемы из expected не убирались. Проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра). check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия F3-1 «веб-поиск носителей»): реализация_промышленная дополнена изделием-носителем непокрытой подсистемы «система_передвижения» (izdelie_kolesnoe_shassi_ninja_h2r, копия в реальная реализация/; веб-поиск — Vision 60/T-Hawk/Raven/H2R); процент модели пересчитает realizations.py -->
