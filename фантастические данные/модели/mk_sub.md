@@ -54,7 +54,8 @@ relations:
   - izdelie_elektroflyuidnye_volokna_mit
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
-  - izdelie_flat-face_couplings_iso_16028  - izdelie_mems-imu
+  - izdelie_flat-face_couplings_iso_16028
+  - izdelie_mems-imu
   - izdelie_anehoichnye_plitki
   - izdelie_podvodnyi_dvizhitel_t500
 
