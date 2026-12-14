@@ -190,17 +190,17 @@ graph TD
 
 ## Используемые технологии
 
-- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — платы биосигнального интерфейса и USB-донгла
-- [`vyrubka_listovyh_elastomerov`](../../технологии/vyrubka_listovyh_elastomerov.md) — эластичная лента обруча
-- [`obzhim_kontaktov`](../../технологии/obzhim_kontaktov.md) — snap-контакторы жгута
-- [`termosvarka_plenok`](../../технологии/termosvarka_plenok.md) — pouch-корпус Li-po батареи
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — платы биосигнального интерфейса и USB-донгла
+- [`vyrubka_listovyh_elastomerov`](../технологии/vyrubka_listovyh_elastomerov.md) — эластичная лента обруча
+- [`obzhim_kontaktov`](../технологии/obzhim_kontaktov.md) — snap-контакторы жгута
+- [`termosvarka_plenok`](../технологии/termosvarka_plenok.md) — pouch-корпус Li-po батареи
 
 ## Используемые материалы
 
-- [`fr4`](../../материалы/fr4.md) — платы биосигнального интерфейса и USB-донгла (суммарная доля 0,23)
-- [`rubber`](../../материалы/rubber.md) — эластичная лента обруча (0,265)
-- [`7440-50-8`](../../материалы/7440-50-8.md) — жилы и snap-контакты жгута (0,335)
-- [`nmc_graphite`](../../материалы/nmc_graphite.md) — активная пара Li-po батареи (0,17)
+- [`fr4`](../материалы/fr4.md) — платы биосигнального интерфейса и USB-донгла (суммарная доля 0,23)
+- [`rubber`](../материалы/rubber.md) — эластичная лента обруча (0,265)
+- [`7440-50-8`](../материалы/7440-50-8.md) — жилы и snap-контакты жгута (0,335)
+- [`nmc_graphite`](../материалы/nmc_graphite.md) — активная пара Li-po батареи (0,17)
 
 ## Принцип работы
 

@@ -90,7 +90,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`vyrubka_listovyh_elastomerov`](../../технологии/vyrubka_listovyh_elastomerov.md) — вырубка ленты из листового эластомера
+- [`vyrubka_listovyh_elastomerov`](../технологии/vyrubka_listovyh_elastomerov.md) — вырубка ленты из листового эластомера
 
 ## Источники
 

@@ -112,7 +112,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — монтаж и оплавление SMD-компонентов платы
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — монтаж и оплавление SMD-компонентов платы
 
 ## Источники
 

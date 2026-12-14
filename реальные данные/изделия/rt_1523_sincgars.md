@@ -199,17 +199,17 @@ graph TD
 
 ## Используемые технологии
 
-- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — платы RT-модуля и COMSEC
-- [`lite_pod_davleniem`](../../технологии/lite_pod_davleniem.md) — мембрана клавиатуры и контур окна панели
-- [`frezervanie_chpu`](../../технологии/frezervanie_chpu.md) — корпус-шасси с батарейным отсеком
-- [`obzhim_kontaktov`](../../технологии/obzhim_kontaktov.md) — контактная группа батареи BB-590/U
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — платы RT-модуля и COMSEC
+- [`lite_pod_davleniem`](../технологии/lite_pod_davleniem.md) — мембрана клавиатуры и контур окна панели
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — корпус-шасси с батарейным отсеком
+- [`obzhim_kontaktov`](../технологии/obzhim_kontaktov.md) — контактная группа батареи BB-590/U
 
 ## Используемые материалы
 
-- [`fr4`](../../материалы/fr4.md) — платы RT-модуля и COMSEC (суммарная доля 0,38)
-- [`uv-absorbing_pmma`](../../материалы/uv-absorbing_pmma.md) — окно индикации панели (0,08)
-- [`al_6061-t6`](../../материалы/al_6061-t6.md) — корпус-шасси (0,25)
-- [`nmc_graphite`](../../материалы/nmc_graphite.md) — Li-ion ячейки BB-590/U (0,29)
+- [`fr4`](../материалы/fr4.md) — платы RT-модуля и COMSEC (суммарная доля 0,38)
+- [`uv-absorbing_pmma`](../материалы/uv-absorbing_pmma.md) — окно индикации панели (0,08)
+- [`al_6061-t6`](../материалы/al_6061-t6.md) — корпус-шасси (0,25)
+- [`nmc_graphite`](../материалы/nmc_graphite.md) — Li-ion ячейки BB-590/U (0,29)
 
 ## Принцип работы
 

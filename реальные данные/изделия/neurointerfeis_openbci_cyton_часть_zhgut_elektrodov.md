@@ -99,7 +99,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`obzhim_kontaktov`](../../технологии/obzhim_kontaktov.md) — обжим snap-контакторов на жилах
+- [`obzhim_kontaktov`](../технологии/obzhim_kontaktov.md) — обжим snap-контакторов на жилах
 
 ## Источники
 

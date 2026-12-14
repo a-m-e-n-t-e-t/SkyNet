@@ -99,7 +99,7 @@ RFduino платы передаёт поток выборок по BLE; RFduino 
 
 ## Используемые технологии
 
-- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — монтаж SMD-компонентов платы донгла
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — монтаж SMD-компонентов платы донгла
 
 ## Источники
 

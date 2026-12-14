@@ -90,7 +90,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — монтаж платы модуля
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — монтаж платы модуля
 
 ## Источники
 
