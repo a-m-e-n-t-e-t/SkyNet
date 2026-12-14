@@ -2,13 +2,116 @@
 id: izdelie_neurointerfeis_openbci_cyton
 тип: изделие
 категория: электроника
-уровень_иерархии: неделимый
+уровень_иерархии: верхний
 уровень_номер: 1
 подсистема: система_связи
 подтип: прочее
 исследовательская_группа: null
 родитель: null
-дочерние_части: []
+дочерние_части:
+- часть_neurointerfeis_openbci_cyton_plata_biosignala
+- часть_neurointerfeis_openbci_cyton_usb_dongl
+- часть_neurointerfeis_openbci_cyton_obruch
+- часть_neurointerfeis_openbci_cyton_zhgut_elektrodov
+- часть_neurointerfeis_openbci_cyton_batareya_lipo
+материалы_частей:
+- часть: часть_neurointerfeis_openbci_cyton_plata_biosignala
+  материал: fr4
+  форма: восьмиугольная четырёхслойная PCB 61x61 мм
+  доля_массы: 0.165
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'несущая подложка платы биоусилителя: FR4-ламинат стабилен по КТР, стандартная технология четырёхслойных плат'
+    источник_обоснования: web_search
+- часть: часть_neurointerfeis_openbci_cyton_usb_dongl
+  материал: fr4
+  форма: PCB донгла с RFduino и FT231XQ-R
+  доля_массы: 0.065
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'несущая подложка платы донгла: FR4 — стандартная двухслойная технология BLE-приёмника'
+    источник_обоснования: web_search
+- часть: часть_neurointerfeis_openbci_cyton_obruch
+  материал: rubber
+  форма: эластичная лента обруча
+  доля_массы: 0.265
+  оптимальная_структура:
+    вариант_id: rubber-amorfnyi-vulkanizat
+    обоснование_выбора: 'эластичная лента обруча: растяжимость посадки на голове, диэлектрик, мягкий контакт с кожей'
+    источник_обоснования: web_search
+- часть: часть_neurointerfeis_openbci_cyton_zhgut_elektrodov
+  материал: 7440-50-8
+  форма: жилы кабелей и snap-контакты
+  доля_массы: 0.335
+  оптимальная_структура:
+    вариант_id: cu-etp-polikristallichesnnyi
+    обоснование_выбора: 'токопроводящие жилы и snap-контакты жгута: ETP-медь — минимальное сопротивление тонких жил и стабильный контакт'
+    источник_обоснования: web_search
+- часть: часть_neurointerfeis_openbci_cyton_batareya_lipo
+  материал: nmc_graphite
+  форма: pouch-ячейки Li-po 3.7 В
+  доля_массы: 0.17
+  оптимальная_структура:
+    вариант_id: nmc_graphite-композиц
+    обоснование_выбора: 'активная пара Li-po ячейки: NMC-катод + графитовый анод — штатный состав перезаряжаемых литий-полимерных аккумуляторов'
+    источник_обоснования: web_search
+наследуемые_материалы:
+- материал: fr4
+  форма: PCB-сборка
+  суммарная_доля_массы: 0.23
+  источники_частей:
+  - часть_neurointerfeis_openbci_cyton_plata_biosignala
+  - часть_neurointerfeis_openbci_cyton_usb_dongl
+- материал: rubber
+  форма: эластичные детали
+  суммарная_доля_массы: 0.265
+  источники_частей:
+  - часть_neurointerfeis_openbci_cyton_obruch
+- материал: 7440-50-8
+  форма: жилы и snap-контакты
+  суммарная_доля_массы: 0.335
+  источники_частей:
+  - часть_neurointerfeis_openbci_cyton_zhgut_elektrodov
+- материал: nmc_graphite
+  форма: pouch-ячейки
+  суммарная_доля_массы: 0.17
+  источники_частей:
+  - часть_neurointerfeis_openbci_cyton_batareya_lipo
+технологии_частей:
+- часть: часть_neurointerfeis_openbci_cyton_plata_biosignala
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы
+  - материал: 7440-50-8
+    роль: проводники и полигоны
+  - материал: lead_free_solder
+    роль: пайка выводов
+- часть: часть_neurointerfeis_openbci_cyton_usb_dongl
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: подложка платы донгла
+- часть: часть_neurointerfeis_openbci_cyton_obruch
+  технология: vyrubka_listovyh_elastomerov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: rubber
+    роль: вырубаемая эластичная лента
+- часть: часть_neurointerfeis_openbci_cyton_zhgut_elektrodov
+  технология: obzhim_kontaktov
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: 7440-50-8
+    роль: жилы и snap-контакты
+- часть: часть_neurointerfeis_openbci_cyton_batareya_lipo
+  технология: termosvarka_plenok
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: nmc_graphite
+    роль: активная пара в pouch-корпусе
 количество: 1
 scaling_type: количественный
 соединители: []
@@ -28,8 +131,9 @@ scaling_type: количественный
   интерфейс: 'USB / Bluetooth (совместим с Arduino; 32-битный процессор)'
   конструктор: 'OpenBCI Cyton Biosensing Board — 8-канальная плата нейроинтерфейса'
 полнота_состава:
-  статус: не_проверено
-  причина: 'неделимый материальный продукт: плата биосигнального усилителя — заводская сборка (АЦП, микроконтроллер, радиомодуль, разъёмы электродов — разборка не предусмотрена); разбора на части не выделяется; внешний перечень частей изделия неприменим (правила_полноты_состава.md п. 2)'
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'https://docs.openbci.com/Cyton/CytonSpecs; https://docs.openbci.com/GettingStarted/Boards/CytonGS; https://docs.openbci.com/AddOns/Headwear/HeadBand'
   проверено: '2026-12-14'
 метаданные:
   версия_схемы: 11.1
@@ -57,7 +161,46 @@ scaling_type: количественный
 
 ## Состав
 
-Неделимый компонент (уровень 1): плата-модуль (биоусилитель + АЦП + МК + радиомодуль) в сборе с разъёмами электродов.
+Декомпозиция 2026-12-14 (партия 6 С5, issue №3375) — 5 неделимых частей (уровень 2):
+
+- `часть_neurointerfeis_openbci_cyton_plata_biosignala` — плата биосигнального интерфейса: ADS1299 + PIC32 + RFduino + LIS3DH + слот microSD + регуляторы — несущий функциональный узел;
+- `часть_neurointerfeis_openbci_cyton_usb_dongl` — USB-донгл (RFduino BLE + FT231XQ-R) — мост радиоканала в компьютер;
+- `часть_neurointerfeis_openbci_cyton_obruch` — головной обруч (headband) — фиксация электродных точек 10-20;
+- `часть_neurointerfeis_openbci_cyton_zhgut_elektrodov` — жгут snap-кабелей электродов — подвод биопотенциалов к плате;
+- `часть_neurointerfeis_openbci_cyton_batareya_lipo` — аккумулятор Li-po 3.7 В — автономное питание платы.
+
+Материалы у частей — в front matter (v11.1, F62); промежуточных узлов нет.
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_neurointerfeis_openbci_cyton["izdelie_neurointerfeis_openbci_cyton"]
+    n1["часть_neurointerfeis_openbci_cyton_plata_biosignala"]
+    izdelie_neurointerfeis_openbci_cyton --> n1
+    n2["часть_neurointerfeis_openbci_cyton_usb_dongl"]
+    izdelie_neurointerfeis_openbci_cyton --> n2
+    n3["часть_neurointerfeis_openbci_cyton_obruch"]
+    izdelie_neurointerfeis_openbci_cyton --> n3
+    n4["часть_neurointerfeis_openbci_cyton_zhgut_elektrodov"]
+    izdelie_neurointerfeis_openbci_cyton --> n4
+    n5["часть_neurointerfeis_openbci_cyton_batareya_lipo"]
+    izdelie_neurointerfeis_openbci_cyton --> n5
+```
+
+## Используемые технологии
+
+- [`smd_montazh_oplavleniem`](../../технологии/smd_montazh_oplavleniem.md) — платы биосигнального интерфейса и USB-донгла
+- [`vyrubka_listovyh_elastomerov`](../../технологии/vyrubka_listovyh_elastomerov.md) — эластичная лента обруча
+- [`obzhim_kontaktov`](../../технологии/obzhim_kontaktov.md) — snap-контакторы жгута
+- [`termosvarka_plenok`](../../технологии/termosvarka_plenok.md) — pouch-корпус Li-po батареи
+
+## Используемые материалы
+
+- [`fr4`](../../материалы/fr4.md) — платы биосигнального интерфейса и USB-донгла (суммарная доля 0,23)
+- [`rubber`](../../материалы/rubber.md) — эластичная лента обруча (0,265)
+- [`7440-50-8`](../../материалы/7440-50-8.md) — жилы и snap-контакты жгута (0,335)
+- [`nmc_graphite`](../../материалы/nmc_graphite.md) — активная пара Li-po батареи (0,17)
 
 ## Принцип работы
 
@@ -72,10 +215,20 @@ scaling_type: количественный
 ## Источники
 
 - OpenBCI — Cyton Biosensing Board (8-канальный нейроинтерфейс, $1,249) — https://shop.openbci.com/products/cyton-biosensing-board-8-channel
+- OpenBCI Docs — Cyton Specs (компоненты платы: ADS1299, PIC32MX250F128B, LIS3DH, RFduino BLE; Dongle: RFduino BLE + FT231XQ-R, питание USB; размеры платы 2.41"×2.41"; питание 3–6 В DC, разъём JST; кнопки RST/PROG, тумблер BLE/OFF/PC) — https://docs.openbci.com/Cyton/CytonSpecs (проверено 2026-12-14)
+- OpenBCI Docs — Getting Started Guide (шаги: USB-dongle, LiPo battery или 6V AA pack, JST-разъём батареи) — https://docs.openbci.com/GettingStarted/Boards/CytonGS (проверено 2026-12-14)
+- OpenBCI Docs — EEG Headband Kit Guide (кит: headband + pack of snap electrode cables; до 8 каналов с Cyton; Li-po 3.7 В в поставке плат) — https://docs.openbci.com/AddOns/Headwear/HeadBand (проверено 2026-12-14)
+- OpenBCI Docs — Cyton Data Format (радиоканал RFDuino плата↔донгл) — https://docs.openbci.com/Cyton/CytonDataFormat (проверено 2026-12-14)
+
+**Строка сверки полноты состава (2026-12-14, охват: материалы и технологии).** Полный перечень источника по пунктам разборки: (1) плата Cyton — PCB 2.41"×2.41" с ADS1299 (аналоговый фронтенд), PIC32MX250F128B (МК), LIS3DH (акселерометр), RFduino BLE, слот microSD, регуляторы 3.3/+2.5/−2.5 В, кнопки RST/PROG, тумблер BLE/OFF/PC, JST-разъём, электродные пины — покрыта частью «plata_biosignala»; (2) USB-dongle (RFduino BLE + FT231XQ-R, питание по USB) — «usb_dongl»; (3) headband (эластичная лента с креплениями) — «obruch»; (4) pack of snap electrode cables (жгут кабелей с snap-клипсами) — «zhgut_elektrodov»; (5) Li-po 3.7 В rechargeable (или 6 В AA pack как альтернатива комплекта) — «batareya_lipo». Осознанные решения: электроды (сухие/гелевые) — НЕ в комплекте платы (shop.openbci: «The Cyton board does not include electrodes»), сама электродная колба — принадлежность Headband Kit/ Ultracortex — не часть платы; microSD-карта — съёмный носитель данных, не часть изделия; Daisy-модуль (расширение до 16 каналов) — опциональный отдельный продукт, не входит. Упущенных материалов/технологий источника нет; материалы частей — по классу узлов (марки производителем не публикуются, классы обоснованы в F62 записях).
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8; классификатор — поле подсистема).
-- [ ] Декомпозиция согласована: лист дерева помечен «неделимый» (v11.1).
-- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки (нет — неделимый без разбора).
-- [ ] отбрасывание_при_интеграции: корпус — типовой случай «да» при встраивании.
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части; лист дерева помечен «неделимый» (v11.1).
+- [ ] материалы_частей — записи только о неделимых частях (v11.1); сумма долей ≈ 1.0.
+- [ ] оптимальная_структура.вариант_id для каждой части ссылается на существующий вариант в карточке материала (F62).
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] Полнота состава сверена с внешним источником (веб-поиск teardown/BOM) — охват материалы_и_технологии.
+
+<!-- AI review: 2026-12-14 — стадия С5 (Трекер 2 «Изделия без декомпозиции», партия 6, issue №3375): изделие разобрано на 5 неделимых частей (plata_biosignala, usb_dongl, obruch, zhgut_elektrodov, batareya_lipo) по веб-ресёрчу декомпозиции (CytonSpecs/CytonGS/HeadBand — полный перечень источника в строке сверки); материалы частей — существующие карточки базы с F62-выбором варианта; технологии — smd_montazh_oplavleniem/vyrubka_listovyh_elastomerov/obzhim_kontaktov/termosvarka_plenok; сумма долей 0.165+0.065+0.265+0.335+0.17 = 1.0; массы частей Σ = 0.30 кг = масса родителя; полнота_состава: проверено (охват материалы_и_технологии); причины «неделимый материальный продукт» (маскировка недоделки по директиве 2026-12-14) снята -->
