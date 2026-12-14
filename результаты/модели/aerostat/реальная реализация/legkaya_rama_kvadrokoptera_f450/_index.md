@@ -21,7 +21,8 @@ id: izdelie_legkaya_rama_kvadrokoptera_f450
   lifetime_years:
     computed_from: SkyNet-Aerostat
 дополнительные:
-  цена_usd: null
+  цена_usd: 14.88
+  время_сборки_ч: 2.0
   уникальные_особенности: 'назначение модели SkyNet-Aerostat: копия закрывает подсистемуы каркас, броня (ведомость
     реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -33,10 +34,10 @@ id: izdelie_legkaya_rama_kvadrokoptera_f450
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://www.dji.com/it/flame-wheel-arf/spec; https://dl.djicdn.com/downloads/flamewheel/en/F450_User_Manual_v2.2_en.pdf; https://rc-today.ru/product/rama-kvadrokoptera-f450-dji-f450-flame; https://www.getfpv.com/dji-flamewheel-f450-arf-kit.html
+    url: https://www.dji.com/it/flame-wheel-arf/spec; https://dl.djicdn.com/downloads/flamewheel/en/F450_User_Manual_v2.2_en.pdf; https://rc-today.ru/product/rama-kvadrokoptera-f450-dji-f450-flame; https://www.getfpv.com/dji-flamewheel-f450-arf-kit.html; https://www.readymaderc.com/products/details/flame-wheel-f450-frame-kit
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-14'
   вариант: промышленный
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
@@ -101,3 +102,5 @@ id: izdelie_legkaya_rama_kvadrokoptera_f450
 - [ ] используемые_* ссылаются на существующие карточки.
 - [ ] Для ии-улучшенного варианта — блок §12.7 (предок, улучшения, real_check).
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 11 §4, партия 7b «массо-габаритный допуск»): копия носителя назначена модели SkyNet-Aerostat в пересборке состава под канон 5 кг (Σ 73,08 → 6,30 кг ≤ 7,5); реализует_канонное_изделие — точная строка из канон_изделия (терминальный энергетический канон — поле опущено, прецедент MKSub); подсистемы_покрыты ⊆ expected_subsystems; используемые_* резолвятся; обратная ссылка — реализация_промышленная карточки модели (соизменение тем же коммитом) -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9а «цена и время сборки»: Т09 — дополнительные.цена_usd заполнена веб-поиском 2026-12-14 (комплект F450-style (4 консоли + 2 пластины + крепёж, RMRC $14.88; оригинал DJI Flamewheel снят с продажи — розничных цен нет)); Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (сборка рамы: 4 консоли + 2 центральные пластины + крепёж (по инструкции комплекта)); поле и источник — метаданные (F26 — число в теле не дублируется); прогон check_cards.py по зоне — см. коммит партии -->
