@@ -77,6 +77,8 @@ relations:
   - izdelie_SkyNet-PowerBackpack
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
+  - izdelie_silikonovaya_kozha_epidermis
+  - izdelie_stm32
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

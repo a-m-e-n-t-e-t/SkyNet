@@ -100,6 +100,7 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
+  - izdelie_stm32
 реализация_ии:
   - izdelie_SkyNet-Cameron
   - часть_cameron_топливная_ячейка_1
