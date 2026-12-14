@@ -20,7 +20,8 @@ id: izdelie_zhivaya_inzhenernaya_kozha_apligraf
   lifetime_years:
     computed_from: SkyNet-Cameron
 дополнительные:
-  цена_usd: null
+  цена_usd: 870
+  время_сборки_ч: 1.0
   уникальные_особенности: 'назначение модели SkyNet-Cameron: копия закрывает подсистему «броня» (ведомость
     реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -32,10 +33,10 @@ id: izdelie_zhivaya_inzhenernaya_kozha_apligraf
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://www.organogenesis.com/pdf/advanced-wound-care-apligraf-package-insert.pdf; https://www.apligraf.com/product-details; https://pmc.ncbi.nlm.nih.gov/articles/PMC2684073; https://www.cell.com/matter/fulltext/S2590-2385(22)00239-9
+    url: https://www.organogenesis.com/pdf/advanced-wound-care-apligraf-package-insert.pdf; https://www.apligraf.com/product-details; https://pmc.ncbi.nlm.nih.gov/articles/PMC2684073; https://www.cell.com/matter/fulltext/S2590-2385(22)00239-9; https://pmc.ncbi.nlm.nih.gov/articles/PMC8343621
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-14'
   вариант: промышленный
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
@@ -99,3 +100,5 @@ id: izdelie_zhivaya_inzhenernaya_kozha_apligraf
 - [ ] используемые_* ссылаются на существующие карточки.
 - [ ] Для ии-улучшенного варианта — блок §12.7 (предок, улучшения, real_check).
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия G2 «веб-поиск носителей оболочек»): копия нового изделия-носителя (создано тем же коммитом по итогам веб-поиска) назначена модели SkyNet-Cameron (очередная непокрытая подсистема — броня); реализует_канонное_изделие — точная строка из канон_изделия; подсистемы_покрыты ⊆ expected_subsystems; используемые_* резолвятся; обратная ссылка — реализация_промышленная карточки модели -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9г «цена и время сборки»: Т09 — дополнительные.цена_usd: Apligraf (живая клеточная кожная замена): Medicare 2021 — $870–3500 за единицу применения (PMC8343621 / Organogenesis); взята нижняя граница 870; Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (подготовка раны, нанесение куска, фиксация повязкой); F26 — число в теле не дублируется; прогон check_cards.py по зоне — см. коммит партии -->
