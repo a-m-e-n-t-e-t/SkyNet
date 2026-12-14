@@ -103,6 +103,7 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhidkometallicheskaya_obolochka_galinstan
+  - izdelie_usb-c
 реализация_ии:
   - izdelie_SkyNet-Rev9
   - часть_rev9_endoskeleton

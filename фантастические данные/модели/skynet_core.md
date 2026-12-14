@@ -76,6 +76,7 @@ relations:
   - izdelie_aesa_radar
   - izdelie_titanovyi_obshivochyi_list_5mm
   - izdelie_iridium_sbd
+  - izdelie_coilgun
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

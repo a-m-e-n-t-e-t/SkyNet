@@ -75,6 +75,10 @@ relations:
   - izdelie_bronevaya_plita_rha
   - izdelie_aesa_radar
   - izdelie_titanovyi_obshivochyi_list_5mm
+  - izdelie_chetyrehnogaya_roboplatforma_vision60
+  - izdelie_kolesnaya_roboplatforma_kiva
+  - izdelie_legkaya_gusenichnaya_platforma_talon
+  - izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

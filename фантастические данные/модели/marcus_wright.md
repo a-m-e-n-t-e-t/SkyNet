@@ -102,6 +102,7 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
+  - izdelie_neurointerfeis_openbci_cyton
 реализация_ии:
   - izdelie_SkyNet-MarcusWright
   - часть_marcus_топливная_ячейка
