@@ -19,7 +19,8 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
   lifetime_years:
     computed_from: SkyNet-HKSubmarine
 дополнительные:
-  цена_usd: null
+  цена_usd: 11.67
+  время_сборки_ч: 1.0
   уникальные_особенности: 'назначение модели SkyNet-HKSubmarine: копия закрывает подсистему «система_охлаждения»
     (ведомость реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -31,10 +32,10 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf
+    url: https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/; https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf; https://www.newark.com/european-thermodynamics/sf-06-200-s/heat-pipe-copper-200mm-6mm-dia/dp/40Y2568
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-06'
+  обновлено: '2026-12-14'
   вариант: промышленный
 используемые_технологии:
 - izgotovlenie_natrievyh_heat_trub
@@ -157,3 +158,5 @@ graph TD
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра шаблонов против 00_единый_алгоритм.md); структура соответствует, соизменений полей не требуется -->
 
 <!-- AI review: 2026-12-08 — волна соизменений R7 (свежесть против шаблона после пересмотра алгоритма §1.5/§5.1 — консолидация статуса: единый трекер + аудиты каскадной перепроверки/осиротевших); структура соответствует, соизменений полей не требуется -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9з «цена и время сборки» (hk_submarine — остаток реальной реализации): Т09 — дополнительные.цена_usd: медная/водяная трубка со спечённым фитилём: European Thermodynamics SF-06-200-S — $11.670 (Newark, 2026-12-14) — переиспользована из партий 9а–9е; Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (монтаж трубки в тепловой канал, термопаста, хомуты); F26 — число в теле не дублируется; прогон check_cards.py по зоне — см. коммит партии -->

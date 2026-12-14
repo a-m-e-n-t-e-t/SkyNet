@@ -19,7 +19,8 @@ id: izdelie_mems-imu
   lifetime_years:
     computed_from: SkyNet-HKSubmarine
 дополнительные:
-  цена_usd: null
+  цена_usd: 463.27
+  время_сборки_ч: 1.5
   уникальные_особенности: 'назначение модели SkyNet-HKSubmarine: копия закрывает подсистему «навигация» — инерциальная
     навигация (без GNSS под водой); ведомость реализаций, Трекер 0; состав и параметры — карточка-оригинал'
 метаданные:
@@ -31,10 +32,10 @@ id: izdelie_mems-imu
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec; https://www.eetimes.com/teardown-compares-combo-sensors/
+    url: https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf; https://www.digikey.com/en/product-highlight/a/analog-devices/adis1647x-mini-mems-imu-2000-sec; https://www.eetimes.com/teardown-compares-combo-sensors/; https://www.digikey.com/en/products/detail/analog-devices-inc/ADIS16470-PCBZ/7932981
     дата: '2026-11-29'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-14'
   вариант: промышленный
 используемые_технологии:
 - aktivnaya_matritsa
@@ -154,3 +155,5 @@ graph TD
 - [ ] Для ии-улучшенного варианта — блок §12.7 (предок, улучшения, real_check).
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2): копия изделия-оригинала назначена модели SkyNet-HKSubmarine для
 подсистемы «навигация» (подводное счисление по ИНС; GNSS под водой недоступен); канон-изделия модели терминальные — без привязки; подсистемы_покрыты ⊆ expected_subsystems; используемые_* резолвятся; обратная ссылка — реализация_промышленная -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9з «цена и время сборки» (hk_submarine — остаток реальной реализации): Т09 — дополнительные.цена_usd: заполнена веб-поиском 2026-12-14 (розничный прецедент класса: плата-носитель ADIS16470/PCBZ — $463.27 (digikey, 2026-12-14); сам чип — B2B-квоты); Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (монтаж IMU-модуля, стыковка разъёмов, начальная калибровка (bias-компенсация)); F26 — число в теле не дублируется; прогон check_cards.py по зоне — см. коммит партии -->
