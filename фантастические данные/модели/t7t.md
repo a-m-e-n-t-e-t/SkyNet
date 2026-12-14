@@ -76,6 +76,9 @@ relations:
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_chetyrehnogaya_roboplatforma_vision60
+  - izdelie_minigun_m134
+  - izdelie_iridium_sbd
+  - izdelie_titanovyi_obshivochyi_list_5mm
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

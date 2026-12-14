@@ -72,6 +72,8 @@ relations:
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_bronevaya_plita_rha
   - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_reshetchatyi_karkas
+  - izdelie_minigun_m134
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

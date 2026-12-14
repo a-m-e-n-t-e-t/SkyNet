@@ -76,6 +76,10 @@ relations:
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_kanalnoventilyatornaya_platforma_thawk
+  - izdelie_legkii_bpla_planer_raven
+  - izdelie_legkaya_rama_kvadrokoptera_f450
+  - izdelie_iridium_sbd
+  - izdelie_bldc
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0

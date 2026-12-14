@@ -107,6 +107,7 @@ relations:
   - izdelie_ads-b_priemnik
   - izdelie_SkyNet-LegActuator
   - izdelie_keramo_titanovaya_broneplita
+  - izdelie_iridium_sbd
 реализация_ии:
   - izdelie_SkyNet-TX
   - часть_t_x_сенсоры

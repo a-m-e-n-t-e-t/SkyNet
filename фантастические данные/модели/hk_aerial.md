@@ -109,6 +109,7 @@ relations:
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
   - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_bldc
 реализация_ии:
   - izdelie_SkyNet-HKAerial
   - часть_hk_aerial_фюзеляж
