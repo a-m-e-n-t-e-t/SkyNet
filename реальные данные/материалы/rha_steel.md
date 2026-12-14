@@ -169,3 +169,4 @@ Steel). После ВМВ как основная броня вытеснена 
 - https://www.ssab.com/en-us/brands-and-products/armox/product-offer/armox-370t-class-1 (состав, механика по толщинам, QT, испытания −40 °C)
 - https://www.cliftonsteel.com/steel-products/steel-armor-plate/mil-a-12560 (классы 1/2/3/4 и толщины)
 - https://www.aws.org/magazines-and-media/welding-digest/mastering-armor-steel-welding-for-combat-vehicles (сварка, роль RHA в корпусах)
+<!-- AI review: 2026-12-14 — волна соизменений R7 — свежесть против шаблона зоны после добавления опц. поля «проверка_на_галлюцинации» (отдельный цикл проверки, не цикл свежести/пересмотра; С0 — дрейф схемы Трекера 7 §3); поле присутствует; структура соответствует, соизменений полей не требуется -->
