@@ -20,7 +20,8 @@ id: izdelie_ads-b_priemnik
   lifetime_years:
     computed_from: SkyNet-HKAerial
 дополнительные:
-  цена_usd: null
+  цена_usd: 45.99
+  время_сборки_ч: 0.5
   уникальные_особенности: 'назначение модели SkyNet-HKAerial: копия закрывает подсистему «навигация» (ведомость
     реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -32,10 +33,10 @@ id: izdelie_ads-b_priemnik
   ии_перепроектирован: нет
   источник:
     тип: 'web_search'
-    url: 'https://flightaware.com/adsb/prostick/; https://flightaware.engineering/sdr-hardware-software-architecture/; https://www.tryflightdeck.com/build-ads-b-receiver/'
+    url: 'https://flightaware.com/adsb/prostick/; https://flightaware.engineering/sdr-hardware-software-architecture/; https://www.tryflightdeck.com/build-ads-b-receiver/; https://flightaware.store/products/pro-stick-plus'
     дата: '2026-11-29'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-14'
   вариант: промышленный
 используемые_технологии:
 - aktivnaya_matritsa
@@ -115,3 +116,5 @@ id: izdelie_ads-b_priemnik
 - [ ] используемые_* ссылаются на существующие карточки.
 - [ ] Для ии-улучшенного варианта — блок §12.7 (предок, улучшения, real_check).
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2): копия существующего изделия-оригинала назначена модели SkyNet-HKAerial (подбор — «сначала база», этап 4.1: очередная непокрытая подсистема навигация); реализует_канонное_изделие — точная строка из канон_изделия; подсистемы_покрыты ⊆ expected_subsystems; используемые_* резолвятся в реальные карточки; обратная ссылка — реализация_промышленная карточки модели -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9д «цена и время сборки» (HKAerial — ии-ветка закрыта целиком): Т09 — дополнительные.цена_usd: FlightAware Pro Stick Plus — $45.99 (flightaware.store, 2026-12-14; в оф. магазине нет в наличии — цена витрины); Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (приёмка + подключение USB-донгла и антенны 1090 МГц, фиксация); F26 — число в теле не дублируется; прогон check_cards.py по зоне — см. коммит партии -->
