@@ -20,7 +20,8 @@ id: izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
   lifetime_years:
     computed_from: SkyNet-HKAerial
 дополнительные:
-  цена_usd: null
+  цена_usd: 689.9
+  время_сборки_ч: 1.0
   уникальные_особенности: 'назначение модели SkyNet-HKAerial: копия закрывает подсистему «система_передвижения» (ведомость
     реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -32,10 +33,10 @@ id: izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://store.tmotor.com/product/u15-v2-motor-u-power-kv80.html; https://uav-en.tmotor.com/Multirotor/Motors/u; https://arc.aiaa.org/doi/10.2514/1.C038509; https://www.sciencedirect.com/science/article/pii/S1274963823007319
+    url: https://store.tmotor.com/product/u15-v2-motor-u-power-kv80.html; https://uav-en.tmotor.com/Multirotor/Motors/u; https://arc.aiaa.org/doi/10.2514/1.C038509; https://www.sciencedirect.com/science/article/pii/S1274963823007319; https://store.tmotor.com/product/u15-v2-motor-u-power-kv80.html
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-14'
   вариант: промышленный
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
@@ -102,3 +103,5 @@ id: izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
 - [ ] используемые_* ссылаются на существующие карточки.
 - [ ] Для ии-улучшенного варианта — блок §12.7 (предок, улучшения, real_check).
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия F2 «веб-поиск носителей»): копия нового изделия-носителя (создано тем же коммитом по итогам веб-поиска) назначена модели SkyNet-HKAerial (очередная непокрытая подсистема — система_передвижения); реализует_канонное_изделие — точная строка из канон_изделия; подсистемы_покрыты ⊆ expected_subsystems; используемые_* резолвятся; обратная ссылка — реализация_промышленная карточки модели -->
+
+<!-- AI review: 2026-12-14 — ворота Т01–Т12 (низкий), Трекер 11 §5, партия 9е «цена и время сборки» (остаток hk_aerial + hk_drone): Т09 — дополнительные.цена_usd: официальный магазин T-MOTOR: U15 II KV80 — $689.90, в наличии (store.tmotor.com, 2026-12-14); Т10 — дополнительные.время_сборки_ч — оценка ИИ-сессии (монтаж мотора на мотор-раму, пропеллер, затяжка); F26 — число в теле не дублируется; прогон check_cards.py по зоне — см. коммит партии -->
