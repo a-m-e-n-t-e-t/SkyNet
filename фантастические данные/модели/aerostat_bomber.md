@@ -80,7 +80,13 @@ relations:
   - izdelie_legkaya_rama_kvadrokoptera_f450
   - izdelie_iridium_sbd
   - izdelie_bldc
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-AerostatBomber
+  - часть_aerostat_bomber_планер
+  - часть_aerostat_bomber_подвеска
+  - часть_aerostat_bomber_движитель
+  - часть_aerostat_bomber_сенсорный_модуль
+  - часть_aerostat_bomber_передатчик
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -92,7 +98,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Aerostat
     дата: '2026-11-06'
-  обновлено: '2026-12-10'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
@@ -230,7 +236,13 @@ Aerostat Bomber — увеличенный Aerostat; несёт плазменн
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/aerostat_bomber/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_kanalnoventilyatornaya_platforma_thawk`](../../результаты/модели/aerostat_bomber/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-AerostatBomber`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/_index.md)
+  - [`часть_aerostat_bomber_планер`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_планер/_index.md)
+  - [`часть_aerostat_bomber_подвеска`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_подвеска/_index.md)
+  - [`часть_aerostat_bomber_движитель`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_движитель/_index.md)
+  - [`часть_aerostat_bomber_сенсорный_модуль`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_сенсорный_модуль/_index.md)
+  - [`часть_aerostat_bomber_передатчик`](../../результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_передатчик/_index.md)
 
 ## Уязвимости
 
