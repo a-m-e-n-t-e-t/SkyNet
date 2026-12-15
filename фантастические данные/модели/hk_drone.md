@@ -101,7 +101,12 @@ relations:
   - izdelie_legkii_bpla_planer_raven
   - izdelie_legkaya_rama_kvadrokoptera_f450
   - izdelie_iridium_sbd
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-HKDrone
+  - часть_hk_drone_планер
+  - часть_hk_drone_движитель
+  - часть_hk_drone_сенсорный_комплекс
+  - часть_hk_drone_связной_модуль
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -113,7 +118,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/HK-Drone
     дата: '2026-11-11'
-  обновлено: '2026-12-10'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -227,7 +232,12 @@ graph TD
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/hk_drone/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/hk_drone/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_legkii_bpla_planer_raven`](../../результаты/модели/hk_drone/реальная реализация/legkii_bpla_planer_raven/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-HKDrone`](../../результаты/модели/hk_drone/доработанная ии реализация/_index.md)
+  - [`часть_hk_drone_планер`](../../результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_планер/_index.md)
+  - [`часть_hk_drone_движитель`](../../результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_движитель/_index.md)
+  - [`часть_hk_drone_сенсорный_комплекс`](../../результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_сенсорный_комплекс/_index.md)
+  - [`часть_hk_drone_связной_модуль`](../../результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_связной_модуль/_index.md)
 
 ## Уязвимости
 
