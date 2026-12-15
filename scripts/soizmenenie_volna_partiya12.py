@@ -129,8 +129,10 @@ def main() -> int:
     for wf in VORKFLOU:
         dobit(str(KOREN / wf), KOMMENT_WF, smena)
     for zona in ZONY:
-        for p in sorted((KOREN / zona).glob("*.md")):
-            if p.name.startswith("_"):
+        for p in sorted((KOREN / zona).rglob("*.md")):
+            # как в kartochki_zony dependency_map: _-файлы пропускаются,
+            # КРОМЕ _index.md (карточки-узлы вложенных зон реализаций)
+            if p.name.startswith("_") and p.name != "_index.md":
                 continue
             dobit(str(p), KOMMENT_KARTA, smena)
     print(f"Волна: затронуто файлов {sum(1 for s in smena if s.startswith('+ '))}, "
