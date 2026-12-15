@@ -95,7 +95,12 @@ relations:
   - izdelie_bldc
   - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
   - izdelie_legkaya_rama_kvadrokoptera_f450
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-Aerostat
+  - часть_aerostat_корпус
+  - часть_aerostat_движитель
+  - часть_aerostat_оптический_модуль
+  - часть_aerostat_передатчик
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -107,7 +112,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Aerostat
     дата: '2026-11-11'
-  обновлено: '2026-12-10'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -218,7 +223,12 @@ graph TD
   - [`izdelie_bldc`](../../результаты/модели/aerostat/реальная реализация/bldc/_index.md)
   - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/aerostat/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
   - [`izdelie_legkaya_rama_kvadrokoptera_f450`](../../результаты/модели/aerostat/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-Aerostat`](../../результаты/модели/aerostat/доработанная ии реализация/_index.md)
+  - [`часть_aerostat_корпус`](../../результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_корпус/_index.md)
+  - [`часть_aerostat_движитель`](../../результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_движитель/_index.md)
+  - [`часть_aerostat_оптический_модуль`](../../результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_оптический_модуль/_index.md)
+  - [`часть_aerostat_передатчик`](../../результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_передатчик/_index.md)
 
 ## Уязвимости
 
