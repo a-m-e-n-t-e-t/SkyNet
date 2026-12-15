@@ -79,7 +79,13 @@ relations:
   - izdelie_kolesnaya_roboplatforma_kiva
   - izdelie_legkaya_gusenichnaya_platforma_talon
   - izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5
-реализация_ии: []
+реализация_ии:
+  - izdelie_SkyNet-DefenseGrid
+  - часть_defense_grid_укрепления
+  - часть_defense_grid_сеть_управления
+  - часть_defense_grid_энергоблок
+  - часть_defense_grid_гарнизон_машин
+  - часть_defense_grid_контур_охлаждения
 метаданные:
   версия_схемы: 11.0
   версия: реальная
@@ -90,7 +96,7 @@ relations:
   источник:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Final_Offensive_against_Skynet
-  обновлено: '2026-12-10'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # v9.31: структурные поля §12.4.1-§12.4.X — добавлены как placeholder
@@ -265,7 +271,13 @@ Skynet Defense Grid — глобальная сеть обороны; интег
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/skynet_defense_grid/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_bronevaya_plita_rha`](../../результаты/модели/skynet_defense_grid/реальная реализация/bronevaya_plita_rha/_index.md)
   - [`izdelie_aesa_radar`](../../результаты/модели/skynet_defense_grid/реальная реализация/aesa_radar/_index.md)
-- ИИ-улучшенные реализации не зафиксированы.
+- ИИ-улучшенные (`реализация_ии`):
+  - [`izdelie_SkyNet-DefenseGrid`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/_index.md)
+  - [`часть_defense_grid_укрепления`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_укрепления/_index.md)
+  - [`часть_defense_grid_сеть_управления`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_сеть_управления/_index.md)
+  - [`часть_defense_grid_энергоблок`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_энергоблок/_index.md)
+  - [`часть_defense_grid_гарнизон_машин`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_гарнизон_машин/_index.md)
+  - [`часть_defense_grid_контур_охлаждения`](../../результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_контур_охлаждения/_index.md)
 
 ## Уязвимости
 
