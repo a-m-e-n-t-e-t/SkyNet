@@ -16,7 +16,7 @@ cas: null   # сплав дуплексной нержавеющей стали 
     сингония: кубическая
     структурный_тип: 'двухфазная: феррит (BCC, ОЦК) + аустенит (FCC, ГЦК) — дуплексная структура ~50/50'
     пространственная_группа: 'не_определён (двухфазная смесь)'
-    размер_зерна_мкм: null
+    размер_зерна_мкм: 'не заполняется по причине: дуплекс — двухфазная микроструктура (~50 % аустенита/феррита — PennStainless PSP-169, ATI 2205); datasheets нормируют фазовый баланс (40–50 % феррита — Rolled Alloys) и механику ASTM A240, а не номер/размер зерна — зерно/фазовые домены зависят от передела (прокат/отжиг/микролитьё) — номинала мкм в источниках нет'
     текстура: 'нет'
   механические:
     плотность_кг_м3: 7805   # стандарт для дуплексных 2205 (~7,8 г/см³ — класс нержавеющих сталей; AZoM/PennStainless datasheets)
@@ -76,12 +76,12 @@ cas: null   # сплав дуплексной нержавеющей стали 
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'веб-поиск'
-    url: 'https://www.azom.com/article.aspx?ArticleID=958; https://www.pennstainless.com/resources/product-information/stainless-grades/duplex-grades/duplex-2205-stainless-steel; https://www.sandmeyersteel.com/alloy-2205; https://www.rolledalloys.com/wp-content/uploads/2022/07/2205_Data-sheet-rolled-alloys.pdf; https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t'
+    url: 'https://www.azom.com/article.aspx?ArticleID=958; https://www.pennstainless.com/resources/product-information/stainless-grades/duplex-grades/duplex-2205-stainless-steel; https://www.sandmeyersteel.com/alloy-2205; https://www.rolledalloys.com/wp-content/uploads/2022/07/2205_Data-sheet-rolled-alloys.pdf; https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t; верификация 2026-12-15 (партия Б2, issue №3375): https://www.pennstainless.com/wp-content/uploads/2018/11/PSP-169-Intro-DuplexSS.pdf (микроструктура ~50/50); https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/duplex/ati_2205_tds_en_v4.pdf (равные доли фаз в отожжённом состоянии)'
     проверено: '2026-12-15'
   создано: '2026-12-15'
   обновлено: '2026-12-15'
@@ -143,4 +143,9 @@ Alloys), сварочные требования, цена выше аустен
 - https://www.sandmeyersteel.com/alloy-2205 — Sandmeyer: UNS S32305/S31803, состав (проверено 2026-12-15)
 - https://www.rolledalloys.com/wp-content/uploads/2022/07/2205_Data-sheet-rolled-alloys.pdf — Rolled Alloys: 40–50 % феррита, ограничения σ-фазы (проверено 2026-12-15)
 - https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t — Castoldi: Duplex micro-cast stainless steel impeller, titanium liner (проверено 2026-12-15)
+- Верификация 2026-12-15 (партия Б2, issue №3375): https://www.pennstainless.com/wp-content/uploads/2018/11/PSP-169-Intro-DuplexSS.pdf — PennStainless (Intro to Duplex SS): микроструктура ~50 % аустенита / 50 % феррита; S31803/S32205 в ASTM A240 (проверено 2026-12-15)
+- https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/duplex/ati_2205_tds_en_v4.pdf — ATI 2205™: приблизительно равные доли феррита и аустенита в отожжённом состоянии (проверено 2026-12-15)
 <!-- AI review: 2026-12-15 — стадия С5 (Трекер 2 «Изделия без декомпозиции», партия 15, issue №3375): карточка создана по правилу полноты состава п. 5 для декомпозиции водомёта Castoldi TD490HCT (Duplex micro-cast stainless steel impeller — карточка производителя); числовые свойства — классы ASTM A240 (min 450/620 МПа) и datasheets сессии, невычисляемые — честные «не заполняется по причине» с долгом поиска; проверка на галлюцинации — отдельный цикл, не выполнялась -->
+<!-- AI review: 2026-12-15 — верификация (партия Б2, issue №3375): null-долг размер_зерна_мкм закрыт значением-причиной (двухфазная структура: datasheets нормируют фазовый баланс, а не зерно); сверена микроструктура ~50/50 (PennStainless PSP-169, ATI 2205) — двухфазность и механика ASTM подтверждены; статус → верифицировано -->
+
+<!-- AI review: 2026-12-15 — волна соизменений R7 — свежесть против шаблона зоны после расширения enum классов (+ «липид» — холестерин/DSPC/аминолипиды/ПЭГ-липиды LNP, партия Б2 issue №3375); класс карточки устоявшийся (не «прочее»), конвейер типа не менялся, структура соответствует, соизменений не требуется -->
