@@ -2,14 +2,93 @@
 id: izdelie_gps_ins_an_vsn_8
 тип: изделие
 категория: электроника
-уровень_иерархии: неделимый
+уровень_иерархии: верхний
 уровень_номер: 1
 подсистема: навигация
 подтип: прочее
 исследовательская_группа: null
 родитель: null
-дочерние_части: []
+дочерние_части:
+- часть_gps_ins_an_vsn_8_priemnyi_modul
+- часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii
+- часть_gps_ins_an_vsn_8_istochnik_pitaniya
+- часть_gps_ins_an_vsn_8_antennnoe_ustroistvo
 количество: 1
+материалы_частей:
+- часть: часть_gps_ins_an_vsn_8_priemnyi_modul
+  материал: fr4
+  форма: 'платы радиотракта'
+  доля_массы: 0.45
+  оптимальная_структура:
+    вариант_id: fr4-ламинат
+    обоснование_выбора: 'стеклотекстолит FR4 — штатное основание плат радиотракта приёмника'
+    источник_обоснования: web_search
+- часть: часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii
+  материал: al_6061-t6
+  форма: 'корпус и панель блока'
+  доля_массы: 0.25
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: 'литой алюминиевый корпус армейского блока управления'
+    источник_обоснования: web_search
+- часть: часть_gps_ins_an_vsn_8_istochnik_pitaniya
+  материал: al_6061-t6
+  форма: 'корпус-радиатор блока'
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: 'алюминиевый корпус-радиатор преобразователя'
+    источник_обоснования: web_search
+- часть: часть_gps_ins_an_vsn_8_antennnoe_ustroistvo
+  материал: al_6061-t6
+  форма: 'узлы крепления и кронштейны'
+  доля_массы: 0.1
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: 'лёгкие узлы монтажа в бортовые отсеки'
+    источник_обоснования: web_search
+наследуемые_материалы:
+- материал: fr4
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.45
+  источники_частей:
+  - часть_gps_ins_an_vsn_8_priemnyi_modul
+- материал: al_6061-t6
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.55
+  источники_частей:
+  - часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii
+  - часть_gps_ins_an_vsn_8_istochnik_pitaniya
+  - часть_gps_ins_an_vsn_8_antennnoe_ustroistvo
+технологии_частей:
+- часть: часть_gps_ins_an_vsn_8_priemnyi_modul
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы
+  - материал: 7440-21-3
+    роль: кристаллы
+- часть: часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: платы
+- часть: часть_gps_ins_an_vsn_8_istochnik_pitaniya
+  технология: smd_montazh_oplavleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: fr4
+    роль: плата
+  - материал: 7440-50-8
+    роль: проводники
+- часть: часть_gps_ins_an_vsn_8_antennnoe_ustroistvo
+  технология: frezervanie_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: узлы
 scaling_type: количественный
 соединители: []
 основные:
@@ -31,7 +110,7 @@ scaling_type: количественный
   установка: 'монтажные комплекты в машинах и палубных позициях: FM 44-85 — AN/VSN-8 на поворотной опоре и в бортовых отсеках (Patriot RS/LS)'
 полнота_состава:
   статус: не_проверено
-  причина: 'серийный армейский приёмник: поэлементная ведомость (антенный модуль, приёмник, блок питания) в открытых источниках не публикуется; карточка — исторический носитель класса навигационного приёма (правила_полноты_состава.md п. 2, серийный неделимый в карточке продукт)'
+  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам (prc68: состав vehicular-комплекта — R-2401D/U приёмник, C-11989/URN блок управления-индикации, PP-8229/V источник питания, монтажи MT-6670/MT-6692); полный teardown-перечень материалов и технологий в открытых источниках не найден; массы частей — честные оценки по классу узлов (основа_массы)'
   проверено: '2026-12-13'
 метаданные:
   версия_схемы: 11.1
@@ -45,7 +124,7 @@ scaling_type: количественный
     url: 'https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf; https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf; https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -66,7 +145,29 @@ AN/VSN-8 — возимый (vehicular) спутниковый GPS-приёмн�
 
 ## Состав
 
-Изделие уровня 1: приёмный комплект vehicular-исполнения (приёмник + антенный модуль + монтажный комплект); поэлементная ведомость не публикуется.
+Декомпозиция 2026-12-15 (партия 14 С5, issue №3375) — 4 неделимых части (уровень 2; состав по prc68 — vehicular-комплект AN/VSN-8):
+
+- `часть_gps_ins_an_vsn_8_priemnyi_modul` — приёмник R-2401D/U (PPS-приём одноканальный);
+- `часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii` — блок управления и индикации C-11989/URN (CDU);
+- `часть_gps_ins_an_vsn_8_istochnik_pitaniya` — источник питания PP-8229/V;
+- `часть_gps_ins_an_vsn_8_antennnoe_ustroistvo` — антенный модуль и монтажный комплект (MT-6670/VSN-8, MT-6692).
+
+Материалы у частей — в front matter (v11.1, F62); промежуточных узлов нет. Массы частей — честные оценки по классу узлов (основа_массы; масса карточки — по manpack-базе AN/PSN-8 ~7,7 кг).
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_gps_ins_an_vsn_8["izdelie_gps_ins_an_vsn_8"]
+    n1["часть_gps_ins_an_vsn_8_priemnyi_modul"]
+    izdelie_gps_ins_an_vsn_8 --> n1
+    n2["часть_gps_ins_an_vsn_8_blok_upravleniya_i_indikatsii"]
+    izdelie_gps_ins_an_vsn_8 --> n2
+    n3["часть_gps_ins_an_vsn_8_istochnik_pitaniya"]
+    izdelie_gps_ins_an_vsn_8 --> n3
+    n4["часть_gps_ins_an_vsn_8_antennnoe_ustroistvo"]
+    izdelie_gps_ins_an_vsn_8 --> n4
+```
 
 ## Принцип работы
 
@@ -84,6 +185,7 @@ AN/VSN-8 — возимый (vehicular) спутниковый GPS-приёмн�
 
 ## Источники
 
+- prc68 — PSN-8/VSN-8 GPS Receiver — состав vehicular-комплекта: R-2401D/U, C-11989/URN (CDU), PP-8229/V, монтажи — https://www.prc68.com/I/PSN8.shtml (проверено 2026-12-15)
 - GPS NAVSTAR Global Positioning System User's Overview (USCG, март 1991): «The ITS-A has a plug-in module… for the AN/PSN-8 and AN/VSN-8 UE sets»; «APU-1… used in manpack (AN/PSN-8) and vehicular (AN/VSN-8) applications»: https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf (проверено 2026-12-13)
 - The Global Positioning System — emergence and early development (US Army Space Institute, 1993, по базе databasecultures): «AN/VSN-8 is the vehicular version of the AN/PSN-8. There are 247 of these receivers in the Army»; «The AN/PSN-8 Manpack GPS receiver is a 1-channel PPS set that weighs about 17 lbs»: https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf (проверено 2026-12-13)
 - GlobalSecurity — FM 44-85 Appendix B: «The GPS receiver, AN/VSN-8, is located in the curbside utility bay of the RS and on the turntable pedestal on each LS»: https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm (проверено 2026-12-13)
@@ -104,3 +206,4 @@ graph TD
 <!-- AI review: 2026-12-13 — партия «веб-поиск носителей hk_tank» (ворота С6: ноль критических Т03): изделие-носитель подсистемы «навигация» создано по итогам веб-поиска (USCG NAVSTAR 1991, US Army Space Institute 1993, FM 44-85); масса — по manpack-базе AN/PSN-8 (~17 фунтов), габариты vehicular-комплекта не публикуются — null с причинами -->
 <!-- AI review: 2026-12-14 — волна соизменений R7 — свежесть против шаблона зоны после добавления опц. поля «проверка_на_галлюцинации» (отдельный цикл проверки, не цикл свежести/пересмотра; С0 — дрейф схемы Трекера 7 §3); поле присутствует; структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-15 — волна соизменений R7 — свежесть против шаблона зоны после пересмотра алгоритма (уточнение очереди С6: «процент < 100» — фикс ложного срабатывания С6; порядок EDINYI_TSIKL в шапке); конвейер типа не менялся, структура соответствует, соизменений не требуется -->
+<!-- AI review: 2026-12-15 — стадия С5 (Трекер 2 «Изделия без декомпозиции», партия 14, issue №3375): серийный возимый приёмник разобран на 4 неделимых части по источникам карточки и веб-поиску 2026-12-15 (prc68: R-2401D/U + C-11989/URN + PP-8229/V + монтажи; Smithsonian: Rockwell AN/PSN-8); материалы частей — существующие карточки базы с F62-выбором варианта; технологии — существующие карточки; массы частей — честные оценки по классу узлов (Σ масс частей = масса родителя, сумма долей = 1.0); полнота состава — не_проверено с причиной (teardown-источник не найден); уровень «неделимый» у недекомпозированного настоящего изделия (маскировка недоделки — директива 2026-12-14) снят -->
