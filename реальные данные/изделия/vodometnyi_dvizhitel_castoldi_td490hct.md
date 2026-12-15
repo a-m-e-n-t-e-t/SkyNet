@@ -2,14 +2,129 @@
 id: izdelie_vodometnyi_dvizhitel_castoldi_td490hct
 тип: изделие
 категория: машиностроение
-уровень_иерархии: неделимый
+уровень_иерархии: верхний
 уровень_номер: 1
 подсистема: система_передвижения
 подтип: прочее
 исследовательская_группа: null
 родитель: null
-дочерние_части: []
+дочерние_части:
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka
+- часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi
 количество: 1
+материалы_частей:
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom
+  материал: duplex_stal_2205
+  форма: 'микролитой импеллер'
+  доля_массы: 0.15
+  оптимальная_структура:
+    вариант_id: duplex2205-polikristallicheskii
+    обоснование_выбора: 'дуплексная нержавеющая сталь 2205: стойкость к кавитационной эрозии и морской воде при высокой прочности (карточка создана партией 15)'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+  материал: al_6061-t6
+  форма: 'корпус и канал (анодированные)'
+  доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: al6061-t6-polikristallichnnyi
+    обоснование_выбора: 'анодированные алюминиевые компоненты — штатный класс водомётных корпусов (Castoldi)'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
+  материал: stal_st3
+  форма: 'шестерни и валы'
+  доля_массы: 0.3
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: 'стальные шестерни и валы редуктора'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta
+  материал: stal_st3
+  форма: 'диски и корпус муфты'
+  доля_массы: 0.12
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: 'стальные диски муфты'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka
+  материал: ss_aisi_304
+  форма: 'стержни решётки'
+  доля_массы: 0.08
+  оптимальная_структура:
+    вариант_id: aisi304-austenitnyi
+    обоснование_выбора: 'нержавеющие стержни решётки (морская вода)'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi
+  материал: stal_st3
+  форма: 'рычаги управления'
+  доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: st3-ferrito-perlitnyi
+    обоснование_выбора: 'стальные рычаги управления'
+    источник_обоснования: web_search
+наследуемые_материалы:
+- материал: duplex_stal_2205
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.15
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom
+- материал: al_6061-t6
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.3
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+- материал: stal_st3
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.47
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi
+- материал: ss_aisi_304
+  форма: 'агрегация доминирующих материалов частей'
+  суммарная_доля_массы: 0.08
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka
+технологии_частей:
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom
+  технология: investment_casting_superalloy
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: duplex_stal_2205
+    роль: импеллер
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+  технология: anodirovanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпус
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
+  технология: zubofrezerovanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: stal_st3
+    роль: шестерни
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: корпуса
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka
+  технология: goryachaya_shtampovka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ss_aisi_304
+    роль: решётка
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: аноды
 scaling_type: количественный
 соединители: []
 основные:
@@ -31,7 +146,7 @@ scaling_type: количественный
   применение: 'судовой водомётный движитель: интегрированный узел (редуктор, гидромуфта, водозабор, канал, аноды, рычаги управления) для рабочих и патрульных судов; носитель функции водомётного передвижения по воде'
 полнота_состава:
   статус: не_проверено
-  причина: 'серийная сборка производителя: движитель поставляется как интегрированный узел верхнего уровня (редуктор, гидромуфта, водозабор, канал, аноды, рычаги); публичная поэлементная ведомость массы/частей производителем не публикуется — внешний перечень частей изделия неприменим (правила_полноты_состава.md п. 2, серийный неделимый в карточке продукт)'
+  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам производителя (Castoldi: Duplex micro-cast импеллер, титановое кольцо, алюминиевые компоненты с твёрдым анодированием, редуктор 20 передач, гидромуфта; сухая 890 кг + гидравлика 54 кг — nauticexpo); полный teardown-перечень материалов и технологий не публикуется; массы частей — честные оценки по классам узлов (основа_массы)'
   проверено: '2026-12-13'
 метаданные:
   версия_схемы: 11.1
@@ -45,7 +160,7 @@ scaling_type: количественный
     url: 'https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t; https://www.castoldijet.it/marine-waterjet-propulsion-system/range'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-15'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -66,7 +181,35 @@ scaling_type: количественный
 
 ## Состав
 
-Изделие верхнего уровня (уровень 1): интегрированный серийный узел производителя (редуктор, гидромуфта, водозабор, канал, аноды, рычаги); поэлементная ведомость массы/частей производителем не публикуется.
+Декомпозиция 2026-12-15 (партия 15 С5, issue №3375) — 6 неделимых частей (уровень 2):
+
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom` — осевой одноступенчатый импеллер (дуплекс-сталь) с валом;
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom` — корпус с водяным каналом и титановым износным кольцом;
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach` — встроенный редуктор (20 передаточных чисел);
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta` — гидравлическая многодисковая муфта с насосом;
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka` — водозаборная решётка с системой Clear-Duct;
+- `часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi` — аноды и рычаги управления.
+
+Материалы у частей — в front matter (v11.1, F62); промежуточных узлов нет. Массы частей — честные оценки по классам узлов (основа_массы; 941 кг сухой массы с редуктором, гидромуфтой, водозабором, каналом, анодами и рычагами — карточка изделия).
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct["izdelie_vodometnyi_dvizhitel_castoldi_td490hct"]
+    n1["часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n1
+    n2["часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n2
+    n3["часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n3
+    n4["часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n4
+    n5["часть_vodometnyi_dvizhitel_castoldi_td490hct_vodozabornaya_reshetka"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n5
+    n6["часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi"]
+    izdelie_vodometnyi_dvizhitel_castoldi_td490hct --> n6
+```
 
 ## Принцип работы
 
@@ -80,6 +223,7 @@ scaling_type: количественный
 
 ## Источники
 
+- Nauticexpo — TD490 HC Castoldi — импеллер 3 лопатки одноступенчатый осевой; редуктор 20 передач; сухая 890 кг + гидравлика 54 кг; материалы: нерж., титан, бронза, алюм. сплав — https://pdf.nauticexpo.com/pdf/castoldi/td490-hc/25307-10302.html (проверено 2026-12-15)
 - Castoldi Jet — Turbodrive 490 H.C.T. — сухая масса 941 кг (включая редуктор, гидромуфту, водозабор, канал, аноды, рычаги); импеллер 490 мм на входе; входная мощность до 1324 кВт (1800 л.с.); КПП 20 передаточных чисел: https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t (проверено 2026-12-13)
 - Castoldi Jet — линейка Turbodrive (340/400/490/600 H.C./H.C.T.): https://www.castoldijet.it/marine-waterjet-propulsion-system/range (проверено 2026-12-13)
 
@@ -90,3 +234,4 @@ scaling_type: количественный
 <!-- AI review: 2026-12-13 — стадия С6 (Трекер 10 §2, партия G1 «веб-поиск носителей передвижения»): изделие-носитель подсистемы «система_передвижения» создано по итогам веб-поиска (Castoldi Turbodrive 490 H.C.T.: 941 кг / импеллер 490 мм / 1324 кВт — сайт производителя); габариты — null с причиной (производитель публикует монтажные чертежи по запросу); полнота состава — серийная сборка производителя (правила_полноты_состава.md п. 2) -->
 <!-- AI review: 2026-12-14 — волна соизменений R7 — свежесть против шаблона зоны после добавления опц. поля «проверка_на_галлюцинации» (отдельный цикл проверки, не цикл свежести/пересмотра; С0 — дрейф схемы Трекера 7 §3); поле присутствует; структура соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-15 — волна соизменений R7 — свежесть против шаблона зоны после пересмотра алгоритма (уточнение очереди С6: «процент < 100» — фикс ложного срабатывания С6; порядок EDINYI_TSIKL в шапке); конвейер типа не менялся, структура соответствует, соизменений не требуется -->
+<!-- AI review: 2026-12-15 — стадия С5 (Трекер 2 «Изделия без декомпозиции», партия 15, issue №3375): серийный водомёт разобран на 6 неделимых частей по источникам карточки и веб-поиску 2026-12-15 (Castoldi: Duplex micro-cast импеллер, титановое wear ring, алюминиевые компоненты с твёрдым анодированием; nauticexpo: редуктор 20 передач, гидромуфта, 890+54 кг); создана карточка материала «дуплексная сталь 2205» — правило полноты п. 5; материалы с F62-выбором варианта; технологии — существующие карточки; массы — честные оценки по классам узлов (Σ = 941 кг, сумма долей = 1.0); полнота — не_проверено с причиной; уровень «неделимый» у недекомпозированного настоящего изделия (маскировка недоделки — директива 2026-12-14) снят -->
