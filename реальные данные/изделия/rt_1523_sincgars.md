@@ -6,6 +6,8 @@ id: izdelie_rt_1523_sincgars
 уровень_номер: 1
 подсистема: система_связи
 подтип: прочее
+стандарты:
+- MIL-STD-1275   # добавлено 2026-12-16: питание возимой конфигурации +28 Vdc per MIL-STD-1275 (L3Harris — источник карточки); карточка standart_mil-std-1275 создана той же партией — раздел 5 правил коммитов
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -149,7 +151,7 @@ scaling_type: количественный
     url: 'https://www.l3harris.com/sites/default/files/2021-01/cs-tcom-sincgars-rt-1523-vhf-radio-datasheet.pdf; https://en.wikipedia.org/wiki/SINCGARS; https://www.cryptomuseum.com/radio/sincgars; https://www.scribd.com/document/36759642/RT-1523-Configurations'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-16'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 

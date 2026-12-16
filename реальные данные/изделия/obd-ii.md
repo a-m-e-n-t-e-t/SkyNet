@@ -9,6 +9,7 @@ id: izdelie_obd-ii
 стандарты:
 - FCC Part 15
 - ETSI EN 301 489
+- SAE J1962   # добавлено 2026-12-16: разъём изделия по SAE J1962 (аestechno — источник карточки); карточка standart_sae_j1962 создана той же партией — раздел 5 правил коммитов
 исследовательская_группа: harris_thales
 родитель: null
 дочерние_части:
@@ -94,7 +95,7 @@ scaling_type: количественный
     url: https://www.aestechno.com/en/resources/pinouts/obd2-obd-ii; https://www.nexiq.com/Shopping/Product_GEX.aspx?ProductNumber=NQ491113
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-16'
 технологии_частей:
 - часть: часть_obd-ii_obd_ii_gnezdo_j1962
   технология: lite_pod_davleniem
