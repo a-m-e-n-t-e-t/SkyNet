@@ -8,6 +8,7 @@ id: часть_asrg_heater_head
 подтип: нагреватель_голова
 стандарты:
 - AMS 5663
+- NASA NTRS 20160010442   # добавлено 2026-12-16: первичный источник карточки (Wong et al., ASC Technology Maturation — https://ntrs.nasa.gov/citations/20160010442) оформлен карточкой standart_nasa_ntrs_20160010442 той же партией — раздел 5 правил коммитов
 
 исследовательская_группа: null
 родитель: izdelie_asrg
