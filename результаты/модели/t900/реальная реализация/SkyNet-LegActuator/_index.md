@@ -64,7 +64,7 @@ id: izdelie_SkyNet-LegActuator
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_SkyNet-LegActuator` → [_index](../../../../../реальные данные/изделия/SkyNet-LegActuator.md)
+- `izdelie_SkyNet-LegActuator` → [_index](../../../../../работа и и/изделия/SkyNet-LegActuator.md)
 
 **Технологии:**
 - (не указаны)

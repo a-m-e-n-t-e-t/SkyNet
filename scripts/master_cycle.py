@@ -848,6 +848,22 @@ def sobrat_dannye(b: Baza) -> dict:
         ozhidaemye = set(sh["ключи"])
         vers_tipa = None          # версия_схемы шаблона типа предка (§12.7)
         if zona.startswith("работа и и/"):
+            # 2026-12-17 (аудит реальности, issue №3375): в «работа и и/
+            # изделия» второй класс — ПОЛНЫЕ ИИ-сборки без поля «предок»
+            # (SkyNet-LegActuator, SkyNet-PowerBackpack, halve, tsa) —
+            # сверяются как карточки реальных данных: части/сборки —
+            # плоский v9-формат, вне сверки; изделие — шаблон_изделия.
+            if zona == "работа и и/изделия" and "предок" not in (c["fm"] or {}):
+                if c["тип"] in ("часть", "сборка"):
+                    continue                  # плоский формат v9 — вне сверки
+                put_iz = b.root / "шаблоны" / "шаблон_изделия.md"
+                if put_iz.exists():
+                    razbor_iz = it.razbor_shablona(put_iz)
+                    sh = razbor_iz            # полная замена шаблона зоны
+                    ozhidaemye = set(sh["ключи"])
+                    vers_tipa = sh["версия_схемы"]
+                else:
+                    continue
             # обёртка §12.7 = поля обёртки + полная карточка предка
             imja_tipa = {"материал": "шаблон_материала.md",
                          "изделие": "шаблон_изделия.md",
@@ -884,10 +900,15 @@ def sobrat_dannye(b: Baza) -> dict:
                                  f"(шаблон: {sh['версия_схемы']})")
         # разделы тела — все зоны (Трекер 7 §4; части/сборки изделий —
         # вне сверки, как в build_7); логика — ЕДИНЫЙ хелпер
-        # it.net_razdely_kartochki (условные исключения — там же)
+        # it.net_razdely_kartochki (условные исключения — там же).
+        # 2026-12-17 (аудит реальности, issue №3375): части/сборки ПОЛНЫХ
+        # ИИ-сборок в «работа и и/изделия» (без поля «предок») — вне сверки,
+        # как части «реальные данные/изделия».
         if zona == "реальные данные/изделия" and c.get("тип") in ("часть",
                                                                 "сборка"):
             continue_bez_razdelov = True   # читаемость: пропуск ниже
+        elif zona == "работа и и/изделия" and "предок" not in (c["fm"] or {})                 and c.get("тип") in ("часть", "сборка"):
+            continue_bez_razdelov = True
         else:
             continue_bez_razdelov = False
         if not continue_bez_razdelov:

@@ -75,7 +75,7 @@ id: izdelie_halve
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_halve` → [_index](../../../../../реальные данные/изделия/halve.md)
+- `izdelie_halve` → [_index](../../../../../работа и и/изделия/halve.md)
 
 **Технологии:**
 - `anderfill`

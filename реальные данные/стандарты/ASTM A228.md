@@ -49,7 +49,7 @@ ASTM International — серия A — чёрные металлы; специ�
 
 **Изделия (части):**
 
-- [`часть_SkyNet-LegActuator_ankle_пружина`](../изделия/SkyNet-LegActuator_часть_ankle_пружина.md)
+- [`часть_SkyNet-LegActuator_ankle_пружина`](../../работа и и/изделия/SkyNet-LegActuator_часть_ankle_пружина.md)
 - [`часть_dvoinaya_sshitaya_magnitnaya_myshtsa_spring`](../изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist_часть_spring.md)
 
 > Обратные ссылки проставлены; актуальность их собирает CI.

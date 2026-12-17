@@ -51,7 +51,7 @@ id: standart_semi_m1
 
 - [`часть_intel_loihi_2_die`](../изделия/intel_loihi_2_часть_die.md)
 
-- [`часть_halve_die`](../изделия/halve_часть_die.md)
+- [`часть_halve_die`](../../работа и и/изделия/halve_часть_die.md)
 
 
 **Материалы (1):**

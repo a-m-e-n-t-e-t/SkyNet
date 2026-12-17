@@ -49,7 +49,7 @@ id: standart_ipc_j-std-001
 
 - [`часть_intel_loihi_2_pins_balls`](../изделия/intel_loihi_2_часть_pins_balls.md)
 
-- [`часть_halve_pins_balls`](../изделия/halve_часть_pins_balls.md)
+- [`часть_halve_pins_balls`](../../работа и и/изделия/halve_часть_pins_balls.md)
 
 
 **Материалы (1):**

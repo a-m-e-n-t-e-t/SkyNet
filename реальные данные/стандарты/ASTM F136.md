@@ -43,7 +43,7 @@ ASTM International, комитет F04 по медицинским устрой�
 Карточки, где значение указано в поле `стандарты` (снимок 2026-12-16; всего 4):
 
 - [`ti-6al-4v`](../материалы/ti-6al-4v.md)
-- [`SkyNet-LegActuator_часть_knee`](../изделия/SkyNet-LegActuator_часть_knee.md)
+- [`SkyNet-LegActuator_часть_knee`](../../работа и и/изделия/SkyNet-LegActuator_часть_knee.md)
 - [`material_ti-6al-4v_legirovannyi_3_5_mas_tantala__ii`](../../работа и и/материалы/ti-6al-4v_legirovannyi_3_5_mas_tantala__ии.md) — обёртка ИИ-улучшения (ссылка нормализована к каноническому обозначению)
 - [`часть_asrg_piston__ii`](../../работа и и/изделия/asrg__ии_часть_piston__ии.md) — обёртка ИИ-улучшения (составная ссылка разбита на канонические обозначения)
 

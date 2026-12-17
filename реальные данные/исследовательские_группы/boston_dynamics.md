@@ -56,8 +56,8 @@ id: group_boston_dynamics
 ## Связанные материалы и изделия
 
 **Карточки, ссылающиеся на группу полем `исследовательская_группа`:**
-- [sky-net_leg_actuator](../изделия/SkyNet-LegActuator.md) — модуль привода ноги
-- [sky-net_power_backpack](../изделия/SkyNet-PowerBackpack.md) — батарейный рюкзак
+- [sky-net_leg_actuator](../../работа и и/изделия/SkyNet-LegActuator.md) — модуль привода ноги
+- [sky-net_power_backpack](../../работа и и/изделия/SkyNet-PowerBackpack.md) — батарейный рюкзак
 - [nmc_graphite](../материалы/nmc_graphite.md) — материал
 
 

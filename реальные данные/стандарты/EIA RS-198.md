@@ -46,7 +46,7 @@ id: standart_eia_rs-198
 **Изделия (5):**
 
 - [`часть_brainchip_akida_2_capacitors`](../изделия/brainchip_akida_2_часть_capacitors.md)
-- [`часть_halve_capacitors`](../изделия/halve_часть_capacitors.md)
+- [`часть_halve_capacitors`](../../работа и и/изделия/halve_часть_capacitors.md)
 - [`часть_intel_loihi_2_capacitors`](../изделия/intel_loihi_2_часть_capacitors.md)
 - [`izdelie_kondensatory_keramicheskie`](../изделия/kondensatory_keramicheskie.md)
 - [`часть_kondensatory_keramicheskie_inner_electrodes`](../изделия/kondensatory_keramicheskie_часть_inner_electrodes.md)

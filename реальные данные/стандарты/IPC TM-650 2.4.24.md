@@ -46,8 +46,8 @@ id: standart_ipc_tm-650_2.4.24
 
 - [`часть_brainchip_akida_2_pcb`](../изделия/brainchip_akida_2_часть_pcb.md)
 - [`часть_brainchip_akida_2_substrate`](../изделия/brainchip_akida_2_часть_substrate.md)
-- [`часть_halve_pcb`](../изделия/halve_часть_pcb.md)
-- [`часть_halve_substrate`](../изделия/halve_часть_substrate.md)
+- [`часть_halve_pcb`](../../работа и и/изделия/halve_часть_pcb.md)
+- [`часть_halve_substrate`](../../работа и и/изделия/halve_часть_substrate.md)
 - [`часть_intel_loihi_2_pcb`](../изделия/intel_loihi_2_часть_pcb.md)
 - [`часть_intel_loihi_2_substrate`](../изделия/intel_loihi_2_часть_substrate.md)
 

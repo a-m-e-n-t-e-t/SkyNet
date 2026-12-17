@@ -45,7 +45,7 @@ id: standart_astm_b152
 **Изделия (4):**
 
 - [`часть_brainchip_akida_2_thermal_spreader`](../изделия/brainchip_akida_2_часть_thermal_spreader.md)
-- [`часть_halve_thermal_spreader`](../изделия/halve_часть_thermal_spreader.md)
+- [`часть_halve_thermal_spreader`](../../работа и и/изделия/halve_часть_thermal_spreader.md)
 - [`часть_ibm_northpole_thermal_spreader`](../изделия/ibm_northpole_часть_thermal_spreader.md)
 - [`часть_intel_loihi_2_thermal_spreader`](../изделия/intel_loihi_2_часть_thermal_spreader.md)
 

@@ -282,6 +282,20 @@ def collect_cards(root: pathlib.Path) -> list[dict]:
         for p in sorted(zone_dir.glob("*.md")):
             if p.name.startswith("_"):
                 continue
+            # 2026-12-17 (аудит реальности, запись владельца «нерешенные
+            # проблемы.md», issue №3375): в зоне «работа и и/изделия» два
+            # класса карточек — дельты §12.7 (файлы <оригинал>__ии.md и
+            # <изделие>__ии_часть_<имя>__ии.md — kind «обёртка») и ПОЛНЫЕ
+            # ИИ-сборки «по собственному замыслу» без предка (SkyNet-
+            # LegActuator, SkyNet-PowerBackpack, halve, tsa — перемещены
+            # из «реальные данные/изделия» — kind «изделие», шаблон
+            # изделия; части/сборки — плоский формат v9 по front matter,
+            # как в «реальные данные/изделия»). Различие — по имени файла.
+            if rel == "работа и и/изделия" and not (
+                    p.name.endswith("__ии.md")
+                    or re.match(r"^.+__ии_часть_.+__ии\.md$", p.name)):
+                add(p, "изделие", tip, "шаблон_изделия.md")
+                continue
             add(p, kind, tip, shablon)
 
     res = root / "результаты" / "модели"
