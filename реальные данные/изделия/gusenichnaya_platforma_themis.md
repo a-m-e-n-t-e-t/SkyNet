@@ -157,7 +157,7 @@ scaling_type: количественный
     url: 'https://milremrobotics.com/themis-family; https://en.wikipedia.org/wiki/THeMIS; https://robotics-centre.com/themis; https://www.army-technology.com/projects/themis-hybrid-unmanned-ground-vehicle'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-14'
+  обновлено: '2026-12-17'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -187,6 +187,23 @@ scaling_type: количественный
 
 Материалы у частей — в front matter (v11.1, F62); промежуточных узлов нет.
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: gusenichnaya_platforma_themis_rama_paluba, gusenichnaya_platforma_themis_gibridnaya_energoustanovka
+- [`goryachaya_shtampovka`](../технологии/goryachaya_shtampovka.md) — части: gusenichnaya_platforma_themis_gusenichnyi_dvizhitel
+- [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: gusenichnaya_platforma_themis_rama_paluba
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: gusenichnaya_platforma_themis_sistemy_upravleniya
+- [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: gusenichnaya_platforma_themis_gusenichnyi_dvizhitel
+- [`volochenie`](../технологии/volochenie.md) — части: gusenichnaya_platforma_themis_gibridnaya_energoustanovka
+- [`zubofrezerovanie`](../технологии/zubofrezerovanie.md) — части: gusenichnaya_platforma_themis_gusenichnyi_dvizhitel
+
+## Используемые материалы
+
+- `stal_st3` (форма: сварная рама-платформа с плоской палубой) → [`stal_st3`](../материалы/stal_st3.md)
+- `steel_track` (форма: траки двух гусеничных обводов) → [`steel_track`](../материалы/steel_track.md)
+- `cast_iron` (форма: блок цилиндров и картер дизельного двигателя) → [`cast_iron`](../материалы/cast_iron.md)
+- `fr4` (форма: вычислительные и интерфейсные платы) → [`fr4`](../материалы/fr4.md)
+
 ## Принцип работы
 
 Гусеничный движитель с индивидуальными бортовыми электромоторами (дизель-генератор заряжает батареи, тяга — электрическая): два трака дают опорную проходимость по rubble-пересечённой местности, поворот — бортовым перераспределением моментов; управление — дистанционное (оператор GCS) и следование по маршруту (автономный режим). Открытая плоская палуба и стандартизованный интерфейс нагрузки позволяют менять боевую/логистическую нагрузку без переделки платформы.
@@ -197,8 +214,15 @@ scaling_type: количественный
 - Гусеницы уступают колесу по ресурсу на шоссе; обслуживание траков — регламентное.
 - Радиус автономии зависит от батареи; гибридный режим (дизель-генератор) требует топлива и даёт тепловую сигнатуру.
 
+## Варианты реализации
+
+- THeMIS Combat — боевая конфигурация: дистанционное опознание и поражение угроз (Milrem Robotics).
+- THeMIS Combat-Cargo — гибридная боевая/грузовая конфигурация (Milrem Robotics, D&S 2025 — новый источник в «Источниках»).
+- Модульные конфигурации под задачи: грузовая и разведывательная (Robotics Centre: «NATO-ready for combat, cargo, and reconnaissance missions»).
+
 ## Источники
 
+- Milrem Robotics — THeMIS Combat-Cargo UGV на D&S 2025 (варианты Combat и Combat-Cargo): https://milremrobotics.com/milrem-robotics-showcases-themis-combat-cargo-ugv-at-defense-security-2025 (проверено 2026-12-17)
 - Milrem Robotics — THeMIS family (нагрузка 750 кг, связь до 1,5 км, клиренс 400 мм, питание — батарея/гибрид): https://milremrobotics.com/themis-family (проверено 2026-12-13)
 - Wikipedia — THeMIS (масса 1630 кг; 2400×2000×1150 мм; вооружение LMG/HMG/АГС/30-мм/ПТУР): https://en.wikipedia.org/wiki/THeMIS (проверено 2026-12-13)
 - Robotics Centre — THeMIS UGV (масса 1630 кг, нагрузка 750 кг): https://robotics-centre.com/themis (проверено 2026-12-13)
@@ -245,3 +269,6 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375): свежесть против шаблона зоны после правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
+
+<!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» и «Используемые материалы» (из BOM front matter — технологии_частей/материалы_частей, ссылки резолвятся) и «Варианты реализации» (веб-поиск 2026-12-17: THeMIS Combat и Combat-Cargo — milremrobotics.com D&S 2025, источник добавлен; модульные роли combat/cargo/reconnaissance — robotics-centre.com, страница уже в «Источниках»); front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->
+
