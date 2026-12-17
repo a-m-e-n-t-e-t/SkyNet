@@ -280,11 +280,12 @@ SkyNet LegActuator — модуль привода ноги (класс QDD: BLD
 ## Сравнение с реальным аналогом
 
 - Единого серийного аналога нет (ИИ-сборка); класс QDD-актуаторов подтверждён практикой MIT Mini Cheetah / humanoid.guide (см. «Источники») — сопоставление по классу, не по изделию.
+- Привод-предок (подтверждение класса серийным изделием): [`MIT Mini Cheetah QDD-актуатор`](../../реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md) — аутраннер BLDC + одноступенчатый планетарный 6:1 + подшипниковая опора выхода (пик 17 Н·м на модуль) — сопоставление по изделию.
 
 ## Источники
 
 - Полнота состава (2026-12-06): составная сущность SkyNet по собственному замыслу (QDD-привод из карточек базы: BLDC + редукторы + энкодеры + тормоза; реальные аналоги — класс QDD-актуаторов, не конкретное изделие) — сверка необязательна, зафиксировано честное не_проверено с причиной (правила_полноты_состава.md п. 2/4.5): https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots
-- Humanoid Guide — Quasi-Direct-Drive Actuators (Mini Cheetah 9:1 planetary) — https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots
+- Humanoid Guide — Quasi-Direct-Drive Actuators (Mini Cheetah 6:1 planetary — сверено по странице 2026-12-17: «6:1 single-stage planetary reduction») — https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots
 - ODrive — High-torque actuator for legged robots (MIT Cheetah схема) — https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776
 - BonSystems — QDD actuator (планетарный редуктор в полом валу) — https://en.bonsystems.com/newsletter/qdd-actuator
 

@@ -182,6 +182,7 @@ AISI 1045 (UNS G10450) — среднеуглеродистая конструк
 - `часть_zubchataya_mufta_oboima` — `часть_zubchataya_mufta_oboima` (доля 0.15)
 - `часть_zubchataya_mufta_vtulki` — `часть_zubchataya_mufta_vtulki` (доля 1.0)
 
+- `часть_mit_mini_cheetah_qdd_aktuator_planetarnyi_reduktor` — зубчатые узлы планетарной передачи 6:1 (вариант: `steel1045-ototzhzhennyi`)
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Аналоги и заменители
