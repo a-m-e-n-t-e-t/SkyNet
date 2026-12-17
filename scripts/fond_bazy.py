@@ -849,6 +849,160 @@ def sobrat_veschestva_bez_cas(real: list[dict]) -> dict:
             "smesey_vne_proverki": smesi}
 
 
+# ═════════════════════════════════════════════════════════════════════
+# Упоминания стандартов в карточках без карточки-справочника
+# (запись 9 «проблемы/нерешенные проблемы.md», закрыта 2026-12-17):
+# очередь кандидатов, найденная партиями веб-поиска, жила только в
+# комментариях issue №3375 и терялась при их вытеснении. Повторяющийся
+# аудит (как аудит дублей-заглушек — запись 5, партия 26): скан текста
+# карточек (front matter + тело) на обозначения стандартов
+# (ГОСТ/ISO/IEC/ASTM/DIN/EN/SAE/AMS/MIL/MS/IEEE/IS/GB) БЕЗ карточки в
+# зоне стандартов. Две очереди: «кандидаты» — упомянуты вне зоны
+# стандартов (создать заглушку по п. 5.1 правил коммитов — минимум
+# обозначение, «долг поиска» в теле; заполнение — конвейер 3.6);
+# «эквиваленты» — упомянуты в телах карточек стандартов (ISO 15156≈
+# NACE MR0175, ISO 4649≈DIN 53516 — сверять при заполнении, не дубли).
+# Сверка с карточками — по стему и по «семейству» обозначения: номер
+# без суффикса-года/издания (ГОСТ 5520-79 ≈ карточка «ГОСТ 5520»;
+# ASTM D696-24 ≈ «ASTM D696»; «DIN EN 16983» ≈ «EN 16983»; части
+# (-1/-2/…) сохраняются — «ISO 9141-2» ≠ карточка «ISO 9141»).
+# ═════════════════════════════════════════════════════════════════════
+
+OBOZNACHENIYA_STANDARTOV_RE = re.compile(
+    r"(?:\bГОСТ\s?Р?\s?\d{4,5}(?:[-–]\d{2,4})?"
+    r"|\bISO\s?\d{2,5}(?:[-–]\d{1,2})?"
+    r"|\bIEC\s?\d{2,6}(?:[-–]\d{1,2})?"
+    r"|\bASTM\s?[A-Z]{1,2}\s?\d{2,4}(?:[-–]\d{2})?"
+    r"|\bDIN\s?EN\s?\d{3,6}"
+    r"|\bEN\s?\d{3}\s\d{3}(?:[-–]\d{1,2})?"   # ETSI-форма «EN 301 489»/«-17»
+    r"|\bEN\s?\d{3,6}"
+    r"|\bSAE\s?J\s?\d{3,4}"
+    r"|\bAMS\s?\d{4,5}"
+    r"|\bMIL-(?:STD|DTL|SPEC|PRF|S|C|A|D|W|H|L)-\d{3,5}[A-Z]{0,2}"
+    r"|\bMS\d{4,5}"
+    r"|\bIEEE\s?\d{3,4}"
+    r"|\bIS\s?\d{4,5}"   # \b отсекает ADIS*/JIS-коды размеров
+    r"|\bGB(?:\s?[-/]\s?T)?\s?\d{4,5}"
+    r")")
+
+
+def _kluch_standarta(oboznachenie: str) -> str:
+    """Норм-ключ обозначения для сверки упоминаний с карточками:
+    «класс:номер» с отбрасыванием суффикса-года/издания (ГОСТ — 2–4
+    цифры, ASTM — 2 цифры; ISO/IEC годы идут после двоеточия — не
+    попадают в захват; части -1/-2/… сохраняются). Серии
+    «ГОСТ Р N» и «ГОСТ N» — одно семейство; «DIN EN N» и «EN N» — одно
+    (CEN-стандарты); MIL-*-N — семейство номера (MIL-C-38999 и
+    MIL-DTL-38999 — один стандарт в разных редакциях префикса)."""
+    s = oboznachenie.upper().replace("–", "-")
+    s = re.sub(r"\s+", " ", s).strip()
+    m = re.match(r"^ГОСТ\s?Р?\s?(\d{4,5})(?:-(\d{2,4}))?$", s)
+    if m:
+        return "ГОСТ:" + m.group(1)
+    m = re.match(r"^(?:DIN\s?)?EN\s?(\d{3})\s?(\d{3})(?:-(\d{1,2}))?$", s)
+    if m:      # ETSI-форма «EN 301 489» ≡ «EN 301489» — дефис-часть после
+        return "EN:" + m.group(1) + m.group(2) + (
+            f":{m.group(3)}" if m.group(3) else "")
+    m = re.match(r"^(?:DIN\s?)?EN\s?(\d{3,6})$", s)
+    if m:
+        return "EN:" + m.group(1)
+    m = re.match(r"^DIN\s?(\d{3,6})$", s)
+    if m:
+        return "DIN:" + m.group(1)
+    m = re.match(r"^(ISO|IEC)\s?(\d{2,6})(?:-(\d{1,2}))?$", s)
+    if m:
+        return f"{m.group(1)}:{m.group(2)}" + (
+            f":{m.group(3)}" if m.group(3) else "")
+    m = re.match(r"^ASTM\s?([A-Z]{1,2})\s?(\d{2,4})(?:-(\d{2}))?$", s)
+    if m:
+        return "ASTM:" + m.group(1) + m.group(2)
+    m = re.match(r"^SAE\s?J\s?(\d{3,4})$", s)
+    if m:
+        return "SAEJ:" + m.group(1)
+    m = re.match(r"^AMS\s?(\d{4,5})$", s)
+    if m:
+        return "AMS:" + m.group(1)
+    m = re.match(
+        r"^MIL-(?:STD|DTL|SPEC|PRF|S|C|A|D|W|H|L)-(\d{3,5})(?:[A-Z]{1,2})?$", s)
+    if m:      # хвостовые буквы-ревизии (MIL-S-46850D) — не различие
+        return "MIL:" + m.group(1)
+    m = re.match(r"^MS(\d{4,5})$", s)
+    if m:
+        return "MS:" + m.group(1)
+    m = re.match(r"^IEEE\s?(\d{3,4})$", s)
+    if m:
+        return "IEEE:" + m.group(1)
+    m = re.match(r"^IS\s?(\d{4,5})$", s)
+    if m:
+        return "IS:" + m.group(1)
+    m = re.match(r"^GB(?:\s?[-/]\s?T)?\s?(\d{4,5})$", s)
+    if m:
+        return "GBT:" + m.group(1) if "T" in s else "GB:" + m.group(1)
+    return "?: " + s
+
+
+def _upomyanutye_standarty(b: Baza) -> dict:
+    """Обозначения стандартов, упомянутые в карточках, но не имеющие
+    карточки-справочника (запись 9 «проблемы/нерешенные проблемы.md»):
+    {кандидаты: {обозначение: {стем-источник: n}},
+     эквиваленты: {обозначение: {стем стандартной карточки: n}}}.
+
+    Кандидаты — упомянуты в карточках вне зоны стандартов (зоны данных,
+    без копий-реализаций); эквиваленты — упомянуты в телах карточек
+    стандартов (сверять при заполнении, не дубли; префикс карточки
+    DIN EN ≡ EN). Сверка — по стему и _kluch_standarta (семейство
+    обозначения: суффикс-год отброшен, часть сохранена)."""
+    karty_standartov = b.zone("реальные данные/стандарты")
+    kluchi_kart: dict[str, list[str]] = {}
+    stemy_standartov = set()
+    for c in karty_standartov:
+        stem = c["path"].stem
+        stemy_standartov.add(stem)
+        kluchi_kart.setdefault(_kluch_standarta(stem), []).append(stem)
+        ob = str((c["fm"] or {}).get("обозначение") or "")
+        if ob:
+            kluchi_kart.setdefault(_kluch_standarta(ob), []).append(stem)
+    kandidaty: dict[str, dict[str, int]] = {}
+    ekvivalenty: dict[str, dict[str, int]] = {}
+    for c in b.cards:
+        if c["zone"] == "реальные данные/стандарты":
+            continue                     # сама зона — отдельный проход ниже
+        if b.in_rezultaty(c):
+            continue                      # копии-реализации не умножают очередь
+        try:
+            text = c["path"].read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        for m in OBOZNACHENIYA_STANDARTOV_RE.finditer(text):
+            ob = m.group(0).strip()
+            # IEEE 19xx/20xx — год цитирования «(IEEE 2025)», не номер
+            if re.match(r"^IEEE\s?(?:19|20)\d{2}$", ob):
+                continue
+            kluch = _kluch_standarta(ob)
+            if kluch in kluchi_kart or ob in stemy_standartov:
+                continue                  # карточка есть (точное/семейное совпадение)
+            kandidaty.setdefault(ob, {}).setdefault(c["path"].stem, 0)
+            kandidaty[ob][c["path"].stem] += 1
+    for c in karty_standartov:
+        try:
+            text = c["path"].read_text(encoding="utf-8", errors="replace")
+        except OSError:
+            continue
+        # собственное обозначение карточки вырезаем (самоцитирование)
+        for token in (c["path"].stem,
+                      str((c["fm"] or {}).get("обозначение") or "")):
+            if token:
+                text = text.replace(token, " ")
+        for m in OBOZNACHENIYA_STANDARTOV_RE.finditer(text):
+            ob = m.group(0).strip()
+            kluch = _kluch_standarta(ob)
+            if kluch in kluchi_kart or ob in stemy_standartov:
+                continue
+            ekvivalenty.setdefault(ob, {}).setdefault(c["path"].stem, 0)
+            ekvivalenty[ob][c["path"].stem] += 1
+    return {"kandidaty": kandidaty, "ekvivalenty": ekvivalenty}
+
+
 # ═══════════════════ сбор данных (стадии Б1–Б3) ═══════════════════
 
 def _cas_statistika(real: list[dict]) -> dict:
@@ -938,6 +1092,7 @@ def sobrat_dannye(b: Baza) -> dict:
     gruppy = b.zone("реальные данные/исследовательские_группы")
     vis_st = _visyachie_na_standarty(b)
     vis_gr = _visyachie_na_gruppy(b)
+    up_st = _upomyanutye_standarty(b)   # упоминания без карточек — запись 9
 
     # ── Б2: материалы (real) + фантастические (для С2 канона) ──
     real = b.zone("реальные данные/материалы")
@@ -1033,7 +1188,13 @@ def sobrat_dannye(b: Baza) -> dict:
 
     # ── сборка стадий (формулировки — STADII_FUNDAMENTA в konstanty.py) ──
     st_b1 = {"значения": [("карточек стандартов", len(standardy)),
-                           ("карточек исследовательских групп", len(gruppy))],
+                           ("карточек исследовательских групп", len(gruppy)),
+                           ("упоминаний-кандидатов стандартов в карточках "
+                            "без карточки (заглушки по п. 5.1; Трекер 3 "
+                            "§6)", len(up_st["kandidaty"])),
+                           ("упоминаний-эквивалентов в телах карточек "
+                            "стандартов (сверять, не дубли; Трекер 3 §6)",
+                            len(up_st["ekvivalenty"]))],
              "очереди": [("висячие ссылки на стандарты (создать карточку "
                           "по единому алгоритму, раздел 3.6)",
                           [f"`{s}` — {len(v)} ссылок"
@@ -1043,7 +1204,31 @@ def sobrat_dannye(b: Baza) -> dict:
                           "(создать карточку по единому алгоритму, раздел 3.7)",
                           [f"`{g}` — {len(v)} карточек"
                            for g, v in sorted(vis_gr.items(),
-                                              key=lambda kv: -len(kv[1]))])]}
+                                              key=lambda kv: -len(kv[1]))]),
+                         ("обозначения-кандидаты стандартов — упомянуты в "
+                          "карточках (поля + тела), карточки нет "
+                          "(запись 9 «нерешенные проблемы.md» закрыта "
+                          "2026-12-17 — очередь больше не живёт в "
+                          "комментариях issue: пересоздаётся с каждым "
+                          "прогоном; создать заглушку по п. 5.1 правил "
+                          "коммитов — минимум обозначение, «долг поиска» "
+                          "в теле; полное заполнение — конвейер 3.6; "
+                          "Трекер 3 §6)",
+                          [f"`{s}` — {sum(v.values())} упоминаний "
+                           f"({len(v)} карточек: "
+                           + ", ".join(f"`{k}`" for k in sorted(v)[:3])
+                           + ("…" if len(v) > 3 else "") + ")"
+                           for s, v in sorted(up_st["kandidaty"].items(),
+                                              key=lambda kv: -sum(
+                                                  kv[1].values()))][:15]),
+                         ("упоминания-эквиваленты в телах карточек "
+                          "стандартов — сверить при заполнении, не дубли "
+                          "(префикс DIN EN ≡ EN; запись 9; Трекер 3 §6)",
+                          [f"`{s}` — {sum(v.values())} упоминаний "
+                           f"({len(v)} карточек)"
+                           for s, v in sorted(up_st["ekvivalenty"].items(),
+                                              key=lambda kv: -sum(
+                                                  kv[1].values()))][:15])]}
     st_b2 = {"значения": [("карточек материалов", len(real)),
                            ("заглушек (пустой_шаблон + заглушка)",
                             len(zaglushki)),
@@ -1168,6 +1353,8 @@ def sobrat_dannye(b: Baza) -> dict:
         "_grupp": len(gruppy),
         "_visyachih_na_standarty": len(vis_st),
         "_visyachih_na_gruppy": len(vis_gr),
+        "_upomyanutyh_standartov": len(up_st["kandidaty"]),
+        "_ekvivalentov_standartov": len(up_st["ekvivalenty"]),
         "_materialov": len(real),
         "_zaglushek": len(zaglushki),
         "_zaglushek_s_sylkami": len(priorit_zaglushki),
@@ -1204,9 +1391,12 @@ def sobrat_dannye(b: Baza) -> dict:
                          "материалы": real, "фант_материалы": fant,
                          "технологии": tehnologii,
                          "висячие_стандарты": vis_st,
+                         "упомянутые_стандарты": up_st,
                          "висячие_группы": vis_gr,
                          "висячие_технологии": vis_teh},
             "сводка": svodka}
 
 # 2026-12-15 — волна соизменений С0 (партия 12, issue №3375) (волна С0): пересмотрен против правок партии 12 (00_единый_алгоритм.md — протокол пересмотра в шапке алгоритма; выравнивание BOM — данные) — анализ: конвейеры этого скрипта и его CLI не менялись — правки не требуются.
 # 2026-12-16 (R11, волна С0 — директива полного подбора, issue №3375): пересмотрен против шаблоны/шаблон_материала.md (правка — конвенция заполнения поля «альтернативы»: аналоги без карточек указываются стемами, заглушки §15a.2; стандарты не отсекают ИИ-альтернативы; поля и версия_схемы не менялись) — анализ: конвейеры и структуры этого скрипта от конвенции заполнения не зависят — правки не требуются.
+
+# 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375) (волна С0): протокол соизменения звена 2 — этот скрипт правился в партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)); против 00_единый_алгоритм.md (разделы 2.12 и 1.5): конвейер и CLI согласованы с новой формулировкой — правки алгоритма не требуются.
