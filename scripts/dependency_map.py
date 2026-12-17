@@ -1026,6 +1026,117 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
 _DATY_KESH: dict[pathlib.Path, dict[str, str]] = {}
 
 
+# ═══════════ протоколы пересмотра (запись 19, 2026-12-17) ═══════════
+# «проблемы/нерешенные проблемы.md»: «нужно изменить алгоритм отслеживания
+# необходимости соизменений (отслеживание по дате комитов и волновое
+# изменение всех файлов не оптимально)». Решение — РЕЕСТР протоколов
+# пересмотра «проблемы/протоколы_пересмотров.md» (ручной, как
+# «нерешенные проблемы.md»): свежесть пары подтверждается РАВНЫМИ датами
+# (соизменение тем же коммитом — как прежде) ИЛИ записью протокола с
+# датой ≥ даты изменившейся стороны (якоря): пересмотр без правок
+# («правки не требуются, потому что …») фиксируется ОДНОЙ строкой
+# реестра вместо волны прикосновений к сотням файлов (волна 2026-12-17
+# меняла ~3000 файлов ради подтверждения анализа). Протокол обязан
+# нести вывод анализа (директива 2026-12-08 — пересмотр без анализа —
+# заглушка). Волна (scripts/volna_s0.py) остаётся для соизменений с
+# РЕАЛЬНЫМИ правками потребителей — правка файла датит его сама.
+# Формат реестра — таблица (5 колонок):
+# | дата (UTC ISO) | звено (звено1/звено2/R11/R12/R7) | якорь (путь
+#   изменившейся стороны) | покрытый (путь пересмотренной стороны, зона
+#   «реальные данные/материалы», «все шаблоны»…) | вывод анализа |.
+
+PUT_PROTOKOLOV = "проблемы/протоколы_пересмотров.md"
+_PROTOKOLY_KESH: dict[pathlib.Path, list[dict]] = {}
+
+# «все …» — классы покрытых (префиксы путей); «зона X» — карточки зоны X
+_KLASSY_POKRYTYH = {"шаблоны": "шаблоны/", "алгоритмы": "алгоритмы/",
+                    "скрипты": "scripts/",
+                    "воркфлоу": ".github/workflows/"}
+
+
+def chitat_protokoly(root: pathlib.Path) -> list[dict]:
+    """Записи реестра протоколов пересмотра (таблица реестра, 5 колонок);
+    нет файла/строки-заголовки — []. Дата парсится в datetime (UTC)."""
+    if root in _PROTOKOLY_KESH:
+        return _PROTOKOLY_KESH[root]
+    zapisi: list[dict] = []
+    put = root / PUT_PROTOKOLOV
+    if put.is_file():
+        for ln in put.read_text(encoding="utf-8",
+                                errors="replace").splitlines():
+            ln = ln.strip()
+            if not ln.startswith("|"):
+                continue
+            kletki = [k.strip().strip("`") for k in ln.strip("|").split("|")]
+            if len(kletki) != 5 or kletki[0].startswith("дата") \
+                    or set(kletki[0]) <= {"-", " ", ":"}:
+                continue
+            try:
+                data = _dt.datetime.fromisoformat(
+                    kletki[0].replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            zapisi.append({"дата": data, "звено": kletki[1],
+                           "якорь": kletki[2], "покрытый": kletki[3],
+                           "вывод": kletki[4]})
+    _PROTOKOLY_KESH[root] = zapisi
+    return zapisi
+
+
+def pokryto_protokolom(root: pathlib.Path, zveno: str, yakor: str,
+                        pokrytyy: str) -> str:
+    """Дата (ISO) самого свежего протокола, покрывающего пересмотр
+    `pokrytyy` против изменившегося якоря `yakor` — либо '' (не покрыто).
+    Покрытие: точный путь; «все <класс>» (шаблоны/алгоритмы/скрипты/
+    воркфлоу/карточки); «зона X» (карточки зоны X — R7). Дата протокола
+    обязана быть ≥ git-даты якоря (иначе якорь менялся ПОСЛЕ протокола)."""
+    daty = daty_failov(root)
+    d_yak = daty.get(yakor)
+    if not d_yak:
+        return ""
+    try:
+        dt_yak = _dt.datetime.fromisoformat(
+            d_yak.replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    luchshaya = None
+    for z in chitat_protokoly(root):
+        if z["звено"] != zveno or z["якорь"] != yakor:
+            continue
+        zn = z["покрытый"]
+        if zn == pokrytyy:
+            pokr = True
+        elif zn.startswith("все "):
+            klass = zn[4:].strip()
+            if klass == "карточки":
+                pokr = True
+            else:
+                pref = _KLASSY_POKRYTYH.get(klass)
+                pokr = bool(pref) and pokrytyy.startswith(pref)
+        elif zn.startswith("зона "):
+            pokr = pokrytyy.startswith(zn[5:].strip() + "/")
+        else:
+            pokr = False
+        if pokr and z["дата"] >= dt_yak:
+            if luchshaya is None or z["дата"] > luchshaya:
+                luchshaya = z["дата"]
+    return luchshaya.isoformat() if luchshaya else ""
+
+
+def ustarevshie_s_protokolami(root: pathlib.Path, sh: str
+                               ) -> tuple[list[str], list[str]]:
+    """R7: (непересмотренные без протокола, покрытые протоколом) —
+    карточки старее шаблона, разделённые реестром протоколов
+    (покрытые не считаются нарушением свежести)."""
+    bez, s_protokolom = [], []
+    for r in ustarevshie_kartochki(root, sh):
+        if pokryto_protokolom(root, "R7", sh, r):
+            s_protokolom.append(r)
+        else:
+            bez.append(r)
+    return bez, s_protokolom
+
+
 def kartochki_zony(root: pathlib.Path, zona: str) -> list[str]:
     """Карточки зоны (repo-относительные пути).
 
@@ -1068,7 +1179,10 @@ def shablon_narushenie(root: pathlib.Path, sh: str, diff: bool) -> Narushenie:
     zony = TEMPLATY_ZONY[sh]
     osh = check_cards_oshibki(root)
     ochibok = sum(osh.get(z, 0) for z in zony)
-    ustarevshie = ustarevshie_kartochki(root, sh)
+    # протоколы пересмотра (запись 19, 2026-12-17): карточки, покрытые
+    # реестром, НЕ считаются непересмотренными — задача создаётся только
+    # на непокрытые (пересмотр без правок подтверждён протоколом)
+    ustarevshie, pokrytye = ustarevshie_s_protokolami(root, sh)
     # факты «что изменилось» (Шаг 1 — анализ прежде соизменения): коммиты
     # шаблона — исполнитель анализирует их диффы, а не равняет даты волной
     komity = chto_izmenilos(root, sh)
@@ -1136,7 +1250,7 @@ def pravilo_shablon(root: pathlib.Path, izmenennye: set) -> list:
     for sh in sorted(rel for rel in izmenennye if rel in TEMPLATY_ZONY):
         osh = check_cards_oshibki(root)
         ochibok = sum(osh.get(z, 0) for z in TEMPLATY_ZONY[sh])
-        if ochibok == 0 and not ustarevshie_kartochki(root, sh):
+        if ochibok == 0 and not ustarevshie_s_protokolami(root, sh)[0]:
             continue
         n.append(shablon_narushenie(root, sh, diff=True))
     return n
@@ -1154,7 +1268,7 @@ def pravilo_shablon_sostoyanie(root: pathlib.Path) -> list:
     for sh in sorted(TEMPLATY_ZONY):
         osh = check_cards_oshibki(root)
         ochibok = sum(osh.get(z, 0) for z in TEMPLATY_ZONY[sh])
-        if ochibok == 0 and not ustarevshie_kartochki(root, sh):
+        if ochibok == 0 and not ustarevshie_s_protokolami(root, sh)[0]:
             continue
         n.append(shablon_narushenie(root, sh, diff=False))
     return n
@@ -1603,7 +1717,7 @@ def pereproverit(root: pathlib.Path, after: Baza, otkrytye: list[str],
                 if osh_kesh is None:
                     osh_kesh = check_cards_oshibki(root)
                 ochibok = sum(osh_kesh.get(z, 0) for z in zony)
-                vost = not ochibok and not ustarevshie_kartochki(root, sh)
+                vost = not ochibok and not ustarevshie_s_protokolami(root, sh)[0]
         elif key.startswith("shablon-skripty:"):
             # R11: закрытие = все скрипты-потребители шаблона не старее его
             sh = key[len("shablon-skripty:"):]

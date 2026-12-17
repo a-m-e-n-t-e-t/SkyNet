@@ -2132,27 +2132,41 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
     parts.append("")
 
     # ── 6.1 шаблоны ↔ алгоритмы (звено 1, оба направления) ──
+    # протоколы пересмотра (запись 19): пара с датами ≠ может быть
+    # подтверждена реестром «проблемы/протоколы_пересмотров.md» —
+    # статус «покрыто протоколом», не нарушение
     rows = []
     narusheniy = 0
+    pokrytyh_z1 = 0
     for sh, alg in sorted(dm.SHABLON_ALGORITM.items()):
         pa = f"алгоритмы/{alg}"
         dsh, dal = daty.get(sh, ""), daty.get(pa, "")
         if not dsh or not dal:
             status = "нет git-даты (не запушен)"
         elif dal < dsh:
-            narusheniy += 1
-            # анализ прежде соизменения (директива 2026-12-08): в статусе —
-            # ЧТО изменилось в новейшей стороне (коммиты после даты старой)
-            komity = "; ".join(dm.chto_izmenilos(root, sh, top=2))
-            status = ("**алгоритм не пересматривался** после изменения "
-                      "шаблона" + raznica(dsh, dal)
-                      + (f"; что изменилось: {komity}" if komity else ""))
+            prot = dm.pokryto_protokolom(root, "звено1", sh, pa)
+            if prot:
+                pokrytyh_z1 += 1
+                status = f"покрыто протоколом пересмотра ({prot[:10]}) — правки не требуются"
+            else:
+                narusheniy += 1
+                # анализ прежде соизменения (директива 2026-12-08): в статусе —
+                # ЧТО изменилось в новейшей стороне (коммиты после даты старой)
+                komity = "; ".join(dm.chto_izmenilos(root, sh, top=2))
+                status = ("**алгоритм не пересматривался** после изменения "
+                          "шаблона" + raznica(dsh, dal)
+                          + (f"; что изменилось: {komity}" if komity else ""))
         elif dsh < dal:
-            narusheniy += 1
-            komity = "; ".join(dm.chto_izmenilos(root, pa, top=2))
-            status = ("**шаблон не пересматривался** после изменения "
-                      "алгоритма" + raznica(dal, dsh)
-                      + (f"; что изменилось: {komity}" if komity else ""))
+            prot = dm.pokryto_protokolom(root, "звено1", pa, sh)
+            if prot:
+                pokrytyh_z1 += 1
+                status = f"покрыто протоколом пересмотра ({prot[:10]}) — правки не требуются"
+            else:
+                narusheniy += 1
+                komity = "; ".join(dm.chto_izmenilos(root, pa, top=2))
+                status = ("**шаблон не пересматривался** после изменения "
+                          "алгоритма" + raznica(dal, dsh)
+                          + (f"; что изменилось: {komity}" if komity else ""))
         else:
             status = "соизменены (равные даты)"
         rows.append([f"`{sh.split('/')[-1]}`", d16(sh), f"`{alg}`", d16(pa),
@@ -2184,11 +2198,15 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
                          f"или конкретный вывод «правки не требуются, "
                          f"потому что …» (директива 2026-12-08 — анализ "
                          f"прежде соизменения; волна равных дат без "
-                         f"анализа — заглушка)"))
+                         f"анализа — заглушка)")
+                 + (f" Покрыто протоколами пересмотра: {pokrytyh_z1} "
+                    f"(реестр `{dm.PUT_PROTOKOLOV}` — запись 19: пересмотр "
+                    f"без правок без волны)." if pokrytyh_z1 else ""))
     parts.append("")
     # ── 6.2 алгоритмы ↔ скрипты (звено 2, оба направления) ──
     rows = []
     narusheniy = 0
+    pokrytyh_z2 = 0
     for alg, skripty in sorted(dm.ALGORITM_SKRIPTY.items()):
         pa = f"алгоритмы/{alg}"
         for skr in sorted(skripty):
@@ -2196,17 +2214,27 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
             if not dal or not dsk:
                 status = "нет git-даты (не запушен)"
             elif dsk < dal:
-                narusheniy += 1
-                komity = "; ".join(dm.chto_izmenilos(root, pa, top=2))
-                status = ("**скрипт не пересматривался** после изменения "
-                          "алгоритма" + raznica(dal, dsk)
-                          + (f"; что изменилось: {komity}" if komity else ""))
+                prot = dm.pokryto_protokolom(root, "звено2", pa, skr)
+                if prot:
+                    pokrytyh_z2 += 1
+                    status = f"покрыто протоколом пересмотра ({prot[:10]}) — правки не требуются"
+                else:
+                    narusheniy += 1
+                    komity = "; ".join(dm.chto_izmenilos(root, pa, top=2))
+                    status = ("**скрипт не пересматривался** после изменения "
+                              "алгоритма" + raznica(dal, dsk)
+                              + (f"; что изменилось: {komity}" if komity else ""))
             elif dal < dsk:
-                narusheniy += 1
-                komity = "; ".join(dm.chto_izmenilos(root, skr, top=2))
-                status = ("**алгоритм не пересматривался** после изменения "
-                          "скрипта" + raznica(dsk, dal)
-                          + (f"; что изменилось: {komity}" if komity else ""))
+                prot = dm.pokryto_protokolom(root, "звено2", skr, pa)
+                if prot:
+                    pokrytyh_z2 += 1
+                    status = f"покрыто протоколом пересмотра ({prot[:10]}) — правки не требуются"
+                else:
+                    narusheniy += 1
+                    komity = "; ".join(dm.chto_izmenilos(root, skr, top=2))
+                    status = ("**алгоритм не пересматривался** после изменения "
+                              "скрипта" + raznica(dsk, dal)
+                              + (f"; что изменилось: {komity}" if komity else ""))
             else:
                 status = "соизменены (равные даты)"
             rows.append([f"`{alg}`", d16(pa), f"`{skr.split('/')[-1]}`",
@@ -2238,16 +2266,24 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
                          f"или конкретный вывод «правки не требуются, "
                          f"потому что …» (директива 2026-12-08 — анализ "
                          f"прежде соизменения; волна равных дат без "
-                         f"анализа — заглушка)"))
+                         f"анализа — заглушка)")
+                 + (f" Покрыто протоколами пересмотра: {pokrytyh_z2} "
+                    f"(реестр `{dm.PUT_PROTOKOLOV}` — запись 19: пересмотр "
+                    f"без правок без волны)." if pokrytyh_z2 else ""))
     parts.append("")
 
     # ── 6.3 шаблоны → скрипты-потребители (R11, сквозное звено линии) ──
     rows = []
+    pokrytyh_r11 = 0
     for sh in sorted(dm.SHABLON_SKRIPTY):
         potreb = dm.SHABLON_SKRIPTY[sh]
         starye = [skr for skr in potreb
                   if daty.get(sh, "") and daty.get(skr, "")
                   and daty[skr] < daty[sh]]
+        pokrytye = [skr for skr in starye
+                    if dm.pokryto_protokolom(root, "R11", sh, skr)]
+        pokrytyh_r11 += len(pokrytye)
+        starye = [skr for skr in starye if skr not in pokrytye]
         rows.append([f"`{sh}`", d(sh), str(len(potreb)), str(len(starye)),
                      ", ".join(f"`{s.split('/')[-1]}`" for s in starye) or "—"])
     parts.append("## 3. Шаблоны → скрипты-потребители (правило R11 — "
@@ -2270,11 +2306,16 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
         for wf in gde:
             wf_na_skripty.setdefault(wf, set()).add(skr)
     rows = []
+    pokrytyh_r12 = 0
     for wf in sorted(wf_na_skripty):
         skripty = sorted(wf_na_skripty[wf])
         noveye = [s for s in skripty
                   if daty.get(wf, "") and daty.get(s, "")
                   and daty[s] > daty[wf]]
+        pokrytye = [s for s in noveye
+                    if dm.pokryto_protokolom(root, "R12", s, wf)]
+        pokrytyh_r12 += len(pokrytye)
+        noveye = [s for s in noveye if s not in pokrytye]
         rows.append([f"`{wf}`", d(wf), str(len(skripty)), str(len(noveye)),
                      ", ".join(f"`{s.split('/')[-1]}`" for s in noveye) or "—"])
     parts.append("## 4. Скрипты → воркфлоу (правило R12: воркфлоу не старее "
@@ -2292,16 +2333,22 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
     # ── 6.5 шаблоны → карточки зоны (R7, финальное звено линии) ──
     rows = []
     spisok_ust: list[tuple[str, str]] = []
+    pokryto_r7_vsego = 0
     for sh, zony in sorted(dm.TEMPLATY_ZONY.items()):
         kart = sorted({r for z in zony for r in dm.kartochki_zony(root, z)})
         d_sh = daty.get(sh, "")
-        stalevshie = sorted(r for r in kart
-                           if d_sh and daty.get(r, "") and daty[r] < d_sh)
-        podtverzhdeno = len(kart) - len(stalevshie) \
+        stalevshie_vse = sorted(r for r in kart
+                               if d_sh and daty.get(r, "") and daty[r] < d_sh)
+        pokrytye = [r for r in stalevshie_vse
+                    if dm.pokryto_protokolom(root, "R7", sh, r)]
+        pokryto_r7_vsego += len(pokrytye)
+        stalevshie = [r for r in stalevshie_vse if r not in pokrytye]
+        podtverzhdeno = len(kart) - len(stalevshie) - len(pokrytye) \
             - sum(1 for r in kart if not daty.get(r, ""))
         spisok_ust.extend((sh, r) for r in stalevshie)
         rows.append([f"`{sh.split('/')[-1]}`", d(sh), str(len(kart)),
-                     str(podtverzhdeno), str(len(stalevshie))])
+                     str(podtverzhdeno), str(len(pokrytye)),
+                     str(len(stalevshie))])
     parts.append("## 5. Шаблоны → карточки зоны (правило R7 — финальное звено "
                  "линии: шаблоны → … → карточки)\n")
     parts.append("Карточка старее шаблона = не пересматривалась после его "
@@ -2317,7 +2364,11 @@ def build_6(b: Baza, root: pathlib.Path) -> str:
                  "приоритизацию. Карточки без git-даты (не запушены) в "
                  "подсчёте не участвуют.\n")
     parts.append(table(["шаблон", "изменён", "карточек", "подтверждено",
-                       "не пересматривалось"], rows))
+                       "покрыто протоколом", "не пересматривалось"], rows))
+    if pokryto_r7_vsego:
+        parts.append(f"\nПокрыто протоколами пересмотра (запись 19): "
+                     f"{pokryto_r7_vsego} карточек — подтверждены реестром "
+                     f"`{dm.PUT_PROTOKOLOV}` (свежесть пары без волны).")
     if spisok_ust:
         spisok_ust.sort(key=lambda x: daty.get(x[1], ""))
         stroki = [f"- `{r}` ({d(r)}) — шаблон `{sh.split('/')[-1]}` ({d(sh)})"

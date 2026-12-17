@@ -890,7 +890,9 @@ def sobrat_dannye(b: Baza) -> dict:
         + ", ".join(f"`{k}` ({n})"
                     for k, n in sorted(v.items(), key=lambda kv: -kv[1])[:6])
         for zona, v in sorted(polya_vne.items())]
-    # R7: карточки старее шаблона зоны (Трекер 6 §5; протокол дат)
+    # R7: карточки старее шаблона зоны (Трекер 6 §5; протокол дат;
+    # протоколы пересмотра — запись 19: покрытые реестром карточки
+    # не считаются непересмотренными)
     daty = dm.daty_failov(b.root)
     stroki_r7 = []
     r7_vsego = 0
@@ -901,7 +903,8 @@ def sobrat_dannye(b: Baza) -> dict:
         kart = sorted({r for z in zony
                        for r in dm.kartochki_zony(b.root, z)})
         stalevshie = [r for r in kart
-                     if daty.get(r, "") and daty[r] < d_sh]
+                      if daty.get(r, "") and daty[r] < d_sh
+                      and not dm.pokryto_protokolom(b.root, "R7", sh_put, r)]
         r7_vsego += len(stalevshie)
         if stalevshie:
             stroki_r7.append(f"`{sh_put.split('/')[-1]}` — не пересматривалось "
@@ -911,30 +914,38 @@ def sobrat_dannye(b: Baza) -> dict:
     # звенья линии следования (Трекер 6 §1–§4): пары несинхронных дат —
     # сбор дублирует свёрку issue_trackers.build_6 только до факта «звено
     # несвежее» (полные таблицы пар с коммитами — раздел «Трекер 6»);
-    # дрейф схемы (stroki_polya_vne/versiya_drift), разделы тела
-    # (razdely_net_mat) и R7 (stroki_r7) — вычислены выше, в С8/Б2 не
-    # рендерятся с 2026-12-14 (перенесены сюда — соизменения не хвост
-    # цикла, а голова конвейера)
+    # протоколы пересмотра (запись 19, 2026-12-17): пара подтверждена
+    # реестром «проблемы/протоколы_пересмотров.md» — НЕ нарушение
+    # (пересмотр без правок без волны; даточно-волновая модель закрыта);
+    # дрейф схемы (stroki_polya_vne/versiya_drift) и R7 (stroki_r7) —
+    # вычислены выше, в С8/Б2 не рендерятся с 2026-12-14 (перенесены
+    # сюда — соизменения не хвост цикла, а голова конвейера)
     zv1: list[str] = []   # §1 шаблоны ↔ алгоритмы (синхронизация)
     for sh, alg in sorted(dm.SHABLON_ALGORITM.items()):
         pa = f"алгоритмы/{alg}"
         dsh, dal = daty.get(sh, ""), daty.get(pa, "")
         if dsh and dal and dsh != dal:
-            zv1.append(f"`{sh.split('/')[-1]}` ↔ `{alg}` — даты "
-                       f"{dsh[:10]} ≠ {dal[:10]} (звено не соизменено)")
+            yakor, pokrytyy = (sh, pa) if dsh > dal else (pa, sh)
+            if not dm.pokryto_protokolom(b.root, "звено1", yakor, pokrytyy):
+                zv1.append(f"`{sh.split('/')[-1]}` ↔ `{alg}` — даты "
+                           f"{dsh[:10]} ≠ {dal[:10]} (звено не соизменено)")
     zv2: list[str] = []   # §2 алгоритмы ↔ скрипты (синхронизация)
     for alg, skripty in sorted(dm.ALGORITM_SKRIPTY.items()):
         pa = f"алгоритмы/{alg}"
         for skr in sorted(skripty):
             dal, dsk = daty.get(pa, ""), daty.get(skr, "")
             if dal and dsk and dal != dsk:
-                zv2.append(f"`{alg}` ↔ `{skr.split('/')[-1]}` — даты "
-                           f"{dal[:10]} ≠ {dsk[:10]} (звено не соизменено)")
+                yakor, pokrytyy = (pa, skr) if dal > dsk else (skr, pa)
+                if not dm.pokryto_protokolom(b.root, "звено2", yakor,
+                                             pokrytyy):
+                    zv2.append(f"`{alg}` ↔ `{skr.split('/')[-1]}` — даты "
+                               f"{dal[:10]} ≠ {dsk[:10]} (звено не соизменено)")
     zv3: list[str] = []   # §3 R11: скрипты-потребители старее шаблонов
     for sh in sorted(dm.SHABLON_SKRIPTY):
         for skr in sorted(dm.SHABLON_SKRIPTY[sh]):
             if daty.get(sh, "") and daty.get(skr, "") \
-                    and daty[skr] < daty[sh]:
+                    and daty[skr] < daty[sh] \
+                    and not dm.pokryto_protokolom(b.root, "R11", sh, skr):
                 zv3.append(f"`{skr.split('/')[-1]}` старее "
                            f"`{sh.split('/')[-1]}` (R11)")
     zv4: list[str] = []   # §4 R12: скрипты новее запускающих воркфлоу
@@ -945,7 +956,8 @@ def sobrat_dannye(b: Baza) -> dict:
     for wf in sorted(wf_na_skripty):
         for s in sorted(wf_na_skripty[wf]):
             if daty.get(wf, "") and daty.get(s, "") \
-                    and daty[s] > daty[wf]:
+                    and daty[s] > daty[wf] \
+                    and not dm.pokryto_protokolom(b.root, "R12", s, wf):
                 zv4.append(f"`{s.split('/')[-1]}` новее "
                            f"`{wf.split('/')[-1]}` (R12)")
 
