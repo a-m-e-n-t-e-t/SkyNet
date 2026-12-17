@@ -178,6 +178,7 @@ cas: null   # углеродистая сталь Ст3 (сплав) — еди�
 
 **Используется в частях/изделиях:**
 - `часть_minigun_m134_mounting` — крепёж
+- `часть_maxon_dcx_32l_stator_magnitostakan` — магнитный стакан статора maxon DCX (вариант: `st3-ferrito-perlitnyi`)
 
 ## Аналоги и заменители
 
