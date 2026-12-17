@@ -148,7 +148,7 @@ scaling_type: количественный
     url: 'https://www.forecastinternational.com/archive/disp_pdf.cfm?DACH_RECNO=534; https://www.globalsecurity.org/military/systems/ground/m1a2.htm; https://www.rtx.com/news/news-center/2024/01/24/rtxs-raytheon-business-awarded-154-million-to-deliver-commanders-independent-v; https://defence-blog.com/u-s-army-awards-raytheon-with-534m-contract-for-commanders-independent-thermal-viewer'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-15'
+  обновлено: '2026-12-17'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -195,6 +195,21 @@ graph TD
     n5["часть_raytheon_an_vlg8_flir_bronirovannyi_kozhuh"]
     izdelie_raytheon_an_vlg8_flir --> n5
 ```
+
+## Используемые технологии
+
+- [`goryachaya_shtampovka`](../технологии/goryachaya_shtampovka.md) — части: raytheon_an_vlg8_flir_bronirovannyi_kozhuh
+- [`pretsizionnoe_formovanie_ik_optiki`](../технологии/pretsizionnoe_formovanie_ik_optiki.md) — части: raytheon_an_vlg8_flir_ik_obektiv
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: raytheon_an_vlg8_flir_detektornyi_blok, raytheon_an_vlg8_flir_blok_elektroniki
+- [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: raytheon_an_vlg8_flir_privod_obzora
+
+## Используемые материалы
+
+- `7440-56-4` (форма: линзы ИК-диапазона) → [`7440-56-4`](../материалы/7440-56-4.md)
+- `fr4` (форма: платы блока) → [`fr4`](../материалы/fr4.md)
+- `fr4` (форма: платы обработки) → [`fr4`](../материалы/fr4.md)
+- `stal_st3` (форма: корпус редуктора и оси) → [`stal_st3`](../материалы/stal_st3.md)
+- `rha_steel` (форма: катаные бронелисты кожуха) → [`rha_steel`](../материалы/rha_steel.md)
 
 ## Принцип работы
 
@@ -248,3 +263,4 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375): свежесть против шаблона зоны после правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
+<!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» (4 BOM) и «Используемые материалы» (5 BOM); «Варианты реализации» уже был в карточке; front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->

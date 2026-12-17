@@ -213,7 +213,7 @@ scaling_type: количественный
     url: 'https://www.textronsystems.com/products/ground-robotic-vehicles-family-products; https://www.textronsystems.com/sites/default/files/_documents/Ripsaw%20M5_Feb26.pdf; https://en.wikipedia.org/wiki/Ripsaw_(vehicle)'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-14'
+  обновлено: '2026-12-17'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -245,6 +245,26 @@ scaling_type: количественный
 
 Материалы у частей — в front matter (v11.1, F62); промежуточных узлов нет.
 
+## Используемые технологии
+
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_korpus_ekzoskelet, tyazheloe_gusenichnoe_shassi_ripsaw_m5_silovaya_ustanovka
+- [`goryachaya_shtampovka`](../технологии/goryachaya_shtampovka.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_gusenichnye_telezhki
+- [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_korpus_ekzoskelet, tyazheloe_gusenichnoe_shassi_ripsaw_m5_toplivnaya_sistema, tyazheloe_gusenichnoe_shassi_ripsaw_m5_vspomogatelnye_sistemy
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_elektronika_upravleniya
+- [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_gusenichnye_telezhki
+- [`volochenie`](../технологии/volochenie.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_silovaya_ustanovka
+- [`zakalka_i_otpusk`](../технологии/zakalka_i_otpusk.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_gusenichnye_telezhki
+- [`zubofrezerovanie`](../технологии/zubofrezerovanie.md) — части: tyazheloe_gusenichnoe_shassi_ripsaw_m5_gusenichnye_telezhki, tyazheloe_gusenichnoe_shassi_ripsaw_m5_silovaya_ustanovka
+
+## Используемые материалы
+
+- `stal_st3` (форма: трубчатая рама и листовые элементы каркаса) → [`stal_st3`](../материалы/stal_st3.md)
+- `steel_track` (форма: траки двух гусеничных тележек) → [`steel_track`](../материалы/steel_track.md)
+- `cast_iron` (форма: блок цилиндров и картер дизеля V8) → [`cast_iron`](../материалы/cast_iron.md)
+- `al_6061-t6` (форма: топливные баки) → [`al_6061-t6`](../материалы/al_6061-t6.md)
+- `fr4` (форма: вычислительные и интерфейсные платы) → [`fr4`](../материалы/fr4.md)
+- `al_6061-t6` (форма: радиаторы, теплообменники, трубки) → [`al_6061-t6`](../материалы/al_6061-t6.md)
+
 ## Принцип работы
 
 Работа платформы — в свойствах её гусеничного движителя и дистанционного/автономного управления (см. front matter `дополнительные` и «Описание»); состав — серийная сборка производителя.
@@ -253,6 +273,10 @@ scaling_type: количественный
 
 - Параметры — паспортные данные производителя/публикаций; конфигурации модулей меняют нагрузку.
 - Точность соответствия канону модели SkyNet — в карточке-копии реализации (раздел «Ограничения» карточки-копии).
+
+## Варианты реализации
+
+- Линия Ripsaw M5: M5-M (боевая масса 10,5 т — конфигурация в карточке, база RCV-M) и M5-L (7,5 т — уже в «Описание»).
 
 ## Источники
 
@@ -305,3 +329,4 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375): свежесть против шаблона зоны после правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
+<!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» (8 BOM) и «Используемые материалы» (6 BOM) и «Варианты реализации» (M5-M — карточка; M5-L — уже в «Описание»); front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->
