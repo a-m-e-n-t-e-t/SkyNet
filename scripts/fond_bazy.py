@@ -1,3 +1,4 @@
+# 2026-12-17 (запрос владельца из «проблемы/нерешенные проблемы.md»: «кажется кас код ищется 2 раза и нигде не проверяется в едином трекере (некоторые вещества обязаны иметь кас)» — issue №3375): ВНЕСЕНО: (1) извлечение CAS сведено в единый хелпер _cas_fm — было продублировано в sobrat_dubli_cas и _cas_statistika (+ третий экземпляр добавил аудит дублей-заглушек) — F26 одно место логики; (2) НОВАЯ sobrat_veschestva_bez_cas — очередь веществ классов чистых веществ (KLASSY_MATERIALOV без смесей «сплав»/«композит» — KASSY_SMSEY) с cas null/без номера — раньше в трекере была только метрика cas-статистики, очереди обязанности не было; результат — в ст_б2 (значение + очередь), сводку (_bez_casa), детально; рендер — Трекер 1 (issue_trackers.py тем же коммитом). Соизменения тем же коммитом: issue_trackers.py, алгоритмы/00_единый_алгоритм.md (разделы 1.2 и 1.5), scripts/README.md, R12-комментарии ediny-treker.yml и nightly-registries.yml, волна равных дат (шаблоны/скрипты/воркфлоу/карточки).
 # 2026-12-17 (звено 2 «алгоритмы ↔ скрипты», волна С0 — замыкание после партии 2 «аудит дублей-заглушек», issue №3375): пересмотрен против правки алгоритмы/00_единый_алгоритм.md (аудит дублей-заглушек фонда Б2 — fond_bazy.py sobrat_dubli_zaglushek; ALIASES — baza.py; конвенция раздела 2.2 п. 3) — анализ: конвейеры и CLI этого скрипта от аудита дублей-заглушек не зависят — правки не требуются.
 # 2026-12-17 (остаточный долг записи 3 «проблемы/нерешенные проблемы.md» — партия 26, issue №3375): ВНЕСЁНО — аудит дублей-заглушек веществ встроен повторяющимся механизмом фонда Б2 (раз в цикл трекера): НОВАЯ sobrat_dubli_zaglushek(real) — сверка заглушек (STUB_STATUSES) с заполненными карточками по правилам партии 26 (CAS, H1-стем, формула включая гидраты «·», нормализованное имя/транслит, токен составного H1-стема; калибровка на живой базе: 64/357 — 0 дублей, регрессия mgb2/sic ловится, zro2 против смешанного состава 8ysz не ложится — остаток состава без цифр/«+»), результат — в ст_б2 (значение + очередь «дубли-заглушки веществ»), сводку (_dubley_zaglushek) и детально; рендер — Трекер 1 (issue_trackers.py, тем же коммитом). Соизменения тем же коммитом: issue_trackers.py (раздел аудита в Трекере 1 + сводка; правка устаревшей ссылки «ALIASES в sync_materials.py» → baza.py), алгоритмы/00_единый_алгоритм.md (раздел 1.5 — сборщик Б1–Б3; раздел 2.2 п. 3 — ALIASES в baza.py + повторяющийся аудит), scripts/README.md, R12-комментарии ediny-treker.yml и nightly-registries.yml (запускают issue_trackers.py/master_cycle.py — потребители).
 # 2026-12-16 (звено 2 «алгоритмы ↔ скрипты», волна С0 — равные даты после fix CI, issue №3375): пересмотрен против правки алгоритмы/00_единый_алгоритм.md (конвенция ссылок «§»→«раздел N.N» — стиль, содержание не затронуто) — анализ: конвейеры и CLI этого скрипта от стиля ссылок не зависят — правки не требуются.
@@ -144,7 +145,8 @@ from collections import Counter
 # ediny_treker.py звал этот сборщик 2 раза (дважды внутри
 # mcyc.sobrat_dannye: ediny_treker и build_12).
 from baza import Baza, heading_stem, kesh_sobralki  # noqa: F401 — единый скан базы (тип для подсказок; heading_stem — H1-стем карточки: правило аудита дублей-заглушек)
-from konstanty import PRICHINA_NEZAPOLNENIYA, STUB_STATUSES
+from konstanty import (KLASSY_MATERIALOV, PRICHINA_NEZAPOLNENIYA,  # noqa: F401 — KLASSY_MATERIALOV: классы чистых веществ для проверки обязанности CAS
+                       STUB_STATUSES)
 
 
 # ═══════════════════ хелперы карточек материалов ═══════════════════
@@ -642,18 +644,30 @@ def sobrat_null_dolg(real: list[dict]) -> dict:
     }
 
 
+def _cas_fm(fm: dict | None) -> str:
+    """Валидный CAS (N-N-N) из front matter карточки или "" — ЕДИНОЕ
+    место извлечения CAS фонда Б2 (запрос владельца 2026-12-17 из
+    «проблемы/нерешенные проблемы.md»: «каскод ищется 2 раза» —
+    извлечение было продублировано в sobrat_dubli_cas и _cas_statistika
+    (аудит дублей-заглушек добавил третье); F26 — одно место логики —
+    потребители ниже, включая sobrat_veschestva_bez_cas)."""
+    cas_s = str((fm or {}).get("cas") or "").strip().strip("'\"")
+    return cas_s if re.fullmatch(r"\d{2,7}-\d{2}-\d", cas_s) else ""
+
+
 def sobrat_dubli_cas(real: list[dict]) -> dict:
     """Дубли по CAS (запрос пользователя 2026-12-06): одна субстанция —
     одна карточка; cas валидного формата N-N-N (null/причина — не
     считается: без номера карточки не связываются). Перенесено из
-    issue_trackers.build_1 без изменения алгоритма.
+    issue_trackers.build_1 без изменения алгоритма; извлечение CAS —
+    хелпер _cas_fm (одно место логики — запрос владельца 2026-12-17).
 
     Возвращает {"dubli_cas": {cas: [стемы]}, "lishnih": N}.
     """
     po_cas: dict[str, list[str]] = {}
     for c in real:
-        cas_s = str(c["fm"].get("cas") or "").strip().strip("'\"")
-        if re.fullmatch(r"\d{2,7}-\d{2}-\d", cas_s):
+        cas_s = _cas_fm(c["fm"])
+        if cas_s:
             po_cas.setdefault(cas_s, []).append(c["path"].stem)
     dubli_cas = {cas: sorted(stems)
                  for cas, stems in po_cas.items() if len(stems) > 1}
@@ -719,10 +733,10 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
     stubs = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
     filled = [c for c in real if status_of(c["fm"]) not in STUB_STATUSES
               and status_of(c["fm"]) != ""]
-    po_cas: dict[str, list[str]] = {}
+    po_cas: dict[str, list[str]] = {}          # извлечение — _cas_fm (одно место)
     for c in filled:
-        cas_s = str((c["fm"] or {}).get("cas") or "").strip().strip("'\"")
-        if cas_re.fullmatch(cas_s):
+        cas_s = _cas_fm(c["fm"])
+        if cas_s:
             po_cas.setdefault(cas_s, []).append(c["path"].stem)
 
     dubli = []
@@ -732,8 +746,8 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
         # (1) CAS: стем заглушки — CAS-номер заполненной карточки
         if cas_re.fullmatch(st):
             hits += [(f"cas {st}", t) for t in po_cas.get(st, [])]
-        cas_fm = str((s["fm"] or {}).get("cas") or "").strip().strip("'\"")
-        if cas_re.fullmatch(cas_fm) and cas_fm != st:
+        cas_fm = _cas_fm(s["fm"])
+        if cas_fm and cas_fm != st:
             hits += [(f"cas {cas_fm}", t) for t in po_cas.get(cas_fm, [])]
         for c in filled:
             ct = c["path"].stem
@@ -791,6 +805,43 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
             "provereno_kartochek": len(filled)}
 
 
+# классы-смеси: CAS не нормируется (директива CAS 2026-12-06 — обоснование
+# живёт в комментарии поля); остальные классы KLASSY_MATERIALOV — чистые
+# вещества, обязанные нести номер либо причину
+KASSY_SMSEY = {"сплав", "композит"}
+
+
+def sobrat_veschestva_bez_cas(real: list[dict]) -> dict:
+    """Вещества, обязанные иметь CAS, без номера (запрос владельца
+    2026-12-17 из «проблемы/нерешенные проблемы.md»: «нигде не
+    проверяется в едином трекере (некоторые вещества обязаны иметь
+    кас)»): заполненные карточки (не заглушки) классов ЧИСТЫХ веществ —
+    все классы KLASSY_MATERIALOV, кроме смесей «сплав»/«композит» —
+    с cas null/без номера формата N-N-N. Закрытие очереди — номер CAS
+    веб-поиском либо причина-обоснование в комментарии поля (растворы
+    электролитов, товарные смеси, марки без номера — директива CAS
+    2026-12-06); извлечение CAS — хелпер _cas_fm (одно место логики).
+
+    Возвращает {"ochered": [(стем, класс)], "vsego": N,
+    "smesey_vne_proverki": M}.
+    """
+    ochered, smesi = [], 0
+    for c in real:
+        st = status_of(c["fm"])
+        if st in STUB_STATUSES or not st:
+            continue          # заглушки заполняются после карточек с данными
+        klass = str((c["fm"] or {}).get("класс") or "").strip()
+        if klass in KASSY_SMSEY:
+            smesi += 1        # смеси — вне проверки обязанности
+            continue
+        if not _cas_fm(c["fm"]):
+            ochered.append((c["path"].stem, klass or "—"))
+    ochered.sort(key=lambda par: (-KLASSY_MATERIALOV.index(par[1])
+                                  if par[1] in KLASSY_MATERIALOV else 99, par[0]))
+    return {"ochered": ochered, "vsego": len(ochered),
+            "smesey_vne_proverki": smesi}
+
+
 # ═══════════════════ сбор данных (стадии Б1–Б3) ═══════════════════
 
 def _cas_statistika(real: list[dict]) -> dict:
@@ -803,9 +854,7 @@ def _cas_statistika(real: list[dict]) -> dict:
     for c in real:
         if status_of(c["fm"]) in STUB_STATUSES or not status_of(c["fm"]):
             continue      # заглушки заполняются после карточек с данными
-        val = (c["fm"] or {}).get("cas")
-        cas_s = str(val or "").strip().strip("'\"")
-        if re.fullmatch(r"\d{2,7}-\d{2}-\d", cas_s):
+        if _cas_fm(c["fm"]):
             zap += 1
         else:
             # null (явный/пустой) и значение-причина — без номера
@@ -888,6 +937,7 @@ def sobrat_dannye(b: Baza) -> dict:
     nd = sobrat_null_dolg(real)
     dc = sobrat_dubli_cas(real)
     dz = sobrat_dubli_zaglushek(real)   # повторяющийся аудит дублей-заглушек (запись 3)
+    bvc = sobrat_veschestva_bez_cas(real)  # вещества без CAS — обязанность чистых классов
     cas_s = _cas_statistika(real)
     zaglushki = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
     # обратные ссылки на заглушки (приоритет заполнения — Трекер 1):
@@ -972,6 +1022,7 @@ def sobrat_dannye(b: Baza) -> dict:
     stroki_dubley_zaglushek = [
         f"`{st}` — " + "; ".join(f"{pravilo} → `{ct}`" for pravilo, ct in hits)
         for st, hits in dz["dubli"]]
+    stroki_bez_casa = [f"`{st}` ({kl})" for st, kl in bvc["ochered"]]
 
     # ── сборка стадий (формулировки — STADII_FUNDAMENTA в konstanty.py) ──
     st_b1 = {"значения": [("карточек стандартов", len(standardy)),
@@ -1001,6 +1052,9 @@ def sobrat_dannye(b: Baza) -> dict:
                             len(dc["dubli_cas"])),
                            ("дублей-заглушек веществ (аудит партий 25/26; "
                             "Трекер 1)", len(dz["dubli"])),
+                           ("веществ без CAS (классы чистых веществ; "
+                            "обязанность номера либо причина — запрос "
+                            "владельца 2026-12-17; Трекер 1)", bvc["vsego"]),
                            ("верификация: извлечено → верифицировано "
                             "(Трекер 1)", len(izvlecheny)),
                            ("причин-«нет данных» полей (долг поиска; "
@@ -1086,7 +1140,15 @@ def sobrat_dannye(b: Baza) -> dict:
                           "(прецеденты sic/mgb2, партии 25/26; Трекер 1; "
                           "остаточный долг записи 3 «нерешенные "
                           "проблемы.md» закрыт 2026-12-17)",
-                          stroki_dubley_zaglushek[:15])]}
+                          stroki_dubley_zaglushek[:15]),
+                         ("вещества без CAS — классы чистых веществ "
+                          "обязаны нести номер либо причину-обоснование "
+                          "(запрос владельца 2026-12-17: «некоторые "
+                          "вещества обязаны иметь кас»; смеси "
+                          "«сплав»/«композит» — вне проверки; закрытие — "
+                          "веб-поиск номера либо причина в комментарии "
+                          "поля — директива CAS 2026-12-06; Трекер 1)",
+                          stroki_bez_casa[:15])]}
     st_b3 = {"значения": [("карточек технологий", len(tehnologii))],
              "очереди": [("висячие ссылки на технологии (создать карточку "
                           "по единому алгоритму, раздел 3.3)",
@@ -1109,6 +1171,7 @@ def sobrat_dannye(b: Baza) -> dict:
         "_dubley_cas_grupp": len(dc["dubli_cas"]),
         "_dubley_cas_lishnih": dc["lishnih"],
         "_dubley_zaglushek": len(dz["dubli"]),
+        "_bez_casa": bvc["vsego"],
         "_visyachih_materialov": len(visyachie_mat),
         "_izvlecheny": len(izvlecheny),
         "_klass_prochee": len(klass_proch),
@@ -1128,6 +1191,7 @@ def sobrat_dannye(b: Baza) -> dict:
     return {"б1": st_b1, "б2": st_b2, "б3": st_b3,
             "детально": {"null_dolg": nd, "dubli_cas": dc,
                          "dubli_zaglushek": dz,
+                         "veschestva_bez_cas": bvc,
                          "cas_statistika": cas_s,
                          "стандарты": standardy, "группы": gruppy,
                          "материалы": real, "фант_материалы": fant,
