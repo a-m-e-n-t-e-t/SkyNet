@@ -61,6 +61,7 @@ id: group_boston_dynamics
 - [nmc_graphite](../материалы/nmc_graphite.md) — материал
 
 
+- [boston_dynamics_atlas](../изделия/boston_dynamics_atlas.md) — полностью электрический гуманоид Atlas
 > Список — только обратные ссылки. Сводные счётчики по группам ведёт CI в индексе
 > каталога, в карточке их нет.
 

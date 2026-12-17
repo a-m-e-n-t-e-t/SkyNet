@@ -162,6 +162,7 @@ NMC-катод обеспечивает интеркаляцию Li⁺ межд�
 - `часть_SkyNet-PowerBackpack_cells` — `часть_SkyNet-PowerBackpack_cells_ячейки` (доля 0.9907), `(агрегат)`
 - `часть_SkyNet-PowerBackpack_cells_ячейки` — `часть_SkyNet-PowerBackpack_cells_ячейки` (доля 1.0)
 
+- `часть_boston_dynamics_atlas_tors_battery` — NMC-ячейки аккумуляторного блока Atlas (вариант: `nmc_graphite-композиц`)
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.
 
 ## Аналоги и заменители
