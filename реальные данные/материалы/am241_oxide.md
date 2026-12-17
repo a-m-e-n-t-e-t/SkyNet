@@ -1,6 +1,6 @@
 ---
 id: material_am241_oxide
-cas: null   # оксид америция-241 (изотоп-специфичное соединение) — подтверждённого номера в доступных источниках нет
+cas: '12005-67-3'   # диоксид америция AmO₂ (вещество; изотоп-специфичного номера не существует): Wikipedia «Americium dioxide — CAS Number 12005-67-3»; NIST WebBook (C12005673); WebElements (CAS registry number 12005-67-3); guidechem SDS — 4 независимых источника (веб-поиск 2026-12-17); карточка изотоп-специфична (²⁴¹Am) — номер вещественный, помечено
 тип: материал
 класс: радиоизотоп
 химический_состав: '²⁴¹AmO₂ — диоксид америция-241: фаза флюоритового типа (cF12), изотоп ²⁴¹Am α-излучатель; период полураспада и удельная мощность — в «прочее» варианта'
@@ -204,6 +204,10 @@ DOE Isotope Program (США), освоенное капсулирование. �
 - DOE Office of Science, Isotope Program: восстановление серийного производства Am-241 в США
   после ~30-летнего перерыва — https://science.osti.gov/Isotope-Research-Development-and-Production/Science-Highlights/2025/5c
   и https://www.ornl.gov/ornl-isotope-facilities (проверено 2026-11-30)
+- Wikipedia — Americium dioxide (CAS Number 12005-67-3): https://en.wikipedia.org/wiki/Americium_dioxide (проверено 2026-12-17)
+- NIST WebBook — americium dioxide, CAS Registry Number 12005-67-3: https://webbook.nist.gov/cgi/formula?ID=C12005673 (проверено 2026-12-17)
+- WebElements — Americium dioxide, CAS registry number 12005-67-3 (AmO₂, чёрный кристаллический оксид): https://winter.group.shef.ac.uk/webelements/compounds/americium/americium_dioxide.html (проверено 2026-12-17)
+- guidechem — americium dioxide (CAS No. 12005-67-3) SDS: https://www.guidechem.com/msds/12005-67-3.html (проверено 2026-12-17 — поисковая выдача)
 
 ## План закрытия заглушек
 
