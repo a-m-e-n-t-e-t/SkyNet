@@ -1451,7 +1451,8 @@ def pravilo_shablon_skripty(root: pathlib.Path, izmenennye: set) -> list:
         if sh not in SHABLON_SKRIPTY:
             continue
         starye = [skr for skr in SHABLON_SKRIPTY[sh]
-                  if skr not in izmenennye]
+                  if skr not in izmenennye
+                  and not pokryto_protokolom(root, "R11", sh, skr)]
         if not starye:
             continue
         n.append(shablon_skripty_narushenie(root, sh, starye, daty))
@@ -1506,6 +1507,10 @@ def pravilo_skripty_vorkflou(root: pathlib.Path, izmenennye: set) -> list:
     zatryonutye: dict[str, list[str]] = {}
     for skr in sorted(izmenennye):
         for wf in sorted(upominaniya.get(skr, set()) - izmenennye):
+            # протоколы пересмотра (запись 19): пересмотр запуска без правок
+            # подтверждён реестром — задача не создаётся
+            if pokryto_protokolom(root, "R12", skr, wf):
+                continue
             zatryonutye.setdefault(wf, []).append(skr)
     return [vorkflou_narushenie(root, wf, skrs, daty)
             for wf, skrs in sorted(zatryonutye.items())]
@@ -1525,7 +1530,8 @@ def pravilo_svezhest_sostoyanie(root: pathlib.Path) -> list:
         if not d_sh:
             continue
         starye = [skr for skr in SHABLON_SKRIPTY[sh]
-                  if daty.get(skr, "") and daty[skr] < d_sh]
+                  if daty.get(skr, "") and daty[skr] < d_sh
+                  and not pokryto_protokolom(root, "R11", sh, skr)]
         if starye:
             n.append(shablon_skripty_narushenie(root, sh, starye, daty))
     # R12: скрипт → запускающие воркфлоу (обратная карта воркфлоу → скрипты)
@@ -1538,7 +1544,8 @@ def pravilo_svezhest_sostoyanie(root: pathlib.Path) -> list:
         if not d_wf:
             continue
         noveye = [skr for skr in sorted(skripty)
-                  if daty.get(skr, "") and daty[skr] > d_wf]
+                  if daty.get(skr, "") and daty[skr] > d_wf
+                  and not pokryto_protokolom(root, "R12", skr, wf)]
         if noveye:
             n.append(vorkflou_narushenie(root, wf, noveye, daty))
     return n
