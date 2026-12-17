@@ -1,3 +1,4 @@
+# 2026-12-17 (остаточный долг записи 3 «проблемы/нерешенные проблемы.md» — партия 26, issue №3375): ВНЕСЁНО — аудит дублей-заглушек веществ встроен повторяющимся механизмом фонда Б2 (раз в цикл трекера): НОВАЯ sobrat_dubli_zaglushek(real) — сверка заглушек (STUB_STATUSES) с заполненными карточками по правилам партии 26 (CAS, H1-стем, формула включая гидраты «·», нормализованное имя/транслит, токен составного H1-стема; калибровка на живой базе: 64/357 — 0 дублей, регрессия mgb2/sic ловится, zro2 против смешанного состава 8ysz не ложится — остаток состава без цифр/«+»), результат — в ст_б2 (значение + очередь «дубли-заглушки веществ»), сводку (_dubley_zaglushek) и детально; рендер — Трекер 1 (issue_trackers.py, тем же коммитом). Соизменения тем же коммитом: issue_trackers.py (раздел аудита в Трекере 1 + сводка; правка устаревшей ссылки «ALIASES в sync_materials.py» → baza.py), алгоритмы/00_единый_алгоритм.md (раздел 1.5 — сборщик Б1–Б3; раздел 2.2 п. 3 — ALIASES в baza.py + повторяющийся аудит), scripts/README.md, R12-комментарии ediny-treker.yml и nightly-registries.yml (запускают issue_trackers.py/master_cycle.py — потребители).
 # 2026-12-16 (звено 2 «алгоритмы ↔ скрипты», волна С0 — равные даты после fix CI, issue №3375): пересмотрен против правки алгоритмы/00_единый_алгоритм.md (конвенция ссылок «§»→«раздел N.N» — стиль, содержание не затронуто) — анализ: конвейеры и CLI этого скрипта от стиля ссылок не зависят — правки не требуются.
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
@@ -141,7 +142,7 @@ from collections import Counter
 # кэшируется декоратором baza.kesh_sobralki — один прогон
 # ediny_treker.py звал этот сборщик 2 раза (дважды внутри
 # mcyc.sobrat_dannye: ediny_treker и build_12).
-from baza import Baza, kesh_sobralki  # noqa: F401 — единый скан базы (тип для подсказок)
+from baza import Baza, heading_stem, kesh_sobralki  # noqa: F401 — единый скан базы (тип для подсказок; heading_stem — H1-стем карточки: правило аудита дублей-заглушек)
 from konstanty import PRICHINA_NEZAPOLNENIYA, STUB_STATUSES
 
 
@@ -659,6 +660,136 @@ def sobrat_dubli_cas(real: list[dict]) -> dict:
     return {"dubli_cas": dubli_cas, "lishnih": lishnih}
 
 
+# ── аудит дублей-заглушек веществ (остаточный долг записи 3
+#    «проблемы/нерешенные проблемы.md», партия 26 2026-12-17):
+#    нормализация для сравнения со стемом — одно место логики, F26 ──
+
+_UDOBLIT_ZAGLUSHKI = str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789")
+TRANSLIT_STEMOV = {
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e",
+    "ж": "zh", "з": "z", "и": "i", "й": "y", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u",
+    "ф": "f", "х": "h", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "shch",
+    "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "yu", "я": "ya",
+}
+
+
+def _norm_imeni(s: str) -> str:
+    """Нормализация имени/формулы к стему: нижний регистр, подстрочные
+    индексы → цифры, разделители → «_», посторонние символы (кроме «·»
+    гидратов) убираются, края без «_»."""
+    s = str(s).strip().lower().translate(_UDOBLIT_ZAGLUSHKI)
+    s = re.sub(r"[\s-]+", "_", s)
+    s = re.sub(r"[^\w·]", "", s)
+    return s.strip("_")
+
+
+def _translit_imeni(s: str) -> str:
+    """Транслит кириллического имени по конвенции стемов базы
+    (ж→zh, х→h, ц→ts, ч→ch, ш→sh, щ→shch; мягкий/твёрдый знак — пусто)."""
+    return "".join(TRANSLIT_STEMOV.get(ch, ch) for ch in str(s).lower())
+
+
+def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
+    """Аудит дублей-заглушек веществ (остаточный долг записи 3
+    «проблемы/нерешенные проблемы.md» — партия 26 2026-12-17; встроен
+    повторяющимся механизмом фонда Б2 — прогон с каждым пересозданием
+    трекера/реестров): заглушка (статус STUB_STATUSES) сверяется с
+    заполненными карточками по правилам партии 26 — (1) CAS: стем
+    заглушки — номер CAS заполненной карточки; (2) H1-стем: публичное
+    имя заголовка; (3) формула: первый токен «химический_состав» —
+    остаток состава чисто описательный (без цифр/«+» — иначе это
+    смешанный состав: ZrO₂ + 8Y₂O₃ ≠ ZrO₂), гидраты «·» — безводной
+    частью; (4) нормализованное имя/транслит: поле «названия» и токены
+    H1; (5) токен составного H1-стема («mgb2_sverhprovodnik» → mgb2).
+    Найденный дубль — КАНДИДАТ: закрытие — алиас baza.ALIASES +
+    удаление заглушки (прецеденты sic → 409-21-2, mgb2 →
+    12007-25-9, партии 25/26) — решением сессии (граница
+    автоматизации 1.4: скрипт собирает факт, сессия проверяет).
+
+    Калибровка (2026-12-17): 64 заглушки × 357 заполненных — 0
+    дублей (партия 26: прочие 64 — истинные пробелы); регрессия —
+    симуляция mgb2/sic ловится, zro2 против 8ysz не ловится.
+
+    Возвращает {"dubli": [(стем, [(правило, стем-карточки), …])],
+    "provereno_zaglushek": N, "provereno_kartochek": M}.
+    """
+    cas_re = re.compile(r"\d{2,7}-\d{2}-\d")
+    stubs = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
+    filled = [c for c in real if status_of(c["fm"]) not in STUB_STATUSES
+              and status_of(c["fm"]) != ""]
+    po_cas: dict[str, list[str]] = {}
+    for c in filled:
+        cas_s = str((c["fm"] or {}).get("cas") or "").strip().strip("'\"")
+        if cas_re.fullmatch(cas_s):
+            po_cas.setdefault(cas_s, []).append(c["path"].stem)
+
+    dubli = []
+    for s in stubs:
+        st = s["path"].stem
+        hits: list[tuple[str, str]] = []
+        # (1) CAS: стем заглушки — CAS-номер заполненной карточки
+        if cas_re.fullmatch(st):
+            hits += [(f"cas {st}", t) for t in po_cas.get(st, [])]
+        cas_fm = str((s["fm"] or {}).get("cas") or "").strip().strip("'\"")
+        if cas_re.fullmatch(cas_fm) and cas_fm != st:
+            hits += [(f"cas {cas_fm}", t) for t in po_cas.get(cas_fm, [])]
+        for c in filled:
+            ct = c["path"].stem
+            if ct == st or any(t == ct for _, t in hits):
+                continue
+            # (2) H1-стем: публичное имя заголовка
+            h1 = heading_stem(c.get("text") or "")
+            if h1 == st:
+                hits.append((f"H1-стем «{h1}»", ct))
+                continue
+            # (3) формула: первый токен состава; остаток — чисто
+            #     описательный, иначе смешанный состав (8ysz ≠ ZrO₂);
+            #     гидраты — и целиком, и безводной частью
+            sostav = str((c["fm"] or {}).get("химический_состав") or "").strip()
+            if sostav:
+                f_tok = re.split(r"[\s(,;]+", sostav)[0]
+                rest = sostav[len(f_tok):].strip()
+                rest_chist = not re.search(r"[0-9₀-₉+]", rest)
+                f_n = _norm_imeni(f_tok)
+                f_bez_gidrata = f_n.split("·", 1)[0]
+                if _norm_imeni(sostav) == st or (rest_chist and st in (f_n, f_bez_gidrata)):
+                    hits.append((f"формула «{f_tok}»", ct))
+                    continue
+            # (4) нормализованное имя/транслит: «названия» + токены H1
+            imena = [str(v) for v in ((c["fm"] or {}).get("названия") or [])]
+            m_h1 = re.search(r"^# (.+)$", c.get("text") or "", re.M)
+            if m_h1:
+                imena.append(m_h1.group(1))
+            najdeno_imya = False
+            for im in imena:
+                if _translit_imeni(_norm_imeni(im)) == st \
+                        or _translit_imeni(str(im).lower()) == st:
+                    hits.append((f"транслит «{str(im)[:40]}»", ct))
+                    najdeno_imya = True
+                    break
+                for tok in re.split(r"[\s,()/–-]+", str(im)):
+                    if _norm_imeni(tok) == st:
+                        hits.append((f"имя «{tok}»", ct))
+                        najdeno_imya = True
+                        break
+                if najdeno_imya:
+                    break
+            if najdeno_imya:
+                continue
+            # (5) токен составного H1-стема (короткие 1-символьные стемы
+            #     не сверяются — «w»/«si» совпадают с единицами формул)
+            if h1 and len(st) >= 2 and st in re.split(r"[_\-]+", h1):
+                hits.append((f"токен H1-стема «{h1}»", ct))
+        if hits:
+            useen: set[tuple[str, str]] = set()
+            uniq = [h for h in hits if not (h in useen or useen.add(h))]
+            dubli.append((st, uniq))
+    return {"dubli": dubli,
+            "provereno_zaglushek": len(stubs),
+            "provereno_kartochek": len(filled)}
+
+
 # ═══════════════════ сбор данных (стадии Б1–Б3) ═══════════════════
 
 def _cas_statistika(real: list[dict]) -> dict:
@@ -755,6 +886,7 @@ def sobrat_dannye(b: Baza) -> dict:
     real = b.zone("реальные данные/материалы")
     nd = sobrat_null_dolg(real)
     dc = sobrat_dubli_cas(real)
+    dz = sobrat_dubli_zaglushek(real)   # повторяющийся аудит дублей-заглушек (запись 3)
     cas_s = _cas_statistika(real)
     zaglushki = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
     # обратные ссылки на заглушки (приоритет заполнения — Трекер 1):
@@ -836,6 +968,9 @@ def sobrat_dannye(b: Baza) -> dict:
         f"CAS `{cas}` — {len(stems)} карточки: " + ", ".join(f"`{s}`" for s in stems)
         for cas, stems in sorted(dc["dubli_cas"].items(),
                                  key=lambda kv: (-len(kv[1]), kv[0]))]
+    stroki_dubley_zaglushek = [
+        f"`{st}` — " + "; ".join(f"{pravilo} → `{ct}`" for pravilo, ct in hits)
+        for st, hits in dz["dubli"]]
 
     # ── сборка стадий (формулировки — STADII_FUNDAMENTA в konstanty.py) ──
     st_b1 = {"значения": [("карточек стандартов", len(standardy)),
@@ -863,6 +998,8 @@ def sobrat_dannye(b: Baza) -> dict:
                             f"{len(nd['karty_null'])} карточек"),
                            ("дублей по CAS (лишних карточек)",
                             len(dc["dubli_cas"])),
+                           ("дублей-заглушек веществ (аудит партий 25/26; "
+                            "Трекер 1)", len(dz["dubli"])),
                            ("верификация: извлечено → верифицировано "
                             "(Трекер 1)", len(izvlecheny)),
                            ("причин-«нет данных» полей (долг поиска; "
@@ -939,7 +1076,16 @@ def sobrat_dannye(b: Baza) -> dict:
                           stroki_izd_gab[:15]),
                          ("дубли по CAS — слить в одну карточку, фоновая "
                           "партиями (Трекер 1; запрос 2026-12-06)",
-                          stroki_dubley[:15])]}
+                          stroki_dubley[:15]),
+                         ("дубли-заглушки веществ — заглушка совпадает с "
+                          "заполненной карточкой по правилам партии 26 (CAS, "
+                          "H1-стем, формула включая гидраты, имя/транслит, "
+                          "токен составного H1-стема); закрытие — алиас "
+                          "ALIASES scripts/baza.py + удаление заглушки "
+                          "(прецеденты sic/mgb2, партии 25/26; Трекер 1; "
+                          "остаточный долг записи 3 «нерешенные "
+                          "проблемы.md» закрыт 2026-12-17)",
+                          stroki_dubley_zaglushek[:15])]}
     st_b3 = {"значения": [("карточек технологий", len(tehnologii))],
              "очереди": [("висячие ссылки на технологии (создать карточку "
                           "по единому алгоритму, раздел 3.3)",
@@ -961,6 +1107,7 @@ def sobrat_dannye(b: Baza) -> dict:
         "_null_dolg_kartochek": len(nd["karty_null"]),
         "_dubley_cas_grupp": len(dc["dubli_cas"]),
         "_dubley_cas_lishnih": dc["lishnih"],
+        "_dubley_zaglushek": len(dz["dubli"]),
         "_visyachih_materialov": len(visyachie_mat),
         "_izvlecheny": len(izvlecheny),
         "_klass_prochee": len(klass_proch),
@@ -979,6 +1126,7 @@ def sobrat_dannye(b: Baza) -> dict:
     }
     return {"б1": st_b1, "б2": st_b2, "б3": st_b3,
             "детально": {"null_dolg": nd, "dubli_cas": dc,
+                         "dubli_zaglushek": dz,
                          "cas_statistika": cas_s,
                          "стандарты": standardy, "группы": gruppy,
                          "материалы": real, "фант_материалы": fant,
