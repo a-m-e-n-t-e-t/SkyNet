@@ -1,6 +1,6 @@
 ---
 id: material_ciir
-cas: '68081-82-3'   # хлорбутилкаучук: Exxon-сниппет (UL Prospector/Exxon™ Chlorobutyl 1066): «registered in the Toxic Substance Control Act Inventory under CAS number 68081-82-3» — заявление производителя; РАСХОЖДЕНИЕ поисковых выдач помечено: lookchem/chemicalbook — 75214-07-2, jtc-corporation SDS — 68441-53-2 — реестры расходятся, выбран номер регистрации производителя (TSCA); долг унификации реестра следующей партией
+cas: '68081-82-3'   # хлорбутилкаучук — унификация реестра закрыта 2026-12-17 (партия аудита комментариев): авторитетный EPA Substance Registry Services — «1,3-Butadiene, 2-methyl-, polymer with 2-methyl-1-propene, chlorinated — CAS 68081-82-3, (C5H8.C4H8)x» (это и есть CIIR: сополимер изопрен+изобутилен, хлорированный); producer SDS: Reliance-Sibur (Impramer CIIR: CAS 68081-82-3, EC 614-265-0, REACH), HB Chemical («Chlorinated isoprene-isobutylene copolymer, CAS 68081-82-3»), Cenway (CIIR 1301); плюс исходный Exxon TSCA-сниппет. Конкурирующие номера — НЕ CIIR: 68441-53-2 по EPA TSCA — «1,3-Butadiene, homopolymer, oxidized» (окисленный полибутадиен — SDS jtc-corporation ошибочен); 75214-07-2 — только каталожная выдача lookchem/chemicalbook/chemnet без реестровой поддержки
 названия: ['хлорбутилкаучук', 'хлорированный бутилкаучук', 'Chlorobutyl rubber', 'CIIR', 'chlorinated butyl rubber', 'хлорбутил']   # синонимы ТОГО ЖЕ вещества; НЕ заменители (это «альтернативы»)
 тип: материал
 класс: полимер
@@ -126,15 +126,21 @@ CIIR — хлорпроизводное бутилкаучука (карточк
 - eureka.patsnap — Chlorobutyl Rubber For Chemical Processing (стойкость к широкому спектру химикатов — качественно): https://eureka.patsnap.com/materials/chlorobutyl-rubber-chemical (проверено 2026-12-17 — поисковая выдача)
 - Sheng Z. et al., PMC6265877 (2018) — Preparation and Properties Analysis of CIIR (энергопоглощение CIIR-композитов): https://pmc.ncbi.nlm.nih.gov/articles/PMC6265877 (проверено 2026-12-17 — поисковая выдача)
 - qcvialz/better-silicone — Bromobutyl vs Chlorobutyl (хлор инертнее — стабильность хранения выше; бром — реактивнее): https://www.better-silicone.com/Chlorinated-butyl-rubber-and-brominated-butyl-rubber-stopper-id548254.html (проверено 2026-12-17 — поисковая выдача)
-- lookchem — Chlorobutyl rubber, CAS 75214-07-2 (расхождение реестров помечено в front matter): https://www.lookchem.com/casno75214-07-2.html (проверено 2026-12-17 — поисковая выдача)
-- jtc-corporation — Chlorobutyl Rubber MSDS (CAS 68441-53-2 — расхождение реестров помечено): https://www.jtc-corporation.com/knowledge/information/chlorobutyl-rubber-ciir-msds.html (проверено 2026-12-17 — поисковая выдача)
+- lookchem — Chlorobutyl rubber, CAS 75214-07-2 (номер каталожной выдачи без реестровой поддержки — помечено в front matter): https://www.lookchem.com/casno75214-07-2.html (проверено 2026-12-17 — поисковая выдача)
+- jtc-corporation — Chlorobutyl Rubber MSDS (CAS 68441-53-2 — ошибочный: 68441-53-2 по EPA TSCA — окисленный полибутадиен, не CIIR; помечено в front matter): https://www.jtc-corporation.com/knowledge/information/chlorobutyl-rubber-ciir-msds.html (проверено 2026-12-17 — поисковая выдача)
+- EPA Substance Registry Services — 1,3-Butadiene, 2-methyl-, polymer with 2-methyl-1-propene, chlorinated, CAS 68081-82-3, формула (C5H8·C4H8)x (авторитетное описание CIIR — унификация 2026-12-17): https://cdxapps.epa.gov/oms-substance-registry-services/substance-details/390112 (проверено 2026-12-17)
+- EPA TSCA Inventory, polymers — 68441-53-2 = «1,3-Butadiene, homopolymer, oxidized» (конкурирующий номер — иное вещество): https://www.epa.gov/sites/default/files/2015-05/documents/polymers.pdf (проверено 2026-12-17)
+- Reliance-Sibur — SDS Impramer CIIR (CAS No. 68081-82-3, EC No. 614-265-0, REACH-регистрация): https://www.reliancesibur.com/pdf/RSEPL_SDS_HIIR_Impramer_CIIR.pdf (проверено 2026-12-17)
+- HB Chemical — SDS Chlorobutyl CIIR («Chlorinated isoprene-isobutylene copolymer», CAS 68081-82-3): https://www.hbchemical.com/wp-content/uploads/2023/08/Chlorobutyl-CIIR-Safety-Data.pdf (проверено 2026-12-17)
+- Cenway Materials — SDS Chlorobutyl Rubber CIIR 1301, CAS#68081-82-3: https://www.cenwaymaterials.com/en/documents-8.html (проверено 2026-12-17)
 
 ## Чек-лист заполнения
 
 - [x] класс: полимер (галогенированный бутилкаучук).
-- [x] cas: '68081-82-3' (Exxon TSCA — производитель); расхождение реестров (75214-07-2 / 68441-53-2) помечено — долг унификации.
+- [x] cas: '68081-82-3' — унификация реестра закрыта 2026-12-17: EPA SRS (хлорированный сополимер изопрен+изобутилен) + 3 независимых SDS производителей (Reliance-Sibur/HB Chemical/Cenway) + Exxon TSCA; 68441-53-2 — окисленный полибутадиен (EPA TSCA, SDS jtc ошибочен), 75214-07-2 — каталожная выдача без реестровой поддержки.
 - [x] структурные_варианты: аморфный вулканизат; ровно один «основной: да» (F5).
 - [x] свойства: числа с источниками (eureka — tensile/Shore A; vanderbilt/lookpolymers — Mooney); содержание хлора и часть номиналов — честные долги поиска.
 - [x] химстойкость: оценки семейства бутилов (карточка iir — Rahco), помечено.
 - [x] альтернативы: зеркальный набор от iir.
 - [x] метаданные.статус: пустой_шаблон → извлечено.
+<!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
