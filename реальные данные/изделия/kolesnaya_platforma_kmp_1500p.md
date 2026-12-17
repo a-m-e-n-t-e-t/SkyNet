@@ -129,7 +129,7 @@ scaling_type: количественный
     url: 'https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive; https://www.originofbots.com/robot/kuka-kmp-1500p-by-kuka-details-specifications-rating; https://www.synaos.com/en/partners/mobile-robot-finder/kuka-kmp-1500p; https://www.nord-modules.com/kuka-kmp-1500p'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-15'
+  обновлено: '2026-12-17'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -173,6 +173,22 @@ graph TD
     n4["часть_kolesnaya_platforma_kmp_1500p_elektronika_navigatsii_i_bezopasnosti"]
     izdelie_kolesnaya_platforma_kmp_1500p --> n4
 ```
+
+## Используемые технологии
+
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: kolesnaya_platforma_kmp_1500p_rama_platforma_s_podemnym_mekhanizmom
+- [`goryachaya_shtampovka`](../технологии/goryachaya_shtampovka.md) — части: kolesnaya_platforma_kmp_1500p_privodnoi_kolesnyi_blok
+- [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: kolesnaya_platforma_kmp_1500p_rama_platforma_s_podemnym_mekhanizmom
+- [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: kolesnaya_platforma_kmp_1500p_elektronika_navigatsii_i_bezopasnosti
+- [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: kolesnaya_platforma_kmp_1500p_privodnoi_kolesnyi_blok
+
+## Используемые материалы
+
+- `stal_st3` (форма: рама, настил и подъёмник) → [`stal_st3`](../материалы/stal_st3.md)
+- `stal_st3` (форма: мотор-колёса и шины) → [`stal_st3`](../материалы/stal_st3.md)
+- `nmc_graphite` (форма: элементы Li-ion батареи) → [`nmc_graphite`](../материалы/nmc_graphite.md)
+- `fr4` (форма: платы и корпуса сканеров) → [`fr4`](../материалы/fr4.md)
+
 ## Принцип работы
 
 Работа платформы — в свойствах её движителя и автономной навигации (см. front matter `дополнительные` и «Описание»); состав — серийная сборка производителя.
@@ -182,12 +198,18 @@ graph TD
 - Параметры — паспортные данные производителя/публикаций; расхождение массы по листингам (260/290 кг) отражено в front matter.
 - Точность соответствия канону модели SkyNet — в карточке-копии реализации (раздел «Ограничения» карточки-копии).
 
+## Варианты реализации
+
+- KMP 1500 — базовая модель серии (брошюра KUKA KMP 1500 — новый источник в «Источниках»); KMP 1500P — версия в карточке.
+- Сменные топ-модули производственной конфигурации (Nord Modules — уже в «Источниках»).
+
 ## Источники
 
 - KUKA — KMP 1500P: safe AMR platform, load capacity 1.5 t (полезная нагрузка 1,5 т; дифференциальный привод): https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive (проверено 2026-12-13)
 - Originofbots — KUKA KMP 1500P — габариты 1300×900×263 мм; масса 260 кг; колёсная мобильность: https://www.originofbots.com/robot/kuka-kmp-1500p-by-kuka-details-specifications-rating (проверено 2026-12-13)
 - SYNAOS — KUKA KMP 1500P — масса 290 кг; двунаправленное движение: https://www.synaos.com/en/partners/mobile-robot-finder/kuka-kmp-1500p (проверено 2026-12-13)
 - Nord Modules — Top modules for the KMP 1500P — payload 1500 кг: https://www.nord-modules.com/kuka-kmp-1500p (проверено 2026-12-13)
+- KUKA — брошюра KMP 1500 (базовая модель серии): https://flex-lineautomation.com/wp-content/uploads/2022/09/KUKA-KMP-1500-Brochure.pdf (проверено 2026-12-17)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
@@ -209,3 +231,4 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375): свежесть против шаблона зоны после правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
+<!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» и «Используемые материалы» (из BOM front matter — технологии_частей/материалы_частей, ссылки резолвятся) и «Варианты реализации» (KMP 1500 — брошюра KUKA, источник добавлен; топ-модули Nord Modules — уже в «Источниках»); front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->
