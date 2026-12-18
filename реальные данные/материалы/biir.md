@@ -61,15 +61,16 @@ cas: '68441-14-5'   # бромбутилкаучук: Reliance-Sibur SDS (Bromob
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9   # серийный синтетический каучук (шины, фарма)
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
     разбор: 'заполнение заглушки (С0/Трекер 7 §4, партия 24) по веб-поиску'
     url: 'https://www.vanderbiltchemicals.com/products/07487-e-bromobutyl-2255-eva/rubber-polymers-exxon-butyl-polymers-and-halogenated-butyl-rubber-biir-ciir'
-    проверено: '2026-12-17'
+    сверка: '2026-12-18 — второй независимый источник: Jya Ching «BIIR (Bromobutyl Rubber)» (https://www.jyaching.com.tw/en/product_description.php?pno=207: низкая газопроницаемость, Tg как у обычного бутила, широта вулканизации); техпаспорт BIIR-232 (https://nizhyug.com/wp-content/uploads/2022/02/BIIR-232.pdf: бромирование ≥ 1.5 мол.%); качественные свойства семейства бутилов («properties similar to butyl rubber» — vanderbilt) подтверждены; ρ 920 и µ 0.49 — оценки семейства (помечены в полях), числового отклонения второй источник не даёт'
+    проверено: '2026-12-18'
   создано: '2026-12-17'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-18'
 ---
 
 # BIIR — бромбутилкаучук (бромированный бутил)
@@ -126,6 +127,8 @@ BIIR — бромпроизводное бутилкаучука (карточк
 - ivpacks — Vial Stoppers (бром реактивнее хлора; стабилизатор — соевое масло ~1,3 %): https://ivpacks.com/wordpress/index.php/2018/01/07/vial-stoppers-bromobutyl-rubber-vs-chlorobutyl-rubber/ (проверено 2026-12-17 — поисковая выдача)
 - westpharma — Bromobutyl versus Chlorobutyl Formulations (различия в профилях экстрактируемых веществ — курационные/стабилизационные): https://www.westpharma.com/pt-pt/blog/2019/june/bromobutyl-versus-chlorobutyl-rubber-formulations (проверено 2026-12-17 — поисковая выдача)
 - eureka.patsnap — Halobutyl Rubber High Temperature Performance (доминирование во внутренних слоях шин): https://eureka.patsnap.com/materials/halobutyl-rubber-high-temp (проверено 2026-12-17 — поисковая выдача)
+- Jya Ching «BIIR» — сверка вторым источником: низкая газопроницаемость, Tg как у бутила, широта вулканизации (проверено 2026-12-18)
+- Техпаспорт BIIR-232 (Nizhyug) — сверка: бромирование ≥ 1,5 мол.% (проверено 2026-12-18)
 
 ## Чек-лист заполнения
 
