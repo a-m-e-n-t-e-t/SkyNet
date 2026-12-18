@@ -131,14 +131,15 @@ id: izdelie_mit_mini_cheetah_qdd_aktuator
 scaling_type: количественный
 соединители: []
 основные:
-  масса_kg: null
-  габариты_mm: null
+  масса_kg: 0.48
+  габариты_mm:
+    l: 96
+    w: 96
+    h: 40
   выработка_энергии_W: 0
   выработка_тепла_W: null
 наследуемые: {}
 дополнительные:
-  масса_причина: 'не заполняется по причине: масса оригинального актуатора Mini Cheetah не подтверждена открытой публикацией (0.95 кг в треде ODrive — масса актуатора-реплики той же схемы, не оригинала MIT) — долг поиска'
-  габариты_причина: 'не заполняется по причине: габариты оригинального актуатора не публикуются в открытых источниках — долг поиска'
   тепловыделение_причина: 'не заполняется по причине: тепловыделение не оценивается без подтверждённого потребления и массы — долг поиска'
   пиковый_момент_Нм: 17
   передаточное_число: 6
@@ -154,10 +155,10 @@ scaling_type: количественный
   ии_перепроектирован: нет
   источник:
     тип: web_search
-    url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776
-    дата: '2026-12-17'
+    url: https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots; https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776; https://dspace.mit.edu/entities/publication/b85069e2-f1cd-470e-a92a-9bf0dadfa7ee; https://modernrobotics.ru/en/lessons/6-5-apparatnaya-chast.html
+    дата: '2026-12-18'
   создано: '2026-12-17'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-18'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
@@ -213,7 +214,8 @@ MIT Mini Cheetah QDD-актуатор — приводной модуль чет
 
 - Humanoid Guide — Quasi-Direct-Drive Actuators (аутраннер hobby-класса, планетарный 6:1, пик 17 Н·м на модуль, 12 идентичных модулей, оценка момента по току) — https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots (проверено 2026-12-17)
 - ODrive Projects — High-torque actuator for legged robots (схема QDD MIT Cheetah; реплика: 0.95 кг, 6:1, Multistar 9235-100KV) — https://discourse.odriverobotics.com/t/high-torque-actuator-for-legged-robots/776 (проверено 2026-12-17)
-- MIT DSpace — B. Katz, «A low cost modular actuator for dynamic robots» (2018) — разработка модульного актуатора Mini Cheetah — https://dspace.mit.edu/entities/publication/b85069e2-f1cd-470e-a92a-9bf0dadfa7ee (проверено 2026-12-17)
+- MIT DSpace — B. Katz, «A low cost modular actuator for dynamic robots» (2018; таблица 2.2: масса модуля 480 г, Ø96 мм × 40 мм осевой) — https://dspace.mit.edu/entities/publication/b85069e2-f1cd-470e-a92a-9bf0dadfa7ee (проверено 2026-12-18)
+- Modern Robotics — 6.5 Humanoid hardware (актуатор Mini Cheetah весит 480 г; 17 Н·м пик / 6.9 Н·м непрерывно) — https://modernrobotics.ru/en/lessons/6-5-apparatnaya-chast.html (проверено 2026-12-18)
 - Доли массы частей — оценка по классу конструкции QDD (аутраннер + планетарный + опора); полнота состава — не_проверено (причина — в front matter)
 
 ## Декомпозиция
