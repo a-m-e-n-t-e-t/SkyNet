@@ -3622,7 +3622,7 @@ def build_12(b: Baza) -> str:
     parts.append("|---|---|---|---:|")
     for st in d["стадии"]:
         metriki = "; ".join(f"{k}: {v}" for k, v in st["значения"])
-        v_ocheredi = sum(len(o) for _, o in st["очереди"])
+        v_ocheredi = sum(q[2] for q in st["очереди"])
         parts.append(f"| **{st['id']}** {st['стадия']} | {st['шаг']} | "
                      f"{metriki} | {v_ocheredi} |")
     parts.append("")
@@ -3661,16 +3661,16 @@ def build_12(b: Baza) -> str:
     else:
         nomer = 1
         for st in d["стадии"]:
-            if not any(o for _, o in st["очереди"]):
+            if not any(q[2] for q in st["очереди"]):
                 continue
             nomer += 1
             parts.append(f"## {nomer}. Очередь {st['id']} — {st['стадия']}\n")
             parts.append(f"Шаг: «{st['шаг']}». Алгоритмы стадии: "
                          + ", ".join(f"`{a}`" for a in st["алгоритмы"]) + ".\n")
-            for zagolovok_ocheredi, ochered in st["очереди"]:
-                if not ochered:
+            for zagolovok_ocheredi, ochered, vsego in st["очереди"]:
+                if not vsego:
                     continue
-                parts.append(f"### {zagolovok_ocheredi} ({len(ochered)})\n")
+                parts.append(f"### {zagolovok_ocheredi} ({vsego} всего)\n")
                 parts.append("\n".join(clip([f"- {x}" for x in ochered],
                                             25, "позиций")))
                 parts.append("")

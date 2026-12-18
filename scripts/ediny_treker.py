@@ -276,7 +276,7 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
         if len(st["значения"]) > 4:
             metr += "; …"
         ch.append(f"| **{st['id']}** {st['стадия']} | {st['шаг']} | "
-                  f"{metr} | {sum(len(o[1]) for o in st['очереди'])} |")
+                  f"{metr} | {sum(o[2] for o in st['очереди'])} |")
     ch += [
         "",
         "## 2. Разделы 0–12 (бывшие трекеры): сводки и размеры очередей",
