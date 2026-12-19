@@ -157,6 +157,7 @@ from konstanty import (  # noqa: E402 — каноническая карта з
     PRICHINA_NEZAPOLNENIYA,
     SHABLONY_SOOTVETSTVIYA,
     STUB_STATUSES,
+    TIPY_UZLOV,
     TOP,
     ZONY,
 )
@@ -200,7 +201,9 @@ SSYLKA_SPISKA = None
 # зоны базы знаний (ZONY) и карта «зона → шаблон» (SHABLONY_SOOTVETSTVIYA)
 # — konstanty.py (унификация: раньше были копиями в двух скриптах)
 
-TIPY_UZLOV = {"изделие", "часть", "сборка"}   # узлы иерархии BOM
+# TIPY_UZLOV — konstanty.py (улучшение 34, фаза 1: baza.konflikty_struktury
+# импортирует ту же константу; from-import выше биндит имя — it.TIPY_UZLOV
+# у потребителей работает как прежде)
 # STUB_STATUSES — konstanty.py (единый источник; было: локальная копия здесь)
 # ─────────────────────────── форматирование ───────────────────────────
 # ── хелперы карточек материалов + null-долг + дубли CAS — перенесены в
@@ -333,24 +336,21 @@ def build_0(b: Baza) -> str:
                  "дубликаты id, рассинхрон иерархии, повреждённые карточки")
     parts = [shapka(0, "konflikty", zagolovok, PRAVILA)]
 
+    # ── §1–§3: сбор — единое место baza.Baza.konflikty_struktury
+    # (улучшение 34, фаза 1 — запись владельца 2026-12-19: С0-гейт
+    # реестра единого цикла получает ту же очередь; правило 9.1
+    # правил коммитов — одно место логики, рендер здесь) ──
+    konf = b.konflikty_struktury()
+
     # ── 0.1 повреждённый front matter ──
-    rows = [f"- `{p}` — {err}" for p, err in b.broken]
+    rows = [f"- `{p}` — {err}" for p, err in konf["povrezhdenija"]]
     parts.append("## 1. Повреждённый front matter (YAML)\n")
     parts.append("\n".join(clip(rows, 15, "файлов")) if rows else "Повреждений нет.")
     parts.append("")
 
     # ── 0.2 дубликаты id ──
-    kopii_realizacii = []       # легитимные копии реализаций
-    konflikty = []              # настоящие повторы
-    for mid, cs in sorted(b.by_id.items()):
-        if len(cs) < 2:
-            continue
-        orig = [c for c in cs if not b.in_rezultaty(c)]
-        kopi = [c for c in cs if b.in_rezultaty(c)]
-        if kopi and len(orig) <= 1:
-            kopii_realizacii.append((mid, orig, kopi))
-        else:
-            konflikty.append((mid, cs))
+    kopii_realizacii = konf["kopii_realizacii"]   # легитимные копии реализаций
+    konflikty = konf["konflikty_id"]              # настоящие повторы
     total_kopii = sum(len(k) for _, _, k in kopii_realizacii)
     rows_k = [f"- `{mid}` — {len(kopi)} копий (оригинал: "
               f"`{orig[0]['rel'] if orig else '—'}`)"
@@ -374,7 +374,8 @@ def build_0(b: Baza) -> str:
     parts.append("")
 
     # ── 0.3 id ↔ имя файла (плоская зона) и тип ↔ префикс id ──
-    # Анализ трекеров 2026-12-06 (П1): проверка «id ↔ папка» осталась от
+    # Сбор — baza.Baza.konflikty_struktury (§3): история проверок —
+    # анализ трекеров 2026-12-06 (П1): проверка «id ↔ папка» осталась от
     # вложенной структуры (подсистема/изделие/часть/_index.md, до
     # уплощения 2026-12-04) — в плоской зоне папка у всех карточек одна
     # («изделия»), и проверка срабатывала на все 749 карточек (749 ложных
@@ -384,26 +385,7 @@ def build_0(b: Baza) -> str:
     #   `<изделие>_часть_<имя>.md` (первое «_часть_» — граница
     #   «изделие|имя»; сборки следуют конвенции частей — сверено на 100 %
     #   карточек: 190 + 554 + 5).
-    ras = []
-    for c in b.zone("реальные данные/материалы"):
-        if c["id"] and c["id"] != f"material_{c['path'].stem}":
-            ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ `material_{c['path'].stem}`")
-    for c in b.zone("реальные данные/изделия"):
-        if not c["id"] or c["тип"] not in TIPY_UZLOV:
-            continue
-        stem = c["path"].stem
-        # id ↔ имя файла по конвенции плоской зоны (v11.1)
-        if c["тип"] == "изделие":
-            if c["id"] != f"izdelie_{stem}":
-                ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ `izdelie_{stem}`")
-        elif c["id"] != "часть_" + stem.replace("_часть_", "_", 1):
-            ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ `часть_` из `{stem}` "
-                       "(конвенция `<изделие>_часть_<имя>.md`)")
-        # тип должен соответствовать префиксу id (изделие↔izdelie_, часть↔часть_)
-        if c["тип"] == "изделие" and c["id"].startswith("часть_"):
-            ras.append(f"- `{c['rel']}`: тип `изделие`, а id `{c['id']}` — часть без декомпозиции")
-        if c["тип"] == "часть" and c["id"].startswith("izdelie_"):
-            ras.append(f"- `{c['rel']}`: тип `часть`, а id `{c['id']}` — изделие")
+    ras = konf["rassinhron"]
     parts.append("## 3. Рассинхрон: id ↔ имя файла (плоская зона), тип ↔ префикс id\n")
     parts.append("\n".join(clip(ras, 20, "карточек")) if ras else "Рассинхрона нет.")
     parts.append("")

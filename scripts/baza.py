@@ -268,7 +268,7 @@ def kesh_sobralki(func):
     return obertka
 
 
-from konstanty import ZONY, ZONY_IZDELIYA  # noqa: E402 — каноническая карта зон
+from konstanty import TIPY_UZLOV, ZONY, ZONY_IZDELIYA  # noqa: E402 — канонические карты/enum'ы
 
 
 # ── дубли YAML-ключей: safe_load молча берёт ПОСЛЕДНЕЕ вхождение —
@@ -519,6 +519,62 @@ class Baza:
         """Первая карточка с id (для дубликатов — детально в Трекере 0)."""
         cs = self.by_id.get(id_)
         return cs[0] if cs else None
+
+    # ── Трекер 0 §1–§3: конфликты структуры — ЕДИНОЕ место сбора ──
+    # (улучшение 34, фаза 1 — запись владельца 2026-12-19 в
+    # «проблемы/нерешенные проблемы.md»: ошибки Трекера 0 не видны
+    # ни в одном шаге цикла; сбор вынесен из рендера build_0 сюда —
+    # одно место логики, правило 9.1 правил коммитов; потребители —
+    # issue_trackers.build_0 (рендер) и master_cycle.py (очередь С0))
+    def konflikty_struktury(self) -> dict:
+        """§1 повреждённый YAML, §2 конфликты id, §3 рассинхрон id ↔ файл/тип.
+
+        §4–§6 (иерархия BOM, циклы, уровни) остаются в build_0 — они уже
+        присутствуют в С5 реестра единого цикла (master_cycle.py).
+        """
+        # §1 повреждённый front matter (self.broken — скан зон)
+        povrezhdenija: list[tuple[str, str]] = list(self.broken)
+        # §2 дубликаты id: копии реализаций — штатный механизм (не ошибка),
+        # настоящие конфликты — один id у нескольких карточек вне реализаций
+        konflikty_id: list[tuple[str, list[dict]]] = []
+        kopii_realizacii: list[tuple[str, list[dict], list[dict]]] = []
+        for mid, cs in sorted(self.by_id.items()):
+            if len(cs) < 2:
+                continue
+            orig = [c for c in cs if not self.in_rezultaty(c)]
+            kopi = [c for c in cs if self.in_rezultaty(c)]
+            if kopi and len(orig) <= 1:
+                kopii_realizacii.append((mid, orig, kopi))
+            else:
+                konflikty_id.append((mid, cs))
+        # §3 рассинхрон: id ↔ имя файла (плоская зона), тип ↔ префикс id
+        ras: list[str] = []
+        for c in self.zone("реальные данные/материалы"):
+            if c["id"] and c["id"] != f"material_{c['path'].stem}":
+                ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ "
+                           f"`material_{c['path'].stem}`")
+        for c in self.zone("реальные данные/изделия"):
+            if not c["id"] or c["тип"] not in TIPY_UZLOV:
+                continue
+            stem = c["path"].stem
+            if c["тип"] == "изделие":
+                if c["id"] != f"izdelie_{stem}":
+                    ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ "
+                               f"`izdelie_{stem}`")
+            elif c["id"] != "часть_" + stem.replace("_часть_", "_", 1):
+                ras.append(f"- `{c['rel']}`: id `{c['id']}` ≠ `часть_` "
+                           f"из `{stem}` (конвенция "
+                           "`<изделие>_часть_<имя>.md`)")
+            if c["тип"] == "изделие" and c["id"].startswith("часть_"):
+                ras.append(f"- `{c['rel']}`: тип `изделие`, а id "
+                           f"`{c['id']}` — часть без декомпозиции")
+            if c["тип"] == "часть" and c["id"].startswith("izdelie_"):
+                ras.append(f"- `{c['rel']}`: тип `часть`, а id "
+                           f"`{c['id']}` — изделие")
+        return {"povrezhdenija": povrezhdenija,
+                "konflikty_id": konflikty_id,
+                "kopii_realizacii": kopii_realizacii,
+                "rassinhron": ras}
 
     # ── стемы: известные ключи по типам (резолвинг ссылок) ──
     def material_stems(self) -> set[str]:
