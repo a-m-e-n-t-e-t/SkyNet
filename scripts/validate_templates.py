@@ -79,6 +79,10 @@
 Использование:
   python3 scripts/validate_templates.py [ПАПКА_ШАБЛОНОВ]
 
+CLI — argparse (улучшение 22, 2026-12-19): неизвестный аргумент даёт отказ
+(код 2), ранее молча трактовался как путь и давал ложный отчёт
+«состав: 0 файлов (ожидается 22)» (анализ/Отчет_анализ_SkyNet.md №4).
+
 ПАПКА по умолчанию — ../шаблоны относительно скрипта.
 Проверяет:
  1. состав: 21 шаблон + README (8 карточек + фантастический материал + обёртка §12.7
@@ -102,6 +106,7 @@
  8. README: состав 21, разделы «Правила обёрток ии-улучшения» и «Инструменты»,
     история «Списки v2 (текущая)», маркеры версий 2–6.
 """
+import argparse
 import pathlib
 import re
 import sys
@@ -114,7 +119,25 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from konstanty import SHABLONY_KART  # noqa: E402
 from baza import find_minmaxnominal  # noqa: E402
 
-BASE = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else \
+# CLI — argparse (улучшение 22, запись «нерешенные проблемы.md», 2026-12-19):
+# ранее любой argv[1] молча трактовался как путь к папке шаблонов
+# (sys.argv[1]) — «python3 scripts/validate_templates.py --check» выдавал
+# ложный отчёт «состав: 0 файлов (ожидается 22)» с 22 «отсутствующими»
+# файлами (воспроизведено, анализ/Отчет_анализ_SkyNet.md №4). argparse
+# с явным опциональным позиционным аргументом отказывает на неизвестном
+# argv (код 2); привычные вызовы (без аргументов) — без изменений.
+_ARGS_PARSER = argparse.ArgumentParser(
+    description="Валидация системы шаблонов SkyNet (папка шаблоны/: 21 шаблон + README).",
+)
+_ARGS_PARSER.add_argument(
+    "путь_шаблонов",
+    nargs="?",
+    default=None,
+    metavar="ПАПКА_ШАБЛОНОВ",
+    help="папка шаблонов (по умолчанию — ../шаблоны относительно скрипта)",
+)
+_ARGS = _ARGS_PARSER.parse_args()
+BASE = pathlib.Path(_ARGS.путь_шаблонов) if _ARGS.путь_шаблонов else \
     pathlib.Path(__file__).resolve().parent.parent / "шаблоны"
 
 # состав карточных шаблонов — производная канонической карты зон
