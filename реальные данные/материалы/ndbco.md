@@ -81,7 +81,7 @@ cas: null   # не заполняется по причине: керамика 
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -89,7 +89,7 @@ cas: null   # не заполняется по причине: керамика 
     url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://onlinelibrary.wiley.com/doi/full/10.1002/eem2.70491; https://www.sciencedirect.com/science/article/abs/pii/S0921453499002609; https://inis.iaea.org/records/tfmhw-f7v39; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
     проверено: '2026-12-17'
   создано: '2026-12-16'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-19'
 ---
 
 # NdBCO — неодимовая REBCO-керамика (NdBa₂Cu₃O₇₋δ, Nd-123)
@@ -124,6 +124,9 @@ YBCO (карточка 107539-20-8 — исходное Y-123), BSCCO (карт�
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — вторые независимые источники] «95 K NdBCO Single Crystal Grown in Air by Controlling Liquid Composition» (ResearchGate 243735226, метод Чохральского): «high superconducting transition temperatures (Tc) of Nd1+xBa2-xCu3O6+δ (NdBCO) single crystals» с 95 К — заявленный высокий Tc подтверждён: https://www.researchgate.net/publication/243735226 (проверено 2026-12-19)
+- [верификация Б2, 2026-12-19] Infinita Materials — NdBa2Cu3O7-x (NdBCO): «one of the higher-transition-temperature members» семейства RE-123 — класс подтверждён; Namburi 2021 (Cambridge) — NdBCO/SmBCO как затравки с большей Тпл для выращивания YBCO — роль в иерархии семейства подтверждена: https://infinitamaterials.com/material/neodymium-barium-copper-oxide; https://api.repository.cam.ac.uk/server/api/core/bitstreams/4fbe43d5-1ac0-4985-9dd7-6b6dfccacc5d/content (проверено 2026-12-19)
+
 - Wikipedia — Rare-earth barium copper oxide (Nd123/Nd422 — популярные выборы, ленты после 2010): https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide (проверено 2026-12-17)
 - Wiley Energy Environ. Mater. — NdBCO bulk: Tc 95 К, резкий переход, внутренняя хрупкость: https://onlinelibrary.wiley.com/doi/full/10.1002/eem2.70491 (проверено 2026-12-17)
 - Flor 1999 (ScienceDirect) — NdBa₂Cu₃O₆₊δ: проводимость семейства Re-123 управляется кислородом: https://www.sciencedirect.com/science/article/abs/pii/S0921453499002609 (проверено 2026-12-17)
@@ -137,7 +140,7 @@ YBCO (карточка 107539-20-8 — исходное Y-123), BSCCO (карт�
 - [x] структурные_варианты: поли (bulk, основной) + моно (эпитаксиальные плёнки); ровно один «основной: да» (F5); пара моно↔поли взаимна.
 - [x] свойства: числа только с источниками (Wiley, Wikipedia, AIP LTP); плотность/механика — честные долги поиска.
 - [x] альтернативы: зеркальный набор от YBCO (полный подбор, директива 2026-12-16).
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: Tc 95 К — монокристаллы Чохральского (переоткрытие 2026-12-19); класс «higher-Tc member» — Infinita; роль затравки — Namburi 2021).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 

@@ -81,7 +81,7 @@ cas: null   # не заполняется по причине: керамика 
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -89,7 +89,7 @@ cas: null   # не заполняется по причине: керамика 
     url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://api.repository.cam.ac.uk/server/api/core/bitstreams/4fbe43d5-1ac0-4985-9dd7-6b6dfccacc5d/content; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
     проверено: '2026-12-17'
   создано: '2026-12-16'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-19'
 ---
 
 # SmBCO — самариевая REBCO-керамика (SmBa₂Cu₃O₇₋δ, Sm-123)
@@ -124,6 +124,9 @@ YBCO (карточка 107539-20-8 — исходное Y-123), BSCCO (карт�
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — вторые независимые источники] «Large-sized SmBCO single crystals with Tc over 93 K grown in atmospheric ambient by crystal pulling» (ResearchGate 238963204): «Tc of over 93 K with a sharp transition width after oxygenation» — заявленный Tc ≈ 93 К подтверждён; AIP Low Temp. Phys. 43:1125 — обзор семейства (RE)BCO (Tc = 93 К в Y-Ba-Cu-O — класс подтверждён): https://www.researchgate.net/publication/238963204; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282 (проверено 2026-12-19)
+- [верификация Б2, 2026-12-19] Hänisch 2022 (IOP Supercond. Sci. Technol.) — CSD-плёнки SmBa₂Cu₃O₇₋δ: Tc и Jc на начальном этапе старения даже улучшаются — стабильность семейства подтверждена; Namburi 2021 (Cambridge) — SmBCO как затравка (большая Тпл) для YBCO — роль в иерархии подтверждена: https://iopscience.iop.org/article/10.1088/1361-6668/ac7b4d; https://api.repository.cam.ac.uk/server/api/core/bitstreams/4fbe43d5-1ac0-4985-9dd7-6b6dfccacc5d/content (проверено 2026-12-19)
+
 - Wikipedia — Rare-earth barium copper oxide (Sm123 — популярный выбор; ленты после 2010; хрупкость семейства): https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide (проверено 2026-12-17)
 - Namburi 2021 (Cambridge repository) — обработка bulk (RE)BCO: SmBCO в (LRE)BCO-блоке, BaO₂ 16–18 %, снижение T плавления; (YSN)BCO single Tc 93 К: https://api.repository.cam.ac.uk/server/api/core/bitstreams/4fbe43d5-1ac0-4985-9dd7-6b6dfccacc5d/content (проверено 2026-12-17)
 - AIP Low Temperature Physics 2017 — семейство (RE)Ba₂Cu₃O₇₋δ: Tc ≈ 93 К при оптимальном кислороде: https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE (проверено 2026-12-17)
@@ -135,7 +138,7 @@ YBCO (карточка 107539-20-8 — исходное Y-123), BSCCO (карт�
 - [x] структурные_варианты: поли (bulk, основной) + моно (single grain); ровно один «основной: да» (F5); пара моно↔поли взаимна.
 - [x] свойства: числа только с источниками (Wikipedia, Namburi, AIP LTP); Tc Sm-123 и плотность — честные долги поиска.
 - [x] альтернативы: зеркальный набор от YBCO (полный подбор, директива 2026-12-16).
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: Tc > 93 К — монокристаллы Чохральского; семейство 93 К — AIP обзор; затравочная роль — Namburi 2021).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 

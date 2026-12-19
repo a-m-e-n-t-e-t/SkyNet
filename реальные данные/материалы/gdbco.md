@@ -81,7 +81,7 @@ cas: null   # не заполняется по причине: керамика 
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -89,7 +89,7 @@ cas: null   # не заполняется по причине: керамика 
     url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://iopscience.iop.org/article/10.1088/1742-6596/2323/1/012022/pdf; https://www.sciencedirect.com/science/article/abs/pii/S0921453401003525; https://www.repository.cam.ac.uk/items/ee5b88c6-d502-469c-ae10-626a95aebd62; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
     проверено: '2026-12-17'
   создано: '2026-12-16'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-19'
 ---
 
 # GdBCO — гадолиниевая REBCO-керамика (GdBa₂Cu₃O₇₋δ, Gd-123)
@@ -124,6 +124,9 @@ YBCO (карточка 107539-20-8 — исходное семейство Y-123
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — второй независимый источник] Fabrication of Gd–Ba–Cu–O films by the metal–organic deposition method using trifluoroacetates (ResearchGate 231043309): «The highest value of the critical temperature (Tc) of these TFA-derived GdBCO films was 92.9 K» — семейство ≈ 90–94 К подтверждено точным значением 92.9 К: https://www.researchgate.net/publication/231043309 (проверено 2026-12-19)
+- [верификация Б2, 2026-12-19] Springer Materials — кристаллическая структура GdBa2Cu3O7 (Lee 1988, Pmmm, oP13, прототип Ba2Cu3YO7) — структурная характеристика подтверждена; AIP Low Temp. Phys. 43:1125 — обзор семейства (RE)BCO: «Tc = 93 K в Y-Ba-Cu-O» — класс подтверждён: https://materials.springer.com/isp/crystallographic/docs/sd_0382310; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282 (проверено 2026-12-19)
+
 - Wikipedia — Rare-earth barium copper oxide (REBCO-семейство, Gd123 — популярный выбор, ленты после 2010, CFS 40 кА/20 Тл, NHMFL 32 Тл, HH70, ARC): https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide (проверено 2026-12-17)
 - Ishibashi 2022 (IOPScience J. Phys. Conf. Ser.) — GdBCO single grains: мировой рекорд захваченного поля 17.6 Тл: https://iopscience.iop.org/article/10.1088/1742-6596/2323/1/012022/pdf (проверено 2026-12-17)
 - Nariki 2001 (ScienceDirect) — GdBCO/Ag bulk: 1.5 Тл при 77 К, Gd-211 частицы 0.8 мкм: https://www.sciencedirect.com/science/article/abs/pii/S0921453401003525 (проверено 2026-12-17)
@@ -137,7 +140,7 @@ YBCO (карточка 107539-20-8 — исходное семейство Y-123
 - [x] структурные_варианты: моно (однозерновой bulk, основной) + поли (2G-ленты); ровно один «основной: да» (F5); пара моно↔поли взаимна.
 - [x] свойства: числа только с источниками (Wikipedia, Ishibashi, Nariki, AIP LTP); плотность/механика — честные долги поиска.
 - [x] альтернативы: зеркальный набор от YBCO (полный подбор, директива 2026-12-16).
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: Tc 92.9 К — TFA-плёнки GdBCO; структура Pmmm/oP13 — Springer Materials; семейство 93 К — AIP обзор).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 
