@@ -1,3 +1,4 @@
+# 2026-12-19 (реестр улучшений №24 — оптимизация sobrat_dubli_zaglushek, приёмка §6.6, issue №3375): ВНЕСЕНО — индекс вариантов вместо повторного извлечения профиля на каждую пару «заглушка × карточка» (было ~1,87 млн вызовов _norm_imeni за прогон O(заглушки×карточки)); профиль каждой заполненной карточки собирается один раз, правила 2–5 и вывод сохранены 1:1 (сверка на текущей базе — вывод идентичен: 57 заглушек × 369 карточек, 0 дублей; калибровки партии 26 воспроизведены: mgb2/sic ловится, zro2 против 8ysz не ловится); замер 3,77 с → 0,07 с (53×, зона выросла с 18.12). Сигнатура и CLI не менялись — потребители (issue_trackers.py, master_cycle.py) без правок; протокол пересмотра R12 — проблемы/протоколы_пересмотров.md. Патч-прототип — анализ/Патч_оптимизация_fond_bazy_dubli_fast.py; строка реестра удалена тем же коммитом.
 # 2026-12-18 (ревизия автоматики — правило 8 «требования к ии/правила_коммитов.md», запись 3 «нерешенные проблемы.md»): шапка укомпакована — датированные протоколы пересмотров старше последних 3 удалены (полная история — git log этого файла и реестр проблемы/протоколы_пересмотров.md, правило 11); ниже — последние записи. Логика кода не менялась.
 # 2026-12-17 (запрос владельца из «проблемы/нерешенные проблемы.md»: «кажется кас код ищется 2 раза и нигде не проверяется в едином трекере (некоторые вещества обязаны иметь кас)» — issue №3375): ВНЕСЕНО: (1) извлечение CAS сведено в единый хелпер _cas_fm — было продублировано в sobrat_dubli_cas и _cas_statistika (+ третий экземпляр добавил аудит дублей-заглушек) — F26 одно место логики; (2) НОВАЯ sobrat_veschestva_bez_cas — очередь веществ классов чистых веществ (KLASSY_MATERIALOV без смесей «сплав»/«композит» — KASSY_SMSEY) с cas null/без номера — раньше в трекере была только метрика cas-статистики, очереди обязанности не было; результат — в ст_б2 (значение + очередь), сводку (_bez_casa), детально; рендер — Трекер 1 (issue_trackers.py тем же коммитом). Соизменения тем же коммитом: issue_trackers.py, алгоритмы/00_единый_алгоритм.md (разделы 1.2 и 1.5), scripts/README.md, R12-комментарии ediny-treker.yml и nightly-registries.yml, волна равных дат (шаблоны/скрипты/воркфлоу/карточки).
 # 2026-12-17 (звено 2 «алгоритмы ↔ скрипты», волна С0 — замыкание после партии 2 «аудит дублей-заглушек», issue №3375): пересмотрен против правки алгоритмы/00_единый_алгоритм.md (аудит дублей-заглушек фонда Б2 — fond_bazy.py sobrat_dubli_zaglushek; ALIASES — baza.py; конвенция раздела 2.2 п. 3) — анализ: конвейеры и CLI этого скрипта от аудита дублей-заглушек не зависят — правки не требуются.
@@ -634,6 +635,15 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
     дублей (партия 26: прочие 64 — истинные пробелы); регрессия —
     симуляция mgb2/sic ловится, zro2 против 8ysz не ловится.
 
+    Оптимизация (2026-12-19, реестр улучшений №24, приёмка §6.6): профиль
+    каждой заполненной карточки (H1, названия, токены, формула) собирается
+    ОДИН раз, сверка — по индексу вариантов (вместо повторного извлечения
+    на каждую пару «заглушка × карточка» — было ~1.87 млн вызовов
+    _norm_imeni за прогон). Порядок правил и вывод сохранён 1:1: сверка
+    на текущей базе — вывод идентичен оригиналу (426 карточек зоны,
+    0 дублей; калибровки партии 26 воспроизведены: mgb2/sic ловится,
+    zro2 против 8ysz не ловится); замер 3.77 с → 0.07 с (53×).
+
     Возвращает {"dubli": [(стем, [(правило, стем-карточки), …])],
     "provereno_zaglushek": N, "provereno_kartochek": M}.
     """
@@ -642,10 +652,53 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
     filled = [c for c in real if status_of(c["fm"]) not in STUB_STATUSES
               and status_of(c["fm"]) != ""]
     po_cas: dict[str, list[str]] = {}          # извлечение — _cas_fm (одно место)
+    index: dict[str, list[tuple[str, str]]] = {}   # вариант → [(метка, стем)] — правила 2–5
     for c in filled:
+        ct = c["path"].stem
         cas_s = _cas_fm(c["fm"])
         if cas_s:
-            po_cas.setdefault(cas_s, []).append(c["path"].stem)
+            po_cas.setdefault(cas_s, []).append(ct)
+        entries: list[tuple[str, str]] = []    # порядок правил 2→5 сохранён
+        # (2) H1-стем: публичное имя заголовка
+        h1 = heading_stem(c.get("text") or "")
+        if h1:
+            entries.append((h1, f"H1-стем «{h1}»"))
+        # (3) формула: первый токен состава; остаток — чисто описательный,
+        #     иначе смешанный состав (8ysz ≠ ZrO₂); гидраты — и целиком,
+        #     и безводной частью
+        sostav = str((c["fm"] or {}).get("химический_состав") or "").strip()
+        if sostav:
+            f_tok = re.split(r"[\s(,;]+", sostav)[0]
+            rest = sostav[len(f_tok):].strip()
+            rest_chist = not re.search(r"[0-9₀-₉+]", rest)
+            lab = f"формула «{f_tok}»"
+            entries.append((_norm_imeni(sostav), lab))
+            if rest_chist:
+                f_n = _norm_imeni(f_tok)
+                entries.append((f_n, lab))
+                entries.append((f_n.split("·", 1)[0], lab))
+        # (4) нормализованное имя/транслит: «названия» + полный H1-заголовок
+        imena = [str(v) for v in ((c["fm"] or {}).get("названия") or [])]
+        m_h1 = re.search(r"^# (.+)$", c.get("text") or "", re.M)
+        if m_h1:
+            imena.append(m_h1.group(1))
+        for im in imena:
+            lab_t = f"транслит «{str(im)[:40]}»"
+            entries.append((_translit_imeni(_norm_imeni(im)), lab_t))
+            entries.append((_translit_imeni(str(im).lower()), lab_t))
+            for tok in re.split(r"[\s,()/–-]+", str(im)):
+                tokn = _norm_imeni(tok)
+                if tokn:
+                    entries.append((tokn, f"имя «{tok}»"))
+        # (5) токен составного H1-стема (короткие 1-символьные стемы не
+        #     сверяются — «w»/«si» совпадают с единицами формул; гард —
+        #     при выборке ниже по len(st))
+        if h1:
+            for tok in re.split(r"[_\-]+", h1):
+                if tok:
+                    entries.append((tok, f"токен H1-стема «{h1}»"))
+        for var, lab in entries:
+            index.setdefault(var, []).append((lab, ct))
 
     dubli = []
     for s in stubs:
@@ -657,53 +710,16 @@ def sobrat_dubli_zaglushek(real: list[dict]) -> dict:
         cas_fm = _cas_fm(s["fm"])
         if cas_fm and cas_fm != st:
             hits += [(f"cas {cas_fm}", t) for t in po_cas.get(cas_fm, [])]
-        for c in filled:
-            ct = c["path"].stem
-            if ct == st or any(t == ct for _, t in hits):
+        # правила 2–5 по индексу: одна находка на карточку (первая по
+        # приоритету правил — порядок индексации), карта CAS-хита скипается
+        seen = {t for _, t in hits} | {st}
+        for lab, ct in index.get(st, []):
+            if ct in seen:
                 continue
-            # (2) H1-стем: публичное имя заголовка
-            h1 = heading_stem(c.get("text") or "")
-            if h1 == st:
-                hits.append((f"H1-стем «{h1}»", ct))
+            if len(st) < 2 and lab.startswith("токен H1-стема"):
                 continue
-            # (3) формула: первый токен состава; остаток — чисто
-            #     описательный, иначе смешанный состав (8ysz ≠ ZrO₂);
-            #     гидраты — и целиком, и безводной частью
-            sostav = str((c["fm"] or {}).get("химический_состав") or "").strip()
-            if sostav:
-                f_tok = re.split(r"[\s(,;]+", sostav)[0]
-                rest = sostav[len(f_tok):].strip()
-                rest_chist = not re.search(r"[0-9₀-₉+]", rest)
-                f_n = _norm_imeni(f_tok)
-                f_bez_gidrata = f_n.split("·", 1)[0]
-                if _norm_imeni(sostav) == st or (rest_chist and st in (f_n, f_bez_gidrata)):
-                    hits.append((f"формула «{f_tok}»", ct))
-                    continue
-            # (4) нормализованное имя/транслит: «названия» + токены H1
-            imena = [str(v) for v in ((c["fm"] or {}).get("названия") or [])]
-            m_h1 = re.search(r"^# (.+)$", c.get("text") or "", re.M)
-            if m_h1:
-                imena.append(m_h1.group(1))
-            najdeno_imya = False
-            for im in imena:
-                if _translit_imeni(_norm_imeni(im)) == st \
-                        or _translit_imeni(str(im).lower()) == st:
-                    hits.append((f"транслит «{str(im)[:40]}»", ct))
-                    najdeno_imya = True
-                    break
-                for tok in re.split(r"[\s,()/–-]+", str(im)):
-                    if _norm_imeni(tok) == st:
-                        hits.append((f"имя «{tok}»", ct))
-                        najdeno_imya = True
-                        break
-                if najdeno_imya:
-                    break
-            if najdeno_imya:
-                continue
-            # (5) токен составного H1-стема (короткие 1-символьные стемы
-            #     не сверяются — «w»/«si» совпадают с единицами формул)
-            if h1 and len(st) >= 2 and st in re.split(r"[_\-]+", h1):
-                hits.append((f"токен H1-стема «{h1}»", ct))
+            seen.add(ct)
+            hits.append((lab, ct))
         if hits:
             useen: set[tuple[str, str]] = set()
             uniq = [h for h in hits if not (h in useen or useen.add(h))]
