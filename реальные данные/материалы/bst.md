@@ -81,7 +81,7 @@ cas: null                        # не заполняется по причин
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -89,7 +89,7 @@ cas: null                        # не заполняется по причин
     url: 'https://heegermaterials.com/blog/201_Comparison-of-Barium-Strontium-Titanate-With-.html; https://eureka.patsnap.com/materials/barium-strontium-titanate'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-18'
+  обновлено: '2026-12-19'
 ---
 
 # Титанат бария-стронция (BST, Ba1-xSrxTiO3)
@@ -122,6 +122,8 @@ BaTiO3 (карточка базы: εr выше, перестройка ничт
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — вторые независимые источники] Abomostafa 2018 (chalcogen.ro, cited by 10) — «The Curie temperature of BST depends on the amount of Sr in the (Ba, Sr)TiO3 lattice, it decreases linearly with increasing Sr» — настраиваемость Tc подтверждена; OPTICA CLEO-1991 CTuW26 — BST-кристалл Tc ~110 °C (тюнинг в диапазоне карточки ~120 → −20…+30 при x=0.7); ScienceDirect 2024 (S0272884224057286) — Sr «best doping material for BT… high dielectric constant»: https://www.chalcogen.ro/307_AbomostafaH.pdf (проверено 2026-12-19)
+
 - Heeger Materials — Comparison of Barium Strontium Titanate (таблицы εr/tanδ/перестройки и ферроэлектрических параметров BST vs BaTiO3/PZT/SrTiO3): https://heegermaterials.com/blog/201_Comparison-of-Barium-Strontium-Titanate-With-.html (проверено 2026-12-16)
 - Patsnap Eureka — Barium Strontium Titanate: Comprehensive Analysis (фазы P4mm/кубическая, Вегард, Tc-настройка Ba/Sr, гидротермальный синтез): https://eureka.patsnap.com/materials/barium-strontium-titanate (проверено 2026-12-16)
 - Gatea 2020, World Scientific — эффект Ba/Sr-отношения на Tc BST: https://www.worldscientific.com/doi/10.1142/S2010135X20500216 (проверено 2026-12-16)
@@ -132,7 +134,7 @@ BaTiO3 (карточка базы: εr выше, перестройка ничт
 - [x] cas: null с честной причиной (твёрдый раствор).
 - [x] структурные_варианты: реальный вариант; ровно один «основной: да» (F5).
 - [x] свойства: числа только с источниками (εr/tanδ/Tc-диапазоны); остальные — null с причиной.
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: настраиваемость Tc (линейно по Sr) — Abomostafa 2018; Tc ~110 °C — OPTICA; класс Sr-допирования — ScienceDirect 2024).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 
