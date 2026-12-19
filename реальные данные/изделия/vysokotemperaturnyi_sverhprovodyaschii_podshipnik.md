@@ -6,6 +6,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 уровень_номер: 1
 подсистема: приводная_система
 подтип: HTS_подшипник
+использование: используется_в_реализации
 стандарты:
 - ISO 15241
 исследовательская_группа: boeing_nasa

@@ -6,6 +6,7 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 уровень_номер: 1
 подсистема: приводная_система
 подтип: планетарный_роликовинт
+использование: не_используется_в_реализации
 стандарты:
 - DIN 69051
 исследовательская_группа: gsk_rollvis

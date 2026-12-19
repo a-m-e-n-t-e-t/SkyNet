@@ -12,6 +12,7 @@ id: SkyNet-Rev9
 - инфильтрация
 - ' assassination'
 - двойная форма
+опорные_прототипы: [izdelie_boston_dynamics_atlas]
 физика_канон:
   масса_kg: 160.0
   примечание: 'рост_m=1.85'

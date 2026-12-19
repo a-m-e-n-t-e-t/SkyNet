@@ -12,6 +12,7 @@ id: SkyNet-TX
 - инфильтрация
 - ' assassination'
 - анти-терминатор
+опорные_прототипы: [izdelie_boston_dynamics_atlas]
 физика_канон:
   масса_kg: 150.0
   примечание: 'рост_m=1.75'

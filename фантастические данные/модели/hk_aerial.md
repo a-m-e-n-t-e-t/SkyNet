@@ -20,6 +20,7 @@ id: SkyNet-HKAerial
 - патруль
 - разведка
 - удар
+опорные_прототипы: [izdelie_kanalnoventilyatornaya_platforma_thawk]
 физика_канон:
   масса_kg: 13608.0
   примечание: 'высота_m=5.2; длина_m=34.2 (15+ коротких тонн)'

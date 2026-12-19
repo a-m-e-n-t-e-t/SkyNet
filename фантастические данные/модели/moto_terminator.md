@@ -13,6 +13,7 @@ id: SkyNet-MotoTerminator
 - преследование
 - патруль
 - штурм
+опорные_прототипы: [izdelie_kolesnoe_shassi_ninja_h2r]
 физика_канон:
   масса_kg: 220.0
   габариты_mm:

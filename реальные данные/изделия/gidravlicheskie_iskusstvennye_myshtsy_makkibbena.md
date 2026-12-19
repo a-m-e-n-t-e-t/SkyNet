@@ -6,6 +6,7 @@ id: izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena
 уровень_номер: 1
 подсистема: приводная_система
 подтип: прочее
+использование: не_используется_в_реализации
 стандарты:
 - IEC 60034
 - ISO 1940

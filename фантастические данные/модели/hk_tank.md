@@ -16,6 +16,7 @@ id: SkyNet-HKTank
 - штурм
 - гвардия
 - тяжёлая поддержка
+опорные_прототипы: [izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5]
 физика_канон:
   масса_kg: 30000.0
   примечание: 'высота_m=10'

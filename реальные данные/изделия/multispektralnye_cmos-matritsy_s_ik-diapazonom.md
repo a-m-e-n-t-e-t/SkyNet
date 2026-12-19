@@ -6,6 +6,7 @@ id: izdelie_multispektralnye_cmos-matritsy_s_ik-diapazonom
 уровень_номер: 1
 подсистема: сенсоры
 подтип: прочее
+использование: не_используется_в_реализации
 стандарты:
 - MIL-STD-810
 - IEC 60068
