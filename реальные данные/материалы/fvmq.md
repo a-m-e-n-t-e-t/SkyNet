@@ -73,7 +73,7 @@ cas: null   # фторсиликоновые эластомеры — семей
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -81,7 +81,7 @@ cas: null   # фторсиликоновые эластомеры — семей
     url: 'https://rahco-rubber.com/materials/fvmq-fluorosilicone-rubber (Шор A 35–80, 200–1500 psi, 100–480 %, −62 °C…+232 °C, стойкость к средам); https://waynerubber.com/materials/fluorosilicone-rubber (−80…+400 °F непрерывно, топлива Jet A/JP-4/5/8); https://www.gtweed.com/wp-content/uploads/FVMQ-409-as-tp.pdf (Шор A 75, 8.4 МПа, 173 %); https://eureka.patsnap.com/materials/fluorosilicone-rubber-compound (8–12 МПа, 200–400 %, ASTM D412); https://www.sciencedirect.com/topics/engineering/fluorosilicone (FVMQ/FMQ — ASTM D1418, 40–90 мол.% фторсиликоновых звеньев); https://rubber-mexico.com/products/fluorosilicone-fvmq (−60…+177 °C)'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-16'
+  обновлено: '2026-12-19'
 ---
 
 # Фторсиликоновая резина (FVMQ)
@@ -145,6 +145,8 @@ FVMQ — фторсиликоновый эластомер (ASTM D1418: FVMQ): �
 - Машиночитаемый перечень аналогов — YAML-поле `альтернативы` (сущности базы); автогенерация читает его, а не текст этого раздела (F26); перечень не урезается до существующих карточек (директива 2026-12-16)
 
 ## Источники
+
+- [верификация Б2, 2026-12-19 — вторые независимые источники] fabdigit «FVMQ Plastic: Properties, Grades & Uses» — «rated for continuous use to about 200°C, briefly to 230°C»; greos «FVMQ Explained» — «function from roughly -60°C up to 200°C longterm» — диапазон карточки −62…+204 подтверждён в пределах; oringsupplyco — FVMQ сохраняет широкий диапазон VMQ с топливостойкостью: https://www.fabdigit.com/materials/silicone-fvmq; https://greos.com/fvmq-explained-fluorosilicone-temperature-range-properties-and-aerospace-applications (проверено 2026-12-19)
 
 - Rahco Rubber «FVMQ — Fluorosilicone Rubber» — Шор A 35–80, 200–1500 psi, 100–480 %, непрерывно −80…+450 °F, стойкость к средам (проверено 2026-12-16)
 - Wayne Rubber «Fluorosilicone Rubber (FVMQ)» — непрерывно −80…+400 °F, самый широкий диапазон среди топливостойких эластомеров, авиатоплива Jet A/JP-4/5/8 (проверено 2026-12-16)

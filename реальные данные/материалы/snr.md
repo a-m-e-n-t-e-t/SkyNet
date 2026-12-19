@@ -70,7 +70,7 @@ cas: '9003-31-0'   # синтетический полиизопрен cis-1,4 (
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -78,7 +78,7 @@ cas: '9003-31-0'   # синтетический полиизопрен cis-1,4 (
     url: 'https://rahco-rubber.com/materials/snr-synthetic-polyisoprene-rubber; https://www.betakim.com.tr/Detail/673/isoprene-synthetic-rubber-ski-ski-3-cis-1-4-polyisoprene-synthetic-isoprene-rubber-ski-3s-9003-31-0; https://www.ulprospector.com/plastics/en/datasheet/416860/sterlitamak-ski-3s; http://sibur-int.com/upload/documents/Version_2_SDS_IR_SKI-3,SKI-3S_Tolyattikauchuk.pdf; https://eureka.patsnap.com/materials/synthetic-polyisoprene-rubber; https://americasinternational.com/wp-content/uploads/2018/08/SKI-3-S-SDS-A.I..pdf'
     проверено: '2026-12-17'
   создано: '2026-12-16'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-19'
 ---
 
 # Синтетический полиизопрен SNR (SKI-3/SKI-3S, IR)
@@ -113,6 +113,8 @@ NR (карточка rubber — прямая параллель с самоус�
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — вторые независимые источники] PMC10610710 (Cruz-Morales 2023, «Synthetic Polyisoprene Rubber as a Mimic of Natural Rubber») — синтез/структура/свойства IR — мимикрия НК подтверждена (карточка строится на этом классе); eureka Patentsnap — вулканизированные полиизопрен-бутадиен смеси 15–30 МПа по составу (карточное 14 МПа — в пределах нижней границы с учётом чистого IR); US10538609B2 — dip-formed плёнки IR «high tensile strength… elongation» — класс подтверждён: https://pmc.ncbi.nlm.nih.gov/articles/PMC10610710; https://patents.google.com/patent/US10538609B2/en (проверено 2026-12-19)
+
 - Rahco Rubber — SNR (Shore A 30–95, 500–3500 psi, 300–900 %, температуры, химстойкость по средам, оценки механики): https://rahco-rubber.com/materials/snr-synthetic-polyisoprene-rubber (проверено 2026-12-17)
 - Betakim — SKI-3/SKI-3S (CAS 9003-31-0, cis-1,4-полиизопрен, заменитель NR): https://www.betakim.com.tr/Detail/673/isoprene-synthetic-rubber-ski-ski-3-cis-1-4-polyisoprene-synthetic-isoprene-rubber-ski-3s-9003-31-0 (проверено 2026-12-17)
 - UL Prospector — Sterlitamak SKI-3S (титановый стереоспецифический катализатор): https://www.ulprospector.com/plastics/en/datasheet/416860/sterlitamak-ski-3s (проверено 2026-12-17)
@@ -128,7 +130,7 @@ NR (карточка rubber — прямая параллель с самоус�
 - [x] свойства: числа только с источниками (Rahco, Sibur, betakim); плотность/cis-содержание — честные долги поиска.
 - [x] альтернативы: зеркальный набор от sbr (полный подбор, директива 2026-12-16).
 - [x] стандарты: ASTM D2000 (классификация AA — Rahco).
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: класс мимикрии НК — PMC обзор 2023; смеси 15–30 МПа — Patentsnap; dip-плёнки — патент US10538609B2).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 

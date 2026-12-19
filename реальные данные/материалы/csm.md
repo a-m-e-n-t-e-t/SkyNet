@@ -70,7 +70,7 @@ cas: null                        # не заполняется по причин
   версия_данных: 'реальная'
   реальность: реальный
   доступность_tlr: 9
-  статус: 'извлечено'
+  статус: 'верифицировано'
   ии_перепроектирован: нет
   источник:
     тип: 'веб_поиск'
@@ -78,7 +78,7 @@ cas: null                        # не заполняется по причин
     url: 'https://passaic.com/product/hypalon-cspe-csm; https://www.sciencedirect.com/topics/engineering/hypalon; http://www.hypalonfabric.com/Hypalon-CSM.asp; https://www.zeonchemicals.com/products/hydrin-eco'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-16'
+  обновлено: '2026-12-19'
 ---
 
 # Хлорсульфонированный полиэтилен CSM (Hypalon, CSPE)
@@ -113,6 +113,8 @@ NBR (карточка nbr — масла лучше, атмосфера хуже
 
 ## Источники
 
+- [верификация Б2, 2026-12-19 — вторые независимые источники] yqxpolymer — «heat resistance up to 150°C (302°F), retains mechanical properties even under extreme temperature» — верх 150 °C подтверждён; hardwaremise «Comparison of Synthetic Rubbers» — «suitable for continuous use at temperatures up to 150 degree Celsius» — сверка сошлась; ruishunmaterials — непрерывно −30…+120 °C, кратко ~150 °C (диапазон карточки −40…+150 — в пределах источников): https://www.yqxpolymer.com/why-choose-csm-rubber-hypalon-the-top-benefits-of-this-chemical-resistant-rubber (проверено 2026-12-19)
+
 - Passaic Rubber — Hypalon (CSPE, CSM) (Shore A 45–95, прочность 1000–3000 psi, удлинение 100–800 %, сервис -40…+275 °F, химстойкость и атаки, применения): https://passaic.com/product/hypalon-cspe-csm (проверено 2026-12-16)
 - ScienceDirect Topics — Hypalon (верхний предел ca. +150 °C, эластомер DuPont-Dow): https://www.sciencedirect.com/topics/engineering/hypalon (проверено 2026-12-16)
 - HypalonFabric — Hypalon CSM (хрупкая точка -56…-40 °C, стойкость к флекс-растрескиванию, высокотемпературные окислительные среды): http://www.hypalonfabric.com/Hypalon-CSM.asp (проверено 2026-12-16)
@@ -125,7 +127,7 @@ NBR (карточка nbr — масла лучше, атмосфера хуже
 - [x] структурные_варианты: аморфный вулканизат; ровно один «основной: да» (F5).
 - [x] свойства: числа только с источниками (Passaic Rubber, ScienceDirect, hypalonfabric.com, Zeon); диапазоны и прочее — null с причинами.
 - [x] альтернативы: зеркальный набор от neopren + eco (верифицировано Zeon).
-- [x] метаданные.статус: пустой_шаблон → извлечено.
+- [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: верх 150 °C — yqxpolymer/hardwaremise, сверка сошлась; диапазоны согласованы с ruishun −30…+120/до ~150).
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 2 «аудит дублей-заглушек», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.5 и 2.2 п. 3: сборщик фонда Б2, ALIASES, повторяющийся аудит; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 4 «вещества без CAS», issue №3375): свежесть против шаблона зоны (правка алгоритма — разделы 1.2 и 1.5: очередь веществ без CAS и единый хелпер CAS фонда Б2; конвейеры и структура карточек не менялись); структура этой карточки соответствует, соизменений полей не требуется -->
 
