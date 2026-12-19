@@ -28,6 +28,13 @@
      триггер (ловушка «строка без скобки», требования к ии/README;
      проверка дешёвая и закрывает класс: промах в редакторе — и пуш
      перестаёт запускать воркфлоу молча).
+  F. Числа навигации AGENTS.md ↔ факт скана (улучшение 26, 2026-12-19,
+     инцидент-класс «устаревшие числа в навигации» — директива владельца
+     «числа навигации врут»): заявленные числа — карточек (допуск 5 % —
+     база растёт активно, точное равенство держать невозможно), зон данных
+     и воркфлоу (точные) — против факта скана baza.Baza (канонический
+     счётчик трекеров — «Карточек: N» дайджеста). Расхождение — красный
+     прогон: число навигации устарело — обновить.
 
 Запуск: python3 scripts/audit_konsistentsii.py  (exit 1 при расхождении).
 """
@@ -40,9 +47,15 @@ from pathlib import Path
 KOREN = Path(__file__).resolve().parent.parent
 PUT_ALGORITM = KOREN / "алгоритмы" / "00_единый_алгоритм.md"
 PUT_VORKFLOU = KOREN / ".github" / "workflows"
+PUT_AGENTS = KOREN / "AGENTS.md"
 
 sys.path.insert(0, str(KOREN / "scripts"))
 import konstanty as k  # noqa: E402 — EDINYI_TSIKL, источник стадий
+
+# допуск расхождения числа карточек (улучшение 26): база растёт активно
+# (2260 → 2972 за неделю), точное равенство навигации держать невозможно;
+# дрейф больше 5 % — число устарело настолько, что вводит в заблуждение
+DOPUSK_KARTOCH = 0.05
 
 # внешний whitelist: §N.M со старшим N ≤ 10, которые живут во внешнем
 # документе требований (не внутренние разделы алгоритма)
@@ -147,18 +160,70 @@ def _shag_e() -> list[str]:
     return problemy
 
 
+def _shag_f() -> list[str]:
+    """F. Числа навигации AGENTS.md ↔ факт скана (улучшение 26)."""
+    if not PUT_AGENTS.is_file():
+        return []
+    text = PUT_AGENTS.read_text(encoding="utf-8")
+    problemy: list[str] = []
+    # факт скана — baza.Baza (канонический счётчик трекеров: дайджест
+    # единого трекера «Карточек: N» — issue_trackers.py:3644 по len(b.cards));
+    # импорт ленивый — парсинг всей базы нужен только этому шагу
+    import baza as baza_mod  # noqa: PLC0415
+
+    fakt = len(baza_mod.Baza(KOREN).cards)
+    m = re.search(r"~?(\d{3,5})\s*карточ", text)
+    if not m:
+        problemy.append(
+            "F. В AGENTS.md не найдено «~N карточек» (формулировка изменена? "
+            "обновить аудит)")
+    else:
+        zayavl = int(m.group(1))
+        dreyf = abs(zayavl - fakt) / max(fakt, 1)
+        if dreyf > DOPUSK_KARTOCH:
+            problemy.append(
+                f"F. AGENTS.md заявляет ~{zayavl} карточек, факт скана {fakt} "
+                f"(дрейф {dreyf:.0%} > 5 %) — обновить число навигации "
+                "(улучшение 26: числа навигации не должны врать)")
+    m = re.search(r"(\d+)\s*зон данных", text)
+    fakt_zon = len({z[0] for z in k.KARTA_ZON})
+    if not m:
+        problemy.append(
+            "F. В AGENTS.md не найдено «N зон данных» (формулировка изменена? "
+            "обновить аудит)")
+    else:
+        zayavl_zon = int(m.group(1))
+        if zayavl_zon != fakt_zon:
+            problemy.append(
+                f"F. AGENTS.md заявляет {zayavl_zon} зон данных, факт "
+                f"{fakt_zon} (KARTA_ZON) — обновить число навигации")
+    m = re.search(r"\|(\s*`?\.github/workflows/`?\s*\|\s*)(\d+)\s*воркфлоу", text)
+    fakt_vf = len(list(PUT_VORKFLOU.glob("*.yml")))
+    if not m:
+        problemy.append(
+            "F. В AGENTS.md не найдено «N воркфлоу» (формулировка изменена? "
+            "обновить аудит)")
+    else:
+        zayavl_vf = int(m.group(2))
+        if zayavl_vf != fakt_vf:
+            problemy.append(
+                f"F. AGENTS.md заявляет {zayavl_vf} воркфлоу, факт {fakt_vf} "
+                "(.github/workflows/*.yml) — обновить число навигации")
+    return problemy
+
+
 def main() -> int:
     print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
-    for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e):
+    for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f):
         problemy.extend(shag())
     if problemy:
         print(f"=== РАСХОЖДЕНИЯ: {len(problemy)} ===")
         for p in problemy:
             print(f"  ! {p}")
         return 1
-    print("=== РАСХОЖДЕНИЙ НЕТ (стадии, воркфлоу, ссылки, триггеры "
-          "согласованы) ===")
+    print("=== РАСХОЖДЕНИЙ НЕТ (стадии, воркфлоу, ссылки, триггеры, "
+          "числа навигации согласованы) ===")
     return 0
 
 
