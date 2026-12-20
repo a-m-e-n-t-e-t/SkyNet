@@ -73,6 +73,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 # используется Трекером 6 §6 (enum-синхронизация шаблоны ↔ линтер).
 from konstanty import (  # noqa: F401 — ре-экспорт для потребителей cc.*
     BEZ_CHEK_LISTA,
+    FIZICHESKIE_PREDIELY,
     ISPOLZOVANIE_IZDELI,
     KATEGORII_IZDELI,
     KATEGORII_MODELEI,
@@ -80,6 +81,7 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     KATEGORII_STANDARTOV,
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
+    LORENTS_ELEKTRONNYI,
     NAPRAVLENIYA_ULUCHSHENIYA,
     OTBRASYVAEMOST,
     PARAMETRY_MATERIALA,
@@ -92,6 +94,8 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     SREDY_HIMSTOIKOSTI,
     TIPY_MODELEI,
     VARIANTY_STRUKTUR,
+    WIEDEMANN_POROG_METALLA,
+    WIEDEMANN_T_K,
     ZONY_IZDELI,
     ZONY_PLANO,
 )
@@ -152,6 +156,49 @@ def ne_zapolnyaetsya_po_prichine(val) -> bool:
     Трекер 1 (раздел «Заполненность значений полей»)."""
     return (isinstance(val, str)
             and val.strip().startswith(PRICHINA_NEZAPOLNENIYA))
+
+
+def _chislo_bez_bool(val) -> bool:
+    """Значение — число (int/float), но не bool (bool — подкласс int)."""
+    return isinstance(val, (int, float)) and not isinstance(val, bool)
+
+
+def _fizicheskii_audit(variant: dict, tag: str, errors: list[str]) -> None:
+    """Физический аудит числовых свойств варианта материала — улучшение 1
+    «проблемы/реестр_улучшений.md» (2026-12-20, анализ/2026-12-10_анализ_ии_улучшений.md
+    Q1.4=А2-1): значения вне справочника пределов — ошибка; ловит перепутанные
+    единицы и порядок величины (г/см³↔кг/м³, К↔°C, МПа↔ГПа), не разброс марок.
+    Wiedemann–Franz: металл (σ ≥ 10⁶ См/м) не может иметь теплопроводность ниже
+    электронного предела σ·L·T. Справочник — konstanty.py: FIZICHESKIE_PREDIELY;
+    категоризация — lint_backlog.py, категория C (физика)."""
+    for blok in ("механические", "термические", "электрические_магнитные"):
+        pod = variant.get(blok)
+        if not isinstance(pod, dict):
+            continue
+        for pole, zn in pod.items():
+            kluch = f"{blok}.{pole}"
+            if kluch not in FIZICHESKIE_PREDIELY or not _chislo_bez_bool(zn):
+                continue
+            mn, mkh = FIZICHESKIE_PREDIELY[kluch]
+            if not (mn <= float(zn) <= mkh):
+                errors.append(
+                    f"{tag}: {blok}.{pole} = {zn!r} вне физических пределов "
+                    f"[{mn}…{mkh}] (справочник konstanty.py: FIZICHESKIE_PREDIELY; "
+                    "сверить единицы и источник)")
+    term = variant.get("термические")
+    elmag = variant.get("электрические_магнитные")
+    sigma = (elmag.get("электропроводность_S_м")
+             if isinstance(elmag, dict) else None)
+    lam = (term.get("теплопроводность_вт_м_к")
+           if isinstance(term, dict) else None)
+    if _chislo_bez_bool(sigma) and _chislo_bez_bool(lam) \
+            and float(sigma) >= WIEDEMANN_POROG_METALLA:
+        nizh = float(sigma) * LORENTS_ELEKTRONNYI * WIEDEMANN_T_K
+        if float(lam) < nizh:
+            errors.append(
+                f"{tag}: Wiedemann–Franz: теплопроводность {lam!r} ниже электронного "
+                f"предела ≈{nizh:.3g} (σ·L·{WIEDEMANN_T_K:.0f} K) — проверить единицы "
+                "σ/λ или источник значений")
 
 
 # ─────────────────────────── обход базы знаний ───────────────────────────
@@ -556,6 +603,7 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                 # подавления»: fix первого не должен вскрывать следующий)
                 errors.append(f"{tag}: вариант {bv!r} вне enum (14 значений, v10.1)")
             for v in sv:
+                _fizicheskii_audit(v, tag, errors)
                 kg = v.get("кристаллография")
                 if isinstance(kg, dict) and kg.get("сингония") is not None:
                     sg = str(kg.get("сингония"))
