@@ -200,5 +200,3 @@ cas: 82642-19-1   # Википедия (Lanthanum gallium silicate); часть 
 - [Roshchupkin и др., Crystals 2023 (PMC) — Coefficients of Thermal Expansion in La3Ga5SiO14: αa = 5.64×10⁻⁶ K⁻¹, αc = 6.08×10⁻⁶ K⁻¹ (25–800 °C)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10302465/) (проверено 2026-12-20)
 - [Aubert и др., Sensors 2021 (PMC) — поверхностная деградация LGS при 800–1200 °C в воздухе: фаза La14GaxSi9−xO39−x/2, 1–2 мкм; SAW-работа до 1140 °C; K² 0.4–0.5 %](https://pmc.ncbi.nlm.nih.gov/articles/PMC8434677/) (проверено 2026-12-20)
 - [xdage — Langasite crystal calculator: $675–680/пластина 3–4″ epi-ready, Q 18 420, K² 0.42 %, vR 2663 м/с, срезы (0°, 138.5°, 26.6°) и (0°, 22°, 35°)](https://www.xdage.com/business-simulations/langasite-crystal-calculator) (проверено 2026-12-20)
-
-
