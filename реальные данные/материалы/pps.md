@@ -1,6 +1,6 @@
 ---
 id: material_pps
-cas: null   # полимер PPS — по данным источников сессии CAS 25233-93-0 упоминается вендором (foods-additive: «CAS 25233-93-0»); полимерный продуктовый номер уточняется — принято решение не переименовывать заглушку без верификации номера (долг поиска: подтверждение CAS в авторитетном реестре)
+cas: '26125-40-6'   # верифицировано 2026-12-21 веб-поиском (партия Б2 «вещества без CAS»): Wikidata Q146218 (CAS 26125-40-6, EC 607-869-0) / FDA FCS Inventory (CAS Reg. No. 26125-40-6) / ChemicalBook CB6317773 / EPA CompTox DTXSID5094232 — основной номер полимера; торговые/альтернативные: 25233-93-0 (foods-additive, Befar — прежний комментарий), 25212-74-2 (FDA FCN, второй номер), 9016-75-5 (NIST WebBook «Poly (phenylene sulfide)») — номером карточки основной реестровый — долг закрыт
 тип: материал
 класс: полимер
 химический_состав: 'Полифениленсульфид PPS: (C₆H₄S)n — полу кристаллический высокотемпературный термопласт; сшиваемый/линейный (Ryton/Fortron)'
@@ -118,6 +118,8 @@ cas: null   # полимер PPS — по данным источников се
 - `pbt_gf30` — дешевле, ниже температурное окно (HDT 205 °C).
 
 ## Источники
+
+- [партия Б2 «вещества без CAS», 2026-12-21] CAS 26125-40-6 (PPS, основной реестровый) — Wikidata Q146218 «poly(p-phenylene sulfide)» (CAS 26125-40-6, EC 607-869-0); FDA FCS Inventory (Polyphenylene sulfide — CAS Reg. No. 26125-40-6 or 25212-74-2); ChemicalBook CB6317773 Poly(1,4-phenylene sulfide) (CAS No. 26125-40-6); EPA CompTox DTXSID5094232; альтернативные номера в торговых источниках: 25233-93-0 (foods-additive/Befar — прежний комментарий карточки), 9016-75-5 (NIST WebBook «Poly (phenylene sulfide)»): https://m.chemicalbook.com/ChemicalProductProperty_EN_CB6317773.htm ; https://www.wikidata.org/wiki/Q146218 ; https://webbook.nist.gov/cgi/cbook.cgi?ID=C9016755 (проверено 2026-12-21)
 
 - [MCAM — PPS: unfilled ρ ~1.35 г/см³; reinforced до 1.66](https://www.mcam.com/en/products/pps) (проверено 2026-12-20)
 - [Polyfluoro — PPS: полу кристаллический высокотемпературный, непрерывно 200–240 °C, нет растворителей при 200 °C](https://polyfluoroltd.com/blog/polyphenylene-sulfide-pps-a-robust-polymer-with-multiple-applications) (проверено 2026-12-20)
