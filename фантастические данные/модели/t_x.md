@@ -106,7 +106,7 @@ relations:
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_ads-b_priemnik
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_keramo_titanovaya_broneplita
   - izdelie_iridium_sbd
 реализация_ии:
@@ -327,7 +327,7 @@ graph TD
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t_x/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t_x/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_ads-b_priemnik`](../../результаты/модели/t_x/реальная реализация/ads-b_priemnik/_index.md)
-  - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/t_x/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/t_x/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_keramo_titanovaya_broneplita`](../../результаты/модели/t_x/реальная реализация/keramo_titanovaya_broneplita/_index.md)
 - ИИ-улучшенные (`реализация_ии`):
   - [`izdelie_SkyNet-TX`](../../результаты/модели/t_x/доработанная ии реализация/_index.md)

@@ -101,7 +101,7 @@ relations:
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
   - izdelie_neurointerfeis_openbci_cyton
 реализация_ии:
@@ -325,7 +325,7 @@ graph TD
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/marcus_wright/реальная реализация/flat-face_couplings_iso_16028/_index.md)
 - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/marcus_wright/реальная реализация/ads-b_priemnik/_index.md)
-- [`izdelie_SkyNet-LegActuator`](../../результаты/модели/marcus_wright/реальная реализация/SkyNet-LegActuator/_index.md)
+- [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/marcus_wright/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_zhivaya_inzhenernaya_kozha_apligraf`](../../результаты/модели/marcus_wright/реальная реализация/zhivaya_inzhenernaya_kozha_apligraf/_index.md)
 - ИИ-улучшенные (`реализация_ии`):
   - [`izdelie_SkyNet-MarcusWright`](../../результаты/модели/marcus_wright/доработанная ии реализация/_index.md)

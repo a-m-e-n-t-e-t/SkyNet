@@ -99,7 +99,7 @@ relations:
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_ads-b_priemnik
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_zhivaya_inzhenernaya_kozha_apligraf
   - izdelie_stm32
 реализация_ии:
@@ -323,7 +323,7 @@ graph TD
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/cameron_phillips/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/cameron_phillips/реальная реализация/flat-face_couplings_iso_16028/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/cameron_phillips/реальная реализация/ads-b_priemnik/_index.md)
-- [`izdelie_SkyNet-LegActuator`](../../результаты/модели/cameron_phillips/реальная реализация/SkyNet-LegActuator/_index.md)
+- [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/cameron_phillips/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_zhivaya_inzhenernaya_kozha_apligraf`](../../результаты/модели/cameron_phillips/реальная реализация/zhivaya_inzhenernaya_kozha_apligraf/_index.md)
 - ИИ-улучшенные (`реализация_ии`):
   - [`izdelie_SkyNet-Cameron`](../../результаты/модели/cameron_phillips/доработанная ии реализация/_index.md)

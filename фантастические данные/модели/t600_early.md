@@ -78,7 +78,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_silikonovaya_kozha_epidermis
 реализация_ии: []
 метаданные:
@@ -224,7 +224,7 @@ T-600 (Series 600) — ранняя модель-инфильтратор Skynet
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/t600_early/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t600_early/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t600_early/реальная реализация/flat-face_couplings_iso_16028/_index.md)
-  - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/t600_early/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/t600_early/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_silikonovaya_kozha_epidermis`](../../результаты/модели/t600_early/реальная реализация/silikonovaya_kozha_epidermis/_index.md)
 - ИИ-улучшенные реализации не зафиксированы.
 

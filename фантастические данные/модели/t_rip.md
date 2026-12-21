@@ -74,7 +74,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_SkyNet-PowerBackpack
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
@@ -251,7 +251,7 @@ T-RIP (T-800 prototype) — первый серийный T-800 в T:S; без �
   - [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/t_rip/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md)
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/t_rip/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/t_rip/реальная реализация/flat-face_couplings_iso_16028/_index.md)
-  - [`izdelie_SkyNet-LegActuator`](../../результаты/модели/t_rip/реальная реализация/SkyNet-LegActuator/_index.md)
+  - [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/t_rip/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_SkyNet-PowerBackpack`](../../результаты/модели/t_rip/реальная реализация/SkyNet-PowerBackpack/_index.md)
   - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/t_rip/реальная реализация/reshetchatyi_karkas/_index.md)
   - [`izdelie_ads-b_priemnik`](../../результаты/модели/t_rip/реальная реализация/ads-b_priemnik/_index.md)

@@ -102,7 +102,7 @@ relations:
   - izdelie_flat-face_couplings_iso_16028
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
-  - izdelie_SkyNet-LegActuator
+  - izdelie_mit_mini_cheetah_qdd_aktuator
   - izdelie_zhidkometallicheskaya_obolochka_galinstan
   - izdelie_usb-c
 реализация_ии:
@@ -289,7 +289,7 @@ graph TD
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/rev9/реальная реализация/flat-face_couplings_iso_16028/_index.md)
 - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/rev9/реальная реализация/reshetchatyi_karkas/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/rev9/реальная реализация/ads-b_priemnik/_index.md)
-- [`izdelie_SkyNet-LegActuator`](../../результаты/модели/rev9/реальная реализация/SkyNet-LegActuator/_index.md)
+- [`izdelie_mit_mini_cheetah_qdd_aktuator`](../../результаты/модели/rev9/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md)
   - [`izdelie_zhidkometallicheskaya_obolochka_galinstan`](../../результаты/модели/rev9/реальная реализация/zhidkometallicheskaya_obolochka_galinstan/_index.md)
 - ИИ-улучшенные (`реализация_ии`):
   - [`izdelie_SkyNet-Rev9`](../../результаты/модели/rev9/доработанная ии реализация/_index.md)
