@@ -1,6 +1,6 @@
 ---
 id: material_srfe12o19
-cas: null                        # соединение SrFe12O19 (гексаферрит стронция) — CAS-записи в открытых реестрах не найдено — долг поиска
+cas: '12023-91-5'   # верифицировано 2026-12-21 веб-поиском (партия Б2 «вещества без CAS»): LT Chem SDS / Advanced Energy (Ovation 35162) / Alfa Chemistry / TechServe / ChemicalBook CB3493555 — 5 независимых источников — долг закрыт
 тип: материал
 класс: керамика                  # оксидная магнитотвёрдая керамика (M-фаза гексаферрита)
 химический_состав: 'SrFe12O19 (гексаферрит стронция, M-фаза: SrO·6Fe2O3; оксиды железа и стронция — зернистая керамика магнитотвёрдого класса)'
@@ -143,6 +143,7 @@ SrFe12O19 — гексаферрит стронция (M-фаза SrO·6Fe2O3): 
 
 ## Источники
 
+- [партия Б2 «вещества без CAS», 2026-12-21] CAS 12023-91-5 (SrFe12O19) — 5 независимых источников: LT Chem SDS (CAS 12023-91-5); Advanced Energy — Strontium Ferrite Ovation 35162 Circulator SDS (Formula = SrFe12O19, CAS Number 12023-91-5); Alfa Chemistry — Strontium Ferrite Nanopowder (CAS 12023-91-5); TechServe — Strontium Ferrite (12023-91-5, линейная формула SrFe₁₂O₁₉); ChemicalBook CB3493555 (CAS No. 12023-91-5): https://ltschem.com/sds/SrFe12O19 ; https://www.alfa-chemistry.com/product/strontium-ferrite-nanoparticles-nanopowder-cas-12023-91-5-282559.html ; https://m.chemicalbook.com/ChemicalProductProperty_EN_CB3493555.htm (проверено 2026-12-21)
 - ResearchGate 362113082 «Roles of coercivity and remanent flux density… (IPMSM)» —
   коммерческий (BH)max 4.62 MGOe: https://www.researchgate.net/publication/362113082 (проверено 2026-12-19)
 - TXST Digital Repository «Magnetic and morphological characterization of SrFe12O19/PA12

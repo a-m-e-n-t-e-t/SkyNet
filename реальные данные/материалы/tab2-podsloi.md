@@ -1,6 +1,6 @@
 ---
 id: material_tab2-podsloi
-cas: null   # подслой TaB₂ (борид тантала; соединение) — CAS на доступных страницах не указан
+cas: '12007-35-1'   # верифицировано 2026-12-21 веб-поиском (партия Б2 «вещества без CAS»): EPA SRS (Tantalum boride TaB₂ — CAS 12007-35-1, формула B₂Ta) / Stanford Advanced Materials / Alfa Chemistry — 3 независимых источника; не путать с моноборидом TaB — 12007-07-7 (PubChem CID 82792)
 тип: материал
 класс: керамика                # уточнено (MP-5): диборид тантала — боридная керамика, не прочее
 химический_состав: TaB₂-подслой
@@ -126,6 +126,7 @@ TaB₂-подслой
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- [партия Б2 «вещества без CAS», 2026-12-21] CAS 12007-35-1 (TaB₂) — 3 независимых источника: EPA SRS Substance Details (Tantalum boride TaB₂ — CAS Number 12007-35-1, formula B₂Ta, MW 202,57); Stanford Advanced Materials — TaB₂ Powder (CAS 12007-35-1); Alfa Chemistry — Tantalum boride (12007-35-1); различие с моноборидом: PubChem — TaB (BTa) CID 82792, CAS 12007-07-7: https://cdxapps.epa.gov/oms-substance-registry-services/substance-details/174342 ; https://www.samaterials.com/ceramic-material/2556-tantalum-diboride-tab2-powder.html ; https://pubchem.ncbi.nlm.nih.gov/compound/Tantalum-boride (проверено 2026-12-21)
 - Wikipedia, «Tantalum boride»: твёрдость ~30 ГПа, стойкость к окислению ниже 700 °C: <https://en.wikipedia.org/wiki/Tantalum_boride> (источник уже в asrg__ии, проверено 2026-12-01)
 - Zhang X. et al., Materials Letters 62 (2008), «Synthesis, densification, and mechanical properties of TaB₂»: Tпл 3200 °C, твёрдость 24,5 ГПа: <https://www.sciencedirect.com/science/article/abs/pii/S0167577X08005880> (проверено 2026-12-12)
 - Šroba V. et al., J. Vac. Sci. Technol. A 38, 033408 (2019/2020), «Structure evolution and mechanical properties of hard tantalum diboride»: плёнки TaB₂±x — твёрдость 27–43 ГПа: <https://pubs.aip.org/avs/jva/article/38/3/033408/98407/Structure-evolution-and-mechanical-properties-of> (проверено 2026-12-12)

@@ -1,6 +1,6 @@
 ---
 id: material_yb2sio5
-cas: null   # ортосиликат иттербия Yb₂SiO₅ — единого CAS-номера в источниках не найдено
+cas: null   # ортосиликат иттербия Yb₂SiO₅ — подтверждённого CAS-номера нет: веб-поиск 2026-12-21 (партия Б2 «вещества без CAS») — бazaar-источники противоречивы (1314-37-0 — номер ОКСИДА Yb₂O₃, не силиката; 12027-88-2 у поставщиков расходится между yttrium- и ytterbium-silicate), авторитетные реестры (PubChem/EPA SRS/ChemicalBook) соединение не регистрируют — номер не вносится («нет данных ≠ ответ»); долг поиска остаётся
 тип: материал
 класс: керамика                # уточнено (MP-6b): силикатная керамика EBC, не металл
 химический_состав: Yb₂SiO₅
@@ -127,6 +127,7 @@ Yb₂SiO₅
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- [партия Б2 «вещества без CAS», 2026-12-21 — номер не подтверждён] кандидаты отклонены: nanochemazone — Yb₂SiO₅ «CAS 1314-37-0» (номер принадлежит оксиду Yb₂O₃ — отклонён); Stanford Advanced Materials UK — Yb₂Si₂O₇/Yb₂SiO₅ «CAS 12027-88-2» (BenchChem относит 12027-88-2 к yttrium silicate — противоречие, отклонён); PubChem/EPA SRS/ChemicalBook — Yb₂SiO₅ не регистрируют: https://www.samaterials.co.uk/yb2si2o7-powder.html (проверено 2026-12-21 — поисковая выдача, кандидаты отклонены)
 - Wikipedia, «Environmental barrier coatings» (EBC для SiC/SiC — редкоземельные силикаты Yb₂SiO₅/Yb₂Si₂O₇): <https://en.wikipedia.org/wiki/Environmental_barrier_coatings> (проверено 2026-12-01)
 - Ridley M. et al., J. Am. Ceram. Soc. (2020), «Tailoring thermal properties of multi-component rare earth monosilicates»: λ Yb₂SiO₅ ~ 2,2 Вт/(м·К) при комнатной T (литературные измеренные): <https://patrickehopkins.com/wp-content/uploads/2020/07/ridley2020aa.pdf> (проверено 2026-12-12)
 - «Mechanical and Thermal Properties of Yb₂SiO₅: A Promising Material for T/EBCs Applications» (RG 291384842): средний КТР 6,3·10⁻⁶ 1/К: <https://www.researchgate.net/publication/291384842> (проверено 2026-12-12)

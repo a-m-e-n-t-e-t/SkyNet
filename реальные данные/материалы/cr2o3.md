@@ -1,6 +1,6 @@
 ---
 id: material_cr2o3
-cas: null                        # не заполняется по причине: CAS 1308-38-9 известен для Cr2O3, но в использованных источниках сессии (Wikipedia/PMC/Oerlikon) номер не зафиксирован — долг поиска (внести при следующей верификации)
+cas: '1308-38-9'   # верифицировано 2026-12-21 веб-поиском (партия Б2 «вещества без CAS»): Wikipedia (инфобокс CAS 1308-38-9) / PubChem CID 517277 / American Elements / Stanford Advanced Materials — 4 независимых источника; номер из прежнего комментария подтверждён — долг закрыт
 названия: ['оксид хрома(III)', 'Cr2O3', 'хромия', 'эсколаит', 'chromium oxide']   # синонимы ТОГО ЖЕ вещества; НЕ заменители
 тип: материал
 класс: керамика
@@ -122,6 +122,8 @@ MgO (карточка 1309-48-4 — родственная огнеупорна�
 
 ## Источники
 
+- [партия Б2 «вещества без CAS», 2026-12-21] CAS 1308-38-9 (Cr2O3) — 4 независимых источника: Wikipedia Chromium(III) oxide (CAS Number 1308-38-9, EC 215-160-9); PubChem Chromia CID 517277; American Elements (CAS 1308-38-9); Stanford Advanced Materials (CAS 1308-38-9): https://en.wikipedia.org/wiki/Chromium(III)_oxide ; https://pubchem.ncbi.nlm.nih.gov/compound/Chromia (проверено 2026-12-21)
+
 - [верификация Б2, 2026-12-19 — вторые независимые источники] Wikipedia Chromium(III) oxide — Density 5.22 г/см³, Тпл 2435 °C (точные совпадения); SpringerMaterials — «high melting point of approximately 2,435 °C and a density of about 5.22 g/cm³»; Wang 2012 (OSTI, first-principles) — bulk modulus Cr₂O₃ ~240 ГПа при 300 К (модуль объёмный; карточный Young 152 ГПа остаётся по первичному источнику): https://en.wikipedia.org/wiki/Chromium(III)_oxide; https://materials.springer.com/substance/961338/chromium(iii)_oxide (проверено 2026-12-19)
 
 - Wikipedia — Chromium(III) oxide (плотность 5.22 г/см³, плавление 2435 °C, зелёные кристаллы): https://en.wikipedia.org/wiki/Chromium(III)_oxide (проверено 2026-12-16)
@@ -132,7 +134,7 @@ MgO (карточка 1309-48-4 — родственная огнеупорна�
 ## Чек-лист заполнения
 
 - [x] класс: керамика (enum).
-- [x] cas: null с честной причиной (номер известен, но не зафиксирован в источниках сессии — долг поиска).
+- [x] cas: '1308-38-9' — верифицирован 4 независимыми источниками (Wikipedia/PubChem/AmericanElements/SAM, 2026-12-21); номер из прежнего комментария подтверждён.
 - [x] структурные_варианты: реальный вариант; ровно один «основной: да» (F5).
 - [x] свойства: числа только с источниками (диапазоны — со средним и пометкой); остальные — null с причиной.
 - [x] - [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: 5.22/2435 — Wikipedia и SpringerMaterials (точная сверка); bulk 240 ГПа — Wang 2012 OSTI; Young 152 — по первичному источнику).
