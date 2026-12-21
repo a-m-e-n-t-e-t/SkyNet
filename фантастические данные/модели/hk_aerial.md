@@ -106,7 +106,7 @@ relations:
   - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
   - izdelie_razryvnye_mufty_iso_16028
   - izdelie_flat-face_couplings_iso_16028
-  - izdelie_halve
+  - izdelie_brainchip_akida_2
   - izdelie_reshetchatyi_karkas
   - izdelie_ads-b_priemnik
   - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
@@ -307,7 +307,7 @@ graph TD
   - [`izdelie_razryvnye_mufty_iso_16028`](../../результаты/модели/hk_aerial/реальная реализация/razryvnye_mufty_iso_16028/_index.md)
   - [`izdelie_flat-face_couplings_iso_16028`](../../результаты/модели/hk_aerial/реальная реализация/flat-face_couplings_iso_16028/_index.md)
   - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/hk_aerial/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
-- [`izdelie_halve`](../../результаты/модели/hk_aerial/реальная реализация/halve/_index.md)
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md)
 - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md)
 - [`izdelie_ads-b_priemnik`](../../результаты/модели/hk_aerial/реальная реализация/ads-b_priemnik/_index.md)
 - ИИ-улучшенные (`реализация_ии`):

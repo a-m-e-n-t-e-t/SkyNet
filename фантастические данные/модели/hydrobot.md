@@ -94,7 +94,7 @@ relations:
 реализация_промышленная:
   - izdelie_kapillyarnaya_teplovaya_trubka
   - izdelie_reshetchatyi_karkas
-  - izdelie_halve
+  - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_nasa_asc-e_srsc
   - izdelie_superkondensatory

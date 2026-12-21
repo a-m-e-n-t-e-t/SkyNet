@@ -87,7 +87,7 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
-  - izdelie_halve
+  - izdelie_brainchip_akida_2
   - izdelie_kondensatory_keramicheskie
   - izdelie_sic_mosfet
   - izdelie_tverdooksidnyi_toplivnyi_element
@@ -308,7 +308,7 @@ graph TD
 ## Реализации
 
 - Промышленные (`реализация_промышленная`):
-  - [`izdelie_halve`](../../результаты/модели/t_x/реальная реализация/halve/_index.md)
+  - [`izdelie_brainchip_akida_2`](../../результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md)
   - [`izdelie_kondensatory_keramicheskie`](../../результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md)
   - [`izdelie_sic_mosfet`](../../результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md)
   - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)

@@ -82,7 +82,7 @@ relations:
 реализация_промышленная:
   - izdelie_kapillyarnaya_teplovaya_trubka
   - izdelie_ads-b_priemnik
-  - izdelie_halve
+  - izdelie_brainchip_akida_2
   - izdelie_superkondensatory
   - izdelie_SkyNet-HKAerial
   - izdelie_SkyNet-Rev9
@@ -210,7 +210,7 @@ graph TD
 - Промышленные (`реализация_промышленная`):
   - [`izdelie_kapillyarnaya_teplovaya_trubka`](../../результаты/модели/aerostat/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md)
   - [`izdelie_ads-b_priemnik`](../../результаты/модели/aerostat/реальная реализация/ads-b_priemnik/_index.md)
-  - [`izdelie_halve`](../../результаты/модели/aerostat/реальная реализация/halve/_index.md)
+  - [`izdelie_brainchip_akida_2`](../../результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md)
   - [`izdelie_superkondensatory`](../../результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md)
   - `izdelie_SkyNet-HKAerial` (карточка реализации не найдена)
   - `izdelie_SkyNet-Rev9` (карточка реализации не найдена)

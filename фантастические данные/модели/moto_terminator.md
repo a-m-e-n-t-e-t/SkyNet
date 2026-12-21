@@ -85,7 +85,7 @@ relations:
 реализация_промышленная:
   - izdelie_ads-b_priemnik
   - izdelie_reshetchatyi_karkas
-  - izdelie_halve
+  - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_nasa_asc-e_srsc
   - izdelie_superkondensatory
