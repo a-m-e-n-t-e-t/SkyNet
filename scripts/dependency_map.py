@@ -1125,7 +1125,7 @@ def pravilo_skripty(root: pathlib.Path, izmenennye: set,
     for rel in sorted(udalennye):
         if not rel.startswith("scripts/") or not rel.endswith(".py"):
             continue
-        gde = sorted(upominaniya.get(rel, []) - izmenennye)
+        gde = sorted(upominaniya.get(rel, set()) - izmenennye)
         if not gde:
             continue
         n.append(Narushenie(
