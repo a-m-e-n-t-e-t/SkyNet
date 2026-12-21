@@ -2447,6 +2447,130 @@ def net_razdely_kartochki(zona: str, sh: dict, fm: dict,
     return net_razd, uslovnye_razd
 
 
+def diff_kartochki(b: Baza, root: pathlib.Path, cel: str) -> tuple[str, int]:
+    """Мигратор-дифф «шаблон зоны → карточка» (улучшение №7 «проблемы/
+    реестр_улучшений.md», А2-4/Q5.1 — генератор диффа для ускорения волн
+    R7): полные структурные отличия ОДНОЙ карточки от шаблона зоны —
+    отсутствующие обязательные/условные поля, дрейф полей вне шаблона,
+    расхождение версия_схемы, недостающие разделы тела — одной командой
+    (`--diff`). Заготовка для пересмотра R7: правка полей — решение
+    сессии, авто-миграция НЕ выполняется (семантика — ИИ, критерий §6.6
+    единого алгоритма). Цель — относительный путь, стем файла или id;
+    возвращает (текст отчёта, код: 0 — карточка найдена / 2 — нет)."""
+    naid = [c for c in b.cards
+            if c["rel"] == cel or c["path"].stem == cel
+            or str((c["fm"] or {}).get("id") or "") == cel]
+    if not naid:
+        print(f"! Карточка не найдена: {cel} (цель — rel-путь, стем или id)",
+              file=sys.stderr)
+        return "", 2
+    if len(naid) > 1:
+        print(f"! Цель неоднозначна ({len(naid)} совпадений) — взята первая: "
+              f"{naid[0]['rel']}", file=sys.stderr)
+    c = naid[0]
+    zona = c["zone"]
+    if zona not in SHABLONY_SOOTVETSTVIYA:
+        return (f"КАРТОЧКА: {c['rel']}\nЗОНА: {zona} — без сверки шаблоном "
+                f"(вне SHABLONY_SOOTVETSTVIYA)\n"), 0
+    # плоские части/сборки v9 зоны изделий — вне сверки (как build_7)
+    if zona == "реальные данные/изделия" and c["тип"] in ("часть", "сборка"):
+        return (f"КАРТОЧКА: {c['rel']}\nЗОНА: {zona}; тип {c['тип']} — плоский v9, "
+                "вне сверки шаблоном (как Трекер 7)\n"), 0
+    put = root / "шаблоны" / SHABLONY_SOOTVETSTVIYA[zona]
+    if not put.exists():
+        return (f"КАРТОЧКА: {c['rel']}\nЗОНА: {zona} — файл шаблона не найден: "
+                f"{put.name}\n"), 0
+    sh = razbor_shablona(put)
+    fm = c["fm"] or {}
+    karty_kl = set(map(str, fm.keys()))
+
+    # обёртки §12.7 и полные ИИ-сборки «работа и и/» — по шаблону типа
+    # (объединение ключей; логика build_7, та же директива 2026-12-17)
+    sh_tip_predka = None
+    if zona.startswith("работа и и/"):
+        tip_predka = str(fm.get("тип") or "")
+        imja_tipa = {"материал": "шаблон_материала.md", "изделие": "шаблон_изделия.md",
+                     "технология": "шаблон_технологии.md", "часть": "шаблон_изделия.md",
+                     "сборка": "шаблон_изделия.md"}.get(tip_predka)
+        if imja_tipa:
+            put_tipa = root / "шаблоны" / imja_tipa
+            if put_tipa.exists():
+                sh_tip_predka = razbor_shablona(put_tipa)
+                if "предок" not in fm:       # полная ИИ-сборка — полная замена
+                    sh = sh_tip_predka
+    ozhidaemye = set(sh["ключи"])
+    if sh_tip_predka:
+        ozhidaemye |= sh_tip_predka["ключи"]
+
+    # условные поля — обязательность по данным карточки (как build_7)
+    net_ucl: set[str] = set()
+    if zona == "реальные данные/материалы":
+        sv = fm.get("структурные_варианты") or []
+        sush = [v for v in sv if isinstance(v, dict) and str(v.get("существует")) == "да"]
+        if "сравнение_структур" in sh["условные"] and "сравнение_структур" not in karty_kl \
+                and len(sush) >= 2:
+            net_ucl.add("сравнение_структур")
+        if "применения_структур" in sh["условные"] and "применения_структур" not in karty_kl:
+            stem = sm.resolve_alias(sm.ref_to_stem(fm.get("id") or c["path"].stem))
+            if len(_ssylki_bom(b).get(stem, set())) >= 2:
+                net_ucl.add("применения_структур")
+
+    net_ob = sh["обязательные"] - karty_kl
+    lish = karty_kl - ozhidaemye
+    text = c.get("text") or c["path"].read_text(encoding="utf-8")
+    net_razd, uslovnye_razd = net_razdely_kartochki(zona, sh, fm, text)
+    meta = fm.get("метаданные")
+    vers = str(meta.get("версия_схемы")) if isinstance(meta, dict) and \
+        meta.get("версия_схемы") not in (None, "") else None
+    vers_sh = sh["версия_схемы"]
+
+    raznoe = sum(1 for x in (net_ob, net_ucl, lish, net_razd) if x) + \
+        (1 if vers is None or (vers_sh not in (None, "", "None") and vers != str(vers_sh)
+         and not (sh_tip_predka and sh_tip_predka["версия_схемы"] not in (None, "", "None")
+                  and vers == str(sh_tip_predka["версия_схемы"]))) else 0)
+
+    # какой шаблон реально сверялся: для «работа и и/» — шаблон типа
+    # (полная ИИ-сборка без «предок») или зона + тип (обёртка §12.7)
+    shablon_v_otchete = SHABLONY_SOOTVETSTVIYA[zona]
+    if zona.startswith("работа и и/") and sh_tip_predka:
+        imja_tipa = ({"материал": "шаблон_материала.md", "изделие": "шаблон_изделия.md",
+                      "технология": "шаблон_технологии.md", "часть": "шаблон_изделия.md",
+                      "сборка": "шаблон_изделия.md"}.get(str(fm.get("тип") or ""))
+                      or "шаблон типа")
+        shablon_v_otchete = (imja_tipa if "предок" not in fm
+                              else f"{SHABLONY_SOOTVETSTVIYA[zona]} + {imja_tipa} (обёртка)")
+    vers_v_otchete = (sh["версия_схемы"] if sh["версия_схемы"] not in (None, "", "None")
+                      else "—")
+
+    ch = []   # строки отчёта
+    ch.append("Мигратор-дифф шаблон → карточка (улучшение №7 реестра улучшений; "
+              "правки полей — решение сессии, авто-миграция не выполняется)")
+    ch.append(f"КАРТОЧКА: {c['rel']}")
+    ch.append(f"ЗОНА: {zona}; СВЕРКА ПО ШАБЛОНУ: {shablon_v_otchete} "
+               f"(версия схемы: {vers_v_otchete})")
+    ch.append("ОБЯЗАТЕЛЬНЫЕ поля шаблона, отсутствующие в карточке: "
+              + (", ".join(sorted(net_ob)) if net_ob else "— нет"))
+    ch.append("УСЛОВНЫЕ поля (обязательность по данным карточки), отсутствующие: "
+              + (", ".join(sorted(net_ucl)) if net_ucl else "— нет"))
+    ch.append("ПОЛЯ карточки ВНЕ шаблона (дрейф схемы): "
+              + (", ".join(sorted(lish)) if lish else "— нет"))
+    if vers is None:
+        ch.append("ВЕРСИЯ СХЕМЫ: в карточке нет")
+    elif vers_sh in (None, "", "None") or vers == str(vers_sh) or \
+            (sh_tip_predka and sh_tip_predka["версия_схемы"] not in (None, "", "None")
+             and vers == str(sh_tip_predka["версия_схемы"])):
+        ch.append(f"ВЕРСИЯ СХЕМЫ: совпадает ({vers})")
+    else:
+        ch.append(f"ВЕРСИЯ СХЕМЫ: карточка {vers} ≠ шаблон {vers_sh} (дрейф)")
+    ch.append("РАЗДЕЛЫ ТЕЛА, отсутствующие: "
+              + (", ".join(net_razd) if net_razd else "— нет (покрытие полное)"))
+    ch.append("ИТОГ: " + (f"{raznoe} отлич(ий) — карточка требует пересмотра "
+                "R7 (заготовка выше)" if raznoe else
+                "структура соответствует шаблону — соизменения полей "
+                "не требуются (протокол пересмотра R7 — раздел 11 правил коммитов)"))
+    return "\n".join(ch) + "\n", 0
+
+
 def build_7(b: Baza, root: pathlib.Path) -> str:
     """Тело Трекера 7: соответствие карточек шаблонам v10/v11."""
     zagolovok = ("Трекер 7 — соответствие карточек шаблонам: ключи front matter, "
@@ -3756,6 +3880,12 @@ def main() -> int:
     ap.add_argument("--report", type=int, metavar="N",
                     help="тело раздела N в stdout (issue-режим; диагностика — "
                          "полная генерация единого трекера: ediny_treker.py)")
+    ap.add_argument("--diff", metavar="ЦЕЛЬ",
+                    help="мигратор-дифф шаблон → карточка (улучшение №7 реестра "
+                         "улучшений): структурные отличия ОДНОЙ карточки от "
+                         "шаблона зоны (обязательные/условные поля, дрейф, "
+                         "версия, разделы тела) — заготовка волны R7; ЦЕЛЬ — "
+                         "rel-путь, стем файла или id")
     ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — родитель scripts/)")
     args = ap.parse_args()
 
@@ -3780,6 +3910,14 @@ def main() -> int:
             return 2
         print(sobrat_telo(args.report, b, root), end="")
         return 0
+
+    # мигратор-дифф (улучшение №7): одна карточка — один отчёт отличий
+    # от шаблона зоны; до/вместо полного вывода тел
+    if args.diff:
+        tekst, kod = diff_kartochki(b, root, args.diff)
+        if tekst:
+            print(tekst, end="")
+        return kod
 
     # по умолчанию — все тела в stdout (диагностика; рабочая генерация —
     # ediny_treker.py: единый трекер проблемы/единый_трекер.md)
