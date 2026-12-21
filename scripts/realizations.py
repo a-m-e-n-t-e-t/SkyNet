@@ -106,6 +106,7 @@ from __future__ import annotations
 import datetime as _dt
 import json
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -194,6 +195,31 @@ def sobrat_dannye(b: Baza) -> dict:
                             (fm.get("критически_необходимые_подсистемы")
                              or []) if k and k not in ozhidaemye]
 
+        # ── (запись 3 «проблемы/нерешенные проблемы.md», закрыта
+        # 2026-12-21) долг поиска опорной платформы: конвенция этапа 2a
+        # — полная платформа класса в базе отсутствует → ближайший
+        # доступный узел + YAML-комментарий «долг поиска: <какая
+        # платформа нужна>»; очередь собирается здесь (была невидима
+        # в трекере — рассеянные комментарии), рендер — реестр
+        # (раздел 13) и Трекер 10 (issue_trackers.py) ──
+        opornye_spisok = [str(x) for x in fm.get("опорные_прототипы") or []]
+        dolg_prototipa = ""
+        blok: list[str] = []
+        for line in (c["text"] or "").splitlines():
+            if line.startswith("опорные_прототипы:"):
+                blok.append(line)
+                continue
+            if blok and line and (line[0].isspace() or line[0] == "-"):
+                blok.append(line)   # продолжение многострочного списка
+            elif blok:
+                break                # следующее поле — блок поля закончен
+        for line in blok:
+            if "#" in line:
+                komment = line.split("#", 1)[1].strip()
+                if re.search(r"долг[а-яё]*\s+поиск[а-яё]*", komment):
+                    dolg_prototipa = komment
+                    break
+
         kartocek = kartocek_ii = 0
         pokryto: set[str] = set()
         bez_podsystem: list[str] = []
@@ -253,6 +279,8 @@ def sobrat_dannye(b: Baza) -> dict:
             "id": mid,
             "путь": c["rel"],
             "ожидаемые": ozhidaemye,
+            "опорные": opornye_spisok,
+            "долг_прототипа": dolg_prototipa,
             "карточек": kartocek,
             "карточек_ии": kartocek_ii,
             "покрыто": sorted(pokryto_ozh),
@@ -313,6 +341,7 @@ def sobrat_dannye(b: Baza) -> dict:
             1 for m in modeli if m["критические_вне_expected"]),
         "_критических_вне_expected_подсистем": sum(
             len(m["критические_вне_expected"]) for m in modeli),
+        "_долгов_прототипов": sum(1 for m in modeli if m["долг_прототипа"]),
     }
     return {"модели": modeli, "сводка": svodka, "сироты": siroty}
 
@@ -368,6 +397,7 @@ def reestr_md(d: dict) -> str:
         f"| Привязок вне канона модели (ошибка — раздел 11) | {s['_привязок_вне_канона']} |",
         f"| Моделей: критические ⊄ expected (директива 2026-12-10 — попытка найти источники, раздел 12) | {s['_критических_вне_expected_моделей']} |",
         f"| — критических подсистем вне expected | {s['_критических_вне_expected_подсистем']} |",
+        f"| Долгов поиска опорных платформ (этап 2a — очередь раздела 13; запись 3 закрыта 2026-12-21) | {s['_долгов_прототипов']} |",
         "",
     ]
 
@@ -592,6 +622,31 @@ def reestr_md(d: dict) -> str:
                           + ", ".join(f"`{p}`"
                                       for p in m["критические_вне_expected"])
                           + " |")
+        chasti.append("")
+
+    # ── 13. очередь: долги поиска опорных прототипов платформ ──
+    # (запись 3 «проблемы/нерешенные проблемы.md», закрыта 2026-12-21:
+    # долги в комментариях поля были невидимы трекеру — сбор здесь)
+    chasti += ["## 13. Очередь: долги поиска опорных прототипов платформ "
+               "(этап 2a)", "",
+               "Конвенция этапа 2a (единый алгоритм, раздел 3.5): полная "
+               "платформа класса в базе отсутствует — ближайший доступный "
+               "узел в поле `опорные_прототипы` + YAML-комментарий "
+               "«долг поиска: <какая платформа нужна>». Закрытие долга — "
+               "веб-поиск полной платформы класса по типу_модели: карточка "
+               "изделия-платформы (алгоритм 02) + замена значения поля + "
+               "обратная связь (использование: опорный_прототип_реализации "
+               "— инварианты check_cards.py) + удаление комментария-долга "
+               "тем же коммитом.", ""]
+    s_dolgom = [m for m in d["модели"] if m["долг_прототипа"]]
+    if not s_dolgom:
+        chasti += ["Долгов поиска опорных платформ нет.", ""]
+    else:
+        chasti.append("| Модель | Текущие опорные прототипы | Долг поиска |")
+        chasti.append("|---|---|---|")
+        for m in s_dolgom:
+            teku = ", ".join(f"`{x}`" for x in m["опорные"]) or "—"
+            chasti.append(f"| `{m['id']}` | {teku} | {m['долг_прототипа']} |")
         chasti.append("")
 
     chasti += [f"_Реестр пересоздаётся `{GENERATOR}`; изменение карточек "
