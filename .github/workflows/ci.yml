@@ -103,6 +103,7 @@ on:
       - '.github/workflows/**'
       - 'шаблоны/**'
       - 'scripts/**'
+      - 'tests/**'
       - 'реальные данные/**'
       - 'фантастические данные/**'
       - 'работа и и/**'
@@ -114,6 +115,7 @@ on:
       - '.github/workflows/**'
       - 'шаблоны/**'
       - 'scripts/**'
+      - 'tests/**'
       - 'реальные данные/**'
       - 'фантастические данные/**'
       - 'работа и и/**'
@@ -173,6 +175,28 @@ jobs:
 
       - name: audit_konsistentsii.py
         run: python3 scripts/audit_konsistentsii.py
+
+  # 2026-12-21 (улучшение №9 реестра улучшений — первая ступень smoke-тестов,
+  #   issue №3375): tests/test_smoke.py — 4 pytest (validate_templates 0 ошибок,
+  #   generate_lists --check актуально, check_cards на карточке-фикстуре
+  #   (валидная проходит / повреждённая ловится), sync_materials --check пусто);
+  #   pytest ставится в джобе (в scripts/requirements.txt не добавлен — не нужен
+  #   рабочим воркфлоу, экономия установок); path-фильтры дополнены tests/**.
+  smoke-testy:
+    name: Smoke-тесты живых скриптов (pytest — улучшение №9)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: pytest tests/ (4 теста)
+        run: |
+          pip install pytest
+          python3 -m pytest tests/ -q
 
 # AI review: confirmed template/script freshness (унификация: python-setup)
 
