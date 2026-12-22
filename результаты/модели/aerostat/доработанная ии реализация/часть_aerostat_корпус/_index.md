@@ -3,9 +3,9 @@ id: часть_aerostat_корпус
 тип: реализация_модели
 базовая_модель: SkyNet-Aerostat
 реализует_канонное_изделие: "компактный корпус размером с автомобильное колесо (класс «Flyer»/«Wasps»)"
-используемые_изделия: [izdelie_uhmwpe_dyneema]
+используемые_изделия: []
 используемые_технологии: [autoclave_composite_curing, spiralnaya_navivka]
-используемые_материалы: [carbon_fiber_composite]
+используемые_материалы: [carbon_fiber_composite, 9002-88-4]
 подсистемы_покрыты: [каркас, броня]
 предок: material_carbon_fiber_composite
 предок_путь: реальные данные/материалы/carbon_fiber_composite.md
@@ -16,7 +16,7 @@ id: часть_aerostat_корпус
     источник: 'карточка предка material_carbon_fiber_composite (реальные данные/материалы/carbon_fiber_composite.md) + корневая ии-реализация izdelie_SkyNet-Aerostat (§12.7: улучшения, real_check)'
 real_check:
   статус: требует_проверки
-  метод: 'наследует статус корневой ии-реализации izdelie_SkyNet-Aerostat (требует_проверки); свойства предка — карточка material_carbon_fiber_composite; UHMWPE — карточка izdelie_uhmwpe_dyneema; параметры части — веб-поиск при создании карточки (см. «Источники» тела)'
+  метод: 'наследует статус корневой ии-реализации izdelie_SkyNet-Aerostat (требует_проверки); свойства предка — карточка material_carbon_fiber_composite; UHMWPE — карточка material_9002-88-4; параметры части — веб-поиск при создании карточки (см. «Источники» тела)'
 покрытие_функций_pct: 18
 основные:
   масса_kg: 2.0
@@ -70,12 +70,13 @@ real_check:
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_uhmwpe_dyneema` → [uhmwpe_dyneema](../../../../../реальные данные/изделия/uhmwpe_dyneema.md)
+- (не указаны)
 **Технологии:**
 - `autoclave_composite_curing` → [autoclave_composite_curing](../../../../../реальные данные/технологии/autoclave_composite_curing.md)
 - `spiralnaya_navivka` → [spiralnaya_navivka](../../../../../реальные данные/технологии/spiralnaya_navivka.md)
 
 **Материалы:**
+- `9002-88-4` → [9002-88-4](../../../../../реальные данные/материалы/9002-88-4.md)
 - `carbon_fiber_composite` → [carbon_fiber_composite](../../../../../реальные данные/материалы/carbon_fiber_composite.md)
 
 ## Расчёт параметров
@@ -120,7 +121,7 @@ real_check:
 ## Используемые материалы
 
 - `carbon_fiber_composite` → [`carbon_fiber_composite.md`](../../../../../реальные данные/материалы/carbon_fiber_composite.md)
-- `izdelie_uhmwpe_dyneema` → [`uhmwpe_dyneema.md`](../../../../../реальные данные/изделия/uhmwpe_dyneema.md)
+- `9002-88-4` → [`9002-88-4.md`](../../../../../реальные данные/материалы/9002-88-4.md)
 
 ## Ограничения
 

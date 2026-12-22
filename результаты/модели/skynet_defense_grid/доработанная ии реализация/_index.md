@@ -3,8 +3,8 @@ id: izdelie_SkyNet-DefenseGrid
 тип: реализация_модели
 базовая_модель: SkyNet-DefenseGrid
 используемые_технологии: [autoclave_composite_curing, ebw, parylene_c]
-используемые_материалы: [carbon_fiber_composite, 12069-32-8, 25036-53-7, 7440-50-8]
-используемые_изделия: [izdelie_uhmwpe_dyneema]
+используемые_материалы: [carbon_fiber_composite, 12069-32-8, 25036-53-7, 7440-50-8, 9002-88-4]
+используемые_изделия: []
 предок: izdelie_bronevaya_plita_rha
 предок_путь: реальные данные/изделия/bronevaya_plita_rha.md
 улучшения:
@@ -79,7 +79,7 @@ real_check:
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_uhmwpe_dyneema` → [uhmwpe_dyneema](../../../../реальные данные/изделия/uhmwpe_dyneema.md)
+- (не указаны)
 
 **Технологии:**
 - `autoclave_composite_curing` → [autoclave_composite_curing](../../../../реальные данные/технологии/autoclave_composite_curing.md)
@@ -87,6 +87,7 @@ real_check:
 - `parylene_c` → [parylene_c](../../../../реальные данные/технологии/parylene_c.md)
 
 **Материалы:**
+- `9002-88-4` → [9002-88-4](../../../../реальные данные/материалы/9002-88-4.md)
 - `carbon_fiber_composite` → [carbon_fiber_composite](../../../../реальные данные/материалы/carbon_fiber_composite.md)
 - `12069-32-8` → [12069-32-8](../../../../реальные данные/материалы/12069-32-8.md)
 - `25036-53-7` → [25036-53-7](../../../../реальные данные/материалы/25036-53-7.md)

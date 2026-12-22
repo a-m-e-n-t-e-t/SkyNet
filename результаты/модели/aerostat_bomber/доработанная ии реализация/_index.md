@@ -3,8 +3,8 @@ id: izdelie_SkyNet-AerostatBomber
 тип: реализация_модели
 базовая_модель: SkyNet-AerostatBomber
 используемые_технологии: [autoclave_composite_curing, spiralnaya_navivka, ebw, parylene_c]
-используемые_материалы: [carbon_fiber_composite, ti-6al-4v, 25036-53-7, 7440-50-8]
-используемые_изделия: [izdelie_uhmwpe_dyneema]
+используемые_материалы: [carbon_fiber_composite, ti-6al-4v, 25036-53-7, 7440-50-8, 9002-88-4]
+используемые_изделия: []
 предок: izdelie_reshetchatyi_karkas
 предок_путь: реальные данные/изделия/reshetchatyi_karkas.md
 улучшения:
@@ -79,7 +79,7 @@ real_check:
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_uhmwpe_dyneema` → [uhmwpe_dyneema](../../../../реальные данные/изделия/uhmwpe_dyneema.md)
+- (не указаны)
 
 **Технологии:**
 - `autoclave_composite_curing` → [autoclave_composite_curing](../../../../реальные данные/технологии/autoclave_composite_curing.md)
@@ -88,6 +88,7 @@ real_check:
 - `parylene_c` → [parylene_c](../../../../реальные данные/технологии/parylene_c.md)
 
 **Материалы:**
+- `9002-88-4` → [9002-88-4](../../../../реальные данные/материалы/9002-88-4.md)
 - `carbon_fiber_composite` → [carbon_fiber_composite](../../../../реальные данные/материалы/carbon_fiber_composite.md)
 - `ti-6al-4v` → [ti-6al-4v](../../../../реальные данные/материалы/ti-6al-4v.md)
 - `25036-53-7` → [25036-53-7](../../../../реальные данные/материалы/25036-53-7.md)

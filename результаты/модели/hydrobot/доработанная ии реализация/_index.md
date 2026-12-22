@@ -3,8 +3,8 @@ id: izdelie_SkyNet-Hydrobot
 тип: реализация_модели
 базовая_модель: SkyNet-Hydrobot
 используемые_технологии: [ebw, diffuzionnaya_svarka, parylene_c, gidrofobnoe_pokrytie]
-используемые_материалы: [ti-6al-4v, rubber, 25036-53-7, 7440-50-8]
-используемые_изделия: [izdelie_uhmwpe_dyneema]
+используемые_материалы: [ti-6al-4v, rubber, 25036-53-7, 7440-50-8, 9002-88-4]
+используемые_изделия: []
 предок: izdelie_reshetchatyi_karkas
 предок_путь: реальные данные/изделия/reshetchatyi_karkas.md
 улучшения:
@@ -81,7 +81,7 @@ real_check:
 ## Состав реализации
 
 **Изделия:**
-- `izdelie_uhmwpe_dyneema` → [uhmwpe_dyneema](../../../../реальные данные/изделия/uhmwpe_dyneema.md)
+- (не указаны)
 
 **Технологии:**
 - `ebw` → [ebw](../../../../реальные данные/технологии/ebw.md)
@@ -90,6 +90,7 @@ real_check:
 - `gidrofobnoe_pokrytie` → [gidrofobnoe_pokrytie](../../../../реальные данные/технологии/gidrofobnoe_pokrytie.md)
 
 **Материалы:**
+- `9002-88-4` → [9002-88-4](../../../../реальные данные/материалы/9002-88-4.md)
 - `ti-6al-4v` → [ti-6al-4v](../../../../реальные данные/материалы/ti-6al-4v.md)
 - `rubber` → [rubber](../../../../реальные данные/материалы/rubber.md)
 - `25036-53-7` → [25036-53-7](../../../../реальные данные/материалы/25036-53-7.md)
