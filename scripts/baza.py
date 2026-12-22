@@ -169,6 +169,13 @@ ALIASES = {
     "kevlar_49": "25035-37-4",                 # Kevlar 49 — марка PPTA-волокна (вариант ppta-volokno-kevlar; подтверждено карточкой aramidnyi_kompozit: «Kevlar 29/49, Twaron — волокно 25035-37-4»)
     "cfrp_t800s": "karbon",                    # CFRP T800S — углепластик (марка волокна Toray; вариант cfrp-laminat карточки karbon)
     "cfrp_t1100g": "karbon",                   # CFRP T1100G — углепластик (марка волокна Toray TORAYCA; вариант cfrp-laminat)
+    # партия 4 той же миграции (2026-12-22, issue №3375): формы субстанций —
+    # карточки удалены, субстанции покрыты карточками/заглушками материалов
+    "cnt_volokno": "308068-56-6",               # CNT-волокно (прядь) — форма субстанции CNT (прецедент mwcnt/swcnt)
+    "peek_volokno": "31694-16-3",               # PEEK-волокно — форма субстанции PEEK
+    "pcm_thermal": "cacl2_6h2o",                # PCM (CaCl₂·6H₂O, антарктицит) — субстанция = заглушка cacl2_6h2o
+    "epotek_301_2": "epotek_301-2",             # EPO-TEK 301-2 — карточка материалов (дефисный стем; вариант epotek3012-otverzhdennyi закрывает ссылку sic_mosfet)
+    "silicone_textile_composite": "silicone-textile_composite",  # силикон-текстиль композит — карточка материалов (дефисный стем)
 }
 
 # родительские ключи YAML, под которыми живут списки ссылок на материалы
