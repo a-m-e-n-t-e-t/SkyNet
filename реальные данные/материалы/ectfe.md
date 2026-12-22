@@ -1,6 +1,6 @@
 ---
 id: material_ectfe
-cas: null                        # не заполняется по причине: сополимер этилен-хлортрифторэтилен с диапазонным составом; CAS-номер в источниках сессии не зафиксирован — долг поиска
+cas: '25101-45-5'   # CAS сополимера этилен-хлортрифторэтилен: Wikipedia (ECTFE, ChemSpider), ScienceDirect, Goodfellow (ECTFE Film) — 3 независимых источника; контрольная сумма сходится; найден веб-поиском 2026-12-22
 названия: ['этилен-хлортрифторэтилен', 'ECTFE', 'Halar', 'E-CTFE']   # синонимы ТОГО ЖЕ вещества; НЕ заменители (Halar — Solvay)
 тип: материал
 класс: полимер
@@ -78,7 +78,7 @@ cas: null                        # не заполняется по причин
     url: 'https://www.microsurfacecorp.com/Halar_ECTFE.php; https://www.lesker.com/corrosion-additive-solutions/pdf/halar_ectfe_design_and_processing_guide_en_v2.8.pdf; https://www.ipolymer.com/pdf/Halar.pdf; https://www.sciencedirect.com/topics/engineering/ethylene-chlorotrifluoroethylene; https://www.nevicolor.it/prodotti/ricerca-polimero/solvay/halar-ectfe-drink/documenti/halar-ectfe-typical-properites-en.pdf; сверка верификации Б2: https://www.fabdigit.com/materials/polymer-ectfe (свойства, стойкость); https://www.lookpolymers.com/pdf/Solvay-Specialty-Polymers-Halar-902-Ethylene-Chlorotrifluoroethylene-Copolymer-ECTFE.pdf (Tm 225 °C, 47 МПа) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2026-12-18'
+  обновлено: '2026-12-22'
 ---
 
 # Этилен-хлортрифторэтилен ECTFE (Halar)

@@ -1,6 +1,6 @@
 ---
 id: material_epdm
-cas: null   # сополимер переменного состава (этилен/пропилен/диен 2–12 % — Wikipedia/NETZSCH): единого номера нет; в источниках сессии (Wikipedia, Rahco, NETZSCH, Xometry) верифицированного CAS не приводится — долг поиска
+cas: '25038-36-2'   # CAS EPDM-терполимера ENB-типа (этилен/пропилен/5-этилиден-2-норборнен): GuideChem, BenchChem, RawSource, EPA ChemExPo (curated CAS 25038-36-2) — 4 независимых источника; контрольная сумма сходится; найден веб-поиском 2026-12-22 (ранее в источниках сессии верифицированного номера не было)
 названия: ['этилен-пропилен-диеновый каучук', 'EPDM', 'СКЭПТ', 'EPDM rubber', 'этилен-пропилен-диеновый мономер', 'ethylene propylene diene monomer']   # синонимы ТОГО ЖЕ вещества; НЕ заменители (это «альтернативы»)
 тип: материал
 класс: полимер
@@ -81,7 +81,7 @@ cas: null   # сополимер переменного состава (этил
     url: 'https://en.wikipedia.org/wiki/EPDM_rubber (состав, Tg −54, −50…+150 °C, 17 МПа, ≥300 %, компаунды 0.90–>2.0); https://rahco-rubber.com/materials/epdm-ethylene-propylene-rubber (Шор A 30–90, 500–2500 psi, 100–700 %, температурные границы, стойкость к средам); https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/elastomers/epdm-ethylene-propylene-diene-rubber (терполимер, диен-компонент); https://www.researchsquare.com/article/rs-9297351/latest.pdf (λ = 0.188 Вт/(м·К), RT)'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-21'
+  обновлено: '2026-12-22'
 ---
 
 # Этилен-пропилен-диеновый каучук (EPDM)

@@ -1,6 +1,6 @@
 ---
 id: material_csm
-cas: null                        # не заполняется по причине: полимер с диапазонной хлор/сульфон-подстановкой; CAS-номер в источниках сессии не зафиксирован — долг поиска
+cas: '68037-39-8'   # CAS хлорсульфированного полиэтилена: SDS scipoly (Polyethylene, chlorosulfonated — 68037-39-8 100 %), ensince, wiki-справочники; контрольная сумма сходится; найден веб-поиском 2026-12-22
 названия: ['хлорсульфонированный полиэтилен', 'CSM', 'Hypalon', 'хайпалон', 'CSPE']   # синонимы ТОГО ЖЕ вещества; НЕ заменители
 тип: материал
 класс: полимер
@@ -78,7 +78,7 @@ cas: null                        # не заполняется по причин
     url: 'https://passaic.com/product/hypalon-cspe-csm; https://www.sciencedirect.com/topics/engineering/hypalon; http://www.hypalonfabric.com/Hypalon-CSM.asp; https://www.zeonchemicals.com/products/hydrin-eco'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-19'
+  обновлено: '2026-12-22'
 ---
 
 # Хлорсульфонированный полиэтилен CSM (Hypalon, CSPE)
