@@ -164,6 +164,11 @@ ALIASES = {
     "tin_metal": "tin",                        # чистое олово (matte Sn) — карточка tin
     "ndfeb_magnity": "ndfeb",                  # NdFeB-магниты — карточка NdFeB
     "ceramic_capacitors": "ceramic_mlcc",      # керамические конденсаторы — керамика MLCC
+    # партия 3 той же миграции (2026-12-22, issue №3375): точные субстанции
+    # с подтверждением вариантами карточек-целей
+    "kevlar_49": "25035-37-4",                 # Kevlar 49 — марка PPTA-волокна (вариант ppta-volokno-kevlar; подтверждено карточкой aramidnyi_kompozit: «Kevlar 29/49, Twaron — волокно 25035-37-4»)
+    "cfrp_t800s": "karbon",                    # CFRP T800S — углепластик (марка волокна Toray; вариант cfrp-laminat карточки karbon)
+    "cfrp_t1100g": "karbon",                   # CFRP T1100G — углепластик (марка волокна Toray TORAYCA; вариант cfrp-laminat)
 }
 
 # родительские ключи YAML, под которыми живут списки ссылок на материалы
