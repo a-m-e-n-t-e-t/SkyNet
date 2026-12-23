@@ -1,3 +1,16 @@
+# 2026-12-23 (слияние генераторов реестров — запись «файлы в корне папки
+# результаты неполные дубли единого трекера, необходимо слияние генераторов
+# этих файлов» — проблемы/нерешенные проблемы.md, issue №3375): НОВЫЙ режим
+# --vse-reestry — один скан базы пишет шесть реестров результаты/
+# (_линт_долг, _ии_улучшения_изделий, _реализации_моделей,
+# _требования_реализаций, _полный_цикл, _граф_зависимостей) теми же
+# render-функциями живых генераторов (lint_backlog.full_report_md,
+# aim/rlz/treq/mcyc.reestr_md, export_grafa.reestr_md — их CLI не менялся)
+# + единый трекер + README; --check дополнен сверкой всех артефактов;
+# тексты подвала/README переведены с «ночной цепочки реестров» на единый
+# ночной прогон (23:00 Омска). Данные сборщиков кэшируются
+# (@kesh_sobralki по Baza; lint_backlog.collect — по корню) — семь
+# прежних сканов базы стали одним.
 # 2026-12-21 (улучшение №5 реестра улучшений — метрики динамики в дайджесте, issue №3375): добавлена dinamika_za_nedelyu() — коммиты/контентные/карточки данных/живой слой за 7 дней из git-истории (fetch-depth: 0 воркфлоу — история доступна; неглубокий клон → блок опускается); CLI не менялся — вывод дайджеста дополнен блоком, обратно совместимо.
 # 2026-12-18 (ревизия автоматики — правило 8 «требования к ии/правила_коммитов.md», запись 3 «нерешенные проблемы.md»): шапка укомпакована — датированные протоколы пересмотров старше последних 3 удалены (полная история — git log этого файла и реестр проблемы/протоколы_пересмотров.md, правило 11); ниже — последние записи. Логика кода не менялась.
 # 2026-12-17 (волна С0 — замыкание после партии 4 «вещества без CAS», issue №3375): пересмотрен против правки алгоритмы/00_единый_алгоритм.md (разделы 1.2 и 1.5 — извлечение CAS единым хелпером _cas_fm и очередь веществ без CAS — fond_bazy.py) — анализ: конвейеры и CLI этого скрипта от очереди веществ без CAS не зависят — правки не требуются.
@@ -49,9 +62,13 @@ file-dependencies.yml (dependency_map.py), НЕ этого трекера; по�
 работ ссылается на них как первоочередные.
 
 Использование:
-  python3 scripts/ediny_treker.py --report     # дайджест (тело issue) в stdout
-  python3 scripts/ediny_treker.py --out ФАЙЛ   # полная форма в файл
-  python3 scripts/ediny_treker.py --check      # сверка файла с базой
+  python3 scripts/ediny_treker.py --report       # дайджест (тело issue) в stdout
+  python3 scripts/ediny_treker.py --out ФАЙЛ     # полная форма в файл
+  python3 scripts/ediny_treker.py --check        # сверка файла с базой
+  python3 scripts/ediny_treker.py --vse-reestry  # единый ночной прогон: трекер + README +
+                                                 # шесть реестров результаты/ одним сканом
+                                                 # (слияние генераторов 2026-12-23); с --check —
+                                                 # сверка всех восьми артефактов
 """
 from __future__ import annotations
 
@@ -70,6 +87,17 @@ from konstanty import GITHUB_LIMIT, ZONY  # noqa: E402 — зоны, лимит
 import issue_trackers as it  # noqa: E402 — build-функции разделов 0–12
 import master_cycle as mcyc  # noqa: E402 — снимок единого цикла
 import cascade_invalidate as kaskad  # noqa: E402 — рёбра зависимостей + устаревшие
+# 2026-12-23 (слияние генераторов — запись «файлы в корне папки результаты
+# неполные дубли единого трекера», проблема/нерешенные проблемы.md, issue
+# №3375): генераторы шести реестров импортированы сюда — режим --vse-reestry
+# пишет их файлы ТЕМИ ЖЕ render-функциями одним сканом базы (сборщики
+# кэшируются: @kesh_sobralki по Baza, lint_backlog.collect — по корню);
+# CLI самих генераторов не менялся (--check каждого реестра работает).
+import lint_backlog as lint  # noqa: E402 — реестр линт-долга (Трекер 5 — те же данные)
+import ai_improvements as aim  # noqa: E402 — реестр кандидатов ИИ-улучшений (Трекер 9)
+import realizations as rlz  # noqa: E402 — реестр прогресса реализаций (Трекер 10)
+import check_requirements as treq  # noqa: E402 — реестр соответствия Т01–Т13 (Трекер 11)
+import export_grafa as egraf  # noqa: E402 — экспорт графа зависимостей (данные — kaskad)
 
 # файл единого трекера (полная форма) в корне папки проблемных списков
 PUT_TREKERA = pathlib.Path("проблемы") / "единый_трекер.md"
@@ -410,11 +438,11 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
         "   после коммитов воркфлоу пересоздаст этот трекер.",
         "",
         f"_Отчёт сформирован `scripts/ediny_treker.py` {it.METKA_OTCHETA}; "
-        "обновляется воркфлоу «Единый трекер базы» (ежедневно 00:30 по Омску — "
-        "после ночной цепочки реестров 23:00, nightly-registries.yml; пуш "
-        "карточек — workflow_run после конвейера карточек "
-        "(card-pipeline.yml), по после-исправленному состоянию; пуш скриптов "
-        "и шаблонов; вручную)._",
+        "обновляется воркфлоу «Единый трекер базы» (ежедневно 23:00 по Омску — "
+        "единый ночной прогон реестров и трекера `ediny_treker.py --vse-reestry`, "
+        "слияние генераторов 2026-12-23; пуш карточек — workflow_run после "
+        "конвейера карточек (card-pipeline.yml), по после-исправленному "
+        "состоянию; пуш скриптов и шаблонов; вручную)._",
         "",
     ]
     telo = "\n".join(ch)
@@ -509,9 +537,11 @@ def readme_papki(tela: dict[int, str]) -> str:
         "",
         "Папку пересоздаёт автоматика: каждый прогон воркфлоу «Единый",
         "трекер базы» (пуш карточек — workflow_run после конвейера",
-        "карточек, пуш скриптов и шаблонов; ежедневно 00:30 по Омску —",
-        "UTC+6, после ночной цепочки реестров; ручной запуск) выполняет",
-        "`scripts/ediny_treker.py --out` и коммитит файл в main",
+        "карточек, пуш скриптов и шаблонов; ежедневно 23:00 по Омску —",
+        "UTC+6, единый ночной прогон реестров и трекера — слияние",
+        "генераторов 2026-12-23; ручной запуск) выполняет",
+        "`scripts/ediny_treker.py --vse-reestry` и коммитит единый трекер,",
+        "README и шесть реестров результаты/ в main",
         "(push от GITHUB_TOKEN не перезапускает воркфлоу — циклов нет).",
         "",
         "- **`единый_трекер.md` — ЕДИНСТВЕННЫЙ трекер базы** (директива",
@@ -559,6 +589,49 @@ def sobrat_vse(b: Baza, root: pathlib.Path):
     return tela, d_cikl, d_k
 
 
+# ── слияние генераторов: шесть реестров результаты/ одним сканом ──
+# Запись «файлы в корне папки результаты неполные дубли единого трекера,
+# необходимо слияние генераторов этих файлов» (проблемы/нерешенные
+# проблемы.md; протокол анализа — комментарий issue №3375, 2026-12-23).
+# Раньше: шесть CLI-прогонов шестью джобами nightly-registries.yml + седьмой
+# прогон трекера — семь сканов базы и до семи коммитов регенерации на цикл;
+# снимки расходились (реестры 23:00, трекер 00:30). Теперь: один прогон —
+# один скан (кэши @kesh_sobralki/collect), один коммит, один снимок.
+
+def teksty_reestrov(b: Baza, root: pathlib.Path, d_cikl: dict,
+                    d_k: dict) -> dict[pathlib.Path, str]:
+    """Тексты шести реестров результаты/ — те же render-функции живых
+    генераторов (текст файлов не менялся, кроме шапки-обновления воркфлоу).
+
+    Сборщики кэшируются: aim/rlz/treq/mcyc/kaskad — @kesh_sobralki по
+    экземпляру Baza (тела разделов трекера и стадии уже собрали их —
+    дополнительные вызовы бесплатны); lint_backlog.collect — по корню
+    (Трекер 5 уже звал). Динамика линт-долга считается от ПРОШЛОГО файла —
+    тексты собираются ДО записи (порядок «сбор → запись» сохранён)."""
+    lint_data = lint.collect(root)            # кеш по корню (уже собран Трекером 5)
+    aim_d = aim.sobrat_dannye(b)              # кеш @kesh_sobralki (Трекер 9, С7)
+    rlz_d = rlz.sobrat_dannye(b)              # кеш (Трекер 10, С6)
+    treq_d = treq.sobrat_dannye(b)            # кеш (Трекер 11, С6)
+    return {
+        root / lint.PUT_OTCHYOTA: lint.full_report_md(lint_data),
+        root / aim.PUT_REESTRA: aim.reestr_md(aim_d),
+        root / rlz.PUT_REESTRA: rlz.reestr_md(rlz_d),
+        root / treq.PUT_REESTRA: treq.reestr_md(treq_d),
+        root / mcyc.PUT_REESTRA: mcyc.reestr_md(d_cikl),
+        # граф — render-функция export_grafa над УЖЕ собранным kaskad
+        # (export_grafa.sobrat_dannye — переимпорт cascade_invalidate.
+        # sobrat_dannye: тот же кеш, но d_k уже здесь — лишний вызов не нужен)
+        root / egraf.PUT_OTCHYOTA: egraf.reestr_md(b, d_k)[0],
+    }
+
+
+def zapisat_reestry(teksty: dict[pathlib.Path, str]) -> None:
+    """Записать готовые тексты реестров (словарь teksty_reestrov)."""
+    for rput, tekst in sorted(teksty.items()):
+        rput.parent.mkdir(parents=True, exist_ok=True)
+        rput.write_text(tekst, encoding="utf-8", newline="\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--report", action="store_true",
@@ -568,7 +641,14 @@ def main() -> int:
                          "проблемы/единый_трекер.md; без значения)")
     ap.add_argument("--check", action="store_true",
                     help="сверка файла единого трекера с базой "
-                         "(код выхода 1 — устарел)")
+                         "(код выхода 1 — устарел); с --vse-reestry — "
+                         "сверка всех артефактов единого прогона")
+    ap.add_argument("--vse-reestry", action="store_true",
+                    help="слияние генераторов (2026-12-23): один скан базы — "
+                         "единый трекер + README + шесть реестров результаты/ "
+                         "(lint_backlog, ai_improvements, realizations, "
+                         "check_requirements, master_cycle, export_grafa); "
+                         "заменяет семь прогонов ночной цепочки")
     ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — "
                      "родитель scripts/)")
 
@@ -595,6 +675,11 @@ def main() -> int:
     polnyi = telo_fayla(b, root, tela, d_cikl, d_k)
     readme = readme_papki(tela)
 
+    # слияние генераторов: тексты шести реестров собираются ДО записи —
+    # динамика линт-долга считается от прошлого файла (порядок
+    # «сбор → запись» прежних джоб сохранён)
+    teksty = teksty_reestrov(b, root, d_cikl, d_k) if args.vse_reestry else {}
+
     if args.check:
         ustarshie = []
         if not put.is_file():
@@ -605,6 +690,11 @@ def main() -> int:
             ustarshie.append(f"нет README — {put_readme}")
         elif put_readme.read_text(encoding="utf-8") != readme:
             ustarshie.append(f"README устарел — {put_readme}")
+        for rput, tekst in sorted(teksty.items()):
+            if not rput.is_file():
+                ustarshie.append(f"нет файла — {rput}")
+            elif rput.read_text(encoding="utf-8") != tekst:
+                ustarshie.append(f"устарел — {rput}")
         if ustarshie:
             print("ПРОВЕРКА: единый трекер не актуален — "
                   + "; ".join(ustarshie)
@@ -615,16 +705,21 @@ def main() -> int:
               f"(конвейер: С0 соизменения + цикл + фундамент; Б1/Б3 — "
               f"последние), следующий шаг: {s['_следующий_шаг']}; "
               f"осиротевших {len(osirotevshie(b, d_k))}, устаревших пар "
-              f"{d_k['svodka']['ustarevshih_par']}")
+              f"{d_k['svodka']['ustarevshih_par']}"
+              + (f"; реестров {len(teksty)} актуальны" if teksty else ""))
         return 0
 
     put.parent.mkdir(parents=True, exist_ok=True)
     put.write_text(polnyi, encoding="utf-8", newline="\n")
     put_readme.write_text(readme, encoding="utf-8", newline="\n")
+    if teksty:
+        zapisat_reestry(teksty)
     print(f"Единый трекер: {put} — {len(polnyi)} символов; разделов "
           f"0–12 ({len(tela)}), стадий {len(d_cikl['стадии'])}; "
           f"следующий шаг: {s['_следующий_шаг']}; осиротевших "
-          f"{len(osirotevshie(b, d_k))}")
+          f"{len(osirotevshie(b, d_k))}"
+          + (f"; реестров записано {len(teksty)} (единый прогон — слияние "
+             f"генераторов, один скан базы)" if teksty else ""))
     return 0
 
 
