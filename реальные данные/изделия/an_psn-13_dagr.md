@@ -58,7 +58,7 @@ id: izdelie_an_psn-13_dagr
   форма: клавиатурное поле АБС
   доля_массы: 0.048
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'АБС клавиатурного поля управления'
     источник_обоснования: web_search
 - часть: часть_an_psn-13_dagr_korpus

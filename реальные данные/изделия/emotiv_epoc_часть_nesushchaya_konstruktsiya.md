@@ -16,7 +16,7 @@ id: часть_emotiv_epoc_nesushchaya_konstruktsiya
   форма: корпусная деталь
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'пластиковый каркас класса АБС (материал производителем не раскрыт — класс-оценка; заглушка материала abs_plastik)'
     источник_обоснования: web_search
 scaling_type: количественный

@@ -29,11 +29,11 @@ id: izdelie_pruzhinnye_vibroopory
 количество: 1                         # F26
 материалы_частей:
 - часть: часть_pruzhinnye_vibroopory_pruzhina
-  материал: pruzhinnaya_stal
+  материал: spring_steel
   форма: винтовая цилиндрическая силовая пружина
   доля_массы: 0.6
   оптимальная_структура:
-    вариант_id: pruzhinnaya_stal-nezapolnen
+    вариант_id: spring-steel-ototzhzhennyi
     обоснование_выбора: 'пружинная сталь силовой пружины: статический прогиб до 76 мм даёт собственную частоту ниже 5 Гц (HESSP)'
     источник_обоснования: web_search
 - часть: часть_pruzhinnye_vibroopory_rezinovaya_prokladka
@@ -53,7 +53,7 @@ id: izdelie_pruzhinnye_vibroopory
     обоснование_выбора: 'сталь Ст3 пластин: несущие фланцы анкерного крепежа опоры к машине и фундаменту'
     источник_обоснования: web_search
 наследуемые_материалы:
-- материал: pruzhinnaya_stal
+- материал: spring_steel
   суммарная_доля_массы: 0.6
   источники_частей:
   - часть_pruzhinnye_vibroopory_pruzhina
@@ -70,7 +70,7 @@ id: izdelie_pruzhinnye_vibroopory
   технология: spiralnaya_navivka
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: pruzhinnaya_stal
+  - материал: spring_steel
     роль: навивка винтовой пружины на оправке с отжигом
 - часть: часть_pruzhinnye_vibroopory_rezinovaya_prokladka
   технология: vulkanizatsiya

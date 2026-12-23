@@ -33,7 +33,7 @@ id: izdelie_usb_type_a
   форма: упругие контактные ламели
   доля_массы: 0.29
   оптимальная_структура:
-    вариант_id: fosfornaya_bronza-nezapolnen
+    вариант_id: fosfornaya_bronza-polikristallicheskaya
     обоснование_выбора: типовая форма поставки контактов соединителей (заглушка материала)
     источник_обоснования: web_search
 - часть: часть_usb_type_a_kontakty

@@ -59,7 +59,7 @@ id: izdelie_an_psn-11_plgr
   форма: клавиатурное поле АБС
   доля_массы: 0.0576
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'АБС клавиатурного поля с металлической мембраной клавиш'
     источник_обоснования: web_search
 - часть: часть_an_psn-11_plgr_antennnoe_ustroistvo
@@ -75,7 +75,7 @@ id: izdelie_an_psn-11_plgr
   форма: кожух антенны АБС
   доля_массы: 0.032
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'АБС радиопрозрачного кожуха антенны'
     источник_обоснования: web_search
 - часть: часть_an_psn-11_plgr_istochnik_pitaniya

@@ -16,7 +16,7 @@ id: часть_rtl-sdr_v3_razyom_usb
   форма: упругие контактные ламели
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: fosfornaya_bronza-nezapolnen
+    вариант_id: fosfornaya_bronza-polikristallicheskaya
     обоснование_выбора: 'фосфорная бронза контактов USB (прецедент usb_type_a — контакты соединителей)'
     источник_обоснования: web_search
 scaling_type: количественный

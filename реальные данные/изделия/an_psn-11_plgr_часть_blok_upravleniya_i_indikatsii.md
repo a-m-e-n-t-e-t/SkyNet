@@ -23,7 +23,7 @@ id: часть_an_psn-11_plgr_blok_upravleniya_i_indikatsii
   форма: клавиатурное поле АБС
   доля_массы: 0.4
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'АБС клавиатурного поля с металлической мембраной клавиш'
     источник_обоснования: web_search
 scaling_type: количественный

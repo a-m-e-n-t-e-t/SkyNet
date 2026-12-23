@@ -15,7 +15,7 @@ id: часть_elektromagnitnyi_zummer_korpus
   форма: литьевой корпус с выводами
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: типовая форма поставки ABS-термопласта (заглушка материала)
     источник_обоснования: web_search
 scaling_type: количественный

@@ -94,7 +94,7 @@ id: izdelie_lifepo4_akb_12v
   форма: литьевой корпус drop-in
   доля_массы: 0.09
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'основной вариант материала abs_plastik — литьевой корпус батареи класса (Material ABS по спецификации 12,8 В 100 А·ч)'
     источник_обоснования: web_search
 - часть: часть_lifepo4_akb_12v_plata_bms

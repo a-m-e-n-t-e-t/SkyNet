@@ -23,7 +23,7 @@ id: часть_an_psn-11_plgr_antennnoe_ustroistvo
   форма: кожух антенны АБС
   доля_массы: 0.4
   оптимальная_структура:
-    вариант_id: abs_plastik-nezapolnen
+    вариант_id: abs-amorfnyi-termostatic
     обоснование_выбора: 'АБС радиопрозрачного кожуха антенны'
     источник_обоснования: web_search
 scaling_type: количественный
