@@ -45,7 +45,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Isogrid
 технологии_частей:
 - часть: часть_ortogrid_panel_rebra_ortogrida
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -98,7 +98,7 @@ scaling_type: количественный
 - `al_6061-t6` (вафельная решётка рёбер) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — фрезерование вафли из листа
+- `frezervanie_chpu` — фрезерование вафли из листа
 ## Источники
 
 - https://en.wikipedia.org/wiki/Isogrid (проверено 2026-12-23)

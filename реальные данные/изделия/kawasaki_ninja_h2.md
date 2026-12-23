@@ -104,7 +104,7 @@ id: izdelie_kawasaki_ninja_h2
   - материал: al_6061-t6
     роль: картер и ГБЦ
 - часть: часть_kawasaki_ninja_h2_superchardzher
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -194,7 +194,7 @@ Kawasaki Ninja H2 — уличная (street-legal) версия суперча�
 ## Используемые технологии
 
 - [`lite_pod_davleniem`](../технологии/lite_pod_davleniem.md) — части: двигатель
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: суперчарджер
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: суперчарджер
 - [`lbw`](../технологии/lbw.md) — части: рама
 - [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: тормоза
 - [`lite_pod_davleniem`](../технологии/lite_pod_davleniem.md) — части: обтекатели

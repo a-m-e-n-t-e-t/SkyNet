@@ -56,7 +56,7 @@ id: izdelie_ortogrid_panel
   - часть_ortogrid_panel_obshivka
 технологии_частей:
 - часть: часть_ortogrid_panel_rebra_ortogrida
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -125,7 +125,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: рёбра
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: рёбра
 - [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: обшивка
 
 ## Принцип работы

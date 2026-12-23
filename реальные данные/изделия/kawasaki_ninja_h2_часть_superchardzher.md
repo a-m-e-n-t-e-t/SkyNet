@@ -44,7 +44,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Kawasaki_Ninja_H2
 технологии_частей:
 - часть: часть_kawasaki_ninja_h2_superchardzher
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -97,7 +97,7 @@ scaling_type: количественный
 - `al_6061-t6` (центробежный суперчарджер) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — фрезеровка импеллера
+- `frezervanie_chpu` — фрезеровка импеллера
 ## Источники
 
 - https://en.wikipedia.org/wiki/Kawasaki_Ninja_H2 (проверено 2026-12-23)

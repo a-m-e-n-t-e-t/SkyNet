@@ -104,13 +104,13 @@ id: izdelie_hamiltonjet_vodomet
   - материал: bronze_cusn
     роль: отливка крыльчатки
 - часть: часть_hamiltonjet_vodomet_stator
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
     роль: лопатки статора
 - часть: часть_hamiltonjet_vodomet_jt_soplo
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
@@ -194,8 +194,8 @@ scaling_type: количественный
 ## Используемые технологии
 
 - [`lite_pod_davleniem`](../технологии/lite_pod_davleniem.md) — части: импеллер
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: статор
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: JT-сопло
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: статор
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: JT-сопло
 - [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: реверс-ковш
 - [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — части: вал
 

@@ -44,7 +44,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Azimuth_thruster
 технологии_частей:
 - часть: часть_azimutalnye_grebnye_ustanovki_privod_povorota
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_316l
@@ -97,7 +97,7 @@ scaling_type: количественный
 - `ss_316l` (механизм поворота колонки) → [`ss_316l`](../материалы/ss_316l.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — зубчатый венец
+- `frezervanie_chpu` — зубчатый венец
 ## Источники
 
 - https://en.wikipedia.org/wiki/Azimuth_thruster (проверено 2026-12-23)

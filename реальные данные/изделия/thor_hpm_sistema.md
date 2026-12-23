@@ -96,7 +96,7 @@ id: izdelie_thor_hpm_sistema
   - материал: 7440-50-8
     роль: резонаторы и выводы прибора
 - часть: часть_thor_hpm_sistema_antenna_izluchatel
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -173,7 +173,7 @@ THOR (Tactical High-power Operational Responder) — высокомощное С
 
 - [`payka_silovyh_kontaktov`](../технологии/payka_silovyh_kontaktov.md) — части: источник
 - [`germetichnaya_pajka`](../технологии/germetichnaya_pajka.md) — части: генератор
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: антенна
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: антенна
 - [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: управление
 
 ## Принцип работы

@@ -44,7 +44,7 @@ scaling_type: количественный
 источник_url: https://www.hamiltonjet.com/why-waterjets
 технологии_частей:
 - часть: часть_hamiltonjet_vodomet_jt_soplo
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
@@ -97,7 +97,7 @@ scaling_type: количественный
 - `ss_aisi_304` (рулёвое сопло JT) → [`ss_aisi_304`](../материалы/ss_aisi_304.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — обработка сопла
+- `frezervanie_chpu` — обработка сопла
 ## Источники
 
 - https://www.hamiltonjet.com/why-waterjets (проверено 2026-12-23)

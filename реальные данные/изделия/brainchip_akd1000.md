@@ -84,7 +84,7 @@ id: izdelie_brainchip_akd1000
   - часть_brainchip_akd1000_razem_m2
 технологии_частей:
 - часть: часть_brainchip_akd1000_processor_akida
-  технология: duv_fotolitografia
+  технология: duv_fotolitografiya
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: 7440-21-3
@@ -172,7 +172,7 @@ Dev-комплект BrainChip AKD1000: нейроморфный процесс�
 
 ## Используемые технологии
 
-- [`duv_fotolitografia`](../технологии/duv_fotolitografia.md) — части: чип
+- [`duv_fotolitografiya`](../технологии/duv_fotolitografiya.md) — части: чип
 - [`smd_montazh_oplavleniem`](../технологии/smd_montazh_oplavleniem.md) — части: плата
 - [`vakuumnoe_spekanie`](../технологии/vakuumnoe_spekanie.md) — части: пассивы
 - [`shtampovka_listovaya`](../технологии/shtampovka_listovaya.md) — части: разъём

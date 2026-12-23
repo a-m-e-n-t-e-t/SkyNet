@@ -44,7 +44,7 @@ scaling_type: количественный
 источник_url: https://www.edgeimpulse.com/blog/edge-impulse-launches-official-support-for-brainchip-akd1000-and-metatf-framework
 технологии_частей:
 - часть: часть_brainchip_akd1000_processor_akida
-  технология: duv_fotolitografia
+  технология: duv_fotolitografiya
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: 7440-21-3
@@ -97,7 +97,7 @@ CNN-модели конвертируются в событийное предс
 - `7440-21-3` (чип Akida (NPU-ядра)) → [`7440-21-3`](../материалы/7440-21-3.md)
 ## Используемые технологии
 
-- `duv_fotolitografia` — DUV-литография чипа
+- `duv_fotolitografiya` — DUV-литография чипа
 ## Источники
 
 - https://www.edgeimpulse.com/blog/edge-impulse-launches-official-support-for-brainchip-akd1000-and-metatf-framework (проверено 2026-12-23)

@@ -43,7 +43,7 @@ scaling_type: количественный
 источник_url: https://afresearchlab.com/wp-content/uploads/2019/09/AFRL_THOR_FS_0719.pdf
 технологии_частей:
 - часть: часть_thor_hpm_sistema_antenna_izluchatel
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -96,7 +96,7 @@ scaling_type: количественный
 - `al_6061-t6` (антенна направленного излучения) → [`al_6061-t6`](../материалы/al_6061-t6.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — сегменты апертуры
+- `frezervanie_chpu` — сегменты апертуры
 ## Источники
 
 - https://afresearchlab.com/wp-content/uploads/2019/09/AFRL_THOR_FS_0719.pdf (проверено 2026-12-23)

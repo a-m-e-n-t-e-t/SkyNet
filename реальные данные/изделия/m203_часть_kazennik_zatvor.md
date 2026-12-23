@@ -43,7 +43,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/M203_grenade_launcher
 технологии_частей:
 - часть: часть_m203_kazennik_zatvor
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
@@ -96,7 +96,7 @@ scaling_type: количественный
 - `ss_aisi_304` (казённая часть с затвором) → [`ss_aisi_304`](../материалы/ss_aisi_304.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — фрезерование казённика
+- `frezervanie_chpu` — фрезерование казённика
 ## Источники
 
 - https://en.wikipedia.org/wiki/M203_grenade_launcher (проверено 2026-12-23)

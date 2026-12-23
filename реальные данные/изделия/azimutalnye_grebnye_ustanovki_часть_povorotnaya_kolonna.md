@@ -44,7 +44,7 @@ scaling_type: количественный
 источник_url: https://en.wikipedia.org/wiki/Azimuth_thruster
 технологии_частей:
 - часть: часть_azimutalnye_grebnye_ustanovki_povorotnaya_kolonna
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
@@ -97,7 +97,7 @@ scaling_type: количественный
 - `ss_aisi_304` (поворотная колонка 360°) → [`ss_aisi_304`](../материалы/ss_aisi_304.md)
 ## Используемые технологии
 
-- `frezernanie_chpu` — обработка корпуса
+- `frezervanie_chpu` — обработка корпуса
 ## Источники
 
 - https://en.wikipedia.org/wiki/Azimuth_thruster (проверено 2026-12-23)

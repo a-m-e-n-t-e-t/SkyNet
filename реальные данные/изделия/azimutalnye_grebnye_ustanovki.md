@@ -90,7 +90,7 @@ id: izdelie_azimutalnye_grebnye_ustanovki
   - материал: bronze_cusn
     роль: литьё лопастей
 - часть: часть_azimutalnye_grebnye_ustanovki_povorotnaya_kolonna
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_aisi_304
@@ -102,7 +102,7 @@ id: izdelie_azimutalnye_grebnye_ustanovki
   - материал: 7440-50-8
     роль: обмотки электромотора
 - часть: часть_azimutalnye_grebnye_ustanovki_privod_povorota
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: ss_316l
@@ -170,9 +170,9 @@ scaling_type: количественный
 ## Используемые технологии
 
 - [`lite_pod_davleniem`](../технологии/lite_pod_davleniem.md) — части: винт
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: колонка
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: колонка
 - [`namotka_obmotki`](../технологии/namotka_obmotki.md) — части: привод
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — части: привод поворота
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — части: привод поворота
 
 ## Принцип работы
 
