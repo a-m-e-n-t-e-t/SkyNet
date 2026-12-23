@@ -7,6 +7,7 @@ id: izdelie_legkaya_rama_kvadrokoptera_f450
 подсистема: каркас
 подтип: прочее
 использование: опорный_прототип_реализации  # волна 2026-12-19 (запись 2): опорный прототип моделей hk_drone
+альтернативы: [kanalnoventilyatornaya_platforma_thawk, legkii_bpla_planer_raven]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -192,6 +193,13 @@ graph TD
 - Семейство FlameWheel (лист спецификаций DJI — новый источник в «Источниках»): F330 (рама 156 г, база 330 мм); F450 (карточка, 282 г, 450 мм); F550 (гексакоптер, 478 г, 550 мм).
 - Исполнение рамы: стеклонаполненный композит PA66+30GF (карточка) и премиум-карбон (~190–230 г — уже в «Описание»).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `kanalnoventilyatornaya_platforma_thawk` — канально-вентиляторная платформа T-Hawk (карточка: ДВС VTOL): бензиновый боксер держит часовые миссии с RSTA/лазерным обозначением и зависанием против 15–30 минут LiPo-квадрокоптера; но шум, выхлоп и цена против тихого учебного класса F450. Выбор: минуты и тишина/бюджет — квадрокоптер; часовая миссия — T-Hawk.
+- `legkii_bpla_planer_raven` — планер Raven (карточка: 1,9 кг, 60–90 мин): крыло аэродинамически эффективнее мультиротора — выносливость и дальность на той же батарее; но требует запуска и не висит над объектом. Выбор: висение и осмотр — мультиротор; маршрут — планер.
+
 ## Источники
 
 - DJI — Flame Wheel ARF KIT Features — Frame Arms adopt PA66+30GF ultrastrength material; Integrated PCB Wiring: https://www-v1.dji.com/flame-wheel-arf/feature.html (проверено 2026-12-15)
@@ -200,6 +208,9 @@ graph TD
 - DJI — FlameWheel 450 User Manual v2.2 — Frame Weight 282 g; Takeoff Weight 800–1600 g; ESC Max Allowable Voltage 17.4 V: https://dl.djicdn.com/downloads/flamewheel/en/F450_User_Manual_v2.2_en.pdf (проверено 2026-12-13)
 - RC-Today — Рама квадрокоптера F450 (DJI Flame) — оси 450 мм; вес рамы 282 г; полётный вес 800–1200 г; винты 10×3.8, 8×4.5: https://rc-today.ru/product/rama-kvadrokoptera-f450-dji-f450-flame (проверено 2026-12-13)
 - GetFPV — DJI Flamewheel F450 ARF Kit — Frame Weight 282 g; Diagonal Length (motor to motor) 450 mm: https://www.getfpv.com/dji-flamewheel-f450-arf-kit.html (проверено 2026-12-13)
+
+- Wikipedia — Honeywell RQ-16 T-Hawk (бензиновый канально-вентиляторный VTOL против электрических мультироторов: выносливость/шум): https://en.wikipedia.org/wiki/RQ-16_T-Hawk (проверено 2026-12-23)
+- Wikipedia — AeroVironment RQ-11 Raven (электрический планер: 60–90 мин полёта против минут мультироторов): https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven (проверено 2026-12-23)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
