@@ -10,6 +10,7 @@ id: izdelie_kompensatory
 стандарты:
 - ASTM A36
 - ISO 630
+альтернативы: [rezinotkaneyvyi_kompensator]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: group_boeing_lockheed
 родитель: null
 дочерние_части:
@@ -152,11 +153,20 @@ scaling_type: количественный
 - Компенсаторы осевые/угловые/сдвиговые — по виду подвижности.
 - Сильфонные и резинотканевые — по типу упругого элемента.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `rezinotkaneyvyi_kompensator` — резинотканевый (эластомерный) компенсатор (карточка-заглушка: класс rubber expansion joint): лучше гасит вибрацию и шум, стойче к коррозии и абразиву, дешевле и проще в монтаже, бо́льшую поперечную компенсацию держит; но температурный предел ~120 °C (250 °F) и давление до ~14 бар (200 psig) — металлический сильфон держит существенно выше температуры и давления и предсказуемую усталостную жизнь по EJMA (AFS). Выбор: горячие линии/пар и высокие давления — металлический сильфон; водяные/воздушные линии с вибрацией и агрессивной средой — резинотканевый.
+
 ## Источники
 
 - Sypipeline — Bellows expansion joint (elastic deformation compensation) — https://www.sypipeline.com/bellow-expansion-joint-2
 - FlexExpansionJoint — Metal bellows compensator (bellows + end flange + accessories) — https://www.flexexpansionjoint.com/metal-bellows/metal-expansion-bellow/metal-stainless-steel-bellows-compensator.html
 - FlexCom — Custom Metal Bellows Expansion Joints (compensate movement/heat) — https://www.flexcomonline.com/products/metal-bellows-expanion-joints/flexcoms-custom-metal-bellows-carefully-compensate-for-movement
+
+- AFS — Metal vs Rubber Expansion Joints: Differences & Benefits (резина: пределы 250 °F / 200 psig, шумо- и виброгашение, коррозионная/абразивная стойкость, цена; металл: высокие T/P, усталостная жизнь по EJMA): https://afsjoints.com/blog/know-the-differences-between-metal-and-rubber-expansion-joints-and-the-benefits (проверено 2026-12-23)
+
 
 ## Декомпозиция
 
