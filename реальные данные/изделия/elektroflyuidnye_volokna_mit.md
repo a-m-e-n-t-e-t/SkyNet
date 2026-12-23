@@ -10,6 +10,7 @@ id: izdelie_elektroflyuidnye_volokna_mit
 стандарты:
 - IEC 60034
 - ISO 1940
+альтернативы: [tcp, dea, hasel, dvoinaya_sshitaya_magnitnaya_myshtsa_unist]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
@@ -189,12 +190,24 @@ scaling_type: количественный
 - Электрофлюидные волокна (MIT-класс) разной длины.
 - Разные жидкости-заряды и оболочки волокон.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `tcp` — скрученно-витые полимерные мышцы (карточка: класс TCP): дешёвое волокно с термоприводом — медленный нагрев/остывание; электрофлюидные волокна переключаются электрически без термоцикла и бьют по удельной мощности (уровень скелетной мышцы). Выбор: цена — TCP; быстродействие и плотность мощности — электрофлюидные.
+- `dea` — диэлектрический эластомерный актуатор (карточка: класс DEA): плёночная геометрия против волоконной; DEA требует киловольты, электрофлюидное волокно — слаботочный контур с bias-давлением. Выбор: плёнка — DEA; волокно/текстиль — MIT.
+- `hasel` — Peano-HASEL (карточка: класс жидкостных электростатических): тоже жидкость+электрика, но пакетная геометрия; MIT-волокна ткутся в мышцы пучками как природные волокна. Выбор: пакет — HASEL; волоконная сборка — MIT.
+- `dvoinaya_sshitaya_magnitnaya_myshtsa_unist` — магнитная мышца UNIST (карточка: класс магнитных композитов): привод полем без жидкости; MIT — жидкость в замкнутом волоконном контуре. Выбор: безжидкостная среда — магнитная; силовой текстиль — электрофлюидные волокна.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): MIT Media Lab «Electrofluidic Fiber Muscles» (Science Robotics 2025) + MIT News (2026): полный перечень по пунктам — электрофлюидные волокна: жидкостный контур внутри волокна (рабочая жидкость), встроенный электроконтур (электрическая активация — джоулев нагрев/электроды), гибкая защитная оплётка (нити-жгуты, совместимые с текстилем; mimic how natural muscle fibers bundle): сопоставление обеих сторон — жидкостный контур, встроенная электроктивация (электроконтур), защитная оплётка — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (волоконное формование/прядение, сборка жгутов) имеют записи — https://www.media.mit.edu/projects/electrofluidicmuscle/overview
 - MIT — Electrofluidic fiber muscles (Science Robotics, обзор) — https://lifeboat.com/blog/2026/04/electrofluidic-fiber-muscles-could-enable-silent-robotic-systems
 - Politecnico di Bari — Electrofluidic fiber muscles (bias pressure, power density) — https://robophysics.poliba.it/publications/electrofluidic-fiber-muscles
 - MIT — Strain-programmable fiber-based artificial muscle (iterative fiber drawing) — https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf
+
+- TechEBlog — Electricity Sparks Movement in MIT Artificial Muscle Fibers (тонкие нити, замыкание/размыкание контура): https://www.techeblog.com/electrofluidic-muscle-fibers-artificial-mit (проверено 2026-12-23)
+- MIT (CDN) — Strain-programmable fiber-based artificial muscle (волоконные актуаторы поднимают >650× собственного веса): https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/b/732/files/2016/08/Strain-programmable-fiber-based-artificial-muscle.pdf (проверено 2026-12-23)
 
 ## Декомпозиция
 
