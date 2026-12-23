@@ -10,6 +10,7 @@ id: izdelie_pezoelektricheskie_mems
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [cmut]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -158,11 +159,20 @@ scaling_type: количественный
 - Пьезоэлектрические MEMS (PMUT-балки/мембраны).
 - Одиночные элементы и массивы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `cmut` — CMUT (карточка: электростатическая мембрана над зазором): широкая полоса — дробная 60–80 % (GE > 90 %) против 30–50 % у пьезо-МЭМС; НО CMUT требует смещения 80–200 В и страдает от паразитной ёмкости/нелинейности, пьезо-МЭМС возбуждается напрямую низким напряжением; Q в воздухе 20–100 у пьезо против 10–50 у CMUT; обе платформы — кремний. Выбор: широкополосная визуализация — CMUT; низковольтное возбуждение и сенсорика — пьезо-МЭМС.
+
 ## Источники
 
 - MDPI Proceedings — AlN-based pMUT array (Sadeghpour 2017) — https://www.mdpi.com/2504-3900/1/4/364
 - COMSOL — Piezoelectric MEMS Speaker (PZT on Si, электроды, Si-слой) — https://www.comsol.com/model/piezoelectric-mems-speaker-78021
 - MDPI Sensors — Directly Modulated PMUT (Pop 2020) — https://www.mdpi.com/1424-8220/21/1/157
+
+- PatSnap Eureka — pMUT vs CMUT: Which Achieves Wider Bandwidth at 5 MHz? (дробная полоса 30–50 % против 60–80 %; смещение CMUT 80–200 В; Q 20–100 против 10–50): https://eureka.patsnap.com/report-comparison-of-pmut-vs-cmut-for-achieving-wider-bandwidth-at-5-mhz (проверено 2026-12-23)
+- Joshi 2025, PMC — Flexible micromachined ultrasound transducers (обзор PMUT/CMUT; ёмкость PMUT от толщины пьезоплёнки, CMUT — от зазора): https://pmc.ncbi.nlm.nih.gov/articles/PMC11736036 (проверено 2026-12-23)
 
 ## Декомпозиция
 

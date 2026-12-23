@@ -10,6 +10,7 @@ id: izdelie_pezo-sensor
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [mems-imu]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -187,10 +188,19 @@ scaling_type: количественный
 - Пьезодатчики (PZT-классы) разных геометрий.
 - С усилителем заряда и ICP-исполнения.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `mems-imu` — МЭМС-IMU ADIS16470 (карточка: 6 осей ADI): МЭМС-акселерометр — полоса ~5 кГц, спад к ~2 Гц снизу, шум по полосе выше пьезо, диапазон температур уже (+70/−20 °C против +165/−50 °C у IEPE-пьезо, есть крио-опции); пьезо-IEPE — полоса > 10 кГц (иногда > 20 кГц), НЧ до 0,05 Гц, низкий шум (чувствительность до 500 мВ/г), но нет статического отклика (нет DC) и стоит дороже за канал; МЭМС дешевле, интегрирует оси и DSP, меряет статический наклон. Выбор: виброанализ/ударные ВЧ/широкий температурный диапазон — IEPE-пьезо; дешёвый серийный мониторинг с DC-статикой — МЭМС.
+
 ## Источники
 
 - PCB Piezotronics — Introduction to Industrial Accelerometers (shear sensing element, 316L, герметичные разъёмы) — https://www.pcb.com/resources/technical-information/introduction-to-industrial-accelerometers
 - PCB — Model 320C15 ESS mini (2 gm), quartz shear ICP accelerometer — https://www.pcb.com/contentStore/docs/pcb_corporate/vibration/products/manuals/320c15.pdf
+
+- Wilcoxon — MEMS or Piezoelectric Accelerometers (пьезо полоса > 10 кГц против МЭМС ~5 кГц; НЧ 0,05 против ~2 Гц; +165/−50 против +70/−20 °C; 500 мВ/г): https://wilcoxon.com/blog/mems-or-piezoelectric-accelerometers-choosing-the-right-technology-for-digital-vibration-monitoring (проверено 2026-12-23)
+- SkyMEMS — Key Differences Between MEMS and Piezoelectric Accelerometers (пьезо — низкий шум и высокая полоса; МЭМС — статика и DC): https://www.skymems.com/what-are-the-key-differences-between-mems-and-piezoelectric-accelerometers (проверено 2026-12-23)
 
 ## Декомпозиция
 

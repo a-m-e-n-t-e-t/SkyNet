@@ -10,6 +10,7 @@ id: izdelie_metalinza
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [difraktsionnaya_linza, lumotive_metasurface]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -159,6 +160,13 @@ scaling_type: количественный
 - Металинзы разных диаметров и NA.
 - Для видимого и ИК-диапазонов — классы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `difraktsionnaya_linza` — классическая дифракционная линза (заглушка; класс CDL): плоская зонная оптика с фазой modulo 2π — слой ~1 мкм против ~100 нм наностолбиков металинзы, обе на подложке ~1 мм; CDL десятилетиями производится и для многих применений дешевле/достаточна, но высокие NA у CDL не продемонстрированы, а металинзы показали NA > 0,97 при высокой эффективности; габариты металинз совместимы с CMOS-линией, CDL — с MEMS-линией. Выбор: высокая NA и нанесение на чип сенсора — металинза; простая дешёвая плоская оптика — CDL.
+- `lumotive_metasurface` — метаповерхность (карточка: Lumotive): та же платформа субволновых наноструктур, но для управления лучом (beam steering) в LIDAR, а не фокусировки; общая полупроводниковая технология пластинами. Выбор: фокусировка/визуализация — металинза; сканирование луча — рулевая метаповерхность.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): Harvard SEAS (Capasso group) + PoliMi обзоры: полный перечень по пунктам — двухслойная TiO2-метаповерхность (наностолбики/точечные элементы с антиотражающими свойствами, субволновая решётка), подложка (стекло/кварц), при многослойных реализациях — разделительные диэлектрические слои: сопоставление обеих сторон — метаслой TiO2 (наностолбики), подложка — все части BOM подтверждены; упущенных узлов нет; технологии источника (наноимпринт/литография метаповерхности, осаждение TiO2 (ALD/спрей-пиролиз), травление нанорельефа) имеют записи — https://www.seas.harvard.edu/
@@ -167,6 +175,9 @@ scaling_type: количественный
 - Metalenz Launches its Metasurface Optics on the Open Market in Partnership with UMC (12-дюймовая фабрика UMC) — https://metalenz.com/metalenz-launches-its-metasurface-optics-on-the-open-market-in-partnership-with-umc
 - Metalenz and STMicroelectronics deliver world's first optical metasurface technology for consumer electronics devices — https://newsroom.st.com/media-center/press-item.html/t4458.html
 - Hu Z. et al. Review for optical metalens based on metasurfaces: fabrication and applications (Microsystems & Nanoengineering, 2025) — https://www.nature.com/articles/s41378-025-01064-5
+
+- Engelberg & Levy 2020, Nature Communications — The advantages of metalenses over diffractive lenses (слой ~100 нм против ~1 мкм CDL на подложке ~1 мм; NA > 0,97 у металинз; CMOS-против-MEMS-совместимость): https://pmc.ncbi.nlm.nih.gov/articles/PMC7181857 (проверено 2026-12-23)
+- Laser Focus World — Making metalenses practical (металинзы превосходят рефракционные линзы в части применений; Metalenz): https://www.laserfocusworld.com/optics/article/14203496/making-metalenses-practical (проверено 2026-12-23)
 
 ## Декомпозиция
 
