@@ -112,12 +112,10 @@ id: izdelie_usb_type_a
 
 > **Единый источник данных.** Все числовые и enum-значения — в YAML front matter (поля `основные`, `дополнительные`, `материалы_частей`, `технологии_частей`, `дочерние_части`). Тело — повествование, ссылки; повторять значения запрещено (F26).
 
-> **Заглушка** (правила коммитов 5.1 п. 1 «изделия»): карточка создана при
-> подборе аналогов для `usb-c` (сравнение альтернатив и подбор наилучшего
-> изделия — алгоритм 4.4 С6 / 4.5 С4, запись 2 «проблемы/
-> нерешенные проблемы.md»). Заполнение свойств, BOM и декомпозиции —
-> очереди С4/С5. Существование класса и референсное изделие верифицированы
-> источником сессии (раздел «Источники»); числовые параметры — долг поиска.
+> Декомпозиция выполнена (партия С5 2026-12-23): 3 неделимые части с
+> материалами и технологиями, BOM и сверка полноты состава — по
+> спецификации материалов разъёма (разделы «Состав», «Источники»);
+> цена и серийные модели — долг поиска (очередь С4).
 
 ## Описание
 
@@ -135,6 +133,23 @@ id: izdelie_usb_type_a
 
 Агрегированы в `материалы_частей` (YAML): фосфорная бронза + олово (контакты), PBT GF30 (держатель), латунь C36000 + никель (оболочка).
 
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_usb_type_a["izdelie_usb_type_a"]
+    chast_kontakty["часть_usb_type_a_kontakty"]
+    chast_izolyator["часть_usb_type_a_izolyator"]
+    chast_obolochka["часть_usb_type_a_obolochka"]
+    izdelie_usb_type_a --> chast_kontakty
+    izdelie_usb_type_a --> chast_izolyator
+    izdelie_usb_type_a --> chast_obolochka
+```
+
+- `часть_usb_type_a_kontakty` — контактные терминалы: фосфорная бронза + оловянное покрытие (штамповка + гальваника).
+- `часть_usb_type_a_izolyator` — держатель контактов: PBT GF30, UL 94 V-0 (литьё под давлением).
+- `часть_usb_type_a_obolochka` — экранирующая оболочка: латунь C36000 + никелевое покрытие (штамповка + гальваника).
+
 ## Используемые технологии
 
 `технологии_частей` (YAML): листовая штамповка (контакты, оболочка), литьё под давлением (держатель), гальваника (олово, никель).
@@ -142,6 +157,12 @@ id: izdelie_usb_type_a
 ## Принцип работы
 
 Четыре (2.0) или 9+ (3.x) контактов на плоском ламели; питание 5 В при классических токовых профилях; включение только одной стороной.
+
+## Варианты реализации
+
+- USB 2.0 (4 контакта) и USB 3.x (9 контактов, дополнительные пары SuperSpeed) — поколение разъёма.
+- Гнездо (receptacle, на плату: сквозные выводы/SMD) и вилка (plug, на кабель) — сторона установки.
+- Покрытия контактов: оловянное matte-tin (массовые модели) и золотое flash на контактной зоне при матовом олове выводов (высоконадёжные модели) — износостойкость (спецификация покрытий USB-A: gold flash на mating area / matte tin на tails).
 
 ## Аналоги и заменители
 
@@ -154,6 +175,10 @@ id: izdelie_usb_type_a
 
 - Newnex — USB Connector Type Guide (типы и поколения USB-A/USB-C): https://newnex.com/usb-connector-type-guide.php (проверено 2026-12-23)
 - Acroname — USB-C vs Mini USB vs Micro USB (эволюция типов): https://acroname.com/blog/whats-difference-usb-c-vs-mini-usb-vs-micro-usb (проверено 2026-12-23)
+- DigiKey/производитель — USB Connectors USB 2.0 Sockets Type A (UBU1ASMD; материалы терминалов/корпуса/изоляции — сверка раздела «Состав»): https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/6161/UBU1ASMD.pdf (проверено 2026-12-23)
+- TE Connectivity — Connector System for Universal Serial Bus (вариации материалов производителей: контакты латунь, оболочка фосфорная бронза, клип нержавеющая сталь): https://www.ttiasia.com/content/dam/tti-commons/supplier/te-connectivity/doc/te-connectivity-amp-connector-system-usb-datasheet-specifications.pdf (проверено 2026-12-23)
+- Спецификация покрытий USB Type-A (Scribd — PLATING SPECIFICATION: gold flash на mating area, matte tin на выводах): https://www.scribd.com/doc/262370007/Usb-a-s-s-b-Sm2-r-Tr (проверено 2026-12-23)
+- Digchip — STX-3790-5N, USB Type-A connector (Contact Plating: Gold Flash): https://www.digchip.com/datasheets/parts/datasheet/1279/STX-3790-5N.php (проверено 2026-12-23)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
