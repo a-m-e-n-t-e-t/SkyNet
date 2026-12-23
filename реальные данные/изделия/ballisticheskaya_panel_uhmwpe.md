@@ -7,6 +7,7 @@ id: izdelie_ballisticheskaya_panel_uhmwpe
 подсистема: компоненты
 подтип: прочее
 использование: используется_в_реализации
+альтернативы: [keramo_titanovaya_broneplita, bronevaya_plita_rha]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части: []
@@ -76,6 +77,13 @@ scaling_type: количественный
 - Полиэтилен деградирует при нагреве: непрерывно до 70 °C, кратковременно до 130 °C (карточка материала) — выше — усадка ламината.
 - Без обтекателя/чехла кромки уязвимы к УФ при постоянной экспозиции.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `keramo_titanovaya_broneplita` — керамо-титановая плита NIJ IV (карточка: B4C + Ti-6Al-4V): керамический слой останавливает и бронебойные пули (уровень IV), что цельнопрессованная UHMWPE-плита III уровня не держит; керамическая система тяжелее на формат (~2,3 против ~1,5 кг), дороже и хрупкая при повторных попаданиях, UHMWPE — вязкая и не трескается, но чувствительна к нагреву и стоит дороже стали (AHCEBRIAN: керамика ломает кончик пули и требует волоконной подложки; UHMWPE — ~¼ плотности глинозёма, термочувствительность; Refactor Tactical: 6,5 фунта против 8 фунта керамики на Level-IV-эквиваленте). Выбор: защита от AP-боеприпасов — керамика; максимум лёгкости против FMJ — UHMWPE.
+- `bronevaya_plita_rha` — стальная плита RHA (карточка: MIL-DTL-12560 класс 1): дёшево, многопопадаемость и неограниченный срок хранения, но на Level-IV-эквиваленте ~10,2 фунта против ~6,5 фунта лёгких плит — тяжёлая носимая защита (Refactor Tactical). Выбор: стационарные укрепления и бюджет — RHA; носимая броня — UHMWPE.
+
 ## Источники
 
 - UARM — SA3U Level III UHMWPE SAPI (30 мм, ~1,2 кг S) — https://uarmprotection.com/product/sa3u-level-iii-uhmwpe/
@@ -83,6 +91,9 @@ scaling_type: количественный
 - ResearchGate — Dyneema HB26 panels (areal density 12,5/25 кг/м², hot-pressed 165 бар) — https://www.researchgate.net/figure/DyneemaR-HB26-panels-areal-density-25-kg-m2-impacted-with_fig1_263304674
 - Dyneema — Ballistic Vest Inserts and Shields (позиционирование) — https://www.dyneema.com
 - Langston T. 2017 — An analytical model for the ballistic performance of UHMWPE (HB26) — ScienceDirect S0263822316324199
+
+- AHCEBRIAN — Ballistic plate materials: ceramic vs UHMWPE (керамика ломает кончик пули и требует волоконной подложки; UHMWPE — ~¼ плотности оксида алюминия, чувствительность к теплу): https://ahcebrian.com/en/blog/ballistic-plate-materials (проверено 2026-12-23)
+- Refactor Tactical — Best Level 4 Body Armor Plates (массы классов на эквивалент защиты: сталь 10,2 фунта, керамика 8, лёгкая плита 6,5): https://blog.refactortactical.com/blog/level-4-body-armor-plates (проверено 2026-12-23)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

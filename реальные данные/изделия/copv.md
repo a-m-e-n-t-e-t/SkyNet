@@ -9,6 +9,7 @@ id: izdelie_copv
 использование: не_используется_в_реализации
 стандарты:
 - ISO 9001
+альтернативы: [copv_tip4, stalnye_ballony_vysokogo_davleniya]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -189,12 +190,24 @@ COPV Type III — композитный баллон высокого давл�
 - COPV-баллоны разных объёмов/давлений (Type III/IV).
 - Материалы лейнера (Al/полимер) и обмотки.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `copv_tip4` — баллон Type IV с полимерным лайнером (карточка-заглушка: PET/PA лайнер, вся нагрузка на намотке): на 40–50 % легче Type III (устранён тяжёлый металлический лайнер) и нет усталости металлической обечайки; но полимерный лайнер — худший барьер (проницаемость водорода/гелия) и дороже в производстве/контроле; Type III — алюминиевый лайнер частично несёт нагрузку и дешевле, циклы металла ограничены (Meyer; ChemTed; Syacecare). Выбор: минимум массы и чистый газ-носитель без проникания — Type IV; серийная цена и барьерные свойства — Type III.
+- `stalnye_ballony_vysokogo_davleniya` — цельнотянутые стальные баллоны (карточка-заглушка: бесшовный класс): дешевле и не боятся точечных повреждений/огня, но на 30–40 % тяжелее композитных баллонов на эквивалент объёма/давления и ржавеют (AstforgeTech — COPV на 30–40 % легче металлических). Выбор: стационарное хранение без лимита массы — сталь; транспортные/лёгкие применения — COPV.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): AST Forgetech COPV Ultimate Guide + Steelhead Composites + IACMI + NTRS 20110008406 (McLaughlan 2011 «Fabrication of filament wound pressure vessels»): полный перечень по пунктам — тонкий металлический лайнер Type III (6061 алюминий, «pressure-tight fluid seal, a form» — барьер газа + оправка намотки), полная композитная обмотка (углеволокно/эпоксид, filament winding — переменная толщина по зонам), горловина со штуцером (metal boss/end fitting), автоклавное/термическое отверждение: сопоставление обеих сторон — лайнер 6061, углеволоконная намотка, горловина-штуцер — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (филаментная намотка filament winding — прямое указание NTRS; вытяжка/ковка лайнера; обработка горловины) имеют записи — https://ntrs.nasa.gov/api/citations/20110008406/downloads/20110008406.pdf
 - ScienceDirect — filament wound COPV design (liner, Alam 2020) — https://www.sciencedirect.com/science/article/pii/S2666682020300451
 - Astforgetech — COPV guide (Type 3 = 6061 forged liners) — https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide/
 - Steelhead Composites — Type III aerospace COPV — https://steelheadcomposites.com/aerospace-defense/pressure-vessels/type-iii/
+
+- Meyer — Type 3 vs Type 4 COPVs: Aerospace Buyer Comparison (различие только в лайнере; металл несёт часть нагрузки в Type III; масса, цикложизнь, цена): https://meyer.cd/type-3-vs-type-4-copv-comparison (проверено 2026-12-23)
+- ChemTed — Type 3 vs Type 4 Storage Tanks (Type IV на 40–50 % легче Type III — устранён тяжёлый металлический лайнер; сниппет): https://chemted.com/type-3-vs-type-4-storage-tanks-which-high-pressure-solution-wins/ (проверено 2026-12-23)
+- Syacecare — Type 4 vs Type 3 Carbon Fiber Cylinders (Type III — алюминиевый лайнер вносит вклад в прочность; Type IV — лёгкий PET-пластификат; сниппет): https://syacecare.com/type-4-vs-type-3-carbon-fiber-cylinders-whats-the-difference/ (проверено 2026-12-23)
+- AstforgeTech — COPV Ultimate Guide (композитные баллоны на 30–40 % легче металлических; кованые 6061-лайнеры; сниппет): https://astforgetech.com/composite-overwrapped-pressure-vessels-copv-ultimate-guide (проверено 2026-12-23)
 
 ## Декомпозиция
 

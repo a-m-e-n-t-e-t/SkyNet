@@ -10,6 +10,7 @@ id: izdelie_bronevaya_plita_rha
 стандарты:
 - MIL-DTL-12560
 - MIL-A-12560
+альтернативы: [ballisticheskaya_panel_uhmwpe, keramo_titanovaya_broneplita, vysokotverdaya_bronevaya_stal, titanovyi_obshivochyi_list_5mm]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части: []
@@ -95,6 +96,15 @@ scaling_type: количественный
 - Толщины 3,2–152 мм (класс 1); класс 2 (сопротивление удару) — 3,6–31,8 мм; класс 4 — максимальное сопротивление пробитию.
 - Форматы склада 48″–60″ × 96″–120″; резка waterjet/plasma под проект (Clifton — in-house waterjet).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `ballisticheskaya_panel_uhmwpe` — UHMWPE-панель NIJ III (карточка: Dyneema HB26): на Level-IV-эквиваленте лёгкие плиты ~6,5 фунта против ~10,2 фунта стали — кратно легче для носимой брони; но дороже и боится нагрева/УФ, сталь держит многопопадание и вечна (Refactor Tactical). Выбор: носимая броня — UHMWPE; стационарные сооружения — RHA.
+- `keramo_titanovaya_broneplita` — керамо-композитная плита NIJ IV (карточка: B4C + подложка Ti): останавливает AP-пули на 25–35 % меньшей поверхностной плотности против стального эквивалента, но керамика дороже и разрушается при повторных попаданиях; сталь прощает многократные попадания и дешевле. Выбор: защита от AP при лимите массы — керамика; расходные укрепления — RHA.
+- `vysokotverdaya_bronevaya_stal` — высокотвёрдая броневая сталь HHA (карточка-заглушка: класс MIL-DTL-46100): выше твёрдость против мелких осколков и лёгких пуль при меньшей толщине, но ниже пластичность и свариваемость — трещины при крупнокалиберных ударах, тогда как RHA класса 1 держит 340–390 HBW при вязкости и обрабатываемости (Hindustan Steel; Reddit — RHA > 250 HB по MIL-DTL-12560, сниппеты). Выбор: против осколков/лёгких угроз — HHA; универсальная броня со сваркой — RHA.
+- `titanovyi_obshivochyi_list_5mm` — лист Ti-6Al-4V 5 мм (карточка): выше массовая эффективность против стали (ARL: титановые сплавы дают высокую массовую эффективность против стальной брони и алюминиевых сплавов; ArmorTrack) и нет коррозии; но дороже на порядок и сложнее сварка. Выбор: весомые корпуса на пределе массы — Ti; тяжёлая стационарная защита — RHA.
+
 ## Источники
 
 - Clifton Steel — MIL A 12560 Armor Steel Plate: классы 1–4, инвентарные толщины 0,187″/0,25″/0,375″, форматы 48″×96″…60″×120″, класс 1 до 6″: https://www.cliftonsteel.com/steel-products/steel-armor-plate/mil-a-12560 (проверено 2026-12-13)
@@ -103,6 +113,11 @@ scaling_type: количественный
 - MIL-A-12560H (EverSpec) — Armor Plate, Steel, Wrought, Homogeneous: 1/4–6″ для боевых машин, 1/4–12″ для испытаний боеприпасов: https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-A/MIL-A-12560H_10354 (проверено 2026-12-13)
 - GlobalSecurity — Rolled Homogeneous Armor (RHA): системы легирования Ni-Cr-Mo/Mn-Mo-B, CVN > 20 ft-lb при −40 °F: https://www.globalsecurity.org/military/intro/armor-rha.htm (проверено 2026-12-13)
 - OnlineMetals — AR500 (розничный ценовой ориентир класса): 1/4″ 12″×12″ — $200: https://www.onlinemetals.com/en/buy/alloy-steel-sheet-plate-ar500 (проверено 2026-12-13)
+
+- Refactor Tactical — Best Level 4 Body Armor Plates (сталь ~10,2 фунта на Level-IV-эквивалент против 6,5–8 фунта лёгких плит): https://blog.refactortactical.com/blog/level-4-body-armor-plates (проверено 2026-12-23)
+- Hindustan Steel — Best Steel Plates for defence armor (линейки высокотвёрдых классов MIL-DTL-46100 / HIND ARMOR 500 против гомогенной брони; сниппет): https://hindustansteel.com/best-wear-plate-for-defence-armor (проверено 2026-12-23)
+- Reddit r/TankPorn — RHA hardness (RHA > 250 HB по MIL-DTL-12560, современные литья твёрже; сниппет): https://www.reddit.com/r/TankPorn/comments/14qmr74/question_about_steel_hardness (проверено 2026-12-23)
+- ArmorTrack — Titanium and Metal Body Armor (ARL: титановые сплавы — высокая массовая эффективность против стальной брони и алюминиевых сплавов): https://armortrack.io/the-standard/titanium-and-metal-armor (проверено 2026-12-23)
 
 ## Декомпозиция
 
