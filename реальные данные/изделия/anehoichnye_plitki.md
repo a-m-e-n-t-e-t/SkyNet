@@ -7,6 +7,7 @@ id: izdelie_anehoichnye_plitki
 подсистема: компоненты
 подтип: прочее
 использование: используется_в_реализации
+альтернативы: [razvyaznoe_pokrytie, akusticheskie_metapokrytiya]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части: []
@@ -71,11 +72,22 @@ scaling_type: количественный
 - Адгезия к корпусу — критическое место (Alberich: отклейка листов создавала турбулентность и шум).
 - Полоса поглощения исторического прототипа — 10–18 кГц; современные — шире.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `razvyaznoe_pokrytie` — развязочное (decoupling) покрытие корпуса (карточка-заглушка: класс покрытий развязки структурного шума): гасит излучение шумов собственных механизмов в воду («remain quiet» — UNSW) — функция самоглушения, тогда как анэхойные плитки гасят эхо активного сонара («evading sonar detection»); современные покрытия двухфункциональны (поглощение эха + развязка шума — карточка, Bai 2019). Выбор: против активного сонара — анэхойные плитки; против структурного шума — развязочное покрытие; серийные покрытия — оба эффекта.
+- `akusticheskie_metapokrytiya` — акустические метаматериальные покрытия (карточка-заглушка: класс metamaterial coatings): локальные резонаторы покрытий дают поглощение на низких частотах в тонком слое против толщины резонансных полостей классических плиток; направление исследований (UNSW «quiet achievers»; Cranfield — низкочастотный дизайн под давлением). Выбор: серийная прочность и глубина — классические плитки; низкочастотное поглощение в тонком слое — метапокрытия.
+
 ## Источники
 
 - Wikipedia — Anechoic tile (Alberich: листы 1 м² × 4 мм, отверстия 4 и 2 мм, Oppanol, эхо −15 % на 10–18 кГц) — https://en.wikipedia.org/wiki/Anechoic_tile
 - Bai H. et al. — From Local Structure to Overall Performance: An Overview on the Design of an Acoustic Coating, Materials 12(16):2509, 2019 — https://pmc.ncbi.nlm.nih.gov/articles/PMC6720198
 - Croënne C. et al. — A review of acoustic metamaterials for naval and underwater defense, Acta Acustica 2025 — https://acta-acustica.edpsciences.org/articles/aacus/full_html/2025/01/aacus240012/aacus240012.html
+
+- UNSW — The quiet achievers perfecting underwater sound absorption (акустические покрытия корпусов: тихость + уход от сонара; метаматериалы — направление работ): https://www.unsw.edu.au/news/2018/11/the-quiet-achievers-perfecting-underwater-sound-absorption (проверено 2026-12-23)
+- Cranfield — Design of acoustic coating for underwater stealth in low-frequency ranges (анэхойные покрытия против активных сонаров; низкочастотный дизайн): https://dspace.lib.cranfield.ac.uk/bitstreams/7c5f32e7-3b94-4363-b8c2-014effb9eb69/download (проверено 2026-12-23)
+- ResearchGate — Fu et al. 2021: A review on polymer-based materials for underwater sound absorption (полимерные классы: IPN, пены, градиентные полимеры; сниппет): https://www.researchgate.net/publication/349089661_A_review_on_polymer-based_materials_for_underwater_sound_absorption (проверено 2026-12-23)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

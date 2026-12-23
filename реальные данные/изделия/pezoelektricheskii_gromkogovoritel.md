@@ -10,6 +10,7 @@ id: izdelie_pezoelektricheskii_gromkogovoritel
 стандарты:
 - IEC 60034
 - ISO 1940
+альтернативы: [elektromagnitnyi_zummer]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
@@ -211,11 +212,21 @@ scaling_type: количественный
 - Пьезоизлучатели разных диаметров и резонансных частот.
 - Со встроенным генератором (самозвон) и без.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `elektromagnitnyi_zummer` — электромагнитный (магнитный) зуммер (карточка-заглушка: класс electromagnetic/magnetic buzzer): работает при низком напряжении 1,5–12 В и дёшев в питании от батарей; пьезозуммер требует более высокого управляющего напряжения, но потребляет меньший ток и выше по КПД/ SPL на ватт (APC International; TDA; Manorshi). Выбор: батарейные низковольтные цепи — магнитный зуммер; эффективность по току и громкость — пьезо.
+
 ## Источники
 
 - Bestar Tech — Piezo Elements (PZT-диск + латунная мембрана <0,5 мм) — https://www.bestartech.com/product-category/piezo-elements/
 - APC International — Piezoelectric Buzzers (3–250 В, варианты генераторов) — https://www.americanpiezo.com/products-services/buzzers
 - Piezo Disk Manufacturers — конструкция (керамика + металлическая пластина) — http://m.piezoelements.com/piezo-ceramic/piezo-disc/piezo-disk.html
+
+- APC International — Piezo Buzzers vs Magnetic Buzzers (магнитные — 1,5–12 В; сниппет): https://www.americanpiezo.com/blog/piezo-buzzers-vs-magnetic-buzzers (проверено 2026-12-23)
+- TDA Buzzer — Piezo vs electromagnetic buzzer in battery-powered applications (пьезо: ниже потребление, но выше напряжение раскачки; сниппет): https://www.tda-buzzer.com/news/industry-news/what-are-the-pros-and-cons-of-a-piezo-buzzer-vs-an-electromagnetic-buzzer-in-batterypowered-applications.html (проверено 2026-12-23)
+- Manorshi — Magnetic vs Piezo Buzzers (пьезо: выше напряжение — ниже ток; сниппет): https://www.manorshi.com/Magnetic-V-S-Piezo-Buzzers-id3625343.html (проверено 2026-12-23)
 
 ## Декомпозиция
 
