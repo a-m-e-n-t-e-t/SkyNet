@@ -10,6 +10,7 @@ id: izdelie_ultrakorotkoimpulsnye_lazery
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [cw-lazer, ipg_yls-eco, quantum_cascade_laser]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -293,12 +294,23 @@ scaling_type: количественный
 - УКП-лазеры разных длительностей (нс/пс/фс).
 - Длины волн (1064/532/1550 нм) — классы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `cw-lazer` — CW DPSS 532 нм (карточка: Coherent Sapphire-класс): непрерывная мощность без импульсной электроники; фемто даёт холодную абляцию — нет времени на электрон-решёточное связывание, нет зон термического влияния, но снятие за импульс мало. Выбор: CW-задачи — DPSS; холодная микробработка — фемто.
+- `ipg_yls-eco` — волоконный кВт-лазер (карточка: IPG): тепловая резка больших сечений; фемто — тонкие канавки/щели/деликатные структуры. Выбор: производительность резки — YLS-ECO; качество микрокромок — фемто.
+- `quantum_cascade_laser` — ККЛ (карточка: средний ИК 3–20 мкм): спектроскопия газов; фемто — обработка. Выбор: сенсорика — QCL; обработка — фемто.
+
 ## Источники
 
 - Laser At Work — Hummingbird-1030 (70×49×28 мм, <300 г, 50 МГц) — https://www.laseratwork.com/products/hummingbird-1030
 - Laser2000 — Compact Femtosecond Laser Oscillator (>1 Вт, 1032 нм, 200 фс) — https://www.laser2000.com/fr/en/lasers/84658-compact-femtosecond-laser-oscillator.html
 - Light Conversion — FLINT (Yb:KGW фс-осцилляторы, 10/40/80 МГц) — https://lightcon.com/products/flint-high-repetition-rate-lasers
 - High-power SESAM Mode-locked Yb:KGW Laser (Current Optoelectronics, 2022) — https://www.coppjournal.org/journal/view.html?uid=1485
+
+- Lopez (Laserod) — сравнение пико/фемто-абляции (cold processing против термического; малое снятие за импульс): https://laserod.com/wp-content/uploads/2022/08/Comparison-of-picosecond-and-femtosecond-laser-ablation-for-surface-engraving-of-metals-and_vkHx.pdf (проверено 2026-12-23)
+- ResearchGate — фемто-абляция: длительность импульса не оставляет времени электрон-решёточному связыванию в металлах: https://www.researchgate.net/post/What-is-the-difference-between-laser-induced-breakdown-ablation-and-femtosecond-laser-ablation-of-a-material (проверено 2026-12-23)
 
 ## Декомпозиция
 

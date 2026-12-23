@@ -10,6 +10,7 @@ id: izdelie_cw-lazer
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [ipg_yls-eco, ultrakorotkoimpulsnye_lazery, quantum_cascade_laser]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -288,6 +289,14 @@ scaling_type: количественный
 - CW-лазеры разных длин волн и мощностей.
 - Одночастотные (узкая линия) и многомодовые классы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `ipg_yls-eco` — волоконный иттербиевый лазер (карточка: IPG 1 кВт): киловатт-класс промышленной резки/сварки на 1074 нм против ватт-класса зелёного DPSS; DPSS компактнее и дешевле на ватт, но не масштабируется в кВт. Выбор: маркировка/био-визуализация — DPSS 532 нм; резка металла — волоконный кВт.
+- `ultrakorotkoimpulsnye_lazery` — фемтосекундный осциллятор (карточка: Yb:KGW Hummingbird-1030): импульсный режим холодной абляции против непрерывного нагрева CW; DPSS-CW проще, дешевле и стабильнее для непрерывных задач. Выбор: непрерывная подсветка/измерение — CW DPSS; прецизионная микрообработка — фемто.
+- `quantum_cascade_laser` — ККЛ (карточка: Alpes/mirSense, 3–20 мкм): средний ИК под газ-спектроскопию против видимого 532 нм — спектральные ниши не пересекаются. Выбор: видимый луч — DPSS; ИК-газоанализ — QCL.
+
 ## Источники
 
 - Coherent Sapphire LP datasheet (головка 0,35 кг, БП 0,25 кг) — https://www.coherent.com/resources/file/view/key/sapphire-lp-ds
@@ -295,6 +304,9 @@ scaling_type: количественный
 - Reverse-Engineering the Coherent Sapphire (teardown) — https://www.directed-energy.net/laser/sapphirepm.html
 - Sapphire 532 SF — карточка изделия (головка 125×70×34 мм) — https://www.gophotonics.com/products/lasers/coherent-corp/29-263-sapphire-532-sf
 - Diode-pumped solid-state laser — Wikipedia — https://en.wikipedia.org/wiki/Diode-pumped_solid-state_laser
+
+- CivilLaser — 532 нм DPSS (CW/модулируемый, компактный, долгий ресурс): https://www.civillaser.com/news/532nm-diode-pumped-laser-green-laser-source-2814/ (проверено 2026-12-23)
+- SlideShare — 532 нм DPSS против 520 нм диода (DPSS против полупроводникового лазера): https://www.slideshare.net/slideshow/532nm-vs-520nm-green-laser-systemdoc/253052854 (проверено 2026-12-23)
 
 ## Декомпозиция
 

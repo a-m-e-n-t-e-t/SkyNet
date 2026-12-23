@@ -10,6 +10,7 @@ id: izdelie_quantum_cascade_laser
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [cw-lazer, ultrakorotkoimpulsnye_lazery, pezoelektricheskii_gromkogovoritel]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -257,12 +258,24 @@ DFB-лазер квантового каскада в герметичном к�
 - QCL разных центральных длин волн (средний ИК).
 - DFB (одночастотные) и FP-многомодовые.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `cw-lazer` — CW DPSS 532 нм (карточка: видимый диапазон): коллимация/подсветка; QCL — средний ИК 3–20 мкм под резонансы газов. Выбор: видимые задачи — DPSS; ИК-газоанализ — QCL.
+- `ultrakorotkoimpulsnye_lazery` — фемто-осциллятор (карточка: Yb:KGW): обработка материалов; QCL — сенсорика (узкий DFB-спектр, комнатная работа, бортовой ватт-класс). Выбор: микрообработка — фемто; детекция газа — QCL.
+- `pezoelektricheskii_gromkogovoritel` — пьезо-зуммер (карточка: звуковой диапазон): другой физический канал сигнала; в системах детекции газов QCL заменяет звуковые методы (инфракрасная абсорбциометрия против ультразвука). Выбор: ИК-спектроскопия — QCL; акустическая сигнализация — пьезо.
+
 ## Источники
 
 - Alpes Lasers — Packaging in HHL housing (44,5×31,7×19 мм, Peltier, NTC 10K4CG, М3) — https://www.alpeslasers.ch/encapsulation-in-hhl-housing
 - Thorlabs — Quantum and Interband Cascade Lasers, DFB, HHL Package — https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package
 - mirSense — Single mode DFB CW QCL (10–17 мкм) — https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
 - QCL in airborne atmospheric measurements: a review (Optica Express) — https://opg.optica.org/oe/fulltext.cfm?uri=oe-33-11-22745
+
+- AZoQuantum — What's Next for QCLs (газ-сенсорика и экологический мониторинг, узкий спектр): https://www.azoquantum.com/Article.aspx?ArticleID=663 (проверено 2026-12-23)
+- Genner 2020 (UC3M) — QCL-мультисенсор воздуха (свинцово-солевые диоды — предшественники, QCL — серийный стандарт ИК-газоанализа): https://e-archivo.uc3m.es/bitstreams/584b4b4c-e5a1-4628-bb67-34f169b4b603/download (проверено 2026-12-23)
+- Phys.org — QCL (каскад на квантово-механическом уровне, ИК-излучение): https://phys.org/news/2010-01-quantum-cascade-lasers-emit.html (проверено 2026-12-23)
 
 ## Декомпозиция
 
