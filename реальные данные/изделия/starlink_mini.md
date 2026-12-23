@@ -10,6 +10,7 @@ id: izdelie_starlink_mini
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [iridium_sbd, iridium_9602]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -222,12 +223,23 @@ Starlink Mini (SpaceX 2024: 1,10 кг; SoC Catapult, 2 цифровых форм
 - Starlink Mini (компакт) и Standard — классы.
 - Региональные варианты (антенны/частоты).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `iridium_sbd` — пакетная спутниковая сеть Iridium SBD (карточка: класс SBD-сервисов): короткие пакеты в любой точке планеты от маломощного модема с миллиамперным потреблением; Starlink Mini даёт широкополосный канал гигабит-класса, но требует 25–40 Вт непрерывно и зону обслуживания LEO-созвездия. Выбор: пакетная телеметрия малых автономных платформ — SBD; широкополосный канал данных — Starlink Mini.
+- `iridium_9602` — модем 9602 (карточка: класс SBD-модемов): сверхлёгкий бортовой терминал коротких сообщений с антенной в корпусе; Starlink Mini — антенная решётка с цифровым формированием луча и роутером. Выбор: борт массой в граммы — 9602; работа с данными/видео — Starlink.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): разборка Starlink Mini (Oleg Kutkov 2025, X-teardown 2024-07, appliedcarbon) + ZONG (антенна): полный перечень по пунктам — ФАР-антенна (фазированная решётка, PCB-панель), две платы (верхняя: антенна/радио/SoC Catapult; нижняя: блок питания), встроенный Wi-Fi роутер, механизмы наведения (моторы), корпус (монолитная интеграция, низкая ремонтопригодность), манифолд/теплоотвод: сопоставление обеих сторон — антенна ФАР, платы (радио+SoC, БП), Wi-Fi-модуль, моторы наведения, корпус — все части BOM подтверждены; упущенных узлов нет; материалы (FR4-многослойка, Si SoC, Al-теплоотвод) — класс по источникам; технологии источника (SMT-монтаж плат, литьё корпуса, сборка ФАР) имеют записи — https://www.appliedcarbon.org/starlink_router.html
 - Oleg Kutkov — Starlink Mini teardown (SoC Catapult, 8 Gb, 2 beamformer, GNSS) — https://x.com/olegkutkov/status/1817929594902585421
 - Starlink — Mini Specifications (1,10 kg; 1,16 kg with kickstand) — https://starlink.com/public-files/specification_sheet_mini.pdf
 - Payload — Starlink Mini impact (12×10 in, 2.5 lb) — https://payloadspace.com/starlink-mini-impact-and-rapid-terminal-iteration-payload-research
+
+- SpaceNexus — Iridium vs Starlink (66 против 10 200+ спутников; Iridium — низкоскоростная глобальная связь/IoT, Starlink — широкополосный доступ): https://spacenexus.us/compare/iridium-vs-starlink (проверено 2026-12-23)
+- Satellite Phone Store — Iridium GO!, Starlink Mini, Flat Panels (Iridium GO! 2,4 кбит/с от собственной батареи; Starlink Mini 300+ Мбит/с при 25–40 Вт): https://satellitephonestore.com/blog/post/portable-satellite-internet-iridium-go-starlink-mini-and-flat-panels (проверено 2026-12-23)
+- Outfittersatellite — Iridium GO! versus Starlink Mini (компактный лоу-бандвидт хотспот против портативного широкополосного терминала): https://www.outfittersatellite.com/blogs/news/iridium-go-versus-starlink-mini (проверено 2026-12-23)
 
 ## Декомпозиция
 

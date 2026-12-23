@@ -10,6 +10,7 @@ id: izdelie_usb-c
 стандарты:
 - FCC Part 15
 - ETSI EN 301 489
+альтернативы: [usb_type_a, micro_usb]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: harris_thales
 родитель: null
 дочерние_части:
@@ -225,12 +226,23 @@ scaling_type: количественный
 - USB-C разъёмы разных мощностей (60/100/240 Вт EPR).
 - Скоростные классы (USB 2.0/3.2/Thunderbolt).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `usb_type_a` — разъём USB Type-A (карточка: класс USB-A, заглушка): самый массовый хост-разъём прошлых поколений — односторонний, классические токовые профили USB 2.0/3.x; Type-C реверсивный двусторонним язычком, несёт до 5 А и Power Delivery 240 Вт, альтернативные режимы DisplayPort/Thunderbolt. Выбор: новые проекты и зарядка 100 Вт+ — Type-C; legacy-периферия — Type-A.
+- `micro_usb` — разъём Micro-USB B (карточка: класс micro-USB, заглушка): прошлый мобильный стандарт — компактный, но хрупкий и с токами 1,8 А; Type-C прочнее, реверсивный и силовее (5 А против 1,8 А). Выбор: ремонт старых мобильных устройств — micro-B; новая разработка — Type-C.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника): GCT/DigiKey USB Type-C sockets (класс USB4125/4130) + Mouser «The Three C's of USB Type-C» (полный перечень по пунктам конструкции: центрированный mating tongue с двусторонним контактом (предотвращает изгиб), исполнения 6/16/24-pin и силовые 6-pin, контакты SMT/TH, ток 3 А, металлический корпус-экран (shell), лапы фиксации на плату; реверсивный 24-pin интерфейс): сопоставление обеих сторон — язычок с контактами (tongue + контакты), несущая изоляция (молдинг вокруг язычка), металлический shell, крепёж-лапы — все 4 части BOM подтверждены; упущенных по источнику узлов нет (SMT-хвосты контактов — часть язычка с контактами, осознанное решение); материалы (нерж. сталь shell, Cu-сплав контактов, LCP-класс изоляции) — инженерные оценки, производителем детально не публикуются в обзоре, не удаляются (п. 3.6); технологии источника (штамповка shell/контактов, литьё изоляции, SMT-монтаж потребителя) имеют записи — https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets
 - GCT/DigiKey — USB Type-C sockets 6/16/24-pin (3 A, SMT) — https://www.digikey.ca/en/product-highlight/g/gct/usb-type-c-sockets
 - DigiKey Blog — USB-C centered mating tongue (двусторонний контакт) — https://www.digikey.cz/cs/blog/usb-c-connectors-have-got-you-covered
 - Mouser — The Three C's of USB Type-C — https://www.mouser.lu/publicrelations_techarticle_3cs_of_usb_2016final
+
+- Acroname — USB-C vs Mini USB vs Micro USB (эволюция, характеристики поколений): https://acroname.com/blog/whats-difference-usb-c-vs-mini-usb-vs-micro-usb (проверено 2026-12-23)
+- Lifewire — USB-C vs Lightning (Type-C несёт 3 А и поддерживает до 5 А — больше Lightning): https://www.lifewire.com/usb-c-vs-lightning-5206813 (проверено 2026-12-23)
+- Newnex — USB Connector Type Guide (обзор типов и поколений USB): https://newnex.com/usb-connector-type-guide.php (проверено 2026-12-23)
 
 ## Декомпозиция
 
