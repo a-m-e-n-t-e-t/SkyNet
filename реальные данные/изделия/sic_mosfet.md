@@ -10,6 +10,7 @@ id: izdelie_sic_mosfet
 стандарты:
 - JEDEC JESD47
 - AEC-Q101
+альтернативы: [igbt, gan_transistor]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: group_wolfspeed
 родитель: null
 дочерние_части:
@@ -214,12 +215,23 @@ SiC MOSFET (Wolfspeed CPM3-9000)
 - Дискретные SiC MOSFET 650/1200/1700 В — классы напряжения.
 - Модули (полумост, шестимост) для силовых сборок.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `igbt` — Si IGBT (заглушка; класс Infineon): кремниевый биполярный ключ — дешевле, десятилетия на приводе и сохраняет нишу мощных низкочастотных инверторов; SiC MOSFET — переключения в 3–5 раз быстрее кремниевых и до −33 % энергии переключения (Infineon), выше блокирующие напряжения и рабочие температуры, меньшие пассивы. Выбор: ВЧ-преобразование и плотная упаковка — SiC; мощный привод на низких частотах — IGBT.
+- `gan_transistor` — GaN-транзистор (заглушка; класс EPC/GaN Systems): ещё быстрее — до 3× ниже энергия переключения и почти нулевой обратный заряд восстановления, идеален для МГц-DC-DC малой-средней мощности; SiC — выше блокирующие напряжения и стойкость к перегрузкам/температурам силового класса. Выбор: МГц DC-DC низкого напряжения — GaN; силовой ВН-класс — SiC.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): Chen et al. 2017 «A Review of SiC Power Module Packaging» (IEEE) + Risch 2022 (ETH TO-247) + производственные данные (Infineon community, diedevices): полный перечень по пунктам — 4H-SiC кристалл (металлизация: Al сверху под бондинг, Ag снизу под пайку/спекание), die-attach (припой Ag-спекание/высокотемпературные припои), подложка (керамика AlN/DBA, нано-серебряное спекание — надёжная работа >250 °C), бонды (Al-проволока), корпус TO-247/модуль с выводами: сопоставление обеих сторон — SiC-кристалл, die-attach, подложка, бонды, корпус/выводы — все части BOM подтверждены; упущенных узлов нет; технологии источника (Ag-спекание, бондинг, сборка корпуса — прямо описаны в IEEE-обзоре) имеют записи — https://www.infineon.com
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 - Toshiba, TO-247 package dimensions (15.94×20.95×5.02 мм): https://toshiba.semicon-storage.com/us/semiconductor/design-development/package/detail.TO-247.html (проверено 2026-11-06)
 - Vishay, Case Outline for TO-247AD 3L (JEDEC TO-247AD — D 20.80–21.10, E 15.75–16.13, A 4.83–5.21 мм): https://www.vishay.com/docs/92825/packinfo_case_outline_to-247ad_3l.pdf (проверено 2026-11-08)
+
+- Infineon Community — Switching loss comparison: Si vs CoolSiC vs CoolGaN (SiC до −33 % энергии переключения; GaN до 3× ниже против Si): https://community.infineon.com/t5/Knowledge-Base-Articles/Switching-loss-comparison-Si-vs-CoolSiC-vs-CoolGaN-power-devices/ta-p/1231919 (проверено 2026-12-23)
+- PatSnap Eureka — MOSFET vs SiC MOSFET: Switching Speed And EMI (SiC переключения в 3–5 раз быстрее Si): https://eureka.patsnap.com/report/mosfet-vs-sic-mosfet-switching-speed-and-emi (проверено 2026-12-23)
+- Compound Semiconductor — A happy coexistence: silicon IGBTs and SiC MOSFETs (нишевое разделение IGBT/SiC; преимущества SiC помимо КПД): https://compoundsemiconductor.net/article/120518/A_happy_coexistence_silicon_IGBTs_and_SiC_MOSFETs (проверено 2026-12-23)
 
 ## Декомпозиция
 

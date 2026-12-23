@@ -9,6 +9,7 @@ id: izdelie_pcm
 использование: не_используется_в_реализации
 стандарты:
 - JEDEC JESD47
+альтернативы: [sot-mram, memristornye_matritsy]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: group_intel_micron
 родитель: null
 дочерние_части:
@@ -177,9 +178,20 @@ PCM (Phase Change Memory, радиационно-стойкая)
 - Карты памяти/накопители PCM (3D XPoint-класс) — разные плотности.
 - Встраиваемые PCM-чипы eMMC-класса.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `sot-mram` — SOT-MRAM (карточка: imec): суб-нс запись и практически неограниченная выносливость — быстрее и безызноснее PCM, но ячейка крупнее и плотность ниже; PCM — плотная серийная память (чтение почти на уровне DRAM, быстрее NAND), запись теплом медленнее (нс–мкс) и выносливость ограничена. Выбор: быстрый кэш — SOT-MRAM; ёмкая радиационно-стойкая NVM — PCM.
+- `memristornye_matritsy` — RRAM (карточка: HP Labs): резистивная NVM — выносливость 10^6–10^12 против ограниченных фазовых циклов PCM, интеграция в BEOL и CIM-массивы; PCM — серийная готовность продуктов и плотность. Выбор: вычисления-в-памяти — RRAM; серийная ёмкая NVM — PCM.
+
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+
+- Electronic Design — Phase-Change Technology Enters The Memory Market (PCM: чтение почти на уровне DRAM, быстрее NAND): https://www.electronicdesign.com/technologies/embedded/digital-ics/memory/article/21778794/phase-change-technology-enters-the-memory-market (проверено 2026-12-23)
+- PatSnap Eureka — A Comparative Research on Resistive RAM and Other Memory Technologies (ReRAM 10^6–10^12 против NAND 10^3–10^5): https://eureka.patsnap.com/report-a-comparative-research-on-resistive-ram-and-other-memory-technologies (проверено 2026-12-23)
+- Nguyen 2024, npj Spintronics — Recent progress in SOT-MRAM (SOT-MRAM — замена SRAM; STT — ёмкие embedded): https://www.nature.com/articles/s44306-024-00044-1 (проверено 2026-12-23)
 
 ## Декомпозиция
 

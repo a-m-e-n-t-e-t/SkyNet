@@ -8,6 +8,7 @@ id: izdelie_memristornye_matritsy
 подтип: memristor_массив
 использование: не_используется_в_реализации
 стандарты: []
+альтернативы: [pcm, sot-mram]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: group_hp_labs
 родитель: null
 дочерние_части:
@@ -207,9 +208,20 @@ scaling_type: количественный
 - Кроссбары ReRAM разной размерности — от исследовательских 1T1R- массивов до интегрированных блоков.
 - PCM-кроссбары — другой класс переключающих элементов.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `pcm` — PCM (карточка: Intel/Micron, радиационно-стойкая): фазопереходная NVM — запись теплом (перекристаллизация халькогенида), чтение почти на уровне DRAM, но выносливость ограничена фазовыми циклами; RRAM — ионный переключатель с выносливостью 10^6–10^12 циклов (против 10^3–10^5 у NAND), нс-запись и радиационная стойкость обеих технологий. Выбор: аналоговые/вычислительные-в-памяти матрицы — RRAM; ёмкие серийные массивы — PCM.
+- `sot-mram` — SOT-MRAM (карточка: imec): магнитная NVM — суб-наносекундная запись и практически неограниченная выносливость, но ячейка крупнее (SOT-путь + MTJ) и плотность ниже; RRAM — компактная 1T1R и плотнее, зато ток записи изнашивает филамент. Выбор: last-level cache — SOT-MRAM; плотные массивы и CIM — RRAM.
+
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+
+- PatSnap Eureka — A Comparative Research on Resistive RAM and Other Memory Technologies (ReRAM выносливость 10^6–10^12 циклов против NAND 10^3–10^5): https://eureka.patsnap.com/report-a-comparative-research-on-resistive-ram-and-other-memory-technologies (проверено 2026-12-23)
+- Electronic Design — Phase-Change Technology Enters The Memory Market (PCM: чтение почти на уровне DRAM, быстрее NAND; выносливость чтения высокая): https://www.electronicdesign.com/technologies/embedded/digital-ics/memory/article/21778794/phase-change-technology-enters-the-memory-market (проверено 2026-12-23)
+- imec — SOT-MRAM for high-density last-level cache memory (SOT-MRAM против STT: геометрия тока записи; цель — кэш): https://www.imec-int.com/en/articles/novel-sot-mram-architecture-opens-doors-high-density-last-level-cache-memory-applications (проверено 2026-12-23)
 
 ## Декомпозиция
 

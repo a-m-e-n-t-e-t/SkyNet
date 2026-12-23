@@ -10,6 +10,7 @@ id: izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
 стандарты:
 - FCC Part 15
 - ETSI EN 301 489
+альтернативы: [sot-mram, pcm]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: harris_thales
 родитель: null
 дочерние_части:
@@ -203,12 +204,23 @@ scaling_type: количественный
 - TMR-модули разных классов стойкости (Mrad).
 - Скорости и интерфейсы (потребительские/промышленные).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `sot-mram` — SOT-MRAM (карточка: imec): коммерческая магнитная память на MTJ с SOT-записью — суб-нс и безызносная, но без радиационной квалификации; радиационно-стойкие TMR-структуры Fe/MgO/Fe — та же физика MTJ, но в классе для борта (магнитная анизотропия мало чувствительна к SEE). Выбор: коммерческий кэш — SOT-MRAM; космический нейроморфный массив — TMR.
+- `pcm` — PCM (карточка: Intel/Micron, радиационно-стойкая): фазопереходная NVM — тоже радиационно-стойкая и плотная, но запись теплом медленная и выносливость ограничена; TMR — магнитная запись быстрая и практически неограниченная. Выбор: ёмкая NVM борта — PCM; быстрый магнитный нейроморф — TMR.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06): Seifu 2023 «Electromagnetic Radiation Effects on MgO-Based MTJs» (PMC10223111) + Wikipedia TMR + Oogane 2024 (IEICE): полный перечень по пунктам — MTJ-структура: два ферромагнитных слоя (электроды: CoFeB-класс) с туннельным барьером MgO между ними, антиферромагнитный слой закрепления (смещение/обменное закрепление), выводы-контакты; для нейроморфных массивов — периферийные транзисторы выбора: сопоставление обеих сторон — магнитоэлектроды, туннельный барьер MgO, закрепляющие слои, контакты — все части BOM подтверждены; упущенных узлов нет; технологии источника (магнетронное напыление мультислоёв, отжиг для кристалличности MgO, литография) имеют записи — https://pmc.ncbi.nlm.nih.gov/articles/PMC10223111/
 - Wikipedia — Tunnel magnetoresistance (MTJ: два ферромагнетика + изолятор) — https://en.wikipedia.org/wiki/Tunnel_magnetoresistance
 - Oogane 2024 — Development of TMR Sensors (Fe/MgO/Fe MTJ) — https://globals.ieice.org/en_transactions/electronics/10.1587/transele.2023SEI0001/_f
 - Chen 2017 — MgO-barrier MTJs (TMR ~190 %, SciRep) — https://www.nature.com/articles/srep42001
+
+- Nguyen 2024, npj Spintronics — Recent progress in SOT-MRAM (SOT против STT; замена SRAM): https://www.nature.com/articles/s44306-024-00044-1 (проверено 2026-12-23)
+- PatSnap Eureka — STT-MRAM vs SOT-MRAM for Embedded NVM in MCUs (SOT: 6,26× ниже энергия записи против STT): https://eureka.patsnap.com/resources/blog/rd-blog/stt-mram-vs-sot-mram-for-mcus-patsnap-eureka (проверено 2026-12-23)
+- Electronic Design — Phase-Change Technology Enters The Memory Market (PCM: чтение почти на уровне DRAM, быстрее NAND): https://www.electronicdesign.com/technologies/embedded/digital-ics/memory/article/21778794/phase-change-technology-enters-the-memory-market (проверено 2026-12-23)
 
 ## Декомпозиция
 

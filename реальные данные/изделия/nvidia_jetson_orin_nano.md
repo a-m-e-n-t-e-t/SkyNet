@@ -10,6 +10,7 @@ id: izdelie_nvidia_jetson_orin_nano
 стандарты:
 - JEDEC JESD47
 - PCIe 3.0
+альтернативы: [ibm_northpole, brainchip_akida_2]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: group_nvidia
 родитель: null
 дочерние_части:
@@ -263,12 +264,22 @@ NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плат
 - Orin NX 8/16 ГБ — больше ядер GPU.
 - AGX Orin 32/64 ГБ — верх сегмента.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `ibm_northpole` — NorthPole (карточка: 256 ядер 16×16, 12 нм, 22 млрд транзисторов): инференс-ускоритель с памятью у вычислений — энергоэффективнее GPU на фиксированных сетях, но не программируется как GPU и не несёт большой внешней LPDDR5; Orin Nano — модуль с гигабайтами LPDDR5, CUDA-экосистемой и GPU Ampere для универсальных нагрузок. Выбор: универсальный edge-модуль — Orin Nano; специализированный энерголимит — NorthPole.
+- `brainchip_akida_2` — Akida 2 (карточка: BrainChip): нейроморфный событийный процессор — активность только на событиях (дежурное энергопотребление микроватт-класса) против GPU полного кадра; Akida — малые SNN/CNN на ВТ-эффективности, Orin — большие CNN/трансформеры с полной CUDA-стеком. Выбор: событийная детекция на мкВт — Akida 2; полный стек ИИ на ваттах — Orin Nano.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-07, пересверка по редакции 2026-12-06: материалы И технологии, от перечня источника): NVIDIA Jetson Orin NX/Nano Supported Components List (состав модуля — SoC + LPDDR5, eMMC, PMIC, модуль WiFi/BT, плата модуля; 260-контактный SO-DIMM-разъём SMT 9.2 мм, референсный радиатор с креплением) + Developer Kit Carrier Board Specification (модуль на несущей плате, коннектор SO-DIMM 1.27 мм, слоты M.2, DC-баррел) + ConnectTech Orin Nano datasheet (габариты модуля, питание): плата-модуль — SoC и LPDDR5 (Si), eMMC (Si/FR4), PMIC, WiFi/BT, многослойная FR4-плата с SMT-монтажом оплавлением, алюминиевый радиатор (фрезеровка ЧПУ), SO-DIMM-коннектор — 8 частей BOM подтверждены; упущенная по источнику запись технологии добавлена: smd_montazh_oplavleniem → часть_nvidia_jetson_orin_nano_pcb (SMT в списке компонентов SCL); упущенных материалов нет: https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl
 - Сверка полноты состава (2026-12-06): NVIDIA Jetson Orin Nano Series Modules Data Sheet (DS-11105: модуль — SoC (архитектура Ampere, 1024 CUDA-ядра, 6-ядерный ARM CPU) + 8 ГБ 128-bit LPDDR5 + бортовой PMIC) + Developer Kit Data Sheet (SparkFun CDN r2: модуль + плата-носитель + радиатор, M.2/WiFi-плата): модуль на несущей плате с БИС памяти, SoC и PMIC, плата-носитель с беспроводным модулем, алюминиевый радиатор — все 8 частей BOM (память: Si; хранилище: FR4; радиатор-корпус: Al 6061; PMIC: эпоксид; WiFi/BT: FR4; радиатор: Al 6063; PCB: FR4; корпус: Al 6061) подтверждены, упущенных материалов нет: https://static.generation-robots.com/media/jetson-orin-datasheet-nano-modules.pdf
 - AES Techno — Jetson carrier board design (SoC+LPDDR5 на модуле; питание/накопитель на несущей) — https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/
 - ConnectTech — NVIDIA Jetson Orin Nano Series datasheet (SoC Orin, GPU Ampere) — https://connecttech.com/ftp/pdf/nvidia_jetson_orin_datasheet.pdf
+
+- NVIDIA — Jetson Orin NX/Nano Supported Components List (модуль SoC + LPDDR5 + PMIC; сверка альтернатив по данным карточек и их источников): https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl (проверено 2026-12-23 — данные карточки)
+- IBM Research — IBM's new NorthPole AI chip (256 ядер 16×16, память on-chip; данные карточки ibm_northpole): https://research.ibm.com/blog/northpole-ibm-ai-chip (проверено 2026-12-23 — данные карточки)
 
 ## Декомпозиция
 
