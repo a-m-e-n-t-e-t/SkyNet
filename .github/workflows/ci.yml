@@ -97,6 +97,28 @@ name: CI — шаблоны и списки
 # отмена устаревших прогонов (concurrency), кэш pip, таймауты, read-only токен.
 
 on:
+  # 2026-12-23 (запись владельца в «проблемы/нерешенные проблемы.md»:
+  # «сначала при добавлении карточек пересоздавался список, а потом
+  # запускался ci» — если можно, сделать; анализ прежде правок):
+  #   БЫЛО: CI и конвейер карточек запускались ОДНИМ пушем параллельно —
+  #   джоба check-lists сверяла списки с карточками ДО их пересоздания
+  #   (списки коммитит джоба lists card-pipeline.yml позже), ложное
+  #   «не актуально» на каждом пуше карточек.
+  #   СТАЛО: карточные зоны и «результаты/**» убраны из push-фильтров —
+  #   пуш карточек запускает только card-pipeline.yml
+  #   (fix-cards → lists: списки пересоздаются первыми); CI по пушам
+  #   карточек стартует по workflow_run ПОСЛЕ завершения конвейера —
+  #   checkout ref: main берёт голову ветки с авто-коммитами конвейера.
+  #   Образец — file-dependencies.yml / ediny-treker.yml (тот же
+  #   workflow_run-потребитель card-pipeline). Циклов нет: авто-коммиты
+  #   конвейера несут [skip ci] (разрешённое место) и пуш от GITHUB_TOKEN
+  #   не порождает push/workflow_run событий. Смешанный пуш (карточки +
+  #   скрипты/шаблоны): ранний прогон CI от push отменяется concurrency
+  #   (cancel-in-progress) поздним workflow_run-прогоном по свежему
+  #   состоянию — финальный вердикт всегда по пересозданным спискам.
+  workflow_run:
+    workflows: ["Конвейер карточек — автоисправление и сводные списки"]
+    types: [completed]
   push:
     branches: [main]
     paths:
@@ -105,10 +127,6 @@ on:
       - 'шаблоны/**'
       - 'scripts/**'
       - 'tests/**'
-      - 'реальные данные/**'
-      - 'фантастические данные/**'
-      - 'работа и и/**'
-      - 'результаты/**'
   pull_request:
     branches: [main]
     paths:
@@ -125,6 +143,11 @@ on:
 permissions:
   contents: read
 
+# PR-фильтры карточных зон сохранены: для pull_request порядок
+# «списки → CI» не применим (workflow_run не запускается событиями PR;
+# джоба lists конвейера на PR не выполняется) — CI на PR проверяет
+# состояние самой ветки, как прежде.
+
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
@@ -137,6 +160,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек: списки уже пересозданы); PR — merge-ref
+          # события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
 
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
@@ -151,6 +179,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек: списки уже пересозданы); PR — merge-ref
+          # события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
 
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
@@ -170,6 +203,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек: списки уже пересозданы); PR — merge-ref
+          # события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
 
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
@@ -190,6 +228,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек: списки уже пересозданы); PR — merge-ref
+          # события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
 
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
@@ -210,6 +253,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек: списки уже пересозданы); PR — merge-ref
+          # события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
 
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
