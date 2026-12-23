@@ -9,6 +9,7 @@ id: izdelie_elastomernyh_dempferah
 использование: не_используется_в_реализации
 стандарты:
 - ISO 9001
+альтернативы: [pruzhinnye_vibroopory, kanatnye_vibroizolyatory]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -154,11 +155,22 @@ scaling_type: количественный
 - Демпферы разных жёсткостей (Shore-классы) и типоразмеров.
 - Составные демпферы (эластомер+металл-каркас) — несущие варианты.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `pruzhinnye_vibroopory` — стальные пружинные виброопоры (карточка-заглушка: класс spring mounts/isolators): статический прогиб до 76 мм против ~13 мм у эластомерных узлов — собственная частота ниже 5 Гц, изоляция медленных машин (<600 об/мин), ресурс 25–40 лет; но демпфирование стали ничтожно (коэффициент 0,005 — усиление на резонансе до ×100) и нужен корпус для боковой устойчивости; эластомер демпфирует в ~10 раз лучше и не передаёт резонансные пики, но не работает ниже ~17 Гц и стареет (HESSP). Выбор: низкие частоты и тяжёлые машины — пружинные; широкополосное демпфирование и компактность — эластомерные.
+- `kanatnye_vibroizolyatory` — канатные (проволочные) виброизоляторы (карточка-заглушка: класс wire rope isolators): большие ходы, высокое демпфирование трением проволок, стойкость к жёстким средам (температуры, влага, ударные перегрузки) — взамен точной упругой характеристики; эластомерные узлы дешевле и точнее по частоте, но ограничены старением и средой (Slideshare). Выбор: удар/жёсткая среда/взрывозащищённость — канатные; точная настройка частоты — эластомерные.
+
 ## Источники
 
 - Hutchinson — Standard Anti-Vibration Isolators (эластомер, вулканизация к металлу) — https://hutchinsonai.com/hutchinson-standard-anti-vibration-isolators
 - Elastoproxy — Center-Bonded Rubber Mounts (rubber-to-metal bonded assemblies) — https://www.elastoproxy.com/center-bonded-rubber-mounts
 - Moldtech — Rubber Dampers & Isolators (molded elastomeric) — https://moldtechrubber.com/molded-rubber-products/rubber-dampers-rubber-isolators
+
+- HESSP — Rubber vs. Spring Isolators (пружины: прогиб до 3″, <5 Гц, ресурс 25–40 лет, демпфирование стали 0,005; резина: ~0,5″, предел ~17 Гц, демпфирование 0,05, крип 30 %, цены): https://hessp.com/blog/vibration-isolation-rubber-vs-spring-isolators (проверено 2026-12-23)
+- EasyFlex — List of effective vibration isolators (пружинные опоры: больший статический прогиб — выше эффективность изоляции; сниппет): https://easyflexonline.com/blog/list-of-effective-vibration-isolators-for-hvac-equipment (проверено 2026-12-23)
+- Slideshare — Vibration isolators: Wire rope isolators (большие ходы, демпфирование, стойкость к жёстким средам; сниппет): https://www.slideshare.net/slideshow/vibration-isolators-wire-rope-isolators/30972412 (проверено 2026-12-23)
 
 ## Декомпозиция
 

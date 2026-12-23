@@ -9,6 +9,7 @@ id: izdelie_vysokotemperaturnyi_sverhprovodyaschii_podshipnik
 использование: используется_в_реализации
 стандарты:
 - ISO 15241
+альтернативы: [aktivnye_magnitnye_podshipniki, gidrostaticheskie_gazovye_podshipniki_na_gelii]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: boeing_nasa
 родитель: null
 дочерние_части:
@@ -229,11 +230,23 @@ scaling_type: количественный
 - ВТСП-подшипники YBCO-класса разных диаметров.
 - С магнитными (NdFeC/SmCo) опорами и криостатами.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `aktivnye_magnitnye_podshipniki` — активные электромагнитные подшипники (карточка-заглушка: класс active magnetic bearings, АМБ): управляемая жёсткость и балансировка ротора в реальном времени датчиками и контуром тока; требуют электропитание, датчики и контроллер (отказ питания = авария ротора), наводки; ВТСП-подшипник пассивен — левитация без датчиков и контроля (силы пиннинга YBCO), ниже механические потери и трение (Unibo EDS; Coombs; PMS Lecture). Выбор: активное управление ротором — АМБ; пассивная левитация с минимальными потерями (маховики, криомашины) — ВТСП.
+- `gidrostaticheskie_gazovye_podshipniki_na_gelii` — газостатические гелиевые подшипники (карточка): бесконтактность без сверхпроводников и криостата подшипника, но требуется внешнее давление газа; ВТСП — криостат с YBCO, зато нулевой расход газа и пассивность. Выбор: узлы с уже имеющимся криообеспечением — ВТСП; бесконтактный подшипник в криомеханизме без сверхпроводящих материалов — гелиевый газостатический.
+
 ## Источники
 
 - Werfel et al. 2012 — Compact YBCO bearing with in-situ Stirling cryocooler (SuST) — https://www.supraleiter-hersteller.de/fileadmin/user_upload/5-F-Werfel-et-al-2011-Supercond-Sci-Technol-25-014007.pdf
 - Espenhahn et al. 2025 — Levitation of an Aged Superconducting Magnetic Bearing (MDPI) — https://www.mdpi.com/2076-3417/15/23/12563
 - ISMBrands — Vibration analysis of SMB under different temperatures (YBCO + cryocooler) — https://www.magneticbearings.org/app/uploads/publications/ismb16/ismb16_112.pdf
+
+- Università di Bologna EDS — Levitation (конвенциональный магнитный подшипник улучшается сверхпроводящей технологией; сниппет): http://www.die.ing.unibo.it/Labs/SC/attivi/Levitation.htm (проверено 2026-12-23)
+- Semantic Scholar — Coombs: Superconducting magnetic bearings (пассивные ВТСП-подшипники — низкое трение маховика, сила левитации между постоянным магнитом и объёмным YBCO; сниппет): https://www.semanticscholar.org/paper/Superconducting-magnetic-bearings-Coombs/6ad9dd0face9ab06ffc5f7e3949d8fb042067094 (проверено 2026-12-23)
+- Scribd — PMS Lecture 3 (сверхпроводниковая левитация пассивна и проста против активной электромагнитной; сниппет): https://www.scribd.com/document/459143044/PMS-Lecture-3 (проверено 2026-12-23)
+- Scribd — Superconductor Applications in Bearings (ВТСП-подшипники: выше КПД и меньше механических потерь/трения; сниппет): https://www.scribd.com/document/897091649/2-3-Superconductor-Bearings-Flywheels-And (проверено 2026-12-23)
 
 ## Декомпозиция
 

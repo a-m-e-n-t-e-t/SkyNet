@@ -9,6 +9,7 @@ id: izdelie_gidrostaticheskie_gazovye_podshipniki_na_gelii
 использование: не_используется_в_реализации
 стандарты:
 - ISO 9001
+альтернативы: [poristyi_gazovyi_podshipnik_iz_sic, vysokotemperaturnyi_sverhprovodyaschii_podshipnik]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -152,11 +153,20 @@ scaling_type: количественный
 - Газостатические подшипники (He) разных диаметров.
 - Радиальные и упорные (комбинированные) схемы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `poristyi_gazovyi_podshipnik_iz_sic` — пористые газовые подшипники (карточка: New Way-класс из SiC): пористая среда — распределённый дроссель с равномерной подачей по всей поверхности (стабильность плёнки, «resilience» к загрязнению, нет пневмомолотка); классические дросселированные газостатические подшипники точнее изготавливаются под отверстия и требуют балансировки дросселей (New Way). Выбор: серийная стойкость к загрязнению — пористые; прецизионные исполнения на чистом гелии — дросселированные.
+- `vysokotemperaturnyi_sverhprovodyaschii_podshipnik` — ВТСП-магнитный подшипник (карточка: YBCO bulk + криостат): бесконтактность без подачи газа и дросселей (пассивная левитация), но требуется криостатика и материалы YBCO; газостатический гелиевый подшипник даёт бесконтактность в криосреде без сверхпроводящих материалов. Выбор: левитация без расхода газа — ВТСП; криосовместимый газовый подшипник в криомеханизме — гелиевый газостатический.
+
 ## Источники
 
 - ScienceDirect — Aerostatic Bearing overview (external high pressure gas) — https://www.sciencedirect.com/topics/engineering/aerostatic-bearing
 - Bently Bearings — Restriction and Compensation of Gas Bearings — https://bentlybearings.com/restriction-and-compensation
 - Wikipedia — Air bearing (aerostatic thin film) — https://en.wikipedia.org/wiki/Air_bearing
+
+- New Way Air Bearings — Orifice vs Porous Media Air Bearings (дроссельные отверстия: нестабильность «пневмомолоток», чувствительность к царапинам/засорам; пористые: равномерная подача, стабильность, жёсткость): https://www.newwayairbearings.com/news/blog/4553/porous-media-technology-comparison (проверено 2026-12-23)
 
 ## Декомпозиция
 

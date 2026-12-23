@@ -10,6 +10,7 @@ id: izdelie_poristyi_gazovyi_podshipnik_iz_sic
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [gidrostaticheskie_gazovye_podshipniki_na_gelii, drosselnye_gazovye_podshipniki]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -152,11 +153,21 @@ scaling_type: количественный
 - Пористые газовые подшипники SiC разных диаметров.
 - Пористость и геометрия — классы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `gidrostaticheskie_gazovye_podshipniki_na_gelii` — газостатические подшипники на гелии (карточка): та же схема внешнего наддува (externally pressurized) с дросселями и рабочим телом гелием для криомеханизмов; пористые — равномерный распределённый дроссель с «resilience» к загрязнению и стабильной плёнкой. Выбор: криосреда и чистые малонагруженные механизмы — гелиевые дросселированные; серийная точность на воздухе — пористые.
+- `drosselnye_gazovye_podshipniki` — дросселированные (orifice) газовые подшипники (карточка-заглушка: класс orifice-compensated): подача через точные отверстия — классика аэростатики с меньшей стоимостью и простотой изготовления, но нестабильность («пневмомолоток»), ниже жёсткость на малых зазорах и высокая чувствительность к царапинам и засорам; пористая среда даёт миллионы субмикронных пор с равномерным давлением, высокую жёсткость и малые зазоры без коллапса (New Way). Выбор: дешёвые некритичные применения — дроссельные; точность и стойкость к повреждениям — пористые.
+
 ## Источники
 
 - New Way Air Bearings — Porous Media resilience — https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media
 - Bently Bearings — Externally Pressurized Porous Gas Bearings — https://bentlybearings.com/restriction-and-compensation
 - Specialty Components — Introduction to Air Bearings — https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings
+
+- New Way Air Bearings — Orifice vs Porous Media Air Bearings (orifice: пневмомолоток, коллапс жёсткости на малых зазорах, царапина 0,002″ — крушение; porous: миллионы субмикронных пор, равномерное давление, жёсткость, resilience): https://www.newwayairbearings.com/news/blog/4553/porous-media-technology-comparison (проверено 2026-12-23)
+- New Way Air Bearings — Technical Report 1: Orifice vs Porous Media (подробное сравнение обеих технологий; сниппет): https://www.newwayairbearings.com/technology/technical-resources/new-way-techincal-reports/technical-report-1-orifice-vs-porous-media-air-bearings (проверено 2026-12-23)
 
 ## Декомпозиция
 
