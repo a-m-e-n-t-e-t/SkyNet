@@ -10,6 +10,7 @@ id: izdelie_opletku_iz_tokoprovodyaschih_izolirovannyh_provodov
 стандарты:
 - IEC 60034
 - ISO 1940
+альтернативы: [ferritovye_klinya_na_kabelyah_sensorov, mednyi_provod]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
@@ -204,10 +205,20 @@ scaling_type: количественный
 - оплётки разных материалов (Cu/Al/сталь-медь) и плотностей.
 - Диаметры под жгут и классы гибкости.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `ferritovye_klinya_na_kabelyah_sensorov` — кабельные ферритовые клинья (карточка: класс snap-on ферритов): поглощают синфазные ВЧ-помехи в самом материале без заземления; оплётка — экранирующий проводник, отводящий помехи на землю и требующий терминирования 360°. Выбор: фильтрация без земли — ферриты; отражение/отвод помех — экран-оплётка.
+- `mednyi_provod` — медный провод (карточка: Cu-ETP проволока): материал-основа продукции — жила против плетёной конструкции; оплётка выполняется из того же проволочного класса. Выбор: передача тока — провод; экран/заземление — оплётка.
+
 ## Источники
 
 - Tebaoflex — Spiral vs Braided Shield (70–95 % coverage, tinned copper) — https://tebaoflex-cable.com/spiral-shield-vs-braided-shield
 - Sorivo — Shielded vs Unshielded Cable (braid ~85 % coverage, IEC 61156-6) — https://sorivocable.com/shielded-vs-unshielded-industrial-cable-emc
+
+- Hualuo Cable — Shielded vs Unshielded (типовое покрытие оплётки 85–98 %): https://hualuocable.com/shielded-vs-unshielded-cable (проверено 2026-12-23)
+- FQ Wireharness — Foil vs Braid Shielding (оплётка — гибка и ремонтопригодна, фольга — 100 % покрытия на ВЧ): https://fqwireharness.com/foil-vs-braid-shielding-cable-selection (проверено 2026-12-23)
 
 ## Декомпозиция
 

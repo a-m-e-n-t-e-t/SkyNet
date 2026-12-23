@@ -10,6 +10,7 @@ id: izdelie_ferritovye_klinya_na_kabelyah_sensorov
 стандарты:
 - MIL-STD-810
 - IEC 60068
+альтернативы: [opletku_iz_tokoprovodyaschih_izolirovannyh_provodov]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: flir_l3
 родитель: null
 дочерние_части:
@@ -129,11 +130,20 @@ scaling_type: количественный
 - Ферритовые клинья разных материалов (MnZn/NiZn).
 - Размеры под диаметр кабеля.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `opletku_iz_tokoprovodyaschih_izolirovannyh_provodov` — оплётка из токопроводящих проводов (карточка: класс плетёных экранов): непрерывный экран-проводник с отводом помех на землю через терминирование; ферритовый клин поглощает помехи без заземления и ставится на кабель защёлкой, но не защищает от излучённых полей так, как непрерывный экран. Выбор: синфазные помехи ВЧ — ферриты; полная экранировка тракта — оплётка.
+
 ## Источники
 
 - KGS — Round Cable Ferrite Core Clamp-Type (NiZn, Nylon 6/6 snap-on) — https://www.kgs-ind.com/products/emc/ferrite-core/round-cable-clamp
 - EMC Directory — What is a Ferrite Clamp — https://www.emc-directory.com/community/what-is-the-ferrite-clamp
 - Wurth Elektronik — Ferrite Bead Cable 742700 — https://uk.rs-online.com/web/p/ferrite-beads/2651681
+
+- Kaweei — Comprehensive Analysis of Shielded Cable (foil/braid/spiral, терминирование 360°): https://www.wireharnessassembly.com/news/Comprehensive-Analysis-of-Shielded-Cable (проверено 2026-12-23)
+- Star Engineering — Shielded vs Unshielded (экранированные против незкранированных: вес и цена против ЭМИ): https://www.starengineeringinc.com/shielded-vs-unshielded-cables-which-offers-better-emi-protection (проверено 2026-12-23)
 
 ## Декомпозиция
 

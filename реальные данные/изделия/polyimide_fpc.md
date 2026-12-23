@@ -9,6 +9,7 @@ id: izdelie_polyimide_fpc
 использование: не_используется_в_реализации
 стандарты:
 - ISO 9001
+альтернативы: [mednyi_provod, optovolokonnaya_shina]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -196,11 +197,22 @@ scaling_type: количественный
 - Гибкие платы 1–6 слоёв с разными полиимидными основаниями (толщина/стойкость).
 - Жёстко-гибкие (rigid-flex) — комбинированные конструкции.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `mednyi_provod` — медный провод (карточка: Cu-ETP проволока): дискретные провода/жгуты дешевле в единичном и мелкосерийном монтаже, ремонтопригодны по витку; FPC даёт плотность плоских межсоединений и до 60–70 % экономии объёма/веса в серийном узле, но разовая плата под конкретную компоновку. Выбор: серийная плотная сборка — FPC; точка-точка и ремонт — провод.
+- `optovolokonnaya_shina` — оптоволоконная шина (карточка: класс оптических трансиверов): данные в ЭМС-жёсткой среде и на дистанции без потерь; FPC — электрические межсоединения узла (питание+сигнал) с конечной плотностью. Выбор: оптический тракт данных — волокно; электронный узел — FPC.
+
 ## Источники
 
 - ProtoExpress — Flex PCB materials (polyimide base, copper foil, adhesive, coverlay) — https://www.protoexpress.com/blog/how-to-pick-the-right-flex-pcb-materials
 - JLCPCB — Polyimide FPC fabrication (adhesiveless FCCL) — https://jlcpcb.com/blog/polyimide-flexible-pcb-fabrication
 - Epec — Coverlays (polyimide + adhesive, lamination) — https://blog.epectec.com/designing-flexible-circuits-for-high-temperature-applications
+
+- Rich Full Joy — гибкие PCB (экономия объёма до 60 % и веса до 70 % против жёстких/жгутов): https://www.richpcba.com/blogs/flexible-pcb-advantages (проверено 2026-12-23)
+- PCIM/Mesago — FPCB в дизайне продукта (пространство/вес меньше жёстких схем, высокая плотность): https://news.pcim.mesago.com/would-a-flexible-printed-circuit-board-be-right-for-your-next-product-design-a-51aac11a9c3c8a2736b0e242a840d823 (проверено 2026-12-23)
+- Wire Harness Production — FFC vs FPC selection guide (шаг, циклы изгиба, экранирование, коннекторы): https://wireharnessproduction.com/blog/ffc-fpc-cable-selection-guide (проверено 2026-12-23)
 
 ## Декомпозиция
 

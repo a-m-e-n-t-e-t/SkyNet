@@ -10,6 +10,7 @@ id: izdelie_optovolokonnaya_shina
 стандарты:
 - FCC Part 15
 - ETSI EN 301 489
+альтернативы: [mednyi_provod, polyimide_fpc]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: harris_thales
 родитель: null
 дочерние_части:
@@ -232,11 +233,21 @@ scaling_type: количественный
 - Оптоволоконные шины разных скоростей (Gbit/с-классы).
 - Топологии (точка-точка/кольцо/звезда).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `mednyi_provod` — медный провод (карточка: Cu-ETP проволока): силовая и короткая сигнальная передача — дёшево, просто, питает узлы; на дистанции медь тяжелеет (~45 против ~5 г/м у волокна), теряет сигнал и ловит ЭМИ, оптическая шина полностью невосприимчива к электромагнитным полям. Выбор: питание и короткие линии — медь; данные на дистанции/гальваническая развязка — оптика.
+- `polyimide_fpc` — полиимидный FPC (карточка: класс гибких печатных кабелей): плотные электрические межсоединения узла с медными слоями; оптоволоконная шина — транспорт данных между узлами через волокно. Выбор: внутренняя электрика узла — FPC; межузловой тракт данных — оптика.
+
 ## Источники
 
 - Murata — Fiber Optical Transceiver (metal cover-shielded module, VCSEL/photodiode) — https://corporate.murata.com/en-us/technology/techmag/metamorphosis20/productsmarket/module
 - Weunionfiber — Optical Module (VCSEL 850 нм, MMF) — https://www.weunionfiber.com/optical-module-working-principle-a-complete-technical-guide-for-sfp-transceivers
 - Agiltron — VCSEL Fiber Optic Transceiver — https://agiltron.com/category/fiber-optic-transceiver/
+
+- Elfcam — Fiber vs Copper (2 против 6,5 мм, ~5 против ~45 г/м, полный EMI-иммунитет): https://ad.elfcams.com/article/avantages-cables-optiques (проверено 2026-12-23)
+- Marsh Cable — Copper vs Fiber (полоса и скорость оптики для ЦОД/сетей): https://www.marshcable.com/copper-vs-fiber-choosing-the-right-cable-for-high-speed-networks (проверено 2026-12-23)
 
 ## Декомпозиция
 
