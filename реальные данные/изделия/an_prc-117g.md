@@ -249,6 +249,11 @@ scaling_type: количественный
 
 Программно-определяемая архитектура: аналоговый СВЧ-фронтенд и цифровой SDR-конвейер на многослойной FR-4 плате, волновые формы SRW/SATCOM/MUOS; усилитель мощности рассеивает тепло через алюминиевый корпус-шасси; батарея BB-2590 питает станцию по шине 24 В; SAASM-модуль даёт точное время и координаты для сетевой синхронизации. Источники — Arsenalis, L3Harris datasheet, Scribd 12-10.
 
+## Варианты реализации
+
+- Типоряд конфигураций (V) производителя: актуальное по документации исполнение (V)1(C) (Scribd 12-10); полный перечень конфигураций — долг поиска (описание).
+- Сменные мисс-модули Harris для Falcon III AN/PRC-117G — функциональные модули расширения станций (PRNewswire).
+
 ## Декомпозиция
 
 ```mermaid
@@ -287,6 +292,7 @@ graph TD
 - HopptBattery — BT-70791JV (BB-2590/U, MIL-PRF-32052/1): 28,8 В (2×14,4 В секции), 10,3 Ач, 298 Вт·ч, 1,4 кг: https://www.hopptbattery.com/bt-70791jv-bb-2590-u-battery-298-wh-complies-mil-prf-32052-1-us-military-12940 (проверено 2026-12-23)
 - RigPix — Harris Falcon III AN/PRC-117G (тип manpack, 30–2000 МГц): https://www.rigpix.com/military/harris_falconiii_anprc117g.htm (проверено 2026-12-22)
 
+- PRNewswire — Harris Corporation Introduces Innovative Mission Modules for Falcon III AN/PRC-117G Multiband Manpack Radios: https://www.prnewswire.com/news-releases/harris-corporation-introduces-innovative-mission-modules-for-falcon-iii-anprc-117g-multiband-manpack-radios-94732184.html (проверено 2026-12-23)
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8).

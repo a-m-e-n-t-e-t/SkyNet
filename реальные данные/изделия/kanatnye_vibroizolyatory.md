@@ -118,6 +118,11 @@ scaling_type: количественный
 
 Канат из нержавеющихся проволок работает упругим элементом с сухим межпроволочным трением: большие ходы и рассеивание энергии резонансов; стойкость к температурам, влаге и ударам — защита электроники и транспортных применений. Источник — Slideshare.
 
+## Варианты реализации
+
+- Спирально-навитые (helical) многоосевые изоляторы — нерж. канат в алюминиевых retaining bars (ITT Enidine).
+- Типоряды нагрузок одного производителя — от 0,1 до 74 фунтов (~0,45–33,6 кг; Enidine, Scribd-каталог).
+
 ## Декомпозиция
 
 ```mermaid
@@ -142,6 +147,8 @@ graph TD
 
 - Slideshare — Vibration isolators: Wire rope isolators (wire rope springs: high deflection, excellent damping, resistance to harsh environments): https://www.slideshare.net/slideshow/vibration-isolators-wire-rope-isolators/30972412 (проверено 2026-12-23)
 
+- GlobalSpec — ITT Enidine Wire Rope Isolator WR20-200-08 (нерж. канат + алюм. retaining bars): https://datasheets.globalspec.com/ds/ITT-Inc/wr20-200-08/a5ff7c66-f615-43a4-8557-fec39003488c (проверено 2026-12-23)
+- ITT — Enidine Wire Rope Isolators для оборонных применений (stainless-steel cable, aluminum retaining bars): https://www.itt.com/newsroom/news-releases/2018/itt-enidine-to-showcase-innovative-shock-and-vibration-solutions-for-defense-applications-at-save (проверено 2026-12-23)
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8).

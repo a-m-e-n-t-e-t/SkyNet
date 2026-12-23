@@ -137,6 +137,12 @@ scaling_type: количественный
 
 Пружина малой жёсткости несёт статический вес машины — собственная частота опоры ниже частоты возбуждения (изоляция); резиновая прокладка гасит ВЧ-компоненты; демпфирование стали ничтожно (0,005). Источники — HESSP, EasyFlex.
 
+## Варианты реализации
+
+- Свободностоящие (free standing) опоры — открытая пружина со стопорным винтом высоты (Mason SLF).
+- Ограниченные (restrained) сейсмические опоры — жёсткий корпус с вертикальными ограничителями против растяжения пружины при снятии веса (Mason 100 Series SLR).
+- Пакетные решения типовых виброзадач — пружинные опоры типа «C» (Mason).
+
 ## Декомпозиция
 
 ```mermaid
@@ -165,6 +171,8 @@ graph TD
 - HESSP — Rubber vs. Spring Isolators (пружины: прогиб до 3 дюйма, <5 Гц, демпфирование стали 0,005, ресурс 25–40 лет; резина: ~0,5 дюйма, ~17 Гц, демпфирование 0,05): https://hessp.com/blog/vibration-isolation-rubber-vs-spring-isolators (проверено 2026-12-23)
 - EasyFlex — List of effective vibration isolators (пружинные опоры — больший статический прогиб, выше эффективность изоляции): https://easyflexonline.com/blog/list-of-effective-vibration-isolators-for-hvac-equipment (проверено 2026-12-23)
 
+- Mason Industries — SLF Free Standing Spring Mounts (PDF каталог): https://www.mason-uk.co.uk/wp-content/uploads/2020/08/slf105.pdf (проверено 2026-12-23)
+- Mason Industries — SLR 100 Series Restrained Spring Mounts (вертикальные ограничители, сейсмостойкость): https://mason-ind.com/slr-5%E2%80%B3-def-100-series (проверено 2026-12-23)
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8).

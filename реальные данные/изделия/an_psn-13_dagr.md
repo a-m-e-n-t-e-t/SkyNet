@@ -218,6 +218,11 @@ scaling_type: количественный
 
 12-канальный двухчастотный (L1/L2) SAASM-приёмник: компенсация ионосферной задержки по разности частот, защищённый P(Y)-код под ключом; интеграция в платформы через SDLM-шину и интерфейсы возимых комплектов; графический GUI с наложением карт. Питание — первичные Li-SO2 батареи BA-5800/U. Источники — BAE datasheet, Wikipedia, PartTarget.
 
+## Варианты реализации
+
+- Военные приёмники SAASM серийного ряда, A-модификации (AN/PSN-13A).
+- Гражданский вариант Polaris Guide (SPS) — корпус как у DAGR, только гражданский C/A-код, доступен не-военным пользователям (Wikipedia).
+
 ## Декомпозиция
 
 ```mermaid
@@ -253,6 +258,7 @@ graph TD
 - eBay — Military Battery BA-5800 (Li-SO2, неперезаряжаемая, для DAGR/GPS): https://www.ebay.com/itm/116356699897 (проверено 2026-12-23)
 - Amazon — BA-5800A/U (литиевая 6 В, 180 г): https://www.amazon.com.be/-/en/BA-5800A-Chemical-Monitor-Battery-6135-99-798-9851/dp/B09YD9YNZV (проверено 2026-12-23)
 
+- Wikipedia — AN/PSN-13 Defense Advanced GPS Receiver (Polaris Guide SPS-версия только C/A-кода; DAGR заменил PLGR 1994 г.): https://en.wikipedia.org/wiki/AN/PSN-13_Defense_Advanced_GPS_Receiver (проверено 2026-12-23)
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8).
