@@ -36,7 +36,7 @@ id: izdelie_cink-vozdushnye_protochnye_batarei
   форма: гранулы Zn в мешочке-коллекторе
   доля_массы: 0.3
   оптимальная_структура:
-    вариант_id: 7440-66-6-nezapolnen
+    вариант_id: zn-polikristallicheskii
     обоснование_выбора: 'цинковые гранулы анода (эксперимент Frontiers: 10 г, 0,8 мм, 100-mesh нерж. мешочек 10 см²); карточка-заглушка 7440-66-6, заполнение — Б2'
     источник_обоснования: web_search
 - часть: часть_cink-vozdushnye_protochnye_batarei_vozdushnyi_katod
@@ -60,7 +60,7 @@ id: izdelie_cink-vozdushnye_protochnye_batarei
   форма: раствор KOH с цинкатом
   доля_массы: 0.1
   оптимальная_структура:
-    вариант_id: 1310-58-3-nezapolnen
+    вариант_id: koh-rastvor
     обоснование_выбора: 'водный КОН 7 M с цинкатом Zn(OH)₄²⁻ (Frontiers: 150 мл; оптимум 6–7 M; 8 M — энергоэффективность системы); карточка-заглушка 1310-58-3, заполнение — Б2'
     источник_обоснования: web_search
 - часть: часть_cink-vozdushnye_protochnye_batarei_elektrolizer
