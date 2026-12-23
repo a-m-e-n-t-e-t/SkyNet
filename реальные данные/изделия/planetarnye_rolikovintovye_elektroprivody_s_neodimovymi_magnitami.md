@@ -9,6 +9,7 @@ id: izdelie_planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami
 использование: не_используется_в_реализации
 стандарты:
 - DIN 69051
+альтернативы: [mit_mini_cheetah_qdd_aktuator, apa, gidravlicheskie_iskusstvennye_myshtsy_makkibbena, tcp]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: gsk_rollvis
 родитель: null
 дочерние_части:
@@ -225,11 +226,24 @@ scaling_type: количественный
 - Планетарные роликовинтовые передачи (RPC) разных диаметров.
 - Линейные приводы с RPC и BLDC — интегрированные классы.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `mit_mini_cheetah_qdd_aktuator` — QDD-модуль Mini Cheetah (карточка: BLDC + планетарий 6:1): вращательный сустав 17 Н·м; ролико-винтовой привод даёт линейную силу с большой грузоподъёмностью (ролики против шариков — больше точек контакта, ресурс в разы выше шарико-винтовых). Выбор: вращение — QDD; линейная сила — ролико-винтовой.
+- `apa` — пьезо-актуатор (карточка: CEDRAT): микроход с быстродействием против силовой линейной механики. Выбор: см. QDD-пункт.
+- `gidravlicheskie_iskusstvennye_myshtsy_makkibbena` — гидро-мышцы МакКиббена (карточка: класс PAM): мягкая тяга с большим удлинением против жёсткой точной механики ролико-винта. Выбор: мягкий силовой ход — PAM; точное позиционирование — ролико-винт.
+- `tcp` — скрученно-витые полимерные мышцы (карточка: класс TCP): лёгкая тяга при нагреве против электромеханики с полной обратной связью. Выбор: вес и цена — TCP; точность и жёсткость — ролико-винт.
+
 ## Источники
 
 - Wikipedia — Roller screw (screw shaft, nut, planetary rollers) — https://en.wikipedia.org/wiki/Roller_screw
 - Rollvis — Planetary Roller Screws (RV, с 1970) — https://rollvis.com/rv-planetary-roller-screws/
 - Korta — ROLLVIS satellite roller screws (threaded rollers) — http://www.korta.com/wp-content/uploads/2021/09/ROLLVIS_ROLLED_SCREWS_ENGLISH.pdf
+
+- Machine Design — Roller vs Ball Screws (роликовые: больше точек контакта, ресурс в несколько раз дольше): https://www.machinedesign.com/mechanical-motion-systems/article/21175536/whats-the-difference-between-roller-and-ball-screws (проверено 2026-12-23)
+- Tolomatic — roller-screw vs ball-screw (меньше точек контакта шариков — ниже ресурс; roller — высший DLR): https://www.tolomatic.com/info-center/resource-details/how-roller-screw-and-ball-screw-actuators-compare-in-high-force-applications (проверено 2026-12-23)
+- PatSnap Eureka — planetary roller vs ball screw (40–60 % длиннее ресурс под ударными нагрузками): https://eureka.patsnap.com/report-how-to-compare-planetary-roller-screw-vs-ball-screw-shock-load (проверено 2026-12-23)
 
 ## Декомпозиция
 

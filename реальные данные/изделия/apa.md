@@ -10,6 +10,7 @@ id: izdelie_apa
 стандарты:
 - IEC 60034
 - ISO 1940
+альтернативы: [pezo-mems, dea, hasel, ipmc, mit_mini_cheetah_qdd_aktuator]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
@@ -185,12 +186,24 @@ APA — Amplified Piezo Actuator (CEDRAT Technologies): назначение и 
 - APA (stacked) актуаторы разных типоразмеров и жёсткостей.
 - С усилителем перемещения (гибкие шарниры) и без.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `pezo-mems` — пьезо-МЭМС (карточка: AlN-плёнки): микро-актуация на кремнии против пакетного MLA-стека с усилением ~10×. Выбор: чип-уровень — МЭМС; пакет с ньютонами — APA.
+- `dea` — диэлектрический эластомер (карточка: класс DEA): большие деформации при киловольтах против микрометров APA с ньютонами и мгновенным откликом. Выбор: макро-деформации — DEA; быстрые точные микросилы — APA.
+- `hasel` — Peano-HASEL (карточка: класс жидкостных электростатических): мягкая тяга против жёсткого преднагруженного стека. Выбор: мягкий актуатор — HASEL; жёсткая микропозиция — APA.
+- `ipmc` — ионный композит (карточка: класс IPMC): низковольтная мягкая актуация малых сил; APA — высоковольтный пакет с силой и быстродействием. Выбор: био-совместимая мягкость — IPMC; позиционирование — APA.
+- `mit_mini_cheetah_qdd_aktuator` — QDD-модуль (карточка: BLDC + планетарий): силовой вращательный сустав против микрохода. Выбор: сустав робота — QDD; микропривод оптики/клапанов — APA.
+
 ## Источники
 
 - Сверка полноты состава (2026-12-08, материалы и технологии, от перечня источника — пересверка по редакции правил 2026-12-06; прежняя сверка материалов 2026-12-06 не теряется): CEDRAT Technologies (даташиты APA-серии, напр. APA200ML + официальное описание: «mechanical magnified preloaded stack of low voltage piezoelectric ceramics (MLA)» с «external elliptical shell made of stainless steel»; Claeyssen 2003 (SPIE 540781): оболочки и центральная подвижная рама): полный перечень по пунктам — многослойный пьезокерамический стек MLA (низковольтная PZT-керамика, предварительный натяг), внешняя эллиптическая оболочка из нержавеющей стали (механическое усиление + защита MLA от растяжения + механические интерфейсы), центральная подвижная рама, выводы/крепёж: сопоставление обеих сторон — пьезостек MLA, деформируемая оболочка, выводы/крепёж — все 3 части BOM подтверждены; упущенных узлов нет; технологии источника (горячая штамповка оболочек, фрезерование рам, герметичная пайка/сборка) имеют записи — https://cedrat-technologies.com/wp-content/uploads/products/datasheets/APA200ML.pdf
 - CEDRAT — Amplified Piezo Actuators (MLA + shell, patented) — https://cedrat-technologies.com/categorie-produit/amplified-piezo-actuator-piezo-actuators
 - mmech — Selection Guide APAs (piezo stack + deformable shell, до 10×) — https://www.mmech.com/cedrat-actuators/selection-guide-apas
 - CEDRAT — Micro Piezo Actuators (shell amplifies and pre-stresses stack) — https://metrology-spb.ru/upload-files/CEDRAT_TECHNOLOGIES/Customized_piezo_actuators/Micro_Piezo_Actuators.pdf
+
+- Humanoid.guide — QDD актуаторы (Mini Cheetah: 6:1, 17 Н·м): https://humanoid.guide/quasi-direct-drive-actuators-humanoid-robots (проверено 2026-12-23)
 
 ## Декомпозиция
 

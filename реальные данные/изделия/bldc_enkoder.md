@@ -10,6 +10,7 @@ id: izdelie_bldc_enkoder
 стандарты:
 - IEC 60034
 - ISO 1940
+альтернативы: [opticheskii_enkoder]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: maxon_faulhaber
 родитель: null
 дочерние_части:
@@ -217,10 +218,19 @@ scaling_type: количественный
 - Комплекты BLDC с энкодерами (инкрементальными/абсолютными).
 - Магнитные и оптические энкодеры — классы точности.
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `opticheskii_enkoder` — оптический энкодер (карточка: класс инкрементальных/абсолютных, заглушка): диски с штрих-кодом дают на порядок выше разрешение и точность; чувствителен к пыли/маслу/влаге — требует чистой среды, магнитный кольцевой энкодер работает в грязи, влаге и ударах. Выбор: чистая среда и максимальное разрешение — оптический; грязь/удары/герметичность — магнитный.
+
 ## Источники
 
 - MPC Magnetics — Encoder Magnets (8/12/24-pole bonded NdFeB radial rings) — https://mpcomagnetics.com/encoder-magnets
 - MAGNET SUN — Incremental magnetic encoder (LMDA magnetic scale + MR-sensor) — https://www.szczzn.com/en/products/list-42-0.html
+
+- GME Magnet — Magnetic vs Optical Encoders (оптические — высокое разрешение в чистой среде; магнитные — пыль/масло/влага/удары): https://www.gme-magnet.com/info/magnetic-encoders-vs-optical-encoders-key-dif-103519837.html (проверено 2026-12-23)
+- Oriental Motor — обзор технологий энкодеров (магнитные робастнее во влажных/пыльных средах): https://blog.orientalmotor.com/an-overview-of-optical-magnetic-and-capacitive-encoder-technologies-and-selection-tips (проверено 2026-12-23)
 
 ## Декомпозиция
 
