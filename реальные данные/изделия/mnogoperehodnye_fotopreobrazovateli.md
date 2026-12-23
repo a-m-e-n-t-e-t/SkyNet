@@ -45,11 +45,11 @@ id: izdelie_mnogoperehodnye_fotopreobrazovateli
     обоснование_выбора: 'средний каскад GaAs с барьерными AlGaAs-слоями и окном (данные заглушки; window/contact-слои — Wiley/Tukiainen)'
     источник_обоснования: web_search
 - часть: часть_mnogoperehodnye_fotopreobrazovateli_kaskad_verhnii
-  материал: gainp
+  материал: ingap
   форма: эпитаксиальный каскад GaInP
   доля_массы: 0.2
   оптимальная_структура:
-    вариант_id: gainp-nezapolnen
+    вариант_id: ingap-monokristallicheskyi
     обоснование_выбора: 'верхний широкозонный каскад GaInP (~1,9 эВ; данные заглушки; карточка-заглушка gainp, заполнение — Б2'
     источник_обоснования: web_search
 наследуемые_материалы:
@@ -63,7 +63,7 @@ id: izdelie_mnogoperehodnye_fotopreobrazovateli
   суммарная_доля_массы: 0.3
   источники_частей:
   - часть_mnogoperehodnye_fotopreobrazovateli_kaskad_srednii
-- материал: gainp
+- материал: ingap
   форма: эпитаксиальный каскад GaInP
   суммарная_доля_массы: 0.2
   источники_частей:
@@ -85,7 +85,7 @@ id: izdelie_mnogoperehodnye_fotopreobrazovateli
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: gainp
+  - материал: ingap
     роль: эпитаксиальные слои GaInP
 масштабируемость:
   режим: квантуемая
@@ -144,7 +144,7 @@ scaling_type: количественный
 
 - `7440-56-4` (подложка Ge с нижним pn-переходом) → [`7440-56-4`](../материалы/7440-56-4.md)
 - `algaas` (эпитаксиальный каскад GaAs/AlGaAs) → [`algaas`](../материалы/algaas.md)
-- `gainp` (эпитаксиальный каскад GaInP) → [`gainp`](../материалы/gainp.md)
+- `ingap` (эпитаксиальный каскад GaInP) → [`ingap`](../материалы/ingap.md)
 
 ## Используемые технологии
 

@@ -12,11 +12,11 @@ id: часть_mnogoperehodnye_fotopreobrazovateli_kaskad_verhnii
 дочерние_части: []
 материалы_частей:
 - часть: часть_mnogoperehodnye_fotopreobrazovateli_kaskad_verhnii
-  материал: gainp
+  материал: ingap
   форма: эпитаксиальный каскад GaInP
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: gainp-nezapolnen
+    вариант_id: ingap-monokristallicheskyi
     обоснование_выбора: 'верхний каскад GaInP (широкозонный; данные заглушки: GaInP/GaAs/Ge; рост GaInP на Ge — JKPS); карточка-заглушка gainp, заполнение — Б2'
     источник_обоснования: web_search
 scaling_type: количественный
@@ -46,7 +46,7 @@ scaling_type: количественный
   технология: mocvd_epitaksiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: gainp
+  - материал: ingap
     роль: эпитаксиальные слои GaInP
 масштабируемость:
   режим: фиксированная
@@ -93,7 +93,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `gainp` (эпитаксиальный каскад GaInP) → [`gainp`](../материалы/gainp.md)
+- `ingap` (эпитаксиальный каскад GaInP) → [`ingap`](../материалы/ingap.md)
 ## Используемые технологии
 
 - `mocvd_epitaksiya` — рост каскада MOCVD

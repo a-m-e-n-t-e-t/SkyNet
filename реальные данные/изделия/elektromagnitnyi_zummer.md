@@ -58,7 +58,7 @@ id: izdelie_elektromagnitnyi_zummer
   форма: кольцевой/дисковый магнит
   доля_массы: 0.17
   оптимальная_структура:
-    вариант_id: magnitotverdyi_ferrit-nezapolnen
+    вариант_id: magnitotverdyi_ferrit-polikristallicheskyi-spechennyi
     обоснование_выбора: типовая форма поставки магнитотвердого феррита (заглушка материала)
     источник_обоснования: web_search
 - часть: часть_elektromagnitnyi_zummer_korpus

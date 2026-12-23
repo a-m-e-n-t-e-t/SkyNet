@@ -127,6 +127,8 @@ InGaP — твёрдый раствор фосфидов InxGa1−xP: прямо
 
 ## Источники
 
+- Wikipedia «Indium gallium phosphide» (Ga₀,₅In₀,₅P почти решёточно-согласован с GaAs; тандем GaInP/GaAs AM0 1,35 кВт/м² >25 % КПД; трёхпереходные GaInP/GaInAs/Ge; упорядочение меняет свойства; слияние заглушки gainp 2026-12-23): https://en.wikipedia.org/wiki/Indium_gallium_phosphide (проверено 2026-12-23)
+
 - [партия Б2/Трекер 1, 2026-12-21 — термические поля] Ioffe NSM GaInP thermal — теплоёмкость Cp=0.31+0.12x Дж·г⁻¹·К⁻¹ (в поле — наихудший минимум 310 диапазона 310–430 по x — правило наихудших значений 2026-12-20; согласованная марка x=0.49 → 369); объёмный модуль (7.1+1.7x)×10¹¹ дин·см⁻² (справочно ≈79 ГПа); ликвидус/теплопроводность/КТР — только графиками (Kudman/Paff 1972; Adachi 1983) без формул: https://www.ioffe.ru/SVA/NSM/Semicond/GaInP/thermal.html (проверено 2026-12-21)
 
 - [верификация Б2, 2026-12-19 — вторые независимые источники] powerwaywafer — InGaP: «direct band gap of 1.9 eV at room temperature» — согласовано; universitywafer — «wide bandgap (approx. 1.8 eV to 1.9 eV)» для верхних ячеек; OSTI Hashem 2016 — диапазоны растворов семейства — сверка сошлась: https://www.powerwaywafer.com/ingap.html; https://www.universitywafer.com/indium-gallium-phosphide-ingap.html (проверено 2026-12-19)
