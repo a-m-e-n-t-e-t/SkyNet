@@ -58,7 +58,6 @@ id: group_mitsubishi_gas_chemical
 - [bt_abf_substrate](../материалы/bt_abf_substrate.md) — пакетная подложка BT-ядро + ABF build-up
 
 **Изделия:**
-- [bt_abf_substrate](../изделия/bt_abf_substrate.md) — подложка как изделие-компонент
 
 > Список — только обратные ссылки. Сводные счётчики по группам ведёт CI в индексе каталога, в карточке их нет.
 

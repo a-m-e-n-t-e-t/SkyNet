@@ -43,11 +43,11 @@ id: standart_jedec_jesd22-a104
 
 Карточки, где значение «JEDEC JESD22-A104» указано в поле `стандарты` (снимок 2026-12-07; всего 5 ссылок):
 
-**Изделия (5):**
+**Материалы и изделия (5):**
 
-- [`izdelie_bt_abf_substrate`](../изделия/bt_abf_substrate.md)
+- [`material_bt_abf_substrate`](../материалы/bt_abf_substrate.md)
 
-- [`izdelie_emc_underfill`](../изделия/emc_underfill.md)
+- [`material_emc_underfill`](../материалы/emc_underfill.md)
 
 - [`часть_gr801_noel-v_risc-v_package`](../изделия/gr801_noel-v_risc-v_часть_package.md)
 

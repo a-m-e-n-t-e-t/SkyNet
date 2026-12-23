@@ -57,8 +57,7 @@ id: group_sumitomo_bakelite
 - [epoxy_molding](../материалы/epoxy_molding.md) — эпоксидная формовочная смола (EMC)
 
 **Изделия:**
-- [epoxy_molding](../изделия/epoxy_molding.md) — EMC как изделие-компонент
-- [plastic_qfp](../изделия/plastic_qfp.md) — корпус QFP
+- [plastic_qfp](../материалы/plastic_qfp.md) — корпус QFP
 
 > Список — только обратные ссылки. Сводные счётчики по группам ведёт CI в индексе каталога, в карточке их нет.
 

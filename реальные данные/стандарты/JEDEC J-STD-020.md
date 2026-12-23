@@ -60,13 +60,13 @@ Electronics Industries); пересмотры публикуются в реда
 Карточки, где значение «JEDEC J-STD-020» указано в поле `стандарты`
 (снимок 2026-12-07; всего 5 ссылок):
 
-**Изделия (5):**
+**Материалы и изделия (5):**
 
-- [`izdelie_emc_underfill`](../изделия/emc_underfill.md)
-- [`izdelie_epoxy_molding`](../изделия/epoxy_molding.md)
+- [`material_emc_underfill`](../материалы/emc_underfill.md)
+- [`material_epoxy_molding`](../материалы/epoxy_molding.md)
 - [`часть_gr801_noel-v_risc-v_package`](../изделия/gr801_noel-v_risc-v_часть_package.md)
 - [`часть_ibm_northpole_package`](../изделия/ibm_northpole_часть_package.md)
-- [`izdelie_plastic_qfp`](../изделия/plastic_qfp.md)
+- [`material_plastic_qfp`](../материалы/plastic_qfp.md)
 
 > Список обратных ссылок собирается по полю `стандарты` карточек; дублировать его в теле карточек-источников не нужно (F26). Актуальность ссылок пересчитывает CI: `generate_lists.py` ведёт счётчик N_ссылок списка стандартов, `fond_bazy.py` — очередь Б1 Трекера 12.
 

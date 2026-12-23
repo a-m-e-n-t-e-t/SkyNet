@@ -47,11 +47,10 @@ US DoD → Микроэлектроника, rad-hard
 
 ## Связанные карточки
 
-- Изделия: [`izdelie_al_bondwire`](../изделия/al_bondwire.md) — поле «стандарты»: MIL-STD-883, метод 2011.9 (pull test).
 - Материалы: [`material_al_bondwire`](../материалы/al_bondwire.md) — поле «стандарты»: mil-std-883.
 - Изделия: [`часть_betavoltaiki_encapsulant`](../изделия/betavoltaiki_часть_encapsulant.md) — поле «стандарты»: MIL-STD-883 Method 1010 (термоциклирование).
 - Изделия: [`часть_sic_mosfet_wire_bonds`](../изделия/sic_mosfet_часть_wire_bonds.md) — поле «стандарты»: MIL-STD-883 M2011.9.
-- Изделия: [`izdelie_gst_chalcogenide`](../изделия/gst_chalcogenide.md) — тело карточки: MIL-STD-883 в контексте квалификации PCM.
+- Материалы: [`material_gst`](../материалы/gst.md) — тело карточки: MIL-STD-883 в контексте квалификации PCM.
 
 > Список обратных ссылок поддерживается вручную по полю `стандарты` карточек; дублировать его в теле карточек-источников не нужно (F26).
 

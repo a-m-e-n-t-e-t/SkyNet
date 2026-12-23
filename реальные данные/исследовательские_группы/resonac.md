@@ -53,7 +53,6 @@ Materials (бывшая Hitachi Chemical): крупный производите
 - [plastic_qfp](../материалы/plastic_qfp.md) — пластиковый корпус QFP
 
 **Изделия:**
-- [plastic_qfp](../изделия/plastic_qfp.md) — компонент: пластиковые корпуса QFP
 
 ## Источники
 
