@@ -7,6 +7,7 @@ id: izdelie_lipidnye_nanochasticy_mrnk
 подсистема: вычислительная
 подтип: наноноситель_мРНК
 использование: используется_в_реализации
+альтернативы: [virusnye_vektory, ekzosomnye_nano]   # (опц. поле, запись 2 2026-12-22) изделия-аналоги: стемы карточек; полный подбор — сравнение альтернатив и подбор наилучшего изделия (алгоритм 4.4 С6 / 4.5 С4)
 исследовательская_группа: null
 родитель: null
 дочерние_части:
@@ -154,6 +155,13 @@ graph TD
 - Размерные варианты LNP по симуляционному дизайну (Kim B. et al. — уже в «Источниках»): S-LNP ~38 нм, M-LNP ~145 нм, L-LNP ~269 нм; карточка — частица 60–120 нм (оптимум циркуляции и клеточного захвата).
 - Варианты молярного состава липидов — рецептуры протоколов (insidetx ALC-0315/DSPC/холестерин/ALC-0159 — уже в «Источниках»).
 
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+- `virusnye_vektory` — вирусные векторы (карточка-заглушка: класс генной доставки): по состоянию на 2022 все одобренные генные терапии — на вирусных векторах: высокая эффективность трансдукции и долгая экспрессия, отработленные платформы (AAV/лентивирусы); но иммуногенность, лимит размера груза и сложность/цена производства (Википедия — Viral vector). LNP — неиммунная синтетика с быстрым масштабированием и mRNA без интеграции в геном — вакцины в пандемию. Выбор: постоянная экспрессия гена — вектор; быстрая дозировка инструкции без генома — LNP.
+- `ekzosomnye_nano` — экзосомные наноносители (карточка-заглушка: природные везикулы): эндогенные наносферы с родным тропизмом и низкой иммуногенностью — «smart nanospheres», естественно производимые клетками (Википедия — Exosome); но стандартизация выделения/загрузки и масштаб пока против серийных LNP. Выбор: серийная синтетическая доставка — LNP; биосовместимая доставка с природным адресом — экзосомы.
+
 ## Источники
 
 - insidetx — RNA-LNP Formulation Protocol (ALC-0315) — молярный состав: ALC-0315:DSPC:холестерин:ALC-0159 = 46.3:9.4:42.7:1.6 — https://insidetx.com/resources/protocols/rna-lnp-formulation-protocol-alc-0315 (проверено 2026-12-15)
@@ -161,6 +169,9 @@ graph TD
 - Li S. et al. — Payload distribution and capacity of mRNA lipid nanoparticles, Nature Communications 13 (2022) — 2,80 ± 0,41 молекул мРНК на частицу: https://www.nature.com/articles/s41467-022-33157-4 (проверено 2026-12-13)
 - InsideTx — Exploring LNP Size and its Significance in Drug Delivery — оптимум циркуляции 20–150 нм: https://insidetx.com/resources/reviews/exploring-lnp-size-and-its-significance-in-drug-delivery (проверено 2026-12-13)
 - Barnett Technical Services — LNP Characterization: Size, Charge & Stability — типичный диапазон 50–150 нм, оптимум 60–120 нм: https://barnett-technical.com/lipid-nanoparticle-characterization-techniques-for-size-charge-and-stability (проверено 2026-12-13)
+
+- Wikipedia — Viral vector (все одобренные генные терапии на 2022 — вирусные векторы; cDNA/shRNA/CRISPR; векторные вакцины): https://en.wikipedia.org/wiki/Viral_vector (проверено 2026-12-23)
+- Wikipedia — Exosome (vesicle) («smart nanospheres for drug delivery naturally produced by stem cells»; межклеточная коммуникация): https://en.wikipedia.org/wiki/Exosome_(vesicle) (проверено 2026-12-23)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
