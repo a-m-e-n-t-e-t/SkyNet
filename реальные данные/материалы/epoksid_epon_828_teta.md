@@ -122,7 +122,7 @@ EPON 828) + аминный отвердитель TETA. Заливается п�
 - `часть_halve_encapsulant`, `часть_intel_loihi_2_encapsulant` — инкапсулянты логики
 - `часть_nvidia_jetson_orin_nano_memory`, `часть_nvidia_jetson_orin_nano_pmic`,
   `часть_nvidia_jetson_orin_nano_storage` — заливка модулей памяти/питания/хранения
-- `часть_4h-sic_betavoltaik_encapsulant`, `часть_betavoltaiki_encapsulant`,
+- `часть_betavoltaiki_encapsulant`,
   `часть_ni-63_betavoltaik_4h-sic_encapsulant` — инкапсуляция бетавольтаических источников
 
 Полный список обратных ссылок ведёт CI в `_список_материалов.md`.

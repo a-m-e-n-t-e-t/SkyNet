@@ -45,7 +45,6 @@ id: standart_astm_b348
 **Изделия (4):**
 
 - [`часть_3d_sic-mikropillarnyi_tritii-betavoltaik_case`](../изделия/3d_sic-mikropillarnyi_tritii-betavoltaik_часть_case.md)
-- [`часть_4h-sic_betavoltaik_case`](../изделия/4h-sic_betavoltaik_часть_case.md)
 - [`часть_ni-63_betavoltaik_4h-sic_case`](../изделия/ni-63_betavoltaik_4h-sic_часть_case.md)
 - [`часть_nvidia_jetson_orin_nano_enclosure`](../изделия/nvidia_jetson_orin_nano_часть_enclosure.md)
 

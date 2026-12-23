@@ -45,7 +45,6 @@ id: standart_jedec_jesd47
 
 **Изделия (22):**
 
-- [`часть_4h-sic_betavoltaik_encapsulant`](../изделия/4h-sic_betavoltaik_часть_encapsulant.md)
 - [`часть_betavoltaiki_encapsulant`](../изделия/betavoltaiki_часть_encapsulant.md)
 - [`izdelie_brainchip_akida_2`](../изделия/brainchip_akida_2.md)
 - [`часть_brainchip_akida_2_die`](../изделия/brainchip_akida_2_часть_die.md)

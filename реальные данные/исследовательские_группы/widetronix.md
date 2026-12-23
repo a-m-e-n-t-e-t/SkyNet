@@ -52,7 +52,6 @@ id: group_widetronix
 
 **Карточки, ссылающиеся на группу полем `исследовательская_группа`:**
 - [betavoltaiki](../изделия/betavoltaiki.md) — бетавольтаические источники
-- [4h-sic_betavoltaik](../изделия/4h-sic_betavoltaik.md) — 4H-SiC бетавольтаика
 - [ni-63_betavoltaik_4h-sic](../изделия/ni-63_betavoltaik_4h-sic.md) — Ni-63 бетавольтаика
 
 
