@@ -7,7 +7,7 @@ id: SkyNet-Work-055
 режиссёр_или_автор: "Nightfall Games"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-HKBall", "SkyNet-HKCrawler", "SkyNet-HKHovercraft", "SkyNet-HKJet", "SkyNet-HKWalker", "SkyNet-MHKDrone", "SkyNet-TQ7", "SkyNet-G22", "SkyNet-T000", "SkyNet-T799", "SkyNet-SeaScorpion", "SkyNet-RV12Dart"]
+модели_в_произведении: ["SkyNet-HKBall", "SkyNet-HKCrawler", "SkyNet-HKHovercraft", "SkyNet-HKJet", "SkyNet-HKWalker", "SkyNet-MHKDrone", "SkyNet-TQ7", "SkyNet-G22", "SkyNet-T000", "SkyNet-T799", "SkyNet-SeaScorpion", "SkyNet-RV12Dart", "SkyNet-HK003", "SkyNet-HKHeatRay", "SkyNet-HKHydrofoil", "SkyNet-HKMiniWalker", "SkyNet-HKSatellite"]
 материалы_в_произведении: []
 
 метаданные:
@@ -74,6 +74,11 @@ HK-003, HK-Heat Ray, HK-Hydrofoil, HK-Mini Walker, HK-Satellite, MHK-Drone), Б�
 - `SkyNet-T799` → [`t799.md`](../модели/t799.md)
 - `SkyNet-SeaScorpion` → [`sea_scorpion.md`](../модели/sea_scorpion.md)
 - `SkyNet-RV12Dart` → [`rv12_dart.md`](../модели/rv12_dart.md)
+- `SkyNet-HK003` → [`hk003.md`](../модели/hk003.md)
+- `SkyNet-HKHeatRay` → [`hk_heat_ray.md`](../модели/hk_heat_ray.md)
+- `SkyNet-HKHydrofoil` → [`hk_hydrofoil.md`](../модели/hk_hydrofoil.md)
+- `SkyNet-HKMiniWalker` → [`hk_mini_walker.md`](../модели/hk_mini_walker.md)
+- `SkyNet-HKSatellite` → [`hk_satellite.md`](../модели/hk_satellite.md)
 
 ## Материалы и технологии произведения
 
