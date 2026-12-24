@@ -13,7 +13,7 @@ id: часть_flir_lepton_3_5_bolometricheskaia_matritsa
 - часть: часть_flir_lepton_3_5_bolometricheskaia_matritsa
   материал: 7440-21-3
   форма: микроболометрическая FPA
-  доля_массы: 0.3
+  доля_массы: 1.0
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
     обоснование_выбора: 'основной вариант материала si (FPA 160×120, 12 мкм — Si-мембраны микроболометров)'

@@ -13,7 +13,7 @@ id: часть_heartmate_3_rotor_s_magnitnoi_levitatsiei
 - часть: часть_heartmate_3_rotor_s_magnitnoi_levitatsiei
   материал: ti-6al-4v
   форма: лопастной ротор с магнитами
-  доля_массы: 0.15
+  доля_массы: 0.75
   оптимальная_структура:
     вариант_id: ti64-ototzhzhennyi
     обоснование_выбора: 'основной вариант материала ti-6al-4v (имплантируемый Ti-сплав ротора)'
@@ -21,7 +21,7 @@ id: часть_heartmate_3_rotor_s_magnitnoi_levitatsiei
 - часть: часть_heartmate_3_rotor_s_magnitnoi_levitatsiei
   материал: ndfeb
   форма: кольцевые магниты ротора
-  доля_массы: 0.05
+  доля_массы: 0.25
   оптимальная_структура:
     вариант_id: ndfeb-sintered
     обоснование_выбора: 'постоянные магниты ротора для магнитной левитации (NdFeB-спечённый)'

@@ -13,7 +13,7 @@ id: часть_mvad_elektromagnity_i_elektronika
 - часть: часть_mvad_elektromagnity_i_elektronika
   материал: 7440-50-8
   форма: обмотки
-  доля_массы: 0.18
+  доля_массы: 0.6
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
     обоснование_выбора: 'основной вариант материала cu (обмотки электромагнитов)'
@@ -21,7 +21,7 @@ id: часть_mvad_elektromagnity_i_elektronika
 - часть: часть_mvad_elektromagnity_i_elektronika
   материал: 7440-21-3
   форма: БИС контроллера
-  доля_массы: 0.06
+  доля_массы: 0.2
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
     обоснование_выбора: 'основной вариант материала si (БИС)'
@@ -29,7 +29,7 @@ id: часть_mvad_elektromagnity_i_elektronika
 - часть: часть_mvad_elektromagnity_i_elektronika
   материал: 25036-53-7
   форма: изоляция
-  доля_массы: 0.06
+  доля_массы: 0.2
   оптимальная_структура:
     вариант_id: pi-amorfnyi-plenka
     обоснование_выбора: 'полиимидная изоляция обмоток'

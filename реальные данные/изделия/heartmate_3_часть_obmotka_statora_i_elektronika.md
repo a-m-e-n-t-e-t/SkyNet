@@ -13,7 +13,7 @@ id: часть_heartmate_3_obmotka_statora_i_elektronika
 - часть: часть_heartmate_3_obmotka_statora_i_elektronika
   материал: 7440-50-8
   форма: обмотки статора
-  доля_массы: 0.15
+  доля_массы: 0.6
   оптимальная_структура:
     вариант_id: cu-etp-polikristallichesnnyi
     обоснование_выбора: 'основной вариант материала cu (обмотки бесколлекторного привода)'
@@ -21,7 +21,7 @@ id: часть_heartmate_3_obmotka_statora_i_elektronika
 - часть: часть_heartmate_3_obmotka_statora_i_elektronika
   материал: 7440-21-3
   форма: корпусированная БИС контроллера
-  доля_массы: 0.05
+  доля_массы: 0.2
   оптимальная_структура:
     вариант_id: si-monokristallicheskaia-plastina
     обоснование_выбора: 'основной вариант материала si (БИС системы)'
@@ -29,7 +29,7 @@ id: часть_heartmate_3_obmotka_statora_i_elektronika
 - часть: часть_heartmate_3_obmotka_statora_i_elektronika
   материал: 25036-53-7
   форма: изоляция обмоток
-  доля_массы: 0.05
+  доля_массы: 0.2
   оптимальная_структура:
     вариант_id: pi-amorfnyi-plenka
     обоснование_выбора: 'полиимидная изоляция обмоток (био- и термо-стойкая)'

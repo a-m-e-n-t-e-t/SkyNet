@@ -13,7 +13,7 @@ id: часть_layer_7t_elektrodnyi_massiv
 - часть: часть_layer_7t_elektrodnyi_massiv
   материал: 25036-53-7
   форма: тонкая полиимидная плёнка с электродами
-  доля_массы: 0.4
+  доля_массы: 0.571429
   оптимальная_структура:
     вариант_id: pi-amorfnyi-plenka
     обоснование_выбора: 'полиимидная плёнка массива (Nature BME 2025: thin-film, ultra-thin, flexible)'
@@ -21,7 +21,7 @@ id: часть_layer_7t_elektrodnyi_massiv
 - часть: часть_layer_7t_elektrodnyi_massiv
   материал: 7440-06-4
   форма: 1024 электрода (Pt/Ir)
-  доля_массы: 0.3
+  доля_массы: 0.428571
   оптимальная_структура:
     вариант_id: pt-ototzhzhennyi
     обоснование_выбора: 'платиновые электроды 1024 шт. (biocompatible electrodes)'
