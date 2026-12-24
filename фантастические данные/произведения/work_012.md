@@ -7,7 +7,7 @@ id: SkyNet-Work-012
 режиссёр_или_автор: "S.M. Stirling"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-I950"]
 
 метаданные:
   версия_схемы: 11.0
