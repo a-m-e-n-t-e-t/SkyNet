@@ -7,7 +7,7 @@ id: SkyNet-Work-004
 режиссёр_или_автор: "McG"
 каноничность: canon
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Aerostat", "SkyNet-AerostatBomber", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-Hydrobot", "SkyNet-MarcusWright", "SkyNet-MotoTerminator", "SkyNet-T600Early", "SkyNet-T900", "SkyNet-TRIP", "SkyNet-Turret"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Aerostat", "SkyNet-AerostatBomber", "SkyNet-HKAerial", "SkyNet-HKDrone", "SkyNet-HKTank", "SkyNet-Hydrobot", "SkyNet-MarcusWright", "SkyNet-MotoTerminator", "SkyNet-T600Early", "SkyNet-T900", "SkyNet-TRIP", "SkyNet-Turret", "SkyNet-Harvester"]
 материалы_в_произведении: ["material_gipersplav"]
 
 метаданные:

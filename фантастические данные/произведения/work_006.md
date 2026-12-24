@@ -7,7 +7,7 @@ id: SkyNet-Work-006
 режиссёр_или_автор: "Tim Miller"
 каноничность: canon
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Rev9", "SkyNet-T800"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Rev7", "SkyNet-Rev9", "SkyNet-T800", "SkyNet-Grace"]
 материалы_в_произведении: ["material_mimeticheskii_polisplav", "material_gipersplav"]
 
 метаданные:
