@@ -100,8 +100,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `7440-50-8` (доля в части: 0.85; роль: жилы; форма: cu-etp-polikristallichesnnyi)
-- `rubber` (доля в части: 0.15; роль: изоляция; форма: rubber-amorfnyi-vulkanizat)
+- `7440-50-8` (доля в части: 0,85.85; роль: жилы; форма: cu-etp-polikristallichesnnyi)
+- `rubber` (доля в части: 0,15.15; роль: изоляция; форма: rubber-amorfnyi-vulkanizat)
 
 ## Используемые технологии
 

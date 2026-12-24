@@ -108,9 +108,9 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ss_aisi_304` (доля в части: 0.6; роль: решётка; форма: aisi304-austenitnyi)
-- `stal_st3` (доля в части: 0.25; роль: механизмы; форма: st3-ferrito-perlitnyi)
-- `rubber` (доля в части: 0.15; роль: уплотнения; форма: rubber-amorfnyi-vulkanizat)
+- `ss_aisi_304` (доля в части: 0,6.6; роль: решётка; форма: aisi304-austenitnyi)
+- `stal_st3` (доля в части: 0,25.25; роль: механизмы; форма: st3-ferrito-perlitnyi)
+- `rubber` (доля в части: 0,15.15; роль: уплотнения; форма: rubber-amorfnyi-vulkanizat)
 
 ## Используемые технологии
 

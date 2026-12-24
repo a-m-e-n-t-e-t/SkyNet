@@ -116,10 +116,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `al_6061-t6` (доля в части: 0.4; роль: колёса; форма: al6061-t6-polikristallichnnyi)
-- `rubber` (доля в части: 0.3; роль: шины; форма: rubber-amorfnyi-vulkanizat)
-- `spring_steel` (доля в части: 0.2; роль: пружины; форма: spring-steel-ototzhzhennyi)
-- `stal_st3` (доля в части: 0.1; роль: маятник; форма: st3-ferrito-perlitnyi)
+- `al_6061-t6` (доля в части: 0,4.4; роль: колёса; форма: al6061-t6-polikristallichnnyi)
+- `rubber` (доля в части: 0,3.3; роль: шины; форма: rubber-amorfnyi-vulkanizat)
+- `spring_steel` (доля в части: 0,2.2; роль: пружины; форма: spring-steel-ototzhzhennyi)
+- `stal_st3` (доля в части: 0,1.1; роль: маятник; форма: st3-ferrito-perlitnyi)
 
 ## Используемые технологии
 

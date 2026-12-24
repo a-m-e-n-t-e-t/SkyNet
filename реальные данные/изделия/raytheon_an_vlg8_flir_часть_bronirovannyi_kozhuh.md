@@ -104,8 +104,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `rha_steel` (доля в части: 0.85; роль: бронелисты; форма: rha_steel-polikristallicheskii-qt)
-- `rubber` (доля в части: 0.15; роль: уплотнения; форма: rubber-amorfnyi-vulkanizat)
+- `rha_steel` (доля в части: 0,85.85; роль: бронелисты; форма: rha_steel-polikristallicheskii-qt)
+- `rubber` (доля в части: 0,15.15; роль: уплотнения; форма: rubber-amorfnyi-vulkanizat)
 
 ## Используемые технологии
 

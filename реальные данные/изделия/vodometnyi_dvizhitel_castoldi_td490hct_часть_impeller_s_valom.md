@@ -104,8 +104,8 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `duplex_stal_2205` (доля в части: 0.7; роль: импеллер; форма: duplex2205-polikristallicheskii)
-- `ss_316l` (доля в части: 0.3; роль: вал; форма: aisi316l-austenitnyi)
+- `duplex_stal_2205` (доля в части: 0,7.7; роль: импеллер; форма: duplex2205-polikristallicheskii)
+- `ss_316l` (доля в части: 0,3.3; роль: вал; форма: aisi316l-austenitnyi)
 
 ## Используемые технологии
 

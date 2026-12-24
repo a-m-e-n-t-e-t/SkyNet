@@ -86,7 +86,7 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `opticheskoe_steklo` (доля в части: 0,2; форма: оптические элементы) → [`opticheskoe_steklo`](../материалы/opticheskoe_steklo.md)
+- `opticheskoe_steklo` (доля в части: 1; форма: оптические элементы) → [`opticheskoe_steklo`](../материалы/opticheskoe_steklo.md)
 
 ## Используемые технологии
 

@@ -123,10 +123,10 @@ scaling_type: количественный
 
 ## Используемые материалы
 
-- `ioniziruemyi_lipid` (доля в части: 0.55; роль: функциональный липид; форма: ioniziruemyi-lipid-amorfnyi)
-- `57-88-5` (доля в части: 0.3; роль: структурный липид; форма: holesterin-molekulyarnyi-kristall)
-- `dspc` (доля в части: 0.12; роль: фосфолипид; форма: dspc-molekulyarnyi-kristall)
-- `peg-lipid` (доля в части: 0.03; роль: стабилизатор; форма: peg-lipid-amorfnyi)
+- `ioniziruemyi_lipid` (доля в части: 0,55.55; роль: функциональный липид; форма: ioniziruemyi-lipid-amorfnyi)
+- `57-88-5` (доля в части: 0,3.3; роль: структурный липид; форма: holesterin-molekulyarnyi-kristall)
+- `dspc` (доля в части: 0,12.12; роль: фосфолипид; форма: dspc-molekulyarnyi-kristall)
+- `peg-lipid` (доля в части: 0,03.03; роль: стабилизатор; форма: peg-lipid-amorfnyi)
 
 ## Используемые технологии
 
