@@ -14,10 +14,10 @@
   <key id="e0" for="edge" attr.name="tip" attr.type="string"/>
   <key id="e1" for="edge" attr.name="ustarel" attr.type="boolean"/>
   <graph id="graf_zavisimostei" edgedefault="directed">
-    <data key="g0">3417</data>
-    <data key="g1">21166</data>
-    <data key="g2">2187</data>
-    <data key="g3">2212</data>
+    <data key="g0">3420</data>
+    <data key="g1">21172</data>
+    <data key="g2">2190</data>
+    <data key="g3">2215</data>
     <data key="g4">2783</data>
     <data key="g5">423</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
@@ -16115,10 +16115,20 @@
       <data key="n1">фантастические данные/модели</data>
       <data key="n2">2026-12-24</data>
     </node>
+    <node id="фантастические данные/модели/t835.md">
+      <data key="n0">SkyNet-T835</data>
+      <data key="n1">фантастические данные/модели</data>
+      <data key="n2">2026-12-24</data>
+    </node>
     <node id="фантастические данные/модели/t850.md">
       <data key="n0">SkyNet-T850</data>
       <data key="n1">фантастические данные/модели</data>
       <data key="n2">2026-12-10</data>
+    </node>
+    <node id="фантастические данные/модели/t882.md">
+      <data key="n0">SkyNet-T882</data>
+      <data key="n1">фантастические данные/модели</data>
+      <data key="n2">2026-12-24</data>
     </node>
     <node id="фантастические данные/модели/t888.md">
       <data key="n0">SkyNet-T888</data>
@@ -16427,6 +16437,11 @@
     </node>
     <node id="фантастические данные/произведения/work_055.md">
       <data key="n0">SkyNet-Work-055</data>
+      <data key="n1">фантастические данные/произведения</data>
+      <data key="n2">2026-12-24</data>
+    </node>
+    <node id="фантастические данные/произведения/work_056.md">
+      <data key="n0">SkyNet-Work-056</data>
       <data key="n1">фантастические данные/произведения</data>
       <data key="n2">2026-12-24</data>
     </node>
@@ -99082,2015 +99097,2039 @@
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20663" source="фантастические данные/модели/tq7.md" target="фантастические данные/произведения/work_055.md">
+    <edge id="e20663" source="фантастические данные/модели/t835.md" target="фантастические данные/произведения/work_056.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20664" source="фантастические данные/произведения/work_001.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20664" source="фантастические данные/модели/t882.md" target="фантастические данные/произведения/work_056.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20665" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_submarine.md">
+    <edge id="e20665" source="фантастические данные/модели/tq7.md" target="фантастические данные/произведения/work_055.md">
+      <data key="e0">md-ссылка</data>
+      <data key="e1">false</data>
+    </edge>
+    <edge id="e20666" source="фантастические данные/произведения/work_001.md" target="фантастические данные/материалы/material_gipersplav.md">
+      <data key="e0">md-ссылка</data>
+      <data key="e1">false</data>
+    </edge>
+    <edge id="e20667" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_submarine.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20666" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_submarine.md">
+    <edge id="e20668" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_submarine.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20667" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20669" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20668" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20670" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20669" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20671" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20670" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20672" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20671" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20673" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20672" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20674" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20673" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20675" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20674" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20676" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20675" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20677" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20676" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20678" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20677" source="фантастические данные/произведения/work_002.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20679" source="фантастические данные/произведения/work_002.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20678" source="фантастические данные/произведения/work_002.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20680" source="фантастические данные/произведения/work_002.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20679" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20681" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20680" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20682" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20681" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20683" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20682" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20684" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20683" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20685" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20684" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20686" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20685" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20687" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20686" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20688" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20687" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20689" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20688" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20690" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20689" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20691" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20690" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20692" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20691" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20693" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20692" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20694" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20693" source="фантастические данные/произведения/work_003.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20695" source="фантастические данные/произведения/work_003.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20694" source="фантастические данные/произведения/work_003.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20696" source="фантастические данные/произведения/work_003.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20695" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20697" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20696" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20698" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20697" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20699" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20698" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20700" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20699" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20701" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t1.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20700" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20702" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t1.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20701" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20703" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20702" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20704" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20703" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20705" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t850.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20704" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20706" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t850.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20705" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20707" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20706" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20708" source="фантастические данные/произведения/work_003.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20707" source="фантастические данные/произведения/work_004.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20709" source="фантастические данные/произведения/work_004.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20708" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat.md">
+    <edge id="e20710" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20709" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat.md">
+    <edge id="e20711" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20710" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat_bomber.md">
+    <edge id="e20712" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat_bomber.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20711" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat_bomber.md">
+    <edge id="e20713" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/aerostat_bomber.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20712" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/harvester.md">
+    <edge id="e20714" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/harvester.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20713" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20715" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20714" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20716" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20715" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20717" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20716" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20718" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20717" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20719" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20718" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20720" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20719" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hydrobot.md">
+    <edge id="e20721" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20720" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hydrobot.md">
+    <edge id="e20722" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20721" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/marcus_wright.md">
+    <edge id="e20723" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20722" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/marcus_wright.md">
+    <edge id="e20724" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20723" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/moto_terminator.md">
+    <edge id="e20725" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/moto_terminator.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20724" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/moto_terminator.md">
+    <edge id="e20726" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/moto_terminator.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20725" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20727" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20726" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20728" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20727" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20729" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20728" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20730" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20729" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t600_early.md">
+    <edge id="e20731" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20730" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t600_early.md">
+    <edge id="e20732" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20731" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t900.md">
+    <edge id="e20733" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t900.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20732" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t900.md">
+    <edge id="e20734" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t900.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20733" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t_rip.md">
+    <edge id="e20735" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t_rip.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20734" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t_rip.md">
+    <edge id="e20736" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/t_rip.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20735" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/turret.md">
+    <edge id="e20737" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/turret.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20736" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/turret.md">
+    <edge id="e20738" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/turret.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20737" source="фантастические данные/произведения/work_005.md" target="фантастические данные/материалы/material_fazovaya_materia.md">
+    <edge id="e20739" source="фантастические данные/произведения/work_005.md" target="фантастические данные/материалы/material_fazovaya_materia.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20738" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20740" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20739" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20741" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20740" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20742" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20741" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20743" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20742" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t3000.md">
+    <edge id="e20744" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t3000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20743" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t3000.md">
+    <edge id="e20745" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t3000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20744" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t5000.md">
+    <edge id="e20746" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t5000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20745" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t5000.md">
+    <edge id="e20747" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t5000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20746" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t720.md">
+    <edge id="e20748" source="фантастические данные/произведения/work_005.md" target="фантастические данные/модели/t720.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20747" source="фантастические данные/произведения/work_006.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20749" source="фантастические данные/произведения/work_006.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20748" source="фантастические данные/произведения/work_006.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20750" source="фантастические данные/произведения/work_006.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20749" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/grace.md">
+    <edge id="e20751" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/grace.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20750" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev7.md">
+    <edge id="e20752" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev7.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20751" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev9.md">
+    <edge id="e20753" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20752" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev9.md">
+    <edge id="e20754" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20753" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20755" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20754" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20756" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20755" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20757" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20756" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20758" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20757" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20759" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20758" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20760" source="фантастические данные/произведения/work_006.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20759" source="фантастические данные/произведения/work_007.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20761" source="фантастические данные/произведения/work_007.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20760" source="фантастические данные/произведения/work_007.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20762" source="фантастические данные/произведения/work_007.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20761" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/cameron_phillips.md">
+    <edge id="e20763" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20762" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/cameron_phillips.md">
+    <edge id="e20764" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20763" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20765" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20764" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20766" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20765" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20767" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20766" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20768" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20767" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t1001.md">
+    <edge id="e20769" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t1001.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20768" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t1001.md">
+    <edge id="e20770" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t1001.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20769" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t20.md">
+    <edge id="e20771" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t20.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20770" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t20.md">
+    <edge id="e20772" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t20.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20771" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t888.md">
+    <edge id="e20773" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t888.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20772" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t888.md">
+    <edge id="e20774" source="фантастические данные/произведения/work_007.md" target="фантастические данные/модели/t888.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20773" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20775" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20774" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20776" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20775" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20777" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20776" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20778" source="фантастические данные/произведения/work_008.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20777" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20779" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20778" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20780" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20779" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20781" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20780" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20782" source="фантастические данные/произведения/work_009.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20781" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20783" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20782" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20784" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20783" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20785" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20784" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20786" source="фантастические данные/произведения/work_010.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20785" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/i950.md">
+    <edge id="e20787" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/i950.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20786" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20788" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20787" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20789" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20788" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20790" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20789" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20791" source="фантастические данные/произведения/work_011.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20790" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/i950.md">
+    <edge id="e20792" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/i950.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20791" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20793" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20792" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20794" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20793" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20795" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20794" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20796" source="фантастические данные/произведения/work_012.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20795" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/i950.md">
+    <edge id="e20797" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/i950.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20796" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20798" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20797" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20799" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20798" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20800" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20799" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20801" source="фантастические данные/произведения/work_013.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20800" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20802" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20801" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20803" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20802" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20804" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20803" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20805" source="фантастические данные/произведения/work_014.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20804" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20806" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20805" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20807" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20806" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20808" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20807" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20809" source="фантастические данные/произведения/work_015.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20808" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20810" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20809" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20811" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20810" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20812" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20811" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20813" source="фантастические данные/произведения/work_016.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20812" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20814" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20813" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20815" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20814" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20816" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20815" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20817" source="фантастические данные/произведения/work_017.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20816" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20818" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20817" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20819" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20818" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20820" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20819" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20821" source="фантастические данные/произведения/work_018.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20820" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20822" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20821" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20823" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20822" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20824" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20823" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20825" source="фантастические данные/произведения/work_019.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20824" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20826" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20825" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20827" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20826" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20828" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20827" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20829" source="фантастические данные/произведения/work_020.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20828" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20830" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20829" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20831" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20830" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20832" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20831" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20833" source="фантастические данные/произведения/work_021.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20832" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20834" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20833" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20835" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20834" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20836" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20835" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20837" source="фантастические данные/произведения/work_022.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20836" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20838" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20837" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20839" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20838" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20840" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20839" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20841" source="фантастические данные/произведения/work_023.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20840" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20842" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20841" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20843" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20842" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20844" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20843" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20845" source="фантастические данные/произведения/work_024.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20844" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20846" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20845" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20847" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20846" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20848" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20847" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20849" source="фантастические данные/произведения/work_025.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20848" source="фантастические данные/произведения/work_026.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20850" source="фантастические данные/произведения/work_026.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20849" source="фантастические данные/произведения/work_026.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20851" source="фантастические данные/произведения/work_026.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20850" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20852" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20851" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20853" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20852" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20854" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20853" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20855" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20854" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20856" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20855" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20857" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20856" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20858" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20857" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20859" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20858" source="фантастические данные/произведения/work_027.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20860" source="фантастические данные/произведения/work_027.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20859" source="фантастические данные/произведения/work_027.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20861" source="фантастические данные/произведения/work_027.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20860" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20862" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20861" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20863" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20862" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20864" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20863" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20865" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20864" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20866" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20865" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20867" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20866" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20868" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20867" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20869" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20868" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20870" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20869" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20871" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20870" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20872" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20871" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20873" source="фантастические данные/произведения/work_028.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20872" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20874" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20873" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20875" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20874" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20876" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20875" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20877" source="фантастические данные/произведения/work_029.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20876" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20878" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20877" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20879" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20878" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20880" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20879" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20881" source="фантастические данные/произведения/work_030.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20880" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20882" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20881" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20883" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20882" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20884" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20883" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20885" source="фантастические данные/произведения/work_031.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20884" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20886" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20885" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20887" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20886" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20888" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20887" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20889" source="фантастические данные/произведения/work_032.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20888" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20890" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20889" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20891" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20890" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20892" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20891" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20893" source="фантастические данные/произведения/work_033.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20892" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20894" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20893" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20895" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20894" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20896" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20895" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20897" source="фантастические данные/произведения/work_034.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20896" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20898" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20897" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20899" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20898" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20900" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20899" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20901" source="фантастические данные/произведения/work_035.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20900" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20902" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20901" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20903" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20902" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20904" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20903" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20905" source="фантастические данные/произведения/work_036.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20904" source="фантастические данные/произведения/work_037.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20906" source="фантастические данные/произведения/work_037.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20905" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20907" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20906" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20908" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20907" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20909" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20908" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20910" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20909" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20911" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20910" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20912" source="фантастические данные/произведения/work_037.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20911" source="фантастические данные/произведения/work_038.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20913" source="фантастические данные/произведения/work_038.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20912" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20914" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20913" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20915" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20914" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20916" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20915" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20917" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20916" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20918" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20917" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20919" source="фантастические данные/произведения/work_038.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20918" source="фантастические данные/произведения/work_039.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20920" source="фантастические данные/произведения/work_039.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20919" source="фантастические данные/произведения/work_039.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20921" source="фантастические данные/произведения/work_039.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20920" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20922" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20921" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20923" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20922" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20924" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20923" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20925" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20924" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20926" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20925" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20927" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20926" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20928" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20927" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20929" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20928" source="фантастические данные/произведения/work_040.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20930" source="фантастические данные/произведения/work_040.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20929" source="фантастические данные/произведения/work_040.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20931" source="фантастические данные/произведения/work_040.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20930" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20932" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20931" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20933" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20932" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20934" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20933" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20935" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20934" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20936" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20935" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20937" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20936" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20938" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20937" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20939" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20938" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20940" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20939" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20941" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20940" source="фантастические данные/произведения/work_041.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20942" source="фантастические данные/произведения/work_041.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20941" source="фантастические данные/произведения/work_041.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20943" source="фантастические данные/произведения/work_041.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20942" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20944" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20943" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20945" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20944" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20946" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20945" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20947" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20946" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20948" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20947" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e20949" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20948" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20950" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20949" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20951" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20950" source="фантастические данные/произведения/work_042.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20952" source="фантастические данные/произведения/work_042.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20951" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20953" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20952" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20954" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20953" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20955" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20954" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20956" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20955" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20957" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20956" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20958" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20957" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20959" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20958" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20960" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20959" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20961" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20960" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
+    <edge id="e20962" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20961" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20963" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20962" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t800.md">
+    <edge id="e20964" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20963" source="фантастические данные/произведения/work_043.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20965" source="фантастические данные/произведения/work_043.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20964" source="фантастические данные/произведения/work_043.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20966" source="фантастические данные/произведения/work_043.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20965" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20967" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20966" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20968" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20967" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20969" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20968" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20970" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20969" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20971" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t1.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20970" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20972" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t1.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20971" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20973" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t850.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20972" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20974" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t850.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20973" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20975" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20974" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20976" source="фантастические данные/произведения/work_043.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20975" source="фантастические данные/произведения/work_044.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20977" source="фантастические данные/произведения/work_044.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20976" source="фантастические данные/произведения/work_044.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e20978" source="фантастические данные/произведения/work_044.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20977" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20979" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20978" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e20980" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20979" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20981" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20980" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e20982" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20981" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20983" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t1.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20982" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t1.md">
+    <edge id="e20984" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t1.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20983" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20985" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t850.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20984" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t850.md">
+    <edge id="e20986" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t850.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20985" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20987" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20986" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t_x.md">
+    <edge id="e20988" source="фантастические данные/произведения/work_044.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20987" source="фантастические данные/произведения/work_045.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e20989" source="фантастические данные/произведения/work_045.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e20988" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/aerostat.md">
+    <edge id="e20990" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/aerostat.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20989" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/aerostat.md">
+    <edge id="e20991" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/aerostat.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20990" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20992" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20991" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_aerial.md">
+    <edge id="e20993" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20992" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20994" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20993" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_drone.md">
+    <edge id="e20995" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20994" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20996" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20995" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
+    <edge id="e20997" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20996" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hydrobot.md">
+    <edge id="e20998" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20997" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hydrobot.md">
+    <edge id="e20999" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20998" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/moto_terminator.md">
+    <edge id="e21000" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/moto_terminator.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e20999" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/moto_terminator.md">
+    <edge id="e21001" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/moto_terminator.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21000" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21002" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21001" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21003" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21002" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21004" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21003" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21005" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21004" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
+    <edge id="e21006" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21005" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
+    <edge id="e21007" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21006" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600_early.md">
+    <edge id="e21008" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21007" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600_early.md">
+    <edge id="e21009" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21008" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21010" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21009" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21011" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21010" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t900.md">
+    <edge id="e21012" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t900.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21011" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t900.md">
+    <edge id="e21013" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t900.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21012" source="фантастические данные/произведения/work_046.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e21014" source="фантастические данные/произведения/work_046.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21013" source="фантастические данные/произведения/work_046.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e21015" source="фантастические данные/произведения/work_046.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21014" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_naval.md">
+    <edge id="e21016" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_naval.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21015" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_naval.md">
+    <edge id="e21017" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_naval.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21016" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_sub.md">
+    <edge id="e21018" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_sub.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21017" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_sub.md">
+    <edge id="e21019" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/mk_sub.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21018" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21020" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21019" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21021" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21020" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21022" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21021" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21023" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21022" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t100_wheeled.md">
+    <edge id="e21024" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t100_wheeled.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21023" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t100_wheeled.md">
+    <edge id="e21025" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t100_wheeled.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21024" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t200.md">
+    <edge id="e21026" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t200.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21025" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t200.md">
+    <edge id="e21027" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t200.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21026" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t202.md">
+    <edge id="e21028" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t202.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21027" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t202.md">
+    <edge id="e21029" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t202.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21028" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t204.md">
+    <edge id="e21030" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t204.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21029" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t204.md">
+    <edge id="e21031" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t204.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21030" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t300.md">
+    <edge id="e21032" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t300.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21031" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t300.md">
+    <edge id="e21033" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t300.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21032" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t400.md">
+    <edge id="e21034" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t400.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21033" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t400.md">
+    <edge id="e21035" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t400.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21034" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t500.md">
+    <edge id="e21036" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t500.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21035" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t500.md">
+    <edge id="e21037" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t500.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21036" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t700.md">
+    <edge id="e21038" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t700.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21037" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t700.md">
+    <edge id="e21039" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t700.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21038" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t7t.md">
+    <edge id="e21040" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t7t.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21039" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t7t.md">
+    <edge id="e21041" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t7t.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21040" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t808.md">
+    <edge id="e21042" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t808.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21041" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t900.md">
+    <edge id="e21043" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t900.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21042" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t900.md">
+    <edge id="e21044" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t900.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21043" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t950.md">
+    <edge id="e21045" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t950.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21044" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t950.md">
+    <edge id="e21046" source="фантастические данные/произведения/work_046.md" target="фантастические данные/модели/t950.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21045" source="фантастические данные/произведения/work_047.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e21047" source="фантастические данные/произведения/work_047.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21046" source="фантастические данные/произведения/work_047.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e21048" source="фантастические данные/произведения/work_047.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21047" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev6.md">
+    <edge id="e21049" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev6.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21048" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev9.md">
+    <edge id="e21050" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21049" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev9.md">
+    <edge id="e21051" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21050" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21052" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21051" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21053" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21052" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21054" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21053" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21055" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21054" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21056" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21055" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21057" source="фантастические данные/произведения/work_047.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21056" source="фантастические данные/произведения/work_048.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e21058" source="фантастические данные/произведения/work_048.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21057" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21059" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21058" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21060" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21059" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21061" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21060" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21062" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21061" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21063" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21062" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21064" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21063" source="фантастические данные/произведения/work_049.md" target="фантастические данные/материалы/material_fazovaya_materia.md">
+    <edge id="e21065" source="фантастические данные/произведения/work_049.md" target="фантастические данные/материалы/material_fazovaya_materia.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21064" source="фантастические данные/произведения/work_049.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e21066" source="фантастические данные/произведения/work_049.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21065" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj100.md">
+    <edge id="e21067" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21066" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj60.md">
+    <edge id="e21068" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj60.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21067" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj70.md">
+    <edge id="e21069" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj70.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21068" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj80.md">
+    <edge id="e21070" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21069" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj90.md">
+    <edge id="e21071" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21070" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav11.md">
+    <edge id="e21072" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav11.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21071" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav21.md">
+    <edge id="e21073" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav21.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21072" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav31.md">
+    <edge id="e21074" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav31.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21073" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav41.md">
+    <edge id="e21075" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav41.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21074" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav51.md">
+    <edge id="e21076" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/lav51.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21075" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh101.md">
+    <edge id="e21077" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh101.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21076" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh107.md">
+    <edge id="e21078" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh107.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21077" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh201.md">
+    <edge id="e21079" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh201.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21078" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh207.md">
+    <edge id="e21080" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh207.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21079" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh301.md">
+    <edge id="e21081" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nh301.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21080" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha10.md">
+    <edge id="e21082" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha10.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21081" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha17.md">
+    <edge id="e21083" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha17.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21082" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha20.md">
+    <edge id="e21084" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha20.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21083" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha27.md">
+    <edge id="e21085" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha27.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21084" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha30.md">
+    <edge id="e21086" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/nha30.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21085" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd50.md">
+    <edge id="e21087" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd50.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21086" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd60.md">
+    <edge id="e21088" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd60.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21087" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd70.md">
+    <edge id="e21089" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd70.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21088" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd80.md">
+    <edge id="e21090" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd80.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21089" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd90.md">
+    <edge id="e21091" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/sd90.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21090" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21092" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21091" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21093" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21092" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21094" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21093" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21095" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21094" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/spider_tank.md">
+    <edge id="e21096" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/spider_tank.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21095" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t3000.md">
+    <edge id="e21097" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t3000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21096" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t3000.md">
+    <edge id="e21098" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t3000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21097" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t5000.md">
+    <edge id="e21099" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t5000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21098" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t5000.md">
+    <edge id="e21100" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t5000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21099" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21101" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21100" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21102" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21101" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t810.md">
+    <edge id="e21103" source="фантастические данные/произведения/work_049.md" target="фантастические данные/модели/t810.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21102" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/mini_hunter.md">
+    <edge id="e21104" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/mini_hunter.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21103" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21105" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21104" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21106" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21105" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21107" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21106" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21108" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21107" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t1000000.md">
+    <edge id="e21109" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t1000000.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21108" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t70.md">
+    <edge id="e21110" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t70.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21109" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t70.md">
+    <edge id="e21111" source="фантастические данные/произведения/work_050.md" target="фантастические данные/модели/t70.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21110" source="фантастические данные/произведения/work_051.md" target="фантастические данные/материалы/material_gipersplav.md">
+    <edge id="e21112" source="фантастические данные/произведения/work_051.md" target="фантастические данные/материалы/material_gipersplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21111" source="фантастические данные/произведения/work_051.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
+    <edge id="e21113" source="фантастические данные/произведения/work_051.md" target="фантастические данные/материалы/material_mimeticheskii_polisplav.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21112" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21114" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21113" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21115" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21114" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21116" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21115" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21117" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21116" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e21118" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21117" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t1000.md">
+    <edge id="e21119" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21118" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21120" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21119" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
+    <edge id="e21121" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21120" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21122" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21121" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_core.md">
+    <edge id="e21123" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21122" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21124" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">id/stem</data>
       <data key="e1">true</data>
     </edge>
-    <edge id="e21123" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_defense_grid.md">
+    <edge id="e21125" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">true</data>
+    </edge>
+    <edge id="e21126" source="фантастические данные/произведения/work_053.md" target="фантастические данные/модели/fk.md">
+      <data key="e0">id/stem</data>
+      <data key="e1">false</data>
+    </edge>
+    <edge id="e21127" source="фантастические данные/произведения/work_053.md" target="фантастические данные/модели/fk.md">
+      <data key="e0">md-ссылка</data>
+      <data key="e1">false</data>
+    </edge>
+    <edge id="e21128" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_bomber.md">
+      <data key="e0">id/stem</data>
+      <data key="e1">false</data>
+    </edge>
+    <edge id="e21129" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_bomber.md">
+      <data key="e0">md-ссылка</data>
+      <data key="e1">false</data>
     </edge>
-    <edge id="e21124" source="фантастические данные/произведения/work_053.md" target="фантастические данные/модели/fk.md">
+    <edge id="e21130" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21125" source="фантастические данные/произведения/work_053.md" target="фантастические данные/модели/fk.md">
+    <edge id="e21131" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21126" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_bomber.md">
+    <edge id="e21132" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21127" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_bomber.md">
+    <edge id="e21133" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21128" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_carrier.md">
+    <edge id="e21134" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/g22.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21129" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_carrier.md">
+    <edge id="e21135" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/g22.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21130" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_hover.md">
+    <edge id="e21136" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk003.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21131" source="фантастические данные/произведения/work_054.md" target="фантастические данные/модели/fk_hover.md">
+    <edge id="e21137" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk003.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21132" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/g22.md">
+    <edge id="e21138" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_ball.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21133" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/g22.md">
+    <edge id="e21139" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_ball.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21134" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk003.md">
+    <edge id="e21140" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_crawler.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21135" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk003.md">
+    <edge id="e21141" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_crawler.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21136" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_ball.md">
+    <edge id="e21142" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_heat_ray.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21137" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_ball.md">
+    <edge id="e21143" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_heat_ray.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21138" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_crawler.md">
+    <edge id="e21144" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hovercraft.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21139" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_crawler.md">
+    <edge id="e21145" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hovercraft.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21140" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_heat_ray.md">
+    <edge id="e21146" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hydrofoil.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21141" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_heat_ray.md">
+    <edge id="e21147" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hydrofoil.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21142" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hovercraft.md">
+    <edge id="e21148" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_jet.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21143" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hovercraft.md">
+    <edge id="e21149" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_jet.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21144" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hydrofoil.md">
+    <edge id="e21150" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_mini_walker.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21145" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_hydrofoil.md">
+    <edge id="e21151" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_mini_walker.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21146" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_jet.md">
+    <edge id="e21152" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_satellite.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21147" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_jet.md">
+    <edge id="e21153" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_satellite.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21148" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_mini_walker.md">
+    <edge id="e21154" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_walker.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21149" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_mini_walker.md">
+    <edge id="e21155" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_walker.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21150" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_satellite.md">
+    <edge id="e21156" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/mhk_drone.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21151" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_satellite.md">
+    <edge id="e21157" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/mhk_drone.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21152" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_walker.md">
+    <edge id="e21158" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/rv12_dart.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21153" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/hk_walker.md">
+    <edge id="e21159" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/rv12_dart.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21154" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/mhk_drone.md">
+    <edge id="e21160" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/sea_scorpion.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21155" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/mhk_drone.md">
+    <edge id="e21161" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/sea_scorpion.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21156" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/rv12_dart.md">
+    <edge id="e21162" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t000.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21157" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/rv12_dart.md">
+    <edge id="e21163" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t000.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21158" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/sea_scorpion.md">
+    <edge id="e21164" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t799.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21159" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/sea_scorpion.md">
+    <edge id="e21165" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t799.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21160" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t000.md">
+    <edge id="e21166" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/tq7.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21161" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t000.md">
+    <edge id="e21167" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/tq7.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21162" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t799.md">
+    <edge id="e21168" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t835.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21163" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/t799.md">
+    <edge id="e21169" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t835.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21164" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/tq7.md">
+    <edge id="e21170" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t882.md">
       <data key="e0">id/stem</data>
       <data key="e1">false</data>
     </edge>
-    <edge id="e21165" source="фантастические данные/произведения/work_055.md" target="фантастические данные/модели/tq7.md">
+    <edge id="e21171" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t882.md">
       <data key="e0">md-ссылка</data>
       <data key="e1">false</data>
     </edge>
