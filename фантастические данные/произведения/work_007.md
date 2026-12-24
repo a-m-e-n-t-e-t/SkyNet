@@ -7,7 +7,7 @@ id: SkyNet-Work-007
 режиссёр_или_автор: "Josh Friedman"
 каноничность: canon
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Cameron", "SkyNet-T1001", "SkyNet-T20", "SkyNet-T888"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-Cameron", "SkyNet-JohnHenry", "SkyNet-T1001", "SkyNet-T20", "SkyNet-T888"]
 материалы_в_произведении: ["material_mimeticheskii_polisplav", "material_gipersplav"]
 
 метаданные:
