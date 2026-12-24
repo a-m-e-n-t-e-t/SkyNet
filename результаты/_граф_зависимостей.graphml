@@ -18,7 +18,7 @@
     <data key="g1">21688</data>
     <data key="g2">2209</data>
     <data key="g3">2276</data>
-    <data key="g4">2812</data>
+    <data key="g4">2867</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -16408,7 +16408,7 @@
     <node id="фантастические данные/модели/t800.md">
       <data key="n0">SkyNet-T800</data>
       <data key="n1">фантастические данные/модели</data>
-      <data key="n2">2026-12-10</data>
+      <data key="n2">2026-12-24</data>
     </node>
     <node id="фантастические данные/модели/t808.md">
       <data key="n0">SkyNet-T808</data>
@@ -16443,7 +16443,7 @@
     <node id="фантастические данные/модели/t900.md">
       <data key="n0">SkyNet-T900</data>
       <data key="n1">фантастические данные/модели</data>
-      <data key="n2">2026-12-15</data>
+      <data key="n2">2026-12-24</data>
     </node>
     <node id="фантастические данные/модели/t950.md">
       <data key="n0">SkyNet-T950</data>
@@ -96789,19 +96789,19 @@
     </edge>
     <edge id="e20008" source="результаты/модели/t800/доработанная ии реализация/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20009" source="результаты/модели/t800/доработанная ии реализация/часть_t800_cpu/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20010" source="результаты/модели/t800/доработанная ии реализация/часть_t800_антенна/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20011" source="результаты/модели/t800/доработанная ии реализация/часть_t800_аудио_сенсор/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20012" source="результаты/модели/t800/доработанная ии реализация/часть_t800_гиро_навигация/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96809,7 +96809,7 @@
     </edge>
     <edge id="e20013" source="результаты/модели/t800/доработанная ии реализация/часть_t800_гиро_навигация/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20014" source="результаты/модели/t800/доработанная ии реализация/часть_t800_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
@@ -96817,7 +96817,7 @@
     </edge>
     <edge id="e20015" source="результаты/модели/t800/доработанная ии реализация/часть_t800_нога_левая/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20016" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/_index.md" target="реальные данные/материалы/ingaassb.md">
       <data key="e0">используемый материал</data>
@@ -96833,7 +96833,7 @@
     </edge>
     <edge id="e20019" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20020" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_бронеплита/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -96841,7 +96841,7 @@
     </edge>
     <edge id="e20021" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_бронеплита/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20022" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_линзовый_блок/_index.md" target="реальные данные/технологии/cmp.md">
       <data key="e0">используемая технология</data>
@@ -96849,7 +96849,7 @@
     </edge>
     <edge id="e20023" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_линзовый_блок/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20024" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_матрица/_index.md" target="реальные данные/технологии/ion_implantation_si.md">
       <data key="e0">используемая технология</data>
@@ -96857,7 +96857,7 @@
     </edge>
     <edge id="e20025" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_матрица/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20026" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_платформа/_index.md" target="реальные данные/технологии/smd_montazh_oplavleniem.md">
       <data key="e0">используемая технология</data>
@@ -96865,7 +96865,7 @@
     </edge>
     <edge id="e20027" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_платформа/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20028" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_фотоприемник_ик/_index.md" target="реальные данные/материалы/ingaassb.md">
       <data key="e0">используемый материал</data>
@@ -96877,7 +96877,7 @@
     </edge>
     <edge id="e20030" source="результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_фотоприемник_ик/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20031" source="результаты/модели/t800/доработанная ии реализация/часть_t800_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
@@ -96885,11 +96885,11 @@
     </edge>
     <edge id="e20032" source="результаты/модели/t800/доработанная ии реализация/часть_t800_рука_левая/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20033" source="результаты/модели/t800/доработанная ии реализация/часть_t800_ткань_кожа/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20034" source="результаты/модели/t800/доработанная ии реализация/часть_t800_топливная_ячейка_1/_index.md" target="реальные данные/материалы/7440-06-4.md">
       <data key="e0">используемый материал</data>
@@ -96897,7 +96897,7 @@
     </edge>
     <edge id="e20035" source="результаты/модели/t800/доработанная ии реализация/часть_t800_топливная_ячейка_1/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20036" source="результаты/модели/t800/доработанная ии реализация/часть_t800_эндоскелет_торс/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
@@ -96905,7 +96905,7 @@
     </edge>
     <edge id="e20037" source="результаты/модели/t800/доработанная ии реализация/часть_t800_эндоскелет_торс/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20038" source="результаты/модели/t800/реальная реализация/apa/_index.md" target="реальные данные/изделия/apa.md">
       <data key="e0">используемое</data>
@@ -96913,7 +96913,7 @@
     </edge>
     <edge id="e20039" source="результаты/модели/t800/реальная реализация/apa/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20040" source="результаты/модели/t800/реальная реализация/betavoltaiki/_index.md" target="реальные данные/изделия/betavoltaiki.md">
       <data key="e0">используемое</data>
@@ -96921,7 +96921,7 @@
     </edge>
     <edge id="e20041" source="результаты/модели/t800/реальная реализация/betavoltaiki/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20042" source="результаты/модели/t800/реальная реализация/bldc/_index.md" target="реальные данные/изделия/bldc.md">
       <data key="e0">используемое</data>
@@ -96929,7 +96929,7 @@
     </edge>
     <edge id="e20043" source="результаты/модели/t800/реальная реализация/bldc/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20044" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/изделия/brainchip_akida_2.md">
       <data key="e0">используемое</data>
@@ -96989,7 +96989,7 @@
     </edge>
     <edge id="e20058" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20059" source="результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/изделия/elektroflyuidnye_volokna_mit.md">
       <data key="e0">используемое</data>
@@ -96997,7 +96997,7 @@
     </edge>
     <edge id="e20060" source="результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20061" source="результаты/модели/t800/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="реальные данные/изделия/flat-face_couplings_iso_16028.md">
       <data key="e0">используемое</data>
@@ -97009,7 +97009,7 @@
     </edge>
     <edge id="e20063" source="результаты/модели/t800/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20064" source="результаты/модели/t800/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
@@ -97037,7 +97037,7 @@
     </edge>
     <edge id="e20070" source="результаты/модели/t800/реальная реализация/hasel/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20071" source="результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/изделия/kondensatory_keramicheskie.md">
       <data key="e0">используемое</data>
@@ -97061,7 +97061,7 @@
     </edge>
     <edge id="e20076" source="результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20077" source="результаты/модели/t800/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
@@ -97081,7 +97081,7 @@
     </edge>
     <edge id="e20081" source="результаты/модели/t800/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20082" source="результаты/модели/t800/реальная реализация/metalinza/_index.md" target="реальные данные/изделия/metalinza.md">
       <data key="e0">используемое</data>
@@ -97093,7 +97093,7 @@
     </edge>
     <edge id="e20084" source="результаты/модели/t800/реальная реализация/metalinza/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20085" source="результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md">
       <data key="e0">используемое</data>
@@ -97133,7 +97133,7 @@
     </edge>
     <edge id="e20094" source="результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20095" source="результаты/модели/t800/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/изделия/mwir_nbn_640.md">
       <data key="e0">используемое</data>
@@ -97145,7 +97145,7 @@
     </edge>
     <edge id="e20097" source="результаты/модели/t800/реальная реализация/mwir_nbn_640/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20098" source="результаты/модели/t800/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/изделия/nasa_asc-e_srsc.md">
       <data key="e0">используемое</data>
@@ -97185,7 +97185,7 @@
     </edge>
     <edge id="e20107" source="результаты/модели/t800/реальная реализация/nasa_asc-e_srsc/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20108" source="результаты/модели/t800/реальная реализация/povorotnoe_uplotnenie/_index.md" target="реальные данные/изделия/povorotnoe_uplotnenie.md">
       <data key="e0">используемое</data>
@@ -97201,7 +97201,7 @@
     </edge>
     <edge id="e20111" source="результаты/модели/t800/реальная реализация/povorotnoe_uplotnenie/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20112" source="результаты/модели/t800/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
@@ -97217,7 +97217,7 @@
     </edge>
     <edge id="e20115" source="результаты/модели/t800/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20116" source="результаты/модели/t800/реальная реализация/razryvnye_mufty_iso_16028/_index.md" target="реальные данные/изделия/razryvnye_mufty_iso_16028.md">
       <data key="e0">используемое</data>
@@ -97237,7 +97237,7 @@
     </edge>
     <edge id="e20120" source="результаты/модели/t800/реальная реализация/razryvnye_mufty_iso_16028/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20121" source="результаты/модели/t800/реальная реализация/sic_mosfet/_index.md" target="реальные данные/изделия/sic_mosfet.md">
       <data key="e0">используемое</data>
@@ -97273,7 +97273,7 @@
     </edge>
     <edge id="e20129" source="результаты/модели/t800/реальная реализация/sic_mosfet/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20130" source="результаты/модели/t800/реальная реализация/stm32/_index.md" target="реальные данные/изделия/stm32.md">
       <data key="e0">используемое</data>
@@ -97281,7 +97281,7 @@
     </edge>
     <edge id="e20131" source="результаты/модели/t800/реальная реализация/stm32/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20132" source="результаты/модели/t800/реальная реализация/stm32_2/_index.md" target="реальные данные/изделия/stm32.md">
       <data key="e0">используемое</data>
@@ -97289,7 +97289,7 @@
     </edge>
     <edge id="e20133" source="результаты/модели/t800/реальная реализация/stm32_2/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20134" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
@@ -97309,7 +97309,7 @@
     </edge>
     <edge id="e20138" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20139" source="результаты/модели/t800/реальная реализация/svintsovo-kislotnye_akb/_index.md" target="реальные данные/изделия/svintsovo-kislotnye_akb.md">
       <data key="e0">используемое</data>
@@ -97317,7 +97317,7 @@
     </edge>
     <edge id="e20140" source="результаты/модели/t800/реальная реализация/svintsovo-kislotnye_akb/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20141" source="результаты/модели/t800/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/изделия/titanovyi_obshivochyi_list_5mm.md">
       <data key="e0">используемое</data>
@@ -97329,7 +97329,7 @@
     </edge>
     <edge id="e20143" source="результаты/модели/t800/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20144" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
@@ -97349,7 +97349,7 @@
     </edge>
     <edge id="e20148" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20149" source="результаты/модели/t800/реальная реализация/usb-c/_index.md" target="реальные данные/изделия/usb-c.md">
       <data key="e0">используемое</data>
@@ -97357,7 +97357,7 @@
     </edge>
     <edge id="e20150" source="результаты/модели/t800/реальная реализация/usb-c/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20151" source="результаты/модели/t800/реальная реализация/vysokotemperaturnyi_sverhprovodyaschii_podshipnik/_index.md" target="реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md">
       <data key="e0">используемое</data>
@@ -97365,7 +97365,7 @@
     </edge>
     <edge id="e20152" source="результаты/модели/t800/реальная реализация/vysokotemperaturnyi_sverhprovodyaschii_podshipnik/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20153" source="результаты/модели/t850/доработанная ии реализация/_index.md" target="реальные данные/материалы/silicone-textile_composite.md">
       <data key="e0">используемый материал</data>
@@ -98393,7 +98393,7 @@
     </edge>
     <edge id="e20409" source="результаты/модели/t900/доработанная ии реализация/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20410" source="результаты/модели/t900/доработанная ии реализация/часть_t900_вычислительный_блок/_index.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">используемый материал</data>
@@ -98409,7 +98409,7 @@
     </edge>
     <edge id="e20413" source="результаты/модели/t900/доработанная ии реализация/часть_t900_вычислительный_блок/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20414" source="результаты/модели/t900/доработанная ии реализация/часть_t900_многослойная_броня/_index.md" target="реальные данные/материалы/12069-32-8.md">
       <data key="e0">используемый материал</data>
@@ -98429,7 +98429,7 @@
     </edge>
     <edge id="e20418" source="результаты/модели/t900/доработанная ии реализация/часть_t900_многослойная_броня/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20419" source="результаты/модели/t900/доработанная ии реализация/часть_t900_плазменный_модуль/_index.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">используемый материал</data>
@@ -98445,7 +98445,7 @@
     </edge>
     <edge id="e20422" source="результаты/модели/t900/доработанная ии реализация/часть_t900_плазменный_модуль/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20423" source="результаты/модели/t900/доработанная ии реализация/часть_t900_сенсорный_блок/_index.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">используемый материал</data>
@@ -98461,7 +98461,7 @@
     </edge>
     <edge id="e20426" source="результаты/модели/t900/доработанная ии реализация/часть_t900_сенсорный_блок/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20427" source="результаты/модели/t900/доработанная ии реализация/часть_t900_эндоскелет_с_приводами/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -98481,7 +98481,7 @@
     </edge>
     <edge id="e20431" source="результаты/модели/t900/доработанная ии реализация/часть_t900_эндоскелет_с_приводами/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20432" source="результаты/модели/t900/доработанная ии реализация/часть_t900_энергоблок/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -98501,7 +98501,7 @@
     </edge>
     <edge id="e20436" source="результаты/модели/t900/доработанная ии реализация/часть_t900_энергоблок/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20437" source="результаты/модели/t900/реальная реализация/ads-b_priemnik/_index.md" target="реальные данные/изделия/ads-b_priemnik.md">
       <data key="e0">используемое</data>
@@ -98589,7 +98589,7 @@
     </edge>
     <edge id="e20458" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20459" source="результаты/модели/t900/реальная реализация/coilgun_gr1_anvil/_index.md" target="реальные данные/изделия/coilgun_gr1_anvil.md">
       <data key="e0">используемое</data>
@@ -98741,7 +98741,7 @@
     </edge>
     <edge id="e20496" source="результаты/модели/t900/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20497" source="результаты/модели/t900/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/изделия/mwir_nbn_640.md">
       <data key="e0">используемое</data>
@@ -99021,7 +99021,7 @@
     </edge>
     <edge id="e20566" source="результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20567" source="результаты/модели/t950/доработанная ии реализация/_index.md" target="реальные данные/материалы/12069-32-8.md">
       <data key="e0">используемый материал</data>
@@ -103057,11 +103057,11 @@
     </edge>
     <edge id="e21575" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21576" source="фантастические данные/произведения/work_048.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21577" source="фантастические данные/произведения/work_049.md" target="фантастические данные/материалы/material_fazovaya_materia.md">
       <data key="e0">md-ссылка</data>
@@ -103285,11 +103285,11 @@
     </edge>
     <edge id="e21632" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21633" source="фантастические данные/произведения/work_051.md" target="фантастические данные/модели/t800.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21634" source="фантастические данные/произведения/work_052.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
