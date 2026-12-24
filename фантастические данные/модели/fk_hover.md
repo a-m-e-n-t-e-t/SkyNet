@@ -57,7 +57,18 @@ relations:
   variation_of: SkyNet-FK
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:
+  - izdelie_brainchip_akida_2
+  - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_reshetchatyi_karkas
+  - izdelie_ballisticheskaya_panel_uhmwpe
+  - izdelie_betavoltaiki
+  - izdelie_superkondensatory
+  - izdelie_iridium_sbd
+  - izdelie_ads-b_priemnik
+  - izdelie_bldc
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_fn_m249_para
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -132,8 +143,18 @@ FK Hover (ФК-ховер) — воздушный юнит Скайнет сер
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_brainchip_akida_2`](../../результаты/модели/fk_hover/реальная реализация/brainchip_akida_2/_index.md)
+  - [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/fk_hover/реальная реализация/tverdotelnyi_mmwave_radar/_index.md)
+  - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/fk_hover/реальная реализация/reshetchatyi_karkas/_index.md)
+  - [`izdelie_ballisticheskaya_panel_uhmwpe`](../../результаты/модели/fk_hover/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md)
+  - [`izdelie_betavoltaiki`](../../результаты/модели/fk_hover/реальная реализация/betavoltaiki/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/fk_hover/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_iridium_sbd`](../../результаты/модели/fk_hover/реальная реализация/iridium_sbd/_index.md)
+  - [`izdelie_ads-b_priemnik`](../../результаты/модели/fk_hover/реальная реализация/ads-b_priemnik/_index.md)
+  - [`izdelie_bldc`](../../результаты/модели/fk_hover/реальная реализация/bldc/_index.md)
+  - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/fk_hover/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
+  - [`izdelie_fn_m249_para`](../../результаты/модели/fk_hover/реальная реализация/fn_m249_para/_index.md)
 
 ## Уязвимости
 

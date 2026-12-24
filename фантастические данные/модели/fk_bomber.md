@@ -57,7 +57,18 @@ relations:
   variation_of: SkyNet-FK
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:
+  - izdelie_brainchip_akida_2
+  - izdelie_mwir_nbn_640
+  - izdelie_reshetchatyi_karkas
+  - izdelie_keramo_titanovaya_broneplita
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_superkondensatory
+  - izdelie_iridium_sbd
+  - izdelie_ads-b_priemnik
+  - izdelie_bldc
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_minigun_m134
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -132,8 +143,18 @@ FK Bomber (ФК-бомбардировщик) — большой авиацио�
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_brainchip_akida_2`](../../результаты/модели/fk_bomber/реальная реализация/brainchip_akida_2/_index.md)
+  - [`izdelie_mwir_nbn_640`](../../результаты/модели/fk_bomber/реальная реализация/mwir_nbn_640/_index.md)
+  - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/fk_bomber/реальная реализация/reshetchatyi_karkas/_index.md)
+  - [`izdelie_keramo_titanovaya_broneplita`](../../результаты/модели/fk_bomber/реальная реализация/keramo_titanovaya_broneplita/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/fk_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/fk_bomber/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_iridium_sbd`](../../результаты/модели/fk_bomber/реальная реализация/iridium_sbd/_index.md)
+  - [`izdelie_ads-b_priemnik`](../../результаты/модели/fk_bomber/реальная реализация/ads-b_priemnik/_index.md)
+  - [`izdelie_bldc`](../../результаты/модели/fk_bomber/реальная реализация/bldc/_index.md)
+  - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/fk_bomber/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
+  - [`izdelie_minigun_m134`](../../результаты/модели/fk_bomber/реальная реализация/minigun_m134/_index.md)
 
 ## Уязвимости
 
