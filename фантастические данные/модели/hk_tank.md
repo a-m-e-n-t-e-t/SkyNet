@@ -195,6 +195,8 @@ original_improved: canon
 
 HK-Tank — крупный гусеничный охотник-убийца; основной штурмовой юнит Скайнет в Будущем; вооружён 4 плазменными пушками + 2 спаренными; длина ~7м.
 
+Псевдонимы в расширенной вселенной: «Goliath» — обозначение HK-Tank в игровой дилогии The Terminator: Future Shock (1995) / SkyNET (1996) («the HK-Tank is referred to as the "Goliath"» — robots.fandom; «Goliath Hunter-Killer tanks (the huge robot tanks from the films)» — TVTropes; всего четыре Goliath во встречах обеих игр, первый — в конце уровня 7 — Terminator Wiki «Goliath»); «Grolo» — в одной из новеллизаций (обсуждение r/Terminator). Проверено 2026-12-24 (закрытие кандидата переноса `goliath_futureshock` — анализ/2026-12-22_дельты_ранних_репозиториев.md: сущность есть, псевдоним, не отдельная модель; «бипедальный ходок» архива T-проекта — галлюцинация, HK-Tank гусеничный).
+
 ## Источник канон
 
 - **Произведение:** T1 (1984), T2 (1991), T:S (2009)
