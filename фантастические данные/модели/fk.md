@@ -35,7 +35,7 @@ expected_subsystems: ["вычислительная", "энергетическ�
   сенсоры:
     - 'сенсорный состав юнита не детализирован в верифицированных сниппетах (канон сверен веб-поиском при создании карточки, 2026-12-24) — долг поиска'
   встроенное_оружие:
-    - FLK Cannon (Flyer Killer Cannon) — арсенал серии FK (диспозиция flk_cannon: учтён в карточке носителя; отдельная карточка оружия — долг поиска)
+    - 'FLK Cannon (Flyer Killer Cannon) — арсенал серии FK (диспозиция flk_cannon: учтён в карточке носителя; отдельная карточка оружия — долг поиска)'
   каркас:
     - летающая платформа FK (flying class of Terminator)
   вычислительная:
@@ -57,7 +57,18 @@ relations:
   variation_of: SkyNet-HKDrone   # «It is an upgraded version of...» — апгрейд дрона первого поколения (сниппет обрезан, полная фраза — долг проверки)
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:
+  - izdelie_brainchip_akida_2
+  - izdelie_aesa_radar
+  - izdelie_reshetchatyi_karkas
+  - izdelie_keramo_titanovaya_broneplita
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_superkondensatory
+  - izdelie_iridium_sbd
+  - izdelie_ads-b_priemnik
+  - izdelie_bldc
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_coilgun_gr1_anvil
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -132,8 +143,18 @@ FK «Flyer Killer» (Летающий убийца) — летающий Non-Hum
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+- Промышленные (`реализация_промышленная`):
+  - [`izdelie_brainchip_akida_2`](../../результаты/модели/fk/реальная реализация/brainchip_akida_2/_index.md)
+  - [`izdelie_aesa_radar`](../../результаты/модели/fk/реальная реализация/aesa_radar/_index.md)
+  - [`izdelie_reshetchatyi_karkas`](../../результаты/модели/fk/реальная реализация/reshetchatyi_karkas/_index.md)
+  - [`izdelie_keramo_titanovaya_broneplita`](../../результаты/модели/fk/реальная реализация/keramo_titanovaya_broneplita/_index.md)
+  - [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/fk/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md)
+  - [`izdelie_superkondensatory`](../../результаты/модели/fk/реальная реализация/superkondensatory/_index.md)
+  - [`izdelie_iridium_sbd`](../../результаты/модели/fk/реальная реализация/iridium_sbd/_index.md)
+  - [`izdelie_ads-b_priemnik`](../../результаты/модели/fk/реальная реализация/ads-b_priemnik/_index.md)
+  - [`izdelie_bldc`](../../результаты/модели/fk/реальная реализация/bldc/_index.md)
+  - [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/fk/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md)
+  - [`izdelie_coilgun_gr1_anvil`](../../результаты/модели/fk/реальная реализация/coilgun_gr1_anvil/_index.md)
 
 ## Уязвимости
 
