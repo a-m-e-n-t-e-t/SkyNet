@@ -7,7 +7,7 @@ id: SkyNet-Work-013
 режиссёр_или_автор: "S.M. Stirling"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-I950"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-I950", "SkyNet-T90"]
 
 метаданные:
   версия_схемы: 11.0

@@ -7,7 +7,7 @@ id: SkyNet-Work-056
 режиссёр_или_автор: "Precedence Entertainment"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-T835", "SkyNet-T882"]
+модели_в_произведении: ["SkyNet-T831", "SkyNet-T835", "SkyNet-T882"]
 материалы_в_произведении: []
 
 метаданные:
