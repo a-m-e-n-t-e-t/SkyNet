@@ -1,5 +1,5 @@
 ---
-id: material_kalrez-7090
+id: material_kalrez_7090
 cas: null   # не заполняется по причине: сшитый перфторэластомер (FFKM-компаунд 7090 DuPont) — сополимер с сшивкой, единого CAS-номера не имеет; номера мономерных звеньев — CAS мономеров, не материала
 названия: ['Kalrez 7090', 'Kalrez Spectrum 7090', 'FFKM 7090', 'Kalrez 7090 (DuPont)']   # торговая марка одного компаунда DuPont (TDS DuPont Kalrez 7090; Qnity Electronics «Kalrez Spectrum 7090»); НЕ заменители
 тип: материал
