@@ -3,9 +3,9 @@ id: tekhnologia_aktivnoe_shumopodavlenie
 тип: технология
 категория: обработка
 область_применения:
-прототип: null
   - акустическая_обработка
   - ANC_active_noise_cancellation
+прототип: null
 основные:
   температура_режима_C: 25
   давление_Pa: 100000
