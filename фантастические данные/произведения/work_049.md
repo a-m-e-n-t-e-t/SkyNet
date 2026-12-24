@@ -7,7 +7,7 @@ id: SkyNet-Work-049
 режиссёр_или_автор: "Plarium"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T800", "SkyNet-SD50", "SkyNet-SD60", "SkyNet-SD70", "SkyNet-SD80", "SkyNet-SD90", "SkyNet-SpiderTank", "SkyNet-NH101", "SkyNet-NH107", "SkyNet-NH201", "SkyNet-NH207", "SkyNet-NH301", "SkyNet-NHA10", "SkyNet-NHA17", "SkyNet-NHA20", "SkyNet-NHA27", "SkyNet-NHA30"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T800", "SkyNet-SD50", "SkyNet-SD60", "SkyNet-SD70", "SkyNet-SD80", "SkyNet-SD90", "SkyNet-SpiderTank", "SkyNet-NH101", "SkyNet-NH107", "SkyNet-NH201", "SkyNet-NH207", "SkyNet-NH301", "SkyNet-NHA10", "SkyNet-NHA17", "SkyNet-NHA20", "SkyNet-NHA27", "SkyNet-NHA30", "SkyNet-AFJ60", "SkyNet-AFJ70", "SkyNet-AFJ80", "SkyNet-AFJ90", "SkyNet-AFJ100", "SkyNet-LAV11", "SkyNet-LAV21", "SkyNet-LAV31", "SkyNet-LAV41", "SkyNet-LAV51"]
 материалы_в_произведении: ["material_gipersplav", "material_fazovaya_materia"]
 
 метаданные:
