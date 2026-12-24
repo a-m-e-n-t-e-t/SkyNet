@@ -348,8 +348,10 @@ for name in sorted((expected - {"README.md"}) & present):
         if "класс" in data:
             errors.append("шаблон_модели.md: поле «класс» должно быть удалено (дубль тип_модели, v3)")
         tm_line = next((ln for ln in lines if ln.strip().startswith("тип_модели:")), "")
-        for canon in ("стационарный", "гуманоидный", "воздушный", "наземный_гусеничный",
-                      "наземный_колёсный", "водный_надводный", "водный_подводный"):
+        # 2026-12-24 (С0 соизменение к партии J 496f029b1, issue №3375):
+        # жёсткий кортеж 7 типов заменён импортом TIPY_MODELEI — единый
+        # источник истины enum (konstanty.py), автосинхронизация с шаблоном
+        for canon in TIPY_MODELEI:
             if canon not in tm_line:
                 errors.append(f"шаблон_модели.md: в enum тип_модели нет «{canon}» (§11.0)")
         kat_line = next((ln for ln in lines if ln.strip().startswith("категория:")), "")
