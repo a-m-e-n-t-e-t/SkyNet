@@ -7,7 +7,7 @@ id: SkyNet-Work-050
 режиссёр_или_автор: "Universal Studios / James Cameron"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T70"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T70", "SkyNet-T1000000", "SkyNet-MiniHunter"]
 
 метаданные:
   версия_схемы: 11.0
