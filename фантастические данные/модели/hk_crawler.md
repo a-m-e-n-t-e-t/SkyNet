@@ -4,14 +4,15 @@ id: SkyNet-HKCrawler
 категория: наземный_HK
 тип_модели: наземный_шагающий   # жукоподобное лапное шасси («bug-like HK-Crawler» — рецензия Terminator Terror II); прецедент LAV (локустоподобное шасси → наземный_шагающий)
 источник_происхождения: настольная_ролевая_игра
-функции: ["разведка"]   # Series C Autonomous Scout — разведчик
+функции: ["разведка", "штурм"]   # Series C Autonomous Scout — разведчик; Silverfish: Scout Assault Drone — скрытное нападение с тараном и подрывом
 опорные_прототипы: [izdelie_chetyrehnogaya_roboplatforma_vision60]   # лапная робоплатформа — ближайший аналог жукоподобного шасси
 физика_канон:
   масса_kg: null
-  примечание: 'масса/габариты в источниках не фиксируются — null по алгоритму 04, этап 3; долг поиска'
+  габариты_mm: {l: 6000, w: null, h: 1000}   # Silverfish: «a meter tall, six-meter-long segmented attack-drone» (Terminator Wiki); ширина не фиксируется — не заполняется по причине: ширины в источниках сессии нет — долг поиска
+  примечание: 'масса не фиксируется — null по алгоритму 04, этап 3 (долг поиска); габариты — описание Silverfish (вырезанный контент T2)'
 канон_источник: 'Terminator RPG (2021, Nightfall Games)'
-# web_verification: terminator.fandom.com (страницы/реестры RPG, 2026-12-24): (Terminator Wiki, The Terminator RPG stat blocks; «bug-like HK-Crawler» — рецензия «Terminator Terror II» на книги RPG)
-произведения: ["work_055"]
+# web_verification: terminator.fandom.com (страницы/реестры RPG, 2026-12-24): (Terminator Wiki, The Terminator RPG stat blocks; «bug-like HK-Crawler» — рецензия «Terminator Terror II» на книги RPG); партия AK 2026-12-24: псевдоним Silverfish (Terminator Wiki «Silverfish»: Cyberdyne Systems Series C Segmented Autonomous Scout Assault Drone, also known as HK-Crawler or Silverfish)
+произведения: ["work_055", "work_010", "work_040", "work_046", "work_056"]   # RPG (стат-блоки) + Silverfish: новеллизация T2 (Frakes), аркада T2, Terminator: Resistance, CCG
 производитель: Скайнет
 подтип_модели: стандартный
 многослойная_броня:
@@ -31,13 +32,13 @@ id: SkyNet-HKCrawler
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "броня", "сенсоры", "встроенное_оружие", "приводная_система", "система_связи", "навигация", "система_питания", "система_передвижения"]
 канон_изделия:                # изделия канона — части модели на уровне устройств; канон сверен веб-поиском — см. «Источники» тела
   броня:
-    - 'тип брони по F74 (тип_модели наземный_шагающий) — названного устройства брони в верифицированных сниппетах нет — долг поиска'
+    - 'тип брони по F74 (тип_модели наземный_шагающий) — названного устройства брони в верифицированных сниппетах нет — долг поиска; Silverfish: малая высота корпуса (низкий профиль) — скрытность и частичная защита от огня'
   сенсоры:
-    - 'сенсорный состав юнита не детализирован в верифицированных сниппетах (канон сверен веб-поиском при создании карточки, 2026-12-24) — долг поиска'
+    - 'сенсорный состав юнита не детализирован в верифицированных сниппетах (канон сверен веб-поиском при создании карточки, 2026-12-24) — долг поиска; Silverfish: поиск командных постов человека (seeking human command posts)'
   встроенное_оружие:
-    - состав вооружения не детализирован в верифицированных сниппетах — долг поиска
+    - Silverfish: таран с подрывом (plow headlong into the target and explode); вооружение стат-блоков RPG не детализировано в верифицированных сниппетах — долг поиска
   каркас:
-    - жукоподобное лапное шасси HK-Crawler (Series C Autonomous Scout)
+    - жукоподобное сегментированное лапное шасси HK-Crawler (Series C Autonomous Scout; Silverfish: сегментированный атакующий дрон ~1 м высотой и ~6 м длиной)
   вычислительная:
     - 'автономный скаут-вычислитель; отдельное устройство не названо'
   энергетическая:
@@ -51,7 +52,7 @@ expected_subsystems: ["вычислительная", "энергетическ�
   система_питания:
     - 'см. энергетическая; отдельная ячейка не названа'
   система_передвижения:
-    - лапное передвижение (bug-like)
+    - лапное передвижение (bug-like); Silverfish: ползание по земле (slither along the ground)
 relations:
   successor_of: null
   variation_of: null
@@ -84,15 +85,24 @@ relations:
 
 ## Описание
 
-HK-Crawler (ФК-ползун) — разведывательная машина Скайнет серии HK из настольной ролевой игры Terminator RPG (2021, Nightfall
-Games; Kickstarter 2021, Core Rulebook — 2022): «HK-Crawler, Series C Autonomous Scout»
-(Terminator Wiki, The Terminator RPG stat blocks; «bug-like HK-Crawler» — рецензия «Terminator Terror II» на книги RPG). Разведчик (Autonomous Scout) серии C; в рецензии на книги RPG отнесён к «bug-like» машинам вместе с MHK-Drone.
+HK-Crawler (ФК-ползун; она же Silverfish — «Cyberdyne Systems Series C Segmented Autonomous Scout Assault Drone»)
+— разведывательно-штурмовая машина Скайнет серии HK из настольной ролевой игры
+Terminator RPG (2021, Nightfall Games; Kickstarter 2021, Core Rulebook — 2022): «HK-Crawler, Series C Autonomous Scout»
+(Terminator Wiki, The Terminator RPG stat blocks; «bug-like HK-Crawler» — рецензия «Terminator Terror II» на книги RPG).
+Разведчик (Autonomous Scout) серии C; в рецензии на книги RPG отнесён к «bug-like» машинам вместе с MHK-Drone.
 
-Перенос из ранних репозиториев: сущность была в аудите дельт (строка-кандидат без диспозиции); карточки в базе не было (партия O переноса; запись 3
-«проблемы/нерешенные проблемы.md»). Прямой доступ к Fandom-страницам из
-сандбокса заблокирован (HTTP 403) — верификация выполнена сниппетами
-web_search по страницам/реестрам Terminator Wiki; полный текст страниц —
-долг поиска.
+Псевдоним Silverfish (партия AK, 2026-12-24): страница вики «Silverfish» идентифицирует ту же сущность —
+«Cyberdyne Systems Series C Segmented Autonomous Scout Assault Drone, also known as HK-Crawler or Silverfish»:
+сегментированный атакующий дрон (~1 м высотой, ~6 м длиной), похожий на insect-серебрянку, ползёт по земле в поисках
+командных постов человека (низкий профиль — скрытность и частичная защита от огня), встретив цель — таранит её с подрывом.
+Генезис сущности — вырезанный контент вступительного боя фильма T2 (в финальный монтаж не вошёл); далее — новеллизация
+T2 (Frakes), комикс Nuclear Twilight (упоминания Suicide Mission/Dead Men Walking — не переносятся в произведения без
+разбора текста), CCG, аркада T2, Terminator: Resistance, T2 RPG Sourcebook (вне базы), Terminator 2D: No Fate (вне базы).
+
+Перенос из ранних репозиториев: сущность была в аудите дельт (строка-кандидат без диспозиции); карточки в базе не было
+(партия O переноса; запись 3 «проблемы/нерешенные проблемы.md»). Прямой доступ к Fandom-страницам из
+сандбокса заблокирован (HTTP 403) — верификация выполнена сниппетами web_search по страницам/реестрам Terminator Wiki;
+полный текст страниц — долг поиска.
 
 ## Технические характеристики
 
@@ -131,6 +141,10 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 ## Произведения, где появляется
 
 - 🎲 `work_055` — «Terminator RPG» (2021) → [work_055.md](../произведения/work_055.md)
+- 📖 `work_010` — «T2: Judgment Day (novelization)» (1991) → [work_010.md](../произведения/work_010.md) — Silverfish
+- 🕹 `work_040` — «Terminator 2: Judgment Day (arcade)» (1991) → [work_040.md](../произведения/work_040.md) — Silverfish
+- 🎮 `work_046` — «Terminator: Resistance» (2019) → [work_046.md](../произведения/work_046.md) — Silverfish
+- 🃏 `work_056` — «The Terminator Collectible Card Game» (2000) → [work_056.md](../произведения/work_056.md) — Silverfish
 
 ## Реализации
 
@@ -140,12 +154,14 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 ## Уязвимости
 
 Канонные уязвимости в источниках сессии не детализированы — заполнить при
-верификации описаний стат-блоков (долг поиска).
+верификации описаний стат-блоков (долг поиска). Silverfish: малая высота —
+сложность обнаружения, но частичная защита от огня (низкий профиль).
 
 ## Связи с другими моделями
 
 - Серия HK линии RPG: hk_ball, hk_hovercraft, hk_jet, hk_walker (партия O); «bug-like» группа: mhk_drone.
 - Соседний тип: hk_ball (сфера) — тот же реестр стат-блоков.
+- Соседние мины вики-реестра (каждая — своё произведение): Spider Mine (spider_mine.md, аркада Salvation), Seeker (seeker.md, The Terminator: 2029), Spider Bomb (spider_bomb.md, Genisys: Revolution), Orb (не верифицируется — долг поиска).
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
 
@@ -166,5 +182,6 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 - Terminator Wiki «The Terminator RPG stat blocks» — <https://terminator.fandom.com/wiki/The_Terminator_RPG_NPC_stat_blocks>
 - Рецензия «Terminator Terror II» (Reviews from R'lyeh) — новые машины книг RPG: «from the bug-like HK-Crawler, MHK-Drone, and HK-Jet to HK-Tank MK 2, HK-Walker...»
 - skynet_old, карточка hk-crawler.md (источник «Terminator RPG (2021, Nightfall Games)»; тонкий скелет — карточка верифицирована заново)
+- Terminator Wiki «Silverfish» (партия AK, 2026-12-24) — «Cyberdyne Systems Series C Segmented Autonomous Scout Assault Drone, also known as HK-Crawler or Silverfish»: сегментированный дрон ~1 м высотой/6 м длиной, ползает в поисках командных постов, таранит цель с подрывом; генезис — вырезанный контент T2; появления: новеллизация T2 (Frakes), CCG, аркада T2, Terminator: Resistance — <https://terminator.fandom.com/wiki/Silverfish> (проверено 2026-12-24)
 
 <!-- AI review: 2026-12-24 — партия O переноса серии RPG: карточка создана веб-верификацией (сниппеты web_search; Fandom-страницы из сандбокса недоступны — 403, полные тексты — долг); произведение work_055 создано этой же партией; структура — шаблон v11.0; физика — null с причиной -->

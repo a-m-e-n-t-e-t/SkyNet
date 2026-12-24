@@ -52,7 +52,7 @@ expected_subsystems: ["вычислительная", "энергетическ�
     - 'шагание паучьего облика (детализация ходовой части в источнике сессии отсутствует — долг поиска)'
 relations:
   successor_of: null
-  variation_of: null   # родственники-мины той же игры (Orb, Seeker, Silverfish, Spider Mine) — карточек нет, очередь зоны моделей
+  variation_of: null   # соседние мины вики-реестра (Orb, Seeker, Silverfish, Spider Mine) — НЕ одна серия и НЕ одна игра: каждая мина своего произведения (партия AK: привязка «той же игры Genisys: Revolution» была ошибкой); карточки — spider_mine.md, seeker.md, hk_crawler.md (Silverfish)
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная: []
@@ -81,7 +81,8 @@ Spider Bomb (паук-бомба, она же Spider-Bot) — малый нег�
 Terminator Genisys: Revolution (2015, Glu Games): внешне похож на паука, подходит к цели на близкое
 расстояние и самоподрывается («will approach and detonate itself in a close range with the target» —
 Terminator Wiki). Категории вики: Non-Humanoid Hunter Killer, Future weapons, Spiders, Skynet weaponry.
-Не путать с Spider Mine (отдельная мина той же линейки — очередь зоны моделей).
+Не путать с Spider Mine — соседней миной вики-реестра из аркадной игры Salvation (карточка spider_mine.md
+создана партией AK 2026-12-24; сущности разных произведений).
 
 Перенос из ранних репозиториев: сущность была в аудите дельт (tec158 — генезис архива ошибочно
 указывал «Terminator Salvation canon»; веб-верификация партии AC 2026-12-24 показала реальный источник
@@ -138,7 +139,7 @@ Terminator Wiki). Категории вики: Non-Humanoid Hunter Killer, Futur
 
 ## Связи с другими моделями
 
-- Линейка мин игры Genisys: Revolution (Orb, Seeker, Silverfish, Spider Mine) — карточек в базе нет, очередь зоны моделей.
+- Соседние мины вики-реестра — НЕ одна серия и НЕ одна игра (исправление партии AK 2026-12-24: прежняя привязка «линейка мин Genisys: Revolution» была ошибкой сессии — таблица мин на страницах вики — общий реестр, не галерея одной игры): Spider Mine (spider_mine.md — аркада Salvation 2010), Seeker (seeker.md — комикс The Terminator: 2029), Silverfish (псевдоним HK-Crawler — hk_crawler.md), Orb (не верифицируется — долг поиска).
 - «Паучья» ветка машин Скайнет в базе: Spider Tank (T-7T, Resistance — карточка t7t.md; spider_tank.md, work_049) — разные произведения, общий облик.
 
 ## Чек-лист (только неавтоматизируемое; остальное проверяет CI)
