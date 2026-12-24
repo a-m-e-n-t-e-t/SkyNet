@@ -7,7 +7,7 @@ id: SkyNet-Work-049
 режиссёр_или_автор: "Plarium"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T800"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T800", "SkyNet-SD50", "SkyNet-SD60", "SkyNet-SD70", "SkyNet-SD80", "SkyNet-SD90"]
 материалы_в_произведении: ["material_gipersplav", "material_fazovaya_materia"]
 
 метаданные:
