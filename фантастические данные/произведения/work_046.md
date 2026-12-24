@@ -7,7 +7,7 @@ id: SkyNet-Work-046
 режиссёр_или_автор: "Teyon"
 каноничность: apocrypha
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-MKNaval", "SkyNet-MKSub", "SkyNet-T100Wheeled", "SkyNet-T200", "SkyNet-T202", "SkyNet-T204", "SkyNet-T300", "SkyNet-T400", "SkyNet-T500", "SkyNet-T700", "SkyNet-T7T", "SkyNet-T900", "SkyNet-T950"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-MKNaval", "SkyNet-MKSub", "SkyNet-T100Wheeled", "SkyNet-T200", "SkyNet-T202", "SkyNet-T204", "SkyNet-T300", "SkyNet-T400", "SkyNet-T500", "SkyNet-T700", "SkyNet-T7T", "SkyNet-T808", "SkyNet-T900", "SkyNet-T950"]
 материалы_в_произведении: ["material_mimeticheskii_polisplav", "material_gipersplav"]
 
 метаданные:

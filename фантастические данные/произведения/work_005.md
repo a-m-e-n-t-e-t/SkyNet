@@ -7,7 +7,7 @@ id: SkyNet-Work-005
 режиссёр_или_автор: "Alan Taylor"
 каноничность: canon
 источник_вселенная: SkyNet
-модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000"]
+модели_в_произведении: ["SkyNet-Core", "SkyNet-DefenseGrid", "SkyNet-T3000", "SkyNet-T5000", "SkyNet-T720"]
 материалы_в_произведении: ["material_fazovaya_materia"]
 
 метаданные:
