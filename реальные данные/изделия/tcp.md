@@ -202,6 +202,8 @@ TCP-мышцы — скрученно-витые полимерные актуа
 - Park и др. 2017 (Smart Mater. Struct., IOP) — электроруправляемые TCP-актуаторы из поверхностно-модифицированных полиэфирных волокон (максимум линейной актуации до 8,9 %): https://iopscience.iop.org/article/10.1088/1361-665X/aa5323/ampdf (проверено 2026-12-23)
 - Witham 2018 (UNC) — TCP-мышцы как термически актуируемые искусственные мышцы (скрученный полимер при нагреве): https://cdr.lib.unc.edu/downloads/4j03d435n (проверено 2026-12-23)
 - Lai 2011 (Iowa State) — DEA для искусственных мышц (электрический принцип, конструкции с усилением): https://dr.lib.iastate.edu/server/api/core/bitstreams/02a9f87d-1ac8-4d3f-8dbb-2d32d23b8d5f/content (проверено 2026-12-23)
+- Wang et al. 2024 (International Journal of Mechanical Sciences) — The mechanics and physics of twisted and coiled polymer actuators (обзор TCPA: эластичные актуаторы, повторяющие структуру биологических мышц — спирально скрученные синтетические волокна; закрытие строки переноса comp097 «tcp_peek_eyes»: PEEK-волокно как материал TCPA источниками не подтверждается — обзоры описывают найлон-класс волокон; «глаза»-применение — research-stage) — https://www.sciencedirect.com/science/article/pii/S002074032400482X (проверено 2026-12-25)
+- Wu et al. 2022 (Materials, PMC9696038) — Design and Application of a Twisted and Coiled Polymer Driven Artificial Musculoskeletal Actuation Module (актуационные модули искусственных мышц на TCPA) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9696038 (проверено 2026-12-25)
 
 ## Декомпозиция
 

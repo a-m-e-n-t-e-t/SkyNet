@@ -202,6 +202,7 @@ graph TD
 - Nissipro (дистрибьютор Nason) — Nason L15 Series Compact Hydraulic Cylinder (1500 PSI): давление, типоряд bore 20–50 мм, материалы корпуса/штока/уплотнений — https://nissipro.com/producto/nason-l15-series-compact-hydraulic-cylinder-1500-psi
 - Nason Product Corp. — Small hydraulic cylinders for heavy-duty applications (1500–3000 psi, bore от 6,35 мм) — https://www.nasonptc.com/products/cylinders/hydraulic
 - 3Dfindit — Nason L15 Series (20mm to 50mm Bore, 1500 psi) — https://www.3dfindit.com/en/cad-bim-library/manufacturer/nason/cylinders/hydraulic-cylinders-compact-hydraulics
+- Parker Hannifin — HMI/HMD Compact Series cylinders to ISO 6020/2 + DIN 24554, рабочее давление до 210 бар (закрытие строки переноса comp071 «hydraulic_cylinder_aerial»: класс компактных цилиндров ISO 6020-2 — Parker промышленный; вариативность внутри класса компактных гидроцилиндров, отдельная карточка не создаётся) — https://www.parker.com/content/dam/Parker-com/Literature/Accumulator---Cooler-Division---Europe/catalogues/cylinder/hmi/HMI_1150-9-uk.pdf (проверено 2026-12-25)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
