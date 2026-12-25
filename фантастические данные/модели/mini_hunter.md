@@ -57,7 +57,18 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BL 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекер 0; 11 из 11 подсистем (набор по прецеденту mhk_drone — малый дрон)
+  - izdelie_ads-b_priemnik
+  - izdelie_ballisticheskaya_panel_uhmwpe
+  - izdelie_bldc
+  - izdelie_brainchip_akida_2
+  - izdelie_fn_m249_para
+  - izdelie_iridium_sbd
+  - izdelie_legkaya_rama_kvadrokoptera_f450
+  - izdelie_lidar_robosense_ac1
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
+  - izdelie_nasa_asc-e_srsc
+  - izdelie_superkondensatory
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -145,8 +156,20 @@ variant)» числилась в аудите дельт в разделе «С�
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BL 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекер 0; набор по прецеденту mhk_drone — малый дрон):
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/mini_hunter/реальная реализация/brainchip_akida_2/_index.md) — вычислительная
+- [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/mini_hunter/реальная реализация/nasa_asc-e_srsc/_index.md) — энергетическая
+- [`izdelie_legkaya_rama_kvadrokoptera_f450`](../../результаты/модели/mini_hunter/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md) — каркас
+- [`izdelie_ballisticheskaya_panel_uhmwpe`](../../результаты/модели/mini_hunter/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md) — броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/mini_hunter/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_fn_m249_para`](../../результаты/модели/mini_hunter/реальная реализация/fn_m249_para/_index.md) — встроенное_оружие
+- [`izdelie_bldc`](../../результаты/модели/mini_hunter/реальная реализация/bldc/_index.md) — приводная_система
+- [`izdelie_iridium_sbd`](../../результаты/модели/mini_hunter/реальная реализация/iridium_sbd/_index.md) — система_связи
+- [`izdelie_ads-b_priemnik`](../../результаты/модели/mini_hunter/реальная реализация/ads-b_priemnik/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/mini_hunter/реальная реализация/superkondensatory/_index.md) — система_питания
+- [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/mini_hunter/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md) — система_передвижения
+
+Реализация ИИ (`реализация_ии`) — пуста; очередь С7 (конвейер 4.4, следующие сессии).
 
 ## Уязвимости
 
