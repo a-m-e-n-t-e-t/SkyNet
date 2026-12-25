@@ -108,7 +108,7 @@ cas: null   # LLZO-гранат; у допированных форм свои �
     url: 'https://public.websites.umich.edu/~djsiege/Energy_Storage_Lab/Publications_files/CM_LLZO.pdf + https://digitalcommons.mtu.edu/michigantech-p/7796'
     проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-12-13'
+  обновлено: '2026-12-25'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # li7la3zr2o12
@@ -172,6 +172,7 @@ Li₇La₃Zr₂O₁₂ (LLZO) — гранатовая литий-проводя
 - Xnergy — коммерческие Ta-LLZO пеллеты, ~2 мС/см при 27 °C: <https://xnergy.us/product/llzo-garnet-oxide-solid-state-electrolyte> (проверено 2026-11-06)
 - J.F. Nonemacher et al., «Fracture toughness of single grains and polycrystalline LLZO», J. Eur. Ceram. Soc. 2020: <https://juser.fz-juelich.de/record/875304/files/Nonemacher%20J%20Eu%20Ceram%20Soc%202020.pdf> (проверено 2026-11-06)
 - K. Touidjine et al., «The impact of lithium carbonate on tape cast LLZO» 2024 — Li₂CO₃ интерфаза: <https://research.utwente.nl/files/471510587/1-s2.0-S2405829724003143-main.pdf> (проверено 2026-11-06)
+- Композиты LLZO с MXene (исследовательский класс, карточка-композит не создаётся — серийной связки нет): Pham T.T.N. et al., «Recent advances in Ti₃C₂Tx-based electrolytes for battery» (RSC 2025) — Ti₃C₂Tx-электролиты, вкл. LLZO-композиты: <https://pubs.rsc.org/na/article/8/4/1162/1248890/Recent-advances-in-Ti3C2Tx-based-electrolytes-for>; «Synergistic effect of Ti₃C₂Tx MXene/PAN nanofiber and LLZTO particles on high-performance PEO-based solid electrolyte» — синергия ионной проводимости в PEO-электролите с LLZTO-частицами и MXene/PAN-нановолокном: <https://www.semanticscholar.org/paper/3d202c564ea38edbd65cd053224c4495f29e7cb1> (проверено 2026-12-25) — закрывает долг поиска «связка MXene+LLZO» (строка mat020 дельт: компоненты — ti3c2tx и li7la3zr2o12 — уже в базе)
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Химический состав

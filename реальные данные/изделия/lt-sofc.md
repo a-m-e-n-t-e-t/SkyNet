@@ -145,7 +145,7 @@ scaling_type: количественный
   источник:
     тип: 'user_input'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-25'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Изделие: LT-SOFC
@@ -207,6 +207,7 @@ F15d: Σ генераторов внутри = анод 100 Вт + катод 10
 
 - LT-SOFC (500–650 °C) с тонкими электролитами.
 - Планарные микротубулярные варианты.
+- Топливная гибкость SteelCell: природный газ, метанол, аммиак — топливо реформируется водород и лёгкие молекулы тепло-интегрированными реформерами (Ceres).
 
 ## Аналоги и заменители
 
@@ -219,6 +220,7 @@ F15d: Σ генераторов внутри = анод 100 Вт + катод 10
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 - Elcogen elcoCell (SOFC = электрохимическая генерация электричества + тепла; анод NiO/YSZ, электролит YSZ, катод LSC; η стека до 75% LHV): https://elcogen.com/product/elcocell (обращение 2026-11-07)
 - Ceres Power SteelCell (LT-SOFC, окно эксплуатации 450–630 °C) — ceres-endura brochure / Wikipedia Solid oxide fuel cell (обращение 2026-11-07)
+- Ceres Power — топливная гибкость SteelCell (fuel flexible: natural gas, methanol, ammonia and other reformed fuels; аммиак — тепло-интегрированными реформерами): https://www.ceres.tech/products-and-applications/products/cell и https://www.ceres.tech/newsroom/news-and-insights/how-ceres-sofc-can-provide-fuel-flexibility-and-value (проверено 2026-12-25) — закрывает долг поиска «Ceres-бренд/NH3» (строка tec009 дельт ранних репозиториев)
 
 ## Декомпозиция
 

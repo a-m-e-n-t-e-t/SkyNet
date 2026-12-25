@@ -143,7 +143,7 @@ scaling_type: количественный
       https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-25'
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -186,6 +186,7 @@ scaling_type: количественный
 
 - Мышцы МакКиббена разных диаметров и длин (плетение 3D).
 - Материалы камеры (латекс/нейлон) и оплетки.
+- Привод рабочего тела: гидравлический (данная карточка) и пневматический — серийные пневматические мышцы МакКиббена (Festo Fluidic Muscle DMSP/MAS; тонкие McKibben-мышцы s-muscle Co) — класс закрыт настоящей карточкой, отдельная карточка пневмо-варианта не заводится.
 
 ## Аналоги и заменители
 
@@ -199,6 +200,7 @@ scaling_type: количественный
 - ScienceDirect — McKibben PAM (bladder + braided sheath) — https://www.sciencedirect.com/topics/engineering/pneumatic-artificial-muscle
 - Chou & Hannaford 1996 — Measurement and Modeling of McKibben PAM (IEEE) — https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf
 - ASME — McKibben Actuators With Helical Inextensibility — https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
+- Festo Fluidic Muscle DMSP/MAS и s-muscle Co — серийные пневматические реализации мышц МакКиббена (сверка LT-PAM, ScienceDirect 2026: «Festo Fluidic Muscle DMSP/MAS and s-muscle Co., Ltd. thin McKibben muscles»): https://www.sciencedirect.com/science/article/pii/S2468067226000842 (проверено 2026-12-25) — закрывает долг поиска «пневматический вариант» (строки tec076/comp061 дельт ранних репозиториев)
 
 ## Декомпозиция
 

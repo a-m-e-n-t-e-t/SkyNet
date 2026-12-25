@@ -185,7 +185,7 @@ scaling_type: количественный
       https://www.energy.gov/ne/articles/powering-curiosity-multi-mission-radioisotope-thermoelectric-generators
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-08'
+  обновлено: '2026-12-25'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -258,6 +258,7 @@ MMRTG — Multi-Mission RTG (NASA/Teledyne: 8 модулей GPHS, термоп�
 
 - Lynceans — MMRTG против ASRG (4× мощности на единицу PuO2, КПД конверсии ~26 %, 1,2 кг PuO2): https://lynceans.org/tag/mmrtg/ (проверено 2026-12-23)
 - NASA GRC — RPS Orbital RTG (MMRTG ~110 Вт; next-gen 9–15 % КПД): https://www1.grc.nasa.gov/wp-content/uploads/RPS-Orbital-Radioisotope-Thermoelectric-Generator-Next-Gen-RTG.pdf (проверено 2026-12-23)
+- L3Harris — Next Gen RTG (Next-Generation RTG NASA для дальнего космоса: 250 Вт надёжной мощности на десятилетия, повышенные плотность мощности и ресурс против наследуемых систем; CDR пройден 2026-04-02): https://www.l3harris.com/newsroom/editorial/2026/05/getting-space-nuclear-power-game-next-generation-technology (проверено 2026-12-25) — закрывает долг поиска «NextGen-версия L3Harris» (строки tec269/comp183 дельт ранних репозиториев: сущность реальна, в разработке; серийных данных BOM нет — класс покрыт карточками MMRTG/ASRG)
 
 ## Декомпозиция
 
