@@ -57,7 +57,17 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BE 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 10 карточек, 10 из 11 подсистем
+  - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_reshetchatyi_karkas
+  - izdelie_lidar_robosense_ac1
+  - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_kanalnoventilyatornaya_platforma_thawk
+  - izdelie_hasel
+  - izdelie_xbee_s2c
+  - izdelie_ublox_neo-m9n
+  - izdelie_superkondensatory
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -70,7 +80,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/HK-Jet
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-HKJet
@@ -134,8 +144,20 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BE 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекера 0):
+
+- [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/hk_jet/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md) — вычислительная
+- [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md) — энергетическая
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_jet/реальная реализация/reshetchatyi_karkas/_index.md) — каркас, броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/hk_jet/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/hk_jet/реальная реализация/tverdotelnyi_mmwave_radar/_index.md) — сенсоры
+- [`izdelie_kanalnoventilyatornaya_platforma_thawk`](../../результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md) — система_передвижения
+- [`izdelie_hasel`](../../результаты/модели/hk_jet/реальная реализация/hasel/_index.md) — приводная_система
+- [`izdelie_xbee_s2c`](../../результаты/модели/hk_jet/реальная реализация/xbee_s2c/_index.md) — система_связи
+- [`izdelie_ublox_neo-m9n`](../../результаты/модели/hk_jet/реальная реализация/ublox_neo-m9n/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md) — система_питания
+
+Покрытие: 10 из 11 подсистем (≈91 %); не покрыта `встроенное_оружие` — состав вооружения в каноне не детализирован (долг поиска); сверхзвуковой режим опорной платформой не покрывается (V/STOL — покрыт, сверхзвук — долг). ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
 
 ## Уязвимости
 
