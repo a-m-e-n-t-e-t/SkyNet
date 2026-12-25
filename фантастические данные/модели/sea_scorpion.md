@@ -57,7 +57,18 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BX 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекер 0; 11 из 11 подсистем
+  - izdelie_brainchip_akida_2
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_reshetchatyi_karkas
+  - izdelie_ballisticheskaya_panel_uhmwpe
+  - izdelie_lidar_robosense_ac1
+  - izdelie_fn_m249_para
+  - izdelie_bldc
+  - izdelie_iridium_sbd
+  - izdelie_ublox_neo-m9n
+  - izdelie_superkondensatory
+  - izdelie_vodometnyi_dvizhitel_castoldi_td490hct
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -134,8 +145,23 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BX 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекер 0; набор — по прецеденту mhk_drone — воздушный / hk_hydrofoil — водный):
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md) — вычислительная
+- [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md) — энергетическая
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/sea_scorpion/реальная реализация/reshetchatyi_karkas/_index.md) — каркас
+- [`izdelie_ballisticheskaya_panel_uhmwpe`](../../результаты/модели/sea_scorpion/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md) — броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_fn_m249_para`](../../результаты/модели/sea_scorpion/реальная реализация/fn_m249_para/_index.md) — встроенное_оружие
+- [`izdelie_bldc`](../../результаты/модели/sea_scorpion/реальная реализация/bldc/_index.md) — приводная_система
+- [`izdelie_iridium_sbd`](../../результаты/модели/sea_scorpion/реальная реализация/iridium_sbd/_index.md) — система_связи
+- [`izdelie_ublox_neo-m9n`](../../результаты/модели/sea_scorpion/реальная реализация/ublox_neo-m9n/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md) — система_питания
+- [`izdelie_vodometnyi_dvizhitel_castoldi_td490hct`](../../результаты/модели/sea_scorpion/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md) — система_передвижения
+
+Покрытие: 11 из 11 подсистем (100 %).
+
+Реализация ИИ (`реализация_ии`) — пуста; очередь С7 (конвейер 4.4, следующие сессии).
+
 
 ## Уязвимости
 
