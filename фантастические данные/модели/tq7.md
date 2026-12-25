@@ -57,7 +57,18 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BZ 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекер 0; 11 из 11 подсистем
+  - izdelie_brainchip_akida_2
+  - izdelie_nasa_asc-e_srsc
+  - izdelie_legkii_bpla_planer_raven
+  - izdelie_ballisticheskaya_panel_uhmwpe
+  - izdelie_lidar_robosense_ac1
+  - izdelie_fn_m249_para
+  - izdelie_bldc
+  - izdelie_iridium_sbd
+  - izdelie_ads-b_priemnik
+  - izdelie_superkondensatory
+  - izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -134,8 +145,22 @@ web_search по страницам/реестрам Terminator Wiki; полны�
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BZ 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекер 0; набор — по прецеденту rv12_dart/sd50 (воздушный: планер Raven — опорный прототип; движитель — наклонный электроротор U15II) + пулемёт (вооружение БПЛА канона — прецедент rv12_dart)):
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md) — вычислительная
+- [`izdelie_nasa_asc-e_srsc`](../../результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md) — энергетическая
+- [`izdelie_legkii_bpla_planer_raven`](../../результаты/модели/tq7/реальная реализация/legkii_bpla_planer_raven/_index.md) — каркас
+- [`izdelie_ballisticheskaya_panel_uhmwpe`](../../результаты/модели/tq7/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md) — броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/tq7/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_fn_m249_para`](../../результаты/модели/tq7/реальная реализация/fn_m249_para/_index.md) — встроенное_оружие
+- [`izdelie_bldc`](../../результаты/модели/tq7/реальная реализация/bldc/_index.md) — приводная_система
+- [`izdelie_iridium_sbd`](../../результаты/модели/tq7/реальная реализация/iridium_sbd/_index.md) — система_связи
+- [`izdelie_ads-b_priemnik`](../../результаты/модели/tq7/реальная реализация/ads-b_priemnik/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/tq7/реальная реализация/superkondensatory/_index.md) — система_питания
+- [`izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii`](../../результаты/модели/tq7/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md) — система_передвижения
+
+Покрытие: 11 из 11 подсистем (100 %).
+
+Реализация ИИ (`реализация_ии`) — пуста; очередь С7 (конвейер 4.4, следующие сессии).
 
 ## Уязвимости
 
