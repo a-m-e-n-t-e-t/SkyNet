@@ -57,7 +57,19 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BE 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 11 из 11 подсистем
+  - izdelie_brainchip_akida_2
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_reshetchatyi_karkas
+  - izdelie_ballisticheskaya_panel_uhmwpe
+  - izdelie_lidar_robosense_ac1
+  - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_fn_m249_para
+  - izdelie_hasel
+  - izdelie_iridium_sbd
+  - izdelie_ublox_neo-m9n
+  - izdelie_superkondensatory
+  - izdelie_chetyrehnogaya_roboplatforma_vision60
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -134,8 +146,23 @@ Spider Tank/NH — партией J, NHA — партией K; T-8xx — в оч
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BE 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекера 0):
+
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md) — вычислительная
+- [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md) — энергетическая
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md) — каркас
+- [`izdelie_ballisticheskaya_panel_uhmwpe`](../../результаты/модели/lav11/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md) — броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md) — сенсоры
+- [`izdelie_fn_m249_para`](../../результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md) — встроенное_оружие
+- [`izdelie_hasel`](../../результаты/модели/lav11/реальная реализация/hasel/_index.md) — приводная_система
+- [`izdelie_iridium_sbd`](../../результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md) — система_связи
+- [`izdelie_ublox_neo-m9n`](../../результаты/модели/lav11/реальная реализация/ublox_neo-m9n/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/lav11/реальная реализация/superkondensatory/_index.md) — система_питания
+- [`izdelie_chetyrehnogaya_roboplatforma_vision60`](../../результаты/модели/lav11/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md) — система_передвижения
+
+Покрытие: 11 из 11 подсистем (100 %) — 12 карточек-копий (сенсоры — две карточки: лидар + ммрадар, класс сенсорного комплекса юнита по прецеденту hk_crawler). Состав вооружения и брони в каноне не детализированы (долги поиска) — закрыты по функции аналогами базы (fn_m249_para, ballisticheskaya_panel_uhmwpe, прецедент afj60). Прыжковое передвижение (locust-like) — ближайший наземный носитель: четырёхногая платформа Vision 60 (ходьба/бег; прыжковый режим — честная пометка: отдельного прыжкового робота в базе нет, долг поиска класса; платформа — опорный прототип по функции наземного перемещения). ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
+
 
 ## Уязвимости
 
