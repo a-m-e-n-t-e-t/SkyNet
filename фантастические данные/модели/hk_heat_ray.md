@@ -35,7 +35,7 @@ expected_subsystems: ["вычислительная", "энергетическ�
   сенсоры:
     - 'сенсорный состав юнита не детализирован в верифицированных сниппетах (канон сверен веб-поиском при создании карточки, 2026-12-24) — долг поиска'
   встроенное_оружие:
-    - тепловая пушка (heat ray): прожигает туннели в подземные базы Сопротивления — «HK-Heat Ray is used to tunnel into underground Resistance bases to capture, rather than kill» (Mission Report 001)
+    - 'тепловая пушка (heat ray): прожигает туннели в подземные базы Сопротивления — «HK-Heat Ray is used to tunnel into underground Resistance bases to capture, rather than kill» (Mission Report 001)'
   каркас:
     - тяжёлый наземный корпус с тепловой пушкой
   вычислительная:
@@ -70,7 +70,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/HK-Heat_Ray
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-HKHeatRay

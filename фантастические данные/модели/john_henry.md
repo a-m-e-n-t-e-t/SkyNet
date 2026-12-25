@@ -39,7 +39,7 @@ expected_subsystems: ["вычислительная", "энергетическ�
   вычислительная:
     - серверные мейнфреймы Zeira Corporation (ядро Project Babylon в серверных; связь по оптоволокну — «server rooms with mainframes and fiber optics»)
     - вторая версия «The Turk» — программная основа ИИ («built with the second Turk as its basis» — вики The Turk/John Henry)
-    - процессоры эндоскелета T-888 Кромарти (поздний этап: голос и физическое тело — «utilized Cromartie's endoskeleton and processors»)
+    - 'процессоры эндоскелета T-888 Кромарти (поздний этап: голос и физическое тело — «utilized Cromartie''s endoskeleton and processors»)'
   система_связи:
     - подключение к интернету (контроль систем Zeira Corp; связь символами, позднее фразами)
   сенсоры:
@@ -68,7 +68,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/John_Henry
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-JohnHenry

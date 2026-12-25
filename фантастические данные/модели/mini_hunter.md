@@ -31,7 +31,7 @@ id: SkyNet-MiniHunter
 expected_subsystems: ["вычислительная", "энергетическая", "каркас", "броня", "сенсоры", "приводная_система", "система_связи", "навигация", "система_питания", "система_передвижения", "встроенное_оружие"]
 канон_изделия:                # изделия канона — части модели на уровне устройств; канон сверен веб-поиском — см. «Источники» тела
   каркас:
-    - малый летающий дрон («Mini Hunter» в списке вариантов HK-Aerial — Terminator Wiki; развёртывается из HK-Aerial: «A HK-Aerial is capable of storing several Mini Hunters as seen in T2 3-D»)
+    - 'малый летающий дрон («Mini Hunter» в списке вариантов HK-Aerial — Terminator Wiki; развёртывается из HK-Aerial: «A HK-Aerial is capable of storing several Mini Hunters as seen in T2 3-D»)'
   встроенное_оружие:
     - единичное вооружение («Mini Hunters are armed with a single...» — разбор кадров T2 3-D; тип оружия — долг поиска)
   сенсоры:
@@ -70,7 +70,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/HK-Aerial
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-MiniHunter
