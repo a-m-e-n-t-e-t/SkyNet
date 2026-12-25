@@ -157,7 +157,7 @@ scaling_type: количественный
   - материал: neopren
     роль: обрабатываемый
 - часть: часть_griffon_8000td_vspomogatelnye_sistemy
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -241,7 +241,7 @@ graph TD
 - [`tokarnaya_obrabotka_chpu`](../технологии/tokarnaya_obrabotka_chpu.md) — часть: grebnye_vinty (механообработка лопастей и ступиц)
 - [`termosvarka_plenok`](../технологии/termosvarka_plenok.md) — часть: yubka (сварка секций тканевой юбки)
 - [`vulkanizatsiya`](../технологии/vulkanizatsiya.md) — часть: yubka (покрытие ткани)
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md) — часть: vspomogatelnye_sistemy (рамы и монтажные узлы)
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md) — часть: vspomogatelnye_sistemy (рамы и монтажные узлы)
 
 ## Используемые материалы
 

@@ -5,7 +5,7 @@ id: izdelie_active_denial_system
 реализует_канонное_изделие: "тепловая пушка (heat ray): прожигает туннели в подземные базы Сопротивления — «HK-Heat Ray is used to tunnel into underground Resistance bases to capture, rather than kill» (Mission Report 001)"
 используемые_изделия: [izdelie_active_denial_system]
 используемые_технологии:
-- frezernanie_chpu
+- frezervanie_chpu
 - namotka_obmotki
 - tokarnaya_obrabotka_chpu
 используемые_материалы:
@@ -63,7 +63,7 @@ id: izdelie_active_denial_system
 - `izdelie_active_denial_system` → [active_denial_system](../../../../../реальные данные/изделия/active_denial_system.md)
 
 **Технологии:**
-- [`frezernanie_chpu`](../../../../../реальные данные/технологии/frezernanie_chpu.md)
+- [`frezervanie_chpu`](../../../../../реальные данные/технологии/frezervanie_chpu.md)
 - [`namotka_obmotki`](../../../../../реальные данные/технологии/namotka_obmotki.md)
 - [`tokarnaya_obrabotka_chpu`](../../../../../реальные данные/технологии/tokarnaya_obrabotka_chpu.md)
 

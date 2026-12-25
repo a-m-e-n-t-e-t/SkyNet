@@ -5,7 +5,7 @@ id: izdelie_griffon_8000td
 реализует_канонное_изделие: "амфибийный корпус на воздушной подушке (Series H Autonomous Ground Effect Vehicle); движение на воздушной подушке (над водой/сушей; амфибия)"
 используемые_изделия: [izdelie_griffon_8000td]
 используемые_технологии:
-- frezernanie_chpu
+- frezervanie_chpu
 - lbw
 - lite_pod_davleniem
 - termosvarka_plenok
@@ -70,7 +70,7 @@ id: izdelie_griffon_8000td
 - `izdelie_griffon_8000td` → [griffon_8000td](../../../../../реальные данные/изделия/griffon_8000td.md)
 
 **Технологии:**
-- [`frezernanie_chpu`](../../../../../реальные данные/технологии/frezernanie_chpu.md)
+- [`frezervanie_chpu`](../../../../../реальные данные/технологии/frezervanie_chpu.md)
 - [`lbw`](../../../../../реальные данные/технологии/lbw.md)
 - [`lite_pod_davleniem`](../../../../../реальные данные/технологии/lite_pod_davleniem.md)
 - [`termosvarka_plenok`](../../../../../реальные данные/технологии/termosvarka_plenok.md)

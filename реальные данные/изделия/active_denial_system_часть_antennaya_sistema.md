@@ -49,7 +49,7 @@ scaling_type: количественный
 источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
 - часть: часть_active_denial_system_antennaya_sistema
-  технология: frezernanie_chpu
+  технология: frezervanie_chpu
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: al_6061-t6
@@ -97,7 +97,7 @@ scaling_type: количественный
 
 ## Используемые технологии
 
-- [`frezernanie_chpu`](../технологии/frezernanie_chpu.md)
+- [`frezervanie_chpu`](../технологии/frezervanie_chpu.md)
 
 ## Источники
 
