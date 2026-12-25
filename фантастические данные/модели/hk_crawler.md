@@ -58,7 +58,17 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия AV 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 10 из 11 подсистем
+  - izdelie_brainchip_akida_2
+  - izdelie_tverdooksidnyi_toplivnyi_element
+  - izdelie_reshetchatyi_karkas
+  - izdelie_lidar_robosense_ac1
+  - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_hasel
+  - izdelie_xbee_s2c
+  - izdelie_ublox_neo-m9n
+  - izdelie_superkondensatory
+  - izdelie_chetyrehnogaya_roboplatforma_vision60
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -71,7 +81,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/The_Terminator_RPG_NPC_stat_blocks
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-HKCrawler
@@ -148,8 +158,20 @@ T2 (Frakes), комикс Nuclear Twilight (упоминания Suicide Mission
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия AV 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекера 0):
+
+- [`izdelie_brainchip_akida_2`](../../результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md) — вычислительная
+- [`izdelie_tverdooksidnyi_toplivnyi_element`](../../результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md) — энергетическая
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_crawler/реальная реализация/reshetchatyi_karkas/_index.md) — каркас, броня
+- [`izdelie_lidar_robosense_ac1`](../../результаты/модели/hk_crawler/реальная реализация/lidar_robosense_ac1/_index.md) — сенсоры
+- [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/hk_crawler/реальная реализация/tverdotelnyi_mmwave_radar/_index.md) — сенсоры
+- [`izdelie_hasel`](../../результаты/модели/hk_crawler/реальная реализация/hasel/_index.md) — приводная_система
+- [`izdelie_xbee_s2c`](../../результаты/модели/hk_crawler/реальная реализация/xbee_s2c/_index.md) — система_связи
+- [`izdelie_ublox_neo-m9n`](../../результаты/модели/hk_crawler/реальная реализация/ublox_neo-m9n/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md) — система_питания
+- [`izdelie_chetyrehnogaya_roboplatforma_vision60`](../../результаты/модели/hk_crawler/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md) — система_передвижения
+
+Покрытие: 10 из 11 подсистем (≈91 %); не покрыта `встроенное_оружие` (таран с подрывом Silverfish — реального аналога в базе нет; конвейер 4.4: непокрываемое по физике — честные «Ограничения» карточек, не фантастические кандидаты). ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
 
 ## Уязвимости
 
