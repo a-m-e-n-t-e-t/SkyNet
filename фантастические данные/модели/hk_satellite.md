@@ -57,7 +57,16 @@ relations:
   variation_of: null   # связь с «Skynet Satellite» (орбитальная платформа, куда Скайнет загружает себя — Core Rulebook) — долг поиска
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:   # партия BG 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 9 карточек, 9 из 11 подсистем
+  - izdelie_radiatsionno-stoikii_neiromorfnyi_tmr
+  - izdelie_asrg
+  - izdelie_reshetchatyi_karkas
+  - izdelie_flir_boson_640
+  - izdelie_tverdotelnyi_mmwave_radar
+  - izdelie_hasel
+  - izdelie_iridium_9602
+  - izdelie_ublox_neo-m9n
+  - izdelie_superkondensatory
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -70,7 +79,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Category:The_Terminator_RPG/Machines
     дата: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-25'
 ---
 
 # SkyNet-HKSatellite
@@ -134,8 +143,19 @@ web_search; полные тексты страниц — долг поиска.
 
 ## Реализации
 
-Реализаций пока нет (реализация_промышленная пуста) — модель встала в очередь С6
-(сборка реализаций по подсистемам; конвейер мастер-цикла/следующие сессии).
+Промышленные (`реализация_промышленная`) — партия BG 2026-12-25 (С6, конвейер 4.4 этап 4 «сначала база»: копии изделий базы, ведомость реализаций Трекера 0):
+
+- [`izdelie_radiatsionno-stoikii_neiromorfnyi_tmr`](../../результаты/модели/hk_satellite/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md) — вычислительная
+- [`izdelie_asrg`](../../результаты/модели/hk_satellite/реальная реализация/asrg/_index.md) — энергетическая
+- [`izdelie_reshetchatyi_karkas`](../../результаты/модели/hk_satellite/реальная реализация/reshetchatyi_karkas/_index.md) — каркас, броня
+- [`izdelie_flir_boson_640`](../../результаты/модели/hk_satellite/реальная реализация/flir_boson_640/_index.md) — сенсоры
+- [`izdelie_tverdotelnyi_mmwave_radar`](../../результаты/модели/hk_satellite/реальная реализация/tverdotelnyi_mmwave_radar/_index.md) — сенсоры
+- [`izdelie_hasel`](../../результаты/модели/hk_satellite/реальная реализация/hasel/_index.md) — приводная_система
+- [`izdelie_iridium_9602`](../../результаты/модели/hk_satellite/реальная реализация/iridium_9602/_index.md) — система_связи
+- [`izdelie_ublox_neo-m9n`](../../результаты/модели/hk_satellite/реальная реализация/ublox_neo-m9n/_index.md) — навигация
+- [`izdelie_superkondensatory`](../../результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md) — система_питания
+
+Покрытие: 9 из 11 подсистем (≈82 %); не покрыта `встроенное_оружие` (орбитальное вооружение платформы — состав в каноне не детализирован, долг поиска) и `система_передвижения` (двигатели коррекции орбиты — в базе нет аналога, канон сам помечает «долг»). ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
 
 ## Уязвимости
 
