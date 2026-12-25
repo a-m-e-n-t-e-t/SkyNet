@@ -180,6 +180,7 @@ from baza import Baza, read_fm  # noqa: E402 — единый скан базы 
 from konstanty import (  # noqa: E402 — каноническая карта зон и лимиты
     GITHUB_LIMIT,
     KATEGORII_TREBOVANII,
+    OPTSIIONALNYE_POLYA,
     PRICHINA_NEZAPOLNENIYA,
     SHABLONY_SOOTVETSTVIYA,
     STUB_STATUSES,
@@ -2542,7 +2543,10 @@ def diff_kartochki(b: Baza, root: pathlib.Path, cel: str) -> tuple[str, int]:
                 net_ucl.add("применения_структур")
 
     net_ob = sh["обязательные"] - karty_kl
-    lish = karty_kl - ozhidaemye
+    # директивные опц. поля (konstanty.OPTSIIONALNYE_POLYA — например
+    # проверка_на_галюцинации, директива 2026-12-14, алгоритм §4.13) —
+    # НЕ дрейф: вычитаются до сверки (С0 2026-12-25, инцидент BJ/BB)
+    lish = karty_kl - ozhidaemye - OPTSIIONALNYE_POLYA
     text = c.get("text") or c["path"].read_text(encoding="utf-8")
     net_razd, uslovnye_razd = net_razdely_kartochki(zona, sh, fm, text)
     meta = fm.get("метаданные")
@@ -2691,7 +2695,10 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
                 if len(bom_ssilki.get(stem, set())) >= 2:
                     net_ucl.add("применения_структур")
 
-        lish = karty_kl - ozhidaemye
+        lish = karty_kl - ozhidaemye - OPTSIIONALNYE_POLYA
+        # директивные опц. поля (konstanty.OPTSIIONALNYE_POLYA — например
+        # проверка_на_галюцинации, директива 2026-12-14, алгоритм §4.13)
+        # — НЕ дрейф: вычитаются до сверки (С0 2026-12-25, инцидент BJ/BB)
         # разделы тела (с условными исключениями) — ЕДИНОЕ место логики
         # net_razdely_kartochki (используется и master_cycle.py —
         # маршрутизация текстового долга §4 по зонам, директива
@@ -2811,7 +2818,10 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
             det.append(f"- **{zona}** ({s['вне_шаблона']} карточек): {spisok}")
     parts.append("Шаблон декларирует «опциональные поля не указываются вовсе» — "
                  "поля, которых нет в шаблоне зоны, это дрейф схемы (преимущественно "
-                 "v9-наследие до миграции на v10.1/v11). Для обёрток §12.7 "
+                 "v9-наследие до миграции на v10.1/v11); ИСКЛЮЧЕНИЕ — директивные "
+                 "опциональные поля (konstanty.py OPTSIIONALNYE_POLYA: проверка_на_"
+                 "галюцинации — директива 2026-12-14, алгоритм §4.13) — допустимы в "
+                 "карточках всех типов, дрейфом не считаются. Для обёрток §12.7 "
                  "(работа и и/) ожидаемое множество — объединение шаблона обёртки и "
                  "шаблона типа предка.\n")
     if det:
