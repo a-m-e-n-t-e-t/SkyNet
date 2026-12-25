@@ -55,7 +55,13 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная: []
+реализация_промышленная:
+  - izdelie_boston_dynamics_atlas          # каркас — гуманоидная платформа (партия С6, 2026-12-25)
+  - izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist   # приводная_система — магнитная мышца
+  - izdelie_flir_lepton_3_5                # сенсоры — микро-тепловизионный модуль
+  - izdelie_an_prc-117g                    # система_связи — военная радиостанция
+  - izdelie_gps_ins_an_vsn_8               # навигация — GPS/INS
+  - izdelie_brainchip_akida_2              # вычислительная — нейроморфный SoC
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
