@@ -211,7 +211,7 @@ scaling_type: количественный
     url: https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/; https://connecttech.com/ftp/pdf/nvidia_jetson_orin_datasheet.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-07'
+  обновлено: '2026-12-25'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -276,6 +276,7 @@ NVIDIA Jetson Orin Nano — модуль SoC+LPDDR5 на несущей плат
 - Сверка полноты состава (2026-12-07, пересверка по редакции 2026-12-06: материалы И технологии, от перечня источника): NVIDIA Jetson Orin NX/Nano Supported Components List (состав модуля — SoC + LPDDR5, eMMC, PMIC, модуль WiFi/BT, плата модуля; 260-контактный SO-DIMM-разъём SMT 9.2 мм, референсный радиатор с креплением) + Developer Kit Carrier Board Specification (модуль на несущей плате, коннектор SO-DIMM 1.27 мм, слоты M.2, DC-баррел) + ConnectTech Orin Nano datasheet (габариты модуля, питание): плата-модуль — SoC и LPDDR5 (Si), eMMC (Si/FR4), PMIC, WiFi/BT, многослойная FR4-плата с SMT-монтажом оплавлением, алюминиевый радиатор (фрезеровка ЧПУ), SO-DIMM-коннектор — 8 частей BOM подтверждены; упущенная по источнику запись технологии добавлена: smd_montazh_oplavleniem → часть_nvidia_jetson_orin_nano_pcb (SMT в списке компонентов SCL); упущенных материалов нет: https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl
 - Сверка полноты состава (2026-12-06): NVIDIA Jetson Orin Nano Series Modules Data Sheet (DS-11105: модуль — SoC (архитектура Ampere, 1024 CUDA-ядра, 6-ядерный ARM CPU) + 8 ГБ 128-bit LPDDR5 + бортовой PMIC) + Developer Kit Data Sheet (SparkFun CDN r2: модуль + плата-носитель + радиатор, M.2/WiFi-плата): модуль на несущей плате с БИС памяти, SoC и PMIC, плата-носитель с беспроводным модулем, алюминиевый радиатор — все 8 частей BOM (память: Si; хранилище: FR4; радиатор-корпус: Al 6061; PMIC: эпоксид; WiFi/BT: FR4; радиатор: Al 6063; PCB: FR4; корпус: Al 6061) подтверждены, упущенных материалов нет: https://static.generation-robots.com/media/jetson-orin-datasheet-nano-modules.pdf
 - AES Techno — Jetson carrier board design (SoC+LPDDR5 на модуле; питание/накопитель на несущей) — https://www.aestechno.com/en/jetson-carrier-board-design-orin-nx/
+- NVIDIA Jetson AGX Orin — старшая версия семейства Orin (до 275 TOPS INT8 sparse, питание 15–60 Вт, версии 64GB/32GB/Industrial; та же архитектура модуля SoC+LPDDR5 на несущей плате) — закрытие долга семейства tec071 партией AW (Orin AGX vs Nano — версии одного семейства, отдельная карточка не создаётся по прецеденту вариантности семейства) — https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin (обращение 2026-12-25)
 - ConnectTech — NVIDIA Jetson Orin Nano Series datasheet (SoC Orin, GPU Ampere) — https://connecttech.com/ftp/pdf/nvidia_jetson_orin_datasheet.pdf
 
 - NVIDIA — Jetson Orin NX/Nano Supported Components List (модуль SoC + LPDDR5 + PMIC; сверка альтернатив по данным карточек и их источников): https://developer.nvidia.com/downloads/jetson-orin-nx-jetson-orin-nano-series-scl (проверено 2026-12-23 — данные карточки)

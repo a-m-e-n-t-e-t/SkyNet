@@ -132,7 +132,7 @@ scaling_type: количественный
       https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-11-30
+  обновлено: 2026-12-25
 технологии_частей:
 - часть: часть_quantum_cascade_laser_qcl_lazernyy_chip
   технология: mbe_epitaksiya
@@ -269,6 +269,7 @@ DFB-лазер квантового каскада в герметичном к�
 ## Источники
 
 - Alpes Lasers — Packaging in HHL housing (44,5×31,7×19 мм, Peltier, NTC 10K4CG, М3) — https://www.alpeslasers.ch/encapsulation-in-hhl-housing
+- Alpes Lasers S.A. (St-Blaise, кантон Нойншатель, Швейцария) — серийный коммерческий производитель QCL/ICL: первая компания, выведшая QCL на рынок (первый CW-лазер 2001, первый широкополосный 2009; сооснователь Ж. Файст — соавтор патента QCL) — закрытие бренд-долга tec131 партией AW — https://www.alpeslasers.ch/about-us (обращение 2026-12-25)
 - Thorlabs — Quantum and Interband Cascade Lasers, DFB, HHL Package — https://www.thorlabs.com/quantum-and-interband-cascade-lasers-distributed-feedback-hhl-package
 - mirSense — Single mode DFB CW QCL (10–17 мкм) — https://mirsense.com/wp-content/uploads/2021/04/Unimir_QCL_10to17microns_DS.pdf
 - QCL in airborne atmospheric measurements: a review (Optica Express) — https://opg.optica.org/oe/fulltext.cfm?uri=oe-33-11-22745
