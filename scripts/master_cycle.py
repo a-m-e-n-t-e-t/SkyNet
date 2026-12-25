@@ -84,7 +84,6 @@ from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан б�
 from konstanty import (  # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
     KATEGORII_IZDELI,
-    OPTSIIONALNYE_POLYA,
     PRICHINA_NEZAPOLNENIYA,
     SHABLONY_SOOTVETSTVIYA,
 )
@@ -641,11 +640,7 @@ def sobrat_dannye(b: Baza) -> dict:
                     ozhidaemye |= set(razbor_tipa["ключи"])
                     vers_tipa = razbor_tipa["версия_схемы"]
         fm = c["fm"] or {}
-        # директивные опц. поля (konstanty.OPTSIIONALNYE_POLYA — например
-        # проверка_на_галюцинации, директива 2026-12-14, алгоритм §4.13)
-        # — НЕ дрейф: вычитаются до сверки (С0 2026-12-25, соизменено с
-        # issue_trackers.py build_7 и diff_kartochki — одно правило)
-        lish = set(map(str, fm.keys())) - ozhidaemye - OPTSIIONALNYE_POLYA
+        lish = set(map(str, fm.keys())) - ozhidaemye
         if lish:
             kartochek_vne[zona] = kartochek_vne.get(zona, 0) + 1
             for k in lish:
