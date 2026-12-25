@@ -57,7 +57,7 @@ relations:
   variation_of: SkyNet-SpiderTank   # Fandom-страница Spider Tank: «HK-Mini Walker, HK-Spider Tank or Spider Tank is a quadruped walker-style ground Non-Humanoid Hunter Killer unit» — альтернативные имена одной машины; отношение RPG-линии к фильму — долг поиска
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная:   # партия BF 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 10 карточек, 10 из 11 подсистем
+реализация_промышленная:   # партия BF 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 11 карточек, 11 из 11 — догрузка партией CB 2026-12-25 (встроенное_оружие)
   - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_reshetchatyi_karkas
@@ -68,6 +68,7 @@ relations:
   - izdelie_ublox_neo-m9n
   - izdelie_superkondensatory
   - izdelie_chetyrehnogaya_roboplatforma_vision60
+  - izdelie_fn_m249_para   # встроенное_оружие — партия CB 2026-12-25
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -156,8 +157,9 @@ web_search; полные тексты страниц — долг поиска.
 - [`izdelie_ublox_neo-m9n`](../../результаты/модели/hk_mini_walker/реальная реализация/ublox_neo-m9n/_index.md) — навигация
 - [`izdelie_superkondensatory`](../../результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md) — система_питания
 - [`izdelie_chetyrehnogaya_roboplatforma_vision60`](../../результаты/модели/hk_mini_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md) — система_передвижения
+- [`izdelie_fn_m249_para`](../../результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md) — встроенное_оружие
 
-Покрытие: 10 из 11 подсистем (≈91 %); не покрыта `встроенное_оружие` — состав вооружения в каноне не детализирован (долг поиска); лёгкий класс («mini») — количественная разница с опорной платформой, весовой класс — долг поиска. ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
+Покрытие: 11 из 11 подсистем (100 %) — партия CB 2026-12-25: `встроенное_оружие` закрыто пулемётом FN M249 Para — стандартный класс оружия боевой платформы (прецеденты rev6, rv12_dart); конкретная модель вооружения каноном не детализирована — долг поиска. ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
 
 ## Уязвимости
 
