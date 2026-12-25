@@ -58,7 +58,7 @@ relations:
   variation_of: null
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная:   # партия AV 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 10 из 11 подсистем
+реализация_промышленная:   # партия AV 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 11 из 11 — догрузка партией CC 2026-12-25 (встроенное_оружие) подсистем
   - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_reshetchatyi_karkas
@@ -69,6 +69,7 @@ relations:
   - izdelie_ublox_neo-m9n
   - izdelie_superkondensatory
   - izdelie_chetyrehnogaya_roboplatforma_vision60
+  - izdelie_m112_podryvnoi_zaryad   # встроенное_оружие — партия CC 2026-12-25
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -170,8 +171,9 @@ T2 (Frakes), комикс Nuclear Twilight (упоминания Suicide Mission
 - [`izdelie_ublox_neo-m9n`](../../результаты/модели/hk_crawler/реальная реализация/ublox_neo-m9n/_index.md) — навигация
 - [`izdelie_superkondensatory`](../../результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md) — система_питания
 - [`izdelie_chetyrehnogaya_roboplatforma_vision60`](../../результаты/модели/hk_crawler/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md) — система_передвижения
+- [`izdelie_m112_podryvnoi_zaryad`](../../результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md) — встроенное_оружие
 
-Покрытие: 10 из 11 подсистем (≈91 %); не покрыта `встроенное_оружие` (таран с подрывом Silverfish — реального аналога в базе нет; конвейер 4.4: непокрываемое по физике — честные «Ограничения» карточек, не фантастические кандидаты). ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
+Покрытие: 11 из 11 подсистем (100 %) — партия CC 2026-12-25: `встроенное_оружие` закрыто подрывным зарядом M112 (брикет C-4; материал c_4 и технология прессования созданы карточками партии по Wikipedia) — подрывная часть тарана Silverfish (таран — кинетика корпуса); вооружение стат-блоков RPG не детализировано — долг поиска. ИИ-улучшенных реализаций нет (`реализация_ии` пуста) — очередь С7.
 
 ## Уязвимости
 

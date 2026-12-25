@@ -57,7 +57,7 @@ relations:
   variation_of: null   # соседние мины вики-реестра (Orb, Seeker, Silverfish, Spider Mine) — НЕ одна серия и НЕ одна игра: каждая мина своего произведения (партия AK: привязка «той же игры Genisys: Revolution» была ошибкой); карточки — spider_mine.md, seeker.md, hk_crawler.md (Silverfish)
   hybrid_of: []
   paradigm_shift_from: null
-реализация_промышленная:   # партия BY 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекер 0; 10 из 11 подсистем
+реализация_промышленная:   # партия BY 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекер 0; 11 из 11 — догрузка партией CC 2026-12-25 (встроенное_оружие) подсистем
   - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_reshetchatyi_karkas
@@ -69,6 +69,7 @@ relations:
   - izdelie_ublox_neo-m9n
   - izdelie_superkondensatory
   - izdelie_chetyrehnogaya_roboplatforma_vision60
+  - izdelie_m112_podryvnoi_zaryad   # встроенное_оружие — партия CC 2026-12-25
 реализация_ии: []
 метаданные:
   версия_схемы: 11.0
@@ -154,8 +155,9 @@ Terminator Wiki). Категории вики: Non-Humanoid Hunter Killer, Futur
 - [`izdelie_ublox_neo-m9n`](../../результаты/модели/spider_bomb/реальная реализация/ublox_neo-m9n/_index.md) — навигация
 - [`izdelie_superkondensatory`](../../результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md) — система_питания
 - [`izdelie_chetyrehnogaya_roboplatforma_vision60`](../../результаты/модели/spider_bomb/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md) — система_передвижения
+- [`izdelie_m112_podryvnoi_zaryad`](../../результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md) — встроенное_оружие
 
-Покрытие: 10 из 11 подсистем (≈91 %); не покрыты: `встроенное_оружие` (устройства в верифицированных сниппетах не детализированы — долг поиска; непокрываемое по физике не закрывается фантастическими кандидатами — конвейер 4.4; изделия-аналога в базе нет — веб-поиск кандидатов — очередь следующих сессий).
+Покрытие: 11 из 11 подсистем (100 %) — партия CC 2026-12-25: `встроенное_оружие` закрыто подрывным зарядом M112 (брикет C-4; материал c_4 и технология прессования созданы карточками партии по Wikipedia) — стандартный класс боевого заряда самоуничтожения; мощность/масса заряда каноном не детализирована — долг поиска.
 
 Реализация ИИ (`реализация_ии`) — пуста; очередь С7 (конвейер 4.4, следующие сессии).
 
