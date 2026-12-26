@@ -189,6 +189,12 @@ ALIASES = {
     # будущие ссылки (прецеденты stainless_steel_316/anticorrosive_steel)
     "nerzhaveiushaia_stal_316": "ss_316l",    # нерж. 316 — та же субстанция, что 316L
     "lipf6": "lipf6_ec_dmc",                  # LiPF6 — электролит EC/DMC (карточка-стандарт Li-ion)
+    # партия CN-4 (issue №3375, 2026-12-26): стем оболочки Galinstan в материалах — имя
+    # ИЗДЕЛИЯ (izdelie_zhidkometallicheskaya_obolochka_galinstan), не вещества; материал
+    # домена — композит zhidkometallicheskii_elastomer (полнота состава карточки изделия:
+    # «состав и свойства — домен карточки материала zhidkometallicheskii_elastomer»);
+    # материал-заглушка удалена, прецедент liquid_metal_polyalloy
+    "zhidkometallicheskaya_obolochka_galinstan": "zhidkometallicheskii_elastomer",  # оболочка — композит жидкий металл+эластомер
 }
 
 # родительские ключи YAML, под которыми живут списки ссылок на материалы
