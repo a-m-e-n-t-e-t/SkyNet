@@ -18,7 +18,7 @@
     <data key="g1">28710</data>
     <data key="g2">3030</data>
     <data key="g3">2405</data>
-    <data key="g4">3115</data>
+    <data key="g4">3117</data>
     <data key="g5">423</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9308,7 +9308,7 @@
     <node id="реальные данные/материалы/ss490.md">
       <data key="n0">material_ss490</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/ss_316l.md">
       <data key="n0">material_ss_316l</data>
@@ -79630,7 +79630,7 @@
     </edge>
     <edge id="e14612" source="реальные данные/материалы/a572.md" target="реальные данные/материалы/ss490.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14613" source="реальные данные/материалы/a572.md" target="реальные данные/материалы/st52-3.md">
       <data key="e0">альтернатива</data>
@@ -83394,7 +83394,7 @@
     </edge>
     <edge id="e15553" source="реальные данные/материалы/sm490.md" target="реальные данные/материалы/ss490.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15554" source="реальные данные/материалы/sm490.md" target="реальные данные/материалы/st52-3.md">
       <data key="e0">альтернатива</data>
