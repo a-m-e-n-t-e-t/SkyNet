@@ -18,7 +18,7 @@
     <data key="g1">28127</data>
     <data key="g2">2982</data>
     <data key="g3">2360</data>
-    <data key="g4">2895</data>
+    <data key="g4">2908</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -20548,7 +20548,7 @@
     <node id="фантастические данные/модели/t882.md">
       <data key="n0">SkyNet-T882</data>
       <data key="n1">фантастические данные/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="фантастические данные/модели/t888.md">
       <data key="n0">SkyNet-T888</data>
@@ -126454,7 +126454,7 @@
     </edge>
     <edge id="e26393" source="результаты/модели/t882/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26394" source="результаты/модели/t882/реальная реализация/boston_dynamics_atlas/_index.md" target="реальные данные/изделия/boston_dynamics_atlas.md">
       <data key="e0">используемое</data>
@@ -126490,7 +126490,7 @@
     </edge>
     <edge id="e26402" source="результаты/модели/t882/реальная реализация/boston_dynamics_atlas/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26403" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/изделия/brainchip_akida_2.md">
       <data key="e0">используемое</data>
@@ -126550,7 +126550,7 @@
     </edge>
     <edge id="e26417" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26418" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
@@ -126582,7 +126582,7 @@
     </edge>
     <edge id="e26425" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26426" source="результаты/модели/t882/реальная реализация/iridium_sbd/_index.md" target="реальные данные/изделия/iridium_sbd.md">
       <data key="e0">используемое</data>
@@ -126606,7 +126606,7 @@
     </edge>
     <edge id="e26431" source="результаты/модели/t882/реальная реализация/iridium_sbd/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26432" source="результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
@@ -126662,7 +126662,7 @@
     </edge>
     <edge id="e26445" source="результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26446" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
@@ -126678,7 +126678,7 @@
     </edge>
     <edge id="e26449" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26450" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
@@ -126710,7 +126710,7 @@
     </edge>
     <edge id="e26457" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26458" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
@@ -126754,7 +126754,7 @@
     </edge>
     <edge id="e26468" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26469" source="результаты/модели/t882/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">используемое</data>
@@ -126798,7 +126798,7 @@
     </edge>
     <edge id="e26479" source="результаты/модели/t882/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26480" source="результаты/модели/t882/реальная реализация/ublox_neo-m9n/_index.md" target="реальные данные/изделия/ublox_neo-m9n.md">
       <data key="e0">используемое</data>
@@ -126830,7 +126830,7 @@
     </edge>
     <edge id="e26487" source="результаты/модели/t882/реальная реализация/ublox_neo-m9n/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26488" source="результаты/модели/t888/реальная реализация/ads-b_priemnik/_index.md" target="реальные данные/изделия/ads-b_priemnik.md">
       <data key="e0">используемое</data>
@@ -133350,11 +133350,11 @@
     </edge>
     <edge id="e28117" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t882.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28118" source="фантастические данные/произведения/work_056.md" target="фантастические данные/модели/t882.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28119" source="фантастические данные/произведения/work_057.md" target="фантастические данные/модели/spider_bomb.md">
       <data key="e0">id/stem</data>
