@@ -16,7 +16,7 @@ id: часть_virusnye_vektory_genomnaya_upakovka
   форма: геномная нуклеиновая кислота
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: nukleinovye_kisloty-nezapolnen
+    вариант_id: nukleinovye_kisloty-molekuljarnyi_kristall
     обоснование_выбора: 'геномный груз: терапевтический ген/cDNA, shRNA, CRISPR/Cas9 (данные заглушки; ssDNA у AAV, РНК у лентивирусов — карточка-заглушка nukleinovye_kisloty, заполнение — Б2)'
     источник_обоснования: web_search
 scaling_type: количественный

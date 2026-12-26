@@ -32,7 +32,7 @@ id: izdelie_virusnye_vektory
   форма: белковая капсида/конверт
   доля_массы: 0.6
   оптимальная_структура:
-    вариант_id: belkovyi_kapsid-nezapolnen
+    вариант_id: belkovyi_kapsid-molekuljarnyi_kristall
     обоснование_выбора: 'капсида AAV-VP/адено-гексон-класс или конверт с гликопротеинами (лентивирусы; карточка-заглушка belkovyi_kapsid, заполнение — Б2)'
     источник_обоснования: web_search
 - часть: часть_virusnye_vektory_genomnaya_upakovka
@@ -40,7 +40,7 @@ id: izdelie_virusnye_vektory
   форма: геномная нуклеиновая кислота
   доля_массы: 0.4
   оптимальная_структура:
-    вариант_id: nukleinovye_kisloty-nezapolnen
+    вариант_id: nukleinovye_kisloty-molekuljarnyi_kristall
     обоснование_выбора: 'геномный груз: cDNA/shRNA/CRISPR-Cas9 (данные заглушки; ssDNA AAV/РНК лентивирусов; карточка-заглушка nukleinovye_kisloty, заполнение — Б2)'
     источник_обоснования: web_search
 наследуемые_материалы:

@@ -16,7 +16,7 @@ id: часть_virusnye_vektory_belkovaya_kapsida
   форма: белковая капсида/конверт
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: belkovyi_kapsid-nezapolnen
+    вариант_id: belkovyi_kapsid-molekuljarnyi_kristall
     обоснование_выбора: 'капсида (AAV-VP/адено-гексон-класс) или липидный конверт с гликопротеинами (лентивирусы; карточка-заглушка belkovyi_kapsid, заполнение — Б2)'
     источник_обоснования: web_search
 scaling_type: количественный

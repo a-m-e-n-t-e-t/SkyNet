@@ -16,7 +16,7 @@ id: часть_ekzosomnye_nano_poverhnostnye_belki
   форма: белковая корона поверхности
   доля_массы: 1.0
   оптимальная_структура:
-    вариант_id: membrannye_belki-nezapolnen
+    вариант_id: membrannye_belki-kompozitsionnyi
     обоснование_выбора: 'поверхностные мембранные белки и коронный слой (тетраспанины CD63/CD81-класс маркёров; карточка-заглушка membrannye_belki, заполнение — Б2)'
     источник_обоснования: web_search
 scaling_type: количественный
