@@ -254,6 +254,14 @@ graph TD
 
 Топливо — бензин (EPA-сертификат), для дизеля/керосина — сверять совместимость. Материалы крышки/штуцера/заборной трубки/узлов gauge производителем не публикуются — в BOM типовые оценки класса с пометками (прецедент M112/fn_m249).
 
+## Варианты реализации
+
+Линейка переносных топливных баков Attwood EPA/CARB — единая многослойная конструкция HDPE/EVOH и фитинги 1/4 NPT у всего семейства:
+
+- объёмы 3 / 6 / 12 галлонов — модели 8803LP2 / 8803LPG2 / 8806LPG2 / 8812LPG2 (Wolf's Marine; размеры 3/6/12 — Boat Outfitters);
+- исполнения с механическим датчиком уровня и без него (optional gauge — руководство Attwood);
+- данная карточка — исполнение 12 галлонов с датчиком.
+
 ## Аналоги и заменители
 
 Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
@@ -269,6 +277,9 @@ graph TD
 - Zoro — «Attwood Portable Fuel Tank, Polyethylene, 12 gal, With Gauge, EPA/CARB» (материал — полиэтилен): https://www.zoro.com/attwood-portable-fuel-tank-polyethylene-12-gal-with-gauge-epacarb-compliant-red-gasoline-8812lpg2/i/G210002167 (проверено 2026-12-26)
 - American Diving Supply — Attwood Portable Fuel Tank 12 Gallon w/Gauge (EPA Cap with automatic, high-flow vacuum valve; High-Contrast gage; UV-grade multi-layer; ABYC/NMMA): https://www.americandivingsupply.com/Attwood-Portable-Fuel-Tank-12-Gallon-w-Gauge-88-p/cwr-98378.htm (проверено 2026-12-26)
 - First Choice Marine — Attwood Fuel Tank Pickup Tube Replacement Guide (заборная трубка — заменяемая деталь): https://www.firstchoicemarine.com/blogs/ship-shape/attwood-fuel-tank-pickup-tube-replacement (проверено 2026-12-26)
+- Wolf's Marine — Attwood Fuel Tanks (линейка 8803LP2 / 8803LPG2 / 8806LPG2 / 8812LPG2; единая многослойная коэкструзия HDPE/EVOH всего семейства): https://www.wolfsmarine.com/attwood-fuel-tanks (проверено 2026-12-26)
+- Boat Outfitters — Portable Fuel Tank With Gauge (выбор 3 / 6 / 12 галлонов с датчиком, 1/4 NPT): https://www.boatoutfitters.com/portable-fuel-tank-with-gauge-1-4-npt-compatible (проверено 2026-12-26)
+- Attwood — руководство по переносным топливным бакам EPA Certified / CARB Approved (optional gauge, автоматический вакуумный клапан): https://maritimo.at/media/4e/c3/9e/1705845257/68794_Betriebsanleitung1.pdf (проверено 2026-12-26)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
@@ -281,3 +292,4 @@ graph TD
 - [x] Полнота состава — частичная сверка от перечня источника, честное «не_проверено» с причиной (правила_полноты_состава.md п. 4 раздела 4).
 
 <!-- AI review: 2026-12-26 — партия С5 (Трекер 2 «настоящие без декомпозиции», директива 2026-12-14): декомпозиция на 7 неделимых частей выполнена (веб-ресёрч: материал корпуса HDPE/EVOH верифицирован видео Attwood; крышка/штуцер/трубка/узлы gauge — типовые оценки с пометками); BOM, наследуемые_материалы, технологии_частей (2 новые заглушки технологий — очередь Б3), отбрасывание_при_интеграции, полнота_состава (частичная сверка) — см. коммит партии -->
+<!-- AI review: 2026-12-26 — партия С4 (Трекер 7 §4 «разделы тела», зона реальные данные/изделия): добавлен раздел «Варианты реализации» (линейка объёмов 3/6/12 галлонов — модели 8803LP2/8803LPG2/8806LPG2/8812LPG2, исполнение с датчиком/без — Wolf's Marine, Boat Outfitters, руководство Attwood) — см. коммит партии -->
