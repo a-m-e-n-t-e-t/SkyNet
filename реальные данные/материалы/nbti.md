@@ -20,7 +20,7 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
     размер_зерна_мкм: 'не заполняется по причине: в источниках сессии не зафиксирован — долг поиска'
     текстура: 'не заполняется по причине: в источниках сессии не зафиксирована — долг поиска'
   механические:
-    плотность_кг_м3: 5700   # Helerea Handbook «Materials for Electrical Engineering» (UnitBV): NbTi (45 % Nb / 55 % Ti) — 5.7 г/см³
+    плотность_кг_м3: 6000   # диапазон источников 5.6–6.0 г/см³: Helerea Handbook «Materials for Electrical Engineering» (UnitBV) — 5.7; USPAS/Davies «Material properties data for heat transfer modeling in superconducting magnets» (поисковый сниппет, помечено «~») — NbTi 6000 и 5600 кг/м³ [25] → наихудшее (макс) — правило наихудших значений 2026-12-20: 6000 кг/м³; проверено 2026-12-26
     предел_прочности_МПа: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска; механику определяет матрица (Cu/Al) и толщина филаментов'
     предел_текучести_МПа: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
     модуль_юна_ГПа: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
@@ -89,7 +89,7 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
     url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf'
     проверено: '2026-12-17'
   создано: '2026-12-16'
-  обновлено: '2026-12-19'
+  обновлено: '2026-12-26'
 ---
 
 # Nb-Ti — ниобий-титановый сверхпроводящий сплав
@@ -124,6 +124,8 @@ YBCO/REBCO (карточка 107539-20-8 + gdbco/ndbco/smbco — 77–93 К), BS
 
 ## Источники
 
+- [партия Б2/Трекер 1 «причины „нет данных“», 2026-12-26 — плотность, наихудший конец] USPAS/Fermilab — A. Davies «Material properties data for heat transfer modeling in superconducting magnets» (сниппет поисковой выдачи, помечено «~»): NbTi 6000 кг/м³ и 5600 кг/м³ [25] — диапазон; Helerea Handbook (UnitBV): 5.7 г/см³ → наихудшее (макс) по правилу наихудших значений 2026-12-20 — 6000: https://uspas.fnal.gov/materials/21onlineSBU/Background/Further%20reading%20-%20Cryogenic%20material%20properties.pdf (проверено 2026-12-26)
+
 - [верификация Б2, 2026-12-19 — вторые независимые источники] CERN-2004-006 (Devred 2004, «Practical Low-Temperature Superconductors for Electromagnets»): Tc0 = 9–9.2 К для рабочих составов NbTi — Tc 9.2 К подтверждён; CMS Collaboration (JINST, Purdue) — «NbTi superconductor critical temperature is Tc = 9.25 K at zero field»; refractorymetal.org Handbook — «Tc ≈ 9.2 K»: https://cds.cern.ch/record/796105/files/CERN-2004-006.pdf.pdf; https://www.physics.purdue.edu/~nneumeis/CMS_JINST.pdf (проверено 2026-12-19)
 - [верификация Б2, 2026-12-19] Helerea Handbook «Materials for Electrical Engineering» (UnitBV): NbTi (45 % Nb / 55 % Ti) — плотность 5.7 г/см³ (внесена в поле): https://webbut.unitbv.ro/Carti%20on-line/Inginerie%20electrica/Helerea_MEE-Handbook_2023.pdf (проверено 2026-12-19)
 
@@ -138,7 +140,7 @@ YBCO/REBCO (карточка 107539-20-8 + gdbco/ndbco/smbco — 77–93 К), BS
 - [x] класс: сплав (enum — буквально сплав).
 - [x] cas: null с честной причиной (сплав переменного состава, номера в источниках сессии нет — долг поиска).
 - [x] структурные_варианты: поли (провода, основной) + моно (справочно «нет»); ровно один «основной: да» (F5).
-- [x] свойства: числа только с источниками (Wikipedia/Nature/mriquestions); плотность/термика — честные долги поиска.
+- [x] свойства: числа только с источниками (Wikipedia/Nature/mriquestions); партия Б2 2026-12-26 — плотность 6000 (наихудший конец диапазона 5.6–6.0: Helerea 5.7, USPAS/Davies 6000/5600); термика/упругость сплава — честные долги поиска.
 - [x] химстойкость: оценки класса по компонентам (карточки 7440-03-1 Nb, 7440-32-6 Ti — помечено в каждом комментарии).
 - [x] альтернативы: зеркальный набор от YBCO (полный подбор, директива 2026-12-16).
 - [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: Tc 9.2 К — CERN-2004-006/CMS-Purdue/handbook, сверка сошлась; плотность 5.7 — Helerea Handbook).
