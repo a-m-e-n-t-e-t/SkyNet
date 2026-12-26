@@ -14,7 +14,7 @@
   <key id="e0" for="edge" attr.name="tip" attr.type="string"/>
   <key id="e1" for="edge" attr.name="ustarel" attr.type="boolean"/>
   <graph id="graf_zavisimostei" edgedefault="directed">
-    <data key="g0">4328</data>
+    <data key="g0">4329</data>
     <data key="g1">28227</data>
     <data key="g2">3006</data>
     <data key="g3">2362</data>
@@ -803,7 +803,7 @@
     <node id="реальные данные/изделия/bno085.md">
       <data key="n0">izdelie_bno085</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/bno085_часть_lga_podlozhka.md">
       <data key="n0">часть_bno085_lga_podlozhka</data>
@@ -1963,7 +1963,7 @@
     <node id="реальные данные/изделия/fn_f2000.md">
       <data key="n0">izdelie_fn_f2000</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/fn_f2000_часть_korpus_obolochka.md">
       <data key="n0">часть_fn_f2000_korpus_obolochka</data>
@@ -1988,7 +1988,7 @@
     <node id="реальные данные/изделия/fn_m249_para.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/fn_m249_para_часть_polimernye_detali.md">
       <data key="n0">часть_fn_m249_para_polimernye_detali</data>
@@ -2413,7 +2413,7 @@
     <node id="реальные данные/изделия/heartmate_3.md">
       <data key="n0">izdelie_heartmate_3</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/heartmate_3_часть_korpus_kamera_krovi.md">
       <data key="n0">часть_heartmate_3_korpus_kamera_krovi</data>
@@ -3058,7 +3058,7 @@
     <node id="реальные данные/изделия/layer_7t.md">
       <data key="n0">izdelie_layer_7t</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/layer_7t_часть_elektrodnyi_massiv.md">
       <data key="n0">часть_layer_7t_elektrodnyi_massiv</data>
@@ -3368,7 +3368,7 @@
     <node id="реальные данные/изделия/liftsystem.md">
       <data key="n0">izdelie_liftsystem</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/liftsystem_часть_lp_turbina_privoda.md">
       <data key="n0">часть_liftsystem_lp_turbina_privoda</data>
@@ -4103,7 +4103,7 @@
     <node id="реальные данные/изделия/mossberg_590.md">
       <data key="n0">izdelie_mossberg_590</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/mossberg_590_часть_lozhe_i_tsevie.md">
       <data key="n0">часть_mossberg_590_lozhe_i_tsevie</data>
@@ -4123,7 +4123,7 @@
     <node id="реальные данные/изделия/mpr121.md">
       <data key="n0">izdelie_mpr121</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/mpr121_часть_kristall_kontrollera.md">
       <data key="n0">часть_mpr121_kristall_kontrollera</data>
@@ -4248,7 +4248,7 @@
     <node id="реальные данные/изделия/mvad.md">
       <data key="n0">izdelie_mvad</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/mvad_часть_elektromagnity_i_elektronika.md">
       <data key="n0">часть_mvad_elektromagnity_i_elektronika</data>
@@ -4633,7 +4633,7 @@
     <node id="реальные данные/изделия/osdome.md">
       <data key="n0">izdelie_osdome</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/osdome_часть_al_korpus.md">
       <data key="n0">часть_osdome_al_korpus</data>
@@ -5553,7 +5553,7 @@
     <node id="реальные данные/изделия/spinnaker_2.md">
       <data key="n0">izdelie_spinnaker_2</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/spinnaker_2_часть_korpus_bga.md">
       <data key="n0">часть_spinnaker_2_korpus_bga</data>
@@ -6388,7 +6388,7 @@
     <node id="реальные данные/изделия/velodyne_vlp-16.md">
       <data key="n0">izdelie_velodyne_vlp-16</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/velodyne_vlp-16_часть_al_korpus.md">
       <data key="n0">часть_velodyne_vlp-16_al_korpus</data>
