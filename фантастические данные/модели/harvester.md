@@ -58,6 +58,7 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:   # партия BH 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 11 карточек, 11 из 11 — догрузка партией CB 2026-12-25 (встроенное_оружие)
+  - izdelie_bronevaya_plita_rha
   - izdelie_brainchip_akida_2
   - izdelie_tverdooksidnyi_toplivnyi_element
   - izdelie_reshetchatyi_karkas
