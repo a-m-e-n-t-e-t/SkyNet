@@ -1,5 +1,5 @@
 ---
-id: часть_rimator_furnitura
+id: часть_rimator_maskirovochnyi_kostyum_rimator_furnitura
 тип: часть
 категория: прочее
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_rimator_furnitura
 родитель: izdelie_rimator_maskirovochnyi_kostyum
 дочерние_части: []
 материалы_частей:
-- часть: часть_rimator_furnitura
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_furnitura
   материал: abs_plastik
   форма: 'фурнитура: тогглы капюшона, пряжки, карманная конфигурация (12 внешних + 23 внутренних кармана), интегрированные бахилы'
   доля_массы: 1.0

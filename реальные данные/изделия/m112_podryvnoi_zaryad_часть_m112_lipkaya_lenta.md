@@ -1,5 +1,5 @@
 ---
-id: часть_m112_lipkaya_lenta
+id: часть_m112_podryvnoi_zaryad_m112_lipkaya_lenta
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_m112_lipkaya_lenta
 родитель: izdelie_m112_podryvnoi_zaryad
 дочерние_части: []
 материалы_частей:
-- часть: часть_m112_lipkaya_lenta
+- часть: часть_m112_podryvnoi_zaryad_m112_lipkaya_lenta
   материал: rubber
   форма: 'липкая лента фиксации заряда на подрываемой поверхности'
   доля_массы: 1.0

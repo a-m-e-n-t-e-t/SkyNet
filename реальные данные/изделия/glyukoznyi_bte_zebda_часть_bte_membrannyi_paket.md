@@ -1,5 +1,5 @@
 ---
-id: часть_bte_membrannyi_paket
+id: часть_glyukoznyi_bte_zebda_bte_membrannyi_paket
 тип: часть
 категория: энергетика
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_bte_membrannyi_paket
 родитель: izdelie_glyukoznyi_bte_zebda
 дочерние_части: []
 материалы_частей:
-- часть: часть_bte_membrannyi_paket
+- часть: часть_glyukoznyi_bte_zebda_bte_membrannyi_paket
   материал: tsellyuloza
   форма: 'мембранный пакет: целлюлозная диализная мембрана вокруг каждой пеллеты + внешний диализный мешок (MWCO 100–500 Да)'
   доля_массы: 1.0

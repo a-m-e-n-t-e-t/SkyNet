@@ -1,5 +1,5 @@
 ---
-id: часть_rimator_vneshnii_sloi
+id: часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
 тип: часть
 категория: прочее
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_rimator_vneshnii_sloi
 родитель: izdelie_rimator_maskirovochnyi_kostyum
 дочерние_части: []
 материалы_частей:
-- часть: часть_rimator_vneshnii_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
   материал: neilonovaya_nit
   форма: 'внешний мультиспектральный маскировочный слой (тканая структура толщиной 0,3–5 мм с 2D/3D паттернами)'
   доля_массы: 1.0
@@ -40,7 +40,7 @@ scaling_type: количественный
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_rimator_vneshnii_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
   технология: poshiv_tekstilnyh_izdeliy
   доля_использования: 1.0
   материалы_для_процесса:

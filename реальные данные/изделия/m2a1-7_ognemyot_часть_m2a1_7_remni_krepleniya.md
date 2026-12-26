@@ -1,5 +1,5 @@
 ---
-id: часть_m2a1_7_remni_krepleniya
+id: часть_m2a1-7_ognemyot_m2a1_7_remni_krepleniya
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_m2a1_7_remni_krepleniya
 родитель: izdelie_m2a1-7_ognemyot
 дочерние_части: []
 материалы_частей:
-- часть: часть_m2a1_7_remni_krepleniya
+- часть: часть_m2a1-7_ognemyot_m2a1_7_remni_krepleniya
   материал: neilonovaya_nit
   форма: 'тканые ремни крепления рамы на операторе'
   доля_массы: 1.0

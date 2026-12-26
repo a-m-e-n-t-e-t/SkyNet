@@ -1,5 +1,5 @@
 ---
-id: часть_m112_plastikovaya_obertka
+id: часть_m112_podryvnoi_zaryad_m112_plastikovaya_obertka
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_m112_plastikovaya_obertka
 родитель: izdelie_m112_podryvnoi_zaryad
 дочерние_части: []
 материалы_частей:
-- часть: часть_m112_plastikovaya_obertka
+- часть: часть_m112_podryvnoi_zaryad_m112_plastikovaya_obertka
   материал: tedlar_pet
   форма: 'оливково-серая пластиковая обёртка-контейнер брикета'
   доля_массы: 1.0

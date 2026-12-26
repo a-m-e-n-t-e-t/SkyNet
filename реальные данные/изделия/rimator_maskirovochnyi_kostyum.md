@@ -10,12 +10,12 @@ id: izdelie_rimator_maskirovochnyi_kostyum
 исследовательская_группа: null
 родитель: null
 дочерние_части:
-- часть_rimator_vneshnii_sloi
-- часть_rimator_paraaramidnyi_sloi
-- часть_rimator_merinosovyi_sloi
-- часть_rimator_furnitura
+- часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
+- часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi
+- часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi
+- часть_rimator_maskirovochnyi_kostyum_rimator_furnitura
 материалы_частей:
-- часть: часть_rimator_vneshnii_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
   материал: neilonovaya_nit
   форма: внешний мультиспектральный маскировочный слой (тканая структура толщиной 0,3–5 мм с 2D/3D паттернами)
   доля_массы: 0.55
@@ -23,7 +23,7 @@ id: izdelie_rimator_maskirovochnyi_kostyum
     вариант_id: neilonovaya_nit-monofilament
     обоснование_выбора: 'состав внешнего слоя запатентован производителем и не публикуется — типовой класс полиамидной нити (PA6) тканой структуры (оценка; прецедент fn_m249: марка не публикуется — типовая)'
     источник_обоснования: web_search
-- часть: часть_rimator_paraaramidnyi_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi
   материал: 25035-37-4
   форма: внутренний слой антипробития и огнезащиты (пара-арамид)
   доля_массы: 0.15
@@ -31,7 +31,7 @@ id: izdelie_rimator_maskirovochnyi_kostyum
     вариант_id: ppta-volokno-kevlar
     обоснование_выбора: 'пара-арамид внутреннего слоя заявлен производителем напрямую (ProApto: inner layer — para-aramid)'
     источник_обоснования: web_search
-- часть: часть_rimator_merinosovyi_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi
   материал: merino_sherst
   форма: слой у тела (100 % шерсть мериноса, терморегуляция)
   доля_массы: 0.20
@@ -39,7 +39,7 @@ id: izdelie_rimator_maskirovochnyi_kostyum
     вариант_id: merino-volokno
     обоснование_выбора: '100 % итальянская шерсть мериноса заявлена производителем (слой у тела)'
     источник_обоснования: web_search
-- часть: часть_rimator_furnitura
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_furnitura
   материал: abs_plastik
   форма: 'фурнитура: тогглы капюшона, пряжки, карманная конфигурация (12 внешних + 23 внутренних кармана), интегрированные бахилы'
   доля_массы: 0.10
@@ -52,22 +52,22 @@ id: izdelie_rimator_maskirovochnyi_kostyum
   форма: внешний мультиспектральный маскировочный слой (тканая структура)
   суммарная_доля_массы: 0.55
   источники_частей:
-  - часть_rimator_vneshnii_sloi
+  - часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
 - материал: 25035-37-4
   форма: внутренний слой антипробития и огнезащиты
   суммарная_доля_массы: 0.15
   источники_частей:
-  - часть_rimator_paraaramidnyi_sloi
+  - часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi
 - материал: merino_sherst
   форма: слой у тела (терморегуляция)
   суммарная_доля_массы: 0.20
   источники_частей:
-  - часть_rimator_merinosovyi_sloi
+  - часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi
 - материал: abs_plastik
   форма: фурнитура (тогглы, пряжки, бахилы)
   суммарная_доля_массы: 0.10
   источники_частей:
-  - часть_rimator_furnitura
+  - часть_rimator_maskirovochnyi_kostyum_rimator_furnitura
 scaling_type: количественный
 соединители: []
 основные:
@@ -101,13 +101,13 @@ scaling_type: количественный
   источник: 'https://www.proapto-camouflage.com/rimator-multispectral-ghillie-suit'
   проверено: '2026-12-25'
 технологии_частей:
-- часть: часть_rimator_vneshnii_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi
   технология: poshiv_tekstilnyh_izdeliy
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: neilonovaya_nit
     роль: тканые слои и шовная нить
-- часть: часть_rimator_merinosovyi_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi
   технология: poshiv_tekstilnyh_izdeliy
   доля_использования: 1.0
   материалы_для_процесса:
@@ -129,10 +129,10 @@ ProApto Rimator — серийный мультиспектральный мас
 
 Изделие верхнего уровня (уровень 1), состоит из 4 частей:
 
-- `часть_rimator_vneshnii_sloi` — внешний мультиспектральный маскировочный слой (тканая структура с 2D/3D паттернами);
-- `часть_rimator_paraaramidnyi_sloi` — внутренний слой антипробития и огнезащиты (пара-арамид);
-- `часть_rimator_merinosovyi_sloi` — слой у тела (100 % меринос, терморегуляция);
-- `часть_rimator_furnitura` — фурнитура (тогглы, пряжки, карманы, бахилы).
+- `часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi` — внешний мультиспектральный маскировочный слой (тканая структура с 2D/3D паттернами);
+- `часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi` — внутренний слой антипробития и огнезащиты (пара-арамид);
+- `часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi` — слой у тела (100 % меринос, терморегуляция);
+- `часть_rimator_maskirovochnyi_kostyum_rimator_furnitura` — фурнитура (тогглы, пряжки, карманы, бахилы).
 
 ## Используемые материалы
 

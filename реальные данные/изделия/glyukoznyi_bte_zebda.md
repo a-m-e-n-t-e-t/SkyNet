@@ -10,13 +10,13 @@ id: izdelie_glyukoznyi_bte_zebda
 исследовательская_группа: null
 родитель: null
 дочерние_части:
-- часть_bte_bioanod
-- часть_bte_biokatod
-- часть_bte_membrannyi_paket
-- часть_bte_silikonovaya_trubka
-- часть_bte_gilza_dacron
+- часть_glyukoznyi_bte_zebda_bte_bioanod
+- часть_glyukoznyi_bte_zebda_bte_biokatod
+- часть_glyukoznyi_bte_zebda_bte_membrannyi_paket
+- часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka
+- часть_glyukoznyi_bte_zebda_bte_gilza_dacron
 материалы_частей:
-- часть: часть_bte_bioanod
+- часть: часть_glyukoznyi_bte_zebda_bte_bioanod
   материал: 308068-56-6
   форма: 'биоанод: прессованная пеллета из сжатой смеси MWCNT и ферментов (глюкозоксидаза + каталаза — биокомпоненты, белки вне классификатора материалов базы — осознанное решение с причиной)'
   доля_массы: 0.35
@@ -24,7 +24,7 @@ id: izdelie_glyukoznyi_bte_zebda
     вариант_id: cnt-многостенные
     обоснование_выбора: 'MWCNT Nanocyl (Ø 9,5 нм, чистота >95 %) — заявлен в источнике напрямую; карточка 308068-56-6 — продуктовый класс CNT, вариант «многостенные»; ферментный препарат — биокомпонент пеллеты'
     источник_обоснования: web_search
-- часть: часть_bte_biokatod
+- часть: часть_glyukoznyi_bte_zebda_bte_biokatod
   материал: 308068-56-6
   форма: 'биокатод: прессованная пеллета из сжатой смеси MWCNT и лакказы (Trametes versicolor, 20 U/mg — биокомпонент вне классификатора)'
   доля_массы: 0.30
@@ -32,7 +32,7 @@ id: izdelie_glyukoznyi_bte_zebda
     вариант_id: cnt-многостенные
     обоснование_выбора: 'MWCNT-пеллета катода — по источнику (лакказа на MWCNT, прямой перенос электронов); карточка 308068-56-6 — продуктовый класс CNT'
     источник_обоснования: web_search
-- часть: часть_bte_membrannyi_paket
+- часть: часть_glyukoznyi_bte_zebda_bte_membrannyi_paket
   материал: tsellyuloza
   форма: 'мембранный пакет: целлюлозная диализная мембрана вокруг каждой пеллеты + внешний диализный мешок (MWCO 100–500 Да)'
   доля_массы: 0.10
@@ -40,7 +40,7 @@ id: izdelie_glyukoznyi_bte_zebda
     вариант_id: tsellyuloza-volokno
     обоснование_выбора: 'диализные мембраны — регенерированная целлюлоза (класс по источнику)'
     источник_обоснования: web_search
-- часть: часть_bte_silikonovaya_trubka
+- часть: часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka
   материал: silikonovyi_elastomer
   форма: 'перфорированная силиконовая трубка-держатель (внутр. Ø 5 мм) с пеллетами'
   доля_массы: 0.15
@@ -48,7 +48,7 @@ id: izdelie_glyukoznyi_bte_zebda
     вариант_id: silikon-amorfnyi-vulkanizat
     обоснование_выбора: 'силиконовая трубка заявлена в источнике напрямую (перфорированная, внутр. Ø 5 мм)'
     источник_обоснования: web_search
-- часть: часть_bte_gilza_dacron
+- часть: часть_glyukoznyi_bte_zebda_bte_gilza_dacron
   материал: petg
   форма: 'наружная гильза Dacron (фиксация и биосовместимость при имплантации)'
   доля_массы: 0.10
@@ -61,23 +61,23 @@ id: izdelie_glyukoznyi_bte_zebda
   форма: пеллеты биоанода и биокатода
   суммарная_доля_массы: 0.65
   источники_частей:
-  - часть_bte_bioanod
-  - часть_bte_biokatod
+  - часть_glyukoznyi_bte_zebda_bte_bioanod
+  - часть_glyukoznyi_bte_zebda_bte_biokatod
 - материал: tsellyuloza
   форма: мембранный пакет
   суммарная_доля_массы: 0.10
   источники_частей:
-  - часть_bte_membrannyi_paket
+  - часть_glyukoznyi_bte_zebda_bte_membrannyi_paket
 - материал: silikonovyi_elastomer
   форма: силиконовая трубка
   суммарная_доля_массы: 0.15
   источники_частей:
-  - часть_bte_silikonovaya_trubka
+  - часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka
 - материал: petg
   форма: гильза Dacron
   суммарная_доля_массы: 0.10
   источники_частей:
-  - часть_bte_gilza_dacron
+  - часть_glyukoznyi_bte_zebda_bte_gilza_dacron
 scaling_type: количественный
 соединители: []
 основные:
@@ -111,13 +111,13 @@ scaling_type: количественный
   источник: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3605613'
   проверено: '2026-12-25'
 технологии_частей:
-- часть: часть_bte_bioanod
+- часть: часть_glyukoznyi_bte_zebda_bte_bioanod
   технология: pressovanie_pellet_cnt
   доля_использования: 1.0
   материалы_для_процесса:
   - материал: mwcnt
     роль: порошок-носитель электрода (смешение с ферментным препаратом)
-- часть: часть_bte_biokatod
+- часть: часть_glyukoznyi_bte_zebda_bte_biokatod
   технология: pressovanie_pellet_cnt
   доля_использования: 1.0
   материалы_для_процесса:
@@ -139,11 +139,11 @@ scaling_type: количественный
 
 Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_bte_bioanod` — биоанод (пеллета MWCNT + глюкозоксидаза + каталаза);
-- `часть_bte_biokatod` — биокатод (пеллета MWCNT + лакказа);
-- `часть_bte_membrannyi_paket` — мембранный пакет (диализные мембраны, мешок MWCO 100–500 Да);
-- `часть_bte_silikonovaya_trubka` — перфорированная силиконовая трубка;
-- `часть_bte_gilza_dacron` — наружная гильза Dacron.
+- `часть_glyukoznyi_bte_zebda_bte_bioanod` — биоанод (пеллета MWCNT + глюкозоксидаза + каталаза);
+- `часть_glyukoznyi_bte_zebda_bte_biokatod` — биокатод (пеллета MWCNT + лакказа);
+- `часть_glyukoznyi_bte_zebda_bte_membrannyi_paket` — мембранный пакет (диализные мембраны, мешок MWCO 100–500 Да);
+- `часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka` — перфорированная силиконовая трубка;
+- `часть_glyukoznyi_bte_zebda_bte_gilza_dacron` — наружная гильза Dacron.
 
 Электролит (~1 мл раствора Рингера) — запертая рабочая среда мешка: карточки материала в базе нет — долг поиска; учтён в массе изделия (объём имплантата по источнику). Ферменты (глюкозоксидаза Aspergillus niger 100 U/mg, каталаза, лакказа Trametes versicolor 20 U/mg) — биологические компоненты (белки): вне классификатора материалов базы, перечислены в описаниях частей.
 

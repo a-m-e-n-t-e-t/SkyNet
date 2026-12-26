@@ -1,5 +1,5 @@
 ---
-id: часть_bte_gilza_dacron
+id: часть_glyukoznyi_bte_zebda_bte_gilza_dacron
 тип: часть
 категория: энергетика
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_bte_gilza_dacron
 родитель: izdelie_glyukoznyi_bte_zebda
 дочерние_части: []
 материалы_частей:
-- часть: часть_bte_gilza_dacron
+- часть: часть_glyukoznyi_bte_zebda_bte_gilza_dacron
   материал: petg
   форма: 'наружная гильза Dacron (фиксация и биосовместимость при имплантации)'
   доля_массы: 1.0

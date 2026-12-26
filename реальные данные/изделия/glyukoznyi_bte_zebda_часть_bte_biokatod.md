@@ -1,5 +1,5 @@
 ---
-id: часть_bte_biokatod
+id: часть_glyukoznyi_bte_zebda_bte_biokatod
 тип: часть
 категория: энергетика
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_bte_biokatod
 родитель: izdelie_glyukoznyi_bte_zebda
 дочерние_части: []
 материалы_частей:
-- часть: часть_bte_biokatod
+- часть: часть_glyukoznyi_bte_zebda_bte_biokatod
   материал: 308068-56-6
   форма: 'биокатод: прессованная пеллета из сжатой смеси MWCNT и лакказы (Trametes versicolor, 20 U/mg — биокомпонент вне классификатора)'
   доля_массы: 1.0
@@ -40,7 +40,7 @@ scaling_type: количественный
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_bte_biokatod
+- часть: часть_glyukoznyi_bte_zebda_bte_biokatod
   технология: pressovanie_pellet_cnt
   доля_использования: 1.0
   материалы_для_процесса:

@@ -1,5 +1,5 @@
 ---
-id: часть_m2a1_7_regulyator_i_klapan
+id: часть_m2a1-7_ognemyot_m2a1_7_regulyator_i_klapan
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_m2a1_7_regulyator_i_klapan
 родитель: izdelie_m2a1-7_ognemyot
 дочерние_части: []
 материалы_частей:
-- часть: часть_m2a1_7_regulyator_i_klapan
+- часть: часть_m2a1-7_ognemyot_m2a1_7_regulyator_i_klapan
   материал: steel_4140
   форма: 'регулятор давления и предохранительный клапан (по размеру баллона)'
   доля_массы: 1.0

@@ -1,5 +1,5 @@
 ---
-id: часть_m2a1_7_rama_ryukzaka
+id: часть_m2a1-7_ognemyot_m2a1_7_rama_ryukzaka
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_m2a1_7_rama_ryukzaka
 родитель: izdelie_m2a1-7_ognemyot
 дочерние_части: []
 материалы_частей:
-- часть: часть_m2a1_7_rama_ryukzaka
+- часть: часть_m2a1-7_ognemyot_m2a1_7_rama_ryukzaka
   материал: steel_s355
   форма: 'прямобортная рюкзачная рама (M2A1-2 — straight sided backpack frames)'
   доля_массы: 1.0

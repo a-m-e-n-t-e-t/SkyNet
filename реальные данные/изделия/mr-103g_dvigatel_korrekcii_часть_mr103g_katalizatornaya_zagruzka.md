@@ -1,5 +1,5 @@
 ---
-id: часть_mr103g_katalizatornaya_zagruzka
+id: часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_mr103g_katalizatornaya_zagruzka
 родитель: izdelie_mr-103g_dvigatel_korrekcii
 дочерние_части: []
 материалы_частей:
-- часть: часть_mr103g_katalizatornaya_zagruzka
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka
   материал: 1344-28-1
   форма: 'катализаторная загрузка класса Shell 405 (иримний на пористой оксиалюминовой керамике-носителе)'
   доля_массы: 1.0

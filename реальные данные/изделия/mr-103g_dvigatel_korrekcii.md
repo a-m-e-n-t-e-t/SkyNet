@@ -10,13 +10,13 @@ id: izdelie_mr-103g_dvigatel_korrekcii
 исследовательская_группа: null
 родитель: null
 дочерние_части:
-- часть_mr103g_kamera_s_soplom
-- часть_mr103g_katalizatornaya_zagruzka
-- часть_mr103g_elektromagnitnyi_klapan
-- часть_mr103g_korpus_i_flantsy
-- часть_mr103g_truboprovody
+- часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom
+- часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka
+- часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
+- часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy
+- часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody
 материалы_частей:
-- часть: часть_mr103g_kamera_s_soplom
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom
   материал: inconel_625
   форма: камера сгорания с соплом (жаропрочный сплав)
   доля_массы: 0.30
@@ -24,7 +24,7 @@ id: izdelie_mr-103g_dvigatel_korrekcii
     вариант_id: in625-tverdonapovyi
     обоснование_выбора: 'жаропрочный никелевый сплав класса камер гидразиновых двигателей (марка производителем не публикуется — типовая, оценка; прецедент fn_m249)'
     источник_обоснования: web_search
-- часть: часть_mr103g_katalizatornaya_zagruzka
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka
   материал: 1344-28-1
   форма: катализаторная загрузка класса Shell 405 (иримний на пористой оксиалюминовой керамике-носителе)
   доля_массы: 0.20
@@ -32,7 +32,7 @@ id: izdelie_mr-103g_dvigatel_korrekcii
     вариант_id: alumina-96-спечённая
     обоснование_выбора: 'катализатор Shell 405 (Ir на Al2O3) — стандарт гидразиновых двигателей; карточка керамики-носителя, иридий — только покрытие, отдельной карточки нет — долг поиска'
     источник_обоснования: web_search
-- часть: часть_mr103g_elektromagnitnyi_klapan
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
   материал: ss_aisi_304
   форма: электромагнитный клапан подачи гидразина
   доля_массы: 0.25
@@ -40,7 +40,7 @@ id: izdelie_mr-103g_dvigatel_korrekcii
     вариант_id: aisi304-austenitnyi
     обоснование_выбора: 'нержавеющая сталь клапанных деталей, совместимых с гидразином (марка не публикуется — типовая, оценка)'
     источник_обоснования: web_search
-- часть: часть_mr103g_korpus_i_flantsy
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy
   материал: ti-6al-4v
   форма: корпус и фланцы крепления на платформе
   доля_массы: 0.15
@@ -48,7 +48,7 @@ id: izdelie_mr-103g_dvigatel_korrekcii
     вариант_id: ti64-ototzhzhennyi
     обоснование_выбора: 'титановый сплав корпусных деталей (марка не публикуется — типовая, оценка)'
     источник_обоснования: web_search
-- часть: часть_mr103g_truboprovody
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody
   материал: ss_aisi_304
   форма: трубопроводы подачи и фитинги
   доля_массы: 0.10
@@ -61,23 +61,23 @@ id: izdelie_mr-103g_dvigatel_korrekcii
   форма: камера сгорания с соплом
   суммарная_доля_массы: 0.30
   источники_частей:
-  - часть_mr103g_kamera_s_soplom
+  - часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom
 - материал: 1344-28-1
   форма: катализаторная загрузка
   суммарная_доля_массы: 0.20
   источники_частей:
-  - часть_mr103g_katalizatornaya_zagruzka
+  - часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka
 - материал: ss_aisi_304
   форма: клапан + трубопроводы
   суммарная_доля_массы: 0.35
   источники_частей:
-  - часть_mr103g_elektromagnitnyi_klapan
-  - часть_mr103g_truboprovody
+  - часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
+  - часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody
 - материал: ti-6al-4v
   форма: корпус и фланцы
   суммарная_доля_массы: 0.15
   источники_частей:
-  - часть_mr103g_korpus_i_flantsy
+  - часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy
 scaling_type: количественный
 соединители: []
 основные:
@@ -111,7 +111,7 @@ scaling_type: количественный
   источник: 'https://satsearch.co/products/aerojet-rocketdyne-mr-103g'
   проверено: '2026-12-25'
 технологии_частей:
-- часть: часть_mr103g_elektromagnitnyi_klapan
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
   технология: tokarnaya_obrabotka_chpu
   доля_использования: 1.0
   материалы_для_процесса:
@@ -133,11 +133,11 @@ MR-103G (Aerojet Rocketdyne) — серийный однокомпонентны
 
 Изделие верхнего уровня (уровень 1), состоит из 5 частей:
 
-- `часть_mr103g_kamera_s_soplom` — камера сгорания с соплом;
-- `часть_mr103g_katalizatornaya_zagruzka` — катализаторная загрузка;
-- `часть_mr103g_elektromagnitnyi_klapan` — электромагнитный клапан подачи;
-- `часть_mr103g_korpus_i_flantsy` — корпус и фланцы;
-- `часть_mr103g_truboprovody` — трубопроводы и фитинги.
+- `часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom` — камера сгорания с соплом;
+- `часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka` — катализаторная загрузка;
+- `часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan` — электромагнитный клапан подачи;
+- `часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy` — корпус и фланцы;
+- `часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody` — трубопроводы и фитинги.
 
 Гидразин (рабочее тело) — расходный запас платформы: в массу изделия не входит (карточки гидразина в базе нет — долг поиска).
 

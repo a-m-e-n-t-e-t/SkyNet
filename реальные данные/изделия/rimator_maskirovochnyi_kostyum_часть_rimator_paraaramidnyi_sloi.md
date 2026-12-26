@@ -1,5 +1,5 @@
 ---
-id: часть_rimator_paraaramidnyi_sloi
+id: часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi
 тип: часть
 категория: прочее
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_rimator_paraaramidnyi_sloi
 родитель: izdelie_rimator_maskirovochnyi_kostyum
 дочерние_части: []
 материалы_частей:
-- часть: часть_rimator_paraaramidnyi_sloi
+- часть: часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi
   материал: 25035-37-4
   форма: 'внутренний слой антипробития и огнезащиты (пара-арамид)'
   доля_массы: 1.0

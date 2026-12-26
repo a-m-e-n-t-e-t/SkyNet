@@ -1,5 +1,5 @@
 ---
-id: часть_mr103g_truboprovody
+id: часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_mr103g_truboprovody
 родитель: izdelie_mr-103g_dvigatel_korrekcii
 дочерние_части: []
 материалы_частей:
-- часть: часть_mr103g_truboprovody
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody
   материал: ss_aisi_304
   форма: 'трубопроводы подачи и фитинги'
   доля_массы: 1.0

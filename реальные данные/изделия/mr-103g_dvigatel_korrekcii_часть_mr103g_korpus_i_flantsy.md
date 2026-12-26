@@ -1,5 +1,5 @@
 ---
-id: часть_mr103g_korpus_i_flantsy
+id: часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_mr103g_korpus_i_flantsy
 родитель: izdelie_mr-103g_dvigatel_korrekcii
 дочерние_части: []
 материалы_частей:
-- часть: часть_mr103g_korpus_i_flantsy
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy
   материал: ti-6al-4v
   форма: 'корпус и фланцы крепления на платформе'
   доля_массы: 1.0

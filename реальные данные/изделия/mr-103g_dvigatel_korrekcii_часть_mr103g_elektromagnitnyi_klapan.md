@@ -1,5 +1,5 @@
 ---
-id: часть_mr103g_elektromagnitnyi_klapan
+id: часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_mr103g_elektromagnitnyi_klapan
 родитель: izdelie_mr-103g_dvigatel_korrekcii
 дочерние_части: []
 материалы_частей:
-- часть: часть_mr103g_elektromagnitnyi_klapan
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
   материал: ss_aisi_304
   форма: 'электромагнитный клапан подачи гидразина'
   доля_массы: 1.0
@@ -40,7 +40,7 @@ scaling_type: количественный
 источник: web_search
 источник_разбора: веб-ресёрч декомпозиции
 технологии_частей:
-- часть: часть_mr103g_elektromagnitnyi_klapan
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan
   технология: tokarnaya_obrabotka_chpu
   доля_использования: 1.0
   материалы_для_процесса:

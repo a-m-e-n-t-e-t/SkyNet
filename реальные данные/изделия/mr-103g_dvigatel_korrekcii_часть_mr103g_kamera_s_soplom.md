@@ -1,5 +1,5 @@
 ---
-id: часть_mr103g_kamera_s_soplom
+id: часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom
 тип: часть
 категория: машиностроение
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_mr103g_kamera_s_soplom
 родитель: izdelie_mr-103g_dvigatel_korrekcii
 дочерние_части: []
 материалы_частей:
-- часть: часть_mr103g_kamera_s_soplom
+- часть: часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom
   материал: inconel_625
   форма: 'камера сгорания с соплом (жаропрочный сплав)'
   доля_массы: 1.0

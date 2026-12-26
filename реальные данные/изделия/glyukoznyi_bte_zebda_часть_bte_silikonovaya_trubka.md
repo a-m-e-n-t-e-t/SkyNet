@@ -1,5 +1,5 @@
 ---
-id: часть_bte_silikonovaya_trubka
+id: часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka
 тип: часть
 категория: энергетика
 уровень_иерархии: неделимый
@@ -10,7 +10,7 @@ id: часть_bte_silikonovaya_trubka
 родитель: izdelie_glyukoznyi_bte_zebda
 дочерние_части: []
 материалы_частей:
-- часть: часть_bte_silikonovaya_trubka
+- часть: часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka
   материал: silikonovyi_elastomer
   форма: 'перфорированная силиконовая трубка-держатель (внутр. Ø 5 мм) с пеллетами'
   доля_массы: 1.0
