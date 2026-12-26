@@ -136,7 +136,7 @@ scaling_type: количественный
   выработка_тепла_W: 5
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 2995   # Artimus Robotics — стартовая цена $2,995 (кит $4,990; цит. производителя); проверено 2026-12-26 (ворота Т09)
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -150,7 +150,7 @@ scaling_type: количественный
       https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-08'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -210,6 +210,7 @@ HASEL-актуаторы (Keplinger Group, Peano-HASEL — Science Robotics 2018
 - Kellaris et al. 2018 — Peano-HASEL actuators (Science Robotics) — https://www.science.org/doi/10.1126/scirobotics.aar3276
 - Artimus Robotics — материалы HASEL (плёнка, жидкий диэлектрик, электроды) — https://www.artimusrobotics.com/post/what-materials-are-used-in-hasel-actuators
 - Mitchell et al. 2019 — HASEL toolkit (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077
+- Цена HASEL-актуатора: Artimus Robotics — стартовая цена $2,995, кит $4,990 — https://www.artimusrobotics.com/products (веб-поиск 2026-12-14, партия 9б; синхронизирована с копиями базы 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

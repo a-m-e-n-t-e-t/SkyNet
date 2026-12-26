@@ -127,7 +127,7 @@ scaling_type: количественный
   выработка_тепла_W: 0
 дополнительные:
   класс_компонента: механические
-  цена_usd: null
+  цена_usd: 375000   # расчёт по контракту ВМС США 2007: $7.5 млн на 20 G-MAV с поддержкой (Wikipedia T-Hawk) → $375,000/ед.; проверено 2026-12-26 (ворота Т09)
   тип_движителя: 'канальный (ducted) вентилятор с ДВС: 1 × 3W-Modellmotoren 3W-56 56cc Boxer Twin, 4 л.с. (3 кВт) — Wikipedia; диаметр аппарата 14″ (356 мм — Army Technology); висение и полёт (hover-and-stare)'
   скорость_макс_км_ч: 130   # Wikipedia: 81 mph (130 км/ч); designation-systems: 74 км/ч (крейсер) — расхождение источников, максимум по Wikipedia
   время_полёта_мин: 40
@@ -152,7 +152,7 @@ scaling_type: количественный
     url: 'https://en.wikipedia.org/wiki/Honeywell_RQ-16_T-Hawk; https://airandspace.si.edu/collection-objects/micro-uav-honeywell-rq-16-t-hawk/nasm_A20120319000; https://www.army-technology.com/projects/honeywell-thawk-mav-us-army; https://www.designation-systems.net/dusrm/app2/q-16.html'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -250,6 +250,7 @@ graph TD
 - Wikipedia — Honeywell RQ-16 T-Hawk (ducted fan VTOL miniature UAV, 8,39 кг, 3W-56 бензиновый боксер, RSTA + лазерное обозначение, система <23 кг в двух рюкзаках): https://en.wikipedia.org/wiki/RQ-16_T-Hawk (проверено 2026-12-23)
 - Wikipedia — AeroVironment RQ-11 Raven (1,9 кг, 60–90 мин, 10 км, ручной запуск): https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven (проверено 2026-12-23)
 - Wikipedia — AeroVironment RQ-20 Puma (MTOW 5,9 кг, 72 км/ч, >16 км, >2 ч, Mantis i45, LRTA 60 км, Puma LE 5,5 ч): https://en.wikipedia.org/wiki/RQ-20_Puma (проверено 2026-12-23)
+- Цена платформы T-Hawk (Honeywell RQ-16, G-MAV): расчёт по контракту ВМС США 2007 — $7.5 млн на 20 G-MAV с поддержкой → $375,000/ед. — https://en.wikipedia.org/wiki/Honeywell_RQ-16_T-Hawk (веб-поиск 2026-12-14, партия 9б; синхронизирована с копиями базы 2026-12-26; ворота Т09)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

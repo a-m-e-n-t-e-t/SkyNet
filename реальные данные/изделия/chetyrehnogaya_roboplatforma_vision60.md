@@ -109,7 +109,7 @@ scaling_type: количественный
   выработка_тепла_W: 0
 дополнительные:
   класс_компонента: механические
-  цена_usd: null
+  цена_usd: 150000   # Ghost Robotics Vision 60 Q-UGV — MSRP $150,000 (antonrobots/robotomated 2026 + GSA; розничный листинг $100,000); проверено 2026-12-26 (ворота Т09)
   полезная_нагрузка_kg: 10
   тип_движителя: 'шагающий (quadrupedal Q-UGV): четыре ноги с электроприводами; полевая замена ног (field replaceable legs — Ghost Robotics)'
   скорость_шаг_м_с: 0.9
@@ -133,7 +133,7 @@ scaling_type: количественный
     url: 'https://www.ghostrobotics.io/vision-60; https://antonrobots.com/ghost-robotics-vision-60-review; https://cypress.umbc.edu/testbed/trace/trace-testbed-design/ghostrobotics-vision60-qugv'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-22'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -218,6 +218,7 @@ graph TD
 - Ghost Robotics — Vision 60 — официальная страница: скорость до 2,5 м/с (Performance Stats); шаг 0,9 м/с и спринт 3,0 м/с (6,7 mph); нагрузка 10 кг; IP67; −40…+55 °C; 3,15 ч ходьбы / 10 км / 21 ч дежурства: https://www.ghostrobotics.io/vision-60 (проверено 2026-12-13)
 - Anton Robots — Vision 60 Review 2026 — габариты: длина 950 мм, ширина 570 мм, высота стоя 685 мм; масса без нагрузки (tare) 51 кг; нагрузка 10 кг; заряд ~3 ч: https://antonrobots.com/ghost-robotics-vision-60-review (проверено 2026-12-13)
 - UMBC CYPRESS testbed — масса ~51 кг; 3,15 ч непрерывной ходьбы при 0,9 м/с; 10 км или 21 ч дежурства; спринт 3 м/с; IP67: https://cypress.umbc.edu/testbed/trace/trace-testbed-design/ghostrobotics-vision60-qugv (проверено 2026-12-13)
+- Цена Ghost Robotics Vision 60 (Q-UGV): MSRP $150,000 (antonrobots.com/robotomated 2026, GSA; розничный листинг $100,000) — https://www.ghostrobotics.io/vision-60 (веб-поиск 2026-12-14, партия 9п; синхронизирована с копиями базы 2026-12-26; ворота Т09)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

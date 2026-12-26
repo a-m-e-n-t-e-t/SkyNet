@@ -76,7 +76,7 @@ scaling_type: количественный
   выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 6599.0   # FLIR Duo Pro R 640×512/13 мм — $6,599 (tequipment.net; партия 3, веб-поиск); проверено 2026-12-26 (ворота Т09)
 технологии_частей:
 - часть: часть_eo_ir_kamera_teplvizionnyi_kanal
   технология: dc_magnetron_sputtering
@@ -205,7 +205,7 @@ scaling_type: количественный
       https://www.itm.com/pdfs/cache/www.itm.com/83402-1201/manual/83402-1201-manual.pdf
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-22'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -271,6 +271,7 @@ scaling_type: количественный
 - FLIR Duo Pro R User Guide (ITM) — 4K-сенсор 4000×3000, 2,8 мкм, объектив 4 мм f/2.8 — https://www.itm.com/pdfs/cache/www.itm.com/83402-1201/manual/83402-1201-manual.pdf
 - FLIR Tau 2 Brochure — менее 72 г, VOx 17 мкм, <50 мК — https://www.unmannedsystemstechnology.com/wp-content/uploads/2012/04/FLIR-Tau2-Brochure.pdf
 - OpticsPlanet — Duo Pro R 325 г, 87×82×69 мм — https://www.opticsplanet.com/flir-systems-duo-pro-r-thermal-imaging-camera.html
+- Цена EO/IR-камеры (FLIR Duo Pro R 640×512/13 мм): $6,599 (tequipment.net; партия 3, веб-поиск) — https://oem.flir.com/products/duo-pro-r (синхронизирована с копиями базы 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

@@ -55,7 +55,7 @@ scaling_type: количественный
   выработка_тепла_W: 1.5
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 27164.18   # переиспользована из партий 9а–9к (значение аналога — веб-поиск 2026-12-14); проверено 2026-12-26 (ворота Т09)
   тепловой_баланс_обоснование: вычислительный модуль не генерирует энергию — вся электрическая
     мощность переходит в тепло (КПД вычислений ≈ 0); системный номинал 1.5 Вт = ядро-процессор
     нейроморфного класса ~1 Вт (Intel Loihi 2 — измеренно 1.55 Вт при 103.94 GOP/s/W,
@@ -160,7 +160,7 @@ scaling_type: количественный
       https://www.nature.com/articles/srep42001
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-08'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -221,6 +221,7 @@ scaling_type: количественный
 - Nguyen 2024, npj Spintronics — Recent progress in SOT-MRAM (SOT против STT; замена SRAM): https://www.nature.com/articles/s44306-024-00044-1 (проверено 2026-12-23)
 - PatSnap Eureka — STT-MRAM vs SOT-MRAM for Embedded NVM in MCUs (SOT: 6,26× ниже энергия записи против STT): https://eureka.patsnap.com/resources/blog/rd-blog/stt-mram-vs-sot-mram-for-mcus-patsnap-eureka (проверено 2026-12-23)
 - Electronic Design — Phase-Change Technology Enters The Memory Market (PCM: чтение почти на уровне DRAM, быстрее NAND): https://www.electronicdesign.com/technologies/embedded/digital-ics/memory/article/21778794/phase-change-technology-enters-the-memory-market (проверено 2026-12-23)
+- Цена радиационно-стойкого нейроморфного ТМР-модуля: значение аналога (веб-поиск 2026-12-14, партии 9а–9к; переиспользована по конвенции) — https://en.wikipedia.org/wiki/Tunnel_magnetoresistance (синхронизирована с копиями базы 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

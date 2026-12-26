@@ -25,7 +25,7 @@ id: izdelie_chetyrehnogaya_roboplatforma_vision60
   lifetime_years:
     computed_from: SkyNet-SpiderTank
 дополнительные:
-  цена_usd: null
+  цена_usd: 150000   # синхронизировано с карточкой-оригиналом (Ghost Robotics Vision 60 Q-UGV — MSRP $150,000 (antonrobots/robotomated 2026 + GSA; розничный листинг $100,000)); ворота Т09 — 2026-12-26
   время_сборки_ч: 1.5
   уникальные_особенности: 'назначение модели SkyNet-SpiderTank: копия закрывает подсистему «система_передвижения» (ведомость реализаций, Трекер 0); состав и параметры — карточка-оригинал'
 метаданные:
@@ -39,7 +39,7 @@ id: izdelie_chetyrehnogaya_roboplatforma_vision60
   источник:
     тип: 'user_input'
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 ---
 
 # Изделие: chetyrehnogaya_roboplatforma_vision60 — реализация SkyNet-SpiderTank

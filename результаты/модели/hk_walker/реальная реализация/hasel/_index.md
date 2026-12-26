@@ -27,6 +27,7 @@ id: izdelie_hasel
   lifetime_years:
     computed_from: SkyNet-HKWalker
 дополнительные:
+  цена_usd: 2995   # синхронизировано с карточкой-оригиналом (Artimus Robotics — стартовая цена $2,995 (кит $4,990; цит. производителя)); ворота Т09 — 2026-12-26
   примечание_масса_kg: 'номинал из карточки-оригинала (v6: одно значение — одно свойство)'
   время_сборки_ч: 1.5
   уникальные_особенности: 'назначение модели SkyNet-HKWalker: копия закрывает подсистему «приводная_система» (ведомость реализаций, Трекер 0); состав и параметры — карточка-оригинал'
@@ -43,7 +44,7 @@ id: izdelie_hasel
     url: 'https://www.science.org/doi/10.1126/scirobotics.aar3276; https://www.artimusrobotics.com/post/what-materials-are-used-in-hasel-actuators; https://pmc.ncbi.nlm.nih.gov/articles/PMC6662077'
     дата: '2026-12-25'
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 ---
 
 # Изделие: HASEL-актюаторы — реализация SkyNet-HKWalker
