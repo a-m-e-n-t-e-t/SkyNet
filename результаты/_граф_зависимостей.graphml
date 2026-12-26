@@ -2146,27 +2146,27 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/glyukoznyi_bte_zebda_часть_bte_bioanod.md">
-      <data key="n0">часть_bte_bioanod</data>
+      <data key="n0">часть_glyukoznyi_bte_zebda_bte_bioanod</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/glyukoznyi_bte_zebda_часть_bte_biokatod.md">
-      <data key="n0">часть_bte_biokatod</data>
+      <data key="n0">часть_glyukoznyi_bte_zebda_bte_biokatod</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/glyukoznyi_bte_zebda_часть_bte_gilza_dacron.md">
-      <data key="n0">часть_bte_gilza_dacron</data>
+      <data key="n0">часть_glyukoznyi_bte_zebda_bte_gilza_dacron</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/glyukoznyi_bte_zebda_часть_bte_membrannyi_paket.md">
-      <data key="n0">часть_bte_membrannyi_paket</data>
+      <data key="n0">часть_glyukoznyi_bte_zebda_bte_membrannyi_paket</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/glyukoznyi_bte_zebda_часть_bte_silikonovaya_trubka.md">
-      <data key="n0">часть_bte_silikonovaya_trubka</data>
+      <data key="n0">часть_glyukoznyi_bte_zebda_bte_silikonovaya_trubka</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
@@ -3516,17 +3516,17 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/m112_podryvnoi_zaryad_часть_m112_blok_c4.md">
-      <data key="n0">часть_m112_blok_c4</data>
+      <data key="n0">часть_m112_podryvnoi_zaryad_m112_blok_c4</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m112_podryvnoi_zaryad_часть_m112_lipkaya_lenta.md">
-      <data key="n0">часть_m112_lipkaya_lenta</data>
+      <data key="n0">часть_m112_podryvnoi_zaryad_m112_lipkaya_lenta</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m112_podryvnoi_zaryad_часть_m112_plastikovaya_obertka.md">
-      <data key="n0">часть_m112_plastikovaya_obertka</data>
+      <data key="n0">часть_m112_podryvnoi_zaryad_m112_plastikovaya_obertka</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
@@ -3566,37 +3566,37 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_ballon_azota.md">
-      <data key="n0">часть_m2a1_7_ballon_azota</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_ballon_azota</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_pistoletnaya_gruppa.md">
-      <data key="n0">часть_m2a1_7_pistoletnaya_gruppa</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_pistoletnaya_gruppa</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_rama_ryukzaka.md">
-      <data key="n0">часть_m2a1_7_rama_ryukzaka</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_rama_ryukzaka</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_regulyator_i_klapan.md">
-      <data key="n0">часть_m2a1_7_regulyator_i_klapan</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_regulyator_i_klapan</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_remni_krepleniya.md">
-      <data key="n0">часть_m2a1_7_remni_krepleniya</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_remni_krepleniya</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_rukav_podachi.md">
-      <data key="n0">часть_m2a1_7_rukav_podachi</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_rukav_podachi</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_toplivnye_baki.md">
-      <data key="n0">часть_m2a1_7_toplivnye_baki</data>
+      <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_toplivnye_baki</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
@@ -4146,27 +4146,27 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/mr-103g_dvigatel_korrekcii_часть_mr103g_elektromagnitnyi_klapan.md">
-      <data key="n0">часть_mr103g_elektromagnitnyi_klapan</data>
+      <data key="n0">часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/mr-103g_dvigatel_korrekcii_часть_mr103g_kamera_s_soplom.md">
-      <data key="n0">часть_mr103g_kamera_s_soplom</data>
+      <data key="n0">часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/mr-103g_dvigatel_korrekcii_часть_mr103g_katalizatornaya_zagruzka.md">
-      <data key="n0">часть_mr103g_katalizatornaya_zagruzka</data>
+      <data key="n0">часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/mr-103g_dvigatel_korrekcii_часть_mr103g_korpus_i_flantsy.md">
-      <data key="n0">часть_mr103g_korpus_i_flantsy</data>
+      <data key="n0">часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/mr-103g_dvigatel_korrekcii_часть_mr103g_truboprovody.md">
-      <data key="n0">часть_mr103g_truboprovody</data>
+      <data key="n0">часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
@@ -5071,17 +5071,17 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/r23m_kartech_часть_r23m_kreplenie.md">
-      <data key="n0">часть_r23m_kreplenie</data>
+      <data key="n0">часть_r23m_kartech_r23m_kreplenie</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/r23m_kartech_часть_r23m_stvol.md">
-      <data key="n0">часть_r23m_stvol</data>
+      <data key="n0">часть_r23m_kartech_r23m_stvol</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/r23m_kartech_часть_r23m_zatvornaia_gruppa.md">
-      <data key="n0">часть_r23m_zatvornaia_gruppa</data>
+      <data key="n0">часть_r23m_kartech_r23m_zatvornaia_gruppa</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
@@ -5271,22 +5271,22 @@
       <data key="n2">2026-12-25</data>
     </node>
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum_часть_rimator_furnitura.md">
-      <data key="n0">часть_rimator_furnitura</data>
+      <data key="n0">часть_rimator_maskirovochnyi_kostyum_rimator_furnitura</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum_часть_rimator_merinosovyi_sloi.md">
-      <data key="n0">часть_rimator_merinosovyi_sloi</data>
+      <data key="n0">часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum_часть_rimator_paraaramidnyi_sloi.md">
-      <data key="n0">часть_rimator_paraaramidnyi_sloi</data>
+      <data key="n0">часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum_часть_rimator_vneshnii_sloi.md">
-      <data key="n0">часть_rimator_vneshnii_sloi</data>
+      <data key="n0">часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi</data>
       <data key="n1">реальные данные/изделия</data>
       <data key="n2"></data>
     </node>
