@@ -16,9 +16,9 @@
   <graph id="graf_zavisimostei" edgedefault="directed">
     <data key="g0">4309</data>
     <data key="g1">28127</data>
-    <data key="g2">2983</data>
+    <data key="g2">2987</data>
     <data key="g3">2360</data>
-    <data key="g4">3176</data>
+    <data key="g4">3136</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -488,7 +488,7 @@
     <node id="реальные данные/изделия/an_prc-117g.md">
       <data key="n0">izdelie_an_prc-117g</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/an_prc-117g_часть_batareya_bb2590.md">
       <data key="n0">часть_an_prc-117g_batareya_bb2590</data>
@@ -1313,7 +1313,7 @@
     <node id="реальные данные/изделия/dmfc_generator_efoy.md">
       <data key="n0">izdelie_dmfc_generator_efoy</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/dmfc_generator_efoy_часть_kontroler.md">
       <data key="n0">часть_dmfc_generator_efoy_kontroler</data>
@@ -1838,7 +1838,7 @@
     <node id="реальные данные/изделия/flir_boson_640.md">
       <data key="n0">izdelie_flir_boson_640</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-07</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/flir_boson_640_часть_boson_640_fpa.md">
       <data key="n0">часть_flir_boson_640_boson_640_fpa</data>
@@ -1873,7 +1873,7 @@
     <node id="реальные данные/изделия/flir_lepton_3_5.md">
       <data key="n0">izdelie_flir_lepton_3_5</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/flir_lepton_3_5_часть_bolometricheskaia_matritsa.md">
       <data key="n0">часть_flir_lepton_3_5_bolometricheskaia_matritsa</data>
@@ -2118,7 +2118,7 @@
     <node id="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md">
       <data key="n0">izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena_часть_elastomernyi_puzyr.md">
       <data key="n0">часть_gidravlicheskie_iskusstvennye_myshtsy_makkibbena_elastomernyi_puzyr</data>
@@ -2188,7 +2188,7 @@
     <node id="реальные данные/изделия/gps_ins_an_vsn_8.md">
       <data key="n0">izdelie_gps_ins_an_vsn_8</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-17</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/gps_ins_an_vsn_8_часть_antennnoe_ustroistvo.md">
       <data key="n0">часть_gps_ins_an_vsn_8_antennnoe_ustroistvo</data>
@@ -2268,7 +2268,7 @@
     <node id="реальные данные/изделия/granatomet_m320.md">
       <data key="n0">izdelie_granatomet_m320</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/granatomet_m320_часть_korpus.md">
       <data key="n0">часть_granatomet_m320_korpus</data>
@@ -2303,7 +2303,7 @@
     <node id="реальные данные/изделия/griffon_8000td.md">
       <data key="n0">izdelie_griffon_8000td</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/griffon_8000td_часть_grebnye_vinty.md">
       <data key="n0">часть_griffon_8000td_grebnye_vinty</data>
@@ -2628,7 +2628,7 @@
     <node id="реальные данные/изделия/iridium_9602.md">
       <data key="n0">izdelie_iridium_9602</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/iridium_9602_часть_antennyi_razem.md">
       <data key="n0">часть_iridium_9602_antennyi_razem</data>
@@ -3578,7 +3578,7 @@
     <node id="реальные данные/изделия/m2a1-7_ognemyot.md">
       <data key="n0">izdelie_m2a1-7_ognemyot</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/m2a1-7_ognemyot_часть_m2a1_7_ballon_azota.md">
       <data key="n0">часть_m2a1-7_ognemyot_m2a1_7_ballon_azota</data>
@@ -4588,7 +4588,7 @@
     <node id="реальные данные/изделия/optovolokonnaya_shina.md">
       <data key="n0">izdelie_optovolokonnaya_shina</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-11-29</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/optovolokonnaya_shina_часть_ekranirovannye_moduli.md">
       <data key="n0">часть_optovolokonnaya_shina_ekranirovannye_moduli</data>
@@ -5283,7 +5283,7 @@
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md">
       <data key="n0">izdelie_rimator_maskirovochnyi_kostyum</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/rimator_maskirovochnyi_kostyum_часть_rimator_furnitura.md">
       <data key="n0">часть_rimator_maskirovochnyi_kostyum_rimator_furnitura</data>
@@ -12008,7 +12008,7 @@
     <node id="результаты/модели/afj60/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/afj60/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -12063,7 +12063,7 @@
     <node id="результаты/модели/afj70/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/afj70/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -12473,7 +12473,7 @@
     <node id="результаты/модели/fk_carrier/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/fk_carrier/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -12538,7 +12538,7 @@
     <node id="результаты/модели/fk_hover/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/fk_hover/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -12583,7 +12583,7 @@
     <node id="результаты/модели/g22/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/g22/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -12653,12 +12653,12 @@
     <node id="результаты/модели/grace/реальная реализация/flir_lepton_3_5/_index.md">
       <data key="n0">izdelie_flir_lepton_3_5</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md">
       <data key="n0">izdelie_glyukoznyi_bte_zebda</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/grace/реальная реализация/gps_ins_an_vsn_8/_index.md">
       <data key="n0">izdelie_gps_ins_an_vsn_8</data>
@@ -12668,7 +12668,7 @@
     <node id="результаты/модели/harvester/реальная реализация/boston_dynamics_atlas/_index.md">
       <data key="n0">izdelie_boston_dynamics_atlas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -12733,7 +12733,7 @@
     <node id="результаты/модели/hk003/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -12908,7 +12908,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -12978,7 +12978,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md">
       <data key="n0">izdelie_m112_podryvnoi_zaryad</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13198,12 +13198,12 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td/_index.md">
       <data key="n0">izdelie_griffon_8000td</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -13253,7 +13253,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13298,7 +13298,7 @@
     <node id="результаты/модели/hk_jet/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -13363,7 +13363,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -13413,7 +13413,7 @@
     <node id="результаты/модели/hk_satellite/реальная реализация/flir_boson_640/_index.md">
       <data key="n0">izdelie_flir_boson_640</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -13423,17 +13423,17 @@
     <node id="результаты/модели/hk_satellite/реальная реализация/iridium_9602/_index.md">
       <data key="n0">izdelie_iridium_9602</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md">
       <data key="n0">izdelie_mr-103g_dvigatel_korrekcii</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md">
       <data key="n0">izdelie_r23m_kartech</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md">
       <data key="n0">izdelie_radiatsionno-stoikii_neiromorfnyi_tmr</data>
@@ -13923,12 +13923,12 @@
     <node id="результаты/модели/i950/реальная реализация/flir_boson_640/_index.md">
       <data key="n0">izdelie_flir_boson_640</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/gidravlicheskie_iskusstvennye_myshtsy_makkibbena/_index.md">
       <data key="n0">izdelie_gidravlicheskie_iskusstvennye_myshtsy_makkibbena</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13968,7 +13968,7 @@
     <node id="результаты/модели/john_henry/реальная реализация/optovolokonnaya_shina/_index.md">
       <data key="n0">izdelie_optovolokonnaya_shina</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -14003,7 +14003,7 @@
     <node id="результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav11/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -14063,7 +14063,7 @@
     <node id="результаты/модели/lav21/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav21/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -14123,7 +14123,7 @@
     <node id="результаты/модели/lav31/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav31/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -14183,7 +14183,7 @@
     <node id="результаты/модели/lav41/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav41/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -14243,7 +14243,7 @@
     <node id="результаты/модели/lav51/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav51/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -14453,7 +14453,7 @@
     <node id="результаты/модели/mhk_drone/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/mhk_drone/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14508,7 +14508,7 @@
     <node id="результаты/модели/mini_hunter/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/mini_hunter/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14873,7 +14873,7 @@
     <node id="результаты/модели/nh101/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh101/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15168,7 +15168,7 @@
     <node id="результаты/модели/nha10/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha10/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15228,7 +15228,7 @@
     <node id="результаты/модели/nha17/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha17/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15288,7 +15288,7 @@
     <node id="результаты/модели/nha20/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha20/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15348,7 +15348,7 @@
     <node id="результаты/модели/nha27/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha27/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15408,7 +15408,7 @@
     <node id="результаты/модели/nha30/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha30/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15473,7 +15473,7 @@
     <node id="результаты/модели/rev6/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev6/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15533,7 +15533,7 @@
     <node id="результаты/модели/rev7/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev7/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -15713,7 +15713,7 @@
     <node id="результаты/модели/rv12_dart/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rv12_dart/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16038,7 +16038,7 @@
     <node id="результаты/модели/sea_scorpion/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/sea_scorpion/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16098,7 +16098,7 @@
     <node id="результаты/модели/seeker/реальная реализация/granatomet_m320/_index.md">
       <data key="n0">izdelie_granatomet_m320</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/seeker/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16398,7 +16398,7 @@
     <node id="результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md">
       <data key="n0">izdelie_m112_podryvnoi_zaryad</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_bomb/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -16458,7 +16458,7 @@
     <node id="результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md">
       <data key="n0">izdelie_m112_podryvnoi_zaryad</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_mine/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -16583,7 +16583,7 @@
     <node id="результаты/модели/t000/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md">
       <data key="n0">izdelie_rimator_maskirovochnyi_kostyum</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t000/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -18373,7 +18373,7 @@
     <node id="результаты/модели/t799/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md">
       <data key="n0">izdelie_rimator_maskirovochnyi_kostyum</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t799/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -18728,7 +18728,7 @@
     <node id="результаты/модели/t808/реальная реализация/m2a1-7_ognemyot/_index.md">
       <data key="n0">izdelie_m2a1-7_ognemyot</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t808/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -19323,7 +19323,7 @@
     <node id="результаты/модели/t90/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t90/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
@@ -19928,7 +19928,7 @@
     <node id="результаты/модели/tq7/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/tq7/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -35130,31 +35130,31 @@
     </edge>
     <edge id="e3562" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3563" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3564" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3565" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3566" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3567" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3568" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3569" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
@@ -35166,51 +35166,51 @@
     </edge>
     <edge id="e3571" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3572" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3573" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3574" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/becu.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3575" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/becu.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3576" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/becu.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3577" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3578" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3579" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3580" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/halkogenidnoe_ik_steklo.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3581" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/halkogenidnoe_ik_steklo.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3582" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/halkogenidnoe_ik_steklo.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e3583" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -58398,99 +58398,99 @@
     </edge>
     <edge id="e9379" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/1303-00-0.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9380" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/1303-00-0.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9381" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/1303-00-0.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9382" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/14808-60-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9383" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/14808-60-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9384" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/14808-60-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9385" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9386" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9387" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9388" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9389" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9390" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9391" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/ingaas.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9392" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/ingaas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9393" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/ingaas.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9394" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/kovar.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9395" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/kovar.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9396" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9397" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9398" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9399" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9400" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9401" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/стандарты/ETSI EN 301 489.md">
       <data key="e0">стандарт</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9402" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/стандарты/FCC Part 15.md">
       <data key="e0">стандарт</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9403" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">id/stem</data>
@@ -80066,7 +80066,7 @@
     </edge>
     <edge id="e14796" source="реальные данные/материалы/merino_sherst.md" target="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14797" source="реальные данные/материалы/n42.md" target="реальные данные/материалы/invar_36.md">
       <data key="e0">альтернатива</data>
@@ -83478,7 +83478,7 @@
     </edge>
     <edge id="e15649" source="реальные данные/стандарты/ETSI EN 301 489.md" target="реальные данные/изделия/optovolokonnaya_shina.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15650" source="реальные данные/стандарты/ETSI EN 301 489.md" target="реальные данные/изделия/optovolokonnaya_shina_часть_ekranirovannye_moduli.md">
       <data key="e0">md-ссылка</data>
@@ -83622,7 +83622,7 @@
     </edge>
     <edge id="e15685" source="реальные данные/стандарты/FCC Part 15.md" target="реальные данные/изделия/optovolokonnaya_shina.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15686" source="реальные данные/стандарты/FCC Part 15.md" target="реальные данные/изделия/optovolokonnaya_shina_часть_ekranirovannye_moduli.md">
       <data key="e0">md-ссылка</data>
@@ -84218,7 +84218,7 @@
     </edge>
     <edge id="e15834" source="реальные данные/стандарты/IEC 60068.md" target="реальные данные/изделия/flir_boson_640.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15835" source="реальные данные/стандарты/IEC 60068.md" target="реальные данные/изделия/flir_boson_640_часть_boson_640_fpa.md">
       <data key="e0">md-ссылка</data>
@@ -86678,7 +86678,7 @@
     </edge>
     <edge id="e16449" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/изделия/optovolokonnaya_shina.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16450" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">md-ссылка</data>
@@ -86894,7 +86894,7 @@
     </edge>
     <edge id="e16503" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/flir_boson_640.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16504" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/flir_boson_640_часть_boson_640_fpa.md">
       <data key="e0">md-ссылка</data>
@@ -86974,7 +86974,7 @@
     </edge>
     <edge id="e16523" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/granatomet_m320.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16524" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/granatomet_m320_часть_korpus.md">
       <data key="e0">md-ссылка</data>
@@ -90502,7 +90502,7 @@
     </edge>
     <edge id="e17405" source="результаты/модели/harvester/реальная реализация/boston_dynamics_atlas/_index.md" target="реальные данные/изделия/boston_dynamics_atlas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17406" source="результаты/модели/harvester/реальная реализация/boston_dynamics_atlas/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -97630,7 +97630,7 @@
     </edge>
     <edge id="e19187" source="результаты/модели/i950/реальная реализация/flir_boson_640/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19188" source="результаты/модели/i950/реальная реализация/gidravlicheskie_iskusstvennye_myshtsy_makkibbena/_index.md" target="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md">
       <data key="e0">используемое</data>
@@ -97658,7 +97658,7 @@
     </edge>
     <edge id="e19194" source="результаты/модели/i950/реальная реализация/gidravlicheskie_iskusstvennye_myshtsy_makkibbena/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19195" source="результаты/модели/i950/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
@@ -101266,7 +101266,7 @@
     </edge>
     <edge id="e20096" source="результаты/модели/mini_hunter/реальная реализация/fn_m249_para/_index.md" target="фантастические данные/модели/mini_hunter.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20097" source="результаты/модели/mini_hunter/реальная реализация/iridium_sbd/_index.md" target="реальные данные/изделия/iridium_sbd.md">
       <data key="e0">используемое</data>
