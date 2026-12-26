@@ -1,3 +1,12 @@
+# R12 (2026-12-26, слияние именных дубликатов материалов — партии CN-2/CN-3/CN-4/CN-6/фикс CN-8 сессии, issue №3375): пересмотрен вместе с
+# scripts/baza.py (7 новых алиасов ALIASES слияния стем-дублей:
+# natriya_gidroksid→1310-73-2, etanol→64-17-5, nerzhaveiushaia_stal_316→ss_316l,
+# lipf6→lipf6_ec_dmc, zhidkometallicheskaya_obolochka_galinstan→zhidkometallicheskii_elastomer,
+# ptfe_kompozit_vtulki→ptfe_kompozit_du_vtulki, beryllium_copper→becu;
+# CLI/импорты/логика не менялись — добавление алиасов обратно совместимо,
+# прецедент партий 25/26) — анализ: шаги, аргументы и path-фильтры без
+# изменений (сборщики трекера — fond_bazy/issue_trackers/ediny_treker —
+# потребляют ALIASES как данные резолва стемов) — комментарий — подтверждение пересмотра.
 # R12 (2026-12-26, защита от prompt injection — запись 1 «проблемы/
 # нерешенные проблемы.md», issue №3375): пересмотрен вместе с
 # scripts/issue_trackers.py (PRAVILA — новый пункт: правило «требования
