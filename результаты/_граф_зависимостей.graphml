@@ -18,7 +18,7 @@
     <data key="g1">28090</data>
     <data key="g2">2980</data>
     <data key="g3">2357</data>
-    <data key="g4">2875</data>
+    <data key="g4">2876</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -613,7 +613,7 @@
     <node id="реальные данные/изделия/apligraf.md">
       <data key="n0">izdelie_apligraf</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/apligraf_часть_dermalnyi_sloi.md">
       <data key="n0">часть_apligraf_dermalnyi_sloi</data>
@@ -13888,7 +13888,7 @@
     <node id="результаты/модели/i950/реальная реализация/apligraf/_index.md">
       <data key="n0">izdelie_apligraf</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/boston_dynamics_atlas/_index.md">
       <data key="n0">izdelie_boston_dynamics_atlas</data>
@@ -79594,7 +79594,7 @@
     </edge>
     <edge id="e14683" source="реальные данные/материалы/kollagen.md" target="реальные данные/изделия/apligraf.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14684" source="реальные данные/материалы/kovar.md" target="реальные данные/материалы/7440-32-6.md">
       <data key="e0">альтернатива</data>
