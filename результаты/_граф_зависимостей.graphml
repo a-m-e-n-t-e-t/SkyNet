@@ -18,7 +18,7 @@
     <data key="g1">28710</data>
     <data key="g2">3030</data>
     <data key="g3">2406</data>
-    <data key="g4">3112</data>
+    <data key="g4">3114</data>
     <data key="g5">425</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8098,7 +8098,7 @@
     <node id="реальные данные/материалы/bi-sb.md">
       <data key="n0">material_bi-sb</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/bi2se3.md">
       <data key="n0">material_bi2se3</data>
@@ -8123,7 +8123,7 @@
     <node id="реальные данные/материалы/bronze_cusn.md">
       <data key="n0">material_bronze_cusn</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/bs4360_43b.md">
       <data key="n0">material_bs4360_43b</data>
@@ -80107,11 +80107,11 @@
     </edge>
     <edge id="e14730" source="реальные данные/материалы/bi-sb.md" target="реальные данные/материалы/7440-69-9.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14731" source="реальные данные/материалы/bi-sb.md" target="реальные данные/материалы/bi2se3.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14732" source="реальные данные/материалы/bi2se3.md" target="реальные данные/материалы/1304-82-1.md">
       <data key="e0">md-ссылка</data>
@@ -80187,7 +80187,7 @@
     </edge>
     <edge id="e14750" source="реальные данные/материалы/bronze_cusn.md" target="реальные данные/материалы/c7025.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14751" source="реальные данные/материалы/bronze_cusn.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">альтернатива</data>
@@ -80347,7 +80347,7 @@
     </edge>
     <edge id="e14790" source="реальные данные/материалы/c7025.md" target="реальные данные/материалы/bronze_cusn.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14791" source="реальные данные/материалы/c7025.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">альтернатива</data>
@@ -81111,11 +81111,11 @@
     </edge>
     <edge id="e14981" source="реальные данные/материалы/fosfornaya_bronza.md" target="реальные данные/материалы/bronze_cusn.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14982" source="реальные данные/материалы/fosfornaya_bronza.md" target="реальные данные/материалы/bronze_cusn.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14983" source="реальные данные/материалы/fosfornaya_bronza.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">альтернатива</data>
@@ -81707,7 +81707,7 @@
     </edge>
     <edge id="e15130" source="реальные данные/материалы/latun_cw724r.md" target="реальные данные/материалы/bronze_cusn.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15131" source="реальные данные/материалы/latun_cw724r.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">альтернатива</data>
@@ -83307,7 +83307,7 @@
     </edge>
     <edge id="e15530" source="реальные данные/материалы/sige.md" target="реальные данные/материалы/bi-sb.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15531" source="реальные данные/материалы/sige.md" target="реальные данные/материалы/half-heusler.md">
       <data key="e0">альтернатива</data>
