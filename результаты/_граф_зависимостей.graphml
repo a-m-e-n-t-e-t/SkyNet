@@ -16,9 +16,9 @@
   <graph id="graf_zavisimostei" edgedefault="directed">
     <data key="g0">4357</data>
     <data key="g1">28710</data>
-    <data key="g2">3030</data>
+    <data key="g2">3031</data>
     <data key="g3">2406</data>
-    <data key="g4">3114</data>
+    <data key="g4">3116</data>
     <data key="g5">425</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9003,7 +9003,7 @@
     <node id="реальные данные/материалы/pek.md">
       <data key="n0">material_pek</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/pekk.md">
       <data key="n0">material_pekk</data>
@@ -9033,7 +9033,7 @@
     <node id="реальные данные/материалы/pfa.md">
       <data key="n0">material_pfa</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-18</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/plastic_qfp.md">
       <data key="n0">material_plastic_qfp</data>
@@ -78191,7 +78191,7 @@
     </edge>
     <edge id="e14251" source="реальные данные/материалы/31694-16-3.md" target="реальные данные/материалы/pek.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14252" source="реальные данные/материалы/31694-16-3.md" target="реальные данные/материалы/pekk.md">
       <data key="e0">альтернатива</data>
@@ -78235,7 +78235,7 @@
     </edge>
     <edge id="e14262" source="реальные данные/материалы/32075-68-6.md" target="реальные данные/материалы/pek.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14263" source="реальные данные/материалы/32075-68-6.md" target="реальные данные/материалы/pekk.md">
       <data key="e0">альтернатива</data>
@@ -80835,7 +80835,7 @@
     </edge>
     <edge id="e14912" source="реальные данные/материалы/ectfe.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14913" source="реальные данные/материалы/electrical_steel.md" target="реальные данные/материалы/metglas.md">
       <data key="e0">альтернатива</data>
@@ -81055,11 +81055,11 @@
     </edge>
     <edge id="e14967" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14968" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14969" source="реальные данные/материалы/fkm-silikon.md" target="реальные данные/стандарты/ASTM D1418.md">
       <data key="e0">стандарт</data>
@@ -82787,15 +82787,15 @@
     </edge>
     <edge id="e15400" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/ectfe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15401" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/fep.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15402" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/fep.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15403" source="реальные данные/материалы/plastic_qfp.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
