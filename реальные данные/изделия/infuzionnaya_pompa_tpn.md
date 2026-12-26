@@ -305,6 +305,17 @@ graph TD
 
 Медицинское изделие — режимы и растворы по назначению; амбулаторное ношение — масса 674 г с аккумулятором. Материалы корпусных деталей/механизма/крепежа и химия ячеек аккумулятора производителем не публикуются — в BOM типовые оценки класса с пометками (прецедент M112/fn_m249).
 
+## Варианты реализации
+
+Линейка амбулаторных инфузионных помп CURLIN (Moog) на общей криволинейной перистальтической платформе:
+
+- CURLIN 8000 — мульти-терапевтическая система домашней инфузии (данная карточка); вариант системы с ПО Enterprise Solution (ES) — 510(k) K232793 (FDA);
+- CURLIN 6000 — домашняя инфузия, пять режимов доставки (Continuous, Variable и др.), библиотека лекарств; исполнение 6000 CMS;
+- CURLIN PainSmart IOD — помпа для терапии боли;
+- Curlin 4000 — ранняя модель линейки; Curlin 4000/6000/PainSmart входили в отзыв FDA класса 2 (подача на 1.2–6.8 % быстрее запрограммированной).
+
+Наборы введения серии 380 совместимы с 8000 и 6000; Protocol Library Safety System (PLSS) — для 6000 и PainSmart.
+
 ## Аналоги и заменители
 
 Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
@@ -320,6 +331,10 @@ graph TD
 - Moog — CURLIN Ambulatory Infusion Pumps (patented curvilinear peristaltic design): https://www.moog.com/markets/medical-devices/infusion-therapy.html (проверено 2026-12-26)
 - https://www.cardiacdirect.com/product/curlin-6000-ambulatory-infusion-pump/ (цена класс-аналога линейки)
 - https://www.avabio.com/curlin-8000-ambulatory-infusion-pump (независимое подтверждение размеров/массы)
+- FDA 510(k) K232793 — Curlin 8000 Ambulatory Infusion System; Enterprise Solution (ES) Software: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232793 (проверено 2026-12-26)
+- FDA — Class 2 Device Recall, Curlin Ambulatory Volumetric Infusion Pumps (4000/6000/PainSmart; 1.2–6.8 % быстрее программы): https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfres/res.cfm?id=142508 (проверено 2026-12-26)
+- Moog — Next-Generation CURLIN 380 Administration Sets (совместимость с 8000/6000): https://www.moogmedical.com/new-curlin-380-administration-sets-released (проверено 2026-12-26)
+- INS Learning Center — Moog (CURLIN 6000: пять режимов доставки, drug library): https://www.learningcenter.ins1.org/Moog (проверено 2026-12-26)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
@@ -332,3 +347,4 @@ graph TD
 - [x] Полнота состава — частичная сверка от перечня источника (спецификации Moog), честное «не_проверено» с причиной (правила_полноты_состава.md п. 4 раздела 4).
 
 <!-- AI review: 2026-12-26 — партия С5 (Трекер 2 «настоящие без декомпозиции», директива 2026-12-14): декомпозиция на 9 неделимых частей выполнена (веб-ресёрч: полные спецификации производителя; материалы корпусных деталей/механизма/крепежа и химия ячеек — типовые оценки с пометками); BOM, наследуемые_материалы, технологии_частей (все технологии — существующие карточки), отбрасывание_при_интеграции, полнота_состава (частичная сверка) — см. коммит партии -->
+<!-- AI review: 2026-12-26 — партия С4 (Трекер 7 §4 «разделы тела», зона реальные данные/изделия): добавлен раздел «Варианты реализации» (линейка CURLIN: 8000 + ES — K232793, 6000/CMS, PainSmart IOD, 4000 + отзыв FDA; наборы 380, PLSS — Moog, FDA, INS) — см. коммит партии -->
