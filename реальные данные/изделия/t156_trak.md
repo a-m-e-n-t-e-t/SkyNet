@@ -41,7 +41,7 @@ id: izdelie_t156_trak
   форма: цельная резиновая подушка
   доля_массы: 0.4
   оптимальная_структура:
-    вариант_id: rezina-nezapolnen
+    вариант_id: rezina-amorfnyi-vulkanizat
     обоснование_выбора: 'цельная интегральная подушка (класс эластомеров)'
     источник_обоснования: web_search
 - часть: часть_t156_trak_soedinitelnye_elementy

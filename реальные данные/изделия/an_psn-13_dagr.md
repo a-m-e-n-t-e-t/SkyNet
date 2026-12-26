@@ -66,7 +66,7 @@ id: izdelie_an_psn-13_dagr
   форма: корпус из сплава поликарбонат/ПБТ
   доля_массы: 0.23
   оптимальная_структура:
-    вариант_id: pc_pbt_splav-nezapolnen
+    вариант_id: pc_pbt_splav-polukristallicheskyi
     обоснование_выбора: 'сплав PC/ПБТ ударопрочного корпуса — материал по спецификации NSN 5825-01-516-8038 (PartTarget)'
     источник_обоснования: web_search
 - часть: часть_an_psn-13_dagr_istochnik_pitaniya

@@ -41,7 +41,7 @@ id: izdelie_pruzhinnye_vibroopory
   форма: упругая резиновая прокладка опоры
   доля_массы: 0.3
   оптимальная_структура:
-    вариант_id: rezina-nezapolnen
+    вариант_id: rezina-amorfnyi-vulkanizat
     обоснование_выбора: 'вулканизованная резина прокладки: демпфирование ~0,05 (на порядок выше стальной пружины, HESSP), срез высокочастотной вибрации'
     источник_обоснования: web_search
 - часть: часть_pruzhinnye_vibroopory_krepzhnye_plastiny
