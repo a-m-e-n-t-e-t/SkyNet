@@ -195,6 +195,11 @@ ALIASES = {
     # «состав и свойства — домен карточки материала zhidkometallicheskii_elastomer»);
     # материал-заглушка удалена, прецедент liquid_metal_polyalloy
     "zhidkometallicheskaya_obolochka_galinstan": "zhidkometallicheskii_elastomer",  # оболочка — композит жидкий металл+эластомер
+    # партия CN-6 (issue №3375, 2026-12-26): заглушка ptfe_kompozit_vtulki — пустой
+    # дубль имени заполненной карточки-формы DU (тело удалённой карточки-формы
+    # называло себя «PTFE-композит втулки (DU)» — то же, что ptfe_kompozit_du_vtulki);
+    # обе — сироты миграции партии 4 без машиночитаемых ссылок
+    "ptfe_kompozit_vtulki": "ptfe_kompozit_du_vtulki",  # PTFE-композит втулки — карточка DU
 }
 
 # родительские ключи YAML, под которыми живут списки ссылок на материалы
