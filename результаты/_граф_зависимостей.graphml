@@ -16,7 +16,7 @@
   <graph id="graf_zavisimostei" edgedefault="directed">
     <data key="g0">4364</data>
     <data key="g1">28610</data>
-    <data key="g2">3009</data>
+    <data key="g2">3013</data>
     <data key="g3">2400</data>
     <data key="g4">3090</data>
     <data key="g5">426</data>
@@ -8083,7 +8083,7 @@
     <node id="реальные данные/материалы/belkovyi_kapsid.md">
       <data key="n0">material_belkovyi_kapsid</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/beryllium_copper.md">
       <data key="n0">material_beryllium_copper</data>
@@ -8453,7 +8453,7 @@
     <node id="реальные данные/материалы/gidrogel_hema.md">
       <data key="n0">material_gidrogel_hema</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="n0">material_glass_ceramic_bcas</data>
@@ -8743,7 +8743,7 @@
     <node id="реальные данные/материалы/membrannye_belki.md">
       <data key="n0">material_membrannye_belki</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/merino_sherst.md">
       <data key="n0">material_merino_sherst</data>
@@ -8873,7 +8873,7 @@
     <node id="реальные данные/материалы/nukleinovye_kisloty.md">
       <data key="n0">material_nukleinovye_kisloty</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/opticheskoe_steklo.md">
       <data key="n0">material_opticheskoe_steklo</data>
