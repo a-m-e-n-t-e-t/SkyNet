@@ -92,7 +92,7 @@ scaling_type: количественный
   выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 1999   # официальный магазин RoboSense (store.robosense.ai): AC1 Active Camera — $1 999,00; реселлеры $2 599–3 000 (roboticscenter.ai / sonnyrobotics.com / openelab.com); проверено 2026-12-26 (ворота Т09 — прежний долг снят)
 полнота_состава:
   статус: проверено
   охват: материалы_и_технологии
@@ -247,7 +247,7 @@ scaling_type: количественный
       https://store.robosense.ai/products/ac1
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-08'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -320,6 +320,7 @@ RoboSense AC1 Active Camera — активная камера (твердоте�
 - RoboSense AC1 Camera — aifitlab (FOV, слепая зона, точность) — https://aifitlab.com/products/robosense-ac1-camera
 - RoboSense wiki — FAQ (−20…+60 °C) — https://robosense-wiki-en.readthedocs.io/en/latest/FAQ/FAQ.html
 - RoboSense AC1 — EcoLeap Solutions (120°×60°, 144°×78°) — https://www.ecoleapsolutions.com/products/lidar-sensors/robosense-ac1
+- Официальный магазин RoboSense — AC1 Active Camera: $1 999,00 — https://store.robosense.ai/products/ac1 (проверено 2026-12-26; ворота Т09 — прежний долг снят); реселлеры: roboticscenter.ai $2 599, sonnyrobotics.com $2 784, openelab.com $2 999,99
 
 ## Декомпозиция
 

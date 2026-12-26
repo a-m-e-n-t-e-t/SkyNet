@@ -96,7 +96,7 @@ scaling_type: количественный
   выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 493   # ARS408-21 — официальная цена Continental не публикуется (OEM-компонент); оценка по прайсам рынка: импорт-листинги AliExpress $493,19 (скидка 4% от $513,74) / Alibaba $493,20–548 (5 шт: $475,20); проверено 2026-12-26 (ворота Т09)
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -111,7 +111,7 @@ scaling_type: количественный
       https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-12-08
+  обновлено: '2026-12-26'
 полнота_состава:
   статус: проверено
   охват: материалы_и_технологии
@@ -232,6 +232,7 @@ Continental ARS408-21 — твердотельный радар большой �
 - TI AWR1843 — Single-Chip 77–79 GHz FMCW Radar Sensor — https://www.ti.com/product/AWR1843
 - AUMOVIO (Continental Engineering Solutions) — ARS 408 — https://engineering-solutions.aumovio.com/components/ars-408
 - ResearchGate — Automotive Radar in a UAV (ARS-408: 60 мс, 256 кластеров) — https://www.researchgate.net/publication/343558360_Automotive_Radar_in_a_UAV_to_Assess_Earth_Surface_Processes_and_Land_Responses
+- Цена ARS408-21 (оценка по прайсам рынка — официальная цена Continental не публикуется): импорт-листинги AliExpress $493,19 (скидка 4% от $513,74) — https://www.aliexpress.com/item/1005012345997276.html; Alibaba $493,20–548 — https://www.alibaba.com/product-detail/1601113702105.html (проверено 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

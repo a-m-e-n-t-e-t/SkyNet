@@ -163,6 +163,7 @@ scaling_type: количественный
   выработка_тепла_W: 4.9
 наследуемые: {}
 дополнительные:
+  цена_usd: 36.95   # BCAP3000 P270 K04 (снятая с производства ячейка Maxwell) — Electronic Surplus: $36,95 regular (special $22,98; READY TO SHIP), CN-поставщики Alibaba $15–22; проверено 2026-12-26 (ворота Т09)
   примечание_масса_kg: '0.5 — номинал; диапазон 0.1–5 (v6: одно значение — одно свойство)'
   примечание_выработка_тепла_W: '4.9 — номинал; диапазон 0.05–12.8 (v6: одно значение — одно свойство)'
   обоснование_габаритов: 'bbox цилиндра Ø60.4×138 мм — BCAP3000 P270 K04/K05: 2.390"
@@ -191,7 +192,7 @@ scaling_type: количественный
   источник:
     тип: 'user_input'
   создано: '2026-11-03'
-  обновлено: '2026-12-22'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # Изделие: Суперконденсаторы
@@ -262,6 +263,7 @@ EDLC: спиральная намотка «электрод | сепарато�
 - Maxwell Technologies datasheet «2.7V 3000F Ultracapacitor Cell BCAP3000 P270» — ESR_DC=0.29 мОм, формула IMAX (максимальный непрерывный ток): https://maxwell.com/wp-content/uploads/2024/07/3003279-EN.3_DS_2.7V-3000F-Cell-BCAP3000-P270_20240704.pdf (проверено 2026-11-08)
 - Maxwell K2 Series 650–3000F datasheet — Maximum Continuous Current: 130 A_RMS (ΔT=15°C), 210 A_RMS (ΔT=40°C): https://media.pneda.com/datasheetfiles/130135.pdf (проверено 2026-11-08)
 - Maxwell BCAP3000 P270 K04/K05 — габариты ячейки Ø60.4 мм × 138 мм (2.390″ Dia × 5.433″ L), масса 0.51 кг (1.124 lbs): datasheet 3003279-EN.3 + дистрибьюторские листинги Mouser/DigiKey (проверено 2026-11-09)
+- Цена BCAP3000 P270 K04 (снятая с производства ячейка): Electronic Surplus — $36,95 regular / $22,98 special (READY TO SHIP) — https://www.electronicsurplus.com/maxwell-bcap3000-p270-k04-supercapacitors-ultracapacitors-27v-3000-farads; CN-поставщики Alibaba $15–22 — https://www.alibaba.com/product-detail/2-7V-BCAP3000-P270-K04-3000F_62099973781.html (проверено 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

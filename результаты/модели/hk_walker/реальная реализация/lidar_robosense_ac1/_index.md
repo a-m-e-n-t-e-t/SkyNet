@@ -33,6 +33,7 @@ id: izdelie_lidar_robosense_ac1
   lifetime_years:
     computed_from: SkyNet-HKWalker
 дополнительные:
+  цена_usd: 1999   # синхронизировано с карточкой-оригиналом (официальный магазин RoboSense: AC1 — $1 999,00; реселлеры $2 599–3 000); ворота Т09 — 2026-12-26
   примечание_масса_kg: 'номинал из карточки-оригинала (v6: одно значение — одно свойство)'
   время_сборки_ч: 1.5
   уникальные_особенности: 'назначение модели SkyNet-HKWalker: копия закрывает подсистему «сенсоры» (ведомость реализаций, Трекер 0); состав и параметры — карточка-оригинал'
@@ -49,7 +50,7 @@ id: izdelie_lidar_robosense_ac1
     url: 'https://robosense-wiki-en.readthedocs.io/en/latest/product/sensor.html; https://www.robosense.ai/en/news-show-1884; https://store.robosense.ai/products/ac1'
     дата: '2026-12-25'
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 ---
 
 # Изделие: LIDAR RoboSense AC1 — реализация SkyNet-HKWalker

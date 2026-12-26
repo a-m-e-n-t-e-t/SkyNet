@@ -30,6 +30,7 @@ id: izdelie_tverdotelnyi_mmwave_radar
   lifetime_years:
     computed_from: SkyNet-HKWalker
 дополнительные:
+  цена_usd: 493   # синхронизировано с карточкой-оригиналом (импорт-листинги ARS408-21: AliExpress $493,19 / Alibaba $493,20–548; официальная цена не публикуется); ворота Т09 — 2026-12-26
   примечание_масса_kg: 'номинал из карточки-оригинала (v6: одно значение — одно свойство)'
   время_сборки_ч: 1.5
   уникальные_особенности: 'назначение модели SkyNet-HKWalker: копия закрывает подсистему «сенсоры» (ведомость реализаций, Трекер 0); состав и параметры — карточка-оригинал'
@@ -46,7 +47,7 @@ id: izdelie_tverdotelnyi_mmwave_radar
     url: 'https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf; http://www.compotrade.ru/upload/variants/10/3/21c7caf12cd47e0d1afe53f3340095f6.pdf; https://advancedstructures.in/product-studies/automotive/continental-ars-4b-radar-teardown-should-cost-analysis'
     дата: '2026-12-25'
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 ---
 
 # Изделие: Ммволновой радар ARS408 — реализация SkyNet-HKWalker
