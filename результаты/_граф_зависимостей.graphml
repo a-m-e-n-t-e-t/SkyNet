@@ -18,7 +18,7 @@
     <data key="g1">28127</data>
     <data key="g2">2983</data>
     <data key="g3">2360</data>
-    <data key="g4">3022</data>
+    <data key="g4">3176</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -993,7 +993,7 @@
     <node id="реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60_часть_akkumulyatornyi_blok.md">
       <data key="n0">часть_chetyrehnogaya_roboplatforma_vision60_akkumulyatornyi_blok</data>
@@ -1693,7 +1693,7 @@
     <node id="реальные данные/изделия/eo_ir_kamera.md">
       <data key="n0">izdelie_eo_ir_kamera</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/eo_ir_kamera_часть_eo_kanal_4k.md">
       <data key="n0">часть_eo_ir_kamera_eo_kanal_4k</data>
@@ -2388,7 +2388,7 @@
     <node id="реальные данные/изделия/hasel.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-08</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/hasel_часть_elektrody.md">
       <data key="n0">часть_hasel_elektrody</data>
@@ -2748,7 +2748,7 @@
     <node id="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md">
       <data key="n0">izdelie_kanalnoventilyatornaya_platforma_thawk</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-17</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk_часть_avionika_i_nagruzka.md">
       <data key="n0">часть_kanalnoventilyatornaya_platforma_thawk_avionika_i_nagruzka</data>
@@ -5118,7 +5118,7 @@
     <node id="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="n0">izdelie_radiatsionno-stoikii_neiromorfnyi_tmr</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-08</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr_часть_neiromorfnyi_tmr_kremnievaya_shina.md">
       <data key="n0">часть_radiatsionno-stoikii_neiromorfnyi_tmr_neiromorfnyi_tmr_kremnievaya_shina</data>
@@ -5218,7 +5218,7 @@
     <node id="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-08</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/reshetchatyi_karkas_часть_obshivka.md">
       <data key="n0">часть_reshetchatyi_karkas_obshivka</data>
@@ -6068,7 +6068,7 @@
     <node id="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/tverdooksidnyi_toplivnyi_element_часть_anode.md">
       <data key="n0">часть_tverdooksidnyi_toplivnyi_element_anode</data>
@@ -6413,7 +6413,7 @@
     <node id="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md">
       <data key="n0">izdelie_vodometnyi_dvizhitel_castoldi_td490hct</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-17</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct_часть_anody_i_rychagi.md">
       <data key="n0">часть_vodometnyi_dvizhitel_castoldi_td490hct_anody_i_rychagi</data>
@@ -12683,7 +12683,7 @@
     <node id="результаты/модели/harvester/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -12693,7 +12693,7 @@
     <node id="результаты/модели/harvester/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -12703,7 +12703,7 @@
     <node id="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -12728,7 +12728,7 @@
     <node id="результаты/модели/hk003/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -12738,7 +12738,7 @@
     <node id="результаты/модели/hk003/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -12748,7 +12748,7 @@
     <node id="результаты/модели/hk003/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -12758,7 +12758,7 @@
     <node id="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -12913,7 +12913,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/kolesnaya_roboplatforma_kiva/_index.md">
       <data key="n0">izdelie_kolesnaya_roboplatforma_kiva</data>
@@ -12928,7 +12928,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -12938,7 +12938,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -12963,12 +12963,12 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -12983,7 +12983,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -12993,7 +12993,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13148,7 +13148,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13158,7 +13158,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13168,7 +13168,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13208,7 +13208,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13218,7 +13218,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13228,7 +13228,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13263,7 +13263,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13273,7 +13273,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13288,7 +13288,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md">
       <data key="n0">izdelie_vodometnyi_dvizhitel_castoldi_td490hct</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13303,12 +13303,12 @@
     <node id="результаты/модели/hk_jet/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md">
       <data key="n0">izdelie_kanalnoventilyatornaya_platforma_thawk</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13318,12 +13318,12 @@
     <node id="результаты/модели/hk_jet/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md">
       <data key="n0">izdelie_radiatsionno-stoikii_neiromorfnyi_tmr</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13333,7 +13333,7 @@
     <node id="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13358,7 +13358,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -13368,7 +13368,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13378,7 +13378,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13388,7 +13388,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13418,7 +13418,7 @@
     <node id="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/iridium_9602/_index.md">
       <data key="n0">izdelie_iridium_9602</data>
@@ -13438,12 +13438,12 @@
     <node id="результаты/модели/hk_satellite/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md">
       <data key="n0">izdelie_radiatsionno-stoikii_neiromorfnyi_tmr</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13728,12 +13728,12 @@
     <node id="результаты/модели/hk_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
@@ -13748,7 +13748,7 @@
     <node id="результаты/модели/hk_walker/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
@@ -13758,7 +13758,7 @@
     <node id="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
@@ -13958,7 +13958,7 @@
     <node id="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md">
       <data key="n0">izdelie_eo_ir_kamera</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md">
       <data key="n0">izdelie_ibm_northpole</data>
@@ -13998,7 +13998,7 @@
     <node id="результаты/модели/lav11/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14008,7 +14008,7 @@
     <node id="результаты/модели/lav11/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14058,7 +14058,7 @@
     <node id="результаты/модели/lav21/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav21/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14068,7 +14068,7 @@
     <node id="результаты/модели/lav21/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav21/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14118,7 +14118,7 @@
     <node id="результаты/модели/lav31/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav31/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14128,7 +14128,7 @@
     <node id="результаты/модели/lav31/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14178,7 +14178,7 @@
     <node id="результаты/модели/lav41/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav41/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14188,7 +14188,7 @@
     <node id="результаты/модели/lav41/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav41/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14238,7 +14238,7 @@
     <node id="результаты/модели/lav51/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav51/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14248,7 +14248,7 @@
     <node id="результаты/модели/lav51/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav51/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14868,7 +14868,7 @@
     <node id="результаты/модели/nh101/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh101/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -14878,7 +14878,7 @@
     <node id="результаты/модели/nh101/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh101/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14928,7 +14928,7 @@
     <node id="результаты/модели/nh107/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh107/реальная реализация/coilgun_gr1_anvil/_index.md">
       <data key="n0">izdelie_coilgun_gr1_anvil</data>
@@ -14938,7 +14938,7 @@
     <node id="результаты/модели/nh107/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh107/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -14988,7 +14988,7 @@
     <node id="результаты/модели/nh201/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh201/реальная реализация/coilgun_gr1_anvil/_index.md">
       <data key="n0">izdelie_coilgun_gr1_anvil</data>
@@ -14998,7 +14998,7 @@
     <node id="результаты/модели/nh201/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh201/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15048,12 +15048,12 @@
     <node id="результаты/модели/nh207/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh207/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh207/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15108,12 +15108,12 @@
     <node id="результаты/модели/nh301/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh301/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh301/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15173,7 +15173,7 @@
     <node id="результаты/модели/nha10/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15233,7 +15233,7 @@
     <node id="результаты/модели/nha17/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha17/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15293,7 +15293,7 @@
     <node id="результаты/модели/nha20/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha20/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15353,7 +15353,7 @@
     <node id="результаты/модели/nha27/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha27/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15413,7 +15413,7 @@
     <node id="результаты/модели/nha30/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha30/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15478,7 +15478,7 @@
     <node id="результаты/модели/rev6/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev6/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -15538,7 +15538,7 @@
     <node id="результаты/модели/rev7/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev7/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16073,7 +16073,7 @@
     <node id="результаты/модели/sea_scorpion/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md">
       <data key="n0">izdelie_vodometnyi_dvizhitel_castoldi_td490hct</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/seeker/реальная реализация/ads-b_priemnik/_index.md">
       <data key="n0">izdelie_ads-b_priemnik</data>
@@ -16378,12 +16378,12 @@
     <node id="результаты/модели/spider_bomb/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_bomb/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_bomb/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16438,12 +16438,12 @@
     <node id="результаты/модели/spider_mine/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_mine/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_mine/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16498,12 +16498,12 @@
     <node id="результаты/модели/spider_tank/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md">
       <data key="n0">izdelie_chetyrehnogaya_roboplatforma_vision60</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_tank/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_tank/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -16563,7 +16563,7 @@
     <node id="результаты/модели/t000/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t000/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18298,7 +18298,7 @@
     <node id="результаты/модели/t720/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t720/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18353,7 +18353,7 @@
     <node id="результаты/модели/t799/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t799/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18713,7 +18713,7 @@
     <node id="результаты/модели/t808/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t808/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18773,7 +18773,7 @@
     <node id="результаты/модели/t810/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t810/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18838,7 +18838,7 @@
     <node id="результаты/модели/t820/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t820/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18893,7 +18893,7 @@
     <node id="результаты/модели/t831/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t831/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -18948,7 +18948,7 @@
     <node id="результаты/модели/t835/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t835/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -19153,7 +19153,7 @@
     <node id="результаты/модели/t882/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t882/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -19328,7 +19328,7 @@
     <node id="результаты/модели/t90/реальная реализация/hasel/_index.md">
       <data key="n0">izdelie_hasel</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t90/реальная реализация/iridium_sbd/_index.md">
       <data key="n0">izdelie_iridium_sbd</data>
@@ -39514,31 +39514,31 @@
     </edge>
     <edge id="e4658" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/1333-86-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4659" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/1333-86-4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4660" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4661" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4662" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4663" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4664" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4665" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">id/stem</data>
@@ -39566,15 +39566,15 @@
     </edge>
     <edge id="e4671" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4672" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4673" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4674" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">id/stem</data>
@@ -42594,15 +42594,15 @@
     </edge>
     <edge id="e5428" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5429" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5430" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5431" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">id/stem</data>
@@ -62910,35 +62910,35 @@
     </edge>
     <edge id="e10507" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/1309-48-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10508" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/1309-48-4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10509" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10510" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10511" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10512" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10513" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10514" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10515" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
@@ -62950,23 +62950,23 @@
     </edge>
     <edge id="e10517" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/kovar.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10518" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/kovar.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10519" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/nife_gdc.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10520" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/nife_gdc.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10521" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/материалы/nife_gdc.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10522" source="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md" target="реальные данные/стандарты/ETSI EN 301 489.md">
       <data key="e0">стандарт</data>
@@ -63798,31 +63798,31 @@
     </edge>
     <edge id="e10729" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10730" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10731" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10732" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10733" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10734" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10735" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10736" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/стандарты/ASTM A36.md">
       <data key="e0">стандарт</data>
@@ -86682,7 +86682,7 @@
     </edge>
     <edge id="e16450" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16451" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">md-ссылка</data>
@@ -88462,7 +88462,7 @@
     </edge>
     <edge id="e16895" source="результаты/модели/aerostat/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16896" source="результаты/модели/aerostat/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -88722,7 +88722,7 @@
     </edge>
     <edge id="e16960" source="результаты/модели/aerostat_bomber/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16961" source="результаты/модели/aerostat_bomber/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -88906,7 +88906,7 @@
     </edge>
     <edge id="e17006" source="результаты/модели/aerostat_bomber/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17007" source="результаты/модели/aerostat_bomber/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -88942,7 +88942,7 @@
     </edge>
     <edge id="e17015" source="результаты/модели/aerostat_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17016" source="результаты/модели/aerostat_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -89062,7 +89062,7 @@
     </edge>
     <edge id="e17045" source="результаты/модели/afj100/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17046" source="результаты/модели/afj100/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">базовая_модель</data>
@@ -89318,7 +89318,7 @@
     </edge>
     <edge id="e17109" source="результаты/модели/afj80/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17110" source="результаты/модели/afj80/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -89366,7 +89366,7 @@
     </edge>
     <edge id="e17121" source="результаты/модели/afj90/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/изделия/eo_ir_kamera.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17122" source="результаты/модели/afj90/реальная реализация/eo_ir_kamera/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -89414,7 +89414,7 @@
     </edge>
     <edge id="e17133" source="результаты/модели/afj90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17134" source="результаты/модели/afj90/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -89622,7 +89622,7 @@
     </edge>
     <edge id="e17185" source="результаты/модели/cameron_phillips/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17186" source="результаты/модели/cameron_phillips/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -89814,7 +89814,7 @@
     </edge>
     <edge id="e17233" source="результаты/модели/cameron_phillips/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17234" source="результаты/модели/cameron_phillips/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -90006,7 +90006,7 @@
     </edge>
     <edge id="e17281" source="результаты/модели/fk/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17282" source="результаты/модели/fk/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk.md">
       <data key="e0">базовая_модель</data>
@@ -90094,7 +90094,7 @@
     </edge>
     <edge id="e17303" source="результаты/модели/fk_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17304" source="результаты/модели/fk_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -90182,7 +90182,7 @@
     </edge>
     <edge id="e17325" source="результаты/модели/fk_carrier/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17326" source="результаты/модели/fk_carrier/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -90270,7 +90270,7 @@
     </edge>
     <edge id="e17347" source="результаты/модели/fk_hover/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17348" source="результаты/модели/fk_hover/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">базовая_модель</data>
@@ -90366,7 +90366,7 @@
     </edge>
     <edge id="e17371" source="результаты/модели/g22/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17372" source="результаты/модели/g22/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/g22.md">
       <data key="e0">базовая_модель</data>
@@ -91570,7 +91570,7 @@
     </edge>
     <edge id="e17672" source="результаты/модели/hk_aerial/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17673" source="результаты/модели/hk_aerial/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -91706,7 +91706,7 @@
     </edge>
     <edge id="e17706" source="результаты/модели/hk_aerial/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17707" source="результаты/модели/hk_aerial/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -91742,7 +91742,7 @@
     </edge>
     <edge id="e17715" source="результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17716" source="результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -92810,7 +92810,7 @@
     </edge>
     <edge id="e17982" source="результаты/модели/hk_drone/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17983" source="результаты/модели/hk_drone/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -92994,7 +92994,7 @@
     </edge>
     <edge id="e18028" source="результаты/модели/hk_drone/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18029" source="результаты/модели/hk_drone/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -93030,7 +93030,7 @@
     </edge>
     <edge id="e18037" source="результаты/модели/hk_drone/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18038" source="результаты/модели/hk_drone/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -95766,7 +95766,7 @@
     </edge>
     <edge id="e18721" source="результаты/модели/hk_submarine/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18722" source="результаты/модели/hk_submarine/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -95958,7 +95958,7 @@
     </edge>
     <edge id="e18769" source="результаты/модели/hk_submarine/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18770" source="результаты/модели/hk_submarine/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -95994,7 +95994,7 @@
     </edge>
     <edge id="e18778" source="результаты/модели/hk_submarine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18779" source="результаты/модели/hk_submarine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96246,7 +96246,7 @@
     </edge>
     <edge id="e18841" source="результаты/модели/hk_tank/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18842" source="результаты/модели/hk_tank/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96374,7 +96374,7 @@
     </edge>
     <edge id="e18873" source="результаты/модели/hk_tank/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18874" source="результаты/модели/hk_tank/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -96410,7 +96410,7 @@
     </edge>
     <edge id="e18882" source="результаты/модели/hk_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18883" source="результаты/модели/hk_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97138,7 +97138,7 @@
     </edge>
     <edge id="e19064" source="результаты/модели/hydrobot/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19065" source="результаты/модели/hydrobot/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97330,7 +97330,7 @@
     </edge>
     <edge id="e19112" source="результаты/модели/hydrobot/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19113" source="результаты/модели/hydrobot/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -97366,7 +97366,7 @@
     </edge>
     <edge id="e19121" source="результаты/модели/hydrobot/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19122" source="результаты/модели/hydrobot/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98042,7 +98042,7 @@
     </edge>
     <edge id="e19290" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19291" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98098,7 +98098,7 @@
     </edge>
     <edge id="e19304" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19305" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -98446,7 +98446,7 @@
     </edge>
     <edge id="e19391" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19392" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98502,7 +98502,7 @@
     </edge>
     <edge id="e19405" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19406" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -98942,7 +98942,7 @@
     </edge>
     <edge id="e19515" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19516" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98998,7 +98998,7 @@
     </edge>
     <edge id="e19529" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19530" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -99438,7 +99438,7 @@
     </edge>
     <edge id="e19639" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19640" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -99494,7 +99494,7 @@
     </edge>
     <edge id="e19653" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19654" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -99934,7 +99934,7 @@
     </edge>
     <edge id="e19763" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19764" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -99990,7 +99990,7 @@
     </edge>
     <edge id="e19777" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19778" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -100430,7 +100430,7 @@
     </edge>
     <edge id="e19887" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19888" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -100486,7 +100486,7 @@
     </edge>
     <edge id="e19901" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19902" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -100806,7 +100806,7 @@
     </edge>
     <edge id="e19981" source="результаты/модели/marcus_wright/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19982" source="результаты/модели/marcus_wright/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101006,7 +101006,7 @@
     </edge>
     <edge id="e20031" source="результаты/модели/marcus_wright/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20032" source="результаты/модели/marcus_wright/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -101042,7 +101042,7 @@
     </edge>
     <edge id="e20040" source="результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20041" source="результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101558,7 +101558,7 @@
     </edge>
     <edge id="e20169" source="результаты/модели/mk_naval/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20170" source="результаты/модели/mk_naval/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101686,7 +101686,7 @@
     </edge>
     <edge id="e20201" source="результаты/модели/mk_naval/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20202" source="результаты/модели/mk_naval/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -101722,7 +101722,7 @@
     </edge>
     <edge id="e20210" source="результаты/модели/mk_naval/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20211" source="результаты/модели/mk_naval/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102014,7 +102014,7 @@
     </edge>
     <edge id="e20283" source="результаты/модели/mk_sub/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20284" source="результаты/модели/mk_sub/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102206,7 +102206,7 @@
     </edge>
     <edge id="e20331" source="результаты/модели/mk_sub/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20332" source="результаты/модели/mk_sub/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -102242,7 +102242,7 @@
     </edge>
     <edge id="e20340" source="результаты/модели/mk_sub/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20341" source="результаты/модели/mk_sub/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102406,7 +102406,7 @@
     </edge>
     <edge id="e20381" source="результаты/модели/moto_terminator/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20382" source="результаты/модели/moto_terminator/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102542,7 +102542,7 @@
     </edge>
     <edge id="e20415" source="результаты/модели/moto_terminator/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20416" source="результаты/модели/moto_terminator/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -102578,7 +102578,7 @@
     </edge>
     <edge id="e20424" source="результаты/модели/moto_terminator/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20425" source="результаты/модели/moto_terminator/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102938,7 +102938,7 @@
     </edge>
     <edge id="e20514" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20515" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102994,7 +102994,7 @@
     </edge>
     <edge id="e20528" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20529" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -103398,7 +103398,7 @@
     </edge>
     <edge id="e20629" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20630" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -103454,7 +103454,7 @@
     </edge>
     <edge id="e20643" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20644" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -103858,7 +103858,7 @@
     </edge>
     <edge id="e20744" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20745" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -103914,7 +103914,7 @@
     </edge>
     <edge id="e20758" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20759" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -104318,7 +104318,7 @@
     </edge>
     <edge id="e20859" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20860" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104374,7 +104374,7 @@
     </edge>
     <edge id="e20873" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20874" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -104778,7 +104778,7 @@
     </edge>
     <edge id="e20974" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20975" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104834,7 +104834,7 @@
     </edge>
     <edge id="e20988" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20989" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -105238,7 +105238,7 @@
     </edge>
     <edge id="e21089" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21090" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105294,7 +105294,7 @@
     </edge>
     <edge id="e21103" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21104" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -105706,7 +105706,7 @@
     </edge>
     <edge id="e21206" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21207" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105762,7 +105762,7 @@
     </edge>
     <edge id="e21220" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21221" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -106130,7 +106130,7 @@
     </edge>
     <edge id="e21312" source="результаты/модели/nha20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21313" source="результаты/модели/nha20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106178,7 +106178,7 @@
     </edge>
     <edge id="e21324" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21325" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -106582,7 +106582,7 @@
     </edge>
     <edge id="e21425" source="результаты/модели/nha27/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21426" source="результаты/модели/nha27/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106630,7 +106630,7 @@
     </edge>
     <edge id="e21437" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21438" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -107034,7 +107034,7 @@
     </edge>
     <edge id="e21538" source="результаты/модели/nha30/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21539" source="результаты/модели/nha30/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107082,7 +107082,7 @@
     </edge>
     <edge id="e21550" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21551" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -107522,7 +107522,7 @@
     </edge>
     <edge id="e21660" source="результаты/модели/rev6/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21661" source="результаты/модели/rev6/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107570,7 +107570,7 @@
     </edge>
     <edge id="e21672" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21673" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -107950,7 +107950,7 @@
     </edge>
     <edge id="e21767" source="результаты/модели/rev7/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21768" source="результаты/модели/rev7/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107998,7 +107998,7 @@
     </edge>
     <edge id="e21779" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21780" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -108258,7 +108258,7 @@
     </edge>
     <edge id="e21844" source="результаты/модели/rev9/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21845" source="результаты/модели/rev9/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108450,7 +108450,7 @@
     </edge>
     <edge id="e21892" source="результаты/модели/rev9/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21893" source="результаты/модели/rev9/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -108486,7 +108486,7 @@
     </edge>
     <edge id="e21901" source="результаты/модели/rev9/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21902" source="результаты/модели/rev9/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111122,7 +111122,7 @@
     </edge>
     <edge id="e22560" source="результаты/модели/sea_scorpion/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22561" source="результаты/модели/sea_scorpion/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111170,7 +111170,7 @@
     </edge>
     <edge id="e22572" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22573" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -111494,7 +111494,7 @@
     </edge>
     <edge id="e22653" source="результаты/модели/seeker/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md" target="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22654" source="результаты/модели/seeker/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112042,7 +112042,7 @@
     </edge>
     <edge id="e22790" source="результаты/модели/skynet_core/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22791" source="результаты/модели/skynet_core/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -112538,7 +112538,7 @@
     </edge>
     <edge id="e22914" source="результаты/модели/skynet_defense_grid/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22915" source="результаты/модели/skynet_defense_grid/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -112910,7 +112910,7 @@
     </edge>
     <edge id="e23007" source="результаты/модели/spider_bomb/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23008" source="результаты/модели/spider_bomb/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112958,7 +112958,7 @@
     </edge>
     <edge id="e23019" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23020" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -113318,7 +113318,7 @@
     </edge>
     <edge id="e23109" source="результаты/модели/spider_mine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23110" source="результаты/модели/spider_mine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113366,7 +113366,7 @@
     </edge>
     <edge id="e23121" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23122" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -113750,7 +113750,7 @@
     </edge>
     <edge id="e23217" source="результаты/модели/spider_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23218" source="результаты/модели/spider_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113798,7 +113798,7 @@
     </edge>
     <edge id="e23229" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23230" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -114134,7 +114134,7 @@
     </edge>
     <edge id="e23313" source="результаты/модели/t000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23314" source="результаты/модели/t000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114210,7 +114210,7 @@
     </edge>
     <edge id="e23332" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23333" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -114462,7 +114462,7 @@
     </edge>
     <edge id="e23395" source="результаты/модели/t1/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23396" source="результаты/модели/t1/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114598,7 +114598,7 @@
     </edge>
     <edge id="e23429" source="результаты/модели/t1/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23430" source="результаты/модели/t1/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -114634,7 +114634,7 @@
     </edge>
     <edge id="e23438" source="результаты/модели/t1/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23439" source="результаты/модели/t1/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114850,7 +114850,7 @@
     </edge>
     <edge id="e23492" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23493" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -115194,7 +115194,7 @@
     </edge>
     <edge id="e23578" source="результаты/модели/t1000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23579" source="результаты/модели/t1000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -115254,7 +115254,7 @@
     </edge>
     <edge id="e23593" source="результаты/модели/t1000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23594" source="результаты/модели/t1000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -115554,7 +115554,7 @@
     </edge>
     <edge id="e23668" source="результаты/модели/t1000000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23669" source="результаты/модели/t1000000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -115602,7 +115602,7 @@
     </edge>
     <edge id="e23680" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23681" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -115838,7 +115838,7 @@
     </edge>
     <edge id="e23739" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23740" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -116174,7 +116174,7 @@
     </edge>
     <edge id="e23823" source="результаты/модели/t1001/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23824" source="результаты/модели/t1001/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -116234,7 +116234,7 @@
     </edge>
     <edge id="e23838" source="результаты/модели/t1001/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23839" source="результаты/модели/t1001/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116486,7 +116486,7 @@
     </edge>
     <edge id="e23901" source="результаты/модели/t100_wheeled/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23902" source="результаты/модели/t100_wheeled/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116622,7 +116622,7 @@
     </edge>
     <edge id="e23935" source="результаты/модели/t100_wheeled/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23936" source="результаты/модели/t100_wheeled/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -116658,7 +116658,7 @@
     </edge>
     <edge id="e23944" source="результаты/модели/t100_wheeled/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23945" source="результаты/модели/t100_wheeled/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116838,7 +116838,7 @@
     </edge>
     <edge id="e23989" source="результаты/модели/t20/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23990" source="результаты/модели/t20/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116974,7 +116974,7 @@
     </edge>
     <edge id="e24023" source="результаты/модели/t20/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24024" source="результаты/модели/t20/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -117010,7 +117010,7 @@
     </edge>
     <edge id="e24032" source="результаты/модели/t20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24033" source="результаты/модели/t20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117190,7 +117190,7 @@
     </edge>
     <edge id="e24077" source="результаты/модели/t200/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24078" source="результаты/модели/t200/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117326,7 +117326,7 @@
     </edge>
     <edge id="e24111" source="результаты/модели/t200/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24112" source="результаты/модели/t200/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -117362,7 +117362,7 @@
     </edge>
     <edge id="e24120" source="результаты/модели/t200/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24121" source="результаты/модели/t200/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117534,7 +117534,7 @@
     </edge>
     <edge id="e24163" source="результаты/модели/t202/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24164" source="результаты/модели/t202/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117670,7 +117670,7 @@
     </edge>
     <edge id="e24197" source="результаты/модели/t202/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24198" source="результаты/модели/t202/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -117706,7 +117706,7 @@
     </edge>
     <edge id="e24206" source="результаты/модели/t202/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24207" source="результаты/модели/t202/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117870,7 +117870,7 @@
     </edge>
     <edge id="e24247" source="результаты/модели/t204/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24248" source="результаты/модели/t204/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118006,7 +118006,7 @@
     </edge>
     <edge id="e24281" source="результаты/модели/t204/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24282" source="результаты/модели/t204/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -118042,7 +118042,7 @@
     </edge>
     <edge id="e24290" source="результаты/модели/t204/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24291" source="результаты/модели/t204/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118222,7 +118222,7 @@
     </edge>
     <edge id="e24335" source="результаты/модели/t300/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24336" source="результаты/модели/t300/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118390,7 +118390,7 @@
     </edge>
     <edge id="e24377" source="результаты/модели/t300/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24378" source="результаты/модели/t300/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -118426,7 +118426,7 @@
     </edge>
     <edge id="e24386" source="результаты/модели/t300/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24387" source="результаты/модели/t300/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118606,7 +118606,7 @@
     </edge>
     <edge id="e24431" source="результаты/модели/t3000/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24432" source="результаты/модели/t3000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118806,7 +118806,7 @@
     </edge>
     <edge id="e24481" source="результаты/модели/t3000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24482" source="результаты/модели/t3000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -118842,7 +118842,7 @@
     </edge>
     <edge id="e24490" source="результаты/модели/t3000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24491" source="результаты/модели/t3000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119058,7 +119058,7 @@
     </edge>
     <edge id="e24544" source="результаты/модели/t400/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24545" source="результаты/модели/t400/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119226,7 +119226,7 @@
     </edge>
     <edge id="e24586" source="результаты/модели/t400/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24587" source="результаты/модели/t400/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -119262,7 +119262,7 @@
     </edge>
     <edge id="e24595" source="результаты/модели/t400/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24596" source="результаты/модели/t400/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119426,7 +119426,7 @@
     </edge>
     <edge id="e24636" source="результаты/модели/t500/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24637" source="результаты/модели/t500/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119594,7 +119594,7 @@
     </edge>
     <edge id="e24678" source="результаты/модели/t500/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24679" source="результаты/модели/t500/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -119630,7 +119630,7 @@
     </edge>
     <edge id="e24687" source="результаты/модели/t500/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24688" source="результаты/модели/t500/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119806,7 +119806,7 @@
     </edge>
     <edge id="e24731" source="результаты/модели/t5000/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24732" source="результаты/модели/t5000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120014,7 +120014,7 @@
     </edge>
     <edge id="e24783" source="результаты/модели/t5000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24784" source="результаты/модели/t5000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -120050,7 +120050,7 @@
     </edge>
     <edge id="e24792" source="результаты/модели/t5000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24793" source="результаты/модели/t5000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120326,7 +120326,7 @@
     </edge>
     <edge id="e24861" source="результаты/модели/t600/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24862" source="результаты/модели/t600/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120526,7 +120526,7 @@
     </edge>
     <edge id="e24911" source="результаты/модели/t600/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24912" source="результаты/модели/t600/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -120562,7 +120562,7 @@
     </edge>
     <edge id="e24920" source="результаты/модели/t600/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24921" source="результаты/модели/t600/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120778,7 +120778,7 @@
     </edge>
     <edge id="e24974" source="результаты/модели/t600_early/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24975" source="результаты/модели/t600_early/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120946,7 +120946,7 @@
     </edge>
     <edge id="e25016" source="результаты/модели/t600_early/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25017" source="результаты/модели/t600_early/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -120982,7 +120982,7 @@
     </edge>
     <edge id="e25025" source="результаты/модели/t600_early/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25026" source="результаты/модели/t600_early/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121178,7 +121178,7 @@
     </edge>
     <edge id="e25074" source="результаты/модели/t70/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25075" source="результаты/модели/t70/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121386,7 +121386,7 @@
     </edge>
     <edge id="e25126" source="результаты/модели/t70/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25127" source="результаты/модели/t70/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -121422,7 +121422,7 @@
     </edge>
     <edge id="e25135" source="результаты/модели/t70/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25136" source="результаты/модели/t70/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121622,7 +121622,7 @@
     </edge>
     <edge id="e25185" source="результаты/модели/t700/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25186" source="результаты/модели/t700/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121858,7 +121858,7 @@
     </edge>
     <edge id="e25244" source="результаты/модели/t700/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25245" source="результаты/модели/t700/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -121894,7 +121894,7 @@
     </edge>
     <edge id="e25253" source="результаты/модели/t700/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25254" source="результаты/модели/t700/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122214,7 +122214,7 @@
     </edge>
     <edge id="e25333" source="результаты/модели/t720/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25334" source="результаты/модели/t720/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122262,7 +122262,7 @@
     </edge>
     <edge id="e25345" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25346" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -122598,7 +122598,7 @@
     </edge>
     <edge id="e25429" source="результаты/модели/t799/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25430" source="результаты/модели/t799/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122674,7 +122674,7 @@
     </edge>
     <edge id="e25448" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25449" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -122910,7 +122910,7 @@
     </edge>
     <edge id="e25507" source="результаты/модели/t7t/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25508" source="результаты/модели/t7t/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123054,7 +123054,7 @@
     </edge>
     <edge id="e25543" source="результаты/модели/t7t/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25544" source="результаты/модели/t7t/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -123090,7 +123090,7 @@
     </edge>
     <edge id="e25552" source="результаты/модели/t7t/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25553" source="результаты/модели/t7t/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123426,7 +123426,7 @@
     </edge>
     <edge id="e25636" source="результаты/модели/t800/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25637" source="результаты/модели/t800/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123618,7 +123618,7 @@
     </edge>
     <edge id="e25684" source="результаты/модели/t800/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25685" source="результаты/модели/t800/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -124034,7 +124034,7 @@
     </edge>
     <edge id="e25788" source="результаты/модели/t808/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25789" source="результаты/модели/t808/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124082,7 +124082,7 @@
     </edge>
     <edge id="e25800" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25801" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -124334,7 +124334,7 @@
     </edge>
     <edge id="e25863" source="результаты/модели/t810/реальная реализация/hasel/_index.md" target="фантастические данные/модели/t810.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25864" source="результаты/модели/t810/реальная реализация/iridium_sbd/_index.md" target="реальные данные/изделия/iridium_sbd.md">
       <data key="e0">используемое</data>
@@ -124418,7 +124418,7 @@
     </edge>
     <edge id="e25884" source="результаты/модели/t810/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25885" source="результаты/модели/t810/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124494,7 +124494,7 @@
     </edge>
     <edge id="e25903" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25904" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -124890,7 +124890,7 @@
     </edge>
     <edge id="e26002" source="результаты/модели/t820/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26003" source="результаты/модели/t820/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124938,7 +124938,7 @@
     </edge>
     <edge id="e26014" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26015" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -125322,7 +125322,7 @@
     </edge>
     <edge id="e26110" source="результаты/модели/t831/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26111" source="результаты/модели/t831/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125370,7 +125370,7 @@
     </edge>
     <edge id="e26122" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26123" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -125718,7 +125718,7 @@
     </edge>
     <edge id="e26209" source="результаты/модели/t835/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26210" source="результаты/модели/t835/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125766,7 +125766,7 @@
     </edge>
     <edge id="e26221" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26222" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -126118,7 +126118,7 @@
     </edge>
     <edge id="e26309" source="результаты/модели/t850/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26310" source="результаты/модели/t850/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126330,7 +126330,7 @@
     </edge>
     <edge id="e26362" source="результаты/модели/t850/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26363" source="результаты/модели/t850/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -126582,7 +126582,7 @@
     </edge>
     <edge id="e26425" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26426" source="результаты/модели/t882/реальная реализация/iridium_sbd/_index.md" target="реальные данные/изделия/iridium_sbd.md">
       <data key="e0">используемое</data>
@@ -126666,7 +126666,7 @@
     </edge>
     <edge id="e26446" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26447" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126714,7 +126714,7 @@
     </edge>
     <edge id="e26458" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26459" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -126958,7 +126958,7 @@
     </edge>
     <edge id="e26519" source="результаты/модели/t888/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26520" source="результаты/модели/t888/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127150,7 +127150,7 @@
     </edge>
     <edge id="e26567" source="результаты/модели/t888/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26568" source="результаты/модели/t888/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -127186,7 +127186,7 @@
     </edge>
     <edge id="e26576" source="результаты/модели/t888/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26577" source="результаты/модели/t888/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127582,7 +127582,7 @@
     </edge>
     <edge id="e26675" source="результаты/модели/t90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26676" source="результаты/модели/t90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127630,7 +127630,7 @@
     </edge>
     <edge id="e26687" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26688" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -128010,7 +128010,7 @@
     </edge>
     <edge id="e26782" source="результаты/модели/t900/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26783" source="результаты/модели/t900/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128202,7 +128202,7 @@
     </edge>
     <edge id="e26830" source="результаты/модели/t900/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26831" source="результаты/модели/t900/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -128238,7 +128238,7 @@
     </edge>
     <edge id="e26839" source="результаты/модели/t900/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26840" source="результаты/модели/t900/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128666,7 +128666,7 @@
     </edge>
     <edge id="e26946" source="результаты/модели/t950/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26947" source="результаты/модели/t950/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128878,7 +128878,7 @@
     </edge>
     <edge id="e26999" source="результаты/модели/t950/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27000" source="результаты/модели/t950/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -128914,7 +128914,7 @@
     </edge>
     <edge id="e27008" source="результаты/модели/t950/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27009" source="результаты/модели/t950/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129190,7 +129190,7 @@
     </edge>
     <edge id="e27077" source="результаты/модели/t_rip/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27078" source="результаты/модели/t_rip/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129426,7 +129426,7 @@
     </edge>
     <edge id="e27136" source="результаты/модели/t_rip/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27137" source="результаты/модели/t_rip/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -129462,7 +129462,7 @@
     </edge>
     <edge id="e27145" source="результаты/модели/t_rip/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27146" source="результаты/модели/t_rip/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129782,7 +129782,7 @@
     </edge>
     <edge id="e27225" source="результаты/модели/t_x/реальная реализация/hasel/_index.md" target="реальные данные/изделия/hasel.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27226" source="результаты/модели/t_x/реальная реализация/hasel/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130002,7 +130002,7 @@
     </edge>
     <edge id="e27280" source="результаты/модели/t_x/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27281" source="результаты/модели/t_x/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -130734,7 +130734,7 @@
     </edge>
     <edge id="e27463" source="результаты/модели/turret/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27464" source="результаты/модели/turret/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -130770,7 +130770,7 @@
     </edge>
     <edge id="e27472" source="результаты/модели/turret/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27473" source="результаты/модели/turret/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
