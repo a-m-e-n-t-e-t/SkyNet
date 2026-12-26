@@ -15,7 +15,7 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
     w: 160
     h: 110
   выработка_энергии_W: 0
-  выработка_тепла_W: null
+  выработка_тепла_W: 1.0   # синхронизировано с карточкой-оригиналом изделия; рассинхрон копии закрыт 2026-12-26 (ворота Т06)
 наследуемые:
   lifetime_years:
     computed_from: SkyNet-Grace
@@ -33,7 +33,7 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
   источник:
     тип: user_input
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
   вариант: промышленный
 ---
 
