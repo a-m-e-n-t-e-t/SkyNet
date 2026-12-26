@@ -199,6 +199,17 @@ graph TD
 бесконтактно через кожу от накожного смарт-передатчика; срок ношения — до 180 дней, после чего
 капсула извлекается инструментом (global.eversensediabetes.com).
 
+## Варианты реализации
+
+Поколения линейки имплантируемых CGM Senseonics (общая архитектура: подкожный флюоресцентный сенсор + съёмный накожный смарт-передатчик):
+
+- Eversense (первое поколение, FDA 2018) — сенсор на 90 дней;
+- Eversense XL — 180 дней (одобрено в Европе);
+- Eversense E3 (данная карточка) — 180 дней (FDA P160048/S021, 2022);
+- Eversense 365 — год работы сенсора (клиренс FDA 2024; европейский запуск 2026; интеграция с twiist AID).
+
+Смарт-передатчик съёмный — снимается и надевается без потери сенсора (показаний при снятии нет).
+
 ## Аналоги и заменители
 
 Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
@@ -217,6 +228,10 @@ graph TD
 - Diabetic Supply Rescue — Implantable Fluorescence Sensors (Eversense) (гидрогель с индикатором; бороновая кислота; цилиндр 3.5×18.3 мм) — https://diabeticsupplyrescue.com/continuous-glucose-monitoring/implantable-fluorescence-sensors-eversense (проверено 2026-12-26)
 - ClinicalTrials.gov NCT04160156 (fluorescence-based sensor; smart transmitter над кожей) — https://clinicaltrials.gov/study/NCT04160156 (проверено 2026-12-26)
 - Medical Design & Outsourcing — Senseonics year-long CGM (у E3 — одно гидрогелевое окно) — https://www.medicaldesignandoutsourcing.com/senseonics-year-long-cgm-implant-eversense-365 (проверено 2026-12-26)
+- Senseonics — FDA approval of Eversense E3 (180 дней, P160048/S021, 2022-02-11): https://www.senseonics.com/investor-relations/news-releases/2022/02-11-2022-120033959 (проверено 2026-12-26)
+- Senseonics — Eversense 365 FDA clearance (первый годовой CGM, 2024-09-17): https://www.senseonics.com/investor-relations/news-releases/2024/09-17-2024-120118174 (проверено 2026-12-26)
+- Senseonics — европейский запуск Eversense 365 (2026-04-24): https://www.senseonics.com/investor-relations/news-releases/2026/04-24-2026-120056738 (проверено 2026-12-26)
+- diaTribe — Eversense XL (180 дней) approved in Europe: https://diatribe.org/diabetes-technology/180-day-cgm-senseonics-eversense-xl-approved-europe (проверено 2026-12-26)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
@@ -229,3 +244,4 @@ graph TD
 - [x] Полнота состава — частичная сверка от перечня источника, честное «не_проверено» с причиной (правила_полноты_состава.md п. 4 раздела 4).
 
 <!-- AI review: 2026-12-26 — партия С5 (Трекер 2 «настоящие без декомпозиции», директива 2026-12-14): декомпозиция на 4 неделимые части выполнена (веб-ресёрч: ПММА + HEMA-гидрогель верифицированы сниппетами; оптоэлектроника/тракт питания — типовые оценки класса с пометками); масса — оценка объёма капсулы (0.0002 кг, помечена); новая заглушка материала gidrogel_hema (Б2) и технологии polimerizatsiya_gidrogelya (Б3) — правила 5.1; BOM, наследуемые, технологии_частей, полнота_состава (частичная сверка) — см. коммит партии -->
+<!-- AI review: 2026-12-26 — партия С4 (Трекер 7 §4 «разделы тела», зона реальные данные/изделия): добавлен раздел «Варианты реализации» (поколения Eversense: 90 дней/XL/E3/365 + съёмный передатчик — Senseonics, diaTribe) — см. коммит партии -->
