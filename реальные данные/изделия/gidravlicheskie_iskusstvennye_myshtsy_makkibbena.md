@@ -108,7 +108,7 @@ scaling_type: количественный
     производства)
   - часть_..._housing (aluminum + anodizing — стандартное производство)
 дополнительные:
-  цена_usd: null
+  цена_usd: 123.11   # класс-аналог: Festo Fluidic Muscle DMSP-20 — €115.06 (eriks.nl, без НДС) ≈ $123.11 (курс 1.07; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
 наследуемые_материалы:
 - материал: silikon_40_50_shore_a
   форма: экструзионная трубка
@@ -143,7 +143,7 @@ scaling_type: количественный
       https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -201,6 +201,7 @@ scaling_type: количественный
 - Chou & Hannaford 1996 — Measurement and Modeling of McKibben PAM (IEEE) — https://bdml.stanford.edu/twiki/pub/HSR/HumanSafeRobot/ChouHannaford96.pdf
 - ASME — McKibben Actuators With Helical Inextensibility — https://asmedigitalcollection.asme.org/appliedmechanics/article/93/8/081002/1233162/Large-Deformation-Modeling-of-McKibben-Actuators
 - Festo Fluidic Muscle DMSP/MAS и s-muscle Co — серийные пневматические реализации мышц МакКиббена (сверка LT-PAM, ScienceDirect 2026: «Festo Fluidic Muscle DMSP/MAS and s-muscle Co., Ltd. thin McKibben muscles»): https://www.sciencedirect.com/science/article/pii/S2468067226000842 (проверено 2026-12-25) — закрывает долг поиска «пневматический вариант» (строки tec076/comp061 дельт ранних репозиториев)
+- Цена McKibben PAM: класс-аналог — Festo Fluidic Muscle DMSP-20, €115.06/шт без НДС (eriks.nl; серийный плетёный актуатор того же принципа) ≈ $123.11 (курс EUR/USD 1.07) — https://shop.eriks.nl/en/pneumatic-components-actuators-bellow-and-diaphragm-cylinders/fluidic-muscle-dmsp-pr1579278043555979 (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

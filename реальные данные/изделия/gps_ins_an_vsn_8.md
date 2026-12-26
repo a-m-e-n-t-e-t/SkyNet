@@ -103,7 +103,7 @@ scaling_type: количественный
   выработка_тепла_W: 0
 дополнительные:
   класс_компонента: электронные
-  цена_usd: null
+  цена_usd: 1100   # класс-аналог: DAGR AN/PSN-13A NOS retail $1,100 (merchantjacks/ebay; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
   примечание_цены_usd: 'приёмник армейского заказа 1990-х (Rockwell-Collins; снят с производства — сменён DAGR AN/PSN-13); рыночная цена неприменима, карточка — исторический носитель класса'
   тип_приёмника: 'AN/VSN-8 — vehicular-версия манпак-приёмника (manpack) AN/PSN-8 (Rockwell-Collins): один канал PPS-приёма GPS; комплекты UE для manpack (AN/PSN-8) и vehicle (AN/VSN-8) применений'
   канал: '1 (одноканальный приём — раннее поколение GPS-приёмников армии США; многоканальные PLGR AN/PSN-11 — следующий класс)'
@@ -126,7 +126,7 @@ scaling_type: количественный
     url: 'https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf; https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf; https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-17'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -210,6 +210,7 @@ graph TD
 - GPS NAVSTAR Global Positioning System User's Overview (USCG, март 1991): «The ITS-A has a plug-in module… for the AN/PSN-8 and AN/VSN-8 UE sets»; «APU-1… used in manpack (AN/PSN-8) and vehicular (AN/VSN-8) applications»: https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf (проверено 2026-12-13)
 - The Global Positioning System — emergence and early development (US Army Space Institute, 1993, по базе databasecultures): «AN/VSN-8 is the vehicular version of the AN/PSN-8. There are 247 of these receivers in the Army»; «The AN/PSN-8 Manpack GPS receiver is a 1-channel PPS set that weighs about 17 lbs»: https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf (проверено 2026-12-13)
 - GlobalSecurity — FM 44-85 Appendix B: «The GPS receiver, AN/VSN-8, is located in the curbside utility bay of the RS and on the turntable pedestal on each LS»: https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm (проверено 2026-12-13)
+- Цена AN/VSN-8 (车载-вариант DAGR): класс-аналог — DAGR AN/PSN-13A new old stock, retail $1,100/ед. (merchantjacks $1,100; ebay NOS $1,034–1,100) — https://merchantjacks.com/products/new-rockwell-collins-dagr-an-psn-13a-navigation-set-satellite-signals (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

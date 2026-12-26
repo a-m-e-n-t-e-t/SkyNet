@@ -114,7 +114,7 @@ scaling_type: количественный
   выработка_тепла_W: 2
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 3754   # GroupGets/flircameras — ядро 640×512 без линзы $3,754 (14 мм — $4,465, oemcameras; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -128,7 +128,7 @@ scaling_type: количественный
       https://www.oemcameras.com/products/20640as50-htm
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-12-07'
+  обновлено: '2026-12-26'
 полнота_состава:
   статус: проверено
   охват: материалы_и_технологии
@@ -261,6 +261,7 @@ FLIR Boson 640×512 (шаг 12 мкм, VOx) — LWIR OEM-модуль, Teledyne 
 - Yole/System Plus: FLIR Boson teardown report (PDF) — https://medias.yolegroup.com/uploads/2017/09/Yole_FLIR_Boson_IR_Camera_Bolometer_System_Plus_Consulting_SP17349_.pdf
 - EEVblog: FLIR Boson 640 Variant Teardown (MA2155) — https://www.eevblog.com/forum/thermal-imaging/flir-boson-640-variant-teardown
 - ПЕРГАМ (RU): FLIR Boson — новый миниатюрный тепловизор — https://www.pergam.ru/news/flir-boson.htm
+- Цена FLIR Boson 640×512 (OEM-ядро без линзы): GroupGets/flircameras $3,754 (вариант 14 мм — $4,465, oemcameras) — https://groupgets.com/products/flir-boson-640 (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

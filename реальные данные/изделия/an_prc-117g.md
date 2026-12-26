@@ -11,7 +11,7 @@
     url: 'https://www.l3harris.com/resources/anprc-117g-multiband-manpack-datasheet'
     дата: 2026-12-23
   создано: 2026-12-22
-  обновлено: 2026-12-23
+  обновлено: '2026-12-26'
 id: izdelie_an_prc-117g
 тип: изделие
 категория: электроника
@@ -205,6 +205,7 @@ scaling_type: количественный
   выработка_тепла_W: 40
 наследуемые: {}
 дополнительные:
+  цена_usd: 60000   # Forecast International: PRC-117G(C) — $60,000 (FY09; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
   потребление_А: 2.5   # ≤2,5 А при 24,5 В — режим передачи (Scribd, AN/PRC-117G (V)1(C) 12-10)
   примечание_масса_kg: '4.98 — 11 фунт с батареей BB-2590; без батареи 8,1 фунт (3,67 кг) — Arsenalis (сверено с datasheet L3Harris); батарея в конфигурации ~1,31 кг (разность полных весов; даташиты BB-2590/U дают 1,40–1,44 кг)'
   примечание_выработка_тепла_W: 'оценка: потребление ≤2,5 А × 24,5 В ≈ 61 Вт; при передаче в РЧ-тракт уходит 10–20 Вт, остаток ~40 Вт рассеивается корпусом и УМ'
@@ -293,6 +294,7 @@ graph TD
 - RigPix — Harris Falcon III AN/PRC-117G (тип manpack, 30–2000 МГц): https://www.rigpix.com/military/harris_falconiii_anprc117g.htm (проверено 2026-12-22)
 
 - PRNewswire — Harris Corporation Introduces Innovative Mission Modules for Falcon III AN/PRC-117G Multiband Manpack Radios: https://www.prnewswire.com/news-releases/harris-corporation-introduces-innovative-mission-modules-for-falcon-iii-anprc-117g-multiband-manpack-radios-94732184.html (проверено 2026-12-23)
+- Цена AN/PRC-117G(C): $60,000 в ценах FY09 (Forecast International «The Market for Multimission Communications Systems»; приказ КМП США $35 млн) — https://www.forecastinternational.com/samples/f635_completesample.pdf (веб-поиск 2026-12-26; ворота Т09)
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 
 - [ ] подсистема и подтип заполнены (F8).

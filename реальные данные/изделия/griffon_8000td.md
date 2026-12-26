@@ -106,7 +106,7 @@ scaling_type: количественный
   выработка_тепла_W: 0
 наследуемые: {}
 дополнительные:
-  цена_usd: null   # не заполняется по причине: цены каталожные не публикуются (заказные поставки береговым охранам); долг поиска
+  цена_usd: 4583333.33   # контракт £34 млн (USD 55 млн) на 12 hovercraft — береговая охрана Индии, 2010 (Baird Maritime) → $4,583,333.33/ед.; веб-поиск 2026-12-26; проверено 2026-12-26 (ворота Т09)
   форм_фактор: 'амфибийный двухвинтовой ховеркрафт с гибридной юбкой'
   обоснование_габаритов: 'габариты платформы — цельные данные Wikipedia'
 полнота_состава:
@@ -174,7 +174,7 @@ scaling_type: количественный
     url: 'https://en.wikipedia.org/wiki/Griffon_Hoverwork_8000TD'
     дата: '2026-12-25'
   создано: '2026-12-25'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-25   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра); карточка создана веб-верификацией партии BB и прошла сверку утверждений со статьями Wikipedia/производителя
 ---
 
@@ -280,6 +280,7 @@ graph TD
 - Griffon Hoverwork — 8000TD Hovercraft (страница продукта: twin engine, 8 000 кг payload, marine grade aluminium hull, best selling twin engine model, over 25 units built, two turbocharged radiator cooled diesel engines driving large diameter variable pitch propellers): https://www.griffonhoverwork.com/products/hovercraft/8000td-hovercraft (проверено 2026-12-25)
 - Trelleborg Engineered Coated Fabrics — Hovercraft (класс материала юбок: polyamide fabric coated on two sides with neoprene; амортизация веса против морской воды, льда и песка): https://www.trelleborg.com/en/engineered-coated-fabrics/media/hovercraft (проверено 2026-12-25)
 - Wikipedia — Hovercraft (юбка из гибкой ткани/резины вокруг несущей поверхности): https://en.wikipedia.org/wiki/Hovercraft (проверено 2026-12-25)
+- Цена Griffon 8000TD: контракт августа 2010 — £34 млн (USD 55 млн) на 12 hovercraft для береговой охраны Индии (Baird Maritime; прецедент расчёта по контракту — T-Hawk, партия 9б) → $55,000,000 / 12 = $4,583,333.33/ед. — https://www.bairdmaritime.com/security/indian-coast-guard-commissions-two-hovercrafts (веб-поиск 2026-12-26; ворота Т09)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 

@@ -67,7 +67,7 @@ scaling_type: количественный
   выработка_тепла_W: 0.14
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 172   # GroupGets $172 / DigiKey $172 (qty 1; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -80,7 +80,7 @@ scaling_type: количественный
     url: 'https://www.mouser.com/datasheet/2/227/Lepton3_3_5_Data_Sheet-2580086.pdf'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-26'
 полнота_состава:
   статус: проверено
   охват: материалы_и_технологии
@@ -159,6 +159,7 @@ scaling_type: количественный
 - Mouser — Lepton 3 & 3.5 Data Sheet (160×120, 12 µm, <50 mK, 140 mW, 11.5×12.7×6.9/11.8×12.7×7.2 mm) — https://www.mouser.com/datasheet/2/227/Lepton3_3_5_Data_Sheet-2580086.pdf
 - FLIR OEM — Lepton LWIR Micro Thermal Camera Module (57°, 8.7 Hz, radiometric) — https://oem.flir.com/products/lepton
 - GroupGets — FLIR Lepton 3.5 (radiometric, shutter) — https://groupgets.com/products/flir-lepton-3-5
+- Цена FLIR Lepton 3.5: GroupGets $172, DigiKey $172 (qty 1; сходятся) — https://groupgets.com/collections/lepton (веб-поиск 2026-12-26; ворота Т09)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)

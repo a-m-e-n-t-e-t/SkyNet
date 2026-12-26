@@ -169,7 +169,7 @@ scaling_type: количественный
   выработка_тепла_W: 100
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 3500   # Wikipedia: Unit cost US$3,500 (веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
 метаданные:
   версия_схемы: 11.1
   версия: реальная
@@ -182,7 +182,7 @@ scaling_type: количественный
     url: https://en.wikipedia.org/wiki/M320_grenade_launcher; https://en.wikipedia.org/wiki/AG36
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: 2026-12-08
+  обновлено: '2026-12-26'
 полнота_состава:
   статус: проверено
   охват: материалы_и_технологии
@@ -255,6 +255,7 @@ M320 Grenade Launcher Module (GLM), Heckler & Koch / Capco Inc., 40×46 мм SR:
 
 - Facebook Lans Explain — M320 vs M203 (боковое открывание ствола против поворотного; 400 м макс; ~1,55 кг M203): https://www.facebook.com/lansexplain/posts/m320-and-m203-grenade-launcher-whats-the-difference-one-has-a-side-opening-barre/122148152661391310 (проверено 2026-12-23)
 - Exotic Ammo — M203 specs (точечные 100–150 м; M320 сохранил 40 мм, добавил боковое открывание и безопасный УСМ): https://exoticammo.com/m203-37mm-overview-and-background (проверено 2026-12-23)
+- Цена M320 GLM: Unit cost US$3,500 (Wikipedia, бюджетные данные) — https://en.wikipedia.org/wiki/M320_Grenade_Launcher_Module (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

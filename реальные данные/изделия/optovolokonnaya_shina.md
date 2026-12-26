@@ -63,7 +63,7 @@ scaling_type: количественный
   выработка_тепла_W: 1.2
 наследуемые: {}
 дополнительные:
-  цена_usd: null
+  цена_usd: 27   # класс-аналог: трансивер 1000BASE-SX SFP 850 нм (VCSEL) — DigiKey ATGBICS $27 qty 1 (Amphenol $30; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
   обоснование_теплового_баланса: номинал 1.2 W >= СУММ(дочерних) 1.10 W (core 1 W
     — активные трансиверы коммутационного блока; connectors 0.1 W; housing/mounting
     0 W) + собственные пассивные потери волоконных трактов ~0.1 W (вставочные потери,
@@ -186,7 +186,7 @@ scaling_type: количественный
       https://agiltron.com/category/fiber-optic-transceiver/
     дата: '2026-11-29'
   создано: '2026-11-03'
-  обновлено: '2026-11-29'
+  обновлено: '2026-12-26'
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -248,6 +248,7 @@ scaling_type: количественный
 
 - Elfcam — Fiber vs Copper (2 против 6,5 мм, ~5 против ~45 г/м, полный EMI-иммунитет): https://ad.elfcams.com/article/avantages-cables-optiques (проверено 2026-12-23)
 - Marsh Cable — Copper vs Fiber (полоса и скорость оптики для ЦОД/сетей): https://www.marshcable.com/copper-vs-fiber-choosing-the-right-cable-for-high-speed-networks (проверено 2026-12-23)
+- Цена оптоволоконной шины (класс трансиверов VCSEL+ФД): класс-аналог — 1000BASE-SX SFP 850 нм (VCSEL, LC duplex): DigiKey ATGBICS $27 qty 1 (Amphenol ProLabs $30) — https://www.digikey.com/en/products/detail/atgbics/1000BASE-SX-SFP-C/13960654 (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 

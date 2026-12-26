@@ -76,7 +76,7 @@ scaling_type: количественный
   выработка_тепла_W: 0    # статичная анатомическая модель — энергию/тепло не вырабатывает
 наследуемые: {}
 дополнительные:
-  цена_usd: null   # цена зависит от исполнения (базовый Stan / painted muscles); на официальной карточке продукта не публикуется — долг поиска
+  цена_usd: 578   # gtsimulators: Stan Skeleton Model on Pelvic Stand (A10) — $578 (3bscientific €319; веб-поиск 2026-12-26); проверено 2026-12-26 (ворота Т09)
   основа_массы: 'масса изделия с подставкой — 22.27 lb (3B Scientific); разнесение по узлам производителем не публикуется — доли класс-оценки'
 полнота_состава:
   статус: не_проверено
@@ -131,6 +131,7 @@ scaling_type: количественный
 - School Specialty (дистрибьютор 3B) — полноразмерные скелеты 3B: 5 feet 9 inches, 69.5 in рост; 22.81 lb (вариант с мышцами — класс массы серии): https://www.schoolspecialty.com/3b-scientific--human-skeleton-model-with-muscles-and-ligaments-pelvic-mounted-1319474 (проверено 2026-12-26)
 - Fisher Scientific (дистрибьютор 3B) — Flexible Skeleton Fred: 9.57 кг (класс массы серии): https://www.fishersci.com/shop/products/3b-scientific-flexible-human-skeleton-model-fred/S171562 (проверено 2026-12-26)
 - Материалы (ПВХ/сталь) и доли — класс-оценки сессии (производитель не публикует разнесение масс по узлам); марки стали стойки — долг поиска.
+- Цена скелета 3B Scientific «Stan» (A10, на тазовой стойке): gtsimulators $578 (прейскурант 3bscientific: €319 / £329.16) — https://www.gtsimulators.com/collections/3b-scientific (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 
