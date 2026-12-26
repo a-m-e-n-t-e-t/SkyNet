@@ -18,7 +18,7 @@
     <data key="g1">28127</data>
     <data key="g2">2982</data>
     <data key="g3">2360</data>
-    <data key="g4">2908</data>
+    <data key="g4">2907</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -328,7 +328,7 @@
     <node id="реальные данные/изделия/active_denial_system.md">
       <data key="n0">izdelie_active_denial_system</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/active_denial_system_часть_antennaya_sistema.md">
       <data key="n0">часть_active_denial_system_antennaya_sistema</data>
@@ -6533,7 +6533,7 @@
     <node id="реальные данные/изделия/xbee_s2c.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/xbee_s2c_часть_ekranirovannyi_korpus.md">
       <data key="n0">часть_xbee_s2c_ekranirovannyi_korpus</data>
@@ -12718,7 +12718,7 @@
     <node id="результаты/модели/harvester/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -12773,7 +12773,7 @@
     <node id="результаты/модели/hk003/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_aerial/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-HKAerial</data>
@@ -12953,7 +12953,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -13008,7 +13008,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_drone/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-HKDrone</data>
@@ -13138,7 +13138,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/active_denial_system/_index.md">
       <data key="n0">izdelie_active_denial_system</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -13188,7 +13188,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -13243,7 +13243,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -13293,7 +13293,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/fn_m249_para/_index.md">
       <data key="n0">izdelie_fn_m249_para</data>
@@ -13348,7 +13348,7 @@
     <node id="результаты/модели/hk_jet/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -13403,7 +13403,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/asrg/_index.md">
       <data key="n0">izdelie_asrg</data>
@@ -13773,7 +13773,7 @@
     <node id="результаты/модели/hk_walker/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hydrobot/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-Hydrobot</data>
@@ -13953,7 +13953,7 @@
     <node id="результаты/модели/i950/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md">
       <data key="n0">izdelie_eo_ir_kamera</data>
@@ -97854,7 +97854,7 @@
     </edge>
     <edge id="e19243" source="результаты/модели/i950/реальная реализация/xbee_s2c/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19244" source="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/изделия/eo_ir_kamera.md">
       <data key="e0">используемое</data>
