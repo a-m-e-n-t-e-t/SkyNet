@@ -18,7 +18,7 @@
     <data key="g1">28127</data>
     <data key="g2">2983</data>
     <data key="g3">2360</data>
-    <data key="g4">3023</data>
+    <data key="g4">3022</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -12608,7 +12608,7 @@
     <node id="результаты/модели/g22/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md">
       <data key="n0">izdelie_mit_mini_cheetah_qdd_aktuator</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/g22/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13918,7 +13918,7 @@
     <node id="результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md">
       <data key="n0">izdelie_dmfc_generator_efoy</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/flir_boson_640/_index.md">
       <data key="n0">izdelie_flir_boson_640</data>
@@ -97570,7 +97570,7 @@
     </edge>
     <edge id="e19172" source="результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19173" source="результаты/модели/i950/реальная реализация/flir_boson_640/_index.md" target="реальные данные/изделия/flir_boson_640.md">
       <data key="e0">используемое</data>
