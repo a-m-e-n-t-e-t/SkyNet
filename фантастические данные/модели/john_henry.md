@@ -56,6 +56,7 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:   # партия BD 2026-12-25 (С6, issue №3375): копии изделий базы — ведомость реализаций Трекера 0; 6 из 6 подсистем
+  - izdelie_brainchip_akida_2
   - izdelie_ibm_northpole
   - izdelie_optovolokonnaya_shina
   - izdelie_eo_ir_kamera

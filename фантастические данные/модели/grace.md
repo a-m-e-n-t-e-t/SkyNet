@@ -56,6 +56,7 @@ relations:
   hybrid_of: []
   paradigm_shift_from: null
 реализация_промышленная:
+  - izdelie_infuzionnaya_pompa_tpn
   - izdelie_boston_dynamics_atlas          # каркас — гуманоидная платформа (партия С6, 2026-12-25)
   - izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist   # приводная_система — магнитная мышца
   - izdelie_flir_lepton_3_5                # сенсоры — микро-тепловизионный модуль
