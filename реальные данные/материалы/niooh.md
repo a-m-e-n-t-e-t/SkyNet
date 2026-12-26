@@ -1,6 +1,6 @@
 ---
 id: material_niooh
-cas: null   # не заполняется по причине: CAS NiOOH в источниках сессии не подтверждён (обзор Hall 2015 и статья Casas-Cabanas 2018 идентификатор не приводят); гидроксид-предшественник Ni(OH)2 — CAS 12054-48-7 — долг поиска: CAS NiOOH
+cas: '12026-04-9'   # CAS NiOOH — верифицировано 2026-12-26 (Wikipedia «Nickel oxide hydroxide» — 12026-04-9; nanochemazone — 12026-04-9); гидроксид-предшественник Ni(OH)₂ — 12054-48-7 (отдельная субстанция); нанопорошковая форма 55070-72-9 — иной регистрационный номер, не вносить
 названия: ['оксигидроксид никеля', 'никель(III)-оксигидроксид', 'nickel oxyhydroxide', 'NiOOH', 'β-NiOOH']
 тип: материал
 класс: керамика
@@ -124,6 +124,7 @@ NiOOH — оксигидроксид никеля(III), заряженная ф�
 ## Источники
 
 - Hall D. S. et al. «Nickel hydroxides and related materials: a review» (2015; семейство Ni(OH)2/NiOOH, слоистые структуры): https://pmc.ncbi.nlm.nih.gov/articles/PMC4309132 (проверено 2026-12-26 — сниппет)
+- [CAS-верификация, 2026-12-26] Wikipedia «Nickel oxide hydroxide» (CAS 12026-04-9): https://en.wikipedia.org/wiki/Nickel_oxide_hydroxide; nanochemazone (NiOOH, CAS 12026-04-9): https://www.nanochemazone.com/product/nickel-oxyhydroxide-powder (проверено 2026-12-26)
 - Casas-Cabanas M. et al. «Stability and structure of the β-NiOOH phase» (2018; структура положительного электрода Ni-батарей, NMR/FTIR): https://www.osti.gov/pages/biblio/1543821 (проверено 2026-12-26 — сниппет)
 - Wikipedia «Nickel(II) hydroxide» (гидроксид-предшественник: 4,10 г/см³; сравнительный контекст семейства): https://en.wikipedia.org/wiki/Nickel(II)_hydroxide (проверено 2026-12-26 — сниппет)
 <!-- AI review: 2026-12-26 — партия CN-10 (issue №3375): карточка заполнена; cas — честный долг поиска (в источниках сессии не подтверждён); числовые свойства — долги поиска (в источниках сессии — структурные/электрохимические описания); химическая_стойкость v10.3 — числа 0–5 (оценки класса, прецедент MnO₂); статус: пустой_шаблон → извлечено; check_cards.py: 0 ошибок -->

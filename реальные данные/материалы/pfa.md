@@ -1,6 +1,6 @@
 ---
 id: material_pfa
-cas: null   # сополимер переменного состава (TFE + перфторалкилвиниловый эфир, марки): единого номера нет; в источниках сессии (Wikipedia/NETZSCH/fluorotec/eureka) верифицированный CAS не приводится — долг поиска
+cas: '26655-00-5'   # перфторалкокси-сополимер (PFA, TFE + перфторалкилвиниловый эфир) — верифицировано 2026-12-26 (Daikin SDS серии AP: CAS 26655-00-5 Perfluoro(alkoxy alkane); peflon.com — CAS 26655-00-5)
 названия: ['перфторалкоксильный полимер', 'PFA', 'ПФА', 'перфторалкокси-полимер', 'perfluoroalkoxy', 'Teflon PFA', 'сополимер ТФЭ-ПФА-эфир']   # синонимы ТОГО ЖЕ класса; НЕ заменители (это «альтернативы»)
 тип: материал
 класс: полимер
@@ -77,7 +77,7 @@ cas: null   # сополимер переменного состава (TFE + п
     url: 'https://en.wikipedia.org/wiki/Perfluoroalkoxy_alkane (ρ 2150, 24 МПа, 300 %, Tm 315 °C, 260 °C, ε 2.1, состав TFE+перфторэфиры, применения); https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/high-temperature-resistant-thermoplastics/pfa-perfluoroalkoxy (полукристаллический, переработка экструзией/литьём); https://www.fluorotec.com/news/blog/pfa-vs-fep-high-temperature-chemical-processing (PFA непрерывно 260 °C, FEP 204 °C); https://eureka.patsnap.com/materials/pfa-chemical-resistant-polymer (Tm 305–310 против 327 у PTFE); https://www.mebraplastik.com/en/raw-material/fluoropolymers/pfa (термопласт в диапазоне температур PTFE); сверка верификации Б2: https://www.fabdigit.com/materials/polymer-pfa (ρ 2.15, 30/14 МПа, 330 %, Tm 305, Шор D60, служба 260 °C) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2026-12-18'
+  обновлено: '2026-12-26'
 ---
 
 # Перфторалкоксильный полимер (PFA)
@@ -145,6 +145,7 @@ eureka/MHCompounds: 295–310 °C — см. front matter).
 ## Источники
 
 - Wikipedia «Perfluoroalkoxy alkane» — ρ 2150 кг/м³, 24 МПа, 300 %, Tm 315 °C, 260 °C, ε 2.1, состав (TFE + перфторэфиры C2F3ORf), применения (проверено 2026-12-16)
+- [CAS-верификация, 2026-12-26] Daikin Chemicals — SDS серии AP (CAS: 26655-00-5 Perfluoro(alkoxy alkane)): https://www.daikinchemicals.com/library/pb_common/pdf/sds/Fluoropolymer/PFA_AP-series/sds-ap-215sh-E_20260310.pdf; peflon.com (PFA resin, CAS 26655-00-5): https://peflon.com/pfa-resin (проверено 2026-12-26)
 - NETZSCH Analyzing & Testing «PFA» — полукристаллический, экструзия/литьё, высокая химстойкость (проверено 2026-12-16)
 - FluoroTec «PFA vs FEP» — PFA непрерывно 260 °C, FEP 204 °C (проверено 2026-12-16)
 - Eureka Patentsnap «PFA» — Tm 305–310 °C против 327 °C у PTFE (проверено 2026-12-16)

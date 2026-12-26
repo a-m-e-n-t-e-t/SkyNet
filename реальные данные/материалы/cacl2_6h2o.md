@@ -1,6 +1,6 @@
 ---
 id: material_cacl2_6h2o
-cas: null   # гексагидрат хлорида кальция: номер в источниках сессии не найден (безводный CaCl₂ — 10043-52-4; гидрат — отдельный номер; долг веб-поиска — директива «нет данных ≠ ответ»)
+cas: '7774-34-7'   # гексагидрат хлорида кальция — верифицировано 2026-12-26 (Fisher Scientific, Sigma-Aldrich: CaCl2·6H2O — 7774-34-7); безводный CaCl₂ — 10043-52-4 (отдельная субстанция); ВАЖНО: карточка 7774-34-7.md (тот же CAS) уже в базе — дубли-пара, слияние по очереди «дубли по CAS»
 названия: [гексагидрат хлорида кальция, CaCl2·6H2O, calcium chloride hexahydrate, хлористый кальций 6-водный, ПКМ на хлориде кальция]
 тип: материал
 класс: кристаллогидрат   # (заполнено, очередь Б2, Трекер 1)
@@ -124,5 +124,6 @@ CaCl₂·6H₂O — низкотемпературный материал фаз
 ## Источники
 
 - Ushak 2016 (обзор PCM; рекомендация 29,5 °C / 198 Дж/г): https://www.sciencedirect.com/science/article/abs/pii/S0960148116303044
+- [CAS-верификация, 2026-12-26] Fisher Scientific (CAS RN 7774-34-7 — Calcium chloride hexahydrate CaCl2·6H2O): https://www.fishersci.com/us/en/browse/cas/7774-34-7; Sigma-Aldrich (Calcium chloride hexahydrate, 7774-34-7): https://www.sigmaaldrich.com/US/en/product/aldrich/442909 (проверено 2026-12-26)
 - Thakkar 2022 MDPI Buildings (нукеаторы и стабилизаторы CaCl₂·6H₂O): поиск сессии 2026-12-22
 - Cao/1-ACT (настройка точки плавления CaCl₂·6H₂O→4H₂O): поиск сессии 2026-12-22

@@ -1,6 +1,6 @@
 ---
 id: material_pek
-cas: null   # номер в источниках сессии не найден (фирменная марка Victrex HT; CAS полиэфиркетона в открытых сниппетах сессии не публиковался) — долг поиска; переименование файла по CAS отложено до нахождения номера
+cas: '29658-26-2'   # полиэфиркетон PEK — верифицировано 2026-12-26 (Goodfellow: Polyetherketone CAS 29658-26-2; SpecialChem: PEK 29658-26-2); марка Victrex HT — коммерческое имя того же семейства PAEK; переименование файла по CAS — по правилам переименования (отдельная партия с соизменением ссылок R10)
 названия: ['полиэфиркетон', 'polyetherketone', 'PEK', 'VICTREX HT (торговая марка Victrex)']   # Victrex-сниппеты: HT-серия «Chemically a polyetherketone (PEK) polymer»; рус/англ пары
 тип: материал
 класс: полимер
@@ -66,7 +66,7 @@ cas: null   # номер в источниках сессии не найден 
     url: 'https://www.victrex.com/en/downloads/datasheets/victrex_ht_p22pf'
     проверено: '2026-12-20'
   создано: 2026-12-16
-  обновлено: 2026-12-20
+  обновлено: '2026-12-26'
 ---
 
 # pek (полиэфиркетон, PEK)
@@ -132,6 +132,7 @@ HT P22PF — «easy flow»). Численные свойства сессией 
 ## Источники
 
 - Victrex — VICTREX HT POLYMER P22PF Datasheet (unreinforced PolyEtherKetone (PEK), semi crystalline, fine powder for compression moulding, easy flow): сниппет поисковой выдачи (проверено 2026-12-20)
+- [CAS-верификация, 2026-12-26] Goodfellow (Polyetherketone (PEK), CAS 29658-26-2): https://www.goodfellow.com/usa/material/polymers/pek-polyetherketone; SpecialChem (PEK, CAS 29658-26-2): https://www.specialchem.com/plastics/guide/polyetheretherketone-peek-thermoplastic (проверено 2026-12-26)
 - Victrex — «A closer PEAK at PEEK» (HT — «chemically a polyetherketone (PEK) polymer… higher glass-transition temperature (Tg) and greater creep resistance than traditional PEEK»): https://www.victrex.com/en/blog/2017/a-closer-peek-at-peek (проверено 2026-12-20)
 - Victrex — Materials Properties Guide («Victrex polymers have Tg and crystalline melting temperatures (Tm) in the range» — чисел в сниппетах нет): https://www.victrex.com/en/downloads/materials-properties/materials-property-guide (проверено 2026-12-20)
 
