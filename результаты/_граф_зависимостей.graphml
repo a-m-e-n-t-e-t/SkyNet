@@ -16,9 +16,9 @@
   <graph id="graf_zavisimostei" edgedefault="directed">
     <data key="g0">4309</data>
     <data key="g1">28127</data>
-    <data key="g2">2982</data>
+    <data key="g2">2983</data>
     <data key="g3">2360</data>
-    <data key="g4">2906</data>
+    <data key="g4">3023</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -3238,7 +3238,7 @@
     <node id="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-08</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/lidar_robosense_ac1_часть_imu.md">
       <data key="n0">часть_lidar_robosense_ac1_imu</data>
@@ -5693,7 +5693,7 @@
     <node id="реальные данные/изделия/superkondensatory.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/superkondensatory_часть_case.md">
       <data key="n0">часть_superkondensatory_case</data>
@@ -6143,7 +6143,7 @@
     <node id="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2"></data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/tverdotelnyi_mmwave_radar_часть_ars408_kreplenie.md">
       <data key="n0">часть_tverdotelnyi_mmwave_radar_ars408_kreplenie</data>
@@ -6248,7 +6248,7 @@
     <node id="реальные данные/изделия/ublox_neo-m9n.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/изделия/ublox_neo-m9n_часть_gnss_chip.md">
       <data key="n0">часть_ublox_neo-m9n_gnss_chip</data>
@@ -12688,7 +12688,7 @@
     <node id="результаты/модели/harvester/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -12698,7 +12698,7 @@
     <node id="результаты/модели/harvester/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -12708,12 +12708,12 @@
     <node id="результаты/модели/harvester/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/harvester/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -12743,7 +12743,7 @@
     <node id="результаты/модели/hk003/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -12753,7 +12753,7 @@
     <node id="результаты/модели/hk003/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -12763,12 +12763,12 @@
     <node id="результаты/модели/hk003/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk003/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -12923,7 +12923,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -12933,7 +12933,7 @@
     <node id="результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -12943,12 +12943,12 @@
     <node id="результаты/модели/hk_ball/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_ball/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -12973,7 +12973,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md">
       <data key="n0">izdelie_m112_podryvnoi_zaryad</data>
@@ -12988,7 +12988,7 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -12998,12 +12998,12 @@
     <node id="результаты/модели/hk_crawler/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_crawler/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13153,7 +13153,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13163,7 +13163,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13173,7 +13173,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -13183,7 +13183,7 @@
     <node id="результаты/модели/hk_heat_ray/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_heat_ray/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13213,7 +13213,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13223,7 +13223,7 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13233,12 +13233,12 @@
     <node id="результаты/модели/hk_hovercraft/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hovercraft/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13258,7 +13258,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13268,7 +13268,7 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13278,12 +13278,12 @@
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md">
       <data key="n0">izdelie_vodometnyi_dvizhitel_castoldi_td490hct</data>
@@ -13313,7 +13313,7 @@
     <node id="результаты/модели/hk_jet/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md">
       <data key="n0">izdelie_radiatsionno-stoikii_neiromorfnyi_tmr</data>
@@ -13328,7 +13328,7 @@
     <node id="результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13338,12 +13338,12 @@
     <node id="результаты/модели/hk_jet/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_jet/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13373,7 +13373,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/reshetchatyi_karkas/_index.md">
       <data key="n0">izdelie_reshetchatyi_karkas</data>
@@ -13383,7 +13383,7 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13393,12 +13393,12 @@
     <node id="результаты/модели/hk_mini_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_mini_walker/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13448,17 +13448,17 @@
     <node id="результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_satellite/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_submarine/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-HKSubmarine</data>
@@ -13738,7 +13738,7 @@
     <node id="результаты/модели/hk_walker/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/minigun_m134/_index.md">
       <data key="n0">izdelie_minigun_m134</data>
@@ -13753,7 +13753,7 @@
     <node id="результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md">
       <data key="n0">izdelie_tverdooksidnyi_toplivnyi_element</data>
@@ -13763,12 +13763,12 @@
     <node id="результаты/модели/hk_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/hk_walker/реальная реализация/xbee_s2c/_index.md">
       <data key="n0">izdelie_xbee_s2c</data>
@@ -13933,17 +13933,17 @@
     <node id="результаты/модели/i950/реальная реализация/lidar_robosense_ac1/_index.md">
       <data key="n0">izdelie_lidar_robosense_ac1</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/superkondensatory/_index.md">
       <data key="n0">izdelie_superkondensatory</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/i950/реальная реализация/unitree_g1/_index.md">
       <data key="n0">izdelie_unitree_g1</data>
@@ -14038,12 +14038,12 @@
     <node id="результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav11/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav21/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -14098,12 +14098,12 @@
     <node id="результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav21/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav31/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -14158,12 +14158,12 @@
     <node id="результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav31/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav41/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -14218,12 +14218,12 @@
     <node id="результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav41/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav51/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -14278,12 +14278,12 @@
     <node id="результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/lav51/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/marcus_wright/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-MarcusWright</data>
@@ -14908,12 +14908,12 @@
     <node id="результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh101/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh107/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -14968,12 +14968,12 @@
     <node id="результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh107/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh201/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15028,12 +15028,12 @@
     <node id="результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh201/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh207/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15088,12 +15088,12 @@
     <node id="результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh207/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh301/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15148,12 +15148,12 @@
     <node id="результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nh301/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha10/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15203,7 +15203,7 @@
     <node id="результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha10/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -15213,7 +15213,7 @@
     <node id="результаты/модели/nha10/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha17/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15263,7 +15263,7 @@
     <node id="результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha17/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -15273,7 +15273,7 @@
     <node id="результаты/модели/nha17/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha20/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15323,7 +15323,7 @@
     <node id="результаты/модели/nha20/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha20/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -15333,7 +15333,7 @@
     <node id="результаты/модели/nha20/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha27/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15383,7 +15383,7 @@
     <node id="результаты/модели/nha27/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha27/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -15393,7 +15393,7 @@
     <node id="результаты/модели/nha27/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha30/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15443,7 +15443,7 @@
     <node id="результаты/модели/nha30/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/nha30/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -15453,7 +15453,7 @@
     <node id="результаты/модели/nha30/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev6/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15508,12 +15508,12 @@
     <node id="результаты/модели/rev6/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev6/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev7/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -15568,12 +15568,12 @@
     <node id="результаты/модели/rev7/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev7/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/rev9/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-Rev9</data>
@@ -16068,7 +16068,7 @@
     <node id="результаты/модели/sea_scorpion/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/sea_scorpion/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md">
       <data key="n0">izdelie_vodometnyi_dvizhitel_castoldi_td490hct</data>
@@ -16418,12 +16418,12 @@
     <node id="результаты/модели/spider_bomb/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_bomb/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_mine/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -16478,12 +16478,12 @@
     <node id="результаты/модели/spider_mine/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_mine/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_tank/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -16538,12 +16538,12 @@
     <node id="результаты/модели/spider_tank/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/spider_tank/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t000/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -16598,12 +16598,12 @@
     <node id="результаты/модели/t000/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t000/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t1/реальная реализация/ads-b_priemnik/_index.md">
       <data key="n0">izdelie_ads-b_priemnik</data>
@@ -16858,7 +16858,7 @@
     <node id="результаты/модели/t1000000/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t1001/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-T1001</data>
@@ -18328,12 +18328,12 @@
     <node id="результаты/модели/t720/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t720/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t799/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -18388,12 +18388,12 @@
     <node id="результаты/модели/t799/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t799/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t7t/реальная реализация/ads-b_priemnik/_index.md">
       <data key="n0">izdelie_ads-b_priemnik</data>
@@ -18748,12 +18748,12 @@
     <node id="результаты/модели/t808/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t808/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t810/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -18808,12 +18808,12 @@
     <node id="результаты/модели/t810/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t810/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t820/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -18868,12 +18868,12 @@
     <node id="результаты/модели/t820/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t820/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t831/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md">
       <data key="n0">izdelie_ballisticheskaya_panel_uhmwpe</data>
@@ -18928,12 +18928,12 @@
     <node id="результаты/модели/t831/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t831/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md">
       <data key="n0">izdelie_brainchip_akida_2</data>
@@ -18983,7 +18983,7 @@
     <node id="результаты/модели/t835/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t835/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md">
       <data key="n0">izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5</data>
@@ -18993,7 +18993,7 @@
     <node id="результаты/модели/t835/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t850/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-T850</data>
@@ -19183,12 +19183,12 @@
     <node id="результаты/модели/t882/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t882/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t888/реальная реализация/ads-b_priemnik/_index.md">
       <data key="n0">izdelie_ads-b_priemnik</data>
@@ -19358,12 +19358,12 @@
     <node id="результаты/модели/t90/реальная реализация/tverdotelnyi_mmwave_radar/_index.md">
       <data key="n0">izdelie_tverdotelnyi_mmwave_radar</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t90/реальная реализация/ublox_neo-m9n/_index.md">
       <data key="n0">izdelie_ublox_neo-m9n</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t900/доработанная ии реализация/_index.md">
       <data key="n0">izdelie_SkyNet-T900</data>
@@ -47050,23 +47050,23 @@
     </edge>
     <edge id="e6542" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6543" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6544" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6545" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6546" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6547" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
@@ -47078,39 +47078,39 @@
     </edge>
     <edge id="e6549" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6550" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6551" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6552" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/algaas.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6553" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/algaas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6554" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/algaas.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6555" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6556" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6557" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6558" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/opticheskoe_steklo.md">
       <data key="e0">id/stem</data>
@@ -47122,11 +47122,11 @@
     </edge>
     <edge id="e6560" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6561" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6562" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -84746,7 +84746,7 @@
     </edge>
     <edge id="e15966" source="реальные данные/стандарты/IEC 60068.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15967" source="реальные данные/стандарты/IEC 60068.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar_часть_ars408_kreplenie.md">
       <data key="e0">md-ссылка</data>
@@ -86674,7 +86674,7 @@
     </edge>
     <edge id="e16448" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16449" source="реальные данные/стандарты/MIL-A-8625.md" target="реальные данные/изделия/optovolokonnaya_shina.md">
       <data key="e0">md-ссылка</data>
@@ -87474,7 +87474,7 @@
     </edge>
     <edge id="e16648" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16649" source="реальные данные/стандарты/MIL-STD-810.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar_часть_ars408_kreplenie.md">
       <data key="e0">md-ссылка</data>
@@ -88806,7 +88806,7 @@
     </edge>
     <edge id="e16981" source="результаты/модели/aerostat_bomber/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16982" source="результаты/модели/aerostat_bomber/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -89070,7 +89070,7 @@
     </edge>
     <edge id="e17047" source="результаты/модели/afj100/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17048" source="результаты/модели/afj100/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">базовая_модель</data>
@@ -89142,7 +89142,7 @@
     </edge>
     <edge id="e17065" source="результаты/модели/afj60/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17066" source="результаты/модели/afj60/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/afj60.md">
       <data key="e0">базовая_модель</data>
@@ -89166,7 +89166,7 @@
     </edge>
     <edge id="e17071" source="результаты/модели/afj60/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17072" source="результаты/модели/afj60/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj60.md">
       <data key="e0">базовая_модель</data>
@@ -89254,7 +89254,7 @@
     </edge>
     <edge id="e17093" source="результаты/модели/afj70/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17094" source="результаты/модели/afj70/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj70.md">
       <data key="e0">базовая_модель</data>
@@ -89326,7 +89326,7 @@
     </edge>
     <edge id="e17111" source="результаты/модели/afj80/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17112" source="результаты/модели/afj80/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -89342,7 +89342,7 @@
     </edge>
     <edge id="e17115" source="результаты/модели/afj80/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17116" source="результаты/модели/afj80/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -89422,7 +89422,7 @@
     </edge>
     <edge id="e17135" source="результаты/модели/afj90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17136" source="результаты/модели/afj90/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -89674,7 +89674,7 @@
     </edge>
     <edge id="e17198" source="результаты/модели/cameron_phillips/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17199" source="результаты/модели/cameron_phillips/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -90014,7 +90014,7 @@
     </edge>
     <edge id="e17283" source="результаты/модели/fk/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17284" source="результаты/модели/fk/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk.md">
       <data key="e0">базовая_модель</data>
@@ -90102,7 +90102,7 @@
     </edge>
     <edge id="e17305" source="результаты/модели/fk_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17306" source="результаты/модели/fk_bomber/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -90166,7 +90166,7 @@
     </edge>
     <edge id="e17321" source="результаты/модели/fk_carrier/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17322" source="результаты/модели/fk_carrier/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -90190,7 +90190,7 @@
     </edge>
     <edge id="e17327" source="результаты/модели/fk_carrier/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17328" source="результаты/модели/fk_carrier/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -90278,7 +90278,7 @@
     </edge>
     <edge id="e17349" source="результаты/модели/fk_hover/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17350" source="результаты/модели/fk_hover/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">базовая_модель</data>
@@ -90286,7 +90286,7 @@
     </edge>
     <edge id="e17351" source="результаты/модели/fk_hover/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17352" source="результаты/модели/fk_hover/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">базовая_модель</data>
@@ -90342,7 +90342,7 @@
     </edge>
     <edge id="e17365" source="результаты/модели/g22/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17366" source="результаты/модели/g22/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/g22.md">
       <data key="e0">базовая_модель</data>
@@ -91598,7 +91598,7 @@
     </edge>
     <edge id="e17679" source="результаты/модели/hk_aerial/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17680" source="результаты/модели/hk_aerial/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -92894,7 +92894,7 @@
     </edge>
     <edge id="e18003" source="результаты/модели/hk_drone/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18004" source="результаты/модели/hk_drone/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -95818,7 +95818,7 @@
     </edge>
     <edge id="e18734" source="результаты/модели/hk_submarine/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18735" source="результаты/модели/hk_submarine/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96274,7 +96274,7 @@
     </edge>
     <edge id="e18848" source="результаты/модели/hk_tank/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18849" source="результаты/модели/hk_tank/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97190,7 +97190,7 @@
     </edge>
     <edge id="e19077" source="результаты/модели/hydrobot/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19078" source="результаты/модели/hydrobot/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97714,7 +97714,7 @@
     </edge>
     <edge id="e19208" source="результаты/модели/i950/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19209" source="результаты/модели/i950/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
@@ -97746,7 +97746,7 @@
     </edge>
     <edge id="e19216" source="результаты/модели/i950/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19217" source="результаты/модели/i950/реальная реализация/ublox_neo-m9n/_index.md" target="реальные данные/изделия/ublox_neo-m9n.md">
       <data key="e0">используемое</data>
@@ -97778,7 +97778,7 @@
     </edge>
     <edge id="e19224" source="результаты/модели/i950/реальная реализация/ublox_neo-m9n/_index.md" target="фантастические данные/модели/i950.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19225" source="результаты/модели/i950/реальная реализация/unitree_g1/_index.md" target="реальные данные/изделия/unitree_g1.md">
       <data key="e0">используемое</data>
@@ -98066,7 +98066,7 @@
     </edge>
     <edge id="e19296" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19297" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -98374,7 +98374,7 @@
     </edge>
     <edge id="e19373" source="результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19374" source="результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -98470,7 +98470,7 @@
     </edge>
     <edge id="e19397" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19398" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -98870,7 +98870,7 @@
     </edge>
     <edge id="e19497" source="результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19498" source="результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -98966,7 +98966,7 @@
     </edge>
     <edge id="e19521" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19522" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -99366,7 +99366,7 @@
     </edge>
     <edge id="e19621" source="результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19622" source="результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -99462,7 +99462,7 @@
     </edge>
     <edge id="e19645" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19646" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -99862,7 +99862,7 @@
     </edge>
     <edge id="e19745" source="результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19746" source="результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -99958,7 +99958,7 @@
     </edge>
     <edge id="e19769" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19770" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -100358,7 +100358,7 @@
     </edge>
     <edge id="e19869" source="результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19870" source="результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -100454,7 +100454,7 @@
     </edge>
     <edge id="e19893" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19894" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -100858,7 +100858,7 @@
     </edge>
     <edge id="e19994" source="результаты/модели/marcus_wright/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19995" source="результаты/модели/marcus_wright/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101198,7 +101198,7 @@
     </edge>
     <edge id="e20079" source="результаты/модели/mhk_drone/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20080" source="результаты/модели/mhk_drone/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/mhk_drone.md">
       <data key="e0">базовая_модель</data>
@@ -101222,7 +101222,7 @@
     </edge>
     <edge id="e20085" source="результаты/модели/mhk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20086" source="результаты/модели/mhk_drone/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/mhk_drone.md">
       <data key="e0">базовая_модель</data>
@@ -101286,7 +101286,7 @@
     </edge>
     <edge id="e20101" source="результаты/модели/mini_hunter/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20102" source="результаты/модели/mini_hunter/реальная реализация/lidar_robosense_ac1/_index.md" target="фантастические данные/модели/mini_hunter.md">
       <data key="e0">базовая_модель</data>
@@ -101310,7 +101310,7 @@
     </edge>
     <edge id="e20107" source="результаты/модели/mini_hunter/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20108" source="результаты/модели/mini_hunter/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/mini_hunter.md">
       <data key="e0">базовая_модель</data>
@@ -101586,7 +101586,7 @@
     </edge>
     <edge id="e20176" source="результаты/модели/mk_naval/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20177" source="результаты/модели/mk_naval/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102066,7 +102066,7 @@
     </edge>
     <edge id="e20296" source="результаты/модели/mk_sub/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20297" source="результаты/модели/mk_sub/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102442,7 +102442,7 @@
     </edge>
     <edge id="e20390" source="результаты/модели/moto_terminator/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20391" source="результаты/модели/moto_terminator/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102866,7 +102866,7 @@
     </edge>
     <edge id="e20496" source="результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20497" source="результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -102962,7 +102962,7 @@
     </edge>
     <edge id="e20520" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20521" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -103326,7 +103326,7 @@
     </edge>
     <edge id="e20611" source="результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20612" source="результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -103422,7 +103422,7 @@
     </edge>
     <edge id="e20635" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20636" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -103786,7 +103786,7 @@
     </edge>
     <edge id="e20726" source="результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20727" source="результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -103882,7 +103882,7 @@
     </edge>
     <edge id="e20750" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20751" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -104238,7 +104238,7 @@
     </edge>
     <edge id="e20839" source="результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20840" source="результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -104342,7 +104342,7 @@
     </edge>
     <edge id="e20865" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20866" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -104698,7 +104698,7 @@
     </edge>
     <edge id="e20954" source="результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20955" source="результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -104802,7 +104802,7 @@
     </edge>
     <edge id="e20980" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20981" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -105166,7 +105166,7 @@
     </edge>
     <edge id="e21071" source="результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21072" source="результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -105262,7 +105262,7 @@
     </edge>
     <edge id="e21095" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21096" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -105634,7 +105634,7 @@
     </edge>
     <edge id="e21188" source="результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21189" source="результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">используемый материал</data>
@@ -105730,7 +105730,7 @@
     </edge>
     <edge id="e21212" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21213" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -106074,7 +106074,7 @@
     </edge>
     <edge id="e21298" source="результаты/модели/nha20/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21299" source="результаты/модели/nha20/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106146,7 +106146,7 @@
     </edge>
     <edge id="e21316" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21317" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -106526,7 +106526,7 @@
     </edge>
     <edge id="e21411" source="результаты/модели/nha27/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21412" source="результаты/модели/nha27/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106598,7 +106598,7 @@
     </edge>
     <edge id="e21429" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21430" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -106978,7 +106978,7 @@
     </edge>
     <edge id="e21524" source="результаты/модели/nha30/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21525" source="результаты/модели/nha30/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -107050,7 +107050,7 @@
     </edge>
     <edge id="e21542" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21543" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -107466,7 +107466,7 @@
     </edge>
     <edge id="e21646" source="результаты/модели/rev6/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21647" source="результаты/модели/rev6/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -107538,7 +107538,7 @@
     </edge>
     <edge id="e21664" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21665" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -107894,7 +107894,7 @@
     </edge>
     <edge id="e21753" source="результаты/модели/rev7/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21754" source="результаты/модели/rev7/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -107966,7 +107966,7 @@
     </edge>
     <edge id="e21771" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21772" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -108310,7 +108310,7 @@
     </edge>
     <edge id="e21857" source="результаты/модели/rev9/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21858" source="результаты/модели/rev9/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108858,7 +108858,7 @@
     </edge>
     <edge id="e21994" source="результаты/модели/rv12_dart/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21995" source="результаты/модели/rv12_dart/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -108958,7 +108958,7 @@
     </edge>
     <edge id="e22019" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22020" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -109198,7 +109198,7 @@
     </edge>
     <edge id="e22079" source="результаты/модели/sd50/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22080" source="результаты/модели/sd50/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109338,7 +109338,7 @@
     </edge>
     <edge id="e22114" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22115" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -109578,7 +109578,7 @@
     </edge>
     <edge id="e22174" source="результаты/модели/sd60/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22175" source="результаты/модели/sd60/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109718,7 +109718,7 @@
     </edge>
     <edge id="e22209" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22210" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -109958,7 +109958,7 @@
     </edge>
     <edge id="e22269" source="результаты/модели/sd70/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22270" source="результаты/модели/sd70/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110098,7 +110098,7 @@
     </edge>
     <edge id="e22304" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22305" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -110338,7 +110338,7 @@
     </edge>
     <edge id="e22364" source="результаты/модели/sd80/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22365" source="результаты/модели/sd80/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110478,7 +110478,7 @@
     </edge>
     <edge id="e22399" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22400" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -110718,7 +110718,7 @@
     </edge>
     <edge id="e22459" source="результаты/модели/sd90/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22460" source="результаты/модели/sd90/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110858,7 +110858,7 @@
     </edge>
     <edge id="e22494" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22495" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -111066,7 +111066,7 @@
     </edge>
     <edge id="e22546" source="результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22547" source="результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111138,7 +111138,7 @@
     </edge>
     <edge id="e22564" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22565" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -111558,7 +111558,7 @@
     </edge>
     <edge id="e22669" source="результаты/модели/seeker/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22670" source="результаты/модели/seeker/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111658,7 +111658,7 @@
     </edge>
     <edge id="e22694" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22695" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -112830,7 +112830,7 @@
     </edge>
     <edge id="e22987" source="результаты/модели/spider_bomb/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22988" source="результаты/модели/spider_bomb/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -112926,7 +112926,7 @@
     </edge>
     <edge id="e23011" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23012" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -113238,7 +113238,7 @@
     </edge>
     <edge id="e23089" source="результаты/модели/spider_mine/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23090" source="результаты/модели/spider_mine/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113334,7 +113334,7 @@
     </edge>
     <edge id="e23113" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23114" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -113646,7 +113646,7 @@
     </edge>
     <edge id="e23191" source="результаты/модели/spider_tank/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23192" source="результаты/модели/spider_tank/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113766,7 +113766,7 @@
     </edge>
     <edge id="e23221" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23222" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -114078,7 +114078,7 @@
     </edge>
     <edge id="e23299" source="результаты/модели/t000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23300" source="результаты/модели/t000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -114178,7 +114178,7 @@
     </edge>
     <edge id="e23324" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23325" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -114490,7 +114490,7 @@
     </edge>
     <edge id="e23402" source="результаты/модели/t1/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23403" source="результаты/модели/t1/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114906,7 +114906,7 @@
     </edge>
     <edge id="e23506" source="результаты/модели/t1000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23507" source="результаты/модели/t1000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115498,7 +115498,7 @@
     </edge>
     <edge id="e23654" source="результаты/модели/t1000000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23655" source="результаты/модели/t1000000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115570,7 +115570,7 @@
     </edge>
     <edge id="e23672" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23673" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -115894,7 +115894,7 @@
     </edge>
     <edge id="e23753" source="результаты/модели/t1001/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23754" source="результаты/модели/t1001/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -116522,7 +116522,7 @@
     </edge>
     <edge id="e23910" source="результаты/модели/t100_wheeled/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23911" source="результаты/модели/t100_wheeled/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116874,7 +116874,7 @@
     </edge>
     <edge id="e23998" source="результаты/модели/t20/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23999" source="результаты/модели/t20/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117226,7 +117226,7 @@
     </edge>
     <edge id="e24086" source="результаты/модели/t200/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24087" source="результаты/модели/t200/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117570,7 +117570,7 @@
     </edge>
     <edge id="e24172" source="результаты/модели/t202/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24173" source="результаты/модели/t202/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117906,7 +117906,7 @@
     </edge>
     <edge id="e24256" source="результаты/модели/t204/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24257" source="результаты/модели/t204/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118250,7 +118250,7 @@
     </edge>
     <edge id="e24342" source="результаты/модели/t300/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24343" source="результаты/модели/t300/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118666,7 +118666,7 @@
     </edge>
     <edge id="e24446" source="результаты/модели/t3000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24447" source="результаты/модели/t3000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119086,7 +119086,7 @@
     </edge>
     <edge id="e24551" source="результаты/модели/t400/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24552" source="результаты/модели/t400/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119454,7 +119454,7 @@
     </edge>
     <edge id="e24643" source="результаты/модели/t500/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24644" source="результаты/модели/t500/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119866,7 +119866,7 @@
     </edge>
     <edge id="e24746" source="результаты/модели/t5000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24747" source="результаты/модели/t5000/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120386,7 +120386,7 @@
     </edge>
     <edge id="e24876" source="результаты/модели/t600/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24877" source="результаты/модели/t600/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120806,7 +120806,7 @@
     </edge>
     <edge id="e24981" source="результаты/модели/t600_early/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24982" source="результаты/модели/t600_early/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121238,7 +121238,7 @@
     </edge>
     <edge id="e25089" source="результаты/модели/t70/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25090" source="результаты/модели/t70/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121674,7 +121674,7 @@
     </edge>
     <edge id="e25198" source="результаты/модели/t700/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25199" source="результаты/модели/t700/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122158,7 +122158,7 @@
     </edge>
     <edge id="e25319" source="результаты/модели/t720/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25320" source="результаты/модели/t720/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122230,7 +122230,7 @@
     </edge>
     <edge id="e25337" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25338" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -122542,7 +122542,7 @@
     </edge>
     <edge id="e25415" source="результаты/модели/t799/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25416" source="результаты/модели/t799/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122642,7 +122642,7 @@
     </edge>
     <edge id="e25440" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25441" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -122946,7 +122946,7 @@
     </edge>
     <edge id="e25516" source="результаты/модели/t7t/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25517" source="результаты/модели/t7t/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123478,7 +123478,7 @@
     </edge>
     <edge id="e25649" source="результаты/модели/t800/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25650" source="результаты/модели/t800/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123942,7 +123942,7 @@
     </edge>
     <edge id="e25765" source="результаты/модели/t808/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25766" source="результаты/модели/t808/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124050,7 +124050,7 @@
     </edge>
     <edge id="e25792" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25793" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124362,7 +124362,7 @@
     </edge>
     <edge id="e25870" source="результаты/модели/t810/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25871" source="результаты/модели/t810/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124462,7 +124462,7 @@
     </edge>
     <edge id="e25895" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25896" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124578,7 +124578,7 @@
     </edge>
     <edge id="e25924" source="результаты/модели/t810/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="фантастические данные/модели/t810.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25925" source="результаты/модели/t810/реальная реализация/ublox_neo-m9n/_index.md" target="реальные данные/изделия/ublox_neo-m9n.md">
       <data key="e0">используемое</data>
@@ -124610,7 +124610,7 @@
     </edge>
     <edge id="e25932" source="результаты/модели/t810/реальная реализация/ublox_neo-m9n/_index.md" target="фантастические данные/модели/t810.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25933" source="результаты/модели/t820/реальная реализация/ballisticheskaya_panel_uhmwpe/_index.md" target="реальные данные/изделия/ballisticheskaya_panel_uhmwpe.md">
       <data key="e0">используемое</data>
@@ -124834,7 +124834,7 @@
     </edge>
     <edge id="e25988" source="результаты/модели/t820/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25989" source="результаты/модели/t820/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124906,7 +124906,7 @@
     </edge>
     <edge id="e26006" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26007" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125218,7 +125218,7 @@
     </edge>
     <edge id="e26084" source="результаты/модели/t831/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26085" source="результаты/модели/t831/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125338,7 +125338,7 @@
     </edge>
     <edge id="e26114" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26115" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125614,7 +125614,7 @@
     </edge>
     <edge id="e26183" source="результаты/модели/t835/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26184" source="результаты/модели/t835/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125734,7 +125734,7 @@
     </edge>
     <edge id="e26213" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26214" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126190,7 +126190,7 @@
     </edge>
     <edge id="e26327" source="результаты/модели/t850/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26328" source="результаты/модели/t850/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126610,7 +126610,7 @@
     </edge>
     <edge id="e26432" source="результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26433" source="результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -126682,7 +126682,7 @@
     </edge>
     <edge id="e26450" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26451" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126798,7 +126798,7 @@
     </edge>
     <edge id="e26479" source="результаты/модели/t882/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26480" source="результаты/модели/t882/реальная реализация/ublox_neo-m9n/_index.md" target="реальные данные/изделия/ublox_neo-m9n.md">
       <data key="e0">используемое</data>
@@ -126830,7 +126830,7 @@
     </edge>
     <edge id="e26487" source="результаты/модели/t882/реальная реализация/ublox_neo-m9n/_index.md" target="фантастические данные/модели/t882.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26488" source="результаты/модели/t888/реальная реализация/ads-b_priemnik/_index.md" target="реальные данные/изделия/ads-b_priemnik.md">
       <data key="e0">используемое</data>
@@ -127010,7 +127010,7 @@
     </edge>
     <edge id="e26532" source="результаты/модели/t888/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26533" source="результаты/модели/t888/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127526,7 +127526,7 @@
     </edge>
     <edge id="e26661" source="результаты/модели/t90/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26662" source="результаты/модели/t90/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127598,7 +127598,7 @@
     </edge>
     <edge id="e26679" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26680" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -128062,7 +128062,7 @@
     </edge>
     <edge id="e26795" source="результаты/модели/t900/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26796" source="результаты/модели/t900/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128738,7 +128738,7 @@
     </edge>
     <edge id="e26964" source="результаты/модели/t950/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26965" source="результаты/модели/t950/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129242,7 +129242,7 @@
     </edge>
     <edge id="e27090" source="результаты/модели/t_rip/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27091" source="результаты/модели/t_rip/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129862,7 +129862,7 @@
     </edge>
     <edge id="e27245" source="результаты/модели/t_x/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27246" source="результаты/модели/t_x/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130354,7 +130354,7 @@
     </edge>
     <edge id="e27368" source="результаты/модели/tq7/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/изделия/lidar_robosense_ac1.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27369" source="результаты/модели/tq7/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -130494,7 +130494,7 @@
     </edge>
     <edge id="e27403" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27404" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -130862,7 +130862,7 @@
     </edge>
     <edge id="e27495" source="результаты/модели/turret/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/изделия/tverdotelnyi_mmwave_radar.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27496" source="результаты/модели/turret/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
