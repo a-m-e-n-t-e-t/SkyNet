@@ -18,7 +18,7 @@
     <data key="g1">28227</data>
     <data key="g2">3006</data>
     <data key="g3">2362</data>
-    <data key="g4">3086</data>
+    <data key="g4">3084</data>
     <data key="g5">426</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -19878,7 +19878,7 @@
     <node id="результаты/модели/t_x/доработанная ии реализация/часть_t_x_плазма_пушка/_index.md">
       <data key="n0">часть_t_x_плазма_пушка</data>
       <data key="n1">результаты/модели</data>
-      <data key="n2">2026-12-14</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="результаты/модели/t_x/доработанная ии реализация/часть_t_x_рука_левая/_index.md">
       <data key="n0">часть_t_x_рука_левая</data>
@@ -130121,11 +130121,11 @@
     </edge>
     <edge id="e27286" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_плазма_пушка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27287" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_плазма_пушка/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27288" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
