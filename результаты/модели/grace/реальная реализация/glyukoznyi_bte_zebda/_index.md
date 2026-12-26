@@ -68,7 +68,7 @@ id: izdelie_glyukoznyi_bte_zebda
 
 **Материалы:**
 - `308068-56-6` → [308068-56-6](../../../../../реальные данные/материалы/308068-56-6.md)
-- `tsellyuloza` → [tsellyuloza](../../../../../реальные данные/материалы/tsellyuloza.md)
+- `tsellyuloza` → [tsellyuloza](../../../../../реальные данные/материалы/9004-34-6.md)
 - `silikonovyi_elastomer` → [silikonovyi_elastomer](../../../../../реальные данные/материалы/silikonovyi_elastomer.md)
 - `petg` → [petg](../../../../../реальные данные/материалы/petg.md)
 ## Расчёт параметров
