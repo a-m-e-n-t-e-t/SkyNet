@@ -18,7 +18,7 @@
     <data key="g1">28710</data>
     <data key="g2">3030</data>
     <data key="g3">2406</data>
-    <data key="g4">3105</data>
+    <data key="g4">3103</data>
     <data key="g5">425</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7623,7 +7623,7 @@
     <node id="реальные данные/материалы/67-56-1.md">
       <data key="n0">material_67-56-1</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-23</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/7429-90-5.md">
       <data key="n0">material_7429-90-5</data>
@@ -8168,7 +8168,7 @@
     <node id="реальные данные/материалы/c_4.md">
       <data key="n0">material_c_4</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/cacl2_6h2o.md">
       <data key="n0">material_cacl2_6h2o</data>
@@ -8238,7 +8238,7 @@
     <node id="реальные данные/материалы/concrete.md">
       <data key="n0">material_concrete</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/concrete_barite.md">
       <data key="n0">material_concrete_barite</data>
@@ -8763,7 +8763,7 @@
     <node id="реальные данные/материалы/merino_sherst.md">
       <data key="n0">material_merino_sherst</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-25</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/материалы/metapoverhnost.md">
       <data key="n0">material_metapoverhnost</data>
@@ -9553,7 +9553,7 @@
     <node id="реальные данные/материалы/zta.md">
       <data key="n0">material_zta</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-26</data>
     </node>
     <node id="реальные данные/стандарты/10 CFR 50.md">
       <data key="n0">standart_10_cfr_50</data>
@@ -78415,11 +78415,11 @@
     </edge>
     <edge id="e14307" source="реальные данные/материалы/67-56-1.md" target="реальные данные/материалы/64-17-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14308" source="реальные данные/материалы/67-56-1.md" target="реальные данные/материалы/64-17-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14309" source="реальные данные/материалы/7429-90-5.md" target="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md">
       <data key="e0">md-ссылка</data>
@@ -80359,7 +80359,7 @@
     </edge>
     <edge id="e14793" source="реальные данные/материалы/c_4.md" target="реальные данные/изделия/m112_podryvnoi_zaryad.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14794" source="реальные данные/материалы/cacl2_6h2o.md" target="реальные данные/материалы/7774-34-7.md">
       <data key="e0">md-ссылка</data>
@@ -82031,7 +82031,7 @@
     </edge>
     <edge id="e15211" source="реальные данные/материалы/merino_sherst.md" target="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15212" source="реальные данные/материалы/mikrokapsuly_dcpd.md" target="реальные данные/материалы/mikrokapsuly_dcpd_v_elastomere.md">
       <data key="e0">md-ссылка</data>
@@ -90295,7 +90295,7 @@
     </edge>
     <edge id="e17277" source="реальные данные/технологии/poshiv_tekstilnyh_izdeliy.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17278" source="реальные данные/технологии/poshiv_tekstilnyh_izdeliy.md" target="реальные данные/материалы/neilonovaya_nit.md">
       <data key="e0">материал</data>
@@ -90303,7 +90303,7 @@
     </edge>
     <edge id="e17279" source="реальные данные/технологии/pressovanie_blokov_vv.md" target="реальные данные/материалы/c_4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17280" source="реальные данные/технологии/pressovanie_pellet_cnt.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">материал</data>
