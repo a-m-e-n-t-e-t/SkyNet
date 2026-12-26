@@ -134,6 +134,21 @@ ProApto Rimator — серийный мультиспектральный мас
 - `часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi` — слой у тела (100 % меринос, терморегуляция);
 - `часть_rimator_maskirovochnyi_kostyum_rimator_furnitura` — фурнитура (тогглы, пряжки, карманы, бахилы).
 
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_rimator_maskirovochnyi_kostyum["izdelie_rimator_maskirovochnyi_kostyum"]
+    n1["часть_rimator_maskirovochnyi_kostyum_rimator_vneshnii_sloi"]
+    izdelie_rimator_maskirovochnyi_kostyum --> n1
+    n2["часть_rimator_maskirovochnyi_kostyum_rimator_paraaramidnyi_sloi"]
+    izdelie_rimator_maskirovochnyi_kostyum --> n2
+    n3["часть_rimator_maskirovochnyi_kostyum_rimator_merinosovyi_sloi"]
+    izdelie_rimator_maskirovochnyi_kostyum --> n3
+    n4["часть_rimator_maskirovochnyi_kostyum_rimator_furnitura"]
+    izdelie_rimator_maskirovochnyi_kostyum --> n4
+```
+
 ## Используемые материалы
 
 - `neilonovaya_nit` (внешний слой — типовой класс полиамида; состав запатентован, не публикуется — оценка) → [`neilonovaya_nit`](../материалы/neilonovaya_nit.md)
@@ -166,3 +181,5 @@ ProApto Rimator — серийный мультиспектральный мас
 - [ ] подсистема и подтип заполнены (F8; классификатор — поле подсистема).
 - [ ] все материалы/технологии частей ссылаются на существующие карточки.
 - [ ] доли_массы в сумме дают 1.0; полнота_состава — по источнику.
+
+<!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Декомпозиция» заполнен — mermaid-граф построен программно из YAML-поля «дочерние_части» (данные базы, без новых фактов); состав и параметры карточки — без изменений; метаданные.обновлено — 2026-12-26; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->

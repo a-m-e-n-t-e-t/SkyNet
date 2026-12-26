@@ -141,6 +141,23 @@ MR-103G (Aerojet Rocketdyne) — серийный однокомпонентны
 
 Гидразин (рабочее тело) — расходный запас платформы: в массу изделия не входит (карточки гидразина в базе нет — долг поиска).
 
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_mr-103g_dvigatel_korrekcii["izdelie_mr-103g_dvigatel_korrekcii"]
+    n1["часть_mr-103g_dvigatel_korrekcii_mr103g_kamera_s_soplom"]
+    izdelie_mr-103g_dvigatel_korrekcii --> n1
+    n2["часть_mr-103g_dvigatel_korrekcii_mr103g_katalizatornaya_zagruzka"]
+    izdelie_mr-103g_dvigatel_korrekcii --> n2
+    n3["часть_mr-103g_dvigatel_korrekcii_mr103g_elektromagnitnyi_klapan"]
+    izdelie_mr-103g_dvigatel_korrekcii --> n3
+    n4["часть_mr-103g_dvigatel_korrekcii_mr103g_korpus_i_flantsy"]
+    izdelie_mr-103g_dvigatel_korrekcii --> n4
+    n5["часть_mr-103g_dvigatel_korrekcii_mr103g_truboprovody"]
+    izdelie_mr-103g_dvigatel_korrekcii --> n5
+```
+
 ## Используемые материалы
 
 - `inconel_625` (камера/сопло — типовая оценка класса) → [`inconel_625`](../материалы/inconel_625.md)
@@ -172,3 +189,5 @@ MR-103G (Aerojet Rocketdyne) — серийный однокомпонентны
 - [ ] подсистема и подтип заполнены (F8; классификатор — поле подсистема).
 - [ ] все материалы/технологии частей ссылаются на существующие карточки.
 - [ ] доли_массы в сумме дают 1.0; полнота_состава — по источнику.
+
+<!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Декомпозиция» заполнен — mermaid-граф построен программно из YAML-поля «дочерние_части» (данные базы, без новых фактов); состав и параметры карточки — без изменений; метаданные.обновлено — 2026-12-26; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->
