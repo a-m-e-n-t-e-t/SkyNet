@@ -18,7 +18,7 @@
     <data key="g1">28728</data>
     <data key="g2">3036</data>
     <data key="g3">2409</data>
-    <data key="g4">3251</data>
+    <data key="g4">3250</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8163,7 +8163,7 @@
     <node id="реальные данные/материалы/bscco.md">
       <data key="n0">material_bscco</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/bst.md">
       <data key="n0">material_bst</data>
@@ -8858,7 +8858,7 @@
     <node id="реальные данные/материалы/niooh.md">
       <data key="n0">material_niooh</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/nitinol.md">
       <data key="n0">material_nitinol</data>
@@ -77333,7 +77333,7 @@
     </edge>
     <edge id="e14034" source="реальные данные/материалы/107539-20-8.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14035" source="реальные данные/материалы/107539-20-8.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
@@ -77813,7 +77813,7 @@
     </edge>
     <edge id="e14154" source="реальные данные/материалы/1313-13-9.md" target="реальные данные/материалы/niooh.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14155" source="реальные данные/материалы/1314-23-4.md" target="реальные данные/материалы/12055-23-1.md">
       <data key="e0">альтернатива</data>
@@ -80381,27 +80381,27 @@
     </edge>
     <edge id="e14796" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/107539-20-8.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14797" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/12035-04-0.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14798" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14799" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14800" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/ndbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14801" source="реальные данные/материалы/bscco.md" target="реальные данные/материалы/smbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14802" source="реальные данные/материалы/bst.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
@@ -81309,7 +81309,7 @@
     </edge>
     <edge id="e15028" source="реальные данные/материалы/gdbco.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15029" source="реальные данные/материалы/gdbco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -82221,7 +82221,7 @@
     </edge>
     <edge id="e15256" source="реальные данные/материалы/ndbco.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15257" source="реальные данные/материалы/ndbco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
@@ -83457,7 +83457,7 @@
     </edge>
     <edge id="e15565" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15566" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>

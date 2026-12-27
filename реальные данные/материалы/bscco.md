@@ -16,7 +16,7 @@ cas: null                        # не заполняется по причин
   кристаллография:
     сингония: не_определён   # слоистая перовскит-подобная структура (Wikipedia: two-dimensional layered perovskite, сверхпроводимость в CuO₂-плоскостях) — конкретная сингония в сниппетах сессии не зафиксирована — долг поиска
     структурный_тип: 'слоистая перовскит-подобная структура семейства Bi-Sr-Ca-Cu-O (n=3 — Bi-2223); сверхпроводящие CuO₂-плоскости, разделённые Bi-O блоками (Wikipedia)'
-    пространственная_группа: 'не заполняется по причине: в источниках сессии не зафиксирована — долг поиска'
+    пространственная_группа: 'I4/mmm (№ 139; псевдотетрагональная ячейка Bi-2223 — Nguyen 2019: c=37.109 Å, a≈b=5.402 Å (конвенция удвоенной ячейки, перовскитная подрешётка a≈3.82 Å); подтверждение — обзор: Bi-2201/2212/2223 описываются в тетрагональном представлении I4/mmm)'
     размер_зерна_мкм: 'не заполняется по причине: зернистость филаментов в сниппетах сессии не зафиксирована — долг поиска'
     текстура: 'не заполняется по причине: текстура керамических филаментов ленты в сниппетах сессии не зафиксирована — долг поиска (слоистая структура CuO₂-плоскостей — Wikipedia; фазовая ориентация после прокатки/отжигов — долг)'
   механические:
@@ -89,7 +89,7 @@ cas: null                        # не заполняется по причин
     url: 'https://en.wikipedia.org/wiki/Bismuth_strontium_calcium_copper_oxide; https://global-sei.com/technology/tr/bn91/pdf/E91-12.pdf; https://sumitomoelectric.com/sites/default/files/2020-12/download_documents/84-03.pdf; https://patents.google.com/patent/US5661114A/en'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-19'
+  обновлено: '2026-12-27'
 ---
 
 # BSCCO (Bi-2223) — висмут-стронций-кальций-медный сверхпроводник
@@ -123,6 +123,8 @@ Powder-in-tube (Wikipedia): прекурсорные порошки → наби
 YBCO YBa₂Cu₃O₇₋δ (карточка 107539-20-8 — REBCO «2G»-семейство; взаимная ссылка по подбору альтернатив), GdBCO/NdBCO/SmBCO (карточки gdbco, ndbco, smbco — REBCO-родственники), MgB₂ (карточка mgb2 — 39 К, дешевле), Nb₃Sn и NbTi (карточки 12035-04-0, nbti — низкотемпературные классики).
 
 ## Источники
+
+- [мини-партия Б2 «причины „нет данных“» — кристаллография, 2026-12-27, сессия 5] Bi-2223 — псевдотетрагональная структура I4/mmm (a≈b=5.402 Å — конвенция удвоенной ячейки, c=37.109 Å — недопированный образец A0): K. M. Nguyen et al., 2019 (цит. 13) «The crystal structure of Bi-2223 phase is pseudo-tetragonal unit cell (I4/mmm)»; подтверждение — обзорные представления Bi-2201/2212/2223 в тетрагональном I4/mmm (ResearchGate fig.: «Bi-2223 presented in a tetragonal (I4/mmm) representation», «pseudotetragonal (space group I4/mmm)») (проверено 2026-12-27)
 
 - [верификация Б2, 2026-12-19 — вторые независимые источники] Harabor 2026, Ceramics International (ScienceDirect) — Surface alignment… (Bi,Pb)-2223: «highest critical temperature (∼108 K)» — Tc подтверждён; Mori 2019 (IOP) — однофазные плёнки 2223 с Tc 108 K; лекция CERN Ballarino — «1988, superconductor at 108 K: BSCCO»: https://www.sciencedirect.com/science/article/abs/pii/S0272884225032638; https://iopscience.iop.org/article/10.1088/2399-6528/ab3a1a/pdf (проверено 2026-12-19)
 - [верификация Б2, 2026-12-19] Springer «Microstructure and Properties of High-Temperature Superconductors» — теоретическая плотность Bi-2223 ~6.31 г/см³ (внесена в поле); ANL FY1999 Annual Report — поковка Bi-2223 6.105 г/см³ ≈ 97 % теоретической (сверка сошлась): https://link.springer.com/content/pdf/10.1007/978-3-642-34441-1.pdf; https://publications.anl.gov/anlpubs/1999/12/34779.pdf (проверено 2026-12-19)
