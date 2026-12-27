@@ -268,6 +268,20 @@ jobs:
           pip install pytest
           python3 -m pytest tests/ -q
 
+  ruff-lint:
+    name: Ruff — статический анализ живого слоя (улучшение №27)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+      - name: ruff (F401/PLW1510/B023 — конфиг ruff.toml)
+        run: |
+          pip install ruff
+          ruff check scripts/ tests/
+
 # AI review: confirmed template/script freshness (унификация: python-setup)
 
 # R12 (2026-12-03, линия следования): пересмотрен вместе с
@@ -284,3 +298,5 @@ jobs:
 # R12 (2026-12-21 — запись владельца, чеклист карточек, issue №3375): пересмотрен вместе с scripts/cheklist_kartochek.py (новая джоба checklist-kartochek — отчёт без --strict; CLI скрипта без аргументов — актуален); существующие шаги и path-фильтры не изменились.
 
 # R12 (2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375)): пересмотрен вместе с запускаемыми скриптами волны — анализ: шаги, аргументы и path-фильтры без изменений — равные даты волной, комментарий — подтверждение пересмотра.
+
+# R12 (2026-12-27 — улучшение №27 реестра улучшений, issue №3375): добавлена джоба ruff-lint (F401/PLW1510/B023 по ruff.toml, конфигурация в корне) — соизменение с чисткой 27 находок живого слоя (13 F401, 11 PLW1510 — явный check=False, 3 B023 — noqa с обоснованием) и tests/test_smoke.py; существующие шаги и path-фильтры не изменились.

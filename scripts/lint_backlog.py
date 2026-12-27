@@ -154,7 +154,7 @@ import json
 import pathlib
 import re
 import sys
-from collections import Counter, defaultdict
+from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import check_cards as cc  # noqa: E402 — единственный источник проверок
@@ -444,6 +444,7 @@ def _tekst_proshlogo_trekera(root: pathlib.Path) -> str:
         r = subprocess.run(
             ["git", "-C", str(root), "show",
              f"HEAD:{PUT_EDINOGO_TREKERA.as_posix()}"],
+            check=False,  # PLW1510: код возврата обрабатывается вручную
             capture_output=True, text=True, timeout=30)
         if r.returncode == 0:
             return r.stdout

@@ -25,7 +25,6 @@ id (не YAML-свёртка „null - …“)» той же партией.
 """
 
 import pathlib
-import re
 import sys
 
 import yaml

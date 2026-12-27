@@ -65,6 +65,7 @@ RAZDEL = "\x02"  # разделитель полей записи коммита
 def _git(koren: pathlib.Path, *args: str) -> bytes:
     """Вывод git-команды в репозитории (пустые байты при ошибке)."""
     zap = subprocess.run(["git", "-C", str(koren), *args],
+                         check=False,  # PLW1510: код возврата обрабатывается вручную
                          capture_output=True)
     return zap.stdout if zap.returncode == 0 else b""
 

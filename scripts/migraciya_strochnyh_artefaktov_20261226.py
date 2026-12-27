@@ -32,7 +32,6 @@ import sys
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from check_cards import ARTIFAKTY_STROK  # noqa: E402 — базовый список (расширен
 # проверкой чека); миграция заменяет только числовые/null-артефакты (True/
 # False-строки решаются сессией — семантика не механическая) — поэтому
 # счётчик ниже ограничен ими же, контроль идемпотентен

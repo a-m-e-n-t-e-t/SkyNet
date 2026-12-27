@@ -109,7 +109,6 @@ CLI — argparse (улучшение 22, 2026-12-19): неизвестный а�
 """
 import argparse
 import pathlib
-import re
 import sys
 
 import yaml

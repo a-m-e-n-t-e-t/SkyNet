@@ -78,14 +78,12 @@ import subprocess
 import sys
 import tempfile
 
-import yaml
 
 # sync_materials — единственный источник ALIASES и правил формы id-ссылок
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
 # единый скан базы и константы (унификация: класс Baza, карты зон и enum'ы
 # раньше были копиями в dependency_map.py и issue_trackers.py)
-import baza as bz                       # noqa: E402 — Baza: единый скан базы
 import konstanty                          # noqa: E402 — GITHUB_LIMIT и др.
 from baza import Baza                   # noqa: E402 — до унификации был локальным
 from konstanty import (  # noqa: E402 — каноническая карта зон
@@ -114,7 +112,7 @@ def _repo_url() -> str:
             ["git", "-c", "core.quotepath=false", "-C",
              str(pathlib.Path(__file__).resolve().parent.parent),
              "remote", "get-url", "origin"],
-            capture_output=True, text=True, timeout=30)
+            capture_output=True, text=True, timeout=30, check=False)  # PLW1510: код возврата обрабатывается вручную
         url = (r.stdout or "").strip()
     except (OSError, subprocess.SubprocessError):
         return ""
@@ -263,7 +261,7 @@ class Narushenie:
 def git(root: pathlib.Path, *args: str) -> str:
     # core.quotepath=false — кириллические пути без восьмеричного экранирования
     r = subprocess.run(["git", "-c", "core.quotepath=false", "-C", str(root), *args],
-                       capture_output=True, text=True, timeout=120)
+                       capture_output=True, text=True, timeout=120, check=False)  # PLW1510: код возврата обрабатывается вручную
     return r.stdout if r.returncode == 0 else ""
 
 
@@ -726,7 +724,7 @@ def check_cards_oshibki(root: pathlib.Path) -> dict[str, int]:
     try:
         r = subprocess.run(
             [sys.executable, str(root / "scripts" / "check_cards.py")],
-            capture_output=True, text=True, timeout=600, cwd=str(root))
+            capture_output=True, text=True, timeout=600, cwd=str(root), check=False)  # PLW1510: код возврата обрабатывается вручную
         vyvod = r.stdout or r.stderr or ""
     except (OSError, subprocess.SubprocessError):
         return {}
@@ -770,7 +768,7 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
     try:
         melko = subprocess.run(
             ["git", "-C", str(root), "rev-parse", "--is-shallow-repository"],
-            capture_output=True, text=True, timeout=60)
+            capture_output=True, text=True, timeout=60, check=False)  # PLW1510: код возврата обрабатывается вручную
     except (OSError, subprocess.SubprocessError):
         melko = None
     if melko is not None and melko.returncode == 0 \
@@ -784,7 +782,7 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
         r = subprocess.run(
             ["git", "-c", "core.quotepath=false", "-C", str(root), "log",
              "--format=%x01%cI", "--name-only", "--no-renames"],
-            capture_output=True, text=True, timeout=300)
+            capture_output=True, text=True, timeout=300, check=False)  # PLW1510: код возврата обрабатывается вручную
         if r.returncode != 0:
             return {}
     except (OSError, subprocess.SubprocessError):
@@ -1344,7 +1342,7 @@ def pravilo_spiski(root: pathlib.Path) -> list:
         r = subprocess.run(
             [sys.executable, str(root / "scripts" / "generate_lists.py"),
              "--check", str(root)],
-            capture_output=True, text=True, timeout=600, cwd=str(root))
+            capture_output=True, text=True, timeout=600, cwd=str(root), check=False)  # PLW1510: код возврата обрабатывается вручную
         vyvod = (r.stdout or r.stderr or "").strip()
     except (OSError, subprocess.SubprocessError) as e:
         return [Narushenie(
@@ -1700,7 +1698,7 @@ def main() -> int:
             wt = pathlib.Path(tmp) / "before"
             r = subprocess.run(
                 ["git", "-C", str(root), "worktree", "add", "--detach",
-                 str(wt), before_ref], capture_output=True, text=True)
+                 str(wt), before_ref], capture_output=True, text=True, check=False)  # PLW1510: код возврата обрабатывается вручную
             if r.returncode == 0:
                 before = Baza(wt)
                 for rel in izmenennye:
@@ -1719,7 +1717,7 @@ def main() -> int:
             if tmp:
                 subprocess.run(["git", "-C", str(root), "worktree", "remove",
                                 "--force", str(pathlib.Path(tmp) / "before")],
-                               capture_output=True)
+                               capture_output=True, check=False)  # PLW1510: код возврата обрабатывается вручную
                 shutil.rmtree(tmp, ignore_errors=True)
         nar += pravilo_bom(after, izmenennye | udalennye)
         nar += pravilo_shablon(root, izmenennye)

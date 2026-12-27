@@ -93,7 +93,6 @@ import pathlib
 import re
 import sys
 
-import yaml
 
 GENERATOR = "scripts/generate_lists.py"
 TODAY = _dt.date.today().isoformat()

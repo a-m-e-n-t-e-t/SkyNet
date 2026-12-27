@@ -32,7 +32,7 @@ def _prog(imja: str, *args: str, root: pathlib.Path | None = None) -> subprocess
     if root is not None:
         komanda.append(str(root))
     return subprocess.run(komanda + list(args), cwd=KOREN,
-                          capture_output=True, text=True, timeout=600)
+                          capture_output=True, text=True, timeout=600, check=False)  # PLW1510: статус проверяется assert'ом ниже
 
 
 VALIDNAIA_KARTOCHKA = textwrap.dedent("""\

@@ -128,7 +128,6 @@ from __future__ import annotations
 
 import argparse
 import datetime as _dt
-import json
 import os
 import pathlib
 import re
@@ -187,7 +186,6 @@ from konstanty import (  # noqa: E402 — каноническая карта з
     STUB_STATUSES,
     TIPY_UZLOV,
     TOP,
-    ZONY,
 )
 
 # дата-время последнего обновления трекера: в теле issue — полностью,
@@ -1882,6 +1880,7 @@ def build_4(b: Baza, root: pathlib.Path) -> str:
             r = subprocess.run(
                 [sys.executable, str(root / "scripts" / "generate_lists.py"),
                  "--check", str(root)],
+                check=False,  # PLW1510: код возврата обрабатывается вручную
                 capture_output=True, text=True, timeout=300, cwd=str(root))
             _GENCHK_KESH[kl] = ((r.stdout or r.stderr).strip(), r.returncode)
         except (OSError, subprocess.SubprocessError) as e:

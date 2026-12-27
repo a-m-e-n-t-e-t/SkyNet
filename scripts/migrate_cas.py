@@ -24,7 +24,6 @@ from __future__ import annotations
 import json
 import pathlib
 import re
-import shutil
 import sys
 
 KOREN = pathlib.Path(__file__).resolve().parent.parent

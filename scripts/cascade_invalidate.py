@@ -107,7 +107,6 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 # ediny_treker.py звал этот сборщик 3 раза (напрямую + 2 раза
 # внутри mcyc.sobrat_dannye: ediny_treker и build_12).
 from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
-from konstanty import ZONY_IZDELIYA  # noqa: E402 — зоны изделий
 
 # сколько показывать в отчётах (полные списки — единый трекер и CLI)
 TOP = 100

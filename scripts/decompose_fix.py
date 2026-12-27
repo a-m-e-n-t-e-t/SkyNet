@@ -240,7 +240,6 @@ def fix_structure(root: pathlib.Path):
 def add_new_parts(root: pathlib.Path):
     """Создать недостающие части для изделий без декомпозиции (медный провод)."""
     from decompose_new_parts import NEW_PARTS
-    from decomposition_budgets import BUDGETS_C
     for pid, texts in NEW_PARTS.items():
         prod = None
         for p in (root / "реальные данные" / "изделия").rglob("_index.md"):

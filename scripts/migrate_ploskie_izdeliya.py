@@ -181,16 +181,16 @@ def main() -> int:
             t, anchor = m.group(1), m.group(2) or ""
             if t.lower().startswith(("http://", "https://", "/", "mailto:")):
                 return m.group(0)
-            cel_rel = posixpath.normpath(posixpath.join(src_old, t))
+            cel_rel = posixpath.normpath(posixpath.join(src_old, t))  # noqa: B023 — src_old: zamenit вызывается в той же итерации (RE_MD.sub ниже)
             if cel_rel.startswith(".."):
                 return m.group(0)                    # за пределами базы
             nov = cel(cel_rel)
-            if nov is None and not peremeshchen:
+            if nov is None and not peremeshchen:  # noqa: B023 — peremeshchen: zamenit вызывается в той же итерации (RE_MD.sub ниже)
                 return m.group(0)
             nov = nov or cel_rel
             if nov.startswith("..") or nov.startswith("/"):
                 return m.group(0)
-            return f"]({os.path.relpath(nov, src_new)}{anchor})"
+            return f"]({os.path.relpath(nov, src_new)}{anchor})"  # noqa: B023 — src_new: zamenit вызывается в той же итерации (RE_MD.sub ниже)
 
         nov_text = RE_MD.sub(zamenit, text)
 
