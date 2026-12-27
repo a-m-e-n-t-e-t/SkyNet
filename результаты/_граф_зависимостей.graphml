@@ -18,7 +18,7 @@
     <data key="g1">28728</data>
     <data key="g2">3036</data>
     <data key="g3">2409</data>
-    <data key="g4">3208</data>
+    <data key="g4">3251</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7978,7 +7978,7 @@
     <node id="реальные данные/материалы/abs_plastik.md">
       <data key="n0">material_abs_plastik</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-23</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/ac-227.md">
       <data key="n0">material_ac-227</data>
@@ -24377,11 +24377,11 @@
     </edge>
     <edge id="e795" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e796" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e797" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -36973,15 +36973,15 @@
     </edge>
     <edge id="e3944" source="реальные данные/изделия/fn_m249_para.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3945" source="реальные данные/изделия/fn_m249_para.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3946" source="реальные данные/изделия/fn_m249_para.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3947" source="реальные данные/изделия/fn_m249_para.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -41657,15 +41657,15 @@
     </edge>
     <edge id="e5115" source="реальные данные/изделия/infuzionnaya_pompa_tpn.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5116" source="реальные данные/изделия/infuzionnaya_pompa_tpn.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5117" source="реальные данные/изделия/infuzionnaya_pompa_tpn.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5118" source="реальные данные/изделия/infuzionnaya_pompa_tpn.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -55537,15 +55537,15 @@
     </edge>
     <edge id="e8585" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8586" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8587" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8588" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">id/stem</data>
@@ -66041,15 +66041,15 @@
     </edge>
     <edge id="e11211" source="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11212" source="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11213" source="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11214" source="реальные данные/изделия/rimator_maskirovochnyi_kostyum.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">id/stem</data>
@@ -79757,11 +79757,11 @@
     </edge>
     <edge id="e14640" source="реальные данные/материалы/abs_plastik.md" target="реальные данные/материалы/mabs.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14641" source="реальные данные/материалы/abs_plastik.md" target="реальные данные/материалы/polystyrene.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14642" source="реальные данные/материалы/ac-227.md" target="реальные данные/материалы/po-210.md">
       <data key="e0">альтернатива</data>
@@ -81917,11 +81917,11 @@
     </edge>
     <edge id="e15180" source="реальные данные/материалы/mabs.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15181" source="реальные данные/материалы/mabs.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15182" source="реальные данные/материалы/mabs.md" target="реальные данные/материалы/pm-147.md">
       <data key="e0">альтернатива</data>
@@ -82721,7 +82721,7 @@
     </edge>
     <edge id="e15381" source="реальные данные/материалы/pc_pbt_splav.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15382" source="реальные данные/материалы/pcm_rt35.md" target="реальные данные/материалы/7774-34-7.md">
       <data key="e0">альтернатива</data>
@@ -82913,11 +82913,11 @@
     </edge>
     <edge id="e15429" source="реальные данные/материалы/polystyrene.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15430" source="реальные данные/материалы/polystyrene.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15431" source="реальные данные/материалы/pom.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
@@ -93381,7 +93381,7 @@
     </edge>
     <edge id="e18046" source="результаты/модели/hk003/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18047" source="результаты/модели/hk003/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -94213,7 +94213,7 @@
     </edge>
     <edge id="e18254" source="результаты/модели/hk_ball/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18255" source="результаты/модели/hk_ball/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -95937,7 +95937,7 @@
     </edge>
     <edge id="e18685" source="результаты/модели/hk_hovercraft/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18686" source="результаты/модели/hk_hovercraft/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96441,7 +96441,7 @@
     </edge>
     <edge id="e18811" source="результаты/модели/hk_hydrofoil/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18812" source="результаты/модели/hk_hydrofoil/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96845,7 +96845,7 @@
     </edge>
     <edge id="e18912" source="результаты/модели/hk_jet/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18913" source="результаты/модели/hk_jet/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97361,7 +97361,7 @@
     </edge>
     <edge id="e19041" source="результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19042" source="результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -100961,7 +100961,7 @@
     </edge>
     <edge id="e19941" source="результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19942" source="результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101457,7 +101457,7 @@
     </edge>
     <edge id="e20065" source="результаты/модели/lav21/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20066" source="результаты/модели/lav21/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101953,7 +101953,7 @@
     </edge>
     <edge id="e20189" source="результаты/модели/lav31/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20190" source="результаты/модели/lav31/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102449,7 +102449,7 @@
     </edge>
     <edge id="e20313" source="результаты/модели/lav41/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20314" source="результаты/модели/lav41/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102945,7 +102945,7 @@
     </edge>
     <edge id="e20437" source="результаты/модели/lav51/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20438" source="результаты/модели/lav51/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105453,7 +105453,7 @@
     </edge>
     <edge id="e21064" source="результаты/модели/nh101/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21065" source="результаты/модели/nh101/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107753,7 +107753,7 @@
     </edge>
     <edge id="e21639" source="результаты/модели/nha10/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21640" source="результаты/модели/nha10/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108221,7 +108221,7 @@
     </edge>
     <edge id="e21756" source="результаты/модели/nha17/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21757" source="результаты/модели/nha17/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108689,7 +108689,7 @@
     </edge>
     <edge id="e21873" source="результаты/модели/nha20/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21874" source="результаты/модели/nha20/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109141,7 +109141,7 @@
     </edge>
     <edge id="e21986" source="результаты/модели/nha27/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21987" source="результаты/модели/nha27/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109593,7 +109593,7 @@
     </edge>
     <edge id="e22099" source="результаты/модели/nha30/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22100" source="результаты/модели/nha30/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110081,7 +110081,7 @@
     </edge>
     <edge id="e22221" source="результаты/модели/rev6/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22222" source="результаты/модели/rev6/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110509,7 +110509,7 @@
     </edge>
     <edge id="e22328" source="результаты/модели/rev7/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22329" source="результаты/модели/rev7/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111445,7 +111445,7 @@
     </edge>
     <edge id="e22562" source="результаты/модели/rv12_dart/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22563" source="результаты/модели/rv12_dart/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113713,7 +113713,7 @@
     </edge>
     <edge id="e23129" source="результаты/модели/sea_scorpion/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23130" source="результаты/модели/sea_scorpion/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116869,7 +116869,7 @@
     </edge>
     <edge id="e23918" source="результаты/модели/t000/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23919" source="результаты/модели/t000/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">используемый материал</data>
@@ -125333,7 +125333,7 @@
     </edge>
     <edge id="e26034" source="результаты/модели/t799/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26035" source="результаты/модели/t799/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">используемый материал</data>
@@ -127161,7 +127161,7 @@
     </edge>
     <edge id="e26491" source="результаты/модели/t810/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26492" source="результаты/модели/t810/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">используемый материал</data>
@@ -130149,7 +130149,7 @@
     </edge>
     <edge id="e27238" source="результаты/модели/t90/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27239" source="результаты/модели/t90/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -132973,7 +132973,7 @@
     </edge>
     <edge id="e27944" source="результаты/модели/tq7/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27945" source="результаты/модели/tq7/реальная реализация/fn_m249_para/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
