@@ -18,7 +18,7 @@
     <data key="g1">28728</data>
     <data key="g2">3036</data>
     <data key="g3">2409</data>
-    <data key="g4">3252</data>
+    <data key="g4">3250</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8498,7 +8498,7 @@
     <node id="реальные данные/материалы/grafenovyi_kompozit.md">
       <data key="n0">material_grafenovyi_kompozit</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/grafit_kompozit_bpp.md">
       <data key="n0">material_grafit_kompozit_bpp</data>
@@ -81369,11 +81369,11 @@
     </edge>
     <edge id="e15043" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15044" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15045" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">md-ссылка</data>
