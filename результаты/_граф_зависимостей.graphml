@@ -18,7 +18,7 @@
     <data key="g1">28693</data>
     <data key="g2">3026</data>
     <data key="g3">2399</data>
-    <data key="g4">3175</data>
+    <data key="g4">3176</data>
     <data key="g5">421</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8223,7 +8223,7 @@
     <node id="реальные данные/материалы/cnt_kompozit.md">
       <data key="n0">material_cnt_kompozit</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-23</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/coefeb_mgo.md">
       <data key="n0">material_coefeb_mgo</data>
@@ -80487,15 +80487,15 @@
     </edge>
     <edge id="e14835" source="реальные данные/материалы/cnt_kompozit.md" target="реальные данные/материалы/grafenovyi_kompozit.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14836" source="реальные данные/материалы/cnt_kompozit.md" target="реальные данные/материалы/sacnt_sf.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14837" source="реальные данные/материалы/cnt_kompozit.md" target="реальные данные/материалы/sacnt_sf.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14838" source="реальные данные/материалы/cnt_kompozit.md" target="реальные данные/материалы/steklouglerod.md">
       <data key="e0">md-ссылка</data>
@@ -81243,11 +81243,11 @@
     </edge>
     <edge id="e15024" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15025" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15026" source="реальные данные/материалы/grafenovyi_kompozit.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">md-ссылка</data>
@@ -83119,11 +83119,11 @@
     </edge>
     <edge id="e15493" source="реальные данные/материалы/sacnt_sf.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15494" source="реальные данные/материалы/sacnt_sf.md" target="реальные данные/материалы/cnt_kompozit.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15495" source="реальные данные/материалы/sacnt_sf.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">md-ссылка</data>
