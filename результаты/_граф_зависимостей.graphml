@@ -18,7 +18,7 @@
     <data key="g1">28728</data>
     <data key="g2">3036</data>
     <data key="g3">2409</data>
-    <data key="g4">3189</data>
+    <data key="g4">3194</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8338,12 +8338,12 @@
     <node id="реальные данные/материалы/e250.md">
       <data key="n0">material_e250</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/e350.md">
       <data key="n0">material_e350</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-18</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/e450.md">
       <data key="n0">material_e450</data>
@@ -9298,7 +9298,7 @@
     <node id="реальные данные/материалы/ss400.md">
       <data key="n0">material_ss400</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/ss490.md">
       <data key="n0">material_ss490</data>
@@ -79717,7 +79717,7 @@
     </edge>
     <edge id="e14630" source="реальные данные/материалы/a572.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14631" source="реальные данные/материалы/a572.md" target="реальные данные/материалы/q345b.md">
       <data key="e0">альтернатива</data>
@@ -80321,11 +80321,11 @@
     </edge>
     <edge id="e14781" source="реальные данные/материалы/bs4360_43b.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14782" source="реальные данные/материалы/bs4360_43b.md" target="реальные данные/материалы/ss400.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14783" source="реальные данные/материалы/bs4360_43b.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">альтернатива</data>
@@ -80869,19 +80869,19 @@
     </edge>
     <edge id="e14918" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/a572.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14919" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14920" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/e450.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14921" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/q345b.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14922" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/q355b.md">
       <data key="e0">альтернатива</data>
@@ -80889,19 +80889,19 @@
     </edge>
     <edge id="e14923" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/sm490.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14924" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/ss490.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14925" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/st52-3.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14926" source="реальные данные/материалы/e350.md" target="реальные данные/материалы/steel_s355.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14927" source="реальные данные/материалы/e350.md" target="реальные данные/стандарты/IS 2062.md">
       <data key="e0">стандарт</data>
@@ -80909,11 +80909,11 @@
     </edge>
     <edge id="e14928" source="реальные данные/материалы/e450.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14929" source="реальные данные/материалы/e450.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14930" source="реальные данные/материалы/e450.md" target="реальные данные/стандарты/IS 2062.md">
       <data key="e0">стандарт</data>
@@ -83089,11 +83089,11 @@
     </edge>
     <edge id="e15473" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15474" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/ss400.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15475" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">альтернатива</data>
@@ -83113,7 +83113,7 @@
     </edge>
     <edge id="e15479" source="реальные данные/материалы/q345b.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15480" source="реальные данные/материалы/q345b.md" target="реальные данные/материалы/q355b.md">
       <data key="e0">альтернатива</data>
@@ -83421,7 +83421,7 @@
     </edge>
     <edge id="e15556" source="реальные данные/материалы/sm490.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15557" source="реальные данные/материалы/sm490.md" target="реальные данные/материалы/q345b.md">
       <data key="e0">альтернатива</data>
@@ -83677,7 +83677,7 @@
     </edge>
     <edge id="e15620" source="реальные данные/материалы/ss490.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15621" source="реальные данные/материалы/ss490.md" target="реальные данные/материалы/q355b.md">
       <data key="e0">альтернатива</data>
@@ -83753,7 +83753,7 @@
     </edge>
     <edge id="e15639" source="реальные данные/материалы/st52-3.md" target="реальные данные/материалы/e350.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15640" source="реальные данные/материалы/st52-3.md" target="реальные данные/материалы/q345b.md">
       <data key="e0">альтернатива</data>
@@ -84029,11 +84029,11 @@
     </edge>
     <edge id="e15708" source="реальные данные/материалы/steel_s275.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15709" source="реальные данные/материалы/steel_s275.md" target="реальные данные/материалы/ss400.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15710" source="реальные данные/материалы/steel_s275.md" target="реальные данные/стандарты/EN 10025-2.md">
       <data key="e0">стандарт</data>
