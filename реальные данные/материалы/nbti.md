@@ -1,11 +1,11 @@
 ---
 id: material_nbti
-cas: null   # не заполняется по причине: Nb-Ti — сплав переменного состава (нет фиксированной стехиометрии), CAS-номер в источниках сессии не упоминается — долг поиска
+cas: null   # CAS для сплава переменного состава не регистрируется (физическая причина): промышленные NbTi — Nb 45–55 % мас. Ti (attelements: «Nb50%-Ti50%, Nb53%-Ti47% and Nb45%-Ti55%»), фиксируемой стехиометрии нет; PubChem CID 60076688 — 1:1 NbTi (синоним только SCHEMBL28894296, без CAS); заявленный elementschina 12384-42-8 — «Titanium Niobium» 1:1, единичный источник без независимого подтверждения, к сверхпроводящему сплаву не относится — поиск проведён (преведент cu_al_mn/e350: сплавы без номера)
 названия: ['NbTi', 'Nb-Ti', 'ниобий-титановый сплав', 'niobium-titanium', 'ниобий-титан']   # синонимы ТОГО ЖЕ вещества; НЕ заменители (это «альтернативы»)
 тип: материал
 класс: сплав   # буквально: пластичный сплав ниобия и титана (Wikipedia: a ductile alloy of niobium and titanium)
 химический_состав: 'Nb-Ti — пластичный сплав ниобия и титана (Wikipedia: ductile alloy), сверхпроводник II рода (Wikipedia: used industrially as a type II superconductor wire); промышленная форма — филаменты Nb-Ti в Al или Cu-матрице (Wikipedia: normally as Nb-Ti fibres in an aluminium or copper matrix); критическая температура 9.2 К (Nature Patel 2019; niobium.tech); Wikipedia даёт «около 10 К» — в теле'
-исследовательская_группа: null   # индустриальный сверхпроводник без закреплённой исследовательской группы базы (прецедент bscco/nb3sn)
+исследовательская_группа: null   # индустриальный сверхпроводник без закреплённой исследовательской группы базы (прецедент bscco/12035-04-0)
 стандарты: []                    # серия IEC 61788 (сверхпроводимость) без верифицированной привязки к NbTi в источниках сессии — долг проверки (без ссылки — чтобы не создавать висячих)
 структурные_варианты:
 - id: nbti-polikristallicheskyi
@@ -14,9 +14,9 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
   существует: да
   описание: 'Промышленная форма — многожильные провода: филаменты Nb-Ti в Cu/Al-матрице (Wikipedia: Nb-Ti fibres in an aluminium or copper matrix); пластичный сплав — легко волочится (Wikipedia: easy workability and affordability); максимальное критическое поле ~15 Тл, магниты до ~10 Тл (Wikipedia)'
   кристаллография:
-    сингония: не_определён   # сплав переменного состава; кристаллография в источниках сессии не зафиксирована — долг поиска
-    структурный_тип: 'сплав Nb-Ti замещения (ГЦК-твердый раствор — в источниках сессии явно не зафиксирован, честно: долг поиска)'
-    пространственная_группа: 'не заполняется по причине: в источниках сессии не зафиксирована — долг поиска'
+    сингония: кубическая   # eureka.patsnap (NbTi Superconducting Alloy): «This composition range ensures the alloy remains in the body-centered cubic (BCC) β-phase field after quenching» — ОЦК β-фаза; Nowak 2024 (JOM, (NbTi)0.67(MoHfV)0.33): body-centered cubic; проверено 2026-12-27
+    структурный_тип: 'ОЦК β-твёрдый раствор Nb-Ti (BCC β-фаза — eureka.patsnap; Nowak 2024); прежняя формулировка «ГЦК» снята партией 2026-12-27 как ошибочная'
+    пространственная_группа: 'не заполняется по причине: ОЦК β-фаза подтверждена, но символ группы для NbTi явно в источниках сессии не назван (Im-3m — стандарт ОЦК, без источника не вносится) — долг поиска'
     размер_зерна_мкм: 'не заполняется по причине: в источниках сессии не зафиксирован — долг поиска'
     текстура: 'не заполняется по причине: в источниках сессии не зафиксирована — долг поиска'
   механические:
@@ -29,18 +29,18 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
     ударная_вязкость_Дж_см2: 'не заполняется по причине: не табулируется в источниках сессии'
     усталостная_прочность_МПа: 'не заполняется по причине: не табулируется в источниках сессии'
     твердость_hv: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
-    твердость_hrc: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
+    твердость_hrc: 'не заполняется по причине: HRC — шкала закалённых сталей; для пластичного сплава не применяется (твёрдость HV — номинал не найден: долг поиска)'
     твердость_мооса: 'не заполняется по причине: шкала Мооса для металлов не применяется'
     коэффициент_демпфирования: 'не заполняется по причине: не табулируется в источниках сессии'
   термические:
     температура_плавления_C: 'не заполняется по причине: номинала сплава в источниках сессии нет — долг поиска (элементы — карточки 7440-03-1 Nb и 7440-32-6 Ti)'
-    теплопроводность_вт_м_к: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска (тепло отводит Cu-матрица — качественно)'
-    теплоёмкость_Дж_кг_К: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
+    теплопроводность_вт_м_к: 8.6   # расчёт из аппроксимации Davies (USPAS/Fermilab, данные [17] dataset 2, 100–300 K, R²=0.9964) при 300 K = 8.63; проверено 2026-12-27
+    теплоёмкость_Дж_кг_К: 450   # расчёт из полинома нормальной фазы Davies (данные [17] EFDA, 175–500 K, ρ=6000) при 300 K = 450.5; версия ρ=5600 — 482.7 → наихудшее (мин) 450; проверено 2026-12-27
     ктр_1_К: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
     минимальная_рабочая_температура_C: 'не заполняется по причине: рабочая точка задаётся хладагентом — жидкий гелий 4.2 К (mriquestions: сверхпроводимость ниже ~9.3 К, намотка погружена в гелий); числовой предел эксплуатации в источниках сессии не зафиксирован'
     максимальная_рабочая_температура_C: 'не заполняется по причине: верхняя граница — Tc (9.2 К — Nature Patel; ~9.3 К — mriquestions; «около 10 К» — Wikipedia); в поле не дублируется'
   электрические_магнитные:
-    электропроводность_S_м: 'не заполняется по причине: сверхпроводник II рода — сопротивление нулевое ниже Tc; числовых значений нормальной фазы в источниках сессии нет — долг поиска'
+    электропроводность_S_м: 1.8e6   # нормальная фаза выше Tc: расчёт из формулы Видемана–Франца k(T)=L0·T/ρn (Davies/USPAS, реф. [27] Kim FNAL: k = 4.375e-2·T, 2<T<200 K) → ρn = 2.44e-8/0.04375 = 5.6e-7 Ом·м → σ ≈ 1.8e6 См/м; ниже Tc сопротивление нулевое (сверхпроводник II рода); прямые RT-измерения — долг поиска; проверено 2026-12-27
     магнитная_проницаемость: 'не заполняется по причине: сверхпроводник — диамагнетик Мейснера; номинала в источниках сессии нет'
   прочее:
     пористость_pct: 'не заполняется по причине: плотные филаменты — пористость не фиксируется'
@@ -59,7 +59,7 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
     цена_usd_kg: 'не заполняется по причине: котировки сверхпроводящего провода в источниках сессии нет (Wikipedia: affordability — доступность); долг поиска'
     форма_поставки: 'многожильные провода: филаменты Nb-Ti в Cu/Al-матрице (Wikipedia); намотанные магниты (MRI — mriquestions)'
     условия_цены: 'по изготовителю провода; массовый сегмент MRI (80 % стоимости рынка — Wikipedia)'
-  источник_url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf'
+  источник_url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-12035-04-0-superconductors.pdf'
 - id: nbti-monokristallicheskyi
   вариант: монокристаллический
   основной: нет
@@ -74,7 +74,7 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
     вариант_id: nbti-polikristallicheskyi
     описание: 'Теватрон ~1000 магнитов в главном кольце; RHIC — 1740 магнитов 3.45 Тл; LHC — 1200 тонн Nb-Ti кабеля; AMS — магнит на Nb-Ti (Wikipedia); «рабочая лошадка» магнитов (Ten Kate, CERN)'
     применение: 'кольца ускорителей, спектрометры'
-альтернативы: [107539-20-8, bscco, mgb2, gdbco, nb3sn, ndbco, smbco]   # зеркально от YBCO (карточка 107539-20-8, полный подбор 2026-12-16): REBCO/BSCCO/MgB2 — высокотемпературные (дороже материалы, дешевле криогеника); Nb₃Sn — поля выше 10 Тл при 4.2 К (дороже, хрупче); NbTi — стандарт массовых магнитов до ~10 Тл (Wikipedia: 15 Тл максимум полей сплава)
+альтернативы: [107539-20-8, bscco, mgb2, gdbco, 12035-04-0, ndbco, smbco]   # зеркально от YBCO (карточка 107539-20-8, полный подбор 2026-12-16): REBCO/BSCCO/MgB2 — высокотемпературные (дороже материалы, дешевле криогеника); Nb₃Sn — поля выше 10 Тл при 4.2 К (дороже, хрупче); NbTi — стандарт массовых магнитов до ~10 Тл (Wikipedia: 15 Тл максимум полей сплава)
 сравнение_структур: {}   # один промышленный вариант (многожильный провод) — сравнение не требуется
 метаданные:
   версия_схемы: 10.3
@@ -86,10 +86,10 @@ cas: null   # не заполняется по причине: Nb-Ti — спл�
   источник:
     тип: 'веб_поиск'
     разбор: 'заполнение заглушки (С0/Трекер 7 §4, партия 18) по веб-поиску'
-    url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf'
-    проверено: '2026-12-17'
+    url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-12035-04-0-superconductors.pdf'
+    проверено: '2026-12-27'
   создано: '2026-12-16'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-27'
 ---
 
 # Nb-Ti — ниобий-титановый сверхпроводящий сплав
@@ -120,9 +120,11 @@ Nb-Ti — пластичный сплав ниобия и титана (Wikipedi
 
 ## Аналоги и заменители
 
-YBCO/REBCO (карточка 107539-20-8 + gdbco/ndbco/smbco — 77–93 К), BSCCO (карточка bscco), MgB₂ (стем mgb2 — 39 К), Nb₃Sn (карточка nb3sn — 18.3 К, до 30 Тл, хрупче и дороже). Nb-Ti — выбор массовых магнитов до ~10 Тл.
+YBCO/REBCO (карточка 107539-20-8 + gdbco/ndbco/smbco — 77–93 К), BSCCO (карточка bscco), MgB₂ (стем mgb2 — 39 К), Nb₃Sn (карточка 12035-04-0 — 18.3 К, до 30 Тл, хрупче и дороже). Nb-Ti — выбор массовых магнитов до ~10 Тл.
 
 ## Источники
+
+- [партия Б2/Трекер 1 «причины „нет данных“», 2026-12-27 — кристаллография, термика, σ] eureka.patsnap — NbTi Superconducting Alloy («composition range ensures the alloy remains in the body-centered cubic (BCC) β-phase field after quenching»): https://eureka.patsnap.com/materials/nbti-superconducting-alloy (сниппет); Nowak 2024, JOM (Springer) — Superconductivity in a New High-Entropy Alloy (NbTi)0.67(MoHfV)0.33 (body-centered cubic): https://link.springer.com/article/10.1007/s11661-024-07488-4 (сниппет); Davies, USPAS/Fermilab — Material properties data for heat transfer modeling in Nb3Sn magnets (полиномы Cp/k NbTi из данных [17] EFDA: Cp(300 K) = 450.5 (ρ=6000) / 482.7 (ρ=5600); k(300 K) = 8.63; k(T) = L0·T/ρn [27] → ρn = 5.6e-7 Ом·м): https://uspas.fnal.gov/materials/21onlineSBU/Background/Further%20reading%20-%20Cryogenic%20material%20properties.pdf (PDF прочитан); PubChem CID 60076688 (NbTi, MW 140.773; синоним SCHEMBL28894296, без CAS): https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/60076688/synonyms/JSON (проверено 2026-12-27); CAS-проверка сессии: attelements (составы Nb 45–55 % Ti), elementschina 12384-42-8 — единичный источник, отклонён (проверено 2026-12-27); механика композитного провода (Iluk 2021, Materials 14, 1097: E 78.1 ГПа, Rm 666 МПа — Cu-98 % композит SIS100, НЕ сплав NbTi — в карточку не вносится): https://pmc.ncbi.nlm.nih.gov/articles/PMC7956784 (проверено 2026-12-27)
 
 - [партия Б2/Трекер 1 «причины „нет данных“», 2026-12-26 — плотность, наихудший конец] USPAS/Fermilab — A. Davies «Material properties data for heat transfer modeling in superconducting magnets» (сниппет поисковой выдачи, помечено «~»): NbTi 6000 кг/м³ и 5600 кг/м³ [25] — диапазон; Helerea Handbook (UnitBV): 5.7 г/см³ → наихудшее (макс) по правилу наихудших значений 2026-12-20 — 6000: https://uspas.fnal.gov/materials/21onlineSBU/Background/Further%20reading%20-%20Cryogenic%20material%20properties.pdf (проверено 2026-12-26)
 
@@ -133,14 +135,14 @@ YBCO/REBCO (карточка 107539-20-8 + gdbco/ndbco/smbco — 77–93 К), BS
 - Nature Sci Rep (Patel 2019) — Nb-Ti сверхпроводящие соединения, Tc 9.2 К: https://www.nature.com/articles/s41598-019-50549-7 (проверено 2026-12-17)
 - MRI Questions — сверхпроводящий дизайн магнитов (NbTi ниже ~9.3 К, гелиевое охлаждение): https://mriquestions.com/superconductive-design.html (проверено 2026-12-17)
 - Ten Kate (CERN ESIPAP лекция) — NbTi «стандартная рабочая лошадка» сверхпроводящих магнитов: https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf (проверено 2026-12-17)
-- Niobium.tech — изготовление и применение NbTi/Nb₃Sn (Nb — Tc 9.2 К, высший среди элементов): https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-nb3sn-superconductors.pdf (проверено 2026-12-17)
+- Niobium.tech — изготовление и применение NbTi/Nb₃Sn (Nb — Tc 9.2 К, высший среди элементов): https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-12035-04-0-superconductors.pdf (проверено 2026-12-17)
 
 ## Чек-лист заполнения
 
 - [x] класс: сплав (enum — буквально сплав).
-- [x] cas: null с честной причиной (сплав переменного состава, номера в источниках сессии нет — долг поиска).
+- [x] cas: null с обоснованием: сплав переменного состава (Nb 45–55 % мас. Ti) — CAS не регистрируется; PubChem CID 60076688 — 1:1 NbTi (SCHEMBL без CAS); elementschina 12384-42-8 — единичный источник, отклонён.
 - [x] структурные_варианты: поли (провода, основной) + моно (справочно «нет»); ровно один «основной: да» (F5).
-- [x] свойства: числа только с источниками (Wikipedia/Nature/mriquestions); партия Б2 2026-12-26 — плотность 6000 (наихудший конец диапазона 5.6–6.0: Helerea 5.7, USPAS/Davies 6000/5600); термика/упругость сплава — честные долги поиска.
+- [x] свойства: числа только с источниками (Wikipedia/Nature/mriquestions); партия Б2 2026-12-26 — плотность 6000 (наихудший конец диапазона 5.6–6.0: Helerea 5.7, USPAS/Davies 6000/5600); партия Б2 2026-12-27 — сингония кубическая/ОЦК β-фаза (patsnap, Nowak 2024), k 8.6 и Cp 450 (полиномы Davies при 300 K), σ нормальной фазы 1.8e6 (Видеман–Франц из [27]); механика сплава (E, ν, пределы) и КТР — честные долги поиска (механика композитного провода — не сплав, не вносится).
 - [x] химстойкость: оценки класса по компонентам (карточки 7440-03-1 Nb, 7440-32-6 Ti — помечено в каждом комментарии).
 - [x] альтернативы: зеркальный набор от YBCO (полный подбор, директива 2026-12-16).
 - [x] метаданные.статус: пустой_шаблон → извлечено → верифицировано (2026-12-19, партия Б2: Tc 9.2 К — CERN-2004-006/CMS-Purdue/handbook, сверка сошлась; плотность 5.7 — Helerea Handbook).
