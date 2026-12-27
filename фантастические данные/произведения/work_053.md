@@ -16,7 +16,7 @@ id: SkyNet-Work-053
     тип: 'web_search'
     разбор: 'канон'
   создано: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-27'
 проверка_на_галлюцинации: 2026-12-24   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -59,6 +59,12 @@ id: SkyNet-Work-053
 
 - Terminator Wiki «Terminator 3: War of the Machines» — <https://terminator.fandom.com/wiki/Terminator_3:_War_of_the_Machines>
 - Terminator Wiki «Flyer Killer» — <https://terminator.fandom.com/wiki/Flyer_Killer>
+
+## Связанные произведения
+
+- «Terminator 3: Rise of the Machines» (2003, фильм) → [`work_003.md`](work_003.md)
+- «Terminator 3: Rise of the Machines» (2003, игра, Black Ops Entertainment) → [`work_043.md`](work_043.md)
+- «Terminator 3: The Redemption» (2004, игра) → [`work_054.md`](work_054.md)
 
 ## Чек-лист перед коммитом
 

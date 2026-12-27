@@ -18,7 +18,7 @@ id: SkyNet-Work-058
     url: 'https://terminator.fandom.com/wiki/Terminator_Salvation_(arcade_game)'
     проверено: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-27'
 ---
 
 # SkyNet-Work-058: Terminator Salvation (arcade)
@@ -40,10 +40,19 @@ id: SkyNet-Work-058
 | режиссёр_или_автор | Play Mechanix / Raw Thrills |
 | каноничность | Apocrypha |
 
-## Модели, где появляется
+## Каноничность
+
+**apocrypha** — лицензионная аркада (light gun shooter) по фильму «Terminator Salvation» (2009); расширенная вселенная.
+
+## Модели SkyNet в произведении
 
 - [`SkyNet-SpiderMine`](../модели/spider_mine.md) — малая паучья мина самоуничтожения (Spider Mine/T-7)
 - [`SkyNet-T7T`](../модели/t7t.md) — семейство T-7T (Tetrapods аркадной игры)
+
+## Материалы и технологии произведения
+
+- Материалы: — прямых отсылок к карточкам материалов не зафиксировано.
+- Технологии: — прямых отсылок к карточкам технологий не зафиксировано.
 
 ## Источники
 
@@ -52,6 +61,10 @@ id: SkyNet-Work-058
 - Raw Thrills — Terminator Salvation (официальная страница игры) — https://rawthrills.com/games/terminator-salvation (проверено 2026-12-24)
 - TVTropes «Terminator Salvation (Arcade)» — Action Bomb: Spider Mines; Spider Mines and T-7T Tetrapods — https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TerminatorSalvationArcade (проверено 2026-12-24)
 - Terminator Wiki «Spider Mine» — appearances: Terminator Salvation arcade game (уровни Down the Rabbit Hole, Lights Out!, Convoy, Blockbuster) — https://terminator.fandom.com/wiki/Spider_Mine (проверено 2026-12-24)
+
+## Связанные произведения
+
+- «Terminator Salvation» (2009, фильм) → [`work_004.md`](work_004.md)
 
 ## Чек-лист перед коммитом
 
