@@ -263,7 +263,12 @@ jobs:
       - name: Python 3.12 + зависимости
         uses: ./.github/actions/python-setup
 
-      - name: pytest tests/ (4 теста)
+      # 2026-12-27 (запись 2 «проблемы/нерешенные проблемы.md» — ложные
+      #   срабатывания DIAPAZON_RE на обозначениях стандартов, партия pom,
+      #   issue №3375): НОВЫЙ 5-й pytest — sobrat_diapazony_svoystv изымает
+      #   обозначения стандартов из сканируемого текста прежде сопоставления
+      #   (регрессия детектора диапазонов: «ISO 527-2» — не «диапазон 527-2»).
+      - name: pytest tests/ (5 тестов)
         run: |
           pip install pytest
           python3 -m pytest tests/ -q
