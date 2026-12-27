@@ -18,7 +18,7 @@
     <data key="g1">28737</data>
     <data key="g2">3036</data>
     <data key="g3">2411</data>
-    <data key="g4">3249</data>
+    <data key="g4">3247</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9053,7 +9053,7 @@
     <node id="реальные данные/материалы/polystyrene.md">
       <data key="n0">material_polystyrene</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/pom.md">
       <data key="n0">material_pom</data>
@@ -82913,11 +82913,11 @@
     </edge>
     <edge id="e15429" source="реальные данные/материалы/polystyrene.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15430" source="реальные данные/материалы/polystyrene.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15431" source="реальные данные/материалы/pom.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
