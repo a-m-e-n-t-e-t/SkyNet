@@ -18,7 +18,7 @@
     <data key="g1">28717</data>
     <data key="g2">3031</data>
     <data key="g3">2404</data>
-    <data key="g4">3186</data>
+    <data key="g4">3187</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8228,7 +8228,7 @@
     <node id="реальные данные/материалы/cfrc.md">
       <data key="n0">material_cfrc</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/chemraz.md">
       <data key="n0">material_chemraz</data>
@@ -84068,7 +84068,7 @@
     </edge>
     <edge id="e15724" source="реальные данные/материалы/steklouglerod.md" target="реальные данные/материалы/cfrc.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15725" source="реальные данные/материалы/steklouglerod.md" target="реальные данные/материалы/karbon.md">
       <data key="e0">альтернатива</data>
