@@ -18,7 +18,7 @@
     <data key="g1">28693</data>
     <data key="g2">3026</data>
     <data key="g3">2399</data>
-    <data key="g4">3177</data>
+    <data key="g4">3178</data>
     <data key="g5">421</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8258,7 +8258,7 @@
     <node id="реальные данные/материалы/cu-al-ni.md">
       <data key="n0">material_cu-al-ni</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/cu_aerogel_regenerator.md">
       <data key="n0">material_cu_aerogel_regenerator</data>
@@ -8273,7 +8273,7 @@
     <node id="реальные данные/материалы/cu_al_mn.md">
       <data key="n0">material_cu_al_mn</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-27</data>
     </node>
     <node id="реальные данные/материалы/cu_pena_duocel.md">
       <data key="n0">material_cu_pena_duocel</data>
@@ -80575,7 +80575,7 @@
     </edge>
     <edge id="e14857" source="реальные данные/материалы/cu-al-ni.md" target="реальные данные/материалы/cu_al_fe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14858" source="реальные данные/материалы/cu-al-ni.md" target="реальные данные/материалы/cu_al_mn.md">
       <data key="e0">альтернатива</data>
@@ -80591,11 +80591,11 @@
     </edge>
     <edge id="e14861" source="реальные данные/материалы/cu_al_fe.md" target="реальные данные/материалы/cu-al-ni.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14862" source="реальные данные/материалы/cu_al_fe.md" target="реальные данные/материалы/cu_al_mn.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14863" source="реальные данные/материалы/cu_al_fe.md" target="реальные данные/материалы/nitinol.md">
       <data key="e0">альтернатива</data>
@@ -80607,7 +80607,7 @@
     </edge>
     <edge id="e14865" source="реальные данные/материалы/cu_al_mn.md" target="реальные данные/материалы/cu_al_fe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14866" source="реальные данные/материалы/cu_al_mn.md" target="реальные данные/материалы/nitinol.md">
       <data key="e0">альтернатива</data>
@@ -82239,7 +82239,7 @@
     </edge>
     <edge id="e15273" source="реальные данные/материалы/nitinol.md" target="реальные данные/материалы/cu-al-ni.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15274" source="реальные данные/материалы/nitinol.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">альтернатива</data>
