@@ -159,22 +159,43 @@ RE_RAZDEL = re.compile(r"^##\s+(.+?)\s*$", re.M)
 RE_PODRAZDEL = re.compile(r"^###\s+(.+?)\s*\((\d+)\)\s*$", re.M)
 
 
-def tela_trekerov(b: Baza, root: pathlib.Path) -> dict[int, str]:
-    """ПОЛНЫЕ тела разделов 0–12 в режиме файла — все данные бывших
-    трекеров (те же тела, что писались в файлы проблемы/трекер-N-*.md).
+def yakor_razdela(byvshie: list[int]) -> str:
+    """Якорь заголовка раздела: « (бывший Трекер N)» / « (бывшие Трекеры
+    N1, N2 …)» — ссылки «Трекер N» из карточек остаются разрешимыми."""
+    if len(byvshie) == 1:
+        return f" (бывший Трекер {byvshie[0]})"
+    return " (бывшие Трекеры " + ", ".join(map(str, byvshie)) + ")"
 
-    Строятся build-функциями реестра TRACKERY (issue_trackers.py) в
-    режиме файла (REZHIM_FAYLA: без лимита тела issue GitHub) с выжимкой
-    без прозы (bez_prozy) — единая логика, единый трекер не дублирует
-    сбор (F26), а переиспользует готовые тела.
-    """
-    tela: dict[int, str] = {}
-    for n, t in sorted(it.TRACKERY.items()):
-        it.REZHIM_FAYLA = True
-        try:
-            tela[n] = it.bez_prozy(t["build"](b, root))
-        finally:
-            it.REZHIM_FAYLA = False
+
+def tela_razdelov(b: Baza, root: pathlib.Path) -> dict[str, str]:
+    """ПОЛНЫЕ тела разделов единого трекера ПО СТАДИЯМ (директива
+    2026-12-24 — «1 трекер на стадию», запись 2) в режиме файла —
+    без лимита тела issue, выжимка bez_prozy; те же сборы, что и
+    везде (кэш скана базы — единая логика, F26).
+
+    Тело раздела: один бывший трекер — build-функция реестра TRACKERY
+    (issue_trackers.py, режим файла); С2/С3/С6 — части разделения
+    Трекера 10 (TELA_CHASTEY_10); консолидируемый раздел (несколько
+    бывших трекеров) — конкатенация тел источников."""
+    tela: dict[str, str] = {}
+    for id_razdela, _zagolovok, byvshie in RAZDELY_TREKERA_PO_STADIYAM:
+        if id_razdela in it.TELA_CHASTEY_10:
+            it.REZHIM_FAYLA = True
+            try:
+                tela[id_razdela] = it.bez_prozy(
+                    it.TELA_CHASTEY_10[id_razdela](b))
+            finally:
+                it.REZHIM_FAYLA = False
+            continue
+        chasti = []
+        for n in dict.fromkeys(byvshie):
+            it.REZHIM_FAYLA = True
+            try:
+                chasti.append(
+                    it.bez_prozy(it.TRACKERY[n]["build"](b, root)))
+            finally:
+                it.REZHIM_FAYLA = False
+        tela[id_razdela] = "\n\n".join(chasti)
     return tela
 
 
@@ -376,16 +397,17 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
         f"`{PUT_TREKERA.as_posix()}`):",
         "",
     ]
-    for n, zagolovok in RAZDELY_TREKERA_PO_STADIYAM:
-        razdely, statusy = struktura_trekera(tela[n])
-        ch.append(f"### {zagolovok} (бывший Трекер {n})")
+    for id_razdela, zagolovok, byvshie in RAZDELY_TREKERA_PO_STADIYAM:
+        yakor = yakor_razdela(byvshie)
+        razdely, statusy = struktura_trekera(tela[id_razdela])
+        ch.append(f"### {zagolovok}{yakor}")
         ch.append("")
         if statusy:
             ch.extend(f"> {st}" for st in statusy[:2])
         if razdely:
             ryad = " · ".join(f"{z} ({k})" for z, k in razdely[:8])
             ch.append(f"Разделы: {ryad}")
-        ch.append(f"Полные данные: раздел «{zagolovok} (бывший Трекер {n})» "
+        ch.append(f"Полные данные: раздел «{zagolovok}{yakor}» "
                   f"файла `{PUT_TREKERA.as_posix()}`")
         ch.append("")
 
@@ -490,10 +512,11 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
 
 # ── полная форма (файл) ──
 
-def _telo_razdela(n: int, telo: str) -> list[str]:
-    """Раздел «Трекер N» для полной формы: маркер + заголовок раздела +
-    содержимое тела без маркера/h1 файловой шапки (шапка заменяется
-    заголовком раздела единого трекера; блок-цитата файла остаётся)."""
+def _telo_razdela(id_razdela: str, telo: str) -> list[str]:
+    """Раздел единого трекера для полной формы: маркер + заголовок по
+    стадии (якорь бывшего трекера — в скобках) + содержимое тела без
+    маркера/h1 файловой шапки (шапка заменяется заголовком раздела;
+    блок-цитата файла остаётся)."""
     lines = telo.splitlines()
     i = 0
     # пропустить маркер-комментарий и пустые строки
@@ -503,12 +526,14 @@ def _telo_razdela(n: int, telo: str) -> list[str]:
     if i < len(lines) and lines[i].startswith("# "):
         i += 1                      # h1 файловой шапки → заголовок раздела
     telo2 = "\n".join(lines[i:]).lstrip("\n")
-    zagolovok = dict(RAZDELY_TREKERA_PO_STADIYAM)[n]
+    karta = {r[0]: (r[1], r[2]) for r in RAZDELY_TREKERA_PO_STADIYAM}
+    zagolovok, byvshie = karta[id_razdela]
+    nomer = byvshie[0]
     return [
-        f"<!-- skynet-tracker:{n} — раздел единого трекера "
-        f"(полный список; бывший трекер {n}) -->",
+        f"<!-- skynet-tracker:{nomer} — раздел единого трекера "
+        f"(полный список; бывший трекер {nomer}) -->",
         "",
-        f"## {zagolovok} (бывший Трекер {n})",
+        f"## {zagolovok}{yakor_razdela(byvshie)}",
         "",
         telo2,
     ]
@@ -556,16 +581,17 @@ def telo_fayla(b: Baza, root: pathlib.Path, tela: dict[int, str],
         "Тела разделов — режим файла `scripts/issue_trackers.py` (bez_prozy:",
         "только заголовки, списки, таблицы и статусы) без лимита тел issues.",
         "Заголовки разделов — по кодам стадий (директива 2026-12-24; карта —",
-        "konstanty.py RAZDELY_TREKERA_PO_STADIYAM; горизонтали — группой),",
-        "порядок — EDINYI_TSIKL. Полные таблицы и очереди",
+        "konstanty.py RAZDELY_TREKERA_PO_STADIYAM; разделение Трекера 10 —",
+        "С2/С3/С6 отдельными разделами; горизонтали — группой), порядок —",
+        "EDINYI_TSIKL. Полные таблицы и очереди",
         "Трекеров 5/9/10/11 — в Реестрах 1–4 раздела 7 (дедубликация —",
         "запись 2 «полный вариант единого трекера в проблемах содержит",
         "дублирование», 2026-12-27, issue №3375: тематические разделы —",
         "своды и указатели, единый источник данных — реестры, F26).",
         "",
     ]
-    for n, _zagolovok in RAZDELY_TREKERA_PO_STADIYAM:
-        ch.extend(_telo_razdela(n, tela[n]))
+    for id_razdela, _zagolovok, _byvshie in RAZDELY_TREKERA_PO_STADIYAM:
+        ch.extend(_telo_razdela(id_razdela, tela[id_razdela]))
         ch.append("")
 
     # ── раздел 7: реестры (бывшие файлы результаты/_*.md) ──
@@ -609,13 +635,14 @@ def telo_fayla(b: Baza, root: pathlib.Path, tela: dict[int, str],
     return "\n".join(ch).replace(it.METKA_OTCHETA, SEGODNYA)
 
 
-def readme_papki(tela: dict[int, str]) -> str:
+def readme_papki(tela: dict[str, str]) -> str:
     """README папки проблемы/ — индекс единого трекера (замена
     индекса трекер-N-файлов; генерация перенесена из issue_trackers.py)."""
     tablitsa = "\n".join(
-        f"| {n} | {zagolovok} (бывший Трекер {n}) "
-        f"| {len(tela[n].encode('utf-8'))} байт |"
-        for n, zagolovok in RAZDELY_TREKERA_PO_STADIYAM)
+        f"| {byvshie[0]} | {zagolovok}{yakor_razdela(byvshie)} "
+        f"| {len(tela[id_razdela].encode('utf-8'))} байт |"
+        for id_razdela, zagolovok, byvshie
+        in RAZDELY_TREKERA_PO_STADIYAM)
     return "\n".join([
         "# проблемы/ — единый трекер базы: полный статус и списки",
         "",
@@ -673,7 +700,7 @@ def readme_papki(tela: dict[int, str]) -> str:
 
 def sobrat_vse(b: Baza, root: pathlib.Path):
     """Собрать всё: полные тела разделов + цикл + каскад (один скан базы)."""
-    tela = tela_trekerov(b, root)
+    tela = tela_razdelov(b, root)
     d_cikl = mcyc.sobrat_dannye(b)
     d_k = kaskad.sobrat_dannye(b)
     return tela, d_cikl, d_k
