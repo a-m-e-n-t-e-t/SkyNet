@@ -79,13 +79,13 @@ scaling_type: количественный
     url: 'https://www.spektrumrc.com/product/spektrum-a2005-ultra-micro-analog-1-8g-linear-aircraft-servo/SPMSA2005.html'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-28'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
-  причина: 'спецификация Spektrum описывает ключевые узлы (nylon gears, brushed motor, bushing, JST-SHR), полный BOM/teardown ультрамикро серво не публикуется; долг поиска'
+  причина: 'сверка полного перечня от источника не выполнена — полный BOM/teardown A2005 не публикуется; состав подтверждён частично: спецификация Spektrum (nylon gears, brushed, bushing, JST-SHR) и выпуск официальной замены механики SPM6835 (пластиковая механика с шестерней, мотором и проводами); пробованные запросы 2026-12-28: «Spektrum A2005 ultra micro servo teardown disassembly», «Spektrum A2005 SPMSA2005 servo datasheet nylon gears specifications», «ultra micro linear servo potentiometer feedback internal construction AS2000», «SPMSA2005/A2005 servo internal parts gearbox motor», «SPM6835 servo mechanics 1.8 gram includes contents»; прямые извлечения spektrumrc.com, horizonhobby.com, towerhobbies.com, ebay.com, stevensaero.com — перечень компонентов не раскрыт (408/тайм-аут/только внешние спецификации)'
   источник: 'https://www.spektrumrc.com/product/spektrum-a2005-ultra-micro-analog-1-8g-linear-aircraft-servo/SPMSA2005.html'
-  проверено: '2026-12-24'
+  проверено: '2026-12-28'
 технологии_частей:
 - часть: часть_spektrum_a2005_korpus_s_shesternei
   технология: lite_pod_davleniem
@@ -180,6 +180,8 @@ graph TD
 
 - Spektrum RC — A2005 Ultra Micro Analog 1.8g Linear Aircraft Servo (габариты, масса, тяга 2,8 oz @ 4,2 В, ход 9,1 мм, скорость 0,14 с, питание 3,2–4,2 В, nylon gears, brushed, bushing, JST-SHR) — https://www.spektrumrc.com/product/spektrum-a2005-ultra-micro-analog-1-8g-linear-aircraft-servo/SPMSA2005.html
 - Spektrum — Servo Reference Chart (AS2000 1.5-Gram Linear Servo, класс Ultra Micros) — https://www.spektrumrc.com/Content/Media/PDF/servoChart_print.pdf
+- Spektrum RC — Replacement Servo Mechanics: 1.8-Gram A2005 (SPM6835; выпуск официальной замены механики — косвенное подтверждение состава: пластиковая механика с шестерней, мотором и проводами) — https://www.spektrumrc.com/product/spektrum-replacement-servo-mechanics-1.8-gram-a2005/SPM6835.html
+- Сверка полного перечня (2026-12-28): teardown/BOM A2005 не найден — пробованные запросы и извлечения перечислены в причина полнота_состава; сопоставление в обе стороны против спецификации (nylon gears → pa6-корпус с шестернями, brushed motor → плата с мотором, bushing → узел шестерён, JST-SHR → разъём) несоответствий не выявило; новые части/материалы из источника не потребовались.
 - Hitec — Ultra Micro Servos (категория класса) — https://hitecrcd.com/servos/servos-by-category/ultra-micro/
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
