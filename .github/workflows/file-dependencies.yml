@@ -34,7 +34,7 @@ name: Взаимосвязи файлов — задачи на соизмене
 #   алгоритма, для правильного порядка выполнения»): пересмотрен вместе с
 #   scripts/dependency_map.py (звено 2 «алгоритмы ↔ скрипты» дополнено
 #   ediny_treker.py + cascade_invalidate.py; SKRIPTY_SHABLONOV — описание
-#   issue_trackers.py «разделы 0–12 единого трекера»; docstring —
+#   issue_trackers.py «разделы единого трекера по стадиям»; docstring —
 #   issue-trackers.yml → ediny-treker.yml) — анализ: CLI и формат вывода
 #   не менялись (--state/--push, --open-keys, --protokoly, --out,
 #   task-*.md + manifest.json), поэтому шаги, аргументы и path-фильтры
