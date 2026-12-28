@@ -143,7 +143,10 @@ ediny-treker.yml): дайджест + ПОЛНЫЕ тела всех разде�
 
 Полные тела разделов в режиме файла собирает ediny_treker.py
 (tela_razdelov: bez_prozy + REZHIM_FAYLA — без лимита GitHub; С2/С3/С6
-— части разделения Трекера 10 — TELA_CHASTEY_10). Каждое
+— части разделения Трекера 10 — TELA_CHASTEY_10; консолидированные
+разделы — С0 = 6+7+0, Б2 = 1+8+часть 7 — Трекер 7 по частям:
+CHASTI_TREKEROV, дрейф схемы — С0, §4 «разделы тела карточки»
+(материалы) — Б2). Каждое
 тело начинается HTML-комментарием <!-- skynet-tracker:N --> — маркер
 раздела N (бывший трекер N). Папка «проблемы/» (единый_трекер.md +
 README-индекс) пересоздаётся прогонами воркфлоу ediny-treker.yml;
@@ -2853,12 +2856,16 @@ def diff_kartochki(b: Baza, root: pathlib.Path, cel: str) -> tuple[str, int]:
     return "\n".join(ch) + "\n", 0
 
 
-def build_7(b: Baza, root: pathlib.Path) -> str:
-    """Тело Трекера 7: соответствие карточек шаблонам v10/v11."""
-    zagolovok = ("Трекер 7 — соответствие карточек шаблонам: ключи front matter, "
-                 "поля вне схемы, разделы тела, версия схемы")
-    parts = [shapka(7, "shablony", zagolovok, PRAVILA)]
+def _dannye_7(b: Baza, root: pathlib.Path) -> tuple[dict, dict]:
+    """Сбор статистики соответствия карточек шаблонам (Трекер 7).
 
+    Единое место сбора для полного тела (build_7 — standalone
+    --report 7) и частей консолидации (telo_7_dreif — стадия С0,
+    telo_7_tela — стадия Б2; директива 2026-12-24 «1 трекер на
+    стадию», запись 2, консолидация 2026-12-28: С0 — 6+7+0,
+    Б2 — 1+8+часть 7). Возвращает (st, shablony): st — статистика
+    по зонам, shablony — разборы шаблонов зон.
+    """
     shablony = {}
     for zona, imja in SHABLONY_SOOTVETSTVIYA.items():
         put = root / "шаблоны" / imja
@@ -3000,6 +3007,16 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
             sledy.append(f"версия_схемы: {vers_probl}")
         if sledy:
             s["детали"].append((c["rel"], "; ".join(sledy)))
+    return st, shablony
+
+
+def _chasti_7_do_t4(st: dict, shablony: dict) -> list[str]:
+    """Части тела Трекера 7 ДО §4: Сводка, §1–§3 — дрейф схемы.
+
+    Используются полным телом (build_7) и частью стадии С0
+    (telo_7_dreif) — консолидация «1 трекер на стадию», 2026-12-28.
+    """
+    parts: list[str] = []
 
     # ── сводка ──
     parts.append("## Сводка\n")
@@ -3082,6 +3099,18 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         parts.append("")
         parts.append("\n".join(clip(det_f, TOP, "карточек")))
     parts.append("")
+    return parts
+
+
+def _chasti_7_t4(st: dict, zony: set[str] | None = None) -> list[str]:
+    """§4 Трекера 7 — разделы тела карточки (покрытие шаблоном).
+
+    zony=None — все зоны (полное тело build_7); иначе — только
+    указанные зоны: часть консолидации стадии Б2 (материалы) —
+    очереди прочих зон маршрутизируются по стадиям реестра
+    единого цикла (запись 24 — директива владельца 2026-12-17).
+    """
+    parts: list[str] = []
 
     # ── 4. разделы тела ──
     parts.append("## 4. Разделы тела карточки (покрытие шаблоном)\n")
@@ -3101,6 +3130,8 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
         "очереди по зонам — разделы стадий реестра единого цикла и сводка ниже.\n")
     det = []
     for zona in sorted(st):
+        if zony is not None and zona not in zony:
+            continue
         s = st[zona]
         if not s["покрытие"]:
             continue
@@ -3114,7 +3145,8 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     parts.append("")
     # полный список карточек с непокрытыми разделами (запрос 2026-12-02)
     det_f = [f"- `{rel}` — нет разделов: {', '.join(razd)}"
-             for zona in sorted(st) for rel, razd in st[zona]["sp_razd"]]
+             for zona in sorted(st) if zony is None or zona in zony
+             for rel, razd in st[zona]["sp_razd"]]
     if det_f:
         parts.append("\n".join(clip(det_f, TOP, "карточек")))
         parts.append("")
@@ -3122,6 +3154,12 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
                  "всё равно лежат в front matter (F26), поэтому отсутствие раздела "
                  "не ошибка данных, а долг текстовой части карточки.")
     parts.append("")
+    return parts
+
+
+def _chasti_7_posle_t4(st: dict, shablony: dict) -> list[str]:
+    """Части тела Трекера 7 ПОСЛЕ §4: §5 — версия схемы (дрейф)."""
+    parts: list[str] = []
 
     # ── 5. версия схемы ──
     parts.append("## 5. Версия схемы (метаданные.версия_схемы)\n")
@@ -3141,6 +3179,24 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
     else:
         parts.append("Версии схем соответствуют шаблонам.")
     parts.append("")
+    return parts
+
+
+def build_7(b: Baza, root: pathlib.Path) -> str:
+    """Тело Трекера 7 (полное): соответствие карточек шаблонам v10/v11.
+
+    Разделы собираются из частей (_chasti_7_*): полное тело —
+    standalone-режим (--report 7); единый трекер использует части
+    консолидации telo_7_dreif (стадия С0) и telo_7_tela (стадия Б2) —
+    директива 2026-12-24 «1 трекер на стадию», запись 2.
+    """
+    zagolovok = ("Трекер 7 — соответствие карточек шаблонам: ключи front matter, "
+                 "поля вне схемы, разделы тела, версия схемы")
+    st, shablony = _dannye_7(b, root)
+    parts = [shapka(7, "shablony", zagolovok, PRAVILA)]
+    parts += _chasti_7_do_t4(st, shablony)
+    parts += _chasti_7_t4(st)
+    parts += _chasti_7_posle_t4(st, shablony)
 
     # ── конвейер ──
     parts.append("## Конвейер\n")
@@ -3161,6 +3217,37 @@ def build_7(b: Baza, root: pathlib.Path) -> str:
                  "этим разделом (пуш карточек в main, ежедневно 23:20 по "
                  "Омску — UTC+6, ручной запуск).")
     parts.append("")
+    return sobrat(parts)
+
+
+def telo_7_dreif(b: Baza, root: pathlib.Path) -> str:
+    """Часть Трекера 7 для раздела «Стадия С0 — соизменения» (консолидация
+    2026-12-28, директива 2026-12-24 «1 трекер на стадию»): дрейф схемы —
+    Сводка, §1–§3, §5; §4 «разделы тела карточки» — в стадии Б2 и по
+    зонам в реестре единого цикла (запись 23). Без шапки трекера —
+    тело-часть консолидируемого раздела."""
+    st, shablony = _dannye_7(b, root)
+    parts = [
+        "**Трекер 7 — дрейф схемы** (Сводка, §1–§3, §5; §4 «разделы тела "
+        "карточки» — стадия Б2, очереди по зонам — реестр единого цикла).\n",
+    ]
+    parts += _chasti_7_do_t4(st, shablony)
+    parts += _chasti_7_posle_t4(st, shablony)
+    return sobrat(parts)
+
+
+def telo_7_tela(b: Baza, root: pathlib.Path) -> str:
+    """Часть Трекера 7 §4 для раздела «Стадия Б2 — материалы» (консолидация
+    2026-12-28): разделы тела карточек материалов — очередь заполнения
+    заглушек (запись 23: текстовый долг, не соизменение). Без шапки
+    трекера — тело-часть консолидируемого раздела."""
+    st, _shablony = _dannye_7(b, root)
+    parts = [
+        "**Трекер 7 §4 — разделы тела карточки, зона материалы** (долг "
+        "ТЕКСТОВОЙ части, не соизменение — запись 23; очереди прочих зон — "
+        "в реестре единого цикла по стадиям, запись 24).\n",
+    ]
+    parts += _chasti_7_t4(st, zony={"реальные данные/материалы"})
     return sobrat(parts)
 
 
@@ -3950,6 +4037,20 @@ TELA_CHASTEY_10: dict[str, object] = {
     "С2-канон": telo_10_s2,
     "С3-функции": telo_10_s3,
     "С6-реализации": telo_10_s6,
+}
+
+
+# Части трекеров при консолидации разделов (директива 2026-12-24
+# «1 трекер на стадию», запись 2, консолидация 2026-12-28: С0 — 6+7+0,
+# Б2 — 1+8+часть 7): ключ — (id раздела карты стадий, номер трекера),
+# значение — билдер ЧАСТИ тела вместо полного TRACKERY[n]["build"];
+# трекеры вне карты в разделе рендерятся целиком. Трекер 7
+# разделяется: дрейф схемы (Сводка, §1–§3, §5) — С0; §4 «разделы
+# тела карточки» (зона материалы) — Б2 (запись 23: текстовый долг —
+# контентная работа, не соизменение).
+CHASTI_TREKEROV: dict[tuple[str, int], object] = {
+    ("С0", 7): telo_7_dreif,
+    ("Б2", 7): telo_7_tela,
 }
 
 

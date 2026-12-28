@@ -167,16 +167,35 @@ def yakor_razdela(byvshie: list[int]) -> str:
     return " (бывшие Трекеры " + ", ".join(map(str, byvshie)) + ")"
 
 
+def _ubrat_shapku(telo: str) -> str:
+    """Срез файловой шапки части (маркер-комментарий + h1) — в
+    консолидируемом разделе шапки источников не рендерятся: заголовок
+    один, у раздела стадии (якоря «(бывший Трекер N)» в нём)."""
+    stroki = telo.splitlines()
+    i = 0
+    while i < len(stroki) and (not stroki[i].strip()
+                               or stroki[i].lstrip().startswith("<!--")):
+        i += 1
+    if i < len(stroki) and stroki[i].startswith("# "):
+        i += 1
+    return "\n".join(stroki[i:]).lstrip("\n")
+
+
 def tela_razdelov(b: Baza, root: pathlib.Path) -> dict[str, str]:
     """ПОЛНЫЕ тела разделов единого трекера ПО СТАДИЯМ (директива
-    2026-12-24 — «1 трекер на стадию», запись 2) в режиме файла —
-    без лимита тела issue, выжимка bez_prozy; те же сборы, что и
-    везде (кэш скана базы — единая логика, F26).
+    2026-12-24 — «1 трекер на стадию», запись 2; консолидация
+    2026-12-28 — слияние разделов одной стадии: С0 — 6+7+0, Б2 —
+    1+8+часть 7) в режиме файла — без лимита тела issue, выжимка
+    bez_prozy; те же сборы, что и везде (кэш скана базы — единая
+    логика, F26).
 
     Тело раздела: один бывший трекер — build-функция реестра TRACKERY
     (issue_trackers.py, режим файла); С2/С3/С6 — части разделения
     Трекера 10 (TELA_CHASTEY_10); консолидируемый раздел (несколько
-    бывших трекеров) — конкатенация тел источников."""
+    бывших трекеров) — конкатенация тел источников (шапки частей
+    срезаются — заголовок один, у раздела стадии); часть трекера
+    внутри раздела — билдер CHASTI_TREKEROV (Трекер 7: дрейф — С0,
+    §4 материалы — Б2, запись 23)."""
     tela: dict[str, str] = {}
     for id_razdela, _zagolovok, byvshie in RAZDELY_TREKERA_PO_STADIYAM:
         if id_razdela in it.TELA_CHASTEY_10:
@@ -191,8 +210,10 @@ def tela_razdelov(b: Baza, root: pathlib.Path) -> dict[str, str]:
         for n in dict.fromkeys(byvshie):
             it.REZHIM_FAYLA = True
             try:
-                chasti.append(
-                    it.bez_prozy(it.TRACKERY[n]["build"](b, root)))
+                builder = it.CHASTI_TREKEROV.get(
+                    (id_razdela, n), it.TRACKERY[n]["build"])
+                chasti.append(_ubrat_shapku(
+                    it.bez_prozy(builder(b, root))))
             finally:
                 it.REZHIM_FAYLA = False
         tela[id_razdela] = "\n\n".join(chasti)
@@ -406,6 +427,10 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
             ch.extend(f"> {st}" for st in statusy[:2])
         if razdely:
             ryad = " · ".join(f"{z} ({k})" for z, k in razdely[:8])
+            # консолидированные разделы (С0 — 6+7+0, Б2 — 1+8+7) длиннее
+            # восьми подразделов — хвост-указатель (полный список — файл)
+            if len(razdely) > 8:
+                ryad += f" · … ещё {len(razdely) - 8}"
             ch.append(f"Разделы: {ryad}")
         ch.append(f"Полные данные: раздел «{zagolovok}{yakor}» "
                   f"файла `{PUT_TREKERA.as_posix()}`")
