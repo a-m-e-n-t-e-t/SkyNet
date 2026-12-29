@@ -355,3 +355,44 @@ def test_detektor_shlopnutoi_istorii_na_fiksturah(tmp_path):
             pg.ROOT = monkeyROOT
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_injektsiya_daty_generatorov(monkeypatch):
+    """Запись 4.2 «проблемы/нерешенные проблемы.md» (2026-12-29): единый
+    хелпер konstanty.segodnya()/tekushchii_moment() — приоритет
+    SKYNET_TODAY → SOURCE_DATE_EPOCH → системное время; генераторы
+    артефактов берут дату только через него (детерминизм — фундамент
+    golden set №9; локальный прогон задаёт дату явно без ложного
+    --check-диффа)."""
+    put_skriptov = str(KOREN / "scripts")
+    sys.path.insert(0, put_skriptov)
+    try:
+        import konstanty as k
+        monkeypatch.setenv("SKYNET_TODAY", "2020-05-05")
+        monkeypatch.delenv("SOURCE_DATE_EPOCH", raising=False)
+        assert k.segodnya() == "2020-05-05"
+        assert k.tekushchii_moment().isoformat() == "2020-05-05T00:00:00+00:00"
+        # SOURCE_DATE_EPOCH ниже приоритетом, чем SKYNET_TODAY
+        monkeypatch.setenv("SOURCE_DATE_EPOCH", "1577836800")  # 2020-01-01
+        assert k.segodnya() == "2020-05-05"
+        monkeypatch.delenv("SKYNET_TODAY")
+        assert k.segodnya() == "2020-01-01"
+        # без инъекции — системная дата (UTC), формат ISO
+        monkeypatch.delenv("SOURCE_DATE_EPOCH")
+        import datetime as _dt
+        assert k.segodnya() == \
+            _dt.datetime.now(_dt.timezone.utc).date().isoformat()
+        # генераторы берут дату через хелпер (импорт-уровень слушает env:
+        # TODAY вычислен на импорте — перезагрузка модуля под env)
+        monkeypatch.setenv("SKYNET_TODAY", "2020-05-05")
+        import importlib
+        import generate_lists as gl
+        importlib.reload(gl)
+        assert gl.TODAY == "2020-05-05", \
+            "TODAY генератора не слушает инъекцию — регрессия записи 4.2"
+        # восстановить модуль для последующих тестов (reload вернул системную
+        # дату — env снят monkeypatch'ем, но перезагрузка осталась)
+        monkeypatch.delenv("SKYNET_TODAY")
+        importlib.reload(gl)
+    finally:
+        sys.path.remove(put_skriptov)

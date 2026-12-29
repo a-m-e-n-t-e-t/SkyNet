@@ -89,7 +89,7 @@ import argparse
 import json
 import pathlib
 import sys
-from datetime import date
+from konstanty import segodnya  # noqa: E402 — единая инъекция даты (запись 4.2 «нерешенные проблемы.md»)
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -126,7 +126,7 @@ def _svodka(d: dict) -> dict:
     """
     s = d["svodka"]
     return {
-        "_дата": str(date.today()),
+        "_дата": segodnya(),   # единая инъекция даты (запись 4.2)
         "_kartochek": s["kartochek"],
         "_s_datami": s["s_datami"],
         "_reber": s["reber_vsego"],

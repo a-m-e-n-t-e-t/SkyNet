@@ -112,7 +112,6 @@ file-dependencies.yml (dependency_map.py), НЕ этого трекера; по�
 from __future__ import annotations
 
 import argparse
-import datetime as _dt
 import pathlib
 import re
 import subprocess
@@ -122,7 +121,8 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
 from baza import Baza  # noqa: E402 — единый скан базы
-from konstanty import (GITHUB_LIMIT, PUT_EDINOGO_TREKERA, ZONY,  # noqa: E402 — зоны, лимит, путь трекера
+from konstanty import (tekushchii_moment,  # единая инъекция (запись 4.2)
+        GITHUB_LIMIT, PUT_EDINOGO_TREKERA, ZONY,  # noqa: E402 — зоны, лимит, путь трекера
                        RAZDELY_TREKERA_PO_STADIYAM)  # разделы по стадиям (директива 2026-12-24)
 import issue_trackers as it  # noqa: E402 — build-функции разделов 0–12
 import master_cycle as mcyc  # noqa: E402 — снимок единого цикла
@@ -156,7 +156,7 @@ ZAGOLOVOK = ("Единый трекер — единственный треке�
 # сколько позиций показывать в списках дайджеста (полные — разделы файла)
 TOP = 25
 
-NOW = _dt.datetime.now(_dt.timezone.utc)
+NOW = tekushchii_moment()   # единая инъекция даты/времени (запись 4.2)
 SEGODNYA = NOW.date().isoformat()
 
 # реестры «ссылки на карточку» вне графа cascade_invalidate не нужны:

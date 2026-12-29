@@ -53,7 +53,6 @@
 """
 from __future__ import annotations
 
-import datetime as _dt
 import pathlib
 import re
 import sys
@@ -82,14 +81,15 @@ import sync_materials as sm  # noqa: E402 — С5: ref_to_stem/resolve_alias (F6
 # build_12 Трекера 12), каждый вызов пересчитывал и всех
 # вложенных сборщиков (aim/rlz/treq/fb/кaskad).
 from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
-from konstanty import (  # noqa: E402 — единый источник констант
+from konstanty import (segodnya,  # единая инъекция (запись 4.2)
+          # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
     KATEGORII_IZDELI,
     PRICHINA_NEZAPOLNENIYA,
     SHABLONY_SOOTVETSTVIYA,
 )
 
-TODAY = _dt.date.today().isoformat()
+TODAY = segodnya()   # единая инъекция даты (запись 4.2)
 # бывший файл реестра — УДАЛЁН из репозитория (слит в единый трекер без
 # потерь 2026-12-23, раздел «Реестр 5» файла трекера); константа — история
 PUT_REESTRA = pathlib.Path("результаты") / "_полный_цикл.md"

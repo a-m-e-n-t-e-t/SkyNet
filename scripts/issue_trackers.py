@@ -215,7 +215,8 @@ import dependency_map as dm  # noqa: E402 — карта взаимосвязе�
                                   # файлов (протокол свежести, Трекер 6)
 from baza import Baza, read_fm  # noqa: E402 — единый скан базы (было: локальный
                                   # класс Baza + read_fm — дубль dependency_map.py)
-from konstanty import (  # noqa: E402 — каноническая карта зон и лимиты
+from konstanty import (tekushchii_moment,  # единая инъекция (запись 4.2)
+          # noqa: E402 — каноническая карта зон и лимиты
     GITHUB_LIMIT,
     KATEGORII_TREBOVANII,
     PRICHINA_NEZAPOLNENIYA,
@@ -228,7 +229,7 @@ from konstanty import (  # noqa: E402 — каноническая карта з
 # дата-время последнего обновления трекера: в теле issue — полностью,
 # в имени GitHub-метки — короткий вариант (серия «трекер обновлён …»);
 # UTC — как и все расписания воркфлоу, разница с локальным временем не важна
-NOW = _dt.datetime.now(_dt.timezone.utc)
+NOW = tekushchii_moment()   # единая инъекция даты/времени (запись 4.2)
 TODAY = NOW.date().isoformat()
 METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("трекер обновлён %Y-%m-%d %H:%MZ")

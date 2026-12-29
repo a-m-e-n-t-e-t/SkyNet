@@ -163,7 +163,6 @@
 from __future__ import annotations
 
 import argparse
-import datetime as _dt
 import json
 import pathlib
 import re
@@ -173,9 +172,8 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import check_cards as cc  # noqa: E402 — единственный источник проверок
 import subprocess
-from konstanty import PUT_EDINOGO_TREKERA  # noqa: E402 — единое место пути трекера (F26)
-
-TODAY = _dt.date.today().isoformat()
+from konstanty import segodnya, PUT_EDINOGO_TREKERA  # noqa: E402 — единое место пути трекера (F26
+TODAY = segodnya()   # единая инъекция даты (запись 4.2)
 # бывший файл реестра — УДАЛЁН из репозитория (слит в единый трекер без
 # потерь 2026-12-23, раздел «Реестр 1» файла трекера); константа — история
 # (динамика маркера теперь читается из единого трекера — _tekst_proshlogo_trekera)

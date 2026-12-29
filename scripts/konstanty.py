@@ -27,7 +27,45 @@ dependency_map.py, issue_trackers.py) — рассинхрон любых дву
 """
 from __future__ import annotations
 
+import os
 import pathlib
+import re
+from datetime import datetime, timezone
+
+# ═══════════════ единая инъекция даты/времени прогона (запись 4.2) ═══════════════
+# Генераторы артефактов вычисляли дату на ИМПОРТЕ модуля (date.today()/
+# datetime.now — 11 скриптов): вывод недетерминирован — golden set №9
+# невозможен без обфускации даты; локальный прогон другой датой даёт
+# ложный --check-дифф. Хелпер (единственный источник): приоритет
+# переменных окружения SKYNET_TODAY (ГГГГ-ММ-ДД) → SOURCE_DATE_EPOCH
+# (unix-секунды, стандарт reproducible builds) → системное время (UTC).
+# Унификация на UTC: прежде часть скриптов брала локальную дату, часть
+# UTC — на границе суток артефакты одного прогона расходились датами.
+
+def segodnya() -> str:
+    """Дата прогона (ГГГГ-ММ-ДД) — с инъекцией извне (запись 4.2
+    «проблемы/нерешенные проблемы.md», 2026-12-29)."""
+    ek = os.environ.get("SKYNET_TODAY", "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", ek):
+        return ek
+    ep = os.environ.get("SOURCE_DATE_EPOCH", "").strip()
+    if ep.isdigit():
+        return datetime.fromtimestamp(int(ep), tz=timezone.utc) \
+            .date().isoformat()
+    return datetime.now(timezone.utc).date().isoformat()
+
+
+def tekushchii_moment() -> datetime:
+    """Момент прогона (UTC datetime) — с той же инъекцией (запись 4.2):
+    SKYNET_TODAY задаёт дату (полночь UTC), SOURCE_DATE_EPOCH — точный
+    момент; без них — системное время UTC."""
+    ek = os.environ.get("SKYNET_TODAY", "").strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", ek):
+        return datetime.fromisoformat(ek).replace(tzinfo=timezone.utc)
+    ep = os.environ.get("SOURCE_DATE_EPOCH", "").strip()
+    if ep.isdigit():
+        return datetime.fromtimestamp(int(ep), tz=timezone.utc)
+    return datetime.now(timezone.utc)
 
 # ══════════════════════ карта зон базы знаний ══════════════════════
 # Каноническая таблица: (зона, рекурсивно, kind, тип, шаблон).

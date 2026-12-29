@@ -88,21 +88,15 @@
 """
 from __future__ import annotations
 
-import datetime as _dt
 import pathlib
 import re
 import sys
-
-
-GENERATOR = "scripts/generate_lists.py"
-TODAY = _dt.date.today().isoformat()
 
 # Единый источник enum'ов и подсистем (konstanty.py; унификация: раньше
 # копии здесь не сверялись ни с кем — дыра маскировки, закрыта вместе с
 # проверкой Трекера 6 §6).
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from konstanty import (  # noqa: E402
-    KATEGORII_PROIZVEDENII,
+from konstanty import (KATEGORII_PROIZVEDENII,
     KATEGORII_STANDARTOV,
     KATEGORII_TEHNOLOGII,
     KLASSY_MATERIALOV,
@@ -110,8 +104,12 @@ from konstanty import (  # noqa: E402
     TIPY_MODELEI,
     TIPY_REALIZACII,
     VERISYA_SPISKA,
+    segodnya,  # единая инъекция даты (запись 4.2 «нерешенные проблемы.md»)
 )
 import baza as bz  # noqa: E402 — строгий парсер front matter
+
+GENERATOR = "scripts/generate_lists.py"
+TODAY = segodnya()   # единая инъекция даты (запись 4.2)
 
 
 # ─────────────────────────── базовые утилиты ───────────────────────────

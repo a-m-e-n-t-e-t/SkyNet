@@ -97,12 +97,12 @@
 """
 from __future__ import annotations
 
-import datetime as _dt
 import pathlib
 import sys
 
+from konstanty import segodnya  # noqa: E402 — единая инъекция даты (запись 4.2 «нерешенные проблемы.md»)
 
-TODAY = _dt.date.today().isoformat()
+TODAY = segodnya()
 GENERATOR = "scripts/sync_materials.py"
 
 # 2026-12-10 (П5 — закрытие инверсии слоёв; аудит скриптов,

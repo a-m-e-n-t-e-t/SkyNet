@@ -118,7 +118,6 @@
 """
 from __future__ import annotations
 
-import datetime as _dt
 import json
 import pathlib
 import re
@@ -132,9 +131,8 @@ import sync_materials as sm  # noqa: E402 — ref_to_stem/resolve_alias
 # ediny_treker.py звал этот сборщик 3 раза (build_10 + 2 раза
 # внутри mcyc.sobrat_dannye: ediny_treker и build_12).
 from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
-from konstanty import STUB_STATUSES  # noqa: E402 — статусы заглушек (единый источник)
-
-TODAY = _dt.date.today().isoformat()
+from konstanty import segodnya, STUB_STATUSES  # noqa: E402 — статусы заглушек (единый источник
+TODAY = segodnya()   # единая инъекция даты (запись 4.2)
 # бывший файл реестра — УДАЛЁН из репозитория (слит в единый трекер без
 # потерь 2026-12-23, раздел «Реестр 3» файла трекера); константа — история
 PUT_REESTRA = pathlib.Path("результаты") / "_реализации_моделей.md"

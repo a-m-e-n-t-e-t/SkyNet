@@ -86,7 +86,8 @@ import sync_materials as sm  # noqa: E402
 # раньше были копиями в dependency_map.py и issue_trackers.py)
 import konstanty                          # noqa: E402 — GITHUB_LIMIT и др.
 from baza import Baza                   # noqa: E402 — до унификации был локальным
-from konstanty import (  # noqa: E402 — каноническая карта зон
+from konstanty import (tekushchii_moment,  # единая инъекция (запись 4.2)
+          # noqa: E402 — каноническая карта зон
     GITHUB_LIMIT,
     TEMPLATY_ZONY,
     ZONY,
@@ -96,7 +97,7 @@ from konstanty import (  # noqa: E402 — каноническая карта з
 # дата-время последнего обновления задачи: в теле — полностью, в имени
 # GitHub-метки — короткий вариант (серия «задача обновлена …»; метку ставит
 # sync_dependency_issues.sh — см. updated.txt); UTC, как расписания воркфлоу
-NOW = _dt.datetime.now(_dt.timezone.utc)
+NOW = tekushchii_moment()   # единая инъекция даты/времени (запись 4.2)
 TODAY = NOW.date().isoformat()
 METKA_OTCHETA = NOW.strftime("%Y-%m-%d %H:%M:%S UTC")
 METKA_LABEL = NOW.strftime("задача обновлена %Y-%m-%d %H:%MZ")
