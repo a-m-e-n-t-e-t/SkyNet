@@ -406,10 +406,25 @@ def test_cli_master_cycle_argparse():
     сводка (латиница snake_case — конвенция У2), неизвестный флаг —
     exit 2 вместо молчаливого игнорирования."""
     import json as _json
-    r = _prog("master_cycle.py")
-    assert r.returncode == 0 and "Сводка (единый цикл)" in r.stdout
-    rj = _prog("master_cycle.py", "--json")
-    assert rj.returncode == 0
+    import subprocess as _sp
+    melkii = _sp.run(
+        ["git", "-C", str(KOREN), "rev-parse", "--is-shallow-repository"],
+        capture_output=True, text=True, check=False
+    ).stdout.strip() == "true"   # PLW1510: возврат проверяется сравнением
+    # CI-джоба smoke работает в мелком клоне (checkout без fetch-depth):
+    # там master_cycle без флага честно поднимает MelkiiKlon (записи
+    # 2.1/3.3) — это тоже контракт CLI; тест проверяет ОБА режима
+    if melkii:
+        r = _prog("master_cycle.py")
+        assert r.returncode == 2 and "мелкий клон" in r.stdout, \
+            "мелкий клон: ожидаем MelkiiKlon-диагностику exit 2"
+        flag = ("--daty-nedostovereny",)
+    else:
+        r = _prog("master_cycle.py")
+        assert r.returncode == 0 and "Сводка (единый цикл)" in r.stdout
+        flag = ()
+    rj = _prog("master_cycle.py", *flag, "--json")
+    assert rj.returncode == 0, f"--json упал: {rj.stdout[:200]}"
     d = _json.loads(rj.stdout)
     for k in ("cards_total", "models", "next_step", "stages"):
         assert k in d, f"нет ключа {k} в --json"

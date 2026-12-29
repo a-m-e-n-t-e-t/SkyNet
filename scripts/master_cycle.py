@@ -1562,6 +1562,10 @@ def _main() -> int:
                     help="корень базы (по умолчанию — родитель scripts/)")
     ap.add_argument("--json", action="store_true",
                     help="машиночитаемая сводка JSON (ключи snake_case)")
+    ap.add_argument("--daty-nedostovereny", action="store_true",
+                    help="обход мелкого клона (записи 2.1/3.3, как у "
+                         "ediny_treker.py): сводка БЕЗ карты дат git — "
+                         "звенья свежести R7 не проверяются")
     args = ap.parse_args()
 
     root = pathlib.Path(args.koren).resolve() if args.koren else \
@@ -1569,6 +1573,14 @@ def _main() -> int:
     if not root.is_dir():
         print(f"! Корень не найден: {root}")
         return 2
+
+    # обход мелкого клона (запись 2.1): пустая карта дат + честная
+    # деградация R7-блока (симметрия CLI с ediny_treker.py/proverka)
+    if args.daty_nedostovereny:
+        dm.obezredit_melkii_klon(root)
+        print("Обход мелкого клона: --daty-nedostovereny — даты "
+              "недостоверны, звенья свежести R7 не проверяются",
+              file=sys.stderr)
 
     b = Baza(root)
     d = sobrat_dannye(b)
