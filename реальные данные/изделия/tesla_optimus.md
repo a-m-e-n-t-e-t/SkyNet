@@ -60,7 +60,7 @@ id: izdelie_tesla_optimus
   доля_массы: 0.2
   оптимальная_структура:
     вариант_id: lithium-поликрис
-    обоснование_выбора: 'Li-батарея Tesla-класса (ёмкость серий в сессии не подтверждена — долг)'
+    обоснование_выбора: 'Li-батарея Tesla-класса 2,3 кВт·ч 52 В (сниппеты optimusk.blog, humanoid-robots.io, evsmotors — сверка 2026-12-29)'
     источник_обоснования: web_search
 - часть: часть_tesla_optimus_sensory_vychislitel
   материал: fr4
@@ -159,8 +159,8 @@ scaling_type: количественный
 
 полнота_состава:
   статус: не_проверено
-  причина: 'пятичастная декомпозиция (актуаторы/руки/каркас/батарея/сенсоры-вычислитель) — по Tesla-designed-сниппетам (BT News, Electronic Specifier, HumanoidRoster, Torquenews: актуаторы и сенсоры собственной разработки, 11-DoF руки с тактильными пальцами, +30 % ходьба, −22 lb, 90°-приседания) и robodienst (1,73 м/63 кг/50 DOF — все с пометкой estimated, прототип, не продаётся); массы узлов и ёмкость батареи серийами не опубликованы — доли класс-оценки, материалы Cu/Al/Li/Si/fr4 — класс-оценки; полный состав Gen 1/2/3 — долг поиска; пробованные запросы: "Tesla Optimus Gen 2 actuators 28 degrees of freedom battery 2.3 kWh hands sensors specifications", "Optimus Gen 2 humanoid Tesla December 2023 reveal specifications actuators hands tactile"'
-  проверено: '2026-12-23'
+  причина: 'пятичастная декомпозиция (актуаторы/руки/каркас/батарея/сенсоры-вычислитель) — по Tesla-designed-сниппетам (BT News, Electronic Specifier, HumanoidRoster, Torquenews) и robodienst (1,73 м/63 кг/50 DOF — estimated); частичная сверка 2026-12-29: полный teardown/BOM Optimus не публикуется (Munro целого робота не разбирал, перечень материалов рук Gen 2 в сниппетах не раскрыт); подтверждено сниппетами: батарея 2,3 кВт·ч 52 В, 28 актуаторов Gen 2 (6 конструкций: 3 rotary + 3 linear — inspire-robots), руки 11 DoF с 6 актуаторами tendon-driven (optimusk.blog) — узлы источника имеют носителей в 5-частной декомпозиции; массы узлов не опубликованы — доли класс-оценки, материалы Cu/Al/Li/Si/fr4 — класс-оценки; полный состав Gen 1/2/3 — долг поиска; пробованные запросы: "Tesla Optimus Gen 2 actuators 28 degrees of freedom battery 2.3 kWh hands sensors specifications", "Optimus Gen 2 humanoid Tesla December 2023 reveal specifications actuators hands tactile", "Tesla Optimus Gen 2 hand teardown Munro actuators tendons materials", "Tesla Optimus humanoid battery pack capacity kWh specifications"'
+  проверено: '2026-12-29'
 
 ---
 
@@ -202,7 +202,7 @@ Tesla Optimus — универсальный человекоподобный р
 
 ## Принцип работы
 
-Гуманоидная локомоция: актуаторы Tesla (Gen 2) ведут ~50 DOF (оценка); руки 11-DoF с тактильными сенсорами пальцев держат хрупкое (яйцо); вычислитель с Tesla-designed сенсорами и ИИ-стеком планирует движения; батарея Tesla Li-класса в туловище.
+Гуманоидная локомоция: актуаторы Tesla (Gen 2) ведут ~50 DOF (оценка); руки 11-DoF с тактильными сенсорами пальцев держат хрупкое (яйцо); вычислитель с Tesla-designed сенсорами и ИИ-стеком планирует движения; батарея Tesla Li-класса 2,3 кВт·ч 52 В в туловище (сниппеты optimusk.blog/humanoid-robots.io/evsmotors).
 
 ## Варианты реализации
 
@@ -220,8 +220,14 @@ Gen 1 (2022, прототип), Gen 2 (дек 2023: новые руки, Tesla-d
 - Torquenews — Optimus Gen 2 (30 % быстрее ходьба, −22 lb, приседания 90°, руки с тактильным осязанием; сниппет): https://www.torquenews.com/14335/tesla-unveils-tesla-optimus-bot-generation-2-doing-squats-30-faster-walking-22-lb-weight (проверено 2026-12-23 — сниппет)
 - Electronic Specifier — Optimus Gen 2 in action (Tesla-designed actuators and sensors; сниппет): https://www.electronicspecifier.com/industries/robotics/tesla-release-video-of-new-optimus-gen-2-robot-in-action (проверено 2026-12-23 — сниппет)
 - HumanoidRoster — Optimus Gen 2 (дек 2023, легче/быстрее, 11-DoF руки, тактильные сенсоры; сниппет): https://www.humanoidroster.com/robots/optimus-gen-2 (проверено 2026-12-23 — сниппет)
+- Optimusk.blog — Battery Life & Runtime (батарея 2,3 кВт·ч, ~8 ч рабочего дня; сниппет): https://optimusk.blog/blog/tesla-optimus-battery-life-runtime (проверено 2026-12-29 — сниппет)
+- Humanoid-robots.io — Optimus Gen 1 (173 см, 57 кг, 40 DOF, батарея 2,3 кВт·ч, FSD-компьютер; сниппет): https://www.humanoid-robots.io/robot/optimus-v1-by-tesla (проверено 2026-12-29 — сниппет)
+- Evsmotors — Tesla Optimus (батарея 2,3 кВт·ч 52 В; масса 57 кг; грузоподъёмность 20 кг; сниппет): https://evsmotors.com/optimus (проверено 2026-12-29 — сниппет)
+- Inspire Robots (LinkedIn Pulse) — A Technical Breakdown of Tesla Optimus' Linear Actuators (28 движущихся сочленений: 3 типа rotary- и 3 типа linear-актуаторов; сниппет): https://www.linkedin.com/pulse/inspire-robots-technical-breakdown-tesla-optimus-linear--1c (проверено 2026-12-29 — сниппет)
+- Optimusk.blog — Actuators & Degrees of Freedom (Gen 2: 11 DoF на руку при 6 актуаторах; tendon-привод из предплечий; сниппет): https://optimusk.blog/blog/tesla-optimus-degrees-of-freedom-actuators (проверено 2026-12-29 — сниппет)
+- Строка сверки С5 (2026-12-29): полный teardown/BOM Optimus не публикуется — источник не найден за разумное число запросов; перечень источника (сниппеты: батарея 2,3 кВт·ч 52 В; 28 актуаторов — 6 конструкций: 3 rotary + 3 linear; руки 11 DoF × 6 актуаторов tendon) имеет носителей в 5-частной декомпозиции (актуаторы, руки, каркас, батарея, сенсоры-вычислитель) — упущенных частей источника нет; массы узлов и полный состав Gen 1/2/3 — долг поиска.
 - Данные заглушки карточки (AI Day 2021; прототипы 2022; Gen 2 дек 2023; линии Фремонт апр 2026; Gen 3; конвейерная цена) — сохранены.
-- Материалы — класс-оценки; доли — класс-оценки. Долг поиска: DOF по узлам, ёмкость батареи (публичные 2,3 кВт·ч в сессии не проверены), массы, сенсорный состав.
+- Материалы — класс-оценки; доли — класс-оценки. Долг поиска: DOF по узлам, массы узлов, сенсорный состав.
 
 ## Декомпозиция
 
