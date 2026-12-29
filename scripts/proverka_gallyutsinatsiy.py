@@ -11,6 +11,10 @@
 #   изменения (п. 3–4 задачи цикла). Сами проверки содержимого (сверка
 #   утверждений с источниками и базой, исправление галлюцинаций) выполняет
 #   ИИ-сессия цикла; этот скрипт — только отбор кандидатов (пп. 2–4).
+# 2026-12-29 (записи 2.3 + 3.4 + 3.10/4.7 «нерешенные проблемы.md»):
+#   детектор схлопнутой истории (мелкий клон / один коммит / одна дата
+#   > 90 % / очередь = вся база) — предупреждение + устаревшие НЕ в
+#   очереди; фильтры области --zona/--tip/--posle/--bez-daty.
 """Очередь кандидатов цикла «проверка на галлюцинации» (отдельный цикл).
 
 Отбор карточек базы знаний SkyNet для проверки на галлюцинации:
@@ -24,6 +28,19 @@
     python3 scripts/proverka_gallyutsinatsiy.py --json       # JSON в stdout
     python3 scripts/proverka_gallyutsinatsiy.py --out файл.json
     python3 scripts/proverka_gallyutsinatsiy.py --limit 20
+    python3 scripts/proverka_gallyutsinatsiy.py --zona "реальные данные/материалы"   # фильтр по зоне
+    python3 scripts/proverka_gallyutsinatsiy.py --tip материал                        # фильтр по типу
+    python3 scripts/proverka_gallyutsinatsiy.py --posle 2026-12-01                    # изменённые после даты
+    python3 scripts/proverka_gallyutsinatsiy.py --bez-daty                            # только без поля проверки
+
+Схлопнутая история (записи 2.3/3.4 «нерешенные проблемы.md», 2026-12-29):
+мелкий клон или история из одного коммита дают дату изменения = дате HEAD
+для всего дерева — «устаревшие» ложны на 100 % базы. При подозрении
+(мелкий клон / один коммит / одна дата > 90 % карточек / очередь = вся
+база) скрипт печатает предупреждение, НЕ включает устаревшие в очередь
+(«к проверке» — только карточки без поля) и несёт причину в
+статистике («даты_недостоверны»). Достоверные даты: git fetch --unshallow
+(локальный клон) или fetch-depth: 0 (воркфлоу).
 
 Формат поля в карточке:
     проверка_на_галлюцинации: ГГГГ-ММ-ДД   # проверка на галлюцинации —
@@ -39,6 +56,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from konstanty import ZONY_PLANO  # noqa: E402 — единый источник зон
@@ -88,8 +106,43 @@ def git_dates(paths: list[pathlib.Path]) -> dict[str, str]:
     return dates
 
 
+def _podozrenie_istorii(rows: list[dict], missing: list[dict],
+                        stale: list[dict]) -> str:
+    """Признаки схлопнутой git-истории (записи 2.3/3.4 «нерешенные
+    проблемы.md», 2026-12-29): '' — даты надёжны; иначе причина.
+
+    В мелком клоне / истории из одного коммита дата изменения = дате HEAD
+    для всего дерева — «устаревшие проверки» ложны на 100 % базы; масса
+    карточек одной датой или очередь = вся база — тот же класс сигнала."""
+    def git(*argv: str) -> str:
+        r = subprocess.run(["git", "-C", str(ROOT), *argv],
+                           capture_output=True, text=True, timeout=60,
+                           check=False)  # PLW1510: код возврата обрабатывается вручную
+        return r.stdout.strip() if r.returncode == 0 else ""
+    if git("rev-parse", "--is-shallow-repository") == "true":
+        return ("мелкий клон — дата изменения всего дерева = дате HEAD; "
+                "git fetch --unshallow / fetch-depth: 0")
+    if git("rev-list", "--count", "HEAD") == "1":
+        return "история схлопнута в один коммит (rev-list --count HEAD = 1)"
+    dated = [r for r in rows if r["изменён"]]
+    if dated:
+        same = max(Counter(r["изменён"] for r in dated).values())
+        if same / len(rows) > 0.9:
+            return (f"одна дата изменения у {same} из {len(rows)} карточек "
+                    "(> 90 %) — похоже на squash-волну")
+    if stale and len(missing) + len(stale) == len(rows):
+        return ("очередь «к проверке» = 100 % базы при ненулевых устаревших — "
+                "типичный признак схлопнутой истории")
+    return ""
+
+
 def build_queue() -> tuple[dict, list[dict], list[dict]]:
-    """Собирает карточки; возвращает (статистика, очередь, все_строки)."""
+    """Собирает карточки; возвращает (статистика, очередь, все_строки).
+
+    При подозрении схлопнутой истории (запись 3.4) устаревшие проверки
+    в очередь НЕ включаются (их «устаревание» — артефакт дат): очередь —
+    только карточки без поля проверки; наивный счёт устаревших остаётся
+    в статистике с причиной в «даты_недостоверны»."""
     cards = collect_cards()
     dates = git_dates([c["path"] for c in cards])
     rows: list[dict] = []
@@ -111,7 +164,8 @@ def build_queue() -> tuple[dict, list[dict], list[dict]]:
             stale.append(row)
         elif mod is None:
             unknown.append(row)
-    queue = sorted(missing + stale,
+    podozrenie = _podozrenie_istorii(rows, missing, stale)
+    queue = sorted(missing if podozrenie else missing + stale,
                    key=lambda r: (r["изменён"] or "", r["файл"]))
     stats = {
         "всего_карточек": len(rows),
@@ -120,6 +174,9 @@ def build_queue() -> tuple[dict, list[dict], list[dict]]:
         "устаревших_проверок": len(stale),
         "к_проверке": len(queue),
         "дата_изменения_неизвестна": len(unknown),
+        # записи 2.3/3.4: '' — даты надёжны, устаревшие в очереди;
+        # иначе — причина, устаревшие НЕ в очереди
+        "даты_недостоверны": podozrenie,
     }
     return stats, queue, rows
 
@@ -128,6 +185,13 @@ def report(stats: dict, queue: list[dict], limit: int) -> None:
     """Человекочитаемая сводка + превью очереди."""
     print(json.dumps(stats, ensure_ascii=False))
     print()
+    ned = str(stats.get("даты_недостоверны") or "")
+    if ned:
+        print("⚠ ПОХОЖЕ НА СХЛОПНУТУЮ ИСТОРИЮ (squash/мелкий клон) — даты "
+              f"изменений НЕДОСТОВЕРНЫ: {ned}.")
+        print("  Устаревшие проверки НЕ включены в очередь («к проверке» — "
+              "только карточки без поля проверки).")
+        print()
     if not queue:
         print("Очередь пуста: у всех карточек дата проверки не старее даты "
               "изменения (проверка на галлюцинации — отдельный цикл).")
@@ -157,9 +221,39 @@ def main() -> None:
                     help="записать JSON (статистика + очередь) в файл")
     ap.add_argument("--limit", type=int, default=40,
                     help="сколько строк превью печатать (по умолчанию 40)")
+    ap.add_argument("--zona", metavar="ЗОНА",
+                    help="фильтр очереди по зоне (значения ZONY_PLANO или "
+                         "результаты/модели) — запись 3.10/4.7")
+    ap.add_argument("--tip", metavar="ТИП",
+                    help="фильтр очереди по типу карточки")
+    ap.add_argument("--posle", metavar="ДАТА",
+                    help="фильтр: только карточки, изменённые после ДАТА "
+                         "(ГГГГ-ММ-ДД)")
+    ap.add_argument("--bez-daty", action="store_true",
+                    help="только карточки без поля проверки (ядро очереди, "
+                         "запись 2.7)")
     args = ap.parse_args()
 
     stats, queue, _rows = build_queue()
+    # ограничители области (записи 3.10/4.7): партиями «по типу/зоне» без
+    # постфильтрации вывода; применяются к очереди (все режимы вывода)
+    filtry: list[str] = []
+    if args.zona:
+        queue = [r for r in queue if r["зона"] == args.zona]
+        filtry.append(f"зона={args.zona}")
+    if args.tip:
+        queue = [r for r in queue if r["тип"] == args.tip]
+        filtry.append(f"тип={args.tip}")
+    if args.posle:
+        queue = [r for r in queue if (r["изменён"] or "") > args.posle]
+        filtry.append(f"изменён после {args.posle}")
+    if args.bez_daty:
+        queue = [r for r in queue if r["проверка"] is None]
+        filtry.append("без даты проверки")
+    if filtry:
+        stats = dict(stats)
+        stats["фильтр"] = "; ".join(filtry)
+        stats["к_проверке_после_фильтра"] = len(queue)
     payload = {"статистика": stats, "очередь": queue}
     if args.out:
         out = pathlib.Path(args.out)
