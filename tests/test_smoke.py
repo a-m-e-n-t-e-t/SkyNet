@@ -218,3 +218,18 @@ def test_kollektory_kartochek_sovpadayut():
             f"только в очереди {len(gq - bb)}, только у Baza {len(bb - gq)}")
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_vse_skripty_kompiliruyutsya():
+    """Запись 3.13 «проблемы/нерешенные проблемы.md» (2026-12-29):
+    исторический слой (restore_*, s5_*, migraciya_*, cas_* и пр.)
+    не проверялся НИГДЕ — синтаксическая поломка миграции молчала бы
+    до первого запуска. compileall по scripts/*.py — компиляция без
+    исполнения (миграции не запускаются), ловит битый синтаксис/импорты
+    верхнего уровня... только синтаксис: исполнение не производится."""
+    import compileall
+    ok = compileall.compile_dir(str(KOREN / "scripts"), quiet=2,
+                                force=False, legacy=False)
+    assert ok, ("compileall: в scripts/ есть файл с синтаксической "
+                "ошибкой — исторический слой не должен падать молча "
+                "(запись 3.13)")
