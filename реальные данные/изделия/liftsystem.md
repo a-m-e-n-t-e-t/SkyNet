@@ -41,10 +41,18 @@ id: izdelie_liftsystem
 - часть: часть_liftsystem_val_i_mekhanika
   материал: steel_4340
   форма: валы и силовые элементы
-  доля_массы: 0.15
+  доля_массы: 0.1
   оптимальная_структура:
     вариант_id: steel_4340_поликристаллический
-    обоснование_выбора: 'конструкционная легированная сталь валов/клина'
+    обоснование_выбора: 'конструкционная легированная сталь валов/клина (материал driveshaft источником не назван — класс-оценка)'
+    источник_обоснования: web_search
+- часть: часть_liftsystem_val_i_mekhanika
+  материал: cfrc
+  форма: муфта сухого трения (карбон-карбоновые диски)
+  доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: cfrc-polikristallicheskii
+    обоснование_выбора: 'муфта включения вентилятора — «dry plate carbon–carbon technology originally derived from aircraft brakes» (Wikipedia LiftSystem); карточка базы cfrc'
     источник_обоснования: web_search
 наследуемые_материалы:
 - материал: ti-6al-4v
@@ -64,7 +72,12 @@ id: izdelie_liftsystem
   - часть_liftsystem_lp_turbina_privoda
 - материал: steel_4340
   форма: валы и силовые элементы
-  суммарная_доля_массы: 0.15
+  суммарная_доля_массы: 0.1
+  источники_частей:
+  - часть_liftsystem_val_i_mekhanika
+- материал: cfrc
+  форма: муфта сухого трения (карбон-карбоновые диски)
+  суммарная_доля_массы: 0.05
   источники_частей:
   - часть_liftsystem_val_i_mekhanika
 scaling_type: количественный
@@ -92,22 +105,32 @@ scaling_type: количественный
     url: 'https://www.rolls-royce.com/products-and-services/defence/aerospace/combat-jets/rolls-royce-liftsystem.aspx'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-29'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
-  источник: 'https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem'
-  проверено: '2026-12-24'
-  причина: полный BOM системы (вентилятор, турбина, вал, РМУ, сопла) в открытых источниках не публикуется; сверка полного перечня от источника не выполнена — долг поиска (BOM); верифицированы тяга 89 кН, 29 000 л.с. на валу, диаметр вентилятора 50 in
+  источник: 'https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem; https://www.rolls-royce.com/products-and-services/defence/aerospace/combat-jets/rolls-royce-liftsystem.aspx'
+  проверено: '2026-12-29'
+  причина: 'частичная сверка от источника 2026-12-29 (Wikipedia — Rolls-Royce LiftSystem): LiftFan — полые лопаточные диски из титана (blisk): «hollow-bladed titanium blisks … achieved by super-plastic forming of the blades and linear friction welding to the blisk hub» — материал ti-6al-4v подтверждён классом (марка источником не названа), технологии внесены (заглушки sverhplasticheskoe_formirovanie и lineyno_frikcionnaya_svarka созданы по правилу 5.1 тем же коммитом); муфта — «dry plate carbon–carbon technology originally derived from aircraft brakes» — материал cfrc (существующая карточка базы «углерод-углеродный композит»; дубль-заглушка не создавалась — правило «одно имя — одна карточка») добавлен в BOM (доля 0.05 — пересборка: сталь вала 0.15 → 0.10, сумма 1.00); driveshaft — материал источником не назван (класс-оценка steel_4340); полный BOM системы (roll posts, 3BSM сопла, РМУ, детали турбины) в открытых источниках не публикуется — долг поиска (BOM); свежий запрос 2026-12-29: "Rolls-Royce LiftSystem LiftFan F-35B teardown materials titanium blisk shaft clutch construction"'
 технологии_частей:
+- часть: часть_liftsystem_podiomnyi_ventilyator
+  технология: sverhplasticheskoe_formirovanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ti-6al-4v
+    роль: полые лопатки блиска (сверхпластическое формование — Wikipedia LiftSystem)
+- часть: часть_liftsystem_podiomnyi_ventilyator
+  технология: lineyno_frikcionnaya_svarka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ti-6al-4v
+    роль: приварка лопаток к ступице блиска (Wikipedia LiftSystem)
 - часть: часть_liftsystem_podiomnyi_ventilyator
   технология: lite_pod_davleniem
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: ti-6al-4v
-    роль: лопатки
   - материал: al_7075-t6
-    роль: картер
+    роль: картер вентилятора (класс-оценка)
 - часть: часть_liftsystem_lp_turbina_privoda
   технология: lite_pod_davleniem
   доля_использования: 1.0
@@ -162,10 +185,13 @@ graph TD
 - `al_7075-t6` (форма: картер/обод вентилятора) → [`al_7075-t6`](../материалы/al_7075-t6.md)
 - `inconel_718` (форма: турбинные лопатки/диски) → [`inconel_718`](../материалы/inconel_718.md)
 - `steel_4340` (форма: валы и силовые элементы) → [`steel_4340`](../материалы/steel_4340.md)
+- `cfrc` (форма: муфта сухого трения (карбон-карбоновые диски)) → [`cfrc`](../материалы/cfrc.md)
 
 ## Используемые технологии
 
-- `lite_pod_davleniem` — части: podiemnyi_ventilyator, lp_turbina_privoda
+- `sverhplasticheskoe_formirovanie` — полые лопатки блиска вентилятора (Wikipedia LiftSystem)
+- `lineyno_frikcionnaya_svarka` — приварка лопаток к ступице блиска (Wikipedia LiftSystem)
+- `lite_pod_davleniem` — картер вентилятора, LP-турбина привода (класс-оценка)
 - `tokarnaya_obrabotka_chpu` — часть: val_i_mekhanika
 
 ## Принцип работы
@@ -186,6 +212,7 @@ STOVL-режим: вал отбора мощности от F135 раскруч�
 
 - Rolls-Royce — LiftSystem (F-35B, 40,000 hp-класс, 29,000 shp, 20,000 lbf cold thrust, 50 in fan) — https://www.rolls-royce.com/products-and-services/defence/aerospace/combat-jets/rolls-royce-liftsystem.aspx
 - Wikipedia — Rolls-Royce LiftSystem (более 20,000 lbf = 89 кН; ILFPS с F135, Collier Trophy 2001) — https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem
+- Wikipedia — Rolls-Royce LiftSystem, состав (сверка 2026-12-29): «The LiftFan uses hollow-bladed titanium blisks (a bladed disk or "blisk" achieved by super-plastic forming of the blades and linear friction welding to the blisk hub)»; «The clutch mechanism uses dry plate carbon–carbon technology originally derived from aircraft brakes. Friction is only used to engage the lift fan at low engine speeds. A mechanical lock-up is engaged before increasing to full power»: https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem (проверено 2026-12-29)
 - Naval Technology — F-35B STOVL (LiftFan >20,000 lbf) — https://www.naval-technology.com/projects/f-35b-lightning-ii-joint-strike-fighter-stovl-variant
 
 
@@ -202,3 +229,5 @@ STOVL-режим: вал отбора мощности от F135 раскруч�
 <!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Декомпозиция» заполнен — mermaid-граф построен программно из YAML-поля «дочерние_части» (данные базы, без новых фактов); состав и параметры карточки — без изменений; метаданные.обновлено — 2026-12-26; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->
 
 <!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Аналоги и заменители» заполнен — поле «альтернативы» пусто, полный подбор по правилам 5.1 отложен классами-обобщениями (текст без карточек) с маркером «долг поиска С4» (заглушки не создаются без верификации источником сессии — правило 5.1 п. 2); состав и параметры карточки — без изменений; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->
+
+<!-- AI review: 2026-12-29 — очередь С5 «Долги сверки» (раунд 55, issue №3375): частичная сверка от источника Wikipedia LiftSystem — блиски LiftFan (титан, SPF + ЛФС) и карбон-карбоновая муфта подтверждены; технологии sverhplasticheskoe_formirovanie и lineyno_frikcionnaya_svarka созданы по правилу 5.1 тем же коммитом; муфта — на существующую карточку cfrc (дубль-заглушка не создавалась); доли пересобраны (сталь вала 0.15 → 0.10 + муфта 0.05, сумма 1.00); долг BOM (roll posts, 3BSM, РМУ) остаётся признанным; check_cards.py: 0 ошибок -->
