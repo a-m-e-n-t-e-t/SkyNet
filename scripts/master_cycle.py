@@ -1539,7 +1539,13 @@ def main() -> int:
 
 
 def _main() -> int:
-    """Диагностика: сводка единого цикла в stdout.
+    """Диагностика: сводка единого цикла в stdout (текст) или JSON (--json).
+
+    CLI — argparse (запись 3.8 «проблемы/нерешенные проблемы.md»,
+    2026-12-29: прежде sys.argv разбирался вручную, «--»-аргументы
+    молча игнорировались); контракт прежнего вызова (позиционный
+    корень опционально) сохранён; --json — машиночитаемая сводка
+    (ключи snake_case — конвенция У2), стыкуется с golden set №9.
 
     Реестр 5 демонтирован (запись 5 «проблемы/нерешенные проблемы.md»
     2026-12-28 — почти полный дубль других разделов единого трекера):
@@ -1547,8 +1553,18 @@ def _main() -> int:
     (дайджест + разделы стадий — ediny_treker.py), --check прежнего
     реестра упразднён вместе с ним; актуальность трекера проверяет
     python3 scripts/ediny_treker.py --check."""
-    args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    root = pathlib.Path(args[0]).resolve() if args else \
+    import argparse  # noqa: PLC0415 — только точке входра нужен
+    import json as _json  # noqa: PLC0415
+    ap = argparse.ArgumentParser(
+        description="Сводка единого цикла базы (диагностика; полные данные "
+                    "рендерит ediny_treker.py)")
+    ap.add_argument("koren", nargs="?",
+                    help="корень базы (по умолчанию — родитель scripts/)")
+    ap.add_argument("--json", action="store_true",
+                    help="машиночитаемая сводка JSON (ключи snake_case)")
+    args = ap.parse_args()
+
+    root = pathlib.Path(args.koren).resolve() if args.koren else \
         pathlib.Path(__file__).resolve().parent.parent
     if not root.is_dir():
         print(f"! Корень не найден: {root}")
@@ -1557,6 +1573,26 @@ def _main() -> int:
     b = Baza(root)
     d = sobrat_dannye(b)
     s = d["сводка"]
+    if args.json:
+        dan = {
+            "root": str(root),
+            "cards_total": len(b.cards),
+            "broken": len(b.broken),
+            "works": s["_произведений"],
+            "models": s["_моделей"],
+            "avg_percent": s["_средний_процент"],
+            "models_full_cycle": s["_моделей_полный_цикл"],
+            "products": s["_изделий"],
+            "improvement_candidates": s["_кандидатов"],
+            "next_step": s["_следующий_шаг"],
+            "stages": [
+                {"id": st["id"], "name": st["стадия"],
+                 "metrics": st["значения"],
+                 "in_queue": sum(o[2] for o in st["очереди"])}
+                for st in d["стадии"]],
+        }
+        print(_json.dumps(dan, ensure_ascii=False, indent=1))
+        return 0
     print(f"Сводка (единый цикл) — стадий {len(d['стадии'])} "
           f"(конвейер: С0 соизменения → цикл → Б2; Б1/Б3 — последние); произведений {s['_произведений']}, "
           f"моделей {s['_моделей']} (средний процент "

@@ -396,3 +396,24 @@ def test_injektsiya_daty_generatorov(monkeypatch):
         importlib.reload(gl)
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_cli_master_cycle_argparse():
+    """Запись 3.8 «проблемы/нерешенные проблемы.md» (2026-12-29):
+    master_cycle.py — argparse (прежде sys.argv вручную, «--» молча
+    игнорировались); контракт прежнего вызова сохранён (позиционный
+    корень опционален, текстовая сводка), --json — машиночитаемая
+    сводка (латиница snake_case — конвенция У2), неизвестный флаг —
+    exit 2 вместо молчаливого игнорирования."""
+    import json as _json
+    r = _prog("master_cycle.py")
+    assert r.returncode == 0 and "Сводка (единый цикл)" in r.stdout
+    rj = _prog("master_cycle.py", "--json")
+    assert rj.returncode == 0
+    d = _json.loads(rj.stdout)
+    for k in ("cards_total", "models", "next_step", "stages"):
+        assert k in d, f"нет ключа {k} в --json"
+    assert d["stages"] and all("id" in st and "in_queue" in st
+                               for st in d["stages"])
+    rn = _prog("master_cycle.py", "--net-takogo")
+    assert rn.returncode == 2, "неизвестный флаг должен давать exit 2"
