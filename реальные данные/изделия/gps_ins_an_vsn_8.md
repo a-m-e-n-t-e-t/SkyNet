@@ -112,8 +112,10 @@ scaling_type: количественный
   установка: 'монтажные комплекты в машинах и палубных позициях: FM 44-85 — AN/VSN-8 на поворотной опоре и в бортовых отсеках (Patriot RS/LS)'
 полнота_состава:
   статус: не_проверено
-  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам (prc68: состав vehicular-комплекта — R-2401D/U приёмник, C-11989/URN блок управления-индикации, PP-8229/V источник питания, монтажи MT-6670/MT-6692); полный teardown-перечень материалов и технологий в открытых источниках не найден; сверка полного перечня от источника не выполнена — долг поиска (teardown); массы частей — честные оценки по классу узлов (основа_массы)'
-  проверено: '2026-12-13'
+  охват: материалы_и_технологии
+  источник: 'https://www.prc68.com/I/PSN8.shtml; https://timeandnavigation.si.edu/multimedia-asset/psn-8-manpack-gps-receiver; https://collection.sciencemuseumgroup.org.uk/objects/co8384839/an-psn-8-manpack-gps-receiver-1988-1993'
+  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам (prc68: состав vehicular-комплекта — R-2401D/U приёмник, C-11989/URN блок управления-индикации, PP-8229/V источник питания, монтажи MT-6670/MT-6692); состав комплекта подтверждён повторно 2026-12-29 (Smithsonian: AN/PSN-8 manpack ~8 кг — базовый приёмник vehicular-комплекта R-2401D/U; Science Museum Group: AN/PSN-8 manpack GPS 1988–1993, 8 кг); полный teardown-перечень материалов и технологий не публикуется (исторический армейский комплект 1988–1993, Rockwell-Collins, снят с производства — сменён DAGR AN/PSN-13; разборки ни manpack-ни vehicular-исполнения не публиковались) — терминальное «не нашёл» с перечнем пробованных запросов (§4 п. 7–8 правил полноты): "AN/VSN-8 GPS navigation set composition receiver display power supply military" (2026-12-29); материалы частей — класс-оценки узлов (FR4 платы, алюминиевые корпуса); массы частей — честные оценки по классу узлов (основа_массы)'
+  проверено: '2026-12-29'
 метаданные:
   версия_схемы: 11.1
   версия: 'реальная'
@@ -126,7 +128,7 @@ scaling_type: количественный
     url: 'https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf; https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf; https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-29'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -207,10 +209,12 @@ graph TD
 ## Источники
 
 - prc68 — PSN-8/VSN-8 GPS Receiver — состав vehicular-комплекта: R-2401D/U, C-11989/URN (CDU), PP-8229/V, монтажи — https://www.prc68.com/I/PSN8.shtml (проверено 2026-12-15)
+- Smithsonian National Air and Space Museum, Time and Navigation — PSN-8 Manpack GPS Receiver (один из первых портативных GPS-приёмников боевых войск, ~8 кг, ~1400 шт с 1988): https://timeandnavigation.si.edu/multimedia-asset/psn-8-manpack-gps-receiver (проверено 2026-12-29)
+- Science Museum Group — AN/PSN-8 manpack GPS receiver, 1988–1993 (один из первых GPS-приёмников военных, 8 кг): https://collection.sciencemuseumgroup.org.uk/objects/co8384839/an-psn-8-manpack-gps-receiver-1988-1993 (проверено 2026-12-29)
 - GPS NAVSTAR Global Positioning System User's Overview (USCG, март 1991): «The ITS-A has a plug-in module… for the AN/PSN-8 and AN/VSN-8 UE sets»; «APU-1… used in manpack (AN/PSN-8) and vehicular (AN/VSN-8) applications»: https://navcen.uscg.gov/sites/default/files/pdf/gps/GPSNAVSTARUsersOverviewMarch1991.pdf (проверено 2026-12-13)
 - The Global Positioning System — emergence and early development (US Army Space Institute, 1993, по базе databasecultures): «AN/VSN-8 is the vehicular version of the AN/PSN-8. There are 247 of these receivers in the Army»; «The AN/PSN-8 Manpack GPS receiver is a 1-channel PPS set that weighs about 17 lbs»: https://databasecultures.irmielin.org/wp-content/uploads/2023/09/Global-Positioning-System.pdf (проверено 2026-12-13)
 - GlobalSecurity — FM 44-85 Appendix B: «The GPS receiver, AN/VSN-8, is located in the curbside utility bay of the RS and on the turntable pedestal on each LS»: https://www.globalsecurity.org/space/library/policy/army/fm/44-85/Appb.htm (проверено 2026-12-13)
-- Цена AN/VSN-8 (车载-вариант DAGR): класс-аналог — DAGR AN/PSN-13A new old stock, retail $1,100/ед. (merchantjacks $1,100; ebay NOS $1,034–1,100) — https://merchantjacks.com/products/new-rockwell-collins-dagr-an-psn-13a-navigation-set-satellite-signals (веб-поиск 2026-12-26; ворота Т09)
+- Цена AN/VSN-8 (vehicular-вариант DAGR): класс-аналог — DAGR AN/PSN-13A new old stock, retail $1,100/ед. (merchantjacks $1,100; ebay NOS $1,034–1,100) — https://merchantjacks.com/products/new-rockwell-collins-dagr-an-psn-13a-navigation-set-satellite-signals (веб-поиск 2026-12-26; ворота Т09)
 
 ## Декомпозиция
 
@@ -243,3 +247,5 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 
 <!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» и «Используемые материалы» (из BOM front matter — технологии_частей/материалы_частей, ссылки резолвятся); «Варианты реализации» — раздел уже был в карточке; front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->
+
+<!-- AI review: 2026-12-29 — очередь С5 «Долги сверки» (раунд 55, issue №3375): терминальное «не нашёл» с перечнем запросов (полный teardown/BOM исторического армейского комплекта не публикуется); состав комплекта подтверждён повторно (Smithsonian/Science Museum Group — AN/PSN-8 manpack ~8 кг); дефект-фикс тела: «车载» → «vehicular» (смешанный алфавит в строке цены); check_cards.py: 0 ошибок -->

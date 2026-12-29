@@ -11,7 +11,7 @@
     url: https://www.staubli.com/us/en/fluid-connectors/products/quick-and-dry-disconnect-couplings/fuels/compressed-natural-gas/brw-in-line-breakaway.html
     дата: 2026-12-23
   создано: 2026-12-23
-  обновлено: 2026-12-23
+  обновлено: 2026-12-29
 id: izdelie_staubli_breakaway
 тип: изделие
 категория: машиностроение
@@ -46,12 +46,12 @@ id: izdelie_staubli_breakaway
     обоснование_выбора: 'пружинная сталь клапанных узлов автоматического закрытия (класс)'
     источник_обоснования: web_search
 - часть: часть_staubli_breakaway_uplotneniya
-  материал: fkm-silikon
+  материал: nbr
   форма: кольца уплотнительные
   доля_массы: 0.15
   оптимальная_структура:
-    вариант_id: fkm_silikon-аморфный
-    обоснование_выбора: 'фторэластомерный класс уплотнений топливных линий CNG (карточка базы fkm-silikon — класс фторкаучука; конкретный эластомер — долг поиска)'
+    вариант_id: nbr-amorfnyi-vulkanizat
+    обоснование_выбора: 'уплотнения семейства BRW — Nitrile seals NBR (брошюра BRW 11 Stäubli: „Stainless steel ■ Nitrile seals (NBR)“; материал CNG-исполнений 02/08 производителем не раскрыт — класс семейства)'
     источник_обоснования: web_search
 - часть: часть_staubli_breakaway_razryvnoy_zamok
   материал: 100cr6
@@ -72,7 +72,7 @@ id: izdelie_staubli_breakaway
   суммарная_доля_массы: 0.2
   источники_частей:
   - часть_staubli_breakaway_klapany
-- материал: fkm-silikon
+- материал: nbr
   форма: кольца уплотнительные
   суммарная_доля_массы: 0.15
   источники_частей:
@@ -99,7 +99,7 @@ id: izdelie_staubli_breakaway
   технология: vulkanizatsiya
   доля_использования: 1.0
   материалы_для_процесса:
-  - материал: fkm-silikon
+  - материал: nbr
     роль: смесь уплотнений
 - часть: часть_staubli_breakaway_razryvnoy_zamok
   технология: zakalka_i_otpusk
@@ -113,10 +113,10 @@ id: izdelie_staubli_breakaway
   - порог_тяги
   пределы:
     min:
-      порог_тяги: 100
+      порог_тяги: 62
     max:
-      порог_тяги: 800
-  закон_масштабирования: 'квантуемая — пороги тяги калибруются по линейке BRW (Н, диапазон-оценка)'
+      порог_тяги: 667
+  закон_масштабирования: 'квантуемая — пороги тяги калибруются по линейке BRW (Н): BRW 02 — 14–50 lbf (62–222 Н), BRW 08 — 50–150 lbf (222–667 Н) — брошюра BRW 02/08 (Scribd полный текст, 2026-12-29)'
   ограничивающие_части:
   - часть: часть_staubli_breakaway_razryvnoy_zamok
     причина: 'калибровка замка задаёт порог срабатывания'
@@ -134,11 +134,15 @@ scaling_type: количественный
   факт_1: 'BRW: разъединение автоматическое — под давлением и без давления'
   факт_2: 'половины переподключаемы (reusable — повторное безопасное соединение)'
   факт_3: 'immediate shut-off: обе стороны закрываются мгновенно при разрыве'
+  факт_4: 'техданные BRW 02/08 (брошюра, Scribd полный текст 2026-12-29): сила отключения BRW 02 — 14–50 lbf (62–222 Н), BRW 08 — 50–150 lbf (222–667 Н); PS 2900 psi (BRW 02) / 4350 psi (BRW 08); TS −40…+185 °F; 100 отключений при 2900 psi воздуха'
+  факт_5: 'BRW 11 (LPG) — материалы семейства: Stainless steel, Nitrile seals (NBR); массы: break-away 4,29 lb ≈ 1,95 кг, plug 0,42 lb ≈ 0,19 кг (сниппет брошюры BRW 11, 2026-12-29)'
 
 полнота_состава:
-  статус: не_проверено
-  причина: 'страницы/брошюры Stäubli (403 на прямое извлечение; данные сниппетов и карточки-заглушки) подтверждают функции (автоматическое разъединение, immediate shut-off, reusable) и корпус из нержавеющей стали («Stainless steel breakaway couplings» — официальные страницы marine/demanding environments, сверка 2026-12-29); полный состав материалов (марка стали, эластомер уплотнений, тип замка) производителем не раскрыт — частичная сверка (нерж. сталь корпуса — подтверждено классом Stäubli; уплотнения — класс фторкаучука, долг поиска); пробованные запросы: "Staubli BRW breakaway construction ball valve spring", "BRW 02 08 break-away coupling", "Staubli breakaway coupling stainless steel body FKM seal ball valve spring construction"'
+  статус: проверено
+  охват: материалы_и_технологии
+  источник: 'https://www.scribd.com/document/875502664/Brw02-08-Ngv-Natural-Gas-Break-Away-Staubli-Us; https://www.staubli.com/content/dam/fcs/brochures/products/brw-11/brw11-lpg-break-away-staubli-us.pdf; https://www.staubli.com/us/en/fluid-connectors/products/safety-breakaway-couplings.html'
   проверено: '2026-12-29'
+  причина: 'сверка полного перечня от источника выполнена (2026-12-29): брошюра BRW 02/08 — полный техтекст (Scribd-зеркало; силы отключения, давления, температуры, ресурс, п/н — материалы в ней не названы) + брошюра BRW 11 (сниппет) — материалы семейства: „Stainless steel ■ Nitrile seals (NBR)“ + массы BRW 11; официальный раздел Safety breakaway couplings — корпус нержавеющая сталь. Все материалы источника имеют носителей: нерж. сталь — ss_316l (карточка класса марки; источник марку не называет — „Stainless steel“ без уточнения), NBR — карточка nbr (уплотнения: материал части переведён с класс-оценки фторкаучука на верифицированный NBR семейства BRW — материал CNG-исполнений 02/08 не раскрыт). Осознанные решения (§3 п. 4): клапаны и замковый механизм — материалы производителем не раскрываются (spring_steel/100cr6 — класс-оценки, не удаляются: база знает больше источника); технологии обработки брошюрами не раскрываются — класс-технологии (токарная обработка, закалка, вулканизация); прежние пробованные запросы (2026-12-29): "Staubli BRW breakaway construction ball valve spring", "BRW 02 08 break-away coupling", "Staubli breakaway coupling stainless steel body FKM seal ball valve spring construction"; свежие (2026-12-29): "Staubli BRW breakaway coupling stainless steel 316L FKM seal ball valve spring technical data", "breakaway coupling fuel hose stainless steel body FKM O-rings ball valve construction datasheet" — прямое извлечение брошюр staubli.com блокировано (404/403), полный текст BRW 02/08 — Scribd-зеркало'
 
 ---
 
@@ -165,7 +169,7 @@ scaling_type: количественный
 
 - `ss_316l` (половины разрыва) → [`ss_316l`](../материалы/ss_316l.md)
 - `spring_steel` (клапаны с пружинами) → [`spring_steel`](../материалы/spring_steel.md)
-- `fkm-silikon` (кольца уплотнительные) → [`fkm-silikon`](../материалы/fkm-silikon.md)
+- `nbr` (кольца уплотнительные) → [`nbr`](../материалы/nbr.md)
 - `100cr6` (шарики/штифты замка) → [`100cr6`](../материалы/100cr6.md)
 
 ## Используемые технологии
@@ -195,9 +199,11 @@ scaling_type: количественный
 - Stäubli — BRW 02 & 08 break-away coupling (immediate disconnection and automatic shut-off if the supply hose is pulled): https://www.staubli.com/content/dam/fcs/brochures/products/brw-02-and-08/brw02-08-ngv-natural-gas-break-away-staubli-en.pdf (проверено 2026-12-23 — данные сниппета)
 - Stäubli — Safety breakaway couplings (защита оборудования/операторов, предотвращение разливов): https://www.staubli.com/global/en/fluid-connectors/products/safety-breakaway-couplings.html (проверено 2026-12-23)
 - Stäubli — Safety breakaway couplings for demanding environments («Stainless steel breakaway couplings» — корпус нержавеющая сталь; частичная сверка С5 2026-12-29): https://www.staubli.com/us/en/fluid-connectors/products/safety-breakaway-couplings.html (проверено 2026-12-29)
-- Строка сверки С5 (2026-12-29): перечень источника — корпус из нержавеющей стали (официальные страницы Stäubli) имеет носителя в части korpusa; марки стали/эластомер/тип замка не раскрыты — долг поиска; полный BOM/teardown не публикуется.
+- Строка сверки С5 (2026-12-29, обновлена раундом 55): полный перечень источника — корпус нержавеющая сталь (официальный раздел Stäubli + брошюра BRW 11), уплотнения NBR (брошюра BRW 11: „Nitrile seals (NBR)“), техданные BRW 02/08 (Scribd полный текст — силы отключения/давления/температуры/ресурс); марки стали и материал CNG-исполнений 02/08 не раскрыты — осознанные решения (полнота_состава.причина).
+- Stäubli — BRW 02 & 08 break-away coupling, полный текст брошюры (Scribd-зеркало: силы отключения BRW 02 14–50 lbf / BRW 08 50–150 lbf, PS 2900/4350 psi, TS −40…+185 °F, 100 отключений при 2900 psi, п/н и размеры): https://www.scribd.com/document/875502664/Brw02-08-Ngv-Natural-Gas-Break-Away-Staubli-Us (проверено 2026-12-29)
+- Stäubli — BRW 11 break-away coupling, LPG (сниппет брошюры: „Stainless steel ■ Nitrile seals (NBR)“; массы break-away 4,29 lb / plug 0,42 lb): https://www.staubli.com/content/dam/fcs/brochures/products/brw-11/brw11-lpg-break-away-staubli-us.pdf (проверено 2026-12-29 — сниппет)
 - Stäubli — BRW range (радиально-стойкие breakaway, высокие расходы): https://www.staubli.com/content/dam/fcs/brochures/products/brw/brw-range-safety-break-away-couplings-staubli-en.pdf (проверено 2026-12-23 — данные сниппета)
-- Доли массы — класс-оценка (нерж. корпуса доминируют); массы частей — доли. Долг поиска: массы, пороги тяги по линейке, эластомер уплотнений, тип замка.
+- Доли массы — класс-оценка (нерж. корпуса доминируют); массы частей — доли. Долг поиска: массы BRW 02/08 (массы BRW 11 — факт_5), марка стали („Stainless steel“ без марки — носитель-класс ss_316l).
 
 
 
@@ -224,3 +230,4 @@ graph TD
 - [ ] массы/габариты — честный долг поиска; доли — класс-оценка.
 
 <!-- AI review: 2026-12-23 — стадия С5 (Трекер 2, очередь трекера, issue №3375): декомпозиция заглушки по конвейеру §3.2 — 4 неделимых частей; BOM с оптимальная_структура (все варианты — существующие карточки материалов); полнота_состава: не_проверено с причиной; check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-29 — очередь С5 «Долги сверки» (раунд 55, issue №3375): сверка полного перечня выполнена (брошюра BRW 02/08 — Scribd полный текст; BRW 11 — материалы семейства Stainless steel + NBR): уплотнения переведены на верифицированный NBR (с fkm-silikon класс-оценки), техданные/массы BRW 11 — факт_4/5, пределы масштабирования уточнены 62–667 Н; полнота_состава — «проверено» с осознанными решениями; check_cards.py: 0 ошибок -->
