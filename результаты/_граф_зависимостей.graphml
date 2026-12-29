@@ -18,7 +18,7 @@
     <data key="g1">28754</data>
     <data key="g2">3036</data>
     <data key="g3">2413</data>
-    <data key="g4">4220</data>
+    <data key="g4">4512</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7338,7 +7338,7 @@
     <node id="реальные данные/материалы/12047-27-7.md">
       <data key="n0">material_12047-27-7</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/12055-23-1.md">
       <data key="n0">material_12055-23-1</data>
@@ -7508,7 +7508,7 @@
     <node id="реальные данные/материалы/174899-82-2.md">
       <data key="n0">material_174899-82-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-13</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/22398-80-7.md">
       <data key="n0">material_22398-80-7</data>
@@ -7608,12 +7608,12 @@
     <node id="реальные данные/материалы/32131-17-2.md">
       <data key="n0">material_32131-17-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/409-21-2.md">
       <data key="n0">material_409-21-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-13</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/53096-50-7.md">
       <data key="n0">material_53096-50-7</data>
@@ -8848,7 +8848,7 @@
     <node id="реальные данные/материалы/ni-63.md">
       <data key="n0">material_ni-63</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/ni-ysz.md">
       <data key="n0">material_ni-ysz</data>
@@ -9323,12 +9323,12 @@
     <node id="реальные данные/материалы/ss_316l.md">
       <data key="n0">material_ss_316l</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/ss_aisi_304.md">
       <data key="n0">material_ss_aisi_304</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/st52-3.md">
       <data key="n0">material_st52-3</data>
@@ -9488,7 +9488,7 @@
     <node id="реальные данные/материалы/ti3c2tx.md">
       <data key="n0">material_ti3c2tx</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/tin.md">
       <data key="n0">material_tin</data>
@@ -22775,15 +22775,15 @@
     </edge>
     <edge id="e392" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e393" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e394" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e395" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/sct.md">
       <data key="e0">id/stem</data>
@@ -25695,15 +25695,15 @@
     </edge>
     <edge id="e1122" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1123" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1124" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1125" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
@@ -31803,15 +31803,15 @@
     </edge>
     <edge id="e2649" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2650" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2651" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2652" source="реальные данные/изделия/dvs.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -33983,11 +33983,11 @@
     </edge>
     <edge id="e3194" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3195" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3196" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -34339,11 +34339,11 @@
     </edge>
     <edge id="e3283" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3284" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3285" source="реальные данные/изделия/event_cameras.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -35447,11 +35447,11 @@
     </edge>
     <edge id="e3560" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3561" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3562" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -35523,11 +35523,11 @@
     </edge>
     <edge id="e3579" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3580" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3581" source="реальные данные/изделия/flir.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -35663,11 +35663,11 @@
     </edge>
     <edge id="e3614" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3615" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3616" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -36263,11 +36263,11 @@
     </edge>
     <edge id="e3764" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3765" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3766" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -38075,11 +38075,11 @@
     </edge>
     <edge id="e4217" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4218" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4219" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">id/stem</data>
@@ -38107,11 +38107,11 @@
     </edge>
     <edge id="e4225" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4226" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4227" source="реальные данные/изделия/gidravlicheskie_iskusstvennye_myshtsy_makkibbena.md" target="реальные данные/стандарты/IEC 60034.md">
       <data key="e0">стандарт</data>
@@ -39199,15 +39199,15 @@
     </edge>
     <edge id="e4498" source="реальные данные/изделия/granatomet_m320.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4499" source="реальные данные/изделия/granatomet_m320.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4500" source="реальные данные/изделия/granatomet_m320.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4501" source="реальные данные/изделия/granatomet_m320.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -40307,11 +40307,11 @@
     </edge>
     <edge id="e4775" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4776" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4777" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">id/stem</data>
@@ -40963,15 +40963,15 @@
     </edge>
     <edge id="e4939" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4940" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4941" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4942" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
@@ -43955,11 +43955,11 @@
     </edge>
     <edge id="e5687" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5688" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5689" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -45651,15 +45651,15 @@
     </edge>
     <edge id="e6111" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6112" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6113" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6114" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/steel_4140.md">
       <data key="e0">id/stem</data>
@@ -47067,15 +47067,15 @@
     </edge>
     <edge id="e6465" source="реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6466" source="реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6467" source="реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6468" source="реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -48543,11 +48543,11 @@
     </edge>
     <edge id="e6834" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6835" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6836" source="реальные данные/изделия/lidar_robosense_ac1.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -49955,15 +49955,15 @@
     </edge>
     <edge id="e7187" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7188" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7189" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7190" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
@@ -50391,15 +50391,15 @@
     </edge>
     <edge id="e7296" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7297" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7298" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7299" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/стандарты/IEC 62282.md">
       <data key="e0">стандарт</data>
@@ -55047,11 +55047,11 @@
     </edge>
     <edge id="e8460" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8461" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8462" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12059-95-9.md">
       <data key="e0">id/stem</data>
@@ -55191,11 +55191,11 @@
     </edge>
     <edge id="e8496" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8497" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8498" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/tags-85.md">
       <data key="e0">md-ссылка</data>
@@ -56031,15 +56031,15 @@
     </edge>
     <edge id="e8706" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8707" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8708" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8709" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
@@ -58723,15 +58723,15 @@
     </edge>
     <edge id="e9379" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9380" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9381" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9382" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
@@ -58747,15 +58747,15 @@
     </edge>
     <edge id="e9385" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9386" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9387" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9388" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
@@ -59243,15 +59243,15 @@
     </edge>
     <edge id="e9509" source="реальные данные/изделия/obd-ii.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9510" source="реальные данные/изделия/obd-ii.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9511" source="реальные данные/изделия/obd-ii.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9512" source="реальные данные/изделия/obd-ii.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -68243,11 +68243,11 @@
     </edge>
     <edge id="e11759" source="реальные данные/изделия/starlink_mini.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11760" source="реальные данные/изделия/starlink_mini.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11761" source="реальные данные/изделия/starlink_mini.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">id/stem</data>
@@ -72111,15 +72111,15 @@
     </edge>
     <edge id="e12726" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12727" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12728" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12729" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/стандарты/IEC 62282.md">
       <data key="e0">стандарт</data>
@@ -72675,11 +72675,11 @@
     </edge>
     <edge id="e12867" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12868" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12869" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -75155,15 +75155,15 @@
     </edge>
     <edge id="e13487" source="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13488" source="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13489" source="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13490" source="реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
@@ -77371,7 +77371,7 @@
     </edge>
     <edge id="e14041" source="реальные данные/материалы/10028-17-8.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14042" source="реальные данные/материалы/100cr6.md" target="реальные данные/материалы/m50.md">
       <data key="e0">альтернатива</data>
@@ -77471,7 +77471,7 @@
     </edge>
     <edge id="e14066" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14067" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/53096-50-7.md">
       <data key="e0">альтернатива</data>
@@ -77607,15 +77607,15 @@
     </edge>
     <edge id="e14100" source="реальные данные/материалы/12047-27-7.md" target="реальные данные/материалы/bazrtio3.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14101" source="реальные данные/материалы/12047-27-7.md" target="реальные данные/материалы/bst.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14102" source="реальные данные/материалы/12047-27-7.md" target="реальные данные/материалы/catio3.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14103" source="реальные данные/материалы/12047-27-7.md" target="реальные данные/материалы/ceramic_mlcc.md">
       <data key="e0">материал</data>
@@ -78411,23 +78411,23 @@
     </edge>
     <edge id="e14301" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/материалы/pa11.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14302" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/материалы/pa12.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14303" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/материалы/pa6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14304" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/материалы/pa66_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14305" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/материалы/pom.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14306" source="реальные данные/материалы/32131-17-2.md" target="реальные данные/стандарты/ASTM D149.md">
       <data key="e0">стандарт</data>
@@ -78459,7 +78459,7 @@
     </edge>
     <edge id="e14313" source="реальные данные/материалы/409-21-2.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14314" source="реальные данные/материалы/53096-50-7.md" target="реальные данные/материалы/12009-21-1.md">
       <data key="e0">альтернатива</data>
@@ -78871,7 +78871,7 @@
     </edge>
     <edge id="e14416" source="реальные данные/материалы/7440-21-3.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14417" source="реальные данные/материалы/7440-21-3.md" target="реальные данные/материалы/7440-56-4.md">
       <data key="e0">альтернатива</data>
@@ -79271,11 +79271,11 @@
     </edge>
     <edge id="e14516" source="реальные данные/материалы/7440-67-7.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14517" source="реальные данные/материалы/7440-67-7.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14518" source="реальные данные/материалы/7440-67-7.md" target="реальные данные/материалы/7440-32-6.md">
       <data key="e0">md-ссылка</data>
@@ -79383,7 +79383,7 @@
     </edge>
     <edge id="e14544" source="реальные данные/материалы/7719-09-7.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14545" source="реальные данные/материалы/7774-34-7.md" target="реальные данные/материалы/7791-18-6.md">
       <data key="e0">альтернатива</data>
@@ -79403,11 +79403,11 @@
     </edge>
     <edge id="e14549" source="реальные данные/материалы/7782-40-3.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14550" source="реальные данные/материалы/7782-40-3.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14551" source="реальные данные/материалы/7782-40-3.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">md-ссылка</data>
@@ -80211,7 +80211,7 @@
     </edge>
     <edge id="e14751" source="реальные данные/материалы/am241_oxide.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14752" source="реальные данные/материалы/am241_oxide.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">альтернатива</data>
@@ -80267,7 +80267,7 @@
     </edge>
     <edge id="e14765" source="реальные данные/материалы/bazrtio3.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14766" source="реальные данные/материалы/bazrtio3.md" target="реальные данные/материалы/bst.md">
       <data key="e0">альтернатива</data>
@@ -80483,7 +80483,7 @@
     </edge>
     <edge id="e14819" source="реальные данные/материалы/bst.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14820" source="реальные данные/материалы/bst.md" target="реальные данные/материалы/12626-81-2.md">
       <data key="e0">альтернатива</data>
@@ -80623,7 +80623,7 @@
     </edge>
     <edge id="e14854" source="реальные данные/материалы/catio3.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14855" source="реальные данные/материалы/catio3.md" target="реальные данные/материалы/bazrtio3.md">
       <data key="e0">альтернатива</data>
@@ -80907,7 +80907,7 @@
     </edge>
     <edge id="e14925" source="реальные данные/материалы/duplex_stal_2205.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14926" source="реальные данные/материалы/duplex_stal_2205.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">альтернатива</data>
@@ -81283,7 +81283,7 @@
     </edge>
     <edge id="e15019" source="реальные данные/материалы/fosfornaya_bronza.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15020" source="реальные данные/материалы/fr4.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">альтернатива</data>
@@ -81355,7 +81355,7 @@
     </edge>
     <edge id="e15037" source="реальные данные/материалы/gan.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15038" source="реальные данные/материалы/gan.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">альтернатива</data>
@@ -81435,7 +81435,7 @@
     </edge>
     <edge id="e15057" source="реальные данные/материалы/grafen.md" target="реальные данные/материалы/ti3c2tx.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15058" source="реальные данные/материалы/grafen_aerogel.md" target="реальные данные/материалы/aerogel.md">
       <data key="e0">md-ссылка</data>
@@ -81819,7 +81819,7 @@
     </edge>
     <edge id="e15153" source="реальные данные/материалы/kubicheskii_nitrid_bora.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15154" source="реальные данные/материалы/kubicheskii_nitrid_bora.md" target="реальные данные/материалы/7782-40-3.md">
       <data key="e0">альтернатива</data>
@@ -82387,11 +82387,11 @@
     </edge>
     <edge id="e15295" source="реальные данные/материалы/ni-63.md" target="реальные данные/материалы/pm-147.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15296" source="реальные данные/материалы/ni-63.md" target="реальные данные/материалы/sr-90.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15297" source="реальные данные/материалы/ni-ysz.md" target="реальные данные/стандарты/ASTM C1161.md">
       <data key="e0">стандарт</data>
@@ -82595,7 +82595,7 @@
     </edge>
     <edge id="e15347" source="реальные данные/материалы/pa11.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15348" source="реальные данные/материалы/pa11.md" target="реальные данные/материалы/pa12.md">
       <data key="e0">альтернатива</data>
@@ -82615,7 +82615,7 @@
     </edge>
     <edge id="e15352" source="реальные данные/материалы/pa12.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15353" source="реальные данные/материалы/pa12.md" target="реальные данные/материалы/pa11.md">
       <data key="e0">альтернатива</data>
@@ -82635,7 +82635,7 @@
     </edge>
     <edge id="e15357" source="реальные данные/материалы/pa6.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15358" source="реальные данные/материалы/pa6.md" target="реальные данные/материалы/pa11.md">
       <data key="e0">альтернатива</data>
@@ -82667,7 +82667,7 @@
     </edge>
     <edge id="e15365" source="реальные данные/материалы/pa66_gf30.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15366" source="реальные данные/материалы/pa66_gf30.md" target="реальные данные/материалы/pa6_gf30.md">
       <data key="e0">альтернатива</data>
@@ -82927,7 +82927,7 @@
     </edge>
     <edge id="e15430" source="реальные данные/материалы/pm-147.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15431" source="реальные данные/материалы/poe.md" target="реальные данные/материалы/9002-86-2.md">
       <data key="e0">md-ссылка</data>
@@ -82999,7 +82999,7 @@
     </edge>
     <edge id="e15448" source="реальные данные/материалы/pom.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15449" source="реальные данные/материалы/pom.md" target="реальные данные/материалы/pa6.md">
       <data key="e0">альтернатива</data>
@@ -83051,7 +83051,7 @@
     </edge>
     <edge id="e15461" source="реальные данные/материалы/provodnikovaya_nanoreshetka.md" target="реальные данные/материалы/ti3c2tx.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15462" source="реальные данные/материалы/provodnikovaya_nanoreshetka.md" target="реальные данные/стандарты/ISO 9001.md">
       <data key="e0">стандарт</data>
@@ -83159,7 +83159,7 @@
     </edge>
     <edge id="e15488" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15489" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
@@ -83255,7 +83255,7 @@
     </edge>
     <edge id="e15512" source="реальные данные/материалы/rha_steel.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15513" source="реальные данные/материалы/rha_steel.md" target="реальные данные/стандарты/MIL-A-12560.md">
       <data key="e0">стандарт</data>
@@ -83795,7 +83795,7 @@
     </edge>
     <edge id="e15647" source="реальные данные/материалы/ss_aisi_304.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15648" source="реальные данные/материалы/ss_aisi_304.md" target="реальные данные/стандарты/ASTM A240.md">
       <data key="e0">стандарт</data>
@@ -84419,11 +84419,11 @@
     </edge>
     <edge id="e15803" source="реальные данные/материалы/ti3c2tx.md" target="реальные данные/материалы/1317-33-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15804" source="реальные данные/материалы/ti3c2tx.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15805" source="реальные данные/материалы/tin.md" target="реальные данные/материалы/7440-22-4.md">
       <data key="e0">альтернатива</data>
@@ -85463,7 +85463,7 @@
     </edge>
     <edge id="e16064" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16065" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">md-ссылка</data>
@@ -85755,11 +85755,11 @@
     </edge>
     <edge id="e16137" source="реальные данные/стандарты/EN 10088.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16138" source="реальные данные/стандарты/EN 10088.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16139" source="реальные данные/стандарты/EN 12163.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">md-ссылка</data>
@@ -87783,7 +87783,7 @@
     </edge>
     <edge id="e16644" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16645" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">md-ссылка</data>
@@ -90715,7 +90715,7 @@
     </edge>
     <edge id="e17377" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17378" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -91047,7 +91047,7 @@
     </edge>
     <edge id="e17460" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17461" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -91947,7 +91947,7 @@
     </edge>
     <edge id="e17685" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17686" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -92947,7 +92947,7 @@
     </edge>
     <edge id="e17935" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17936" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -93231,7 +93231,7 @@
     </edge>
     <edge id="e18006" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18007" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -93363,7 +93363,7 @@
     </edge>
     <edge id="e18039" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18040" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -93675,7 +93675,7 @@
     </edge>
     <edge id="e18117" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18118" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -93923,7 +93923,7 @@
     </edge>
     <edge id="e18179" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18180" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -94231,7 +94231,7 @@
     </edge>
     <edge id="e18256" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18257" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -94515,7 +94515,7 @@
     </edge>
     <edge id="e18327" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18328" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -94647,7 +94647,7 @@
     </edge>
     <edge id="e18360" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18361" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -94939,7 +94939,7 @@
     </edge>
     <edge id="e18433" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18434" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -95195,7 +95195,7 @@
     </edge>
     <edge id="e18497" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18498" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -95583,7 +95583,7 @@
     </edge>
     <edge id="e18594" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18595" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -95815,7 +95815,7 @@
     </edge>
     <edge id="e18652" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18653" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -95955,7 +95955,7 @@
     </edge>
     <edge id="e18687" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18688" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -96327,7 +96327,7 @@
     </edge>
     <edge id="e18780" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18781" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -96459,7 +96459,7 @@
     </edge>
     <edge id="e18813" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18814" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -96703,7 +96703,7 @@
     </edge>
     <edge id="e18874" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18875" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -96811,7 +96811,7 @@
     </edge>
     <edge id="e18901" source="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18902" source="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">используемый материал</data>
@@ -96855,7 +96855,7 @@
     </edge>
     <edge id="e18912" source="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct_2/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18913" source="результаты/модели/hk_hydrofoil/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct_2/_index.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">используемый материал</data>
@@ -97211,7 +97211,7 @@
     </edge>
     <edge id="e19001" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19002" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -97343,7 +97343,7 @@
     </edge>
     <edge id="e19034" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19035" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -97655,7 +97655,7 @@
     </edge>
     <edge id="e19112" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19113" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -97811,7 +97811,7 @@
     </edge>
     <edge id="e19151" source="результаты/модели/hk_satellite/реальная реализация/asrg/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19152" source="результаты/модели/hk_satellite/реальная реализация/asrg/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -97967,7 +97967,7 @@
     </edge>
     <edge id="e19190" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19191" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
@@ -98331,7 +98331,7 @@
     </edge>
     <edge id="e19281" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19282" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -98803,7 +98803,7 @@
     </edge>
     <edge id="e19399" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19400" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -99119,7 +99119,7 @@
     </edge>
     <edge id="e19478" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19479" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -99435,7 +99435,7 @@
     </edge>
     <edge id="e19557" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19558" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -99719,7 +99719,7 @@
     </edge>
     <edge id="e19628" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19629" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100147,7 +100147,7 @@
     </edge>
     <edge id="e19735" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19736" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100539,7 +100539,7 @@
     </edge>
     <edge id="e19833" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19834" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100595,7 +100595,7 @@
     </edge>
     <edge id="e19847" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19848" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100687,7 +100687,7 @@
     </edge>
     <edge id="e19870" source="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19871" source="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -100723,7 +100723,7 @@
     </edge>
     <edge id="e19879" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19880" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">используемый материал</data>
@@ -100911,7 +100911,7 @@
     </edge>
     <edge id="e19926" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19927" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -100943,7 +100943,7 @@
     </edge>
     <edge id="e19934" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19935" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -101087,7 +101087,7 @@
     </edge>
     <edge id="e19970" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19971" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -101195,7 +101195,7 @@
     </edge>
     <edge id="e19997" source="результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19998" source="результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -101315,7 +101315,7 @@
     </edge>
     <edge id="e20027" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20028" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -101367,7 +101367,7 @@
     </edge>
     <edge id="e20040" source="результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20041" source="результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -101439,7 +101439,7 @@
     </edge>
     <edge id="e20058" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20059" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -101583,7 +101583,7 @@
     </edge>
     <edge id="e20094" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20095" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -101691,7 +101691,7 @@
     </edge>
     <edge id="e20121" source="результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20122" source="результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -101811,7 +101811,7 @@
     </edge>
     <edge id="e20151" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20152" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -101863,7 +101863,7 @@
     </edge>
     <edge id="e20164" source="результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20165" source="результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -101935,7 +101935,7 @@
     </edge>
     <edge id="e20182" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20183" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -102079,7 +102079,7 @@
     </edge>
     <edge id="e20218" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20219" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -102187,7 +102187,7 @@
     </edge>
     <edge id="e20245" source="результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20246" source="результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -102307,7 +102307,7 @@
     </edge>
     <edge id="e20275" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20276" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -102359,7 +102359,7 @@
     </edge>
     <edge id="e20288" source="результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20289" source="результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -102431,7 +102431,7 @@
     </edge>
     <edge id="e20306" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20307" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -102575,7 +102575,7 @@
     </edge>
     <edge id="e20342" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20343" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -102683,7 +102683,7 @@
     </edge>
     <edge id="e20369" source="результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20370" source="результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -102803,7 +102803,7 @@
     </edge>
     <edge id="e20399" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20400" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -102855,7 +102855,7 @@
     </edge>
     <edge id="e20412" source="результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20413" source="результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -102927,7 +102927,7 @@
     </edge>
     <edge id="e20430" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20431" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -103071,7 +103071,7 @@
     </edge>
     <edge id="e20466" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20467" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -103179,7 +103179,7 @@
     </edge>
     <edge id="e20493" source="результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20494" source="результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -103299,7 +103299,7 @@
     </edge>
     <edge id="e20523" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20524" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -103351,7 +103351,7 @@
     </edge>
     <edge id="e20536" source="результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20537" source="результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -103519,7 +103519,7 @@
     </edge>
     <edge id="e20578" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20579" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -104271,7 +104271,7 @@
     </edge>
     <edge id="e20766" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20767" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -104727,7 +104727,7 @@
     </edge>
     <edge id="e20880" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20881" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -105119,7 +105119,7 @@
     </edge>
     <edge id="e20978" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20979" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -105435,7 +105435,7 @@
     </edge>
     <edge id="e21057" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21058" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -105579,7 +105579,7 @@
     </edge>
     <edge id="e21093" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21094" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -105687,7 +105687,7 @@
     </edge>
     <edge id="e21120" source="результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21121" source="результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -105807,7 +105807,7 @@
     </edge>
     <edge id="e21150" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21151" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -105859,7 +105859,7 @@
     </edge>
     <edge id="e21163" source="результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21164" source="результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -105931,7 +105931,7 @@
     </edge>
     <edge id="e21181" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21182" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106039,7 +106039,7 @@
     </edge>
     <edge id="e21208" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21209" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -106147,7 +106147,7 @@
     </edge>
     <edge id="e21235" source="результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21236" source="результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -106267,7 +106267,7 @@
     </edge>
     <edge id="e21265" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21266" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -106319,7 +106319,7 @@
     </edge>
     <edge id="e21278" source="результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21279" source="результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -106391,7 +106391,7 @@
     </edge>
     <edge id="e21296" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21297" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106499,7 +106499,7 @@
     </edge>
     <edge id="e21323" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21324" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -106607,7 +106607,7 @@
     </edge>
     <edge id="e21350" source="результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21351" source="результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -106727,7 +106727,7 @@
     </edge>
     <edge id="e21380" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21381" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -106779,7 +106779,7 @@
     </edge>
     <edge id="e21393" source="результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21394" source="результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -106851,7 +106851,7 @@
     </edge>
     <edge id="e21411" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21412" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106951,7 +106951,7 @@
     </edge>
     <edge id="e21436" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21437" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -107059,7 +107059,7 @@
     </edge>
     <edge id="e21463" source="результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21464" source="результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -107187,7 +107187,7 @@
     </edge>
     <edge id="e21495" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21496" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -107239,7 +107239,7 @@
     </edge>
     <edge id="e21508" source="результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21509" source="результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -107311,7 +107311,7 @@
     </edge>
     <edge id="e21526" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21527" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -107411,7 +107411,7 @@
     </edge>
     <edge id="e21551" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21552" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -107519,7 +107519,7 @@
     </edge>
     <edge id="e21578" source="результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21579" source="результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -107647,7 +107647,7 @@
     </edge>
     <edge id="e21610" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21611" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -107699,7 +107699,7 @@
     </edge>
     <edge id="e21623" source="результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21624" source="результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -107771,7 +107771,7 @@
     </edge>
     <edge id="e21641" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21642" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -107879,7 +107879,7 @@
     </edge>
     <edge id="e21668" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21669" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -107987,7 +107987,7 @@
     </edge>
     <edge id="e21695" source="результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21696" source="результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -108107,7 +108107,7 @@
     </edge>
     <edge id="e21725" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21726" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -108159,7 +108159,7 @@
     </edge>
     <edge id="e21738" source="результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21739" source="результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -108239,7 +108239,7 @@
     </edge>
     <edge id="e21758" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21759" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -108347,7 +108347,7 @@
     </edge>
     <edge id="e21785" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21786" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -108455,7 +108455,7 @@
     </edge>
     <edge id="e21812" source="результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21813" source="результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -108575,7 +108575,7 @@
     </edge>
     <edge id="e21842" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21843" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -108627,7 +108627,7 @@
     </edge>
     <edge id="e21855" source="результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21856" source="результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">используемая технология</data>
@@ -108707,7 +108707,7 @@
     </edge>
     <edge id="e21875" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21876" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -108991,7 +108991,7 @@
     </edge>
     <edge id="e21946" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21947" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -109159,7 +109159,7 @@
     </edge>
     <edge id="e21988" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21989" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109443,7 +109443,7 @@
     </edge>
     <edge id="e22059" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22060" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -109611,7 +109611,7 @@
     </edge>
     <edge id="e22101" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22102" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109895,7 +109895,7 @@
     </edge>
     <edge id="e22172" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22173" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -110099,7 +110099,7 @@
     </edge>
     <edge id="e22223" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22224" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110383,7 +110383,7 @@
     </edge>
     <edge id="e22294" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22295" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -110527,7 +110527,7 @@
     </edge>
     <edge id="e22330" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22331" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110811,7 +110811,7 @@
     </edge>
     <edge id="e22401" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22402" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -110971,7 +110971,7 @@
     </edge>
     <edge id="e22441" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22442" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111463,7 +111463,7 @@
     </edge>
     <edge id="e22564" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22565" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111591,7 +111591,7 @@
     </edge>
     <edge id="e22596" source="результаты/модели/rv12_dart/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22597" source="результаты/модели/rv12_dart/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111723,7 +111723,7 @@
     </edge>
     <edge id="e22629" source="результаты/модели/rv12_dart/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22630" source="результаты/модели/rv12_dart/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -111859,7 +111859,7 @@
     </edge>
     <edge id="e22663" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22664" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111967,7 +111967,7 @@
     </edge>
     <edge id="e22690" source="результаты/модели/sd50/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22691" source="результаты/модели/sd50/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112103,7 +112103,7 @@
     </edge>
     <edge id="e22724" source="результаты/модели/sd50/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22725" source="результаты/модели/sd50/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -112239,7 +112239,7 @@
     </edge>
     <edge id="e22758" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22759" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -112347,7 +112347,7 @@
     </edge>
     <edge id="e22785" source="результаты/модели/sd60/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22786" source="результаты/модели/sd60/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112483,7 +112483,7 @@
     </edge>
     <edge id="e22819" source="результаты/модели/sd60/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22820" source="результаты/модели/sd60/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -112619,7 +112619,7 @@
     </edge>
     <edge id="e22853" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22854" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -112727,7 +112727,7 @@
     </edge>
     <edge id="e22880" source="результаты/модели/sd70/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22881" source="результаты/модели/sd70/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112863,7 +112863,7 @@
     </edge>
     <edge id="e22914" source="результаты/модели/sd70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22915" source="результаты/модели/sd70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -112999,7 +112999,7 @@
     </edge>
     <edge id="e22948" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22949" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113107,7 +113107,7 @@
     </edge>
     <edge id="e22975" source="результаты/модели/sd80/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22976" source="результаты/модели/sd80/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113243,7 +113243,7 @@
     </edge>
     <edge id="e23009" source="результаты/модели/sd80/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23010" source="результаты/модели/sd80/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -113379,7 +113379,7 @@
     </edge>
     <edge id="e23043" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23044" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113487,7 +113487,7 @@
     </edge>
     <edge id="e23070" source="результаты/модели/sd90/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23071" source="результаты/модели/sd90/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113623,7 +113623,7 @@
     </edge>
     <edge id="e23104" source="результаты/модели/sd90/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23105" source="результаты/модели/sd90/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -113731,7 +113731,7 @@
     </edge>
     <edge id="e23131" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23132" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113983,7 +113983,7 @@
     </edge>
     <edge id="e23194" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23195" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -114047,7 +114047,7 @@
     </edge>
     <edge id="e23210" source="результаты/модели/sea_scorpion/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23211" source="результаты/модели/sea_scorpion/реальная реализация/vodometnyi_dvizhitel_castoldi_td490hct/_index.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">используемый материал</data>
@@ -114159,7 +114159,7 @@
     </edge>
     <edge id="e23238" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23239" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -114219,7 +114219,7 @@
     </edge>
     <edge id="e23253" source="результаты/модели/seeker/реальная реализация/granatomet_m320/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23254" source="результаты/модели/seeker/реальная реализация/granatomet_m320/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114327,7 +114327,7 @@
     </edge>
     <edge id="e23280" source="результаты/модели/seeker/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23281" source="результаты/модели/seeker/реальная реализация/legkaya_rama_kvadrokoptera_f450/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114423,7 +114423,7 @@
     </edge>
     <edge id="e23304" source="результаты/модели/seeker/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23305" source="результаты/модели/seeker/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -114619,7 +114619,7 @@
     </edge>
     <edge id="e23353" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23354" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115107,7 +115107,7 @@
     </edge>
     <edge id="e23475" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23476" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115471,7 +115471,7 @@
     </edge>
     <edge id="e23566" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23567" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115771,7 +115771,7 @@
     </edge>
     <edge id="e23641" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23642" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -115879,7 +115879,7 @@
     </edge>
     <edge id="e23668" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23669" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -116179,7 +116179,7 @@
     </edge>
     <edge id="e23743" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23744" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -116287,7 +116287,7 @@
     </edge>
     <edge id="e23770" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23771" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -116611,7 +116611,7 @@
     </edge>
     <edge id="e23851" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23852" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -116755,7 +116755,7 @@
     </edge>
     <edge id="e23887" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23888" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117023,7 +117023,7 @@
     </edge>
     <edge id="e23954" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23955" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -117151,7 +117151,7 @@
     </edge>
     <edge id="e23986" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23987" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117531,7 +117531,7 @@
     </edge>
     <edge id="e24081" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24082" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117619,7 +117619,7 @@
     </edge>
     <edge id="e24103" source="результаты/модели/t1000/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24104" source="результаты/модели/t1000/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -117859,7 +117859,7 @@
     </edge>
     <edge id="e24163" source="результаты/модели/t1000/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24164" source="результаты/модели/t1000/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/технологии/almaznoe_tochenie.md">
       <data key="e0">используемая технология</data>
@@ -118167,7 +118167,7 @@
     </edge>
     <edge id="e24240" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24241" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -118207,7 +118207,7 @@
     </edge>
     <edge id="e24250" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24251" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -118415,7 +118415,7 @@
     </edge>
     <edge id="e24302" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24303" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -118519,7 +118519,7 @@
     </edge>
     <edge id="e24328" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24329" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -118607,7 +118607,7 @@
     </edge>
     <edge id="e24350" source="результаты/модели/t1001/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24351" source="результаты/модели/t1001/реальная реализация/flat-face_couplings_iso_16028/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -118839,7 +118839,7 @@
     </edge>
     <edge id="e24408" source="результаты/модели/t1001/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24409" source="результаты/модели/t1001/реальная реализация/mwir_nbn_640/_index.md" target="реальные данные/технологии/almaznoe_tochenie.md">
       <data key="e0">используемая технология</data>
@@ -119139,7 +119139,7 @@
     </edge>
     <edge id="e24483" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24484" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -119199,7 +119199,7 @@
     </edge>
     <edge id="e24498" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24499" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -119551,7 +119551,7 @@
     </edge>
     <edge id="e24586" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24587" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -119903,7 +119903,7 @@
     </edge>
     <edge id="e24674" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24675" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -120247,7 +120247,7 @@
     </edge>
     <edge id="e24760" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24761" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -120583,7 +120583,7 @@
     </edge>
     <edge id="e24844" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24845" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -120919,7 +120919,7 @@
     </edge>
     <edge id="e24928" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24929" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -121319,7 +121319,7 @@
     </edge>
     <edge id="e25028" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25029" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -121763,7 +121763,7 @@
     </edge>
     <edge id="e25139" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25140" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122139,7 +122139,7 @@
     </edge>
     <edge id="e25233" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25234" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122519,7 +122519,7 @@
     </edge>
     <edge id="e25328" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25329" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -123039,7 +123039,7 @@
     </edge>
     <edge id="e25458" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25459" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -123491,7 +123491,7 @@
     </edge>
     <edge id="e25571" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25572" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -123891,7 +123891,7 @@
     </edge>
     <edge id="e25671" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25672" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124335,7 +124335,7 @@
     </edge>
     <edge id="e25782" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25783" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124835,7 +124835,7 @@
     </edge>
     <edge id="e25907" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25908" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125075,7 +125075,7 @@
     </edge>
     <edge id="e25967" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25968" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -125219,7 +125219,7 @@
     </edge>
     <edge id="e26003" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26004" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125487,7 +125487,7 @@
     </edge>
     <edge id="e26070" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26071" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -125615,7 +125615,7 @@
     </edge>
     <edge id="e26102" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26103" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -126139,7 +126139,7 @@
     </edge>
     <edge id="e26233" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26234" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -126619,7 +126619,7 @@
     </edge>
     <edge id="e26353" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26354" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -126903,7 +126903,7 @@
     </edge>
     <edge id="e26424" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26425" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -127047,7 +127047,7 @@
     </edge>
     <edge id="e26460" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26461" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127315,7 +127315,7 @@
     </edge>
     <edge id="e26527" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26528" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -127459,7 +127459,7 @@
     </edge>
     <edge id="e26563" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26564" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127759,7 +127759,7 @@
     </edge>
     <edge id="e26638" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26639" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -127903,7 +127903,7 @@
     </edge>
     <edge id="e26674" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26675" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -128191,7 +128191,7 @@
     </edge>
     <edge id="e26746" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26747" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -128291,7 +128291,7 @@
     </edge>
     <edge id="e26771" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26772" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -128587,7 +128587,7 @@
     </edge>
     <edge id="e26845" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26846" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -128839,7 +128839,7 @@
     </edge>
     <edge id="e26908" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26909" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -129295,7 +129295,7 @@
     </edge>
     <edge id="e27022" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27023" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -129535,7 +129535,7 @@
     </edge>
     <edge id="e27082" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27083" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -129679,7 +129679,7 @@
     </edge>
     <edge id="e27118" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27119" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -130167,7 +130167,7 @@
     </edge>
     <edge id="e27240" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27241" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -130451,7 +130451,7 @@
     </edge>
     <edge id="e27311" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27312" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/технологии/molding_pad_casting.md">
       <data key="e0">используемая технология</data>
@@ -130723,7 +130723,7 @@
     </edge>
     <edge id="e27379" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27380" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -131387,7 +131387,7 @@
     </edge>
     <edge id="e27545" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27546" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -131911,7 +131911,7 @@
     </edge>
     <edge id="e27676" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27677" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -132503,7 +132503,7 @@
     </edge>
     <edge id="e27824" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27825" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -132991,7 +132991,7 @@
     </edge>
     <edge id="e27946" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27947" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -133267,7 +133267,7 @@
     </edge>
     <edge id="e28015" source="результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28016" source="результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -133327,7 +133327,7 @@
     </edge>
     <edge id="e28030" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28031" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
