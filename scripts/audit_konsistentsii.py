@@ -173,7 +173,17 @@ def _shag_e() -> list[str]:
 
 
 def _shag_f() -> list[str]:
-    """F. Числа навигации AGENTS.md ↔ факт скана (улучшение 26)."""
+    """F. Числа навигации AGENTS.md ↔ факт скана (улучшение 26).
+
+    Допуск 5 % (DOPUSK_KARTOCH) — НАМЕРЕНИЕ, не компромисс: база растёт
+    активно (2260 → 2972 за неделю на момент улучшения 26), точное
+    равенство в ручном AGENTS.md не держится; дрейф > 5 % — число
+    устарело настолько, что вводит в заблуждение (запись 4.3
+    «проблемы/нерешенные проблемы.md», 2026-12-29: порог документирован
+    здесь; факт-числа скана всегда печатаются в выводе main — для
+    ручной сверки без ожидания красного прогона; сужение до точного
+    равенства — вместе с автоматизацией снимка чисел ночным прогоном).
+    """
     if not PUT_AGENTS.is_file():
         return []
     text = PUT_AGENTS.read_text(encoding="utf-8")
@@ -183,6 +193,7 @@ def _shag_f() -> list[str]:
     # импорт ленивый — парсинг всей базы нужен только этому шагу
     import baza as baza_mod  # noqa: PLC0415
 
+    global _FAKT_NAVIGATSII
     fakt = len(baza_mod.Baza(KOREN).cards)
     m = re.search(r"~?(\d{3,5})\s*карточ", text)
     if not m:
@@ -199,6 +210,10 @@ def _shag_f() -> list[str]:
                 "(улучшение 26: числа навигации не должны врать)")
     m = re.search(r"(\d+)\s*зон данных", text)
     fakt_zon = len({z[0] for z in k.KARTA_ZON})
+    # факт-числа — для печати в main (запись 4.3: ручная сверка без
+    # ожидания красного прогона); один скан — кэшируется на модуль
+    _FAKT_NAVIGATSII = {"карточек": fakt, "зон": fakt_zon,
+                        "воркфлоу": len(list(PUT_VORKFLOU.glob("*.yml")))}
     if not m:
         problemy.append(
             "F. В AGENTS.md не найдено «N зон данных» (формулировка изменена? "
@@ -248,12 +263,23 @@ def _shag_g() -> list[str]:
     return problemy
 
 
+# факт-числа навигации (заполняет _shag_f — один скан базы; запись 4.3)
+_FAKT_NAVIGATSII: dict[str, int] | None = None
+
+
 def main() -> int:
     print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
     for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f,
                  _shag_g):
         problemy.extend(shag())
+    # факт скана — всегда в выводе (запись 4.3 «нерешенные проблемы.md»,
+    # 2026-12-29: ручная сверка чисел AGENTS.md без красного прогона;
+    # допуск 5 % по карточкам — намерение, документировано в _shag_f)
+    if _FAKT_NAVIGATSII:
+        ch = _FAKT_NAVIGATSII
+        print(f"ФАКТ СКАНА: карточек {ch['карточек']} (допуск AGENTS.md "
+              f"±5 %), зон данных {ch['зон']}, воркфлоу {ch['воркфлоу']}")
     if problemy:
         print(f"=== РАСХОЖДЕНИЯ: {len(problemy)} ===")
         for p in problemy:
