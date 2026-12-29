@@ -180,3 +180,33 @@ def test_sobrat_diapazony_izymaet_oboznachenija_standartov(tmp_path):
             f"значение-диапазон «896–910» не пойман: {dsv['znacheniya']}"
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_kollektory_kartochek_sovpadayut():
+    """Записи 2.4/3.1 «нерешенные проблемы.md» (2026-12-29): множества
+    файлов ТРЁХ коллекторов совпадают — check_cards.collect_cards,
+    generate_lists.collect_cards и baza.Baza (эталон трекеров:
+    cheklist/cascade/export_grafa). Прежде собственные обходы CC/GL
+    давали 4341 против 4368 у Baza (27 реализаций глубины ≠ 4 выпадали
+    из проверки и списков); унификация — критерий §6.6 (а): разъезд
+    вычислим и ловится этим тестом."""
+    put_skriptov = str(KOREN / "scripts")
+    sys.path.insert(0, put_skriptov)
+    try:
+        import check_cards
+        import generate_lists
+        from baza import Baza
+        b = Baza(KOREN)
+        bb = {c["path"] for c in b.cards}
+        cc = {c["path"] for c in check_cards.collect_cards(KOREN)}
+        gl: set = set()
+        for spisok in generate_lists.collect_cards(KOREN).values():
+            gl |= {c["path"] for c in spisok}
+        assert cc == bb, (
+            "check_cards расходится с Baza: "
+            f"только у CC {len(cc - bb)}, только у Baza {len(bb - cc)}")
+        assert gl == bb, (
+            "generate_lists расходится с Baza: "
+            f"только у GL {len(gl - bb)}, только у Baza {len(bb - gl)}")
+    finally:
+        sys.path.remove(put_skriptov)

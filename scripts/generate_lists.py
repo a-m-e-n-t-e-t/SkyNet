@@ -167,88 +167,63 @@ def norm_dates(s: str) -> str:
 # ─────────────────────────── обход базы знаний ───────────────────────────
 
 def collect_cards(root: pathlib.Path) -> dict:
+    """Собирает карточки по видам; ЕДИНЫЙ скан — baza.Baza (записи 2.4/3.1
+    «нерешенные проблемы.md», 2026-12-29): множество файлов совпадает с
+    check_cards.collect_cards и трекерами (cheklist/cascade/export_grafa
+    работают через Baza — разъезд охватов 4341 vs 4368 устранён);
+    реализации — ВСЕ _index.md зоны результаты/модели (прежде глубина
+    ровно 4: 22 корневые «доработанная ии реализация» и 5 карточек
+    частей выпадали из списков и сводного реестра).
+
+    front matter — из единого скана (строгий парсер baza.parse_fm — дубли
+    YAML-ключей и повреждения: файл в b.broken, в списки не попадает,
+    как и прежде при read_frontmatter → None); порядок внутри вида —
+    сортировка Baza по зоне (прежний порядок сохранён)."""
     cards = {k: [] for k in ("материал", "изделие", "часть", "технология", "стандарт",
                              "группа", "модель", "произведение", "реализация",
                              "фант_материал",
                              "ии_материал", "ии_технология", "ии_изделие")}
-
-    def add(kind, path, domain):
-        fm = read_frontmatter(path)
+    # зона → (вид, домен); изделия и реализации — особые ветки ниже
+    zona_kind = {
+        "реальные данные/материалы": ("материал", "реальные данные"),
+        "реальные данные/технологии": ("технология", "реальные данные"),
+        "реальные данные/стандарты": ("стандарт", "реальные данные"),
+        "реальные данные/исследовательские_группы": ("группа", "реальные данные"),
+        "фантастические данные/модели": ("модель", "фантастические данные"),
+        "фантастические данные/произведения": ("произведение", "фантастические данные"),
+        "фантастические данные/материалы": ("фант_материал", "фантастические данные"),
+        "работа и и/материалы": ("ии_материал", "работа и и"),
+        "работа и и/технологии": ("ии_технология", "работа и и"),
+        # обёртки, их части и ПОЛНЫЕ ИИ-сборки — один вид «ии_изделие»
+        # (как прежде; различение классов — check_cards/сборщики по «предок»)
+        "работа и и/изделия": ("ии_изделие", "работа и и"),
+    }
+    b = bz.Baza(root)
+    for c in b.cards:
+        fm = c["fm"]
         if not isinstance(fm, dict):
-            return
-        cards[kind].append({"path": path, "fm": fm, "domain": domain,
-                            "id": str(fm.get("id") or ""), "title": h1_title(path)})
-
-    rd = root / "реальные данные"
-    for zone, kind in (("материалы", "материал"), ("технологии", "технология"),
-                       ("стандарты", "стандарт"),
-                       ("исследовательские_группы", "группа")):
-        zone_dir = rd / zone
-        if zone_dir.is_dir():
-            for p in sorted(zone_dir.glob("*.md")):
-                if not p.name.startswith("_"):
-                    add(kind, p, "реальные данные")
-
-    izd = rd / "изделия"
-    if izd.is_dir():
-        # зона плоская с 2026-12-04 (миграция migrate_ploskie_izdeliya.py):
-        # изделие — <имя>.md, часть/сборка — <изделие>_часть_<имя>.md
-        for p in sorted(izd.glob("*.md")):
-            if p.name.startswith("_"):
-                continue
-            fm = read_frontmatter(p)
-            if not isinstance(fm, dict):
-                continue
-            rid = str(fm.get("id") or "")
-            # часть — по любому признаку (§12.6): id-префикс, родитель, уровень 2–4
-            # или маркер «_часть_» в имени плоского файла; изделие — без них
+            continue            # непарсируемый front matter — b.broken
+        zone = c["zone"]
+        rid = str(fm.get("id") or "")
+        if zone == "реальные данные/изделия":
+            # зона плоская с 2026-12-04 (миграция migrate_ploskie_izdeliya.py):
+            # изделие — <имя>.md, часть/сборка — <изделие>_часть_<имя>.md;
+            # часть — по любому признаку (§12.6): id-префикс, родитель,
+            # уровень 2–4 или маркер «_часть_» в имени плоского файла
             is_part = (rid.startswith("часть_") or bool(fm.get("родитель"))
-                       or to_int(fm.get("уровень_номер")) > 1 or "_часть_" in p.name)
+                       or to_int(fm.get("уровень_номер")) > 1
+                       or "_часть_" in c["path"].name)
             cards["часть" if is_part else "изделие"].append(
-                {"path": p, "fm": fm, "domain": "реальные данные",
-                 "id": rid, "title": h1_title(p)})
-
-    fd = root / "фантастические данные"
-    for zone, kind in (("модели", "модель"), ("произведения", "произведение")):
-        zone_dir = fd / zone
-        if zone_dir.is_dir():
-            for p in sorted(zone_dir.glob("*.md")):
-                if not p.name.startswith("_"):
-                    add(kind, p, "фантастические данные")
-    fmat = fd / "материалы"
-    if fmat.is_dir():
-        for p in sorted(fmat.glob("*.md")):
-            if not p.name.startswith("_"):
-                add("фант_материал", p, "фантастические данные")
-
-    wii = root / "работа и и"
-    for zone, kind in (("материалы", "ии_материал"), ("технологии", "ии_технология")):
-        zone_dir = wii / zone
-        if zone_dir.is_dir():
-            for p in sorted(zone_dir.glob("*.md")):
-                if not p.name.startswith("_"):
-                    add(kind, p, "работа и и")
-    if (wii / "изделия").is_dir():
-        # обёртки и копии их частей — плоские файлы (<оригинал>__ии.md,
-        # <изделие>__ии_часть_<имя>__ии.md; до уплощения — папки с _index.md);
-        # сгенерированные списки (_список_*.md) карточками НЕ считаются
-        for p in sorted((wii / "изделия").glob("*.md")):
-            if p.name.startswith("_"):
-                continue
-            fm = read_frontmatter(p)
-            if not isinstance(fm, dict):
-                continue
-            rid = str(fm.get("id") or "")
-            cards["ии_изделие"].append(
-                {"path": p, "fm": fm, "domain": "работа и и",
-                 "id": rid, "title": h1_title(p)})
-
-    res = root / "результаты" / "модели"
-    if res.is_dir():
-        for p in sorted(res.rglob("_index.md")):
-            # результаты/модели/<модель>/<тип> реализация/<имя>/_index.md — глубина 4
-            if len(p.relative_to(res).parts) == 4:
-                add("реализация", p, "результаты")
+                {"path": c["path"], "fm": fm, "domain": "реальные данные",
+                 "id": rid, "title": h1_title(c["path"])})
+        elif zone == "результаты/модели":
+            cards["реализация"].append(
+                {"path": c["path"], "fm": fm, "domain": "результаты",
+                 "id": rid, "title": h1_title(c["path"])})
+        elif zone in zona_kind:
+            kind, domain = zona_kind[zone]
+            cards[kind].append({"path": c["path"], "fm": fm, "domain": domain,
+                                "id": rid, "title": h1_title(c["path"])})
     return cards
 
 
@@ -659,14 +634,18 @@ def build_realizations(cards, midx, root):
             total = 0
             for type_dir, key in TIPY_REALIZACII:
                 tdir = model_dir / type_dir
+                # все _index.md типа ЛЮБОЙ глубины (записи 2.4/3.1): корневая
+                # карточка «доработанная ии реализация»/_index.md и её части
+                # (часть_*/…/_index.md) — те же карточки реализации; отбор
+                # по принадлежности каталогу типа, а не parent.parent
                 recs = sorted((r for r in cards["реализация"]
-                               if r["path"].parent.parent == tdir), key=lambda r: r["id"])
+                               if r["path"].is_relative_to(tdir)), key=lambda r: r["id"])
                 schet[key] += len(recs)
                 total += len(recs)
                 if recs:
                     body = "\n".join(
                         f"- `{r['id']}` — {r['title'] or r['id']} → "
-                        f"`{type_dir}/{r['path'].parent.name}/_index.md`" for r in recs)
+                        f"`{type_dir}/{r['path'].relative_to(tdir).as_posix()}`" for r in recs)
                 else:
                     body = "- — нет —"
                 pod_sections.append(f"### {type_dir} ({len(recs)})\n\n{body}")

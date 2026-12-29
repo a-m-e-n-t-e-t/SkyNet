@@ -109,7 +109,7 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     ZONY_IZDELI,
     ZONY_PLANO,
 )
-from baza import find_minmaxnominal, load_fm_dupes, ref_to_stem  # noqa: F401 — ре-экспорт
+from baza import Baza, find_minmaxnominal, load_fm_dupes, ref_to_stem  # noqa: F401 — ре-экспорт; Baza — единый скан (запись 2.4/3.1)
 
 
 RE_ISO = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -244,6 +244,13 @@ def _fizicheskii_audit(variant: dict, tag: str, errors: list[str]) -> None:
 def collect_cards(root: pathlib.Path) -> list[dict]:
     """Собирает карточки по зонам; возвращает список записей {path, kind, тип, шаблон}.
 
+    ЕДИНЫЙ скан базы — baza.Baza (записи 2.4/3.1 «нерешенные проблемы.md»,
+    2026-12-29): прежде собственный обход давал 4341 карточку против 4368
+    у Baza — реализации глубины ≠ 4 (22 корневые «доработанная ии
+    реализация» + 5 карточек частей) выпадали из проверки; теперь
+    множество файлов совпадает с трекерами (cheklist/cascade/export_grafa
+    работают через Baza), разъезд счётчиков устранён.
+
     Зоны изделий с 2026-12-04 ПЛОСКИЕ (миграция migrate_ploskie_izdeliya.py):
     изделия — <имя>.md, части/сборки (уровни 2–4) — <изделие>_часть_<имя>.md,
     обёртки §12.7 — <оригинал>__ии.md и <изделие>__ии_часть_<имя>__ии.md —
@@ -252,40 +259,49 @@ def collect_cards(root: pathlib.Path) -> list[dict]:
     с блоком метаданные против плоского v9 частей/сборок/компонентов) —
     не по глубине пути, а по front matter: см. check_card, флаг «часть».
     """
+    b = Baza(root)
+    # зона → (kind, тип, шаблон); реализации — не в ZONY_PLANO (особый
+    # рекурсивный обход Baza: все _index.md любой глубины, глубина 4 —
+    # не фильтр: «доработанная ии реализация»/_index.md (глубина 3) и
+    # её части (глубина 5) — те же карточки шаблона реализации)
+    zona_meta: dict[str, tuple[str, str, str]] = {
+        rel: (kind, tip, shablon) for rel, kind, tip, shablon in ZONY_PLANO}
+    zona_meta["результаты/модели"] = ("реализация", "реализация_модели",
+                                      "шаблон_реализации_модели.md")
+
+    def metazona(p: pathlib.Path, zone: str) -> tuple[str, str, str]:
+        kind, tip, shablon = zona_meta[zone]
+        # 2026-12-17 (аудит реальности, запись владельца «нерешенные
+        # проблемы.md», issue №3375): в зоне «работа и и/изделия» два
+        # класса карточек — дельты §12.7 (файлы <оригинал>__ии.md и
+        # <изделие>__ии_часть_<имя>__ии.md — kind «обёртка») и ПОЛНЫЕ
+        # ИИ-сборки «по собственному замыслу» без предка (SkyNet-
+        # LegActuator, SkyNet-PowerBackpack, halve, tsa — перемещены
+        # из «реальные данные/изделия» — kind «изделие», шаблон
+        # изделия; части/сборки — плоский формат v9 по front matter,
+        # как в «реальные данные/изделия»). Различие — по имени файла.
+        if zone == "работа и и/изделия" and not (
+                p.name.endswith("__ии.md")
+                or re.match(r"^.+__ии_часть_.+__ии\.md$", p.name)):
+            return "изделие", tip, "шаблон_изделия.md"
+        return kind, tip, shablon
+
     cards: list[dict] = []
-
-    def add(path: pathlib.Path, kind: str, tip: str, shablon: str):
-        cards.append({"path": path, "kind": kind, "тип": tip, "шаблон": shablon})
-
-    for rel, kind, tip, shablon in ZONY_PLANO:
-        zone_dir = root / rel
-        if not zone_dir.is_dir():
+    for c in b.cards:
+        if c["zone"] not in zona_meta:
+            continue            # зона вне карт карточек (не встречается)
+        kind, tip, shablon = metazona(c["path"], c["zone"])
+        cards.append({"path": c["path"], "kind": kind, "тип": tip,
+                      "шаблон": shablon})
+    # повреждённые (Baza не смог прочитать/разобрать) не выпадают из
+    # проверки: check_card даёт детальный диагноз структуры и формата
+    for rel, _prichina in b.broken:
+        zone = "/".join(pathlib.Path(rel).parts[:2])
+        if zone not in zona_meta:
             continue
-        for p in sorted(zone_dir.glob("*.md")):
-            if p.name.startswith("_"):
-                continue
-            # 2026-12-17 (аудит реальности, запись владельца «нерешенные
-            # проблемы.md», issue №3375): в зоне «работа и и/изделия» два
-            # класса карточек — дельты §12.7 (файлы <оригинал>__ии.md и
-            # <изделие>__ии_часть_<имя>__ии.md — kind «обёртка») и ПОЛНЫЕ
-            # ИИ-сборки «по собственному замыслу» без предка (SkyNet-
-            # LegActuator, SkyNet-PowerBackpack, halve, tsa — перемещены
-            # из «реальные данные/изделия» — kind «изделие», шаблон
-            # изделия; части/сборки — плоский формат v9 по front matter,
-            # как в «реальные данные/изделия»). Различие — по имени файла.
-            if rel == "работа и и/изделия" and not (
-                    p.name.endswith("__ии.md")
-                    or re.match(r"^.+__ии_часть_.+__ии\.md$", p.name)):
-                add(p, "изделие", tip, "шаблон_изделия.md")
-                continue
-            add(p, kind, tip, shablon)
-
-    res = root / "результаты" / "модели"
-    if res.is_dir():
-        # результаты/модели/<модель>/<тип реализация>/<имя>/_index.md — глубина 4
-        for p in sorted(res.rglob("_index.md")):
-            if len(p.relative_to(res).parts) == 4:
-                add(p, "реализация", "реализация_модели", "шаблон_реализации_модели.md")
+        kind, tip, shablon = metazona(root / rel, zone)
+        cards.append({"path": root / rel, "kind": kind, "тип": tip,
+                      "шаблон": shablon})
     return cards
 
 
