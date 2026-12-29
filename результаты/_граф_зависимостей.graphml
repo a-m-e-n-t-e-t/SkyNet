@@ -18,7 +18,7 @@
     <data key="g1">30201</data>
     <data key="g2">3037</data>
     <data key="g3">2424</data>
-    <data key="g4">8770</data>
+    <data key="g4">8764</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -3543,7 +3543,7 @@
     <node id="реальные данные/изделия/lipidnye_nanochasticy_mrnk.md">
       <data key="n0">izdelie_lipidnye_nanochasticy_mrnk</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-17</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/lipidnye_nanochasticy_mrnk_часть_lipidnaya_obolochka.md">
       <data key="n0">часть_lipidnye_nanochasticy_mrnk_lipidnaya_obolochka</data>
@@ -5753,7 +5753,7 @@
     <node id="реальные данные/изделия/spinnaker_2.md">
       <data key="n0">izdelie_spinnaker_2</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/spinnaker_2_часть_korpus_bga.md">
       <data key="n0">часть_spinnaker_2_korpus_bga</data>
@@ -68318,27 +68318,27 @@
     </edge>
     <edge id="e11769" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11770" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11771" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11772" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11773" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11774" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11775" source="реальные данные/изделия/spinnaker_2.md" target="реальные данные/материалы/kovar.md">
       <data key="e0">id/stem</data>
