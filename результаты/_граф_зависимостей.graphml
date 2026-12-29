@@ -18,7 +18,7 @@
     <data key="g1">28791</data>
     <data key="g2">3036</data>
     <data key="g3">2416</data>
-    <data key="g4">6788</data>
+    <data key="g4">6786</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -573,7 +573,7 @@
     <node id="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md">
       <data key="n0">izdelie_anatomicheskiy_skelet_3b_stan</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/anatomicheskiy_skelet_3b_stan_часть_kostnaya_replica.md">
       <data key="n0">часть_anatomicheskiy_skelet_3b_stan_kostnaya_replica</data>
@@ -25078,15 +25078,15 @@
     </edge>
     <edge id="e964" source="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e965" source="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e966" source="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e967" source="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md" target="реальные данные/технологии/lite_pod_davleniem.md">
       <data key="e0">id/stem</data>
@@ -100242,7 +100242,7 @@
     </edge>
     <edge id="e19755" source="результаты/модели/i950/реальная реализация/anatomicheskiy_skelet_3b_stan/_index.md" target="реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19756" source="результаты/модели/i950/реальная реализация/anatomicheskiy_skelet_3b_stan/_index.md" target="реальные данные/материалы/9002-86-2.md">
       <data key="e0">используемый материал</data>
