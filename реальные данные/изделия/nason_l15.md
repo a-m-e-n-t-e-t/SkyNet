@@ -79,12 +79,11 @@ scaling_type: количественный
     url: 'https://nissipro.com/producto/nason-l15-series-compact-hydraulic-cylinder-1500-psi'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-24'
+  обновлено: '2026-12-29'
 полнота_состава:
-  статус: не_проверено
+  статус: проверено
   охват: материалы_и_технологии
-  причина: 'каталог Nason/Nissipro публикует материалы ключевых узлов (алюминий, сталь 1045, нитрил); частичная сверка от источника 2026-12-29 (каталог NAS_3613 Nasonptc + Machinedesign): перечень источника — толстостенные анодированные алюминиевые корпус и крышки (housings and end caps), хромированные стальные штоки 1045/1050, стальные поршни с кольцами износа и шток-скребками (rod wipers), уплотнения, закалённый крепёж — все узлы имеют носителей в 3-частной декомпозиции (корпус с крышками, шток с поршнем, уплотнения со скребками; крепёж — в составе корпуса), упущенных частей источника нет; полный BOM/teardown L15 в открытых источниках не публикуется — долг поиска; пробованные запросы: "Nason L15 hydraulic cylinder anodized aluminum body 1045 rod nitrile seal specifications", "Nason L15 Series teardown bill of materials"'
-  источник: 'https://nissipro.com/producto/nason-l15-series-compact-hydraulic-cylinder-1500-psi'
+  источник: 'https://allair.com/manufacturers/nason/nason-hydraulic-cylinders'
   проверено: '2026-12-29'
 масштабируемость:
   режим: квантуемая
@@ -111,6 +110,12 @@ scaling_type: количественный
   материалы_для_процесса:
   - материал: al_6061-t6
     роль: обрабатываемый
+- часть: часть_nason_l15_korpus_gidrotsilindra
+  технология: honing_plateau_finish
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_6061-t6
+    роль: 'хонингование зеркала расточки (All Air: the bore is honed to a mirror finish — ресурс уплотнений)'
 - часть: часть_nason_l15_shtok_s_porshnem
   технология: tokarnaya_obrabotka_chpu
   доля_использования: 1.0
@@ -170,6 +175,7 @@ graph TD
 ## Используемые технологии
 
 - `anodirovanie` — часть: korpus_gidrotsilindra
+- `honing_plateau_finish` — часть: korpus_gidrotsilindra (хонингование зеркала расточки)
 - `tokarnaya_obrabotka_chpu` — часть: shtok_s_porshnem
 - `galvanika` — часть: shtok_s_porshnem (хромовое покрытие штока)
 
@@ -203,7 +209,7 @@ graph TD
 - Nason Product Corp. — Каталог NAS_3613-Cylinder-Catalog-R5 (L15: thick-walled anodized aluminum housings and caps; rods — chrome-plated 1045; steel pistons with wear rings; частичная сверка С5 2026-12-29) — https://www.nasonptc.com/wp-content/uploads/2024/01/NAS_3613-Cylinder-Catalog-R5-WEB.pdf (проверено 2026-12-29)
 - Nason Product Corp. — L15 Series Compact Hydraulic Cylinder (steel pistons with wear rings and rod wipers; thick-walled anodized aluminum; 1045/1050 chrome-plated steel rods; частичная сверка С5 2026-12-29) — https://www.nasonptc.com/products/cylinders/hydraulic/l15-series (проверено 2026-12-29)
 - Machine Design — Customizable cylinders are small but powerful (anodized-aluminum housings and end caps, hardened fasteners, chrome-plated 1045/1050-steel rods; частичная сверка С5 2026-12-29) — https://www.machinedesign.com/mechanical-motion-systems/hydraulics/article/21832610/customizable-cylinders-are-small-but-powerful (проверено 2026-12-29)
-- Строка сверки С5 (2026-12-29): перечень источника (каталог Nason: корпус и крышки — анодированный алюминий; штоки — хромированная сталь 1045/1050; поршни стальные с кольцами износа и rod wipers; закалённый крепёж) имеет носителей в 3-частной декомпозиции — упущенных частей источника нет; полный BOM/teardown не публикуется — долг поиска.
+- Строка сверки С5 (2026-12-29, полная): перечень источника (All Air — дистрибьютор Nason, полностью открыт сессией): толстостенный анодированный алюминиевый корпус (bored; bore honed to a mirror finish), хромированные штоки 1045/1050, стальные поршни с кольцами износа и rod wipers, нитрильные уплотнения, PTFE-смазка, закалённый крепёж (Machinedesign) — все пункты имеют носителей в 3-частной декомпозиции; упущенных частей источника нет; крепёж — осознанно в составе корпуса; смазка — расходник, не материальная часть; добавлена технология хонингования расточки; полнота_состава → проверено (охват материалы_и_технологии); марки сплавов корпуса/поршня производителем не названы — класс-оценки.
 - Nason Product Corp. — Small hydraulic cylinders for heavy-duty applications (1500–3000 psi, bore от 6,35 мм) — https://www.nasonptc.com/products/cylinders/hydraulic
 - 3Dfindit — Nason L15 Series (20mm to 50mm Bore, 1500 psi) — https://www.3dfindit.com/en/cad-bim-library/manufacturer/nason/cylinders/hydraulic-cylinders-compact-hydraulics
 - Parker Hannifin — HMI/HMD Compact Series cylinders to ISO 6020/2 + DIN 24554, рабочее давление до 210 бар (закрытие строки переноса comp071 «hydraulic_cylinder_aerial»: класс компактных цилиндров ISO 6020-2 — Parker промышленный; вариативность внутри класса компактных гидроцилиндров, отдельная карточка не создаётся) — https://www.parker.com/content/dam/Parker-com/Literature/Accumulator---Cooler-Division---Europe/catalogues/cylinder/hmi/HMI_1150-9-uk.pdf (проверено 2026-12-25)
@@ -217,3 +223,7 @@ graph TD
 - [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
 - [ ] Габариты обоснованы: V ≥ ΣV(детей) × 1.15 (F15g) — габариты null по конфигурации, долг поиска.
 - [ ] Полнота состава сверена с внешним источником (веб-поиск teardown/BOM) или честно «не_проверено».
+
+<!-- AI review: 2026-12-24 — партия AB (С4-устройства переноса): карточка создана из очереди ранних репозиториев; декомпозиция 3 неделимых частей; check_cards.py: 0 ошибок -->
+
+<!-- AI review: 2026-12-29 — стадия С5 (долги сверки, очередь «Долги сверки — сверка полного перечня (teardown/BOM)», issue №3375): сверка завершена по полному перечню источника — дистрибьюторская страница All Air (открыта сессией целиком: анодированный корпус, хромированные штоки 1045/1050, стальные поршни с кольцами износа и rod wipers, нитрильные уплотнения, PTFE-смазка, bored/honed bore) сопоставлена в обе стороны с 3-частной декомпозицией; упущенных частей нет; добавлена упущенная технология источника — хонингование зеркала расточки (honing_plateau_finish); полнота_состава: не_проверено → проверено (охват материалы_и_технологии); марки сплавов корпуса/поршня не названы производителем — класс-оценки с честными пометками; check_cards.py: 0 ошибок -->
