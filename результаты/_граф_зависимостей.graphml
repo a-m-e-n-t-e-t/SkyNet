@@ -18,7 +18,7 @@
     <data key="g1">30201</data>
     <data key="g2">3037</data>
     <data key="g3">2424</data>
-    <data key="g4">8794</data>
+    <data key="g4">8770</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -4413,7 +4413,7 @@
     <node id="реальные данные/изделия/mvad.md">
       <data key="n0">izdelie_mvad</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/mvad_часть_elektromagnity_i_elektronika.md">
       <data key="n0">часть_mvad_elektromagnity_i_elektronika</data>
@@ -4798,7 +4798,7 @@
     <node id="реальные данные/изделия/osdome.md">
       <data key="n0">izdelie_osdome</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/osdome_часть_al_korpus.md">
       <data key="n0">часть_osdome_al_korpus</data>
@@ -56958,63 +56958,63 @@
     </edge>
     <edge id="e8929" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8930" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8931" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8932" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8933" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8934" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8935" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8936" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8937" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8938" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8939" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8940" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8941" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8942" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8943" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8944" source="реальные данные/изделия/mvad.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">id/stem</data>
@@ -60522,39 +60522,39 @@
     </edge>
     <edge id="e9820" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9821" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9822" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9823" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9824" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9825" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9826" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9827" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9828" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9829" source="реальные данные/изделия/osdome.md" target="реальные данные/материалы/opticheskoe_steklo.md">
       <data key="e0">id/stem</data>
