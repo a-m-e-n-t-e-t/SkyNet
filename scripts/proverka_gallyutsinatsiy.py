@@ -63,6 +63,7 @@ from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from konstanty import ZONY_PLANO  # noqa: E402 — единый источник зон
 from baza import Baza  # noqa: E402 — единый скан базы (запись 4.1)
+import dependency_map as dm  # noqa: E402 — istoriya_nadezhna: доверие git-истории (ревизия 2026-12-29)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -122,19 +123,15 @@ def _podozrenie_istorii(rows: list[dict], missing: list[dict],
     """Признаки схлопнутой git-истории (записи 2.3/3.4 «нерешенные
     проблемы.md», 2026-12-29): '' — даты надёжны; иначе причина.
 
-    В мелком клоне / истории из одного коммита дата изменения = дате HEAD
-    для всего дерева — «устаревшие проверки» ложны на 100 % базы; масса
-    карточек одной датой или очередь = вся база — тот же класс сигнала."""
-    def git(*argv: str) -> str:
-        r = subprocess.run(["git", "-C", str(ROOT), *argv],
-                           capture_output=True, text=True, timeout=60,
-                           check=False)  # PLW1510: код возврата обрабатывается вручную
-        return r.stdout.strip() if r.returncode == 0 else ""
-    if git("rev-parse", "--is-shallow-repository") == "true":
-        return ("мелкий клон — дата изменения всего дерева = дате HEAD; "
-                "git fetch --unshallow / fetch-depth: 0")
-    if git("rev-list", "--count", "HEAD") == "1":
-        return "история схлопнута в один коммит (rev-list --count HEAD = 1)"
+    Мелкий клон / один коммит — общий источник dm.istoriya_nadezhna
+    (ревизия автоматики 2026-12-29: прежде копия проверки здесь и в
+    dependency_map.daty_failov); эвристики вырожденной выборки (одна
+    дата > 90 % карточек, очередь = вся база) — локальные: в вырожденной
+    истории дата изменения = дате HEAD для всего дерева, «устаревшие
+    проверки» ложны на 100 % базы."""
+    osnovanie = dm.istoriya_nadezhna(ROOT)
+    if osnovanie:
+        return osnovanie
     dated = [r for r in rows if r["изменён"]]
     if dated:
         same = max(Counter(r["изменён"] for r in dated).values())
