@@ -115,13 +115,13 @@ scaling_type: количественный
     url: 'https://www.prnewswire.com/news-releases/heartware-international-announces-first-human-implants-of-the-mvad-system-in-ce-mark-international-clinical-trial-300115392.html'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-29'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
   источник: 'https://www.prnewswire.com/news-releases/heartware-international-announces-first-human-implants-of-the-mvad-system-in-ce-mark-international-clinical-trial-300115392.html'
-  проверено: '2026-12-24'
-  причина: полный BOM насоса в источниках не публикуется; сверка полного перечня от источника не выполнена — долг поиска (BOM); верифицированы масса 78 г, объём 22 cc, поток до 10 л/мин; состав (ротор/корпус/электроника) — от конструкции класса осевых VAD
+  проверено: '2026-12-29'
+  причина: 'сверка полного перечня от источника не выполнена: полный BOM имплантируемого насоса производителем (HeartWare/Medtronic) не публикуется — терминальное "не нашёл" с перечнем запросов (§4 п. 7–8 правил полноты); пробованные запросы: "HeartWare MVAD ventricular assist device pump construction impeller housing components", "HeartWare MVAD system 22cc pump design details", "HeartWare MVAD pump teardown BOM" (2026-12-29) + источники прежних сессий (PRNewswire 2026-12-24, PMC2676537, Fierce Biotech, MassDevice); дизайн-статья PMC4511683 (Cheung 2015) подтверждает класс конструкции: миниатюрный осевой насос со встроенной входной канюлей, ротор-крыльчатка оптимизирована (радиальная жёсткость, минимизация сдвига); состав деталей BOM (ротор/корпус/электроника) — класс-оценки, перечень производителя не раскрыт'
 технологии_частей:
 - часть: часть_mvad_osovoi_rotor_impeller
   технология: lite_pod_davleniem
@@ -216,6 +216,8 @@ graph TD
 - Slaughter MS. 2009 — HeartWare Miniature Axial-Flow VAD, до 10 L/min (PMC2676537) — https://pmc.ncbi.nlm.nih.gov/articles/PMC2676537
 - Fierce Biotech — HeartWare to commence CE mark trial of the world's smallest blood pump (78 г, <½ HVAD) — https://www.fiercebiotech.com/medical-devices/heartware-to-commence-ce-mark-trial-world-s-smallest-blood-pump
 - MassDevice — HeartWare looks to get MVAD program back on track — https://www.massdevice.com/heartware-looks-to-get-mvad-program-back-on-track-next-month
+- Cheung A. et al., 2015 — Design Concepts and Preclinical Results of a Miniaturized HeartWare pump (PMC4511683): осевой поток, встроенная входная канюля, оптимизация крыльчатки — https://pmc.ncbi.nlm.nih.gov/articles/PMC4511683 (проверено 2026-12-29)
+- BioSpace — HeartWare Announces First Human Implants Of The MVAD System (78 г, 22 cc, steerable sewing ring) — https://www.biospace.com/heartware-announces-first-human-implants-of-the-mvad-system-in-ce-mark-international-clinical-trial (проверено 2026-12-29)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)

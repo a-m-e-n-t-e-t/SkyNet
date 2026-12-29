@@ -93,13 +93,13 @@ scaling_type: количественный
     url: 'https://digiflec.com/wp-content/uploads/2023/08/Datasheet-Ouster-OSDome-rev70-v3po-dome-1.pdf'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-29'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
   источник: 'https://digiflec.com/wp-content/uploads/2023/08/Datasheet-Ouster-OSDome-rev70-v3po-dome-1.pdf'
-  проверено: '2026-12-24'
-  причина: полный BOM в даташите не публикуется; сверка полного перечня от источника не выполнена — долг поиска (BOM); состав (купол-L3-корпус) — от продуктовых страниц Ouster и ревизии REV7; доли — оценка
+  проверено: '2026-12-29'
+  причина: 'сверка полного перечня от источника не выполнена: открытый полный BOM лидара производителем (Ouster) не публикуется — терминальное "не нашёл" с перечнем запросов (§4 п. 7–8 правил полноты); пробованные запросы: "Ouster OSDome lidar teardown internal components construction", "TechInsights teardown Ouster OS1-64 lidar sensor" (2026-12-29) + прежние (датащит REV7 digiflec, продуктовые страницы Ouster); teardown серии Ouster OS1 выполнен TechInsights (обзор electronics360 — без открытого полного перечня; полный отчёт платный, открытого BOM OSDome не даёт); конструктив OSDome подтверждён hardware manual rev7 (data.ouster.io: семейство OSDome-32/64/128, интерфейсная коробка с винтовым креплением); состав (купол-L3-корпус) — класс-оценки, доли — оценка'
 технологии_частей:
 - часть: часть_osdome_opticheskii_kupol
   технология: fotolitografiya_mikrooptiki
@@ -188,6 +188,8 @@ graph TD
 - Ouster — OSDome hemispherical lidar sensor (180° Vertical FoV, 20 m @ 10%, 250 m max, 10.4M pts/s, IP69K, L3) — https://ouster.com/products/hardware/osdome-lidar-sensor
 - Ouster датащит REV7 v3.0 (digiflec): Ø87 мм × 85,27 мм (без baseplate), 530 г — https://digiflec.com/wp-content/uploads/2023/08/Datasheet-Ouster-OSDome-rev70-v3po-dome-1.pdf
 - Ouster blog — OSDome: A Brand-new field of view (полусферическое окно-купол, L3,128 каналов) — https://ouster.com/insights/blog/a-brand-new-field-of-view
+- Ouster — OSDome Hardware User Manual rev7 (семейство OSDome-32/64/128, интерфейсная коробка с винтовым креплением) — https://data.ouster.io/downloads/hardware-user-manual/hardware-user-manual-rev7-osdome.pdf (проверено 2026-12-29)
+- Electronics360 — TechInsights teardown Ouster OS1-64 lidar sensor (teardown серии Ouster существует; полный отчёт TechInsights платный, открытого BOM не даёт) — https://electronics360.globalspec.com/article/17802/techinsights-teardown-ouster-os1-64-lidar-sensor (проверено 2026-12-29)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
