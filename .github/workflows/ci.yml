@@ -160,7 +160,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек: списки уже пересозданы); PR — merge-ref
@@ -179,7 +179,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек: списки уже пересозданы); PR — merge-ref
@@ -203,7 +203,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек: списки уже пересозданы); PR — merge-ref
@@ -228,7 +228,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек: списки уже пересозданы); PR — merge-ref
@@ -253,7 +253,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек: списки уже пересозданы); PR — merge-ref
@@ -286,7 +286,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           # workflow_run и пуш main — голова main (после авто-коммитов
           # конвейера карточек); PR — merge-ref события (как прежде)
@@ -304,7 +304,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
       - name: ruff (F401/PLW1510/B023 — конфиг ruff.toml)

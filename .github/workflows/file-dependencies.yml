@@ -267,7 +267,7 @@ jobs:
         # workflow_run считает после-исправленное состояние (обычный
         # checkout события взял бы SHA ДО исправлений конвейера);
         # диф-режиму ref не важен — BEFORE/SHA берутся из события
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0 — пиннинг по SHA (supply chain, П7); подъём v4.2.2→v4.4.0 2026-12-29: security-backport (credential/pwn-защита, 2026-06/07) — эталон .github/README.md
         with:
           fetch-depth: 0
           ref: main
