@@ -158,8 +158,8 @@ scaling_type: количественный
 
 полнота_состава:
   статус: не_проверено
-  причина: 'официальный сайт HamiltonJet (Why Waterjets) подтверждает импеллер (согласование), JT-сопло (no deadband), реверс-ковш split duct (Zero Speed/power-braking), впуск заподлицо, fewer moving parts, +25 % тяги 0–20 узлов, серии LTX-…-HT; статор и вал в источнике прямо не названы — класс-оценки с пометкой; материалы (бронза CuSn/нерж. сталь) серийами не названы — класс-оценки; массы/габариты по сериям не раскрыты — долг поиска; пробованные запросы: "HamiltonJet waterjet impeller stator nozzle steering bucket components bronze"'
-  проверено: '2026-12-23'
+  причина: 'официальный сайт HamiltonJet (Why Waterjets) подтверждает импеллер (согласование), JT-сопло (no deadband), реверс-ковш split duct (Zero Speed/power-braking), впуск заподлицо, fewer moving parts, +25 % тяги 0–20 узлов, серии LTX-…-HT; повторная сверка 2026-12-29 (брошюра HJ Series 2014): «all HamiltonJet waterjets are manufactured using high quality materials to ensure the best mix of durability, weight, corrosion resistance and cost» — марки материалов производителем не названы; статор и вал в источниках прямо не названы — класс-оценки с пометкой; материалы (бронза CuSn/нерж. сталь) — класс-оценки; массы/габариты по сериям не раскрыты — долг поиска; пробованные запросы: "HamiltonJet waterjet impeller stator nozzle steering bucket components bronze", "HamiltonJet waterjet impeller stainless steel bronze stator duct materials corrosion"'
+  проверено: '2026-12-29'
 
 ---
 
@@ -216,7 +216,8 @@ scaling_type: количественный
 ## Источники
 
 - HamiltonJet — Why Waterjets (импеллер/JT-сопло/split duct ковш/впуск; кавитационная стойкость; серии): https://www.hamiltonjet.com/why-waterjets (проверено 2026-12-23)
-- HamiltonJet — HJ Series brochure 2014 (JT steering nozzle в сериях HJ; сниппет): https://www.hamiltonjet.com/assets/main/hj-series-brochure-eng-2014.pdf (проверено 2026-12-23 — сниппет)
+- HamiltonJet — HJ Series brochure 2014 (JT steering nozzle в сериях HJ; «manufactured using high quality materials… durability, weight, corrosion resistance and cost» — марки не названы; частичная сверка С5 2026-12-29): https://www.hamiltonjet.com/assets/main/hj-series-brochure-eng-2014.pdf (проверено 2026-12-29)
+- Строка сверки С5 (2026-12-29): перечень источника (импеллер/JT-сопло/реверс-ковш/впуск заподлицо) имеет носителей в 5-частной декомпозиции — упущенных частей источника нет; марки материалов и массы производителем не публикуются — долг поиска.
 - Данные заглушки карточки (CWF Hamilton & Co; конкуренция с Castoldi; рабочие/быстрые суда) — сохранены.
 - Материалы — класс-оценки (CuSn-бронза/нерж. сталь). Долг поиска: массы/габариты по сериям, материалы импеллера, число лопастей.
 

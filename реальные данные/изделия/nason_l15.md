@@ -83,9 +83,9 @@ scaling_type: количественный
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
-  причина: 'каталог Nason/Nissipro публикует материалы ключевых узлов (алюминий, сталь 1045, нитрил), полный перечень BOM/teardown L15 в открытых источниках не найден; долг поиска'
+  причина: 'каталог Nason/Nissipro публикует материалы ключевых узлов (алюминий, сталь 1045, нитрил); частичная сверка от источника 2026-12-29 (каталог NAS_3613 Nasonptc + Machinedesign): перечень источника — толстостенные анодированные алюминиевые корпус и крышки (housings and end caps), хромированные стальные штоки 1045/1050, стальные поршни с кольцами износа и шток-скребками (rod wipers), уплотнения, закалённый крепёж — все узлы имеют носителей в 3-частной декомпозиции (корпус с крышками, шток с поршнем, уплотнения со скребками; крепёж — в составе корпуса), упущенных частей источника нет; полный BOM/teardown L15 в открытых источниках не публикуется — долг поиска; пробованные запросы: "Nason L15 hydraulic cylinder anodized aluminum body 1045 rod nitrile seal specifications", "Nason L15 Series teardown bill of materials"'
   источник: 'https://nissipro.com/producto/nason-l15-series-compact-hydraulic-cylinder-1500-psi'
-  проверено: '2026-12-24'
+  проверено: '2026-12-29'
 масштабируемость:
   режим: квантуемая
   параметры:
@@ -200,6 +200,10 @@ graph TD
 ## Источники
 
 - Nissipro (дистрибьютор Nason) — Nason L15 Series Compact Hydraulic Cylinder (1500 PSI): давление, типоряд bore 20–50 мм, материалы корпуса/штока/уплотнений — https://nissipro.com/producto/nason-l15-series-compact-hydraulic-cylinder-1500-psi
+- Nason Product Corp. — Каталог NAS_3613-Cylinder-Catalog-R5 (L15: thick-walled anodized aluminum housings and caps; rods — chrome-plated 1045; steel pistons with wear rings; частичная сверка С5 2026-12-29) — https://www.nasonptc.com/wp-content/uploads/2024/01/NAS_3613-Cylinder-Catalog-R5-WEB.pdf (проверено 2026-12-29)
+- Nason Product Corp. — L15 Series Compact Hydraulic Cylinder (steel pistons with wear rings and rod wipers; thick-walled anodized aluminum; 1045/1050 chrome-plated steel rods; частичная сверка С5 2026-12-29) — https://www.nasonptc.com/products/cylinders/hydraulic/l15-series (проверено 2026-12-29)
+- Machine Design — Customizable cylinders are small but powerful (anodized-aluminum housings and end caps, hardened fasteners, chrome-plated 1045/1050-steel rods; частичная сверка С5 2026-12-29) — https://www.machinedesign.com/mechanical-motion-systems/hydraulics/article/21832610/customizable-cylinders-are-small-but-powerful (проверено 2026-12-29)
+- Строка сверки С5 (2026-12-29): перечень источника (каталог Nason: корпус и крышки — анодированный алюминий; штоки — хромированная сталь 1045/1050; поршни стальные с кольцами износа и rod wipers; закалённый крепёж) имеет носителей в 3-частной декомпозиции — упущенных частей источника нет; полный BOM/teardown не публикуется — долг поиска.
 - Nason Product Corp. — Small hydraulic cylinders for heavy-duty applications (1500–3000 psi, bore от 6,35 мм) — https://www.nasonptc.com/products/cylinders/hydraulic
 - 3Dfindit — Nason L15 Series (20mm to 50mm Bore, 1500 psi) — https://www.3dfindit.com/en/cad-bim-library/manufacturer/nason/cylinders/hydraulic-cylinders-compact-hydraulics
 - Parker Hannifin — HMI/HMD Compact Series cylinders to ISO 6020/2 + DIN 24554, рабочее давление до 210 бар (закрытие строки переноса comp071 «hydraulic_cylinder_aerial»: класс компактных цилиндров ISO 6020-2 — Parker промышленный; вариативность внутри класса компактных гидроцилиндров, отдельная карточка не создаётся) — https://www.parker.com/content/dam/Parker-com/Literature/Accumulator---Cooler-Division---Europe/catalogues/cylinder/hmi/HMI_1150-9-uk.pdf (проверено 2026-12-25)

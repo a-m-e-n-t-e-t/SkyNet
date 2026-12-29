@@ -137,8 +137,8 @@ scaling_type: количественный
 
 полнота_состава:
   статус: не_проверено
-  причина: 'страницы/брошюры Stäubli (403 на прямое извлечение; данные сниппетов и карточки-заглушки) подтверждают функции (автоматическое разъединение, immediate shut-off, reusable), но полный состав материалов (марки стали, эластомер уплотнений, тип замка) производителем в источниках сессии не раскрыт — частичная сверка (нерж. сталь — класс Stäubli; уплотнения — класс фторкаучука, долг поиска); пробованные запросы: "Staubli BRW breakaway construction ball valve spring", "BRW 02 08 break-away coupling"'
-  проверено: '2026-12-23'
+  причина: 'страницы/брошюры Stäubli (403 на прямое извлечение; данные сниппетов и карточки-заглушки) подтверждают функции (автоматическое разъединение, immediate shut-off, reusable) и корпус из нержавеющей стали («Stainless steel breakaway couplings» — официальные страницы marine/demanding environments, сверка 2026-12-29); полный состав материалов (марка стали, эластомер уплотнений, тип замка) производителем не раскрыт — частичная сверка (нерж. сталь корпуса — подтверждено классом Stäubli; уплотнения — класс фторкаучука, долг поиска); пробованные запросы: "Staubli BRW breakaway construction ball valve spring", "BRW 02 08 break-away coupling", "Staubli breakaway coupling stainless steel body FKM seal ball valve spring construction"'
+  проверено: '2026-12-29'
 
 ---
 
@@ -194,6 +194,8 @@ scaling_type: количественный
 - Stäubli — BRW in-line breakaway (CNG; автоматическое разъединение под давлением и без; reusable): https://www.staubli.com/us/en/fluid-connectors/products/quick-and-dry-disconnect-couplings/fuels/compressed-natural-gas/brw-in-line-breakaway.html (проверено 2026-12-23 — данные сниппета)
 - Stäubli — BRW 02 & 08 break-away coupling (immediate disconnection and automatic shut-off if the supply hose is pulled): https://www.staubli.com/content/dam/fcs/brochures/products/brw-02-and-08/brw02-08-ngv-natural-gas-break-away-staubli-en.pdf (проверено 2026-12-23 — данные сниппета)
 - Stäubli — Safety breakaway couplings (защита оборудования/операторов, предотвращение разливов): https://www.staubli.com/global/en/fluid-connectors/products/safety-breakaway-couplings.html (проверено 2026-12-23)
+- Stäubli — Safety breakaway couplings for demanding environments («Stainless steel breakaway couplings» — корпус нержавеющая сталь; частичная сверка С5 2026-12-29): https://www.staubli.com/us/en/fluid-connectors/products/safety-breakaway-couplings.html (проверено 2026-12-29)
+- Строка сверки С5 (2026-12-29): перечень источника — корпус из нержавеющей стали (официальные страницы Stäubli) имеет носителя в части korpusa; марки стали/эластомер/тип замка не раскрыты — долг поиска; полный BOM/teardown не публикуется.
 - Stäubli — BRW range (радиально-стойкие breakaway, высокие расходы): https://www.staubli.com/content/dam/fcs/brochures/products/brw/brw-range-safety-break-away-couplings-staubli-en.pdf (проверено 2026-12-23 — данные сниппета)
 - Доли массы — класс-оценка (нерж. корпуса доминируют); массы частей — доли. Долг поиска: массы, пороги тяги по линейке, эластомер уплотнений, тип замка.
 
