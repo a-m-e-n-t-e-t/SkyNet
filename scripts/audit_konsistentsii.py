@@ -38,6 +38,11 @@
      и воркфлоу (точные) — против факта скана baza.Baza (канонический
      счётчик трекеров — «Карточек: N» дайджеста). Расхождение — красный
      прогон: число навигации устарело — обновить.
+  H. CAS-словарь миграции scripts/cas_mapping_1.json ↔ база (запись 4.8):
+     схема списка, формат cas N-N-N, каждый cas живёт в поле cas базы
+     (исторический слепок: стемы целей могут не существовать после
+     переименований — сверка по значению, не по имени), записи без cas
+     несут reason.
   G. Расписание ночного прогона — ОДИНАКОВЫЙ cron в ediny-treker.yml и
      file-dependencies.yml (запись 4.6 «проблемы/нерешенные проблемы.md»,
      2026-12-29): замысел — синхронный ночной прогон трекера и взаимосвязей
@@ -267,11 +272,62 @@ def _shag_g() -> list[str]:
 _FAKT_NAVIGATSII: dict[str, int] | None = None
 
 
+def _shag_h() -> list[str]:
+    """H. CAS-словарь миграции (запись 4.8 «проблемы/нерешенные
+    проблемы.md», 2026-12-29): scripts/cas_mapping_1.json — исторический
+    слепок миграции (стемы ДО переименований/слияний — 32 из 60 целей
+    уже не существуют; «хранится как источник данных» — scripts/README).
+    Согласованность С БАЗОЙ, а не со старыми именами: (1) схема — список
+    записей с ключом stem; (2) каждый cas — формат N-N-N; (3) каждый cas
+    ЖИВЁТ в поле cas ≥ 1 карточки базы (значение внесено — не потеряно
+    при переименованиях); (4) запись без cas несёт reason (терминальное
+    обоснование — смеси/сплавы/торговые марки)."""
+    put = KOREN / "scripts" / "cas_mapping_1.json"
+    if not put.is_file():
+        return ["H. scripts/cas_mapping_1.json не найден — схема данных "
+                "миграции утрачена (запись 4.8)"]
+    problemy: list[str] = []
+    import json as _json  # noqa: PLC0415 — только этому шагу нужен
+    try:
+        d = _json.loads(put.read_text(encoding="utf-8"))
+    except (ValueError, OSError) as e:
+        return [f"H. cas_mapping_1.json не читается/не JSON: {e} (запись 4.8)"]
+    if not isinstance(d, list) or not d \
+            or not all(isinstance(z, dict) and z.get("stem") for z in d):
+        return ["H. cas_mapping_1.json: ожидается список записей с ключом "
+                "stem (запись 4.8)"]
+    import baza as baza_mod  # noqa: PLC0415 — один скан (кэш модуля)
+    import re as _re  # noqa: PLC0415
+    b = baza_mod.Baza(KOREN)
+    casy_bazy: set[str] = set()
+    for c in b.cards:
+        cas = str((c["fm"] or {}).get("cas") or "").strip()
+        if cas and cas != "None":
+            casy_bazy.add(cas)
+    for z in d:
+        stem = str(z.get("stem"))
+        cas = str(z.get("cas") or "").strip()
+        if cas:
+            if not _re.fullmatch(r"\d{2,7}-\d{2}-\d", cas):
+                problemy.append(f"H. cas_mapping_1.json: {stem}: cas "
+                                f"«{cas}» не формата N-N-N (запись 4.8)")
+            elif cas not in casy_bazy:
+                problemy.append(
+                    f"H. cas_mapping_1.json: {stem}: cas «{cas}» не живёт "
+                    "в поле cas ни одной карточки — значение миграции "
+                    "потеряно при переименованиях/слияниях (запись 4.8)")
+        elif not z.get("reason"):
+            problemy.append(f"H. cas_mapping_1.json: {stem}: нет ни cas, "
+                            "ни reason (терминальное обоснование) — "
+                            "запись 4.8")
+    return problemy
+
+
 def main() -> int:
     print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
     for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f,
-                 _shag_g):
+                 _shag_g, _shag_h):
         problemy.extend(shag())
     # факт скана — всегда в выводе (запись 4.3 «нерешенные проблемы.md»,
     # 2026-12-29: ручная сверка чисел AGENTS.md без красного прогона;
