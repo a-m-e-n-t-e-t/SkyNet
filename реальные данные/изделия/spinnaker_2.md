@@ -79,13 +79,13 @@ scaling_type: количественный
     url: 'https://open-neuromorphic.org/neuromorphic-computing/hardware'
     дата: '2026-12-24'
   создано: '2026-12-24'
-  обновлено: '2026-12-26'
+  обновлено: '2026-12-29'
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
   источник: 'https://open-neuromorphic.org/neuromorphic-computing/hardware'
-  проверено: '2026-12-24'
-  причина: BOM чипа в открытых источниках не публикуется; сверка полного перечня от источника не выполнена — долг поиска (BOM); верифицирована архитектура (152 ядра ARM Cortex-M4F); состав кристалл+корпус — от конструкции класса чипов
+  проверено: '2026-12-29'
+  причина: 'BOM чипа (пакет/подложка/кристалл/выводы) в открытых источниках не публикуется — исследовательская платформа SpiNNcloud; сверка полного перечня от источника не выполнена и терминально невозможна из открытых источников — терминальное «не нашёл» с перечнем запросов (§4 п. 7–8 правил полноты): "SpiNNaker 2 chip teardown BOM package 152 cores SpiNNcloud datasheet" (2026-12-29, раунд 54) — найдены только архитектурные описания, не перечни частей; архитектура верифицирована свежими источниками (arXiv 2607.24396: 152 PE ARM Cortex-M4F + ускорители и маршрутизация SpiNNaker; spinnaker2.gitlab.io: 153 ядра, 19 МБ on-chip SRAM, 2 ГБ DRAM); состав кристалл+корпус — от конструкции класса чипов (класс-оценки)'
 технологии_частей:
 - часть: часть_spinnaker_2_kristall_152_iadra
   технология: fotolitografiya
@@ -164,6 +164,9 @@ graph TD
 - Wagenbach J. 2026 — Neuromorphic Hardware Landscape: SpiNNaker 2, 152 ARM Cortex-M4F per chip — https://www.joshwagenbach.com/blog/neuromorphic-hardware-landscape-2026
 - van Albada SJ. 2018 — Performance Comparison of the Digital Neuromorphic Hardware SpiNNaker... (PMC5974216) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5974216
 - QuantaraCore — Neuromorphic Computing and AI Guide 2026 (SpiNNaker 2 via SpiNNcloud) — https://quantaracore.in/neuromorphic-computing
+- The SpiNNaker2 chip: a many-core platform for flexible and efficient real-time agentic AI (arXiv 2607.24396, 2026) — 152 PE ARM Cortex-M4F + ускорители, маршрутизация SpiNNaker (проверено 2026-12-29, раунд 54): https://arxiv.org/html/2607.24396v1
+- SpiNNaker2 Developer Portal — чип 153 ARM-ядра, 19 МБ on-chip SRAM, 2 ГБ DRAM, ML/нейроморфные ускорители (проверено 2026-12-29): https://spinnaker2.gitlab.io
+- Строка сверки С5 (2026-12-29, раунд 54 — терминальное закрытие долга сверки, §4 п. 7–8 правил полноты): BOM чипа не публикуется — терминальное «не нашёл» с перечнем запросов (в полнота_состава); архитектура (152 PE ARM M4F, SRAM/DRAM, ускорители) верифицирована arXiv 2607.24396 и порталом разработчика; перечень частей источника не существует — класс-оценки (кристалл+корпус).
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
