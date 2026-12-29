@@ -18,7 +18,7 @@
     <data key="g1">28754</data>
     <data key="g2">3036</data>
     <data key="g3">2413</data>
-    <data key="g4">4512</data>
+    <data key="g4">4752</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7638,7 +7638,7 @@
     <node id="реальные данные/материалы/63148-62-9.md">
       <data key="n0">material_63148-62-9</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-07</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/63394-02-5.md">
       <data key="n0">material_63394-02-5</data>
@@ -8193,7 +8193,7 @@
     <node id="реальные данные/материалы/bt_resin.md">
       <data key="n0">material_bt_resin</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/c7025.md">
       <data key="n0">material_c7025</data>
@@ -8568,7 +8568,7 @@
     <node id="реальные данные/материалы/inconel_625.md">
       <data key="n0">material_inconel_625</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/inconel_718.md">
       <data key="n0">material_inconel_718</data>
@@ -8608,7 +8608,7 @@
     <node id="реальные данные/материалы/ionogel.md">
       <data key="n0">material_ionogel</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-13</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/ito.md">
       <data key="n0">material_ito</data>
@@ -8658,7 +8658,7 @@
     <node id="реальные данные/материалы/latun_c36000.md">
       <data key="n0">material_latun_c36000</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-16</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/latun_cw724r.md">
       <data key="n0">material_latun_cw724r</data>
@@ -8833,7 +8833,7 @@
     <node id="реальные данные/материалы/ndfeb.md">
       <data key="n0">material_ndfeb</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/neilonovaya_nit.md">
       <data key="n0">material_neilonovaya_nit</data>
@@ -9118,7 +9118,7 @@
     <node id="реальные данные/материалы/pu-238.md">
       <data key="n0">material_pu-238</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/q235b.md">
       <data key="n0">material_q235b</data>
@@ -9183,7 +9183,7 @@
     <node id="реальные данные/материалы/sct.md">
       <data key="n0">material_sct</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="n0">material_sic_b4c_nanostrukturirovannyi_gibrid</data>
@@ -21267,11 +21267,11 @@
     </edge>
     <edge id="e15" source="работа и и/изделия/SkyNet-LegActuator.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16" source="работа и и/изделия/SkyNet-LegActuator.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17" source="работа и и/изделия/SkyNet-LegActuator.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">id/stem</data>
@@ -22483,11 +22483,11 @@
     </edge>
     <edge id="e319" source="работа и и/изделия/tsa.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e320" source="работа и и/изделия/tsa.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e321" source="работа и и/изделия/tsa.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">id/stem</data>
@@ -22787,15 +22787,15 @@
     </edge>
     <edge id="e395" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/sct.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e396" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/sct.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e397" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/sct.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e398" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
@@ -25647,11 +25647,11 @@
     </edge>
     <edge id="e1110" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1111" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1112" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">id/stem</data>
@@ -25667,11 +25667,11 @@
     </edge>
     <edge id="e1115" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1116" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1117" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/smco.md">
       <data key="e0">id/stem</data>
@@ -26435,11 +26435,11 @@
     </edge>
     <edge id="e1307" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1308" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1309" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
@@ -27223,11 +27223,11 @@
     </edge>
     <edge id="e1504" source="реальные данные/изделия/boston_dynamics_atlas.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1505" source="реальные данные/изделия/boston_dynamics_atlas.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1506" source="реальные данные/изделия/boston_dynamics_atlas.md" target="реальные данные/материалы/nmc_graphite.md">
       <data key="e0">id/stem</data>
@@ -31571,15 +31571,15 @@
     </edge>
     <edge id="e2591" source="реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2592" source="реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2593" source="реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2594" source="реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">id/stem</data>
@@ -31791,15 +31791,15 @@
     </edge>
     <edge id="e2646" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2647" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2648" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2649" source="реальные данные/изделия/dvs.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -32811,11 +32811,11 @@
     </edge>
     <edge id="e2901" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2902" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2903" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">id/stem</data>
@@ -34307,11 +34307,11 @@
     </edge>
     <edge id="e3275" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3276" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3277" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -34327,15 +34327,15 @@
     </edge>
     <edge id="e3280" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3281" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3282" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3283" source="реальные данные/изделия/event_cameras.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -37379,15 +37379,15 @@
     </edge>
     <edge id="e4043" source="реальные данные/изделия/g-2000.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4044" source="реальные данные/изделия/g-2000.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4045" source="реальные данные/изделия/g-2000.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4046" source="реальные данные/изделия/g-2000.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">id/stem</data>
@@ -40327,15 +40327,15 @@
     </edge>
     <edge id="e4780" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4781" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4782" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4783" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
@@ -40351,15 +40351,15 @@
     </edge>
     <edge id="e4786" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4787" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4788" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4789" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">id/stem</data>
@@ -40563,15 +40563,15 @@
     </edge>
     <edge id="e4839" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4840" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4841" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4842" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
@@ -41019,11 +41019,11 @@
     </edge>
     <edge id="e4953" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4954" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4955" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">id/stem</data>
@@ -44475,11 +44475,11 @@
     </edge>
     <edge id="e5817" source="реальные данные/изделия/kaskadnyi_stirling-kriokuler.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5818" source="реальные данные/изделия/kaskadnyi_stirling-kriokuler.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5819" source="реальные данные/изделия/kaskadnyi_stirling-kriokuler.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">id/stem</data>
@@ -52395,11 +52395,11 @@
     </edge>
     <edge id="e7797" source="реальные данные/изделия/maxon_dcx_32l.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7798" source="реальные данные/изделия/maxon_dcx_32l.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7799" source="реальные данные/изделия/maxon_dcx_32l.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
@@ -54851,15 +54851,15 @@
     </edge>
     <edge id="e8411" source="реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8412" source="реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8413" source="реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8414" source="реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">id/stem</data>
@@ -55163,15 +55163,15 @@
     </edge>
     <edge id="e8489" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8490" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8491" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8492" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/pbsnte_te2003.md">
       <data key="e0">md-ссылка</data>
@@ -56019,15 +56019,15 @@
     </edge>
     <edge id="e8703" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8704" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8705" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8706" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -56719,15 +56719,15 @@
     </edge>
     <edge id="e8878" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8879" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8880" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8881" source="реальные данные/изделия/mvad.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
@@ -57443,11 +57443,11 @@
     </edge>
     <edge id="e9059" source="реальные данные/изделия/mwir_nbn_640.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9060" source="реальные данные/изделия/mwir_nbn_640.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9061" source="реальные данные/изделия/mwir_nbn_640.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">id/stem</data>
@@ -61143,15 +61143,15 @@
     </edge>
     <edge id="e9984" source="реальные данные/изделия/perenosnoi_toplivnyi_bak.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9985" source="реальные данные/изделия/perenosnoi_toplivnyi_bak.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9986" source="реальные данные/изделия/perenosnoi_toplivnyi_bak.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9987" source="реальные данные/изделия/perenosnoi_toplivnyi_bak.md" target="реальные данные/технологии/ekstruziya_polimernyh_trubok.md">
       <data key="e0">id/stem</data>
@@ -69607,15 +69607,15 @@
     </edge>
     <edge id="e12100" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12101" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12102" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12103" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/pb_sb_alloy.md">
       <data key="e0">id/stem</data>
@@ -72643,11 +72643,11 @@
     </edge>
     <edge id="e12859" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12860" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12861" source="реальные данные/изделия/tverdotelnyi_mmwave_radar.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">id/stem</data>
@@ -78051,7 +78051,7 @@
     </edge>
     <edge id="e14211" source="реальные данные/материалы/14596-10-2.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14212" source="реальные данные/материалы/14596-10-2.md" target="реальные данные/материалы/sr-90.md">
       <data key="e0">альтернатива</data>
@@ -78495,11 +78495,11 @@
     </edge>
     <edge id="e14322" source="реальные данные/материалы/63148-62-9.md" target="реальные данные/материалы/9009-54-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14323" source="реальные данные/материалы/63148-62-9.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14324" source="реальные данные/материалы/63148-62-9.md" target="реальные данные/стандарты/ASTM D2240.md">
       <data key="e0">стандарт</data>
@@ -79847,7 +79847,7 @@
     </edge>
     <edge id="e14660" source="реальные данные/материалы/ac-227.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14661" source="реальные данные/материалы/acetonitrile_teabf4.md" target="реальные данные/материалы/143314-16-3.md">
       <data key="e0">альтернатива</data>
@@ -80187,11 +80187,11 @@
     </edge>
     <edge id="e14745" source="реальные данные/материалы/alnico.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14746" source="реальные данные/материалы/alnico.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14747" source="реальные данные/материалы/alnico.md" target="реальные данные/материалы/smco.md">
       <data key="e0">md-ссылка</data>
@@ -80215,7 +80215,7 @@
     </edge>
     <edge id="e14752" source="реальные данные/материалы/am241_oxide.md" target="реальные данные/материалы/pu-238.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14753" source="реальные данные/материалы/am241_oxide.md" target="реальные данные/материалы/sr-90.md">
       <data key="e0">альтернатива</data>
@@ -80395,7 +80395,7 @@
     </edge>
     <edge id="e14797" source="реальные данные/материалы/bronze_cusn.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14798" source="реальные данные/материалы/bs4360_43b.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
@@ -80515,11 +80515,11 @@
     </edge>
     <edge id="e14827" source="реальные данные/материалы/bt_resin.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14828" source="реальные данные/материалы/bt_resin.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14829" source="реальные данные/материалы/bt_resin.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">альтернатива</data>
@@ -80555,7 +80555,7 @@
     </edge>
     <edge id="e14837" source="реальные данные/материалы/c7025.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14838" source="реальные данные/материалы/c_4.md" target="реальные данные/изделия/m112_podryvnoi_zaryad.md">
       <data key="e0">md-ссылка</data>
@@ -81635,7 +81635,7 @@
     </edge>
     <edge id="e15107" source="реальные данные/материалы/inconel_718.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15108" source="реальные данные/материалы/inconel_718.md" target="реальные данные/стандарты/AMS 5596.md">
       <data key="e0">стандарт</data>
@@ -81839,11 +81839,11 @@
     </edge>
     <edge id="e15158" source="реальные данные/материалы/latun_c36000.md" target="реальные данные/материалы/bronze_cusn.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15159" source="реальные данные/материалы/latun_c36000.md" target="реальные данные/материалы/latun_cw724r.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15160" source="реальные данные/материалы/latun_c36000.md" target="реальные данные/стандарты/ASTM B16.md">
       <data key="e0">стандарт</data>
@@ -81867,7 +81867,7 @@
     </edge>
     <edge id="e15165" source="реальные данные/материалы/latun_cw724r.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15166" source="реальные данные/материалы/latun_cw724r.md" target="реальные данные/стандарты/EN 12164.md">
       <data key="e0">стандарт</data>
@@ -82011,7 +82011,7 @@
     </edge>
     <edge id="e15201" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15202" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/материалы/srfe12o19.md">
       <data key="e0">альтернатива</data>
@@ -82315,7 +82315,7 @@
     </edge>
     <edge id="e15277" source="реальные данные/материалы/ndfeb.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15278" source="реальные данные/материалы/ndfeb.md" target="реальные данные/материалы/sm2fe17n3.md">
       <data key="e0">альтернатива</data>
@@ -83143,23 +83143,23 @@
     </edge>
     <edge id="e15484" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/12059-95-9.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15485" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/12059-95-9.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15486" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/14596-10-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15487" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/14596-10-2.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15488" source="реальные данные/материалы/pu-238.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15489" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
@@ -83555,7 +83555,7 @@
     </edge>
     <edge id="e15587" source="реальные данные/материалы/smco.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15588" source="реальные данные/материалы/smco.md" target="реальные данные/стандарты/IEC 60068.md">
       <data key="e0">стандарт</data>
@@ -85235,7 +85235,7 @@
     </edge>
     <edge id="e16007" source="реальные данные/стандарты/ASTM D2240.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16008" source="реальные данные/стандарты/ASTM D2240.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">md-ссылка</data>
@@ -85299,7 +85299,7 @@
     </edge>
     <edge id="e16023" source="реальные данные/стандарты/ASTM D412.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16024" source="реальные данные/стандарты/ASTM D412.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">md-ссылка</data>
@@ -85435,7 +85435,7 @@
     </edge>
     <edge id="e16057" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16058" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">md-ссылка</data>
@@ -87299,7 +87299,7 @@
     </edge>
     <edge id="e16523" source="реальные данные/стандарты/IEC 61076-2-101.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16524" source="реальные данные/стандарты/IEC 61215.md" target="реальные данные/изделия/perovskite_tandem.md">
       <data key="e0">md-ссылка</data>
@@ -91259,7 +91259,7 @@
     </edge>
     <edge id="e17513" source="результаты/модели/aerostat_bomber/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17514" source="результаты/модели/aerostat_bomber/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -92123,7 +92123,7 @@
     </edge>
     <edge id="e17729" source="результаты/модели/cameron_phillips/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17730" source="результаты/модели/cameron_phillips/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -92167,7 +92167,7 @@
     </edge>
     <edge id="e17740" source="результаты/модели/cameron_phillips/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17741" source="результаты/модели/cameron_phillips/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -93079,7 +93079,7 @@
     </edge>
     <edge id="e17968" source="результаты/модели/harvester/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17969" source="результаты/модели/harvester/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -93087,7 +93087,7 @@
     </edge>
     <edge id="e17970" source="результаты/модели/harvester/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17971" source="результаты/модели/harvester/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -93507,7 +93507,7 @@
     </edge>
     <edge id="e18075" source="результаты/модели/hk003/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18076" source="результаты/модели/hk003/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -93515,7 +93515,7 @@
     </edge>
     <edge id="e18077" source="результаты/модели/hk003/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18078" source="результаты/модели/hk003/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -94087,7 +94087,7 @@
     </edge>
     <edge id="e18220" source="результаты/модели/hk_aerial/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18221" source="результаты/модели/hk_aerial/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -94339,7 +94339,7 @@
     </edge>
     <edge id="e18283" source="результаты/модели/hk_ball/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18284" source="результаты/модели/hk_ball/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -94347,7 +94347,7 @@
     </edge>
     <edge id="e18285" source="результаты/модели/hk_ball/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18286" source="результаты/модели/hk_ball/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -94747,7 +94747,7 @@
     </edge>
     <edge id="e18385" source="результаты/модели/hk_crawler/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18386" source="результаты/модели/hk_crawler/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -94755,7 +94755,7 @@
     </edge>
     <edge id="e18387" source="результаты/модели/hk_crawler/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18388" source="результаты/модели/hk_crawler/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -95407,7 +95407,7 @@
     </edge>
     <edge id="e18550" source="результаты/модели/hk_drone/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18551" source="результаты/модели/hk_drone/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -95647,7 +95647,7 @@
     </edge>
     <edge id="e18610" source="результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18611" source="результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -95655,7 +95655,7 @@
     </edge>
     <edge id="e18612" source="результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18613" source="результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -96175,7 +96175,7 @@
     </edge>
     <edge id="e18742" source="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18743" source="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -96183,7 +96183,7 @@
     </edge>
     <edge id="e18744" source="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18745" source="результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -96971,7 +96971,7 @@
     </edge>
     <edge id="e18941" source="результаты/модели/hk_jet/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18942" source="результаты/модели/hk_jet/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -96979,7 +96979,7 @@
     </edge>
     <edge id="e18943" source="результаты/модели/hk_jet/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18944" source="результаты/модели/hk_jet/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -97487,7 +97487,7 @@
     </edge>
     <edge id="e19070" source="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19071" source="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -97495,7 +97495,7 @@
     </edge>
     <edge id="e19072" source="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19073" source="результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -97899,7 +97899,7 @@
     </edge>
     <edge id="e19173" source="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19174" source="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -97907,7 +97907,7 @@
     </edge>
     <edge id="e19175" source="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19176" source="результаты/модели/hk_satellite/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -97963,7 +97963,7 @@
     </edge>
     <edge id="e19189" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19190" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -98543,7 +98543,7 @@
     </edge>
     <edge id="e19334" source="результаты/модели/hk_submarine/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19335" source="результаты/модели/hk_submarine/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -98967,7 +98967,7 @@
     </edge>
     <edge id="e19440" source="результаты/модели/hk_tank/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19441" source="результаты/модели/hk_tank/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -99219,7 +99219,7 @@
     </edge>
     <edge id="e19503" source="результаты/модели/hk_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19504" source="результаты/модели/hk_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -99227,7 +99227,7 @@
     </edge>
     <edge id="e19505" source="результаты/модели/hk_walker/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19506" source="результаты/модели/hk_walker/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -99931,7 +99931,7 @@
     </edge>
     <edge id="e19681" source="результаты/модели/hydrobot/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19682" source="результаты/модели/hydrobot/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -100743,7 +100743,7 @@
     </edge>
     <edge id="e19884" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/bt_resin.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19885" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">используемый материал</data>
@@ -101095,7 +101095,7 @@
     </edge>
     <edge id="e19972" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19973" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -101103,7 +101103,7 @@
     </edge>
     <edge id="e19974" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19975" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -101355,7 +101355,7 @@
     </edge>
     <edge id="e20037" source="результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20038" source="результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -101591,7 +101591,7 @@
     </edge>
     <edge id="e20096" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20097" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -101599,7 +101599,7 @@
     </edge>
     <edge id="e20098" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20099" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -101851,7 +101851,7 @@
     </edge>
     <edge id="e20161" source="результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20162" source="результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -102087,7 +102087,7 @@
     </edge>
     <edge id="e20220" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20221" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -102095,7 +102095,7 @@
     </edge>
     <edge id="e20222" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20223" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -102347,7 +102347,7 @@
     </edge>
     <edge id="e20285" source="результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20286" source="результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -102583,7 +102583,7 @@
     </edge>
     <edge id="e20344" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20345" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -102591,7 +102591,7 @@
     </edge>
     <edge id="e20346" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20347" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -102843,7 +102843,7 @@
     </edge>
     <edge id="e20409" source="результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20410" source="результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -103079,7 +103079,7 @@
     </edge>
     <edge id="e20468" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20469" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -103087,7 +103087,7 @@
     </edge>
     <edge id="e20470" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20471" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -103339,7 +103339,7 @@
     </edge>
     <edge id="e20533" source="результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20534" source="результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -103695,7 +103695,7 @@
     </edge>
     <edge id="e20622" source="результаты/модели/marcus_wright/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20623" source="результаты/модели/marcus_wright/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -103739,7 +103739,7 @@
     </edge>
     <edge id="e20633" source="результаты/модели/marcus_wright/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20634" source="результаты/модели/marcus_wright/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -104427,7 +104427,7 @@
     </edge>
     <edge id="e20805" source="результаты/модели/mk_naval/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20806" source="результаты/модели/mk_naval/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -104939,7 +104939,7 @@
     </edge>
     <edge id="e20933" source="результаты/модели/mk_sub/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20934" source="результаты/модели/mk_sub/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -105283,7 +105283,7 @@
     </edge>
     <edge id="e21019" source="результаты/модели/moto_terminator/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21020" source="результаты/модели/moto_terminator/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -105587,7 +105587,7 @@
     </edge>
     <edge id="e21095" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21096" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -105595,7 +105595,7 @@
     </edge>
     <edge id="e21097" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21098" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -105847,7 +105847,7 @@
     </edge>
     <edge id="e21160" source="результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21161" source="результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -106047,7 +106047,7 @@
     </edge>
     <edge id="e21210" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21211" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -106055,7 +106055,7 @@
     </edge>
     <edge id="e21212" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21213" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -106307,7 +106307,7 @@
     </edge>
     <edge id="e21275" source="результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21276" source="результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -106507,7 +106507,7 @@
     </edge>
     <edge id="e21325" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21326" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -106515,7 +106515,7 @@
     </edge>
     <edge id="e21327" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21328" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -106767,7 +106767,7 @@
     </edge>
     <edge id="e21390" source="результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21391" source="результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -106959,7 +106959,7 @@
     </edge>
     <edge id="e21438" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21439" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -106967,7 +106967,7 @@
     </edge>
     <edge id="e21440" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21441" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -107227,7 +107227,7 @@
     </edge>
     <edge id="e21505" source="результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21506" source="результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -107419,7 +107419,7 @@
     </edge>
     <edge id="e21553" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21554" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -107427,7 +107427,7 @@
     </edge>
     <edge id="e21555" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21556" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -107687,7 +107687,7 @@
     </edge>
     <edge id="e21620" source="результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21621" source="результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -107887,7 +107887,7 @@
     </edge>
     <edge id="e21670" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21671" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -107895,7 +107895,7 @@
     </edge>
     <edge id="e21672" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21673" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -108147,7 +108147,7 @@
     </edge>
     <edge id="e21735" source="результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21736" source="результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -108355,7 +108355,7 @@
     </edge>
     <edge id="e21787" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21788" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -108363,7 +108363,7 @@
     </edge>
     <edge id="e21789" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21790" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md">
       <data key="e0">используемый материал</data>
@@ -108615,7 +108615,7 @@
     </edge>
     <edge id="e21852" source="результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21853" source="результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">используемый материал</data>
@@ -108815,7 +108815,7 @@
     </edge>
     <edge id="e21902" source="результаты/модели/nha20/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21903" source="результаты/модели/nha20/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -108823,7 +108823,7 @@
     </edge>
     <edge id="e21904" source="результаты/модели/nha20/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21905" source="результаты/модели/nha20/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -109267,7 +109267,7 @@
     </edge>
     <edge id="e22015" source="результаты/модели/nha27/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22016" source="результаты/модели/nha27/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -109275,7 +109275,7 @@
     </edge>
     <edge id="e22017" source="результаты/модели/nha27/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22018" source="результаты/модели/nha27/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -109719,7 +109719,7 @@
     </edge>
     <edge id="e22128" source="результаты/модели/nha30/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22129" source="результаты/модели/nha30/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -109727,7 +109727,7 @@
     </edge>
     <edge id="e22130" source="результаты/модели/nha30/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22131" source="результаты/модели/nha30/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -110207,7 +110207,7 @@
     </edge>
     <edge id="e22250" source="результаты/модели/rev6/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22251" source="результаты/модели/rev6/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -110215,7 +110215,7 @@
     </edge>
     <edge id="e22252" source="результаты/модели/rev6/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22253" source="результаты/модели/rev6/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -110635,7 +110635,7 @@
     </edge>
     <edge id="e22357" source="результаты/модели/rev7/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22358" source="результаты/модели/rev7/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -110643,7 +110643,7 @@
     </edge>
     <edge id="e22359" source="результаты/модели/rev7/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22360" source="результаты/модели/rev7/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -111147,7 +111147,7 @@
     </edge>
     <edge id="e22485" source="результаты/модели/rev9/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22486" source="результаты/модели/rev9/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -111191,7 +111191,7 @@
     </edge>
     <edge id="e22496" source="результаты/модели/rev9/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22497" source="результаты/модели/rev9/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -111715,7 +111715,7 @@
     </edge>
     <edge id="e22627" source="результаты/модели/rv12_dart/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22628" source="результаты/модели/rv12_dart/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -112095,7 +112095,7 @@
     </edge>
     <edge id="e22722" source="результаты/модели/sd50/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22723" source="результаты/модели/sd50/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -112475,7 +112475,7 @@
     </edge>
     <edge id="e22817" source="результаты/модели/sd60/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22818" source="результаты/модели/sd60/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -112855,7 +112855,7 @@
     </edge>
     <edge id="e22912" source="результаты/модели/sd70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22913" source="результаты/модели/sd70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -113235,7 +113235,7 @@
     </edge>
     <edge id="e23007" source="результаты/модели/sd80/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23008" source="результаты/модели/sd80/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -113615,7 +113615,7 @@
     </edge>
     <edge id="e23102" source="результаты/модели/sd90/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23103" source="результаты/модели/sd90/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -114415,7 +114415,7 @@
     </edge>
     <edge id="e23302" source="результаты/модели/seeker/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23303" source="результаты/модели/seeker/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -114799,7 +114799,7 @@
     </edge>
     <edge id="e23398" source="результаты/модели/skynet_core/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23399" source="результаты/модели/skynet_core/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -115295,7 +115295,7 @@
     </edge>
     <edge id="e23522" source="результаты/модели/skynet_defense_grid/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23523" source="результаты/модели/skynet_defense_grid/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -115571,7 +115571,7 @@
     </edge>
     <edge id="e23591" source="результаты/модели/spider_bomb/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23592" source="результаты/модели/spider_bomb/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -115579,7 +115579,7 @@
     </edge>
     <edge id="e23593" source="результаты/модели/spider_bomb/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23594" source="результаты/модели/spider_bomb/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -115979,7 +115979,7 @@
     </edge>
     <edge id="e23693" source="результаты/модели/spider_mine/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23694" source="результаты/модели/spider_mine/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -115987,7 +115987,7 @@
     </edge>
     <edge id="e23695" source="результаты/модели/spider_mine/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23696" source="результаты/модели/spider_mine/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -116387,7 +116387,7 @@
     </edge>
     <edge id="e23795" source="результаты/модели/spider_tank/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23796" source="результаты/модели/spider_tank/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -116395,7 +116395,7 @@
     </edge>
     <edge id="e23797" source="результаты/модели/spider_tank/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23798" source="результаты/модели/spider_tank/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -116819,7 +116819,7 @@
     </edge>
     <edge id="e23903" source="результаты/модели/t000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23904" source="результаты/модели/t000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -116827,7 +116827,7 @@
     </edge>
     <edge id="e23905" source="результаты/модели/t000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23906" source="результаты/модели/t000/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -117339,7 +117339,7 @@
     </edge>
     <edge id="e24033" source="результаты/модели/t1/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24034" source="результаты/модели/t1/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -117647,7 +117647,7 @@
     </edge>
     <edge id="e24110" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24111" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -117655,7 +117655,7 @@
     </edge>
     <edge id="e24112" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24113" source="результаты/модели/t1000/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -117811,7 +117811,7 @@
     </edge>
     <edge id="e24151" source="результаты/модели/t1000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24152" source="результаты/модели/t1000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -117915,7 +117915,7 @@
     </edge>
     <edge id="e24177" source="результаты/модели/t1000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24178" source="результаты/модели/t1000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -118635,7 +118635,7 @@
     </edge>
     <edge id="e24357" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24358" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -118643,7 +118643,7 @@
     </edge>
     <edge id="e24359" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24360" source="результаты/модели/t1001/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -118791,7 +118791,7 @@
     </edge>
     <edge id="e24396" source="результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24397" source="результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -118895,7 +118895,7 @@
     </edge>
     <edge id="e24422" source="результаты/модели/t1001/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24423" source="результаты/модели/t1001/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -119363,7 +119363,7 @@
     </edge>
     <edge id="e24539" source="результаты/модели/t100_wheeled/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24540" source="результаты/модели/t100_wheeled/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -119715,7 +119715,7 @@
     </edge>
     <edge id="e24627" source="результаты/модели/t20/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24628" source="результаты/модели/t20/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -120067,7 +120067,7 @@
     </edge>
     <edge id="e24715" source="результаты/модели/t200/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24716" source="результаты/модели/t200/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -120411,7 +120411,7 @@
     </edge>
     <edge id="e24801" source="результаты/модели/t202/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24802" source="результаты/модели/t202/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -120747,7 +120747,7 @@
     </edge>
     <edge id="e24885" source="результаты/модели/t204/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24886" source="результаты/модели/t204/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -121087,7 +121087,7 @@
     </edge>
     <edge id="e24970" source="результаты/модели/t300/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24971" source="результаты/модели/t300/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -121131,7 +121131,7 @@
     </edge>
     <edge id="e24981" source="результаты/модели/t300/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24982" source="результаты/модели/t300/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -121503,7 +121503,7 @@
     </edge>
     <edge id="e25074" source="результаты/модели/t3000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25075" source="результаты/модели/t3000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -121547,7 +121547,7 @@
     </edge>
     <edge id="e25085" source="результаты/модели/t3000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25086" source="результаты/модели/t3000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -121923,7 +121923,7 @@
     </edge>
     <edge id="e25179" source="результаты/модели/t400/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25180" source="результаты/модели/t400/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -121967,7 +121967,7 @@
     </edge>
     <edge id="e25190" source="результаты/модели/t400/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25191" source="результаты/модели/t400/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -122291,7 +122291,7 @@
     </edge>
     <edge id="e25271" source="результаты/модели/t500/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25272" source="результаты/модели/t500/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -122335,7 +122335,7 @@
     </edge>
     <edge id="e25282" source="результаты/модели/t500/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25283" source="результаты/модели/t500/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -122711,7 +122711,7 @@
     </edge>
     <edge id="e25376" source="результаты/модели/t5000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25377" source="результаты/модели/t5000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -122755,7 +122755,7 @@
     </edge>
     <edge id="e25387" source="результаты/модели/t5000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25388" source="результаты/модели/t5000/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -123223,7 +123223,7 @@
     </edge>
     <edge id="e25504" source="результаты/модели/t600/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25505" source="результаты/модели/t600/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -123267,7 +123267,7 @@
     </edge>
     <edge id="e25515" source="результаты/модели/t600/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25516" source="результаты/модели/t600/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -123643,7 +123643,7 @@
     </edge>
     <edge id="e25609" source="результаты/модели/t600_early/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25610" source="результаты/модели/t600_early/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -123687,7 +123687,7 @@
     </edge>
     <edge id="e25620" source="результаты/модели/t600_early/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25621" source="результаты/модели/t600_early/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -124083,7 +124083,7 @@
     </edge>
     <edge id="e25719" source="результаты/модели/t70/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25720" source="результаты/модели/t70/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -124127,7 +124127,7 @@
     </edge>
     <edge id="e25730" source="результаты/модели/t70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25731" source="результаты/модели/t70/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -124511,7 +124511,7 @@
     </edge>
     <edge id="e25826" source="результаты/модели/t700/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25827" source="результаты/модели/t700/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -124559,7 +124559,7 @@
     </edge>
     <edge id="e25838" source="результаты/модели/t700/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25839" source="результаты/модели/t700/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/pbte_te1010.md">
       <data key="e0">используемый материал</data>
@@ -124599,7 +124599,7 @@
     </edge>
     <edge id="e25848" source="результаты/модели/t700/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25849" source="результаты/модели/t700/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -124899,7 +124899,7 @@
     </edge>
     <edge id="e25923" source="результаты/модели/t720/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25924" source="результаты/модели/t720/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -124907,7 +124907,7 @@
     </edge>
     <edge id="e25925" source="результаты/модели/t720/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25926" source="результаты/модели/t720/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -125283,7 +125283,7 @@
     </edge>
     <edge id="e26019" source="результаты/модели/t799/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26020" source="результаты/модели/t799/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -125291,7 +125291,7 @@
     </edge>
     <edge id="e26021" source="результаты/модели/t799/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26022" source="результаты/модели/t799/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -125795,7 +125795,7 @@
     </edge>
     <edge id="e26147" source="результаты/модели/t7t/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26148" source="результаты/модели/t7t/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -126315,7 +126315,7 @@
     </edge>
     <edge id="e26277" source="результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26278" source="результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -126359,7 +126359,7 @@
     </edge>
     <edge id="e26288" source="результаты/модели/t800/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26289" source="результаты/модели/t800/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -126683,7 +126683,7 @@
     </edge>
     <edge id="e26369" source="результаты/модели/t808/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26370" source="результаты/модели/t808/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -126691,7 +126691,7 @@
     </edge>
     <edge id="e26371" source="результаты/модели/t808/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26372" source="результаты/модели/t808/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -127111,7 +127111,7 @@
     </edge>
     <edge id="e26476" source="результаты/модели/t810/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26477" source="результаты/модели/t810/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -127119,7 +127119,7 @@
     </edge>
     <edge id="e26478" source="результаты/модели/t810/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26479" source="результаты/модели/t810/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -127583,7 +127583,7 @@
     </edge>
     <edge id="e26594" source="результаты/модели/t820/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26595" source="результаты/модели/t820/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -127591,7 +127591,7 @@
     </edge>
     <edge id="e26596" source="результаты/модели/t820/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26597" source="результаты/модели/t820/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -127967,7 +127967,7 @@
     </edge>
     <edge id="e26690" source="результаты/модели/t831/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26691" source="результаты/модели/t831/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -127975,7 +127975,7 @@
     </edge>
     <edge id="e26692" source="результаты/модели/t831/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26693" source="результаты/модели/t831/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -128363,7 +128363,7 @@
     </edge>
     <edge id="e26789" source="результаты/модели/t835/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26790" source="результаты/модели/t835/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -128371,7 +128371,7 @@
     </edge>
     <edge id="e26791" source="результаты/модели/t835/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26792" source="результаты/модели/t835/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -129035,7 +129035,7 @@
     </edge>
     <edge id="e26957" source="результаты/модели/t850/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26958" source="результаты/модели/t850/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -129079,7 +129079,7 @@
     </edge>
     <edge id="e26968" source="результаты/модели/t850/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26969" source="результаты/модели/t850/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -129359,7 +129359,7 @@
     </edge>
     <edge id="e27038" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27039" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -129367,7 +129367,7 @@
     </edge>
     <edge id="e27040" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27041" source="результаты/модели/t882/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -129855,7 +129855,7 @@
     </edge>
     <edge id="e27162" source="результаты/модели/t888/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27163" source="результаты/модели/t888/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -129899,7 +129899,7 @@
     </edge>
     <edge id="e27173" source="результаты/модели/t888/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27174" source="результаты/модели/t888/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -130275,7 +130275,7 @@
     </edge>
     <edge id="e27267" source="результаты/модели/t90/реальная реализация/hasel/_index.md" target="реальные данные/материалы/63148-62-9.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27268" source="результаты/модели/t90/реальная реализация/hasel/_index.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">используемый материал</data>
@@ -130283,7 +130283,7 @@
     </edge>
     <edge id="e27269" source="результаты/модели/t90/реальная реализация/hasel/_index.md" target="реальные данные/материалы/ionogel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27270" source="результаты/модели/t90/реальная реализация/hasel/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -130907,7 +130907,7 @@
     </edge>
     <edge id="e27425" source="результаты/модели/t900/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27426" source="результаты/модели/t900/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -130951,7 +130951,7 @@
     </edge>
     <edge id="e27436" source="результаты/модели/t900/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27437" source="результаты/модели/t900/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -131583,7 +131583,7 @@
     </edge>
     <edge id="e27594" source="результаты/модели/t950/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27595" source="результаты/модели/t950/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -131627,7 +131627,7 @@
     </edge>
     <edge id="e27605" source="результаты/модели/t950/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27606" source="результаты/модели/t950/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -132087,7 +132087,7 @@
     </edge>
     <edge id="e27720" source="результаты/модели/t_rip/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27721" source="результаты/модели/t_rip/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -132135,7 +132135,7 @@
     </edge>
     <edge id="e27732" source="результаты/модели/t_rip/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27733" source="результаты/модели/t_rip/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/pbte_te1010.md">
       <data key="e0">используемый материал</data>
@@ -132175,7 +132175,7 @@
     </edge>
     <edge id="e27742" source="результаты/модели/t_rip/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27743" source="результаты/модели/t_rip/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -132707,7 +132707,7 @@
     </edge>
     <edge id="e27875" source="результаты/модели/t_x/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27876" source="результаты/модели/t_x/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md" target="реальные данные/материалы/steel_1045.md">
       <data key="e0">используемый материал</data>
@@ -132751,7 +132751,7 @@
     </edge>
     <edge id="e27886" source="результаты/модели/t_x/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27887" source="результаты/модели/t_x/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -133259,7 +133259,7 @@
     </edge>
     <edge id="e28013" source="результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28014" source="результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
@@ -133499,7 +133499,7 @@
     </edge>
     <edge id="e28073" source="результаты/модели/turret/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28074" source="результаты/модели/turret/реальная реализация/nasa_asc-e_srsc/_index.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">используемый материал</data>
