@@ -109,6 +109,7 @@ from konstanty import (  # noqa: E402
     PODSISTEMY,
     TIPY_MODELEI,
     TIPY_REALIZACII,
+    VERISYA_SPISKA,
 )
 import baza as bz  # noqa: E402 — строгий парсер front matter
 
@@ -287,7 +288,9 @@ def model_index(cards: dict, root: pathlib.Path) -> dict:
 # ─────────────────────────── конструкторы списков ───────────────────────────
 
 def fm_block(oxvat: str, domen: str, schetchiki: dict,
-             tip: str = "список", versiya: str = "1.1") -> str:
+             tip: str = "список", versiya: str = VERISYA_SPISKA) -> str:
+    # versiya — ЭТАЛОН konstanty.VERISYA_SPISKA (запись 3.5: прежде
+    # зашитая строка расходилась с шаблонами списков при смене версии)
     lines = ["---", "метаданные:", f"  версия_списка: {versiya}",
              f"  тип_файла: {tip}", f"  генератор: {GENERATOR}",
              f"  охват: {oxvat}", f"  домен: {domen}", f"  обновлено: {TODAY}",

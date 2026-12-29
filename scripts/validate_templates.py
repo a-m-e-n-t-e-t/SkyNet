@@ -109,6 +109,7 @@ CLI — argparse (улучшение 22, 2026-12-19): неизвестный а�
 """
 import argparse
 import pathlib
+import re
 import sys
 
 import yaml
@@ -154,6 +155,7 @@ from konstanty import (  # noqa: E402
     PODSISTEMY,
     SREDY_HIMSTOIKOSTI,
     TIPY_MODELEI,
+    VERISYA_SPISKA,
 )
 LIST_ENUM_SECTIONS = {
     "шаблон_списка_материалов.md": KLASSY_MATERIALOV,
@@ -451,6 +453,57 @@ for name in sorted((expected - {"README.md"}) & present):
     # общие для всех шаблонов
     if any(ln.strip() == "---" for ln in body):
         errors.append(f"{name}: в Markdown-теле найден разделитель '---'")
+
+# 7a. Синхронность версий шаблонов списков (записи 3.5/3.6 «нерешенные
+# проблемы.md», 2026-12-29; инцидент партии AE 2026-12-24: списки 1.0 /
+# реестр 1.1 / шаблоны вперемешку): заголовок «— v<X.Y>» каждого шаблона
+# списка (и сводного реестра) = эталону konstanty.VERISYA_SPISKA — той же
+# константой, которой генерируются списки (generate_lists.fm_block)
+for name in sorted(set(LIST_ENUM_SECTIONS) | set(LIST_PLAIN) | {REGISTRY}):
+    p = BASE / name
+    if not p.is_file():
+        continue            # отсутствие — уже ошибка состава выше
+    m = re.search(r"—\s*v(\d+\.\d+)", p.read_text(encoding="utf-8")[:2000])
+    if m is None:
+        errors.append(f"{name}: нет версии «— v<X.Y>» в заголовке (эталон "
+                      f"VERISYA_SPISKA = {VERISYA_SPISKA}; запись 3.5)")
+    elif m.group(1) != VERISYA_SPISKA:
+        errors.append(f"{name}: версия заголовка v{m.group(1)} ≠ эталона "
+                      f"VERISYA_SPISKA = {VERISYA_SPISKA} (запись 3.5/3.6 — "
+                      "заголовок шаблона = версия генерируемого списка)")
+
+# 7b. Enum классов материалов — ОДИН во всех трёх местах (запись 3.5:
+# правится в konstanty.py, шаблоне материала и шаблоне списка материалов;
+# прецеденты «липид»/«молекулярный_кристалл» требовали ручной волны):
+# konstanty.KLASSY_MATERIALOV ↔ «класс: <…>» шаблона материала ↔
+# счётчики классов шаблона списка материалов (множества; порядок не норма)
+klassy_etalon = set(KLASSY_MATERIALOV)
+mat_text = (BASE / "шаблон_материала.md").read_text(encoding="utf-8") \
+    if (BASE / "шаблон_материала.md").is_file() else ""
+m_klass = re.search(r"^класс:\s*<([^>]+)>", mat_text, re.M)
+enum_shablona = {v.strip() for v in m_klass.group(1).split("|")} \
+    if m_klass else set()
+if enum_shablona != klassy_etalon:
+    errors.append("шаблон_материала.md: enum классов ≠ konstanty."
+                  f"KLASSY_MATERIALOV; симметрическая разность: "
+                  f"{sorted(enum_shablona ^ klassy_etalon)} (запись 3.5)")
+spisok_mat = BASE / "шаблон_списка_материалов.md"
+if spisok_mat.is_file():
+    try:
+        _fm = spisok_mat.read_text(encoding="utf-8").split("\n---\n", 1)[0]
+        _d = yaml.safe_load(_fm.split("---", 1)[1]) or {}
+        # счётчики классов вложены в блок «метаданные» (структура шаблона)
+        _meta = _d.get("метаданные") or {}
+        if not isinstance(_meta, dict):
+            _meta = {}
+        _schet = _meta.get("счётчики") or _d.get("счётчики") or {}
+        enum_spiska = set(_schet) - {"всего"}
+    except (yaml.YAMLError, IndexError, AttributeError):
+        enum_spiska = set()
+    if enum_spiska != klassy_etalon:
+        errors.append("шаблон_списка_материалов.md: счётчики классов ≠ "
+                      "konstanty.KLASSY_MATERIALOV; симметрическая разность: "
+                      f"{sorted(enum_spiska ^ klassy_etalon)} (запись 3.5)")
 
 # 8. README
 readme_path = BASE / "README.md"
