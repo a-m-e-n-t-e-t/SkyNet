@@ -748,6 +748,39 @@ _OSH_KESH: dict[pathlib.Path, dict[str, int]] = {}
 
 # ─────────────── R7/R11/R12: протокол дат (даты последних коммитов) ───────────────
 
+# ── мелкий клон: диагностика и обход (запись 2.1 «нерешенные проблемы.md»,
+# 2026-12-29: жёсткий RuntimeError без подсказки восстановления) ──
+
+class MelkiiKlon(RuntimeError):
+    """Мелкий клон: протоколу дат R7/R11/R12 нужна полная git-история.
+
+    Поднимается daty_failov; точки входа (main dependency_map /
+    ediny_treker / issue_trackers / master_cycle) печатают текст без
+    трейсбека; обход локальной диагностики — obezredit_melkii_klon."""
+
+
+_MELKII_OBEZREZHENO: set[pathlib.Path] = set()
+
+
+def obezredit_melkii_klon(root: pathlib.Path) -> None:
+    """Включить обход мелкого клона (флаг --daty-nedostovereny): карта
+    дат git пустая, выходные файлы генераторов ОБЯЗАНЫ нести пометку
+    «даты недостоверны» (melkii_klon_preduprezhdenie)."""
+    _MELKII_OBEZREZHENO.add(root.resolve())
+
+
+def melkii_klon_preduprezhdenie(root: pathlib.Path) -> str:
+    """Пометка «даты недостоверны» для шапок выходных файлов (пустая —
+    обычный прогон с полной историей)."""
+    if root.resolve() not in _MELKII_OBEZREZHENO:
+        return ""
+    return ("**⚠ ДАТЫ НЕДОСТОВЕРНЫ — прогон в мелком клоне с обходом "
+            "`--daty-nedostovereny`: карта дат git пуста, звенья свежести "
+            "линии следования (Трекер 6, R7/R11/R12) НЕ проверялись. "
+            "Достоверные даты: `git fetch --unshallow` (локальный клон) "
+            "или `fetch-depth: 0` в checkout (воркфлоу).**")
+
+
 def daty_failov(root: pathlib.Path) -> dict[str, str]:
     """Пути → дата последнего коммита, изменившего путь (UTC, ISO 8601).
 
@@ -757,12 +790,16 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
     коммиттеров нормализуются в UTC. Нет коммитов — пути нет в карте: такие
     файлы в сравнениях свежести не участвуют.
 
-    Мелкий клон — отказ (инцидент 2026-12-02, Трекер 6): actions/checkout
-    без fetch-depth: 0 оставляет один HEAD-коммит, а мерж-коммиту в таких
+    Мелкий клон — отказ MelkiiKlon (инцидент 2026-12-02, Трекер 6; запись
+    2.1 «нерешенные проблемы.md», 2026-12-29): actions/checkout без
+    fetch-depth: 0 оставляет один HEAD-коммит, а мерж-коммиту в таких
     условиях git log --name-only приписывает ВСЁ дерево одной датой — карта
     вырождается в «все файлы свежие», и нарушения R7/R11/R12 маскируются
     (Трекер 6 показывал 0 непересмотренных карточек). Лучше упасть громко,
     чем тихо соврать: все запускающие воркфлоу обязаны иметь fetch-depth: 0.
+    Обход для локальной диагностики — obezredit_melkii_klon (флаг
+    --daty-nedostovereny ediny_treker.py): пустая карта + обязательная
+    пометка «даты недостоверны» в выходных файлах.
     """
     if root in _DATY_KESH:
         return _DATY_KESH[root]
@@ -774,11 +811,19 @@ def daty_failov(root: pathlib.Path) -> dict[str, str]:
         melko = None
     if melko is not None and melko.returncode == 0 \
             and melko.stdout.strip() == "true":
-        raise RuntimeError(
+        if root.resolve() in _MELKII_OBEZREZHENO:
+            # обход --daty-nedostovereny: пустая карта дат; генераторы
+            # обязаны пометить выход (melkii_klon_preduprezhdenie)
+            _DATY_KESH[root] = {}
+            return {}
+        raise MelkiiKlon(
             f"мелкий клон {root}: протоколу дат R7/R11/R12 нужна полная "
-            "git-история (checkout с fetch-depth: 0). В мелком клоне "
-            "HEAD-мержу приписывается всё дерево одной датой — все "
-            "нарушения свежести маскируются; отказ вместо неверных дат.")
+            "git-история. В мелком клоне HEAD-мержу приписывается всё "
+            "дерево одной датой — все нарушения свежести маскируются; "
+            "отказ вместо неверных дат. Восстановление: локальный клон — "
+            "git fetch --unshallow; воркфлоу — checkout с fetch-depth: 0; "
+            "диагностический прогон без дат — флаг --daty-nedostovereny "
+            "(scripts/ediny_treker.py).")
     try:
         r = subprocess.run(
             ["git", "-c", "core.quotepath=false", "-C", str(root), "log",
@@ -1634,6 +1679,16 @@ def graph(b: Baza) -> str:
 # ═══════════════════════════ main ═══════════════════════════
 
 def main() -> int:
+    """Точка входа: MelkiiKlon — человекочитаемая диагностика без
+    трейсбека (запись 2.1 «нерешенные проблемы.md», 2026-12-29)."""
+    try:
+        return _main()
+    except MelkiiKlon as e:
+        print(f"! {e}")
+        return 2
+
+
+def _main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--push", nargs=2, metavar=("BEFORE", "AFTER"),

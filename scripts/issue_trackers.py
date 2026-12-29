@@ -4597,6 +4597,17 @@ def sobrat_telo(nomer: int, b: "Baza", root: pathlib.Path) -> str:
 
 
 def main() -> int:
+    """Точка входа: MelkiiKlon (мелкий клон) — человекочитаемая
+    диагностика без трейсбека (запись 2.1 «нерешенные проблемы.md»,
+    2026-12-29)."""
+    try:
+        return _main()
+    except dm.MelkiiKlon as e:
+        print(f"! {e}")
+        return 2
+
+
+def _main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--list", action="store_true", help="перечень разделов")
     ap.add_argument("--report", type=int, metavar="N",

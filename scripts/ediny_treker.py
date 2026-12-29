@@ -139,6 +139,7 @@ import ai_improvements as aim  # noqa: E402 — реестр кандидато�
 import realizations as rlz  # noqa: E402 — реестр прогресса реализаций (Трекер 10)
 import check_requirements as treq  # noqa: E402 — реестр соответствия Т01–Т13 (Трекер 11)
 import export_grafa as egraf  # noqa: E402 — экспорт графа зависимостей (данные — kaskad)
+import dependency_map as dm  # noqa: E402 — мелкий клон: MelkiiKlon + обход --daty-nedostovereny (запись 2.1)
 
 # файл единого трекера (полная форма) в корне папки проблемных списков
 # (единое место пути — konstanty.PUT_EDINOGO_TREKERA, F26)
@@ -394,6 +395,12 @@ def telo_daizhzhesta(b: Baza, root: pathlib.Path, tela: dict[int, str],
         f"{s['_следующий_шаг']}.**",
         "",
     ]
+    # мелкий клон с обходом (--daty-nedostovereny, запись 2.1 «нерешенные
+    # проблемы.md», 2026-12-29): явная пометка «даты недостоверны» в
+    # дайджесте (и через него — в файле трекера)
+    _predupr = dm.melkii_klon_preduprezhdenie(root)
+    if _predupr:
+        ch += ["", _predupr, ""]
     # очередь цикла проверки на галлюцинации — ВСЕГДА последний шаг базы
     # (директива владельца 2026-12-21, улучшение №37 реестра улучшений:
     # «поставить всегда самым последним шагом в едином трекере») — строка
@@ -894,6 +901,17 @@ def razdel_reestra(root: pathlib.Path, marker: str) -> str | None:
 
 
 def main() -> int:
+    """Точка входа: MelkiiKlon (мелкий клон без обхода) — человекочитаемая
+    диагностика с инструкцией восстановления, без трейсбека (запись 2.1
+    «нерешенные проблемы.md», 2026-12-29)."""
+    try:
+        return _main()
+    except dm.MelkiiKlon as e:
+        print(f"! {e}")
+        return 2
+
+
+def _main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--report", action="store_true",
                     help="дайджест (тело issue) в stdout")
@@ -906,6 +924,11 @@ def main() -> int:
                     help="сверка файла единого трекера с базой "
                          "(код выхода 1 — устарел); включает сверку "
                          "встроенных разделов «Реестры» и GraphML графа")
+    ap.add_argument("--daty-nedostovereny", action="store_true",
+                    help="обход мелкого клона (запись 2.1 «нерешенные "
+                         "проблемы.md»): генерировать трекер БЕЗ карты "
+                         "дат git с явной пометкой «даты недостоверны» "
+                         "(звенья свежести Трекера 6 и R7 не проверяются)")
     ap.add_argument("koren", nargs="?", help="корень базы (по умолчанию — "
                      "родитель scripts/)")
 
@@ -916,6 +939,14 @@ def main() -> int:
     if not root.is_dir():
         print(f"! Корень не найден: {root}")
         return 2
+
+    # обход мелкого клона (запись 2.1): пустая карта дат + обязательная
+    # пометка «даты недостоверны» в дайджесте и файле трекера
+    if args.daty_nedostovereny:
+        dm.obezredit_melkii_klon(root)
+        print("Обход мелкого клона: --daty-nedostovereny — даты недостоверны, "
+              "звенья свежести Трекера 6 и R7 не проверяются",
+              file=sys.stderr)
 
     b = Baza(root)
     print(f"База: {root}; карточек: {len(b.cards)}", file=sys.stderr)
