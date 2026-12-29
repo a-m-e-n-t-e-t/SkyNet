@@ -11,7 +11,7 @@
     url: 'https://en.wikipedia.org/wiki/AN/PSN-13_Defense_Advanced_GPS_Receiver'
     дата: 2026-12-23
   создано: 2026-12-22
-  обновлено: 2026-12-23
+  обновлено: 2026-12-29
 id: izdelie_an_psn-13_dagr
 тип: изделие
 категория: электроника
@@ -181,8 +181,8 @@ scaling_type: количественный
   основа_массы: 'разбивка частей — оценка: SAASM-модуль ~23 %, блок индикации ~12 %, корпус PC/ПБТ ~23 %, батареи 42 % (BA-5800/U 0,18 кг верифицирована Amazon/eBay); доли округлены до суммы 1.00'
 полнота_состава:
   статус: не_проверено
-  причина: 'декомпозиция С5 (2026-12-23) по открытым источникам: масса, габариты и время работы верифицированы (BAE datasheet, Wikipedia), материал корпуса — сплав PC/ПБТ (PartTarget, NSN 5825-01-516-8038), батареи — BA-5800/U литиевые (Li-SO2 по eBay-источнику, 180 г по Amazon); полный teardown-перечень материалов каждой платы в открытых источниках не найден; сверка полного перечня от источника не выполнена — долг поиска (teardown); разбиение внутренних модулей — по классу военного GPS-приёмника (прецедент gps_ins_an_vsn_8); доли частей — честные оценки (основа_массы)'
-  проверено: 2026-12-23
+  причина: 'частичная сверка по NSN-каталогу (раунд 48, 2026-12-29; wbparts/PartTarget, NSN 5825-01-516-8038): подтверждены корпус — сплав polycarbonate/PBT polyester blend, конфигурация hand held/hard mounted, вес 1 фунт, состав — «with memory battery and lithium prime power batteries» (батарея памяти — в составе SAASM-модуля, литиевые первичные батареи — часть «источник питания»); полный teardown-перечень материалов плат не публикуется — пробованные запросы: «AN/PSN-13 DAGR technical manual repair parts RPSTL», «DAGR AN/PSN-13 components housing material», «TM 11-5825-293-13&P» — RPSTL в открытом доступе нет (операторский мануал состава не публикует); масса/габариты/время работы верифицированы (BAE datasheet, Wikipedia); батареи — BA-5800/U литиевые (Li-SO2 по eBay-источнику, 180 г по Amazon); разбиение внутренних модулей — по классу военного GPS-приёмника (прецедент gps_ins_an_vsn_8); доли частей — честные оценки (основа_массы); ошибочный источник TM 9-2350-277-20-6 удалён (этот TM — M113A3, не DAGR; исправление раунда 48)'
+  проверено: 2026-12-29
 ---
 
 # Изделие: Приёмник GPS AN/PSN-13 DAGR (AN/PSN-13 DAGR)
@@ -204,7 +204,7 @@ scaling_type: количественный
 
 Декомпозиция (партия С5 2026-12-23): неделимых частей — 4: priemnyi modul, blok upravleniya, korpus, istochnik pitaniya. BOM — `материалы_частей` (YAML).
 
-Сверка полного перечня источников: перечень источника — приёмник (12 каналов L1/L2, SAASM 3.2, графический дисплей с наложением карт) + литиевые первичные батареи с батарей памяти (PartTarget: «with memory battery and lithium prime power batteries»; батарея памяти — микроэлемент резервного питания ключей в составе SAASM-модуля, не отдельная часть); материал корпуса — сплав поликарбонат/ПБТ (PartTarget, NSN 5825-01-516-8038); батареи BA-5800/U (Li-SO2); внутреннее разбиение — по классу военного GPS-приёмника (прецедент gps_ins_an_vsn_8).
+Сверка полного перечня источников: перечень источника — приёмник (12 каналов L1/L2, SAASM 3.2, графический дисплей с наложением карт) + литиевые первичные батареи с батарей памяти (PartTarget: «with memory battery and lithium prime power batteries»; батарея памяти — микроэлемент резервного питания ключей в составе SAASM-модуля, не отдельная часть); материал корпуса — сплав поликарбонат/ПБТ (PartTarget/wbparts, NSN 5825-01-516-8038); батареи BA-5800/U (Li-SO2); внутреннее разбиение — по классу военного GPS-приёмника (прецедент gps_ins_an_vsn_8). Сверка раунда 48 (2026-12-29): корпус PC/PBT, вес 1 фунт, конфигурация и состав батарей подтверждены NSN-каталогом wbparts; полный teardown-перечень плат в открытых источниках отсутствует, пробованные запросы — в поле полнота_состава.
 
 ## Используемые материалы
 
@@ -254,7 +254,8 @@ graph TD
 - Wikipedia — AN/PSN-13 Defense Advanced GPS Receiver (0,94 фунт / 0,43 кг с батареями; 12 каналов L1/L2; SAASM 3.2): https://en.wikipedia.org/wiki/AN/PSN-13_Defense_Advanced_GPS_Receiver (проверено 2026-12-22)
 - BAE Systems — DAGR datasheet (вес с батареями менее 1 фунта / 454 г; габариты 6,35×3,46×1,58 дюйма максимум; более 14 ч работы): https://www.baesystems.com/dam/jcr:d21b477c-f051-461e-b8f3-005297288f92 (проверено 2026-12-23)
 - PartTarget — 5825-01-516-8038 (822-1873-001, AN/PSN-13): «hand held or hard mounted config; material polycarbonate/pbt blend; with memory battery and lithium prime power batteries»: https://www.parttarget.com/5825-01-516-8038_5825015168038_822-1873-001.html (проверено 2026-12-23)
-- TM 9-2350-277-20-6 — Operator and Maintenance Manual for DAGR AN/PSN-13: https://www.liberatedmanuals.com/TM-9-2350-277-20-6.pdf (проверено 2026-12-22)
+- WBParts — NSN 5825-01-516-8038 Navigation Set (подтверждение NSN-характеристик: PC/PBT-сплав, 1 фунт, 6,37×3,48×1,6 дюйма, memory battery + lithium prime power batteries): https://www.wbparts.com/rfq/5825-01-516-8038.html (проверено 2026-12-29)
+- Scribd — DAGR Manual (AN/PSN-13A Operations and Maintenance Manual): https://www.scribd.com/document/271157092/DAGR-Manual (проверено 2026-12-29)
 - eBay — Military Battery BA-5800 (Li-SO2, неперезаряжаемая, для DAGR/GPS): https://www.ebay.com/itm/116356699897 (проверено 2026-12-23)
 - Amazon — BA-5800A/U (литиевая 6 В, 180 г): https://www.amazon.com.be/-/en/BA-5800A-Chemical-Monitor-Battery-6135-99-798-9851/dp/B09YD9YNZV (проверено 2026-12-23)
 
