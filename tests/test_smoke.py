@@ -417,3 +417,39 @@ def test_cli_master_cycle_argparse():
                                for st in d["stages"])
     rn = _prog("master_cycle.py", "--net-takogo")
     assert rn.returncode == 2, "неизвестный флаг должен давать exit 2"
+
+
+def test_shag_h_slovar_cas(tmp_path):
+    """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
+    audit_konsistentsii — согласованность CAS-словаря с базой (сверка по
+    ЗНАЧЕНИЮ: словарь исторический, стемы переименованы). Негативная
+    фикстура: потерянный cas, битый формат, запись без cas/reason —
+    все три класса ловятся; валидная запись не шумит."""
+    import json as _json
+    put_skriptov = str(KOREN / "scripts")
+    sys.path.insert(0, put_skriptov)
+    try:
+        import audit_konsistentsii as ak
+        scripts = tmp_path / "scripts"
+        scripts.mkdir()
+        mat = tmp_path / "реальные данные" / "материалы"
+        mat.mkdir(parents=True)
+        (mat / "x.md").write_text(
+            "---\nid: material_x\ncas: '7440-50-8'\n---\n# X\n",
+            encoding="utf-8")
+        bad = [{"stem": "ok", "cas": "7440-50-8"},
+               {"stem": "poteryan", "cas": "9999-99-9"},
+               {"stem": "bitformat", "cas": "99-9"},
+               {"stem": "bez_nichego"},
+               {"stem": "smes", "reason": "смесь"}]
+        (scripts / "cas_mapping_1.json").write_text(
+            _json.dumps(bad, ensure_ascii=False), encoding="utf-8")
+        # кэш Baza сбрасывается при подмене корня (ревизия §8: один скан)
+        ak.KOREN, ak._BAZA_KESH = tmp_path, None
+        rez = ak._shag_h()
+        assert len(rez) == 3, f"ждём 3 нарушения, факт: {rez}"
+        assert any("9999-99-9" in r for r in rez)
+        assert any("99-9" in r for r in rez)
+        assert any("bez_nichego" in r for r in rez)
+    finally:
+        sys.path.remove(put_skriptov)

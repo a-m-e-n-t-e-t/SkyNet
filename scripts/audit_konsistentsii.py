@@ -195,11 +195,9 @@ def _shag_f() -> list[str]:
     problemy: list[str] = []
     # факт скана — baza.Baza (канонический счётчик трекеров: дайджест
     # единого трекера «Карточек: N» — issue_trackers.py:3644 по len(b.cards));
-    # импорт ленивый — парсинг всей базы нужен только этому шагу
-    import baza as baza_mod  # noqa: PLC0415
-
+    # один скан на прогон — _baza() (ревизия §8: без второго парсинга)
     global _FAKT_NAVIGATSII
-    fakt = len(baza_mod.Baza(KOREN).cards)
+    fakt = len(_baza().cards)
     m = re.search(r"~?(\d{3,5})\s*карточ", text)
     if not m:
         problemy.append(
@@ -272,6 +270,19 @@ def _shag_g() -> list[str]:
 _FAKT_NAVIGATSII: dict[str, int] | None = None
 
 
+def _baza():
+    """Скан базы — ОДИН на прогон аудита (ревизия §8, 2026-12-29: шаги F
+    и H прежде строили по своей копии Baza — два полных скана)."""
+    global _BAZA_KESH
+    if _BAZA_KESH is None:
+        import baza as baza_mod  # noqa: PLC0415
+        _BAZA_KESH = baza_mod.Baza(KOREN)
+    return _BAZA_KESH
+
+
+_BAZA_KESH = None
+
+
 def _shag_h() -> list[str]:
     """H. CAS-словарь миграции (запись 4.8 «проблемы/нерешенные
     проблемы.md», 2026-12-29): scripts/cas_mapping_1.json — исторический
@@ -296,9 +307,8 @@ def _shag_h() -> list[str]:
             or not all(isinstance(z, dict) and z.get("stem") for z in d):
         return ["H. cas_mapping_1.json: ожидается список записей с ключом "
                 "stem (запись 4.8)"]
-    import baza as baza_mod  # noqa: PLC0415 — один скан (кэш модуля)
     import re as _re  # noqa: PLC0415
-    b = baza_mod.Baza(KOREN)
+    b = _baza()
     casy_bazy: set[str] = set()
     for c in b.cards:
         cas = str((c["fm"] or {}).get("cas") or "").strip()
