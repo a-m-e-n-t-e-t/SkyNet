@@ -18,7 +18,7 @@
     <data key="g1">28791</data>
     <data key="g2">3036</data>
     <data key="g3">2416</data>
-    <data key="g4">6793</data>
+    <data key="g4">6784</data>
     <data key="g5">427</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -488,7 +488,7 @@
     <node id="реальные данные/изделия/an_prc-117g.md">
       <data key="n0">izdelie_an_prc-117g</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/an_prc-117g_часть_batareya_bb2590.md">
       <data key="n0">часть_an_prc-117g_batareya_bb2590</data>
@@ -24394,27 +24394,27 @@
     </edge>
     <edge id="e793" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e794" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e795" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e796" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/abs_plastik.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e797" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e798" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e799" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
@@ -24434,19 +24434,19 @@
     </edge>
     <edge id="e803" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/nmc_graphite.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e804" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/nmc_graphite.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e805" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e806" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e807" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">id/stem</data>
@@ -92946,7 +92946,7 @@
     </edge>
     <edge id="e17931" source="результаты/модели/grace/реальная реализация/an_prc-117g/_index.md" target="реальные данные/изделия/an_prc-117g.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17932" source="результаты/модели/grace/реальная реализация/an_prc-117g/_index.md" target="фантастические данные/модели/grace.md">
       <data key="e0">базовая_модель</data>
