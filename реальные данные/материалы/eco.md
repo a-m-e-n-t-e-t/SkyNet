@@ -65,7 +65,7 @@ cas: null                        # не заполняется по причин
     вариант_id: eco-amorfnyi_vulcanizat
     описание: 'Ролики лазерных принтеров/копиров и ESD-маты — inherent static dissipative (полиэфирная backbone, без вымываемых добавок); сопротивление стабильное вдоль ролика (Zeon: 3×10⁵–6.2×10⁵ Ом на образцах)'
     применение: 'ролики принтеров, ESD-маты, термостойкие вкладыши'
-альтернативы: [nbr, neopren, csm, xnbr]   # верифицированные замены (Zeon Hydrin): NBR — ECO замена с низкой температурой (TR10 -44 против -31 °C), CR/neopren — Polychloroprene Replacement (значения-точки против CR в таблице Zeon), CSM — Superior Fuel Resistance vs. CSM (Fuel C 32 % против 92 %)
+альтернативы: [nbr, neopren, csm, xnbr, hnbr]   # верифицированные замены (Zeon Hydrin): NBR — ECO замена с низкой температурой (TR10 -44 против -31 °C), CR/neopren — Polychloroprene Replacement (значения-точки против CR в таблице Zeon), CSM — Superior Fuel Resistance vs. CSM (Fuel C 32 % против 92 %); симметризация АП12 2026-12-29, партия 10 (запись 2.6 «нерешенные проблемы.md»): + hnbr (обратные рёбра пар, утверждённых карточками-источниками)
 сравнение_структур: {}   # один промышленный вариант (сшитый вулканизат) — сравнение не требуется
 метаданные:
   версия_схемы: 10.3
@@ -80,7 +80,7 @@ cas: null                        # не заполняется по причин
     url: 'https://www.zeonchemicals.com/products/hydrin-eco; https://brpmfg.com/epichlorihydrin-rubber; https://kremer-tec.de/en/about-us/lexicon-silicone/lexicon-of-elastomer-technology/term/epichlorohydrin-rubber-eco-99.html'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-19'
+  обновлено: '2026-12-29'
 ---
 
 # Эпихлоргидриновый каучук ECO (Hydrin)
@@ -111,6 +111,7 @@ ECO (эпихлоргидриновый каучук; товарная лине�
 
 ## Аналоги и заменители
 - `xnbr` (XNBR) — эластомеры (ECO — топливостойкость)
+- [hnbr](hnbr.md) (HNBR) — эластомеры (ECO — топливостойкость с низкой температурой)
 
 NBR (карточка nbr — дешевле, ниже низкотемпературная и топливная стойкость), неопрен CR (карточка neopren — ECO: точка-за-точкой лучше в таблице Zeon при сопоставимой цене), CSM (карточка csm — Fuel C 92 % против 32 % у ECO, Zeon). Терм-обобщения вне поля (без карточек): AEM-эластомеры и NBR/PVC-компаунды — в сравнительной таблице Zeon уступают ECO по Fuel C.
 
