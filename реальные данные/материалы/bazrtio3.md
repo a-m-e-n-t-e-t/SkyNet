@@ -10,6 +10,7 @@ cas: null                        # не заполняется по причин
 структурные_варианты:
 - id: bazrtio3-polikristallicheskaya-keramika
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Спечённая поликристаллическая керамика BZT: замещение Ti→Zr в B-сайте BaTiO3 укрупняет зерно и повышает плотность керамики (Scilit: «Ba(Ti,Zr)O3 compounds produces the formation of bigger grains and materials with greater density»); Mn-легирование плёнок даёт высокий запас энергии'
@@ -63,6 +64,7 @@ cas: null                        # не заполняется по причин
   источник_url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10801699 (Salem 2024); https://www.sciencedirect.com/science/article/abs/pii/S0272884220302716 (Wang 2020); https://www.scilit.com/publications/8e27b1fea6c599ae0114559d7f917058; https://ojs.midem-drustvo.si/index.php/InfMIDEM/article/view/1797 (Konsago 2023); https://www.ias.ac.in/article/fulltext/jcsc/132/00/0130 (Psözen Aktaş 2017); https://eureka.patsnap.com/materials/barium-zirconium-titanate (Patsnap 2026); Qi 2014, Ceramics International 40(2): 2747–2750 — Direct synthesis of BZT (сниппет поиска)'
 - id: bazrtio3-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: промышленный передел BZT — поликристаллическая керамика и тонкие плёнки; монокристаллы — исследовательская экзотика; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — поликристаллическая керамика/тонкие плёнки'

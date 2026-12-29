@@ -10,6 +10,7 @@ cas: '68081-82-3'   # хлорбутилкаучук — унификация р
 структурные_варианты:
 - id: ciir-amorfnyi-vulkanizat
   вариант: аморфный
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Сшитый аморфный вулканизат хлорбутила; сырой каучук — бейлы марок Exxon™ Chlorobutyl 1066 (Mooney 38±5 — vanderbilt/lookpolymers-сниппеты: 38 ML @125 °C) и др.; хлор инертнее брома — выше стабильность при хранении (better-silicone/qcvialz); Tg −60…−70 °C (eureka-сниппет: «Tg of standard chlorobutyl rubber typically falls in the range of -60°C to -70°C»)'

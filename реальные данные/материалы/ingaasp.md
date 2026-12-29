@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: InGaAsP — че�
 структурные_варианты:
 - id: ingaasp-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Эпитаксиальные слои InGaAsP на InP (двойные гетероструктуры — powerwaywafer): структурный тип — цинковая обманка (ioffe NSM: Zinc Blende); зона прямых переходов настраивается составом: 0.75–1.35 эВ в согласовании с InP (researchgate: «span nearly a factor of two... from 0.75 eV (Ga0.53In0.47As, y=1) to 1.35 eV (InP, y=0)»; intechopen: «many band gap values from 0.75 eV to 1.35 eV which very matched to the InP in lattice»)'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: InGaAsP — че�
   источник_url: 'https://www.ioffe.ru/SVA/NSM/Semicond/GaInAsP/bandstr.html'
 - id: ingaasp-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет
   описание: 'поликристаллическая форма в источниках сессии не зафиксирована (эпитаксиальный материал) — справочный ответ пары моно↔поли'

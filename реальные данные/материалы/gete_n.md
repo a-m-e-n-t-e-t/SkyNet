@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: GeTe:N — лег
 структурные_варианты:
 - id: gete-n-kristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Кристаллическая фаза плёнок GeTe:N (рабочее состояние записи PCM): ромбоэдрическая α-GeTe, R3m № 160 — Avakyants 2024 (JETP Letters): «single-phase α-GeTe confirmed with space group R3m (no. 160)»; ферроэлектрик ниже фазового перехода в кубическую фазу ~720 К (Politecnico Milano: «Below 720 K, GeTe is a ferroelectric material with rhombohedral symmetry»); 4 структурных состояния GeTe (RG-наночастицы: 1 аморфное + 2 комнатных)'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: GeTe:N — лег
   источник_url: 'https://en.wikipedia.org/wiki/Germanium_telluride; https://m.chemicalbook.com/ChemicalProductProperty_US_CB9110070.aspx'
 - id: gete-n-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: да   # исследовательские монокристаллы α-GeTe (Avakyants 2024: «single-phase α-GeTe ... The inset shows optical image of the crystal»); блоки заполнены инвариантами пары
   описание: 'Исследовательские монокристаллы α-GeTe — сегнетоэлектрическая ромбоэдрическая фаза (Rashba-поляризация поверхности — Avakyants 2024); серийной моно-поставки нет'
@@ -114,6 +116,7 @@ cas: null   # не заполняется по причине: GeTe:N — лег
   источник_url: 'https://link.springer.com/article/10.1134/S0021364024600605; https://en.wikipedia.org/wiki/Germanium_telluride'
 - id: gete-n-amorfnyi
   вариант: аморфный
+  агрегатное_состояние: твердое
   основной: нет
   существует: да   # сброс-состояние PCM (высокое сопротивление); блоки заполнены по функции фазы (фазовый контраст PCM, не конструкционные данные)
   описание: 'Аморфная фаза плёнок GeTe:N — сброс-состояние PCM (высокое сопротивление); стабильность аморфной фазы — время удержания данных (Jagtap 2023)'

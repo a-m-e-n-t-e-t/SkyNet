@@ -10,6 +10,7 @@ cas: null   # CAS для сплава переменного состава не
 структурные_варианты:
 - id: nbti-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма — многожильные провода: филаменты Nb-Ti в Cu/Al-матрице (Wikipedia: Nb-Ti fibres in an aluminium or copper matrix); пластичный сплав — легко волочится (Wikipedia: easy workability and affordability); максимальное критическое поле ~15 Тл, магниты до ~10 Тл (Wikipedia)'
@@ -62,6 +63,7 @@ cas: null   # CAS для сплава переменного состава не
   источник_url: 'https://en.wikipedia.org/wiki/Niobium-titanium; https://www.nature.com/articles/s41598-019-50549-7; https://mriquestions.com/superconductive-design.html; https://indico.cern.ch/event/301339/contributions/688973/attachments/568795/783412/TenKate_-_ESIPAP_-_Lecture_1_-_Superconductors_for_Magnets_3Mar14.pdf; https://niobium.tech/-/media/niobiumtech/attachments-biblioteca-tecnica/nt_fabrication-and-application-of-nbti-and-12035-04-0-superconductors.pdf'
 - id: nbti-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: промышленная форма — поли-филаменты в Cu/Al-матрице; монокристаллы Nb-Ti не производятся; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — многожильный провод'

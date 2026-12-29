@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: Hg1−xCdxTe — 
 структурные_варианты:
 - id: hgcdte-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма: эпитаксиальные монокристаллические слои Hg1−xCdxTe (LPE/MOVPE/MBE на подложках CdZnTe, Si, GaAs — Wikipedia «HgCdTe growth techniques»; Ghandhi 1989 — OMVPE-слои); объёмные монокристаллы (Bridgman-семейство). Структура — цинковая обманка: «two interpenetrating face-centered cubic lattices» (Wikipedia), катионы Hg/Cd статистически смешаны'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: Hg1−xCdxTe — 
   источник_url: 'https://en.wikipedia.org/wiki/Mercury_cadmium_telluride; http://antonirogalski.com/wp-content/uploads/2011/12/HgCdTe-infrared-detector-material-history-status-and-oulook.pdf'
 - id: hgcdte-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный ответ пары моно↔поли: приборные формы — эпитаксиальные монокристаллы; поликристаллический МКТ в источниках сессии не фигурирует — свойства не заполняются
   описание: 'Справочный: поликристаллическая форма в сессии не зафиксирована (детекторный материал — эпитаксиальные слои и монокристаллы)'

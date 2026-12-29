@@ -10,6 +10,7 @@ cas: '12049-50-2'   # CAS титаната кальция CaTiO3: PubChem CID 16
 структурные_варианты:
 - id: catio3-polikristallicheskaya-keramika
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Спечённая поликристаллическая керамика CaTiO3 перовскитной структуры; синтез твёрдофазной реакцией CaCO3 + TiO2 (ResearchGate: Processing and characterization of CaTiO3 perovskite ceramics); высокая термическая стабильность — без разложения и фазовых переходов при прокаливании до 800 °C (AbdulKareem 2021)'
@@ -62,6 +63,7 @@ cas: '12049-50-2'   # CAS титаната кальция CaTiO3: PubChem CID 16
   источник_url: 'https://en.wikipedia.org/wiki/Calcium_titanate; https://www.azom.com/article.aspx?ArticleID=2285 (Goodfellow); https://www.sciencedirect.com/science/article/abs/pii/S2214785320403645 (AbdulKareem 2021); https://www.researchgate.net/publication/269928657_Processing_and_characterization_of_CaTiO3_perovskite_ceramics'
 - id: catio3-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: монокристаллы CaTiO3 — исследовательская экзотика; промышленный передел — поликристаллический порошок/керамика; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — поликристаллическая керамика'

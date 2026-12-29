@@ -10,6 +10,7 @@ cas: '68441-14-5'   # бромбутилкаучук: Reliance-Sibur SDS (Bromob
 структурные_варианты:
 - id: biir-amorfnyi-vulkanizat
   вариант: аморфный
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Сшитый аморфный вулканизат бромбутила; сырой каучук — бейлы марок Exxon™ Bromobutyl 2255 (Mooney 46±5 — vanderbilt-сниппет) и др.; вулканизуется быстрее хлорбутила (vanderbilt: «BROMOBUTYL grades are faster curing than CHLOROBUTYL») и бутила; совулканизуется с диеновыми каучуками (vanderbilt: greater cure compatibility in blends)'

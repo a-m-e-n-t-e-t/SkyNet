@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: керамика 
 структурные_варианты:
 - id: ndbco-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Bulk NdBCO с высоким Tc 95 К и резким сверхпроводящим переходом (Wiley eem2.70491); внутренняя хрупкость (Wiley: intrinsic brittleness — как всё REBCO-семейство); компенсация Ba/Nd-замещения кислородным контролем (Flor 1999)'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: керамика 
   источник_url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://onlinelibrary.wiley.com/doi/full/10.1002/eem2.70491; https://www.sciencedirect.com/science/article/abs/pii/S0921453499002609; https://inis.iaea.org/records/tfmhw-f7v39; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
 - id: ndbco-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: да   # эпитаксиальные NdBCO-плёнки (Xu 2012: YBCO-буферизованные NdBCO-плёнки с усиленным superheating-эффектом для затравок); блоки заполнены причинами (номиналы плёнок/монокристалла в источниках сессии — долг поиска)
   описание: 'Эпитаксиальные плёнки NdBCO — усиленная термостабильность superheating-эффекта, затравки роста (Xu 2012, INIS); bulk-монокристаллы — научная форма'

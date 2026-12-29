@@ -10,6 +10,7 @@ cas: '1308-38-9'   # верифицировано 2026-12-21 веб-поиско
 структурные_варианты:
 - id: cr2o3-polikristallicheskaya-keramika
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Поликристаллическая керамика/покрытия Cr2O3 (α-Cr2O3 эсколаит — кристаллическая фаза ALD-плёнок, Jõgiaas 2021): высокая твёрдость (ALD-плёнки 12–22 ГПа; покрытия 1200–2000 HV — Patsnap), износо- и коррозионная стойкость (Oerlikon); mechanically protective thin film для MEMS (Jõgiaas 2021)'
@@ -62,6 +63,7 @@ cas: '1308-38-9'   # верифицировано 2026-12-21 веб-поиско
   источник_url: 'https://en.wikipedia.org/wiki/Chromium(III)_oxide; https://pmc.ncbi.nlm.nih.gov/articles/PMC8746367 (Jõgiaas 2021); https://eureka.patsnap.com/materials/chromium-oxide-ceramic-coating; https://www.oerlikon.com/ecoma/files/DSM-0387_Cr2O3_40TiO2.pdf; https://www.sciencedirect.com/science/article/abs/pii/S0301679X21004278 (Liao 2022)'
 - id: cr2o3-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: промышленный передел — порошок/покрытия/плёнки; монокристаллы эсколаита — исследовательская экзотика; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — порошок/покрытия/плёнки'

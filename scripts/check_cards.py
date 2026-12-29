@@ -100,6 +100,9 @@ from konstanty import (  # noqa: F401 — ре-экспорт для потре�
     SREDY_DETAILNO,
     SREDY_HIMSTOIKOSTI,
     TIPY_MODELEI,
+    AGREGATNYE_SOSTOYANIYA,
+    POLYA_NEPRIMENIMYE_ZHIDKOST_GAZ,
+    SOSTOYANIE_PO_VARIANTU,
     VARIANTY_STRUKTUR,
     WIEDEMANN_POROG_METALLA,
     WIEDEMANN_T_K,
@@ -695,6 +698,40 @@ def check_card(card: dict, fix: bool, errors: list[str], fixes: list[str]) -> bo
                 # подавления»: fix первого не должен вскрывать следующий)
                 errors.append(f"{tag}: вариант {bv!r} вне enum (14 значений, v10.1)")
             for v in sv:
+                # 2026-12-29 (записи 3–4 «нерешенных проблем»: агрегатные
+                # состояния вариантов + опциональность полей по состоянию):
+                # агрегатное_состояние — enum + согласованность с «вариант»;
+                # для жидкого/газообразного числа в неприменимых полях механики
+                # и непустая кристаллография — ошибка
+                sost = v.get("агрегатное_состояние")
+                varnt = str(v.get("вариант"))
+                if sost is not None:
+                    if str(sost) not in AGREGATNYE_SOSTOYANIYA:
+                        errors.append(f"{tag}: агрегатное_состояние {sost!r} вне "
+                                      f"enum (3 значения: {'|'.join(AGREGATNYE_SOSTOYANIYA)})")
+                    ozh = SOSTOYANIE_PO_VARIANTU.get(varnt)
+                    if ozh and str(sost) != ozh:
+                        errors.append(f"{tag}: агрегатное_состояние {sost!r} "
+                                      f"не согласовано с вариантом {varnt!r} "
+                                      f"(ожидалось {ozh!r})")
+                if varnt in ("жидкость", "газ") or str(sost) in ("жидкое", "газообразное"):
+                    sost_ispr = str(sost) if sost is not None else varnt
+                    mekh = v.get("механические")
+                    if isinstance(mekh, dict):
+                        for pole in POLYA_NEPRIMENIMYE_ZHIDKOST_GAZ:
+                            zn = mekh.get(pole)
+                            if isinstance(zn, (int, float)) and not isinstance(zn, bool):
+                                errors.append(f"{tag}: вариант {v.get('id')!r} ({sost_ispr}): "
+                                              f"механические.{pole} = {zn!r} — поле "
+                                              "неприменимо для жидкого/газообразного "
+                                              "агрегатного состояния (правило физических "
+                                              "причин, класс агрегатного состояния; "
+                                              "значение-причина в поле)")
+                    kgd = v.get("кристаллография")
+                    if isinstance(kgd, dict) and kgd:
+                        errors.append(f"{tag}: вариант {v.get('id')!r} ({sost_ispr}): "
+                                      "кристаллография непуста — для жидкого/газообразного "
+                                      "блок опускается (шаблон v10.3)")
                 _fizicheskii_audit(v, tag, errors)
                 kg = v.get("кристаллография")
                 if isinstance(kg, dict) and kg.get("сингония") is not None:

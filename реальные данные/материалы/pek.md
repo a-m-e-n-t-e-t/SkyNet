@@ -8,6 +8,7 @@ cas: '29658-26-2'   # полиэфиркетон PEK — верифициров�
 структурные_варианты:
 - id: pek-полукристаллический
   вариант: полукристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'полукристаллический высокотемпературный термопласт: VICTREX HT — «unreinforced PolyEtherKetone (PEK), semi crystalline, fine powder for compression moulding, easy flow» (TDS HT P22PF); Tg выше и ползучесть ниже, чем у традиционного PEEK (Victrex-блог)'

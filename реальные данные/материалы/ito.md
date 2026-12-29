@@ -10,6 +10,7 @@ cas: '50926-11-9'   # ltschem SDS «Indium Tin Oxide (In2O3-SnO2)»; ascent-petr
 структурные_варианты:
 - id: ito-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма: керамические мишени магнетронного распыления + нанокристаллические плёнки 100–300 нм (indium.com) на стекле/полимере; базовая матрица — кубический биксбит In2O3 (Zhang 2009, ACS: «body-centered cubic bixbyite structure, space group Ia3») с оловом в замещении'
@@ -62,6 +63,7 @@ cas: '50926-11-9'   # ltschem SDS «Indium Tin Oxide (In2O3-SnO2)»; ascent-petr
   источник_url: 'https://www.samaterials.com/indium/491-indium-tin-oxideito-sputtering-targets.html; https://www.universitywafer.com/ito-semiconductor.html'
 - id: ito-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный ответ пары моно↔поли: монокристаллы In2O3 — исследовательские (Zhang 2009 — плёнки на ZrO2(111)); серийной формы нет — свойства не заполняются
   описание: 'Справочный: исследовательская экзотика (монокристаллические плёнки In2O3(111) на цирконий-иттриевой подложке — Zhang 2009)'

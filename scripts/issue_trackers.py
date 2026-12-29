@@ -2227,6 +2227,7 @@ def build_5(b: Baza, root: pathlib.Path) -> str:
 ENUM_SOOTVETSTVIYA = [
     ("шаблоны/шаблон_материала.md", "класс", "KLASSY_MATERIALOV"),
     ("шаблоны/шаблон_материала.md", "вариант", "VARIANTY_STRUKTUR"),
+    ("шаблоны/шаблон_материала.md", "агрегатное_состояние", "AGREGATNYE_SOSTOYANIYA"),
     ("шаблоны/шаблон_материала.md", "сингония", "SINGONII"),
     ("шаблоны/шаблон_технологии.md", "категория", "KATEGORII_TEHNOLOGII"),
     ("шаблоны/шаблон_изделия.md", "категория", "KATEGORII_IZDELI"),

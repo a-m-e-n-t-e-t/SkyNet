@@ -10,6 +10,7 @@ cas: '1314-98-3'   # chembk (страница вещества); samaterials/aze
 структурные_варианты:
 - id: zns-polikristallicheskyi-cvd
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма: CVD-поликристаллическая ИК-оптика (окна/линзы 0.45–13 мкм — мультспектральная марка Cleartran по Guide IR; full-band CVD-окна 0.4–12 мкм — made-in-china); ваферы — тоже поликристаллические (samaterials: «Crystal Structure: Polycrystalline»)'
@@ -62,6 +63,7 @@ cas: '1314-98-3'   # chembk (страница вещества); samaterials/aze
   источник_url: 'https://www.chembk.com/en/chem/1314-98-3; https://m.made-in-china.com/product/for-Full-Band-of-400nm-12000nm-Infrared-Optics-CVD-Zns-Windows-1976475515.html; https://www.azealphysical.com/products/zinc-sulfide-zns-cas-1314-98-3.html'
 - id: zns-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный ответ пары моно↔поли: серийно монокристалл ZnS не производится — даже «ваферы» samaterials поликристаллические; исследовательская экзотика — свойства не заполняются
   описание: 'Справочный: монокристаллы — исследовательская экзотика; промышленность использует CVD-поликристалл'

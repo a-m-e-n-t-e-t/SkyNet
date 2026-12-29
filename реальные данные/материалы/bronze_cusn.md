@@ -10,6 +10,7 @@ cas: null                        # не заполняется по причин
 структурные_варианты:
 - id: bronze_cusn-polikristallicheskii
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Поликристаллическая деформируемая бронза Cu-Sn (CuSn8 как марка-представитель): высокая прочность и пружинные свойства после холодной деформации («achieves its highest mechanical properties through cold working» — Hubs), стойкость к коррозии; детали штамповкой и разъёмные контакты (CuSn8 datasheet)'
@@ -62,6 +63,7 @@ cas: null                        # не заполняется по причин
   источник_url: 'https://www.hubs.com/knowledge-base/heavy-duty-applications-for-cusn8-tin-bronze; https://www.azom.com/article.aspx?ArticleID=6415; https://www.scribd.com/document/384235180/Cusn8-Pna-283-En; https://en.wikipedia.org/wiki/Bronze; https://jtcopper.com/code/en/cusn8-phosphor-bronze'
 - id: bronze_cusn-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: промышленный передел — деформируемая/литая бронза; монокристаллы не производятся; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — деформируемый/литой сплав'

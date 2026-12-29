@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: керамика 
 структурные_варианты:
 - id: gdbco-monozernovoi_bulk
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Однозерновые (single-grain) bulk-керамические GdBCO/Ag — носители рекордных захваченных полей: 17.6 Тл — мировой рекорд для GdBCO single grains (Ishibashi 2022, IOPScience); GdBCO/Ag с Gd-211-частицами 0.8 мкм — 1.5 Тл при 77 К (Nariki 2001); механика — слабое место REBCO-булок (Huang 2022, Cambridge: poor mechanical properties)'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: керамика 
   источник_url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://iopscience.iop.org/article/10.1088/1742-6596/2323/1/012022/pdf; https://www.sciencedirect.com/science/article/abs/pii/S0921453401003525; https://www.repository.cam.ac.uk/items/ee5b88c6-d502-469c-ae10-626a95aebd62; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
 - id: gdbco-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: да   # 2G-ленты: эпитаксиальная GdBCO-плёнка в многослойной ленте (промышленная форма REBCO после 2010 — Wikipedia); блоки заполнены причинами (номиналы ленты в источниках сессии — долг поиска)
   описание: 'Промышленная 2G-форма REBCO: coated conductor — многослойная лента с REBCO-слоем; хрупкость керамики решается ленточной архитектурой (Wikipedia: difficult to create wires → tapes with different layers)'

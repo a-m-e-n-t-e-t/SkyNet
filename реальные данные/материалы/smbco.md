@@ -10,6 +10,7 @@ cas: null   # не заполняется по причине: керамика 
 структурные_варианты:
 - id: smbco-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Bulk-керамика SmBCO — предмет обработки (Namburi 2021: processing of bulk (RE)BCO): снижение температуры плавления с ростом BaO₂ (16–18 %); позиционируется в (LRE)BCO-блоке — модификация свойств лёгких РЗЭ; хрупкость — общая для REBCO'
@@ -62,6 +63,7 @@ cas: null   # не заполняется по причине: керамика 
   источник_url: 'https://en.wikipedia.org/wiki/Rare-earth_barium_copper_oxide; https://api.repository.cam.ac.uk/server/api/core/bitstreams/4fbe43d5-1ac0-4985-9dd7-6b6dfccacc5d/content; https://pubs.aip.org/aip/ltp/article/43/10/1125/252282/High-temperature-superconductors-of-the-family-RE'
 - id: smbco-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: да   # однозерновые bulk (single-grain) — Namburi 2021: (YSN)BCO single Tc 93 К; блоки заполнены причинами (номиналы Sm-123-монокристалла в источниках сессии — долг поиска)
   описание: 'Однозерновые bulk (single grain) — форма (LRE)BCO-обработки (Namburi 2021); (YSN)BCO-однофазный образец с Tc 93 К — смешанный Y-Sm-Nd, в карточку Sm-123 не входит'

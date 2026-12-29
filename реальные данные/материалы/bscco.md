@@ -10,6 +10,7 @@ cas: null                        # не заполняется по причин
 структурные_варианты:
 - id: bscco-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма — многожильная лента powder-in-tube: поликристаллические керамические филаменты Bi-2223 в серебряной матрице (Wikipedia: precursor powders packed into silver tube, extruded, repacked, rolled into flat tape); лента 4 мм × 0.2 мм несёт 200 А при 77 К, Jc филаментов 5 кА/мм²'
@@ -62,6 +63,7 @@ cas: null                        # не заполняется по причин
   источник_url: 'https://en.wikipedia.org/wiki/Bismuth_strontium_calcium_copper_oxide; https://global-sei.com/technology/tr/bn91/pdf/E91-12.pdf; https://sumitomoelectric.com/sites/default/files/2020-12/download_documents/84-03.pdf; https://patents.google.com/patent/US5661114A/en'
 - id: bscco-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный вариант пары моно↔поли: промышленная форма — поликристаллические филаменты в Ag-матрице; монокристаллы Bi-2223 не производятся; свойства не заполняются
   описание: 'Справочный: промышленно не производится; носитель — многожильная ПВТ-лента'

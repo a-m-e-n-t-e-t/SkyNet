@@ -10,6 +10,7 @@ cas: '12063-98-8'   # CAS Common Chemistry; Alfa Chemistry; chemicalbook
 структурные_варианты:
 - id: gap-monokristallicheskyi
   вариант: монокристаллический
+  агрегатное_состояние: твердое
   основной: да
   существует: да
   описание: 'Промышленная форма: монокристаллы/ваферы GaP (подложки — itl-vacuum; «pale-orange, transparent crystals or whiskers up to 2 cm» — chemicalbook); решётка 5.4505 Å при 300 К (ioffe NSM «Basic Parameters of GaP»); легирование: доноры S/Se/Te, акцепторы Zn/Cd/Mg/Be (eureka-сводка)'
@@ -62,6 +63,7 @@ cas: '12063-98-8'   # CAS Common Chemistry; Alfa Chemistry; chemicalbook
   источник_url: 'https://en.wikipedia.org/wiki/Gallium_phosphide; https://www.ioffe.ru/SVA/NSM/Semicond/GaP/basic.html'
 - id: gap-polikristallicheskyi
   вариант: поликристаллический
+  агрегатное_состояние: твердое
   основной: нет
   существует: нет   # справочный ответ пары моно↔поли: промышленная форма — монокристалл (ваферы); поликристалл — только сырьё для выращивания (azom: «polycrystalline compound semiconductor» — материалная характеристика) — свойства не заполняются
   описание: 'Справочный: поликристаллический GaP — синтез/сырьё для выращивания монокристаллов; приборные формы — монокристаллические'
