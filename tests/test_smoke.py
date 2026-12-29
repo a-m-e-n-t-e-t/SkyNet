@@ -233,3 +233,125 @@ def test_vse_skripty_kompiliruyutsya():
     assert ok, ("compileall: в scripts/ есть файл с синтаксической "
                 "ошибкой — исторический слой не должен падать молча "
                 "(запись 3.13)")
+
+
+# ── запись 4.9 «проблемы/нерешенные проблемы.md» (2026-12-29): fixture-слой ──
+# фабрика мини-репозитория с настраиваемой историей (полный / один коммит /
+# мелкий клон) + фабрика карточек с полем проверки — делает возможными
+# регрессии на детектор схлопнутой истории (записи 2.3/3.4) и мелкий клон
+# (запись 2.1), которые нельзя проверить на живой базе.
+
+KARTOCHKA_BEZ_POLYA = textwrap.dedent("""\
+    ---
+    id: material_test_bez_polya
+    тип: материал
+    ---
+    # Тестовый материал без поля проверки
+    """)
+
+KARTOCHKA_SO_STAROY_PROVERKOI = textwrap.dedent("""\
+    ---
+    id: material_test_so_proverkoy
+    тип: материал
+    проверка_на_галлюцинации: 2020-01-01   # проверка на галлюцинации — отдельный цикл
+    ---
+    # Тестовый материал со старой датой проверки
+    """)
+
+
+def _mini_repo(tmp_path: pathlib.Path, *, commity: int = 1,
+               melkii: bool = False) -> pathlib.Path:
+    """Мини-репозиторий базы: карточка без поля + карточка со старой
+    датой проверки (после первого коммита изменяется — становится
+    «устаревшей» при полной истории). Возвращает путь КЛОНА:
+    commity=2, melkii=False — полная история (устаревшая видна);
+    commity=1 — история из одного коммита (не shallow: rev-list=1);
+    melkii=True — мелкий клон (fetch-depth 1)."""
+    import subprocess as sp
+    src = tmp_path / "src"
+    zone = src / "реальные данные" / "материалы"
+    zone.mkdir(parents=True)
+    (zone / "test_bez_polya.md").write_text(KARTOCHKA_BEZ_POLYA,
+                                            encoding="utf-8")
+    kart = zone / "test_so_proverkoy.md"
+    kart.write_text(KARTOCHKA_SO_STAROY_PROVERKOI, encoding="utf-8")
+
+    def git(*argv):
+        r = sp.run(["git", *argv], cwd=src, capture_output=True, text=True,
+                   check=False)  # PLW1510: проверяется assert'ом ниже
+        assert r.returncode == 0, f"git {argv}: {r.stderr}"
+        return r.stdout
+
+    git("init", "-q")
+    git("config", "user.email", "test@example.com")
+    git("config", "user.name", "test")
+    git("add", "-A")
+    git("commit", "-qm", "коммит 1: две карточки")
+    if commity >= 2:
+        # изменение карточки проверки ПОЗЖЕ её даты проверки → stale
+        kart.write_text(KARTOCHKA_SO_STAROY_PROVERKOI.replace(
+            "# Тестовый материал", "# Тестовый материал (изменён)"),
+            encoding="utf-8")
+        git("add", "-A")
+        git("commit", "-qm", "коммит 2: изменение проверенной карточки")
+    klon = tmp_path / ("klon_melkii" if melkii else "klon")
+    argv = ["git", "clone", "-q"]
+    if melkii:
+        argv += ["--depth", "1"]
+    argv += [src.as_uri(), str(klon)]
+    r = sp.run(argv, capture_output=True, text=True, check=False)  # PLW1510
+    assert r.returncode == 0, f"clone: {r.stderr}"
+    return klon
+
+
+def test_detektor_shlopnutoi_istorii_na_fiksturah(tmp_path):
+    """Регрессии записей 2.3/3.4 (детектор схлопнутой истории) на
+    фабрике мини-репо: полная история — устаревшая проверка В очереди;
+    один коммит — устаревшие НЕ в очереди, причина rev-list=1;
+    мелкий клон — MelkiiKlon (отказ вместо ложных дат, запись 2.1);
+    мелкий клон с обходом — очередь только «без поля»."""
+    put_skriptov = str(KOREN / "scripts")
+    sys.path.insert(0, put_skriptov)
+    try:
+        import dependency_map as dm
+        import proverka_gallyutsinatsiy as pg
+        # ── полная история (2 коммита): stale видна ──
+        klon = _mini_repo(tmp_path / "a", commity=2)
+        monkeyROOT = pg.ROOT
+        pg.ROOT = klon
+        try:
+            st, och, _r = pg.build_queue()
+            faily = {r["файл"] for r in och}
+            assert "реальные данные/материалы/test_bez_polya.md" in faily
+            assert "реальные данные/материалы/test_so_proverkoy.md" in faily, \
+                "полная история: устаревшая проверка обязана быть в очереди"
+            assert st["даты_недостоверны"] == ""
+            # ── один коммит (не shallow, rev-list=1): MelkiiKlon — отказ
+            # вместо ложных дат (после унификации 3.3 абсолютный признак
+            # поднимается из общего daty_failov раньше мягких эвристик) ──
+            klon1 = _mini_repo(tmp_path / "b", commity=1)
+            pg.ROOT = klon1
+            try:
+                pg.build_queue()
+                raise AssertionError("один коммит: ждали MelkiiKlon")
+            except dm.MelkiiKlon as e:
+                assert "один коммит" in str(e)
+            # ── мелкий клон: MelkiiKlon вместо ложных дат ──
+            klonm = _mini_repo(tmp_path / "c", melkii=True)
+            pg.ROOT = klonm
+            try:
+                pg.build_queue()
+                raise AssertionError("мелкий клон: ждали MelkiiKlon")
+            except dm.MelkiiKlon:
+                pass
+            # ── мелкий клон с обходом: только «без поля» ──
+            dm.obezredit_melkii_klon(klonm)
+            stm, ochm, _r = pg.build_queue()
+            fm = {r["файл"] for r in ochm}
+            assert fm == {"реальные данные/материалы/test_bez_polya.md"}, \
+                f"обход: только карточка без поля; факт: {fm}"
+            assert "мелкий клон" in stm["даты_недостоверны"]
+        finally:
+            pg.ROOT = monkeyROOT
+    finally:
+        sys.path.remove(put_skriptov)
