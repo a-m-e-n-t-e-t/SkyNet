@@ -11,7 +11,7 @@
     url: https://www.edgeimpulse.com/blog/edge-impulse-launches-official-support-for-brainchip-akd1000-and-metatf-framework (проверено 2026-12-23 — сниппет)
     дата: 2026-12-23
   создано: 2026-12-23
-  обновлено: 2026-12-23
+  обновлено: 2026-12-29
 id: izdelie_brainchip_akd1000
 тип: изделие
 категория: электроника
@@ -139,8 +139,8 @@ scaling_type: количественный
 
 полнота_состава:
   статус: не_проверено
-  причина: 'архитектура Akida (1–256 узлов × 4 NPU + локальная SRAM, event-based, CNN/MetaTF) подтверждена сниппетами Edge Impulse и BrainChip/DigiKey (прямое извлечение полных страниц не выполнялось); масса/габариты/потребление серий не опубликованы в сессии — долги поиска; прецедент форм-фактора — из данных заглушки (разбор halve); пассивы/разъём — класс-оценки; пробованные запросы: "BrainChip AKD1000 Akida M.2 card NCM cores SRAM specifications"'
-  проверено: '2026-12-23'
+  причина: 'частичная сверка (раунд 48, 2026-12-29): форм-фактор карты — M.2 2260 B+M Key для edge AI (BrainChip shop — подтверждён); SoC AKD1000 — массив 20 NPU-ядер, интерфейс LPDDR4 для промежуточных данных и весов (Product Brief AKD1000 SoC — подтверждён); распаянная на карте память (марка/объём LPDDR4) производителем не публикуется — долг поиска (объём/марка LPDDR4 карты); полный teardown/BOM карты в открытых источниках не найден — пробованные запросы: «BrainChip AKD1000 Akida M.2 card NCM cores SRAM specifications», «BrainChip AKD1000 teardown internal board» — не найден; масса/габариты/потребление серий не опубликованы — долги поиска; пассивы/разъём — класс-оценки; прецедент форм-фактора — из данных заглушки (разбор halve)'
+  проверено: '2026-12-29'
 
 ---
 
@@ -162,6 +162,8 @@ Dev-комплект BrainChip AKD1000: нейроморфный процесс�
 - `часть_brainchip_akd1000_plata_m2` — плата M.2 (fr4);
 - `часть_brainchip_akd1000_passivnye_komponenty` — пассивные компоненты (MLCC);
 - `часть_brainchip_akd1000_razem_m2` — разъём M.2;
+
+Сверка раунда 48 (2026-12-29): форм-фактор M.2 2260 B+M Key и SoC (20 NPU-ядер, интерфейс LPDDR4) подтверждены источниками BrainChip (shop, Product Brief); полный teardown-перечень карты не публикуется — перечисление пробованных запросов в поле полнота_состава; распаянная память — долг поиска (марка/объём).
 
 ## Используемые материалы
 
@@ -195,6 +197,8 @@ M.2 B+M Key / E Key; масштаб Akida 1–256 узлов; PCIe/USB-инте�
 
 - Edge Impulse — Official Support for BrainChip AKD1000 and MetaTF (сниппет: 1–256 узлов, 4 NPU, локальная SRAM): https://www.edgeimpulse.com/blog/edge-impulse-launches-official-support-for-brainchip-akd1000-and-metatf-framework (проверено 2026-12-23 — сниппет)
 - EIN Presswire — BrainChip Akida Boards and AI Dev Kits at DigiKey (сниппет: AKD1000 ускоряет CNN, digital event-based): https://www.einpresswire.com/article/850336856/brainchip-expands-global-reach-announces-akida-boards-and-ai-development-kits-available-at-digikey (проверено 2026-12-23 — сниппет)
+- BrainChip Shop — AKD1000 M.2 Card B+M Key (M.2 2260, edge AI прототипирование, Raspberry Pi 5): https://shop.brainchipinc.com/products/m-2-card-m-key (проверено 2026-12-29)
+- BrainChip — AKD1000 Akida SoC Product Brief V2.3 (массив 20 NPU-ядер; интерфейсы памяти LPDDR4 для промежуточных данных и весов): https://brainchip.com/wp-content/uploads/2025/08/Akida-AKD1000-SoC-Product-Brief-V2.3-Aug.25.pdf (проверено 2026-12-29)
 - Данные заглушки карточки (M.2 B+M/E Key; edge-ИИ; прецедент halve) — сохранены.
 - Материалы — класс-оценки; массы узлов — доли. Долг поиска: типоразмер M.2, потребление, техпроцесс чипа.
 
