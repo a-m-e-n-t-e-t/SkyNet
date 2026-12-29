@@ -195,6 +195,7 @@ def test_kollektory_kartochek_sovpadayut():
     try:
         import check_cards
         import generate_lists
+        import proverka_gallyutsinatsiy as pg
         from baza import Baza
         b = Baza(KOREN)
         bb = {c["path"] for c in b.cards}
@@ -208,5 +209,12 @@ def test_kollektory_kartochek_sovpadayut():
         assert gl == bb, (
             "generate_lists расходится с Baza: "
             f"только у GL {len(gl - bb)}, только у Baza {len(bb - gl)}")
+        # запись 4.1: очередь галлюцинаций строится тем же единым сканом —
+        # множество файлов совпадает с Baza (критерий записи: ⊆; после
+        # унификации — равенство)
+        gq = {c["path"] for c in pg.collect_cards()}
+        assert gq == bb, (
+            "очередь галлюцинаций расходится с Baza: "
+            f"только в очереди {len(gq - bb)}, только у Baza {len(bb - gq)}")
     finally:
         sys.path.remove(put_skriptov)

@@ -47,8 +47,10 @@
                                            # отдельный цикл (не цикл свежести
                                            # и не пересмотр по трекеру)
 
-Только stdlib; зоны — ZONY_PLANO из konstanty.py (единый источник констант),
-реализации — результаты/модели глубины 4 (как check_cards.collect_cards).
+Только stdlib; сбор — ЕДИНЫЙ скан baza.Baza (запись 4.1, 2026-12-29):
+зоны — ZONY_PLANO из konstanty.py (единый источник констант), реализации —
+результаты/модели ВСЕХ глубин (как check_cards.collect_cards после
+унификации 2.4/3.1).
 """
 import argparse
 import json
@@ -60,6 +62,7 @@ from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from konstanty import ZONY_PLANO  # noqa: E402 — единый источник зон
+from baza import Baza  # noqa: E402 — единый скан базы (запись 4.1)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -68,23 +71,31 @@ RE_PROVERKA = re.compile(r"^проверка_на_галлюцинации:\s*(\
 
 
 def collect_cards() -> list[dict]:
-    """Все карточки базы: плоские зоны ZONY_PLANO + реализации глубины 4."""
+    """Все карточки базы: ЕДИНЫЙ скан baza.Baza (запись 4.1 «нерешенные
+    проблемы.md», 2026-12-29) — то же множество файлов, что у check_cards /
+    generate_lists / трекеров; реализации — ВСЕХ глубин (прежде ручная
+    glob-выборка с фильтром «глубина ровно 4»: 27 карточек — корневые
+    «доработанная ии реализация» и их части — физически не попадали в
+    очередь галлюцинаций). Тип — ожидаемый тип зоны (ZONY_PLANO), как у
+    check_cards (фильтр --tip сохраняет прежнюю семантику); повреждённые
+    файлы (b.broken) — тоже кандидаты: поле проверки может быть в
+    непарсируемом front matter, текст читается regex'ом."""
+    b = Baza(ROOT)
+    zona_tip = {rel: tip for rel, _kind, tip, _shablon in ZONY_PLANO}
     cards: list[dict] = []
-    for rel, tip, _id_tip, _shablon in ZONY_PLANO:
-        zone_dir = ROOT / rel
-        if not zone_dir.is_dir():
-            continue
-        for p in sorted(zone_dir.glob("*.md")):
-            if p.name.startswith("_"):
-                continue
-            cards.append({"path": p, "зона": rel, "тип": tip})
-    res = ROOT / "результаты" / "модели"
-    if res.is_dir():
-        # результаты/модели/<модель>/<тип реализация>/<имя>/_index.md — глубина 4
-        for p in sorted(res.rglob("_index.md")):
-            if len(p.relative_to(res).parts) == 4:
-                cards.append({"path": p, "зона": "результаты/модели",
-                              "тип": "реализация_модели"})
+    for c in b.cards:
+        if c["zone"] == "результаты/модели":
+            cards.append({"path": c["path"], "зона": c["zone"],
+                          "тип": "реализация_модели"})
+        elif c["zone"] in zona_tip:
+            cards.append({"path": c["path"], "зона": c["zone"],
+                          "тип": zona_tip[c["zone"]]})
+    for rel, _prichina in b.broken:
+        zone = "/".join(pathlib.Path(rel).parts[:2])
+        tip = "реализация_модели" if zone == "результаты/модели" \
+            else zona_tip.get(zone, "")
+        if tip:
+            cards.append({"path": ROOT / rel, "зона": zone, "тип": tip})
     return cards
 
 
