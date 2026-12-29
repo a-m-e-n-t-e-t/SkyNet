@@ -56,7 +56,6 @@ import argparse
 import json
 import pathlib
 import re
-import subprocess
 import sys
 from collections import Counter
 
@@ -101,21 +100,16 @@ def collect_cards() -> list[dict]:
 
 
 def git_dates(paths: list[pathlib.Path]) -> dict[str, str]:
-    """Дата последнего коммита, коснувшегося каждого файла (ГГГГ-ММ-ДД)."""
-    rel_set = {str(p.relative_to(ROOT)) for p in paths}
-    out = subprocess.run(
-        ["git", "-c", "core.quotepath=false", "log", "--name-only",
-         "--format=@%ad", "--date=short", "--"],
-        cwd=ROOT, capture_output=True, text=True, check=True).stdout
-    dates: dict[str, str] = {}
-    cur = None
-    for line in out.splitlines():
-        line = line.strip()
-        if line.startswith("@"):
-            cur = line[1:]
-        elif line and line in rel_set and line not in dates:
-            dates[line] = cur
-    return dates
+    """Дата последнего коммита, коснувшегося каждого файла (ГГГГ-ММ-ДД).
+
+    Запись 3.3 «нерешенные проблемы.md» (2026-12-29): ЕДИНЫЙ кэш дат —
+    dependency_map.daty_failov (один полный git log на процесс, кэш
+    _DATY_KESH; прежде здесь был собственный полный git log — второй
+    обход всей истории за ночной прогон ediny_treker, ~1,4 с). Дни —
+    срез ISO-UTC-даты daty_failov; мелкий клон — MelkiiKlon (обход —
+    флаг --daty-nedostovereny, как у ediny_treker)."""
+    polnye = dm.daty_failov(ROOT)
+    return {rel: d[:10] for rel, d in polnye.items()}
 
 
 def _podozrenie_istorii(rows: list[dict], missing: list[dict],
@@ -219,7 +213,19 @@ def report(stats: dict, queue: list[dict], limit: int) -> None:
           "«проверка_на_галлюцинации» датой проверки.")
 
 
-def main() -> None:
+def main() -> int:
+    """Точка входа: MelkiiKlon (мелкий клон без обхода) — человекочитаемая
+    диагностика без трейсбека (записи 2.1/3.3 «нерешенные проблемы.md»,
+    2026-12-29: git_dates теперь на общем кэше daty_failov)."""
+    try:
+        _main()
+        return 0
+    except dm.MelkiiKlon as e:
+        print(f"! {e}")
+        return 2
+
+
+def _main() -> None:
     ap = argparse.ArgumentParser(
         description="Очередь кандидатов цикла «проверка на галлюцинации» "
                     "(отдельный цикл, не цикл свежести и не пересмотр по трекеру)")
@@ -240,7 +246,16 @@ def main() -> None:
     ap.add_argument("--bez-daty", action="store_true",
                     help="только карточки без поля проверки (ядро очереди, "
                          "запись 2.7)")
+    ap.add_argument("--daty-nedostovereny", action="store_true",
+                    help="обход мелкого клона (запись 2.1/3.3): очередь без "
+                         "карты дат git с предупреждением — только карточки "
+                         "без поля проверки")
     args = ap.parse_args()
+
+    if args.daty_nedostovereny:
+        dm.obezredit_melkii_klon(ROOT)
+        print("Обход мелкого клона: --daty-nedostovereny — даты недостоверны, "
+              "устаревшие НЕ в очереди", file=sys.stderr)
 
     stats, queue, _rows = build_queue()
     # ограничители области (записи 3.10/4.7): партиями «по типу/зоне» без
@@ -275,4 +290,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
