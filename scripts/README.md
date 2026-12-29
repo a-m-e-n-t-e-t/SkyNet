@@ -130,7 +130,7 @@ cascade_invalidate — в едином трекере `ediny_treker.py`; дет�
 | `migrate_cas_split_groups.py`, `cas_split_content.py`, `cards_content_a/b/c.py` | разбиение групп-карточек (PE/PP, CNT, PBtE) и слияние дубликатов по CAS-аудиту | 2026-12-04 |
 | `migrate_chem_numeric_v103.py` | химстойкость: текст → числа 0–5 (v10.2 → v10.3) | 2026-12-02 |
 | `migrate_ploskie_izdeliya.py` | уплощение зон изделий (`<изделие>_часть_<имя>.md` в корне зоны) | 2026-12-04 |
-| `decompose_fix.py`, `decompose_new_parts.py`, `decomposition_audit.py`, `decomposition_budgets.py`, `make_tech_cards.py` | декомпозиция и техкарты под СТАРУЮ структуру `подсистема/изделие/часть/_index.md` (до уплощения) | 2026-12-01 |
+| `decompose_fix.py`, `decompose_new_parts.py`, `decomposition_audit.py`, `decomposition_budgets.py`, `make_tech_cards.py` | декомпозиция и техкарты под СТАРУЮ структуру `подсистема/изделие/часть/_index.md` (до уплощения); `decomposition_audit.py` — deprecated-вход с 2026-12-29 (запись 2.2 «нерешенные проблемы.md»): на плоской базе 0 карточек — выход 3 «СТРУКТУРА НЕ РАСПОЗНАНА», тихий ноль («проблем нет») запрещён; декомпозицию плоской базы проверяет живой слой (check_cards.py, fond_bazy.py) | 2026-12-01 |
 | `s5_polnota_sverki_partiya1–4,6–8.py`, `s5_polnota_sverki_partiya9.py`, `s5_polnota_sostavnye_partiya5.py`, `s5_nedelimye_komponenty.py` | стадия С5 — сверка полноты состава (материалы и технологии, от перечня источника) партиями 1–9 (партии 1–8 — PR #3352–#3357; партия 9 — 2026-12-07, de6ec9326: stm32, flir_boson_640, nvidia_jetson_orin_nano) | 2026-12-06/07 |
 
 Данные миграций: `cas_mapping_1.json` — таблица «материал → CAS» (внешних
