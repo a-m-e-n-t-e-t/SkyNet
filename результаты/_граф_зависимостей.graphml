@@ -18,7 +18,7 @@
     <data key="g1">30207</data>
     <data key="g2">3037</data>
     <data key="g3">2425</data>
-    <data key="g4">8755</data>
+    <data key="g4">8724</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -2913,7 +2913,7 @@
     <node id="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md">
       <data key="n0">izdelie_kanalnoventilyatornaya_platforma_thawk</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk_часть_avionika_i_nagruzka.md">
       <data key="n0">часть_kanalnoventilyatornaya_platforma_thawk_avionika_i_nagruzka</data>
@@ -5383,7 +5383,7 @@
     <node id="реальные данные/изделия/raytheon_an_vlg8_flir.md">
       <data key="n0">izdelie_raytheon_an_vlg8_flir</data>
       <data key="n1">реальные данные/изделия</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-29</data>
     </node>
     <node id="реальные данные/изделия/raytheon_an_vlg8_flir_часть_blok_elektroniki.md">
       <data key="n0">часть_raytheon_an_vlg8_flir_blok_elektroniki</data>
@@ -44191,75 +44191,75 @@
     </edge>
     <edge id="e5736" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5737" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5738" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5739" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5740" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5741" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5742" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5743" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5744" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5745" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5746" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5747" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5748" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/karbon.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5749" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/karbon.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5750" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/karbon.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5751" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5752" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5753" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5754" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">id/stem</data>
@@ -65439,59 +65439,59 @@
     </edge>
     <edge id="e11048" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11049" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11050" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/7440-56-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11051" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/7440-56-4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11052" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/7440-56-4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11053" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11054" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11055" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11056" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/rha_steel.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11057" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/rha_steel.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11058" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/rha_steel.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11059" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11060" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11061" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11062" source="реальные данные/изделия/raytheon_an_vlg8_flir.md" target="реальные данные/технологии/goryachaya_shtampovka.md">
       <data key="e0">id/stem</data>
@@ -99863,7 +99863,7 @@
     </edge>
     <edge id="e19654" source="результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md" target="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md">
       <data key="e0">используемое</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19655" source="результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
