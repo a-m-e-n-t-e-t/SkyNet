@@ -103,6 +103,12 @@ id: izdelie_kolesnoe_shassi_ninja_h2r
   материалы_для_процесса:
   - материал: steel_4140
     роль: трубы и узлы
+- часть: часть_kolesnoe_shassi_ninja_h2r_trellis_rama
+  технология: dugovaya_svarka_stali
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: steel_4140
+    роль: сварка узлов фермы рамы
 - часть: часть_kolesnoe_shassi_ninja_h2r_kolesnyi_dvizhitel
   технология: lite_pod_davleniem
   доля_использования: 1.0
@@ -154,7 +160,7 @@ scaling_type: количественный
   применение: 'колёсное шасси закрытого трека (closed-course hypersport): самая быстрая серийная мотоциклетная платформа; носитель функции высокоскоростного колёсного передвижения'
 полнота_состава:
   статус: не_проверено
-  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам (Kawasaki: trellis-рама, карбоновый обтекатель H2R, 998-см³ наддувной рядный 4-цилиндровый, шина 200 мм; Wikipedia: карбоновые winglets; totalmotorcycle: Brembo monobloc); частичная сверка от источника 2026-12-29 (Wikipedia Kawasaki Ninja H2, спецификации): узлы источника — тонкостенная стальная trellis-рама с односторонним маятником, 6-ступенчатая КПП с удвоенными дисками сцепления, вилка KYB с steering damper, моноамортизатор, Brembo monobloc radial (2×330 мм перед / 250 мм зад), карбоновый обтекатель с winglets — все имеют носителей в 6-частной декомпозиции (двигатель с КПП в картере, trellis-рама, колёсный движитель с подвеской, тормоза, обтекатель, выхлоп/электро) — упущенных частей источника нет; Öhlins TTX36 и титановый выхлоп — неподтверждены Wikipedia, не вносятся; полный teardown-перечень материалов и технологий в открытых источниках не найден — долг поиска (teardown); массы частей — честные оценки по классу узлов (основа_массы); пробованные запросы: "Kawasaki Ninja H2R teardown frame trellis steel carbon fairing Brembo brake calipers materials", "Kawasaki Ninja H2R Ohlins TTX36 titanium exhaust dog-ring transmission"'
+  причина: 'сверка полного перечня источника выполнена 2026-12-29 (webbikeworld Kawasaki Ninja H2R, перечень узлов: 998-см³ жидкостно-охлаждаемый DOHC in-line four с центробежным суперчарджером (redesigned impeller and intake — рестайлинг 2027), extremely strong welded steel trellis frame, карбоновые обтекатели с winglets и дефлекторами, KYB inverted fork + Öhlins shock (рестайлинг 2027), двухдисковые тормоза Brembo, racing slick шины, электроника ride-by-wire/IMU/cornering ABS/TC/TFT/quickshifter, ram air): все узлы источника имеют носителей в 6-частной декомпозиции — упущенных частей нет; упущенная технология источника внесена тем же коммитом — сварка стальной фермы (dugovaya_svarka_stali, «welded steel trellis frame»); выхлоп и топливная система в webbikeworld не раскрыты — покрыты прежней частичной сверкой по Wikipedia Kawasaki H2 (спецификации: Brembo monobloc radial 2×330/250 мм, 6-ступенчатая КПП с удвоенными дисками сцепления, вилка KYB с steering damper, моноамортизатор); Öhlins TTX36 и титановый выхлоп — неподтверждены источниками, не вносятся; марки сталей рамы и сплавов деталей производителем не публикуются — честные класс-оценки (steel_4140, al_6061-t6); массы частей — честные оценки по классу узлов (основа_массы); пробованные запросы: "Kawasaki Ninja H2R full specifications frame trellis supercharger Brembo carbon", "Kawasaki Ninja H2R teardown frame trellis steel carbon fairing Brembo brake calipers materials"'
   проверено: '2026-12-29'
 метаданные:
   версия_схемы: 11.1
@@ -260,6 +266,7 @@ graph TD
 
 ## Источники
 
+- Webbikeworld — Kawasaki Ninja H2R (сверка полного перечня источника 2026-12-29: 998-см³ DOHC in-line four с центробежным суперчарджером; extremely strong welded steel trellis frame; карбоновые обтекатели с winglets и дефлекторами; KYB inverted fork, Öhlins shock (рестайлинг 2027); Brembo dual discs; racing slick шины; электроника ride-by-wire/IMU/cornering ABS/TC/TFT/quickshifter; ram air): https://www.webbikeworld.com/kawasaki-ninja-h2r (проверено 2026-12-29)
 - Kawasaki — Ninja H2 CARBON ABS и Ninja H2 SX (дорожное семейство H2): https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2 (проверено 2026-12-17)
 - Kawasaki — Ninja H2R (trellis-рама, 998-см³ наддувной рядный 4-цилиндровый, шина 200 мм) — https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2r (проверено 2026-12-15)
 - MotorcycleSpecs — 2016 Kawasaki Ninja H2R — габариты: длина 2083 мм, ширина 770 мм, высота 1125 мм; колёсная база 1450 мм; масса 216 кг (476,2 lb); крутящий момент 121,7 lb-ft при 12500 об/мин: https://www.motorcyclespecs.co.za/model/kawasaki/Kawasaki_H2R_16.htm (проверено 2026-12-13)

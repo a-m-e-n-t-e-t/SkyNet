@@ -202,8 +202,8 @@ scaling_type: количественный
   обоснование_габаритов: 'V = π×9²×40 ≈ 10 179 мм³ (ø18×40 — спецификация LIC1840R); рулон электродов+сепаратор, фольги и банка — объёмно-эквивалентные слои в footprint цилиндра'
 полнота_состава:
   статус: не_проверено
-  причина: 'прототип серийный (Taiyo Yuden — массовое производство), но полный перечень материалов/технологий конструкции в доступных источниках сессии не раскрыт (пресс-релиз и спецификация — без BOM); сверка полного перечня от источника не выполнена — долг поиска (BOM); состав — по конструктивному классу wound-конденсаторов (электроды, сепаратор, электролит, фольги, банка, выводы)'
-  проверено: '2026-12-23'
+  причина: 'сверка полного перечня источника выполнена 2026-12-29 (Taiyo Yuden через Avnet Abacus: Electrode material — Activated charcoal carbon based material; pre-doping of anodes — напряжение до ~3,8 В; Electrolytic — Organic solvent; −25…85 °C; обзор LiC Karimi 2022 — отрицательный электрод LiC — графит, домены анод/катод/сепаратор/электролит): компоненты источника — положительный AC-электрод, отрицательный преддопированный углеродный (графитовый) электрод, органический электролит, сепаратор, цилиндрический корпус (Cylinder Type, RS series — даташит), выводы — все имеют носителей в 7-частной декомпозиции, упущенных нет; материал сепаратора (PE), состав электролита (LiPF6 в EC:DMC), материал корпуса (Al) и выводов (Cu) производителем не публикуются — честные класс-оценки (прецедент superkondensatory); масса изделия в открытых даташитах не извлекается — доли по конструктивному классу; пробованные запросы: "Taiyo Yuden lithium ion capacitor construction electrodes separator electrolyte case", "LIC1235RS3R8406 datasheet construction wound cell aluminum case terminal", "lithium ion capacitor review structure components activated carbon cathode separator"'
+  проверено: '2026-12-29'
 ---
 
 # Изделие: Гибридные литий-ионные конденсаторы (LIC)
@@ -265,6 +265,8 @@ scaling_type: количественный
 
 ## Источники
 
+- Avnet Abacus — Taiyo Yuden Lithium-Ion Capacitors (сверка полного перечня источника 2026-12-29: Electrode material — Activated charcoal carbon based material; pre-doping of anodes — до ~3,8 В; Electrolytic — Organic solvent; −25…85 °C): https://my.avnet.com/abacus/manufacturers/m/taiyo-yuden/products/lithium-ion-capacitors (проверено 2026-12-29)
+- Karimi et al. 2022 — A Comprehensive Review of Lithium-Ion Capacitor Technology (отрицательный электрод LiC — графит; домены анод/катод/сепаратор/электролит): https://pmc.ncbi.nlm.nih.gov/articles/PMC9147202 (проверено 2026-12-29)
 - Taiyo Yuden (via Jotrin Electronics) — Cylindrical Lithium Ion Capacitor: Lithium Pre-Dope, 40/100/200/270 Ф, 3,8 В, −25…+70 °C, без Cd/Hg/Pb; таблица LIC1235R/LIC1840R/LIC2540R (ø18×40 мм): https://www.jotrin.com/technology/details/lithium-ion-capacitors-suit-server-backup-power-sources- (проверено 2026-12-23)
 - Taiyo Yuden — LIC1840R3R8107 datasheet (3.8(3.5) В / 2.2 В / 100 Ф ± 20 % / <0.1 Ом / массовое производство): https://www.farnell.com/datasheets/1972297.pdf (проверено 2026-12-23)
 - Доли массы — класс-оценка по конструктивному классу wound-конденсаторов (прецедент superkondensatory базы: электрод 0.3 / сепаратор 0.06 / электролит 0.18 / фольги 0.2 / корпус 0.18 / терминал 0.08); массы частей — доли (масса изделия — долг поиска).
