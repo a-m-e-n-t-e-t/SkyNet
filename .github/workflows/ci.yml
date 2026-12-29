@@ -273,6 +273,31 @@ jobs:
           pip install pytest
           python3 -m pytest tests/ -q
 
+  # 2026-12-29 (запись 4.4 «проблемы/нерешенные проблемы.md»): зеркало
+  #   локального префлайта — ЕДИНАЯ команда трёх блокирующих проверок
+  #   (check_cards / validate_templates / sync_materials --check), той же,
+  #   что у сессий перед пушем (раздел 13 правил коммитов). Тройка остаётся
+  #   в существующих джобах конвейера; эта джоба подтверждает
+  #   работоспособность самой команды preflight.sh в CI-окружении —
+  #   «зелёно в CI / падает у сессии» становится видимым.
+  preflight:
+    name: Preflight — единая команда трёх блокирующих (запись 4.4)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27997364c9af683 # v4.2.2 — пиннинг по SHA (supply chain, П7)
+        with:
+          # workflow_run и пуш main — голова main (после авто-коммитов
+          # конвейера карточек); PR — merge-ref события (как прежде)
+          ref: ${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+
+      - name: Python 3.12 + зависимости
+        uses: ./.github/actions/python-setup
+
+      - name: bash scripts/preflight.sh
+        run: bash scripts/preflight.sh
+
   ruff-lint:
     name: Ruff — статический анализ живого слоя (улучшение №27)
     runs-on: ubuntu-latest

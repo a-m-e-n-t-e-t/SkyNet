@@ -38,6 +38,12 @@
      и воркфлоу (точные) — против факта скана baza.Baza (канонический
      счётчик трекеров — «Карточек: N» дайджеста). Расхождение — красный
      прогон: число навигации устарело — обновить.
+  G. Расписание ночного прогона — ОДИНАКОВЫЙ cron в ediny-treker.yml и
+     file-dependencies.yml (запись 4.6 «проблемы/нерешенные проблемы.md»,
+     2026-12-29): замысел — синхронный ночной прогон трекера и взаимосвязей
+     (23:00 Омска = 17:00 UTC); копипаста cron-строки рассинхронизируется
+     молча — теперь ловится прогоном; кросс-ссылки — в комментариях строк
+     обоих воркфлоу.
 
 Запуск: python3 scripts/audit_konsistentsii.py  (exit 1 при расхождении).
 """
@@ -218,10 +224,35 @@ def _shag_f() -> list[str]:
     return problemy
 
 
+def _shag_g() -> list[str]:
+    """G. Cron ночного прогона — равенство строк двух воркфлоу (запись 4.6)."""
+    problemy: list[str] = []
+    cron: dict[str, str] = {}
+    for imja in ("ediny-treker.yml", "file-dependencies.yml"):
+        put = PUT_VORKFLOU / imja
+        if not put.is_file():
+            continue
+        m = re.search(r"^\s*-\s*cron:\s*[\"']([^\"']+)[\"']",
+                      put.read_text(encoding="utf-8"), re.M)
+        if m:
+            cron[imja] = m.group(1)
+    if len(cron) == 2 \
+            and cron["ediny-treker.yml"] != cron["file-dependencies.yml"]:
+        problemy.append(
+            f"G. Рассинхрон ночного расписания: ediny-treker.yml cron "
+            f"«{cron['ediny-treker.yml']}» ≠ file-dependencies.yml cron "
+            f"«{cron['file-dependencies.yml']}» — ночной прогон трекера и "
+            "взаимосвязей задуман синхронным (23:00 Омска = 17:00 UTC); "
+            "синхронизировать строки (запись 4.6 «проблемы/нерешенные "
+            "проблемы.md», 2026-12-29)")
+    return problemy
+
+
 def main() -> int:
     print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
-    for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f):
+    for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f,
+                 _shag_g):
         problemy.extend(shag())
     if problemy:
         print(f"=== РАСХОЖДЕНИЯ: {len(problemy)} ===")
