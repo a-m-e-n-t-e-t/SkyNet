@@ -125,6 +125,8 @@ id: izdelie_metalinza
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://metalenz.com/about-us (Metalenz — About: первая коммерциализация металинз в партнёрстве с STMicroelectronics, 300+ млн метаоптик в изделиях — серийное планарное метаоптическое изделие; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Electromagnetic_metasurface (Electromagnetic metasurface (Wikipedia) — искусственная двумерная структура из субволновых элементов, управляющая электромагнитными волнами на границе раздела; проверено 2026-12-30)
 
 ## Декомпозиция
 
