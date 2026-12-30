@@ -95,6 +95,8 @@ id: izdelie_kapillyarnaya_teplovaya_trubka
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md](../../../../../реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md) (состав, параметры, полнота_состава).
+- https://celsiainc.com/heat-sink-blog/how-do-heat-pipes-work-heat-pipes-101/ (Celsia — How Do Heat Pipes Work (sintered copper powder wick, working fluid) — перенос из карточки изделия (реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md), проверено 2026-12-08)
+- https://tfaws.nasa.gov/wp-content/uploads/Heat-Pipes-Short-Course.pdf (NASA TFAWS — Heat Pipes Short Course (жидкость полностью в фитиле) — перенос из карточки изделия (реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md), проверено 2026-12-08)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
