@@ -81,7 +81,7 @@ relations:
     тип: web_search
     url: https://terminator.fandom.com/wiki/Category:The_Terminator_RPG/Machines
     дата: '2026-12-24'
-  обновлено: '2026-12-25'
+  обновлено: '2026-12-30'
 ---
 
 # SkyNet-HKSatellite
@@ -192,3 +192,4 @@ web_search; полные тексты страниц — долг поиска.
 - skynet_old, карточка hk-satellite.md (источник «Terminator RPG (2021, Nightfall Games)»; тонкий скелет — карточка верифицирована заново)
 
 <!-- AI review: 2026-12-24 — партия O2 переноса серии RPG (закрытие зоны): карточка создана веб-верификацией (сниппеты web_search; Fandom из сандбокса недоступен — 403, полные тексты — долг); структура — шаблон v11.0; физика — null с причиной -->
+- HK-Satellite, Series S Autonomous Orbital Weapons and Observation Platform — стэт-блоки The Terminator RPG (Nightfall Games): https://terminator.fandom.com/wiki/The_Terminator_RPG_NPC_stat_blocks (проверено 2026-12-30)

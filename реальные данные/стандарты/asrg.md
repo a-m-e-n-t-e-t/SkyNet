@@ -16,7 +16,7 @@ id: standart_asrg
     тип: 'пользовательский_ввод'
   ии_перепроектирован: нет
   создано: '2026-11-03'
-  обновлено: '2026-11-03'
+  обновлено: '2026-12-30'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # asrg
@@ -36,6 +36,7 @@ ASRG — NASA Glenn / DOE → FPSE Стирлинг (heritage)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- Advanced Stirling Radioisotope Generator — справка (разработка NASA Glenn; полётный проект отменён в 2013): https://en.wikipedia.org/wiki/Advanced_Stirling_radioisotope_generator и отчёт NASA: https://ntrs.nasa.gov/citations/20150004104 (проверено 2026-12-30)
 
 ## Организация
 

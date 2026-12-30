@@ -16,7 +16,7 @@ id: standart_ecss-q-st-70c
     тип: 'пользовательский_ввод'
   ии_перепроектирован: нет
   создано: '2026-11-03'
-  обновлено: '2026-11-03'
+  обновлено: '2026-12-30'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # ecss-q-st-70c
@@ -36,6 +36,7 @@ ECSS-Q-ST-70C — ESA (European Space Agency) → He-leak <10⁻¹² Па·м³/
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- ECSS-Q-ST-70C «Materials, mechanical parts and processes» — страница стандарта ECSS: https://ecss.nl/standard/ecss-q-st-70c-materials-mechanical-parts-and-processes (проверено 2026-12-30)
 
 ## Организация
 

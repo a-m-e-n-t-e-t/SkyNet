@@ -16,7 +16,7 @@ id: standart_gphs-rtg
     тип: 'пользовательский_ввод'
   ии_перепроектирован: нет
   создано: '2026-11-03'
-  обновлено: '2026-11-03'
+  обновлено: '2026-12-30'
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # gphs-rtg
@@ -36,6 +36,7 @@ GPHS-RTG — NASA / DOE → Anodisc сброс He (heritage)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- NASA RPS: GPHS-RTG — источник питания Galileo/Ulysses/Cassini/New Horizons, 292 Вт: https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators (проверено 2026-12-30)
 
 ## Организация
 
