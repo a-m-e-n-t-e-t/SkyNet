@@ -60,6 +60,7 @@ id: tekhnologia_mnogosloinyi_dlc_s_legirovaniem_cr_si_ti
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Diamond-like_carbon (Diamond-like carbon (DLC) — аморфные углеродные плёнки; легирование металлами/кремнием (Me-DLC, Si-DLC) управляет внутренними напряжениями и адгезией многослойных структур; проверено 2026-12-30)
 
 ## Входные ресурсы
 

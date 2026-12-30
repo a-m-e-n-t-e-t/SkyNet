@@ -60,6 +60,8 @@ id: tekhnologia_galogenoaktivirovannaya_tsementatsiya
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.sciencedirect.com/science/article/pii/S0257897221001729 (Glória et al., Surface & Coatings Technology, 2021 — HAPC (halide activated pack cementation): галогенный активатор образует летучие галогениды донорного металла для переноса пара к поверхности; проверено 2026-12-30)
+- https://diffusion-alloys.com/more-information/pack-cementation-explained (Diffusion Alloys — pack cementation: галогенный активатор и пароперенос, диффузионные покрытия; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -59,6 +59,7 @@ Pack aluminizing — внедрение Al в поверхность Ta-10W с �
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.sciencedirect.com/science/article/pii/S0257897221001729 (Glória et al., Surface & Coatings Technology, 2021 — алюминидные покрытия на жаропрочном сплаве Mar-M246 методом HAPC (halide activated pack cementation): диффузионное внедрение Al с образованием алюминидов; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -59,6 +59,8 @@ HVOF (напыление WC-Co, пористый)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Thermal_spraying (Thermal spraying — высокоскоростное кислородно-топливное напыление (HVOF), развёрнутое в 1980-х: плотные износо- и коррозионностойкие покрытия WC-Co; проверено 2026-12-30)
+- https://www.twi-global.com/technical-knowledge/faqs/what-is-a-high-velocity-oxygen-fuel-coating (TWI — HVOF-покрытия: высокая плотность (низкая пористость), прочное сцепление, низкое оксидное содержание; проверено 2026-12-30)
 
 ## Входные ресурсы
 

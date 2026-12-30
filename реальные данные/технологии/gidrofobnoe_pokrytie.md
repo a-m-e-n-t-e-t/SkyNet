@@ -59,6 +59,8 @@ id: tekhnologia_gidrofobnoe_pokrytie
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Lotus_effect (Lotus effect — гидрофобность за счёт микроструктуры + низкоэнергетического покрытия (контактные углы до 160°); проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Superhydrophobic_coating (Superhydrophobic coating — супергидрофобные покрытия: эффект Вензеля/Касси, контактный угол >150°; проверено 2026-12-30)
 
 ## Входные ресурсы
 

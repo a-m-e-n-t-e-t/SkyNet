@@ -60,6 +60,7 @@ id: tekhnologia_nanesennoe_pvd-metodom
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Physical_vapor_deposition (Physical vapor deposition (PVD) — вакуумное осаждение тонких плёнок из конденсированной фазы через паровую (испарение/распыление); проверено 2026-12-30)
 
 ## Входные ресурсы
 

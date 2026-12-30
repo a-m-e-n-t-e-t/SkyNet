@@ -59,6 +59,7 @@ Superhydrophobic coating (SiO₂-наночастицы, контактный у
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Superhydrophobic_coating (Superhydrophobic coating — покрытия с контактным углом >150° (SiO2-наночастицы + фторсиланы): эффект лотоса, самоочистка; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -59,6 +59,8 @@ id: tekhnologia_elektroosazhdenie_iridiya
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.sciencedirect.com/science/article/abs/pii/S0257897224007941 (Wu et al., Surface & Coatings Technology, 2024 — электроосаждение Ir и Ir-Ni покрытий (гексабромиридатные и хлоридные электролиты, механические свойства); проверено 2026-12-30)
+- https://iopscience.iop.org/article/10.1149/1945-7111/adf775 (Isakov et al., J. Electrochem. Soc., 2025 — электроосаждение Ir и Re слоёв из расплавленных солей для сверхвысокотемпературных многослойных покрытий; проверено 2026-12-30)
 
 ## Входные ресурсы
 
