@@ -82,6 +82,8 @@ id: izdelie_ballisticheskaya_panel_uhmwpe
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/ballisticheskaya_panel_uhmwpe.md](../../../../../реальные данные/изделия/ballisticheskaya_panel_uhmwpe.md) (состав, параметры, полнота_состава).
+- https://en.wikipedia.org/wiki/Ultra-high-molecular-weight_polyethylene (Ultra-high-molecular-weight polyethylene (Wikipedia) — волокна Dyneema/UHMWPE широко применяются в баллистической защите и изделиях обороны; проверено 2026-12-30)
+- https://uarmprotection.com/product/sa3u-level-iii-uhmwpe/ (UARM — SA3U Level III UHMWPE SAPI: серийная цельная UHMWPE-плита III уровня NIJ (7,62×51 мм FMJ) без керамического лицевого слоя; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
