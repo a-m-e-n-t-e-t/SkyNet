@@ -192,6 +192,10 @@ Ag/C — сереброуглеродный композит с двумя эк�
 
 ## Источники
 
+- https://www.electrical-contacts-wiki.com/Silver_Based_Materials (Ag/C: высокая анти свариваемость, низкая дуговая эрозия)
+- https://www.ippt.pan.pl/Repository/o6201.pdf (Pietrzak — формы углерода в Ag-C контактах)
+- https://patents.google.com/patent/CN101086923A/en (серебро/графит контакты)
+- https://www.researchgate.net/publication/225109033 (AgC нанопорошки — переключающие/скользящие контакты)
 - electrical-contacts-wiki «Silver Based Materials» — Ag/C контакты: анти свариваемость, дуговая эрозия (проверено 2026-12-16)
 - IPPT (Pietrzak) «Effect of Carbon Forms on Properties of Ag-C Composites» — формы углерода (проверено 2026-12-16)
 - Патент CN101086923A — серебро/графит контактный материал (проверено 2026-12-16)

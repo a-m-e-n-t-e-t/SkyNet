@@ -165,6 +165,7 @@ P(VDF-TrFE-CFE) — полукристаллический фторполиме�
 
 ## Источники
 
+- https://pure.psu.edu/en/publications/recent-advances-in-highly-electrostrictive-pvdf-trfe-cfe-terpolym
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 - Веб-верификация (issue #663): см. «Источники (F28)»
 

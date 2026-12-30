@@ -158,6 +158,10 @@ Wikipedia). Слабые стороны: набухание в ароматич�
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Neoprene (CAS 9010-98-4, плотность 1.23/пена 0.1–0.3, 27.6 МПа/4000 psi, 600 %, Tg −43, точка горения ~260 °C, Шор 30–95, применения)
+- https://rahco-rubber.com/materials/cr-neoprene-rubber (Шор A 20–95, 500–3000 psi, 100–800 %, −62…+121 °C, стойкость к средам)
+- http://www.mountvillerubber.com/products/neoprene-polychloroprene (500–3000 psi, 100–800 %, низкотемпературные границы)
+- https://www.elastoproxy.com/neoprene-strengths-weaknesses-and-compatibility (−40…+120 °C, химстойкости по средам)
 - Wikipedia «Neoprene» — CAS 9010-98-4, плотность 1.23 г/см³ (пена 0.1–0.3), 27.6 МПа (4000 psi), 600 %, Tg −43 °C, Шор 30–95, точка горения ~260 °C, применения (проверено 2026-12-16)
 - Rahco Rubber «CR — Neoprene Rubber» — Шор A 20–95, 500–3000 psi, 100–800 %, непрерывно −80…+250 °F, хрупкость −85 °F, стойкость к средам (проверено 2026-12-16)
 - Mountville Rubber «Neoprene Polychloroprene» — механика и низкотемпературные границы (проверено 2026-12-16)

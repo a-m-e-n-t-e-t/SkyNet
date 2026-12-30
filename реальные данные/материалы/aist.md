@@ -191,6 +191,11 @@ AIST (Ag-In-Sb-Te) — халькогенидный фазопереключаю
 
 ## Источники
 
+- https://www.nature.com/articles/srep37868 (Shukla 2016: кристаллизация ~175 °C — резкий сброс сопротивления)
+- https://pubs.aip.org/aip/jap/article/122/4/045108/280967 (Tabatabaei 2017 — phase-field кристаллизация AIST)
+- https://www.osti.gov/biblio/2311476 (McGieson 2022 — кинетика кристаллизации Ag-In-Sb-Te)
+- https://experts.azregents.edu (стеклование AIST)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3763494 (Salinga 2013 — скорость роста кристаллов)
 - Shukla 2016 (Nature Sci. Rep.) — кристаллизация ~175 °C, резкий сброс сопротивления (проверено 2026-12-16)
 - Tabatabaei 2017 (AIP JAP) — фазово-полевое моделирование кристаллизации AIST (проверено 2026-12-16)
 - McGieson 2022 (OSTI) — кинетика и термодинамика кристаллизации Ag-In-Sb-Te (проверено 2026-12-16)

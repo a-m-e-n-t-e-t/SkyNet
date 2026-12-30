@@ -144,6 +144,7 @@ PCM RT35 — фазопереходный материал (Phase Change Materia
 
 ## Источники
 
+- https://www.rubitherm.eu/media/products/datasheets/Techdata_-RT35HC_EN_21012026.PDF
 - Rubitherm Technologies GmbH — RT35 product datasheet
 - NREL/TP-540-44007 — PCM database for thermal management
 - IEC 62619 — промышленные Li-ion батареи

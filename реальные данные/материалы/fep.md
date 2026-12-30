@@ -149,6 +149,11 @@ containment vessels/gas scrubbers, лабораторная посуда и тр
 - `25038-71-5` (ETFE) — фторполимер той же роли (плёнки/покрытия): жёстче и дешевле, ниже химическая инертность
 ## Источники
 
+- https://en.wikipedia.org/wiki/Fluorinated_ethylene_propylene (CAS 25067-11-2, ρ 2150, 23 МПа, 325 %, Tm 260 °C, 204 °C, ε 2.1@1МГц, мономеры HFP+TFE, применения)
+- https://www.pexco.com/resources/fep-properties-and-applications (непрерывно 400 °F, механика падает до Tm)
+- https://row-inc.com/fep-detailed-properties (2800–5000 psi)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7961403 (полукристаллический термопластик до 200 °C, 65 % plenum, ММ ниже PTFE)
+- https://www.fabdigit.com/materials/polymer-fep (ρ 2.15, 23/13 МПа, 320 %, Tm 260, Шор D56, служба 200 °C)
 - Wikipedia «Fluorinated ethylene propylene» — CAS 25067-11-2, мономеры HFP+TFE, ρ 2150 кг/м³, 23 МПа, 325 %, Tm 260 °C, 204 °C, ε 2.1 @1 МГц, применения (проверено 2026-12-16)
 - Pexco «FEP Properties & Applications» — непрерывно 400 °F, механика падает до плавления (проверено 2026-12-16)
 - ROW Inc. / Dixon Valve «FEP Detailed Properties» — 2800–5000 psi (ASTM D638) (проверено 2026-12-16)

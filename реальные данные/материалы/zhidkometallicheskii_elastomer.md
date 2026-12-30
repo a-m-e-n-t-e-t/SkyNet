@@ -146,6 +146,7 @@ Liquid metal polyalloy — слоистый композит из жидкоме
 
 ## Источники
 
+- https://www.sciencedirect.com/science/article/pii/S1359431123010001
 - IEEE Sensors Journal 23(11):11234-11245 (Liu 2023 — liquid metal elastomer composites)
 - Scientific Reports 9:12473 (Li 2019 — stretchable liquid metal electronics)
 - MDPI Materials 17(6):1439 (Chan 2024 — knitted powernet fabric + silicone)

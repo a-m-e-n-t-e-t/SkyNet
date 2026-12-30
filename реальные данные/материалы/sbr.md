@@ -147,6 +147,12 @@ Tg, эмульсионный — дешевле. Вулканизационна�
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Styrene-butadiene (CAS 9003-55-8, E-SBR 20 МПа/635 %, S-SBR 36 МПа/565 %, Tg −50/−65 °C, 50 % шин)
+- https://rahco-rubber.com/materials/sbr-styrene-butadiene-rubber (Шор A 30–95, 500–3000 psi, 450–600 %, −51…+107 °C, стойкость к средам)
+- https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/elastomers/sbr-styrene-butadiene-rubber (23.5 % стирола / 76.5 % бутадиена)
+- https://www.azom.com/properties.aspx?ArticleID=1844 (E-SBR 12–21 МПа)
+- https://www.sciencedirect.com/science/article/abs/pii/S0014305708000815 (Goyanes 2008: ρ = 0.935 г/см³, RT)
+- https://eureka.patsnap.com/materials/sbr-synthesis-properties (сdjенаполненные 15–25 МПа, Tg ESBR −50…−45 °C, Td5% 350–380 °C в азоте, модуль 1–10 МПа) (2026-12-18)
 - Wikipedia «Styrene-butadiene» — CAS 9003-55-8, E-SBR 20 МПа/635 %, S-SBR 36 МПа/565 %, Tg −50/−65 °C, ~50 % шин (проверено 2026-12-16)
 - Rahco Rubber «SBR — Styrene Butadiene Rubber» — Шор A 30–95, 500–3000 psi, 450–600 %, −51…+107 °C, стойкость к средам (проверено 2026-12-16)
 - NETZSCH Analyzing & Testing «SBR» — 23.5 мас.% стирола / 76.5 мас.% бутадиена (проверено 2026-12-16)

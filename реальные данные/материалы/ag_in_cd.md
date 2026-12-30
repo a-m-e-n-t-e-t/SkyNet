@@ -146,6 +146,10 @@ Ag-In-Cd — тройной сплав-поглотитель управляющ
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Control_rod (состав 80/15/5
+- https://www.nrc.gov/docs/ml1135/ML113500368.pdf (плавление 1470 °F)
+- https://www.indium.com/blog/... (коррозионная стойкость
+- https://www.sciencedirect.com/.../S0306454916304455 (Steinbrück 2017 — разрушение при аварии)
 - Wikipedia «Control rod» — состав 80/15/5, сравнение поглотителей (проверено 2026-12-16)
 - NRC ML113500368 — температура плавления поглотителя 1470 °F (проверено 2026-12-16)
 - Indium Corporation «Indium Alloy for Control Rods» — состав 85/15/5, коррозионная стойкость (проверено 2026-12-16)

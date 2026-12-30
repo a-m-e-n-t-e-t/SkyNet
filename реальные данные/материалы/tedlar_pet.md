@@ -155,6 +155,7 @@ Tedlar PET — биполярно-ориентированная полиэти�
 
 ## Источники
 
+- https://www.dupont.com/products/tedlar-films.html
 - DuPont Tedlar SP product line — dupont.com/products/tedlar-films.html
 - IEC 61730 — PV module safety qualification
 - IEC 61215 — PV module design qualification

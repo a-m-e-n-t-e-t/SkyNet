@@ -124,6 +124,7 @@ Spaceloft — строительство, Pyrogel — горячие повер�
 
 ## Источники
 
+- https://www.aerogel.com/
 - Spaceloft Technical Guidance Document (λ90/90 = 0,015 Вт/м·К): поиск сессии 2026-12-22
 - NASA M. K. Williams 2016, «Aerogel Hybrid Composite Materials» (Spaceloft: 10 lb/ft³, k ≈ 14 мВт/м·К, −273…+200 °C): поиск сессии 2026-12-22
 - Pérez 2016 (Aspen Aerogels INC: плотность бланкета 150 кг/м³): поиск сессии 2026-12-22

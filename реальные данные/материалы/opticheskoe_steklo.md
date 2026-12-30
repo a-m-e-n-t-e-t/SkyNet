@@ -117,6 +117,7 @@ cas: null   # оптическое стекло (многокомпонентн�
 
 ## Источники
 
+- https://www.schott.com/en-us/products/n-bk7-p1000268
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 
 <!-- AI review: confirmed template freshness -->

@@ -160,6 +160,11 @@ ACN: морозостойкость (низкий ACN) против маслос
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Nitrile_rubber (CAS 9003-18-3, ACN 18–50 %/~33 %, ≥10 МПа, −40…+108 °C, стойкости, HNBR 20–31 МПа, применения)
+- https://rahco-rubber.com/materials/nbr-nitrile-rubber (Шор A 20–95, 200–3500 psi, 350–650 %, −40…+121 °C, стойкость к средам)
+- https://o-ring.info/en/materials/nitrile--nbr (−35…+120 °C)
+- https://www.kipp.pl/en/nbr (−40…+120 °C краткосрочно, −30…+100 °C непрерывно)
+- https://designerdata.nl/materials/plastics/elastomers/nbr (10 марок Freudenberg: 9–21 МПа, 125–920 %, 47–92 Шор A, 1180–1370 кг/м³, −30…+100 °C) (2026-12-18)
 - Wikipedia «Nitrile rubber» — CAS 9003-18-3, ACN 18–50 % (типовое 33 %), ≥10 Н/мм², −40…+108 °C, HNBR 20–31 МПа, стойкости и применения (проверено 2026-12-16)
 - Rahco Rubber «NBR — Nitrile Rubber» — Шор A 20–95, 200–3500 psi, 350–650 %, температурные границы, стойкость к средам (проверено 2026-12-16)
 - o-ring.info «Nitrile / NBR» — −35…+120 °C (проверено 2026-12-16)

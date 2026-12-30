@@ -150,6 +150,8 @@ AlInGaP — твёрдый раствор (AlxGa1−x)0.51In0.49P, изопер�
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Aluminium_gallium_indium_phosphide (прямая зона 1.7-3.1 эВ, изопериодичность GaAs, красный-оранжевый-жёлтый свет)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC5578241 (Hamada 2017: Eg 1.791 эВ — наименьший из известных)
 - Wikipedia «Aluminium gallium indium phosphide» — прямая зона 1,7-3,1 эВ, изопериодичность GaAs, LED-диапазоны (проверено 2026-12-16)
 - Hamada 2017 (PMC5578241) — Eg 1,791 эВ (наименьший из известных), лазеры (проверено 2026-12-16)
 - AZoM (ArticleID=8510) / Perl 2016 (IEEE) — сверка вторым источником: прямозонность и применения (верхние junction, AlGaInP solar cells Eg 1.9–2.2 эВ внутри диапазона 1.7–3.1) (проверено 2026-12-18)

@@ -115,6 +115,7 @@ cas: null   # композит PBT + 30 % стекловолокна
 - PA66-GF30 (`pa66_gf30`) — стеклонаполненный полиамид той же роли: жёстче, выше влагопоглощение
 ## Источники
 
+- https://en.wikipedia.org/wiki/Polybutylene_terephthalate
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 
 <!-- AI review: confirmed template freshness -->

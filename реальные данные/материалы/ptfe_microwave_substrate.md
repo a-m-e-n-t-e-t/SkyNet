@@ -117,6 +117,7 @@ cas: null   # микроволновая подложка ПТФЭ + керам�
 
 ## Источники
 
+- https://www.rogerscorp.com/advanced-electronics-solutions/rt-duroid-laminates
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 
 <!-- AI review: confirmed template freshness -->

@@ -124,6 +124,9 @@ S275JR — базовая нелегированная конструкцион�
 
 ## Источники
 
+- https://mercura.ai/tools/materials/s275jr
+- https://gvsteels.com/resources/cross-reference/structural-steel-grades
+- https://www.emerald.com/books/edited-volume/17544/chapter/95774395/Chapter-45-Structural-steel
 - mercura — страница марки S275JR (прочитана: состав, ступени механики, эквиваленты).
 - gvsteels cross-reference — замена BS 4360 → EN 10025.
 - ICE Manual of Construction Materials — замена 43A → S275.
