@@ -113,6 +113,8 @@ id: izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md](../../../../../реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md) (состав, параметры, полнота_состава).
+- https://www.textronsystems.com/sites/default/files/_documents/Ripsaw%20M5_Feb26.pdf (Textron Systems — Ripsaw M5 (спецификация, Feb 26): боевая масса M5-L 7,5 т / M5-M 10,5 т; габариты M5-M 187×96×59,5 in; полезная нагрузка M5-L 3000 lb / M5-M 8000 lb — перенос из карточки изделия (реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md), проверено 2026-12-13)
+- https://en.wikipedia.org/wiki/Ripsaw_(vehicle (Wikipedia — Ripsaw (vehicle): боевая масса 10,5 т; полезная нагрузка 8000 lb (3600 кг); скорость более 40 mph (64 км/ч) — перенос из карточки изделия (реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md), проверено 2026-12-13)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
