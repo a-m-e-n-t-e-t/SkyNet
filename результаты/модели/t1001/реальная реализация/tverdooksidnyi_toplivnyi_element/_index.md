@@ -162,6 +162,8 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.bloomenergy.com/platform (Bloom Energy — официальная страница платформы Energy Server: SOFC-генерация, fuel-flexible natural gas/blended hydrogen/biogas/hydrogen; подтверждает источник карточки «Bloom Energy Energy Server»; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Bloom_Energy_Server (Bloom Energy Server / Bloom Box — solid oxide fuel cell, Bloom Energy, Sunnyvale, California; проверено 2026-12-30)
 
 ## Декомпозиция
 
