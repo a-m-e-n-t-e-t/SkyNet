@@ -61,6 +61,7 @@ VAR/EBR (Vacuum Arc Remelt / Electron Beam Refined)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Vacuum_arc_remelting (Vacuum arc remelting (VAR) — вторичный вакуумно-дуговой переплав: слитки с повышенной химической и механической однородностью (аэрокосмос, титан, сверхсплавы); проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -59,6 +59,7 @@ id: tekhnologia_lazernoe_teksturirovanie_poverhnosti
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10068804 (Ding et al., Scientific Reports 13:5378, 2023 — лазерное текстурирование поверхности (микровпадины/dimples): трибологическое поведение текстурированных поверхностей при разных смазках; проверено 2026-12-30)
 
 ## Входные ресурсы
 

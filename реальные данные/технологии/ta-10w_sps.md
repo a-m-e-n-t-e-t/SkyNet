@@ -60,6 +60,7 @@ Ta-10W SPS (spark plasma sintering)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Spark_plasma_sintering (Spark plasma sintering (SPS/FAST/PECS) — искровое плазменное спекание: одновременное давление и электрическое поле, плотные тугоплавкие порошковые компакты (Ta-10W); проверено 2026-12-30)
 
 ## Входные ресурсы
 

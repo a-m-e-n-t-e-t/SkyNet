@@ -61,6 +61,7 @@ ECAP — ультрамелкозернистая структура
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Equal_channel_angular_extrusion (Equal-channel angular extrusion (ECAE/ECAP) — интенсивная пластическая деформация: ультрамелкозернистая структура, метод Сегала; проверено 2026-12-30)
 
 ## Входные ресурсы
 

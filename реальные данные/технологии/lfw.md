@@ -60,6 +60,8 @@ LFW (Linear Friction Welding)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Friction_welding (Friction welding — линейное трение (LFW): возвратно-поступательное движение заготовки, сварка в твёрдой фазе; применяемая аэродвигателями технология blisk-сборок (TWI 2005); проверено 2026-12-30)
+- https://www.twi-global.com/technical-knowledge/published-papers/aero-engine-improvements-through-linear-friction-welding-august-2005 (TWI, 2005 — линейно-фрикционная сварка (LFW): изготовление блинков ГТД, титановые сплавы; проверено 2026-12-30)
 
 ## Входные ресурсы
 

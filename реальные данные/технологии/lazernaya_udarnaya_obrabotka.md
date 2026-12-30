@@ -60,6 +60,7 @@ id: tekhnologia_lazernaya_udarnaya_obrabotka
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Laser_peening (Laser peening / laser shock peening (LSP) — лазерная ударная обработка: глубокие сжимающие остаточные напряжения (1–2,5 мм) от расширяющейся плазмы, рост сопротивления усталости; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -57,6 +57,7 @@ EBW (Electron Beam Welding) в вакууме
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Electron-beam_welding (Electron-beam welding (EBW) — сварка пучком высокоскоростных электронов в вакууме: узкие глубокие швы в тугоплавких и активных металлах; проверено 2026-12-30)
 
 ## Входные ресурсы
 

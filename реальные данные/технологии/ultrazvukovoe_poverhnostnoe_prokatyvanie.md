@@ -60,6 +60,8 @@ id: tekhnologia_ultrazvukovoe_poverhnostnoe_prokatyvanie
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.mdpi.com/2076-3417/11/22/10986 (Applied Sciences 11(22):10986, 2021 — обзор USRP (ultrasonic surface rolling process): градиентные наноструктурные слои, сжимающие остаточные напряжения, снижение шероховатости; проверено 2026-12-30)
+- https://www.sciencedirect.com/science/article/abs/pii/S0257897219304578 (Liu et al., Surface & Coatings Technology, 2019 — USRP: существенный рост предела выносливости при кратных проходах; проверено 2026-12-30)
 
 ## Входные ресурсы
 
