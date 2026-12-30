@@ -76,6 +76,7 @@ id: tekhnologia_kmos_spad_matritsa
 ## Источники
 
 Первоисточник — блок `метаданные.источник` front matter (тип web_search, URL в базе не зафиксирован). Дополнительные внешние источники не приложены — дополнить при верификации.
+- https://en.wikipedia.org/wiki/Single-photon_avalanche_diode (Single-photon avalanche diode (SPAD) — фотодетектор лавинного Geiger-режима: базовый элемент КМОП SPAD/ToF-матриц; проверено 2026-12-30)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 

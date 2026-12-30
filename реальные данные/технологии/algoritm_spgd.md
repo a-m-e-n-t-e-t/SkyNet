@@ -59,6 +59,8 @@ id: tekhnologia_algoritm_spgd
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://opg.optica.org/abstract.cfm?uri=oe-28-9-13141 (Adaptive stochastic parallel gradient descent (ASPGD) — Optics Express 28(9), 2020: SPGD-алгоритм адаптивной оптики для эффективного ввода в волокно; проверено 2026-12-30)
+- https://arxiv.org/abs/1105.0976 (Stochastic parallel gradient descent based adaptive optics — SPGD для коррекции волнового фронта адаптивной оптики; arXiv рецензируемой публикации Res. Astron. Astrophys.; проверено 2026-12-30)
 
 ## Входные ресурсы
 

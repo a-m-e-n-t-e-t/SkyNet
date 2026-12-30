@@ -59,6 +59,8 @@ Iron Beam схема (100 зонд-пучков)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Iron_Beam (Iron Beam (Laser Dome, Rafael) — лазерная система ближней ПВО 100 kW-класса, до 10 км: ориентир архитектуры-прототипа; сама схема «100 зонд-пучков» карточки — проектный замысел, источником не подтверждается; проверено 2026-12-30)
+- https://www.rafael.co.il/system/iron-beam (Rafael Advanced Defense Systems — IRON BEAM High Energy Laser Weapon System, официальная страница производителя; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -76,6 +76,8 @@ id: tekhnologia_cu-cu_gibridnoe_soedinenie
 ## Источники
 
 Первоисточник — блок `метаданные.источник` front matter (тип web_search, URL в базе не зафиксирован). Дополнительные внешние источники не приложены — дополнить при верификации.
+- https://en.wikipedia.org/wiki/Three-dimensional_integrated_circuit (Three-dimensional integrated circuit — Cu-Cu bonding соединяет ИС без through-silicon via; проверено 2026-12-30)
+- https://www.sony.com/en/SonyInfo/technology/publications/bonding-strength-of-cu-cu-hybrid-bonding-for-3d-integration-process (Sony — Bonding Strength of Cu-Cu Hybrid Bonding for 3D Integration: гибридное Cu-Cu соединение метал+диэлектрик в производстве 3D-стеков; проверено 2026-12-30)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
 

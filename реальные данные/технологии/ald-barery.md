@@ -61,6 +61,7 @@ ALD-барьеры
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7664900 (Recent Advances in Barrier Layer of Cu Interconnects — обзор барьерных слоёв Cu-межсоединений, включая ALD-барьеры: препятствие диффузии Cu в диэлектрик; проверено 2026-12-30)
 
 ## Входные ресурсы
 

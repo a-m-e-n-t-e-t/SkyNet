@@ -59,6 +59,7 @@ ALD Al₂O₃
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Atomic_layer_deposition (Atomic layer deposition (ALD) — последовательное осаждение монослоёв; Al2O3 — классический ALD-процесс TMA+H2O; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -61,6 +61,7 @@ id: tekhnologia_3d-stacking_tsv
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Through-silicon_via (Through-silicon via (TSV) — вертикальное межслойное соединение сквозь кристалл, техника 3D-упаковки и 3D-ИС; проверено 2026-12-30)
 
 ## Входные ресурсы
 

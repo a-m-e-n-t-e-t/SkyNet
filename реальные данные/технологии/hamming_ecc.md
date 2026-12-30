@@ -59,6 +59,7 @@ Hamming ECC
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Hamming_code (Hamming code — семейство кодов с исправлением однобитовых ошибок; Hamming ECC применяется в ECC-памяти; проверено 2026-12-30)
 
 ## Входные ресурсы
 

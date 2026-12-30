@@ -59,6 +59,7 @@ MPPT (maximum power point tracking)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Maximum_power_point_tracking (Maximum power point tracking (MPPT) — техника извлечения максимальной мощности от переменного источника; проверено 2026-12-30)
 
 ## Входные ресурсы
 

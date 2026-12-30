@@ -60,6 +60,7 @@ CMP (Chemical Mechanical Polishing) — алмазная суспензия 0,25
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Chemical-mechanical_polishing (Chemical mechanical polishing/planarization (CMP) — выравнивание поверхности пластины совместным химическим и механическим действием; проверено 2026-12-30)
 
 ## Входные ресурсы
 

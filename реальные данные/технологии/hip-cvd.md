@@ -60,6 +60,7 @@ HIP-CVD (Hot Isostatic Pressure CVD)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- долг поиска: не нашёл — метод «HIP-CVD (Hot Isostatic Pressure CVD)» в найденных источниках не подтверждён как устоявшийся термин — найдены только HIP-обработка PVD-плёнок TiN (Carbonari 2001, semanticscholar.org/pdfs/64e0/fedb541d84ca65524705ea04c9677839d9c8.pdf) и пост-HIP-прессование SiO2-плёнок (ScienceDirect S0042207X17313829), которые метод карточки не подтверждают; пробованные запросы: "HIP-CVD hot isostatic pressure CVD coating", "hot isostatic pressure CVD", "high power impulse CVD" (найден только HiPIMS — PVD, не CVD). Метод требует разбора карточки с владельцем/источником CSV.
 
 ## Входные ресурсы
 

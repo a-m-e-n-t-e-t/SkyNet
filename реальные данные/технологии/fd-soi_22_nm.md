@@ -60,6 +60,8 @@ FD-SOI 22 нм (радиационно-стойкий техпроцесс)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Silicon_on_insulator (Silicon on insulator — FD-SOI (fully depleted SOI) как класс MOSFET-технологий; проверено 2026-12-30)
+- https://www.st.com/content/st_com/en/about/innovation-and-technology/fd-soi.html (STMicroelectronics — FD-SOI: планарный техпроцесс fully depleted silicon-on-insulator, официальная страница производителя; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -60,6 +60,7 @@ id: tekhnologia_aktivnaya_matritsa
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Active_matrix (Active matrix — схема адресации индивидуальных пикселей плоских матриц; проверено 2026-12-30)
 
 ## Входные ресурсы
 

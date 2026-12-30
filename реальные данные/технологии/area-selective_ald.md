@@ -60,6 +60,7 @@ Area-selective ALD
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC6369656 (From the Bottom-Up: Toward Area-Selective Atomic Layer Deposition with High Selectivity — Mackus et al., обзор area-selective ALD: осаждение только на заданных поверхностях, Chem. Mater. 2019; проверено 2026-12-30)
 
 ## Входные ресурсы
 

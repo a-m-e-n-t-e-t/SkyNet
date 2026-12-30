@@ -60,6 +60,7 @@ SEM (Scanning Electron Microscopy) — растровая электронная
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Scanning_electron_microscope (Scanning electron microscope (SEM) — растровый электронный микроскоп: изображение сфокусированным электронным пучком; проверено 2026-12-30)
 
 ## Входные ресурсы
 

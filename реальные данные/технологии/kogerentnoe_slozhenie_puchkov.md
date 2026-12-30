@@ -59,6 +59,8 @@ id: tekhnologia_kogerentnoe_slozhenie_puchkov
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Coherent_addition (Coherent addition/coherent combining — когерентное сложение лазеров как метод масштабирования мощности; проверено 2026-12-30)
+- https://www.rp-photonics.com/coherent_beam_combining.html (RP Photonics — Coherent Beam Combining: слияние нескольких лазерных пучков в один более мощный с сохранением качества луча; проверено 2026-12-30)
 
 ## Входные ресурсы
 

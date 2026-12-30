@@ -61,6 +61,7 @@ DC magnetron sputtering
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Sputter_deposition (Sputter deposition — PVD-метод напыления; DC-магнетронный режим — прямое постоянное напряжение 3–5 кВ с магнитроном; проверено 2026-12-30)
 
 ## Входные ресурсы
 

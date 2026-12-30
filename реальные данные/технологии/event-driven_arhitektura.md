@@ -59,6 +59,8 @@ Event-driven архитектура
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Event-driven_architecture (Event-driven architecture — событийная архитектура: управление системой по событиям, а не запросам; проверено 2026-12-30)
+- https://www.prophesee.ai/event-based-vision (Prophesee — event-based vision: нейроморфные сенсоры, передающие события изменений сцены вместо кадров — смежное значение «event-driven» в сенсорике; проверено 2026-12-30)
 
 ## Входные ресурсы
 

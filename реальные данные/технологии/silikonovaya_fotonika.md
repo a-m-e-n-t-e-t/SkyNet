@@ -60,6 +60,7 @@ id: tekhnologia_silikonovaya_fotonika
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Silicon_photonics (Silicon photonics — фотонные системы на кремнии; субмикронное структурирование микрооптических компонентов; проверено 2026-12-30)
 
 ## Входные ресурсы
 

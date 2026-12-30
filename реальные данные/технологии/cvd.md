@@ -58,6 +58,7 @@ CVD (Chemical Vapor Deposition)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Chemical_vapor_deposition (Chemical vapor deposition (CVD) — осаждение твёрдых плёнок из газовой фазы; проверено 2026-12-30)
 
 ## Входные ресурсы
 

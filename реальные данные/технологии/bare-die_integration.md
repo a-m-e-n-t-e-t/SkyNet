@@ -60,6 +60,8 @@ Bare-die integration (на flex)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Die_(integrated_circuit) (Die (integrated circuit) — кристалл полупроводниковой ИС, терминология bare-die интеграции; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Wafer-level_packaging (Wafer-level packaging — WL-CSP является bare die с redistribution layer: интеграция кристалла без промежуточного корпуса; проверено 2026-12-30)
 
 ## Входные ресурсы
 

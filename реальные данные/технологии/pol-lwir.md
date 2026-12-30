@@ -59,6 +59,8 @@ Pol-LWIR
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://arl.devcom.army.mil/wp-content/uploads/sites/3/ARL-TN-1086.pdf (Army Research Laboratory ARL-TN-1086 — Polarimetric LWIR Thermal Vision: сенсор на неохлаждаемом микроболометре с micro-grid поляризаторами 0°/45°/90°/135°; проверено 2026-12-30)
+- https://opg.optica.org/prj/fulltext.cfm?uri=prj-14-8-3663 (Photonics Research — Long-wave infrared polarimetric imaging camera: LWIR-поляриметрия даёт информацию сверх интенсивности (материалы, геометрия поверхности); проверено 2026-12-30)
 
 ## Входные ресурсы
 

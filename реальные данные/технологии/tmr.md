@@ -59,6 +59,7 @@ TMR (triple modular redundancy, 2/3 voting)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Tunnel_magnetoresistance (Tunnel magnetoresistance (TMR) — эффект в магнитном туннельном переходе MTJ: два ферромагнетика через тонкий изолятор; проверено 2026-12-30)
 
 ## Входные ресурсы
 
