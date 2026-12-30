@@ -49,6 +49,13 @@
      (23:00 Омска = 17:00 UTC); копипаста cron-строки рассинхронизируется
      молча — теперь ловится прогоном; кросс-ссылки — в комментариях строк
      обоих воркфлоу.
+  I. Пиннинги внешних actions ↔ эталон .github/README.md (запись 5
+     «нерешенные проблемы.md», 2026-12-30; класс П7 — supply chain,
+     пиннинг по SHA; правила подъёма — .github/README.md, запись 4.5):
+     каждый uses: внешнего действия во всех YAML .github/ пиннингуется
+     SHA-40 и SHA совпадает с эталонной таблицей (воркфлоу и таблица не
+     расходятся — R12); тег-пиннинг — ошибка; строка таблицы без
+     использования — устаревший эталон.
 
 Запуск: python3 scripts/audit_konsistentsii.py  (exit 1 при расхождении).
 """
@@ -333,11 +340,82 @@ def _shag_h() -> list[str]:
     return problemy
 
 
+def _sobrat_uses(uzel) -> list:
+    """Рекурсивный сбор всех значений ключа uses: (jobs → steps →
+    composite action.yml — одна обёртка на оба случая)."""
+    najdeno: list = []
+    if isinstance(uzel, dict):
+        for klyuch, znach in uzel.items():
+            if klyuch == "uses" and isinstance(znach, str):
+                najdeno.append(znach.strip())
+            else:
+                najdeno.extend(_sobrat_uses(znach))
+    elif isinstance(uzel, list):
+        for element in uzel:
+            najdeno.extend(_sobrat_uses(element))
+    return najdeno
+
+
+def _shag_i() -> list[str]:
+    """I. Пиннинги внешних actions ↔ эталон .github/README.md (запись 5
+    «нерешенные проблемы.md», 2026-12-30; класс П7 — supply chain,
+    пиннинг по SHA — таблица-эталон .github/README.md, запись 4.5).
+    Ловит: (1) тег-пиннинг (без SHA-40); (2) SHA вне таблицы — воркфлоу
+    подняли, таблицу забыли (R12); (3) действие вне таблицы;
+    (4) строку таблицы без использования — устаревший эталон."""
+    readme = KOREN / ".github" / "README.md"
+    if not readme.is_file():
+        return ["I. .github/README.md (эталон пиннинга) не найден (запись 4.5)"]
+    etalon: dict = {}
+    for stroka in readme.read_text(encoding="utf-8").splitlines():
+        m = re.match(
+            r"\|\s*`([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)`\s*\|.*?`([0-9a-f]{40})`",
+            stroka)
+        if m:
+            etalon[m.group(1)] = m.group(2)
+    if not etalon:
+        return ["I. эталонная таблица пиннинга в .github/README.md пуста — "
+                "ожидается | `owner/repo` | версия | `<sha40>` | (запись 4.5)"]
+    import yaml as _yaml  # noqa: PLC0415 — только этому шагу нужен
+    problemy: list[str] = []
+    ispolzovanie: dict = {}
+    fajly = sorted(PUT_VORKFLOU.glob("*.yml")) + sorted(
+        (KOREN / ".github" / "actions").glob("**/*.yml"))
+    for put in fajly:
+        try:
+            derevo = _yaml.safe_load(put.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001 — любой сбой парсинга = расхождение
+            problemy.append(f"I. {put.name}: YAML не парсится: {e}")
+            continue
+        for uses in _sobrat_uses(derevo):
+            if uses.startswith(("./", "docker://")):
+                continue  # локальные composite-экшены и docker-образы — вне эталона
+            imya, _, pin = uses.partition("@")
+            if imya not in etalon:
+                problemy.append(f"I. {put.name}: {uses} — действие вне эталонной "
+                                "таблицы .github/README.md (запись 4.5)")
+                continue
+            ispolzovanie[imya] = ispolzovanie.get(imya, 0) + 1
+            pin = pin.strip().lower()
+            if len(pin) != 40 or not all(c in "0123456789abcdef" for c in pin):
+                problemy.append(f"I. {put.name}: {imya} пиннингуется не SHA-40 "
+                                f"(«{pin}») — класс П7 supply chain (запись 4.5)")
+            elif pin != etalon[imya]:
+                problemy.append(f"I. {put.name}: SHA {imya} расходится с эталоном "
+                                ".github/README.md — воркфлоу и таблицу поднимают "
+                                "одной волной (R12, запись 4.5)")
+    for imya in etalon:
+        if ispolzovanie.get(imya, 0) == 0:
+            problemy.append(f"I. эталон .github/README.md: {imya} не используется "
+                            "ни в одном YAML .github/ — строка таблицы устарела (R12)")
+    return problemy
+
+
 def main() -> int:
     print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
     for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f,
-                 _shag_g, _shag_h):
+                 _shag_g, _shag_h, _shag_i):
         problemy.extend(shag())
     # факт скана — всегда в выводе (запись 4.3 «нерешенные проблемы.md»,
     # 2026-12-29: ручная сверка чисел AGENTS.md без красного прогона;
@@ -352,7 +430,7 @@ def main() -> int:
             print(f"  ! {p}")
         return 1
     print("=== РАСХОЖДЕНИЙ НЕТ (стадии, воркфлоу, ссылки, триггеры, "
-          "числа навигации согласованы) ===")
+          "числа навигации, пиннинги согласованы) ===")
     return 0
 
 
