@@ -111,6 +111,8 @@ id: izdelie_tverdooksidnyi_toplivnyi_element
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md](../../../../../реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md) (состав, параметры, полнота_состава).
+- https://en.wikipedia.org/wiki/Solid_oxide_fuel_cell (Solid oxide fuel cell (Wikipedia) — твёрдооксидный топливный элемент: твёрдый оксидный электролит проводит O2− от катода к аноду; трубчатые и планарные дизайны; проверено 2026-12-30)
+- https://www.ceres.tech/products-and-applications/products/cell (Ceres Power — SteelCell: серийная интермедиат-температурная SOFC платформа (керамический элемент с металлом); проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
