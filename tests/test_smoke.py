@@ -492,3 +492,51 @@ def test_letopis_shapok_shablonov():
     assert not naideno, (
         "летописные записи в шапках шаблонов (перенести в "
         f"шаблоны/CHANGELOG.md): {', '.join(naideno)}")
+
+
+def test_pokryto_protokolom_po_date(tmp_path):
+    """Запись 2.6 «проблемы/нерешенные проблемы.md» (раунд 56, 2026-12-30;
+    решение владельца — вариант (а): каскад уважает протоколы пересмотров):
+    pokryto_protokolom_po_date — дата якоря НАПРЯМУЮ (ось данных каскада
+    метаданные.обновлено), без daty_failov/git log. Покрытие звена
+    «каскад»: точный путь и «зона X»; дата протокола старее даты якоря —
+    не покрыто; чужое звено — не покрыто; битая дата якоря — ''."""
+    put_skriptov = str(KOREN / "scripts")
+    sys.path.insert(0, put_skriptov)
+    try:
+        import dependency_map as dm
+        prob = tmp_path / "проблемы"
+        prob.mkdir(parents=True)
+        (prob / "протоколы_пересмотров.md").write_text(
+            "| дата (UTC) | звено | якорь | покрытый | вывод анализа |\n"
+            "|---|---|---|---|---|\n"
+            "| 2026-12-30T10:00:00+00:00 | каскад | `мат/al.md` | `ч/b.md` "
+            "| анализ: правки не требуются |\n"
+            "| 2026-12-30T10:00:00+00:00 | каскад | `мат/al.md` | зона ч "
+            "| анализ: правки не требуются |\n"
+            "| 2026-12-28T10:00:00+00:00 | R7 | `шаблоны/s.md` | зона ч "
+            "| анализ: комментарии шаблона |\n",
+            encoding="utf-8")
+        # точный путь покрыт (дата протокола ≥ даты якоря)
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/b.md", "2026-12-29") != ""
+        # «зона X» покрывает карточки зоны
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/c.md", "2026-12-29") != ""
+        # якорь менялся ПОСЛЕ протокола — покрытие снято
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/c.md", "2026-12-31") == ""
+        # чужое звено — не покрыто
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "R7", "мат/al.md", "ч/c.md", "2026-12-29") == ""
+        # битая/пустая дата якоря — не покрыто (без исключения)
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/b.md", "нет") == ""
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/b.md", "") == ""
+        # смешанные naive (якорь) и aware (протокол) даты не падают
+        assert dm.pokryto_protokolom_po_date(
+            tmp_path, "каскад", "мат/al.md", "ч/b.md",
+            "2026-12-30") != ""
+    finally:
+        sys.path.remove(put_skriptov)

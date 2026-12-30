@@ -88,6 +88,19 @@ ediny_treker.py --check):
 Дата «проверено» не используется: перепроверка — про зависимость от
 изменения основания, а не про протухание сверки.
 
+Протоколы пересмотра (запись 2.6 «нерешенные проблемы.md», решение
+владельца 2026-12-30 — вариант (а): расширение записи 19 на каскад):
+пара «зависимый ← основание», покрытая протоколом реестра
+«проблемы/протоколы_пересмотров.md» со звеном «каскад» (якорь — rel
+основания; покрытый — точный путь / «зона X»; дата протокола ≥
+метаданные.обновлено якоря — ось данных каскада), в очередь устаревших
+НЕ попадает — она в отдельном списке pokrytye_protokolom
+(svodka.pokrytyh_protokolom). Git-даты не привлекаются (daty_failov —
+полный git log ~50 с — 3.3/3.13): касание файла без правки данных не
+снимает покрытие; следующее изменение ДАННЫХ якоря (обновлено) возвращает
+пары в очередь честно. Механика покрытия —
+dependency_map.pokryto_protokolom_po_date (общий парсер реестра).
+
 Использование:
   python3 scripts/cascade_invalidate.py --report            # полный отчёт
   python3 scripts/cascade_invalidate.py --card <rel> [...]   # зависимые карточки
@@ -107,9 +120,17 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 # ediny_treker.py звал этот сборщик 3 раза (напрямую + 2 раза
 # внутри mcyc.sobrat_dannye: ediny_treker и build_12).
 from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
+import dependency_map as dm  # noqa: E402 — протоколы пересмотра (запись 2.6, звено «каскад»)
 
 # сколько показывать в отчётах (полные списки — единый трекер и CLI)
 TOP = 100
+
+# звено протоколов пересмотра каскадной перепроверки (реестр
+# «проблемы/протоколы_пересмотров.md»; запись 2.6, решение владельца —
+# вариант (а)): строка «| дата | каскад | <rel основания> | <покрытый> |
+# вывод анализа |» подтверждает пересмотр зависимых против текущего
+# состояния основания без правок (свежесть пары протоколом)
+ZVENO_KASKADA = "каскад"
 
 # тип ребра «базовая_модель»: карточки реализаций ссылаются на модели
 ZONA_REALIZACII = "результаты/модели"
@@ -245,18 +266,28 @@ def sobrat_dannye(b: Baza) -> dict:
     #    сослаться и не сослал») ──
     vhozhdeniya: dict[str, int] = {cel: len(par) for cel, par in rebra.items()}
 
-    # ── устаревшие зависимые: основание новее зависимого ──
+    # ── устаревшие зависимые: основание новее зависимого. Пары, покрытые
+    #    протоколом пересмотра (звено «каскад», дата ≥ метаданные.обновлено
+    #    якоря), свежи — в отдельный список (запись 2.6, решение владельца
+    #    — вариант (а), расширение записи 19 на каскад) ──
     daty = {c["rel"]: _data_kartochki(c) for c in b.cards}
     ustarshie: list[tuple[str, str, str]] = []
+    pokrytye: list[tuple[str, str, str]] = []
     for cel_rel, par in rebra.items():
         d_cel = daty.get(cel_rel)
         if not d_cel:
             continue
         for rel_src, tip in par:
             d_src = daty.get(rel_src)
-            if d_src and d_cel > d_src:
+            if not (d_src and d_cel > d_src):
+                continue
+            if dm.pokryto_protokolom_po_date(b.root, ZVENO_KASKADA,
+                                             cel_rel, rel_src, d_cel):
+                pokrytye.append((rel_src, cel_rel, tip))
+            else:
                 ustarshie.append((rel_src, cel_rel, tip))
     ustarshie.sort()
+    pokrytye.sort()
 
     # ── симметрия рёбер (АП12 — улучшение 3 «проблемы/
     #    реестр_улучшений.md»): семантически симметричный тип один —
@@ -278,8 +309,7 @@ def sobrat_dannye(b: Baza) -> dict:
         for _rel_src, tip in par:
             po_tipam[tip] += 1
     top_osnovaniy = sorted(
-        ((cel, sum(1 for _r, _t in par if daty.get(cel) and daty.get(_r)
-                   and daty[cel] > daty.get(_r, "")))
+        ((cel, sum(1 for _r, c2, _t in ustarshie if c2 == cel))
          for cel, par in rebra.items()),
         key=lambda x: -x[1])
     top_osnovaniy = [(cel, n) for cel, n in top_osnovaniy if n > 0][:TOP]
@@ -288,6 +318,7 @@ def sobrat_dannye(b: Baza) -> dict:
         "rebra": {k: sorted(v) for k, v in rebra.items()},
         "vhozhdeniya": dict(vhozhdeniya),
         "ustarshie": ustarshie,
+        "pokrytye_protokolom": pokrytye,
         "svodka": {
             "kartochek": len(b.cards),
             "s_datami": sum(1 for d in daty.values() if d),
@@ -295,6 +326,7 @@ def sobrat_dannye(b: Baza) -> dict:
             "reber_po_tipam": dict(sorted(po_tipam.items())),
             "osnovaniy_s_zavisimymi": len(rebra),
             "ustarevshih_par": len(ustarshie),
+            "pokrytyh_protokolom": len(pokrytye),
             "top_osnovaniy": top_osnovaniy,
             "odnostoronnih_alternativ": len(odnostoronnii),
         },
@@ -314,8 +346,11 @@ def otchet(d: dict) -> str:
         f"оснований с зависимыми: **{s['osnovaniy_s_zavisimymi']}**.",
         "",
         f"Устаревших пар (основание новее зависимого — перепроверить "
-        f"зависимого): **{s['ustarevshih_par']}**; односторонних "
-        f"альтернатив (АП12): **{s['odnostoronnih_alternativ']}**.",
+        f"зависимого): **{s['ustarevshih_par']}**; ещё "
+        f"**{s['pokrytyh_protokolom']}** пар покрыто протоколами "
+        f"пересмотра (звено «каскад» — свежи, в очередь не входят); "
+        f"односторонних альтернатив (АП12): "
+        f"**{s['odnostoronnih_alternativ']}**.",
         "",
     ]
     if s["top_osnovaniy"]:
@@ -331,6 +366,16 @@ def otchet(d: dict) -> str:
             ch.append(f"- `{rel_src}` ← `{cel}` ({tip})")
         if len(d["ustarshie"]) > TOP * 5:
             ch.append(f"- … ещё {len(d['ustarshie']) - TOP * 5} пар — "
+                      "полный список: `python3 scripts/cascade_invalidate.py --report`")
+        ch.append("")
+    # ── пары, покрытые протоколами (запись 2.6 — расширение записи 19) ──
+    if d["pokrytye_protokolom"]:
+        ch.append("## Пары, покрытые протоколами пересмотра (звено «каскад»)")
+        ch.append("")
+        for rel_src, cel, tip in d["pokrytye_protokolom"][:TOP * 5]:
+            ch.append(f"- `{rel_src}` ← `{cel}` ({tip}) — покрыто протоколом")
+        if len(d["pokrytye_protokolom"]) > TOP * 5:
+            ch.append(f"- … ещё {len(d['pokrytye_protokolom']) - TOP * 5} пар — "
                       "полный список: `python3 scripts/cascade_invalidate.py --report`")
         ch.append("")
     # ── симметрия рёбер (АП12) ──
@@ -373,13 +418,22 @@ def zavisimye_kartochki(b: Baza, d: dict, rel: str) -> str:
     for rel_src, tip in par:
         c = b.by_rel.get(rel_src)
         d_src = _data_kartochki(c) if c else None
-        pere = ("**да**" if (d_cel and d_src and d_cel > d_src)
-                else ("нет даты" if not d_src else "нет"))
+        ust = bool(d_cel and d_src and d_cel > d_src)
+        pokr = ust and bool(dm.pokryto_protokolom_po_date(
+            b.root, ZVENO_KASKADA, rel, rel_src, d_cel or ""))
+        pere = ("**протокол**" if pokr
+                else ("**да**" if ust
+                      else ("нет даты" if not d_src else "нет")))
         ch.append(f"| `{rel_src}` | {tip} | {d_src or '—'} | {pere} |")
     ch.append("")
     ch.append("Перепроверить = основание изменено ПОЗЖЕ зависимого "
               "(метаданные.обновлено): значения из основания могли измениться "
-              "после последней сверки зависимого.")
+              "после последней сверки зависимого. «Протокол» = пара покрыта "
+              "протоколом пересмотра (звено «каскад», реестр "
+              "«проблемы/протоколы_пересмотров.md», запись 2.6 — решение "
+              "владельца: вариант (а)) — свежа, в очередь не входит; покрытие "
+              "снимается следующим изменением данных основания "
+              "(метаданные.обновлено).")
     ch.append("")
     return "\n".join(ch)
 
@@ -425,3 +479,5 @@ if __name__ == "__main__":
 # 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375) (волна С0): пересмотрен против правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)) — анализ: правка алгоритма — раздел 4.0 (описание С0 без разделов тела) и konstanty.py STADIYA_SOIZMENENY: конвейеры карточек, структура шаблонов и обязательные поля не менялись (перераспределение очередей между стадиями — логика master_cycle.py, не шаблоны и не карточки) — правки не требуются.
 
 # 2026-12-20 (улучшение 3 «проблемы/реестр_улучшений.md» — симметрия рёбер графа АП12, закрыто; issue №3375): расширение за пределы R2/осиротевших (АП12 — анализ/2026-12-10_анализ_ии_улучшений.md): в sobrat_dannye добавлен расчёт односторонних альтернатив (A включает B в поле «альтернативы», B не включает A) — единственный семантически симметричный тип ребра (взаимные аналоги — директива полного подбора §3.1 этап 4; остальные 8 типов направлены по схеме «зависимый → основание» — симметрия обратного дала бы ложный шум: материал не обязан ссылаться на BOM); ключи: svodka.odnostoronnih_alternativ + simmetriya (список пар); otchet() — раздел «Симметрия рёбер»; соизменение R12 равными датами — export_grafa.py (секция реестра + маркер-сводка); воркфлоу не тронуты (потребители читают прежние ключи — ediny_treker/export_grafa совместимы).
+
+# 2026-12-30 (запись 2.6 «проблемы/нерешенные проблемы.md» — решение владельца: «оптимальным будет вариант а» — научить каскад уважать протоколы пересмотров; раунд 56, issue №3375): расширение записи 19 на каскад — пары «зависимый ← основание», покрытые протоколом реестра «проблемы/протоколы_пересмотров.md» со звеном «каскад» (якорь — rel основания, дата протокола ≥ метаданные.обновлено якоря — ось данных каскада, git-даты не привлекаются: daty_failov — полный git log ~50 с — 3.3/3.13), исключаются из очереди устаревших в отдельный список pokrytye_protokolom (svodka.pokrytyh_protokolom; top_osnovaniy — по непокрытым парам); otchet() — раздел «Пары, покрытые протоколами»; --card — статус «протокол» вместо «да». Механика покрытия — НОВЫЙ dependency_map.pokryto_protokolom_po_date (дата якоря напрямую; рефакторинг dependency_map: _naivno_utc/_pokryvaet/luchshiy_protokol — поведение pokryto_protokolom (git-ось R7/R11/R12) сохранено; смешанные naive/aware даты больше не падают TypeError). Соизменения тем же коммитом: алгоритмы/00_единый_алгоритм.md (раздел 5.2 — абзац о звене «каскад»), шапка реестра «проблемы/протоколы_пересмотров.md» (звено «каскад» + ось дат каскада), scripts/README.md (строка каскада), tests/test_smoke.py (test_pokryto_protokolom_po_date). Потребители прежних ключей (ediny_treker/master_cycle/export_grafa) совместимы — ключи добавлены, не переименованы.

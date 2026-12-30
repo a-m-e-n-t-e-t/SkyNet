@@ -932,13 +932,61 @@ def chitat_protokoly(root: pathlib.Path) -> list[dict]:
     return zapisi
 
 
+def _naivno_utc(dt: _dt.datetime) -> _dt.datetime:
+    """datetime → наивный UTC: aware — конвертируется и теряет tz,
+    naive — как есть. Сравнения дат протоколов с датами-осями якорей
+    без TypeError на смешанных naive/aware (реестр — UTC ISO с +00:00,
+    оси потребителей — naive «YYYY-MM-DD» или aware git-даты)."""
+    if dt.tzinfo is None:
+        return dt
+    return dt.astimezone(_dt.timezone.utc).replace(tzinfo=None)
+
+
+def _pokryvaet(zn: str, pokrytyy: str) -> bool:
+    """Покрывает ли значение колонки «покрытый» путь `pokrytyy`:
+    точный путь; «все <класс>» (шаблоны/алгоритмы/скрипты/воркфлоу/
+    карточки); «зона X» (карточки зоны X — R7)."""
+    if zn == pokrytyy:
+        return True
+    if zn.startswith("все "):
+        klass = zn[4:].strip()
+        if klass == "карточки":
+            return True
+        pref = _KLASSY_POKRYTYH.get(klass)
+        return bool(pref) and pokrytyy.startswith(pref)
+    if zn.startswith("зона "):
+        return pokrytyy.startswith(zn[5:].strip() + "/")
+    return False
+
+
+def luchshiy_protokol(root: pathlib.Path, zveno: str, yakor: str,
+                      pokrytyy: str, dt_yak: _dt.datetime) -> str:
+    """Дата (ISO) самого свежего протокола, покрывающего пересмотр
+    `pokrytyy` против якоря `yakor` с датой протокола ≥ dt_yak (дата-ось
+    якоря) — либо '' (не покрыто). Общая механика pokryto_protokolom
+    (ось git-дат) и pokryto_protokolom_po_date (ось данных потребителя —
+    каскад). Возврат — isoformat исходной записи (формат реестра не
+    меняется); сравнения — наивные UTC."""
+    luchshaya: tuple[_dt.datetime, _dt.datetime] | None = None
+    for z in chitat_protokoly(root):
+        if z["звено"] != zveno or z["якорь"] != yakor:
+            continue
+        if not _pokryvaet(z["покрытый"], pokrytyy):
+            continue
+        dt_z = _naivno_utc(z["дата"])
+        if dt_z >= dt_yak and (luchshaya is None or dt_z > luchshaya[0]):
+            luchshaya = (dt_z, z["дата"])
+    return luchshaya[1].isoformat() if luchshaya else ""
+
+
 def pokryto_protokolom(root: pathlib.Path, zveno: str, yakor: str,
                         pokrytyy: str) -> str:
     """Дата (ISO) самого свежего протокола, покрывающего пересмотр
     `pokrytyy` против изменившегося якоря `yakor` — либо '' (не покрыто).
     Покрытие: точный путь; «все <класс>» (шаблоны/алгоритмы/скрипты/
     воркфлоу/карточки); «зона X» (карточки зоны X — R7). Дата протокола
-    обязана быть ≥ git-даты якоря (иначе якорь менялся ПОСЛЕ протокола)."""
+    обязана быть ≥ git-даты якоря (иначе якорь менялся ПОСЛЕ протокола).
+    R7/R11/R12 — ось git-дат: «изменение стороны» — коммит файла."""
     daty = daty_failov(root)
     d_yak = daty.get(yakor)
     if not d_yak:
@@ -948,28 +996,30 @@ def pokryto_protokolom(root: pathlib.Path, zveno: str, yakor: str,
             d_yak.replace("Z", "+00:00"))
     except ValueError:
         return ""
-    luchshaya = None
-    for z in chitat_protokoly(root):
-        if z["звено"] != zveno or z["якорь"] != yakor:
-            continue
-        zn = z["покрытый"]
-        if zn == pokrytyy:
-            pokr = True
-        elif zn.startswith("все "):
-            klass = zn[4:].strip()
-            if klass == "карточки":
-                pokr = True
-            else:
-                pref = _KLASSY_POKRYTYH.get(klass)
-                pokr = bool(pref) and pokrytyy.startswith(pref)
-        elif zn.startswith("зона "):
-            pokr = pokrytyy.startswith(zn[5:].strip() + "/")
-        else:
-            pokr = False
-        if pokr and z["дата"] >= dt_yak:
-            if luchshaya is None or z["дата"] > luchshaya:
-                luchshaya = z["дата"]
-    return luchshaya.isoformat() if luchshaya else ""
+    return luchshiy_protokol(root, zveno, yakor, pokrytyy,
+                             _naivno_utc(dt_yak))
+
+
+def pokryto_protokolom_po_date(root: pathlib.Path, zveno: str, yakor: str,
+                               pokrytyy: str, data_yakorya: str) -> str:
+    """То же, что pokryto_protokolom, но дата якоря передана НАПРЯМУЮ —
+    дата-ось ДАННЫХ потребителя, без daty_failov (полный git log ~50 с
+    на прогон — 3.3/3.13 «нерешенных проблем»). Потребитель — каскадная
+    перепроверка (cascade_invalidate.py, запись 2.6 «нерешенные
+    проблемы.md», решение владельца 2026-12-30 — вариант (а):
+    расширение записи 19 на каскад, звено «каскад»): ось каскада —
+    метаданные.обновлено якоря (данные карточки), не git-дата файла —
+    касание файла без правки данных не должно снимать покрытие пары.
+    '' / битая дата якоря — '' (не покрыто)."""
+    if not data_yakorya:
+        return ""
+    try:
+        dt_yak = _dt.datetime.fromisoformat(
+            data_yakorya.replace("Z", "+00:00"))
+    except ValueError:
+        return ""
+    return luchshiy_protokol(root, zveno, yakor, pokrytyy,
+                             _naivno_utc(dt_yak))
 
 
 def ustarevshie_s_protokolami(root: pathlib.Path, sh: str
