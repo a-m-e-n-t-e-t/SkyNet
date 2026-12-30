@@ -95,6 +95,8 @@ id: izdelie_legkaya_rama_kvadrokoptera_f450
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md](../../../../../реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md) (состав, параметры, полнота_состава).
+- https://www-v1.dji.com/flame-wheel-arf/feature.html (DJI — Flame Wheel ARF KIT Features — Frame Arms adopt PA66+30GF ultrastrength material; Integrated PCB Wiring — перенос из карточки изделия (реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md), проверено 2026-12-15)
+- https://www.dji.com/it/flame-wheel-arf/spec (DJI — Flame Wheel ARF KIT Specs (семейство: F330 / F450 / F550 — массы и диагональные базы) — перенос из карточки изделия (реальные данные/изделия/legkaya_rama_kvadrokoptera_f450.md), проверено 2026-12-17)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
