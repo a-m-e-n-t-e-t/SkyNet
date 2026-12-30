@@ -144,6 +144,7 @@ real_check:
 
 - Канон: декомпозиция `izdelie_SkyNet-T800` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+- https://media.digikey.com/pdf/data%20sheets/knowles%20acoustics%20pdfs/sisonic_design_guide.pdf
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

@@ -143,6 +143,7 @@ real_check:
 
 - Канон: декомпозиция `izdelie_SkyNet-T800` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+- https://www.taoglas.com/product/ma912-w-bi-001-2in1-white-adhesive-4g-lte12-3000mm
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

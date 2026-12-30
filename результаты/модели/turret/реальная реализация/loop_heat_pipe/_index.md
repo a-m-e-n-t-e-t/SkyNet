@@ -141,6 +141,7 @@ Loop Heat Pipe (LHP) — пассивное двухфазное устройс�
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.researchgate.net/publication/4134331_Flat_plate_loop_heat_pipe_with_a_novel_evaporator_structure
 
 ## Декомпозиция
 

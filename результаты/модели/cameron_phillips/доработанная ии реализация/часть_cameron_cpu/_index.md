@@ -143,6 +143,7 @@ real_check:
 
 - Канон: декомпозиция `izdelie_SkyNet-Cameron` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+- https://www.mouser.com/new/raspberry-pi/raspberry-pi-cm4-compute-modules/
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

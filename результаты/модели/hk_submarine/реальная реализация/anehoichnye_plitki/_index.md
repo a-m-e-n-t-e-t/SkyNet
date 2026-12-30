@@ -89,6 +89,9 @@ id: izdelie_anehoichnye_plitki
 ## Источники
 
 - См. карточку-оригинал изделия (все спецификации подтверждаются её источниками).
+- https://en.wikipedia.org/wiki/Anechoic_tile
+- https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t500-thruster
+- https://www.atsacoustics.com/mass-loaded-vinyl-soundproofing-barrier-half-lb-8-foot-roll.html
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

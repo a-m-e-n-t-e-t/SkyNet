@@ -144,6 +144,7 @@ real_check:
 
 - Канон: декомпозиция `izdelie_SkyNet-Cameron` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+- https://uavpropulsiontech.com/wp-content/uploads/2020/03/AEROSTAK_HES_2020_light.pdf
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

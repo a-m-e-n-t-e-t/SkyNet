@@ -127,6 +127,7 @@ id: izdelie_metalinza
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.edmundoptics.com/f/visible-meta-lens-plate/40268/
 
 ## Декомпозиция
 

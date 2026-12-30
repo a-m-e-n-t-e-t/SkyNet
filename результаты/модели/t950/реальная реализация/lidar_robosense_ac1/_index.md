@@ -132,6 +132,7 @@ LIDAR RoboSense AC1
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.robosense.ai/en/rslidar/16
 
 ## Декомпозиция
 

@@ -146,6 +146,7 @@ real_check:
 
 - Канон: декомпозиция `izdelie_SkyNet-MarcusWright` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3853833/
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

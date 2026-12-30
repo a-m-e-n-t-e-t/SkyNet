@@ -131,6 +131,7 @@ id: izdelie_elektroflyuidnye_volokna_mit
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://news.mit.edu/2026/new-type-electrically-driven-artificial-muscle-fiber-0409
 
 ## Декомпозиция
 

@@ -90,6 +90,8 @@ id: izdelie_podvodnyi_dvizhitel_t500
 ## Источники
 
 - См. карточку-оригинал изделия (все спецификации подтверждаются её источниками).
+- https://en.wikipedia.org/wiki/Anechoic_tile
+- https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t500-thruster
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
