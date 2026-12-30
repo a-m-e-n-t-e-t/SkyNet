@@ -112,3 +112,96 @@ scaling_type: количественный
   источник: 'https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/defence/VCOMB%203855%20LiftSystem%20July%202021%20v2.pdf'
   проверено: '2026-12-30'
 
+---
+
+
+# Изделие: Система вертикальной тяги Rolls-Royce LiftSystem (F-35B STOVL)
+
+> **Единый источник данных.** Все числовые и enum-значения — в YAML front matter
+> (`дочерние_части`, `материалы_частей`, `технологии_частей`, `основные`). Тело —
+> повествование и ссылки; повторять значения запрещено (F26).
+
+## Описание
+
+Rolls-Royce LiftSystem — система короткого взлёта/вертикальной посадки F-35B Lightning II: подъёмный вентилятор диаметром 50 дюймов (1270 мм) даёт более 20 000 lbf (**89 кН**) «холодной» тяги; LP-турбина двигателя F135 передаёт на вентилятор **29 000 л.с.** (Rolls-Royce product page; Wikipedia); вместе с F135 — Integrated Lift Fan Propulsion System, премия Collier Trophy 2001. Масса и полные габариты системы в открытых источниках не публикуются (долги поиска).
+
+Создано партией AA (2026-12-24) из очереди С4-устройств переноса ранних репозиториев (tec025/tec144 T_new — ДУБЛИ, оба закрыты одной карточкой; формулировка архива «89 kN» подтверждена).
+
+## Состав
+
+Изделие верхнего уровня (уровень 1), состоит из 3 частей:
+
+- `часть_liftsystem_podiomnyi_ventilyator` — подъёмный вентилятор;
+- `часть_liftsystem_lp_turbina_privoda` — LP-турбина привода;
+- `часть_liftsystem_val_i_mekhanika` — вал и механика;
+
+## Декомпозиция
+
+```mermaid
+graph TD
+    izdelie_liftsystem["izdelie_liftsystem"]
+    n1["часть_liftsystem_podiomnyi_ventilyator"]
+    izdelie_liftsystem --> n1
+    n2["часть_liftsystem_lp_turbina_privoda"]
+    izdelie_liftsystem --> n2
+    n3["часть_liftsystem_val_i_mekhanika"]
+    izdelie_liftsystem --> n3
+```
+
+## Используемые материалы
+
+- `ti-6al-4v` (форма: лопатки вентилятора) → [`ti-6al-4v`](../материалы/ti-6al-4v.md)
+- `al_7075-t6` (форма: картер/обод вентилятора) → [`al_7075-t6`](../материалы/al_7075-t6.md)
+- `inconel_718` (форма: турбинные лопатки/диски) → [`inconel_718`](../материалы/inconel_718.md)
+- `steel_4340` (форма: валы и силовые элементы) → [`steel_4340`](../материалы/steel_4340.md)
+- `cfrc` (форма: муфта сухого трения (карбон-карбоновые диски)) → [`cfrc`](../материалы/cfrc.md)
+
+## Используемые технологии
+
+- `sverhplasticheskoe_formirovanie` — полые лопатки блиска вентилятора (Wikipedia LiftSystem)
+- `lineyno_frikcionnaya_svarka` — приварка лопаток к ступице блиска (Wikipedia LiftSystem)
+- `lite_pod_davleniem` — картер вентилятора, LP-турбина привода (класс-оценка)
+- `tokarnaya_obrabotka_chpu` — часть: val_i_mekhanika
+
+## Принцип работы
+
+STOVL-режим: вал отбора мощности от F135 раскручивает LP-турбину, та — подъёмный вентилятор (Ø1270 мм); струя вентилятора + поворотное сопло двигателя суммарно дают вертикальную тягу (89 кН от вентилятора); цифровые системы управления (Rolls-Royce) синхронизируют переходы.
+
+## Варианты реализации
+
+- LiftSystem F-35B (серийный компонент ILFPS).
+
+## Аналоги и заменители
+
+Изделия-аналоги — сильные/слабые стороны против данного (запись 2 2026-12-22; значения — поле «альтернативы», F26):
+
+Аналоги-заглушки не заведены (поле пусто) — полный подбор по правилам 5.1: прочие схемы STOVL-подъёма (класс — поворотное сопло, подъёмные двигатели, наклоняемые винты). Долг поиска С4.
+
+## Источники
+
+- Rolls-Royce — LiftSystem (F-35B, 40,000 hp-класс, 29,000 shp, 20,000 lbf cold thrust, 50 in fan) — https://www.rolls-royce.com/products-and-services/defence/aerospace/combat-jets/rolls-royce-liftsystem.aspx
+- Rolls-Royce — официальный PDF «Rolls-Royce LiftSystem®» (2021): состав «LiftFan, Driveshaft, 3 Bearing Swivel Module (3BSM) and Roll Posts»; LiftFan 50-inch; 3BSM — поворотная насадка на 95° (сверка раунда 56): https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/defence/VCOMB%203855%20LiftSystem%20July%202021%20v2.pdf (проверено 2026-12-30 — сниппет)
+- Ingenia (RAE) — «A Flexible Jet Fighter» (программа LiftFan): roll posts — каналы по 1,950 lb тяги каждый; материалы 3BSM — высокотемпературная смазка, керамика, титан (сверка раунда 56): https://www.ingenia.org.uk/articles/a-flexible-jet-fighter (проверено 2026-12-30 — сниппет)
+- Justia Patents — US8567713 «Lift fan clutch»: многодисковая муфта между валом ГТД и валом LiftFan (сверка раунда 56): https://patents.justia.com/patent/8567713 (проверено 2026-12-30 — сниппет)
+- Wikipedia — Rolls-Royce LiftSystem (более 20,000 lbf = 89 кН; ILFPS с F135, Collier Trophy 2001) — https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem
+- Wikipedia — Rolls-Royce LiftSystem, состав (сверка 2026-12-29): «The LiftFan uses hollow-bladed titanium blisks (a bladed disk or "blisk" achieved by super-plastic forming of the blades and linear friction welding to the blisk hub)»; «The clutch mechanism uses dry plate carbon–carbon technology originally derived from aircraft brakes. Friction is only used to engage the lift fan at low engine speeds. A mechanical lock-up is engaged before increasing to full power»: https://en.wikipedia.org/wiki/Rolls-Royce_LiftSystem (проверено 2026-12-29)
+- Сверка полноты состава (2026-12-30, материалы и технологии, от полного перечня источника — официальный PDF RR LiftSystem (2021) + RR product page + Wikipedia + патент US8567713 + Ingenia): полный перечень источника по пунктам разборки — узлы: LiftFan (50 дюймов, двухступенчатый соосный вентилятор с «hollow bladed disk technology» и соплом-коробкой с изменяемой площадью «variable area vane box nozzle»), Driveshaft & Clutch (до 29,000 shp; многодисковая сухая муфта carbon–carbon), 3BSM (поворотная насадка 95°; материалы по Ingenia — высокотемпературная смазка, керамика, титан), Roll Posts (каналы по 1,950 lbf байпасной тяги; гидроуправляемые сопла); технологии: сверхпластическое формование лопаток (super-plastic forming), линейно-фрикционная сварка (linear friction welding) к ступице блиска, сухое карбон-карбоновое трение муфты; сопоставление в обе стороны — все материалы и технологии источника имеют носителей в дереве (лопатки блиска — ti-6al-4v + sverhplasticheskoe_formirovanie + lineyno_frikcionnaya_svarka; картер вентилятора — al_7075-t6; муфта — cfrc; LP-турбина — inconel_718; вал — steel_4340 класс-оценка), осознанные решения: узлы 3BSM и Roll Posts в декомпозиции 3 частей не выделены (части не создаются без разборки — долг выделения; материалы 3BSM названы источником классом), driveshaft — марка стали ни одним источником не названа (класс-оценка steel_4340, документирована)
+- Naval Technology — F-35B STOVL (LiftFan >20,000 lbf) — https://www.naval-technology.com/projects/f-35b-lightning-ii-joint-strike-fighter-stovl-variant
+
+
+## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
+
+- [ ] подсистема и подтип заполнены (F8; классификатор — поле подсистема).
+- [ ] Декомпозиция согласована: родитель ↔ дочерние_части; лист дерева помечен «неделимый» (v11.1).
+- [ ] материалы_частей — записи только о неделимых частях (v11.1); сумма долей ≈ 1.0 (лист под узлом — доля узла × доля внутри узла).
+- [ ] оптимальная_структура.вариант_id для каждой части ссылается на существующий вариант в карточке материала (F62).
+- [ ] материалы_частей / технологии_частей ссылаются на существующие карточки.
+- [ ] Габариты обоснованы: V ≥ ΣV(детей) × 1.15 (F15g).
+- [ ] Полнота состава сверена с внешним источником (веб-поиск teardown/BOM) или честно «не_проверено» (правила — требования к ии/правила_полноты_состава.md).
+
+<!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Декомпозиция» заполнен — mermaid-граф построен программно из YAML-поля «дочерние_части» (данные базы, без новых фактов); состав и параметры карточки — без изменений; метаданные.обновлено — 2026-12-26; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->
+
+<!-- AI review: 2026-12-26 — стадия С4 (текстовый долг тел, Трекер 7 §4 → С4 по зонам, директива 2026-12-17): раздел «Аналоги и заменители» заполнен — поле «альтернативы» пусто, полный подбор по правилам 5.1 отложен классами-обобщениями (текст без карточек) с маркером «долг поиска С4» (заглушки не создаются без верификации источником сессии — правило 5.1 п. 2); состав и параметры карточки — без изменений; проверка: net_razdely_kartochki после правки и check_cards.py — см. коммит партии -->
+
+<!-- AI review: 2026-12-29 — очередь С5 «Долги сверки» (раунд 55, issue №3375): частичная сверка от источника Wikipedia LiftSystem — блиски LiftFan (титан, SPF + ЛФС) и карбон-карбоновая муфта подтверждены; технологии sverhplasticheskoe_formirovanie и lineyno_frikcionnaya_svarka созданы по правилу 5.1 тем же коммитом; муфта — на существующую карточку cfrc (дубль-заглушка не создавалась); доли пересобраны (сталь вала 0.15 → 0.10 + муфта 0.05, сумма 1.00); долг BOM (roll posts, 3BSM, РМУ) остаётся признанным; check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-30 — очередь С5 «Долги сверки» (раунд 56, issue №3375): сверка по официальному PDF Rolls-Royce LiftSystem (2021) — состав ILFPS верифицирован (LiftFan + Driveshaft + 3BSM + Roll Posts); материалы 3BSM (керамика, титан, ВТ-смазка — Ingenia) и roll posts — носителя в декомпозиции 3 частей не имеют (долг выделения, части без разборки не создаются); driveshaft — марка не названа ни одним источником (класс-оценка steel_4340 сохраняется); причина дополнена перечнем пробованных запросов; BOM не менялся (сумма 1.00); check_cards.py: 0 ошибок -->
