@@ -91,6 +91,8 @@ id: izdelie_m112_podryvnoi_zaryad
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/m112_podryvnoi_zaryad.md](../../../../../реальные данные/изделия/m112_podryvnoi_zaryad.md) (состав, параметры, полнота_состава).
+- https://en.wikipedia.org/wiki/C-4_(explosive (Wikipedia — C-4 (explosive): M112 1,25 lb, 2×1,5×11 in; резка двутавра 36 см — 680–910 г; чувствительность и стабильность — перенос из карточки изделия (реальные данные/изделия/m112_podryvnoi_zaryad.md), проверено 2026-12-25)
+- https://ebad.com/products/demolition-block-m112 (EBAD — Demolition Block M112 (pressed block, cutting and breaching) — перенос из карточки изделия (реальные данные/изделия/m112_podryvnoi_zaryad.md), проверено 2026-12-25)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
