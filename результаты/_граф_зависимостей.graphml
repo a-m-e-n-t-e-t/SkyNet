@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">1052</data>
+    <data key="g4">1003</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -29065,11 +29065,11 @@
     </edge>
     <edge id="e1947" source="реальные данные/изделия/coilgun.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1948" source="реальные данные/изделия/coilgun.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1949" source="реальные данные/изделия/coilgun.md" target="реальные данные/материалы/7440-50-8.md">
       <data key="e0">id/stem</data>
@@ -39013,11 +39013,11 @@
     </edge>
     <edge id="e4434" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4435" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4436" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">id/stem</data>
@@ -62797,11 +62797,11 @@
     </edge>
     <edge id="e10380" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10381" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10382" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">id/stem</data>
@@ -66841,15 +66841,15 @@
     </edge>
     <edge id="e11391" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11392" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11393" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11394" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/стандарты/MIL-STD-1275.md">
       <data key="e0">стандарт</data>
@@ -67693,11 +67693,11 @@
     </edge>
     <edge id="e11604" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11605" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11606" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/409-21-2.md">
       <data key="e0">id/stem</data>
@@ -82969,11 +82969,11 @@
     </edge>
     <edge id="e15423" source="реальные данные/материалы/epoxy_molding.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15424" source="реальные данные/материалы/epoxy_molding.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15425" source="реальные данные/материалы/epoxy_molding.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">альтернатива</data>
@@ -84657,7 +84657,7 @@
     </edge>
     <edge id="e15845" source="реальные данные/материалы/opticheskoe_steklo.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15846" source="реальные данные/материалы/opticheskoe_steklo.md" target="реальные данные/технологии/pretsizionnoe_formovanie_ik_optiki.md">
       <data key="e0">md-ссылка</data>
@@ -87981,7 +87981,7 @@
     </edge>
     <edge id="e16676" source="реальные данные/стандарты/ASTM D4802.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16677" source="реальные данные/стандарты/ASTM D4894.md" target="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy_часть_air_electrode.md">
       <data key="e0">md-ссылка</data>
@@ -90497,7 +90497,7 @@
     </edge>
     <edge id="e17305" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17306" source="реальные данные/стандарты/ISO 1874.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">md-ссылка</data>
@@ -90841,7 +90841,7 @@
     </edge>
     <edge id="e17391" source="реальные данные/стандарты/ISO 3146.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17392" source="реальные данные/стандарты/ISO 3547-1.md" target="реальные данные/материалы/ptfe_kompozit_du_vtulki.md">
       <data key="e0">md-ссылка</data>
@@ -90933,11 +90933,11 @@
     </edge>
     <edge id="e17414" source="реальные данные/стандарты/ISO 7823-1.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17415" source="реальные данные/стандарты/ISO 7823-2.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17416" source="реальные данные/стандарты/ISO 815-1.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">md-ссылка</data>
@@ -140173,11 +140173,11 @@
     </edge>
     <edge id="e29724" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29725" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29726" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
@@ -140197,11 +140197,11 @@
     </edge>
     <edge id="e29730" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29731" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29732" source="фантастические данные/произведения/work_001.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -140237,11 +140237,11 @@
     </edge>
     <edge id="e29740" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29741" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29742" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
@@ -140261,11 +140261,11 @@
     </edge>
     <edge id="e29746" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29747" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29748" source="фантастические данные/произведения/work_002.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -140373,11 +140373,11 @@
     </edge>
     <edge id="e29774" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29775" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29776" source="фантастические данные/произведения/work_004.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">id/stem</data>
@@ -140933,11 +140933,11 @@
     </edge>
     <edge id="e29914" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29915" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29916" source="фантастические данные/произведения/work_026.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -140973,11 +140973,11 @@
     </edge>
     <edge id="e29924" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29925" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29926" source="фантастические данные/произведения/work_027.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -141213,11 +141213,11 @@
     </edge>
     <edge id="e29984" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29985" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29986" source="фантастические данные/произведения/work_039.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -141253,19 +141253,19 @@
     </edge>
     <edge id="e29994" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29995" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29996" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29997" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29998" source="фантастические данные/произведения/work_040.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -141301,11 +141301,11 @@
     </edge>
     <edge id="e30006" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30007" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t1000.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30008" source="фантастические данные/произведения/work_041.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -141329,11 +141329,11 @@
     </edge>
     <edge id="e30013" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30014" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30015" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">id/stem</data>
@@ -141353,11 +141353,11 @@
     </edge>
     <edge id="e30019" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30020" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30021" source="фантастические данные/произведения/work_042.md" target="фантастические данные/модели/t800.md">
       <data key="e0">id/stem</data>
@@ -141493,11 +141493,11 @@
     </edge>
     <edge id="e30054" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30055" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30056" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">id/stem</data>
@@ -141533,11 +141533,11 @@
     </edge>
     <edge id="e30064" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30065" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e30066" source="фантастические данные/произведения/work_045.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">id/stem</data>
