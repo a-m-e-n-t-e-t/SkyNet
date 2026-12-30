@@ -70,6 +70,7 @@ HIP (Hot Isostatic Pressing, Ti узлы)
 
 ## Источники
 
+- https://eureka.patsnap.com/report-comparison-of-llzo-electrolyte-densification-techniques-hot-pressing-spark-plasma-sintering-and-sinter-aids
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Входные ресурсы

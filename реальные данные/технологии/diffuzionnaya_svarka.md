@@ -75,6 +75,7 @@ id: tekhnologia_diffuzionnaya_svarka
 
 ## Источники
 
+- https://thermalprocessing.com/diffusion-bonded-printed-circuit-heat-exchangers-for-severe-environments
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Входные ресурсы

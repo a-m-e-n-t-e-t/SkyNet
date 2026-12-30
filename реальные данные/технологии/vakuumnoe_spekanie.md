@@ -72,6 +72,7 @@ id: tekhnologia_vakuumnoe_spekanie
 
 ## Источники
 
+- https://www.sciopen.com/article/10.1007/s40145-018-0282-4
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Входные ресурсы
