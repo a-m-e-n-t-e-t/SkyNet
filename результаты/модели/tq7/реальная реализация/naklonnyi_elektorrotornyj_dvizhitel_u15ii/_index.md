@@ -101,6 +101,8 @@ id: izdelie_naklonnyi_elektorrotornyj_dvizhitel_u15ii
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md](../../../../../реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md) (состав, параметры, полнота_состава).
+- https://www.rotorama.com/t-motory (Rotorama — Motors (конструкция BLDC: статор с обмотками и подшипниками, ротор-колокол с магнитами N52H) — перенос из карточки изделия (реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md), проверено 2026-12-15)
+- https://store.tmotor.com/product/u15-v2-motor-u-power-kv80.html (T-MOTOR Store — U15 II KV80 (тяга 36,5 кгс; 12–24S; 143 А/180 А; 1932 Вт; 1740 г с кабелями; Φ147,5×55 мм; пропеллер G40×13.1″; сессией 2026-12-29 открыта целиком: 36N42P, handmade high-temperature enameled wire, imported bearings, вал Ø20 мм, industrial grade waterproof/dustproof) — перенос из карточки изделия (реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md), проверено 2026-12-29)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
