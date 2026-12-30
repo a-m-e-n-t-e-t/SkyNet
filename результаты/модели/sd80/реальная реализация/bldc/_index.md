@@ -103,6 +103,8 @@ id: izdelie_bldc
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/bldc.md](../../../../../реальные данные/изделия/bldc.md) (состав, параметры, полнота_состава).
+- https://en.wikipedia.org/wiki/Brushless_DC_electric_motor (Brushless DC electric motor (Wikipedia) — конструкция BLDC: ротор с постоянными магнитами (inrunner/outrunner), неподвижный статор с обмотками; проверено 2026-12-30)
+- https://www.moonsindustries.com/article/structure-of-bldc-motor (Moons' Industries — Structure of BLDC Motor: статор, ротор, датчики Холла через 120 электрических градусов; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
