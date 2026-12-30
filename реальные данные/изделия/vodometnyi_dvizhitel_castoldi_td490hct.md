@@ -36,17 +36,41 @@ id: izdelie_vodometnyi_dvizhitel_castoldi_td490hct
     обоснование_выбора: 'вал импеллера — «Impeller shaft: Aquamet 17/22 stainless steel» (таблица «Material of waterjet unit main parts», manual Castoldi TD490 H.C.T., сниппет 2026-12-29)'
     источник_обоснования: web_search
 - часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+  материал: 18nicrmo5
+  форма: 'корпус водомёта (waterjet body)'
+  доля_массы: 0.2
+  оптимальная_структура:
+    вариант_id: 18nicrmo5-polikristallicheskii
+    обоснование_выбора: '«Waterjet body: 18 Ni Cr Mo 5 steel» (таблица материалов официального PDF Castoldi TD-490-HCT, сверка 2026-12-30)'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
   материал: al_6061-t6
-  форма: 'корпус и канал (анодированные)'
-  доля_массы: 0.3
+  форма: 'алюминиевые компоненты (корпус импеллера, канал — анодированные)'
+  доля_массы: 0.08
   оптимальная_структура:
     вариант_id: al6061-t6-polikristallichnnyi
-    обоснование_выбора: 'анодированные алюминиевые компоненты — штатный класс водомётных корпусов (Castoldi)'
+    обоснование_выбора: '«Impeller housing: aluminium alloy» (лист TD490 H.C., Scribd, сверка 2026-12-30); анодированные алюминиевые компоненты — Castoldi'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+  материал: ti-6al-4v
+  форма: 'титановый линер / износное кольцо (wear ring)'
+  доля_массы: 0.02
+  оптимальная_структура:
+    вариант_id: ti64-ototzhzhennyi
+    обоснование_выбора: '«titanium liner» (официальный PDF Castoldi TD-490-HCT); «wear ring: titanium» (лист TD490 H.C.) — марка источником не названа, класс морского титана (прецедент liftsystem 2026-12-29)'
+    источник_обоснования: web_search
+- часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
+  материал: 39nicrmo3
+  форма: 'входной вал (input shaft)'
+  доля_массы: 0.05
+  оптимальная_структура:
+    вариант_id: 39nicrmo3-polikristallicheskii
+    обоснование_выбора: '«Input shaft: 39 Ni Cr Mo 3 high grade steel» (таблица компонентов дилера Castoldi Odyssey Marine; та же таблица в manual Turbodrive 400 H.C., сверка 2026-12-30)'
     источник_обоснования: web_search
 - часть: часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
   материал: stal_st3
   форма: 'шестерни и валы'
-  доля_массы: 0.3
+  доля_массы: 0.25
   оптимальная_структура:
     вариант_id: st3-ferrito-perlitnyi
     обоснование_выбора: 'стальные шестерни и валы редуктора'
@@ -86,14 +110,29 @@ id: izdelie_vodometnyi_dvizhitel_castoldi_td490hct
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_vodometnyi_dvizhitel_castoldi_td490hct_impeller_s_valom
-- материал: al_6061-t6
-  форма: 'агрегация доминирующих материалов частей'
-  суммарная_доля_массы: 0.3
+- материал: 18nicrmo5
+  форма: 'корпус водомёта (waterjet body)'
+  суммарная_доля_массы: 0.2
   источники_частей:
   - часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+- материал: al_6061-t6
+  форма: 'алюминиевые компоненты (корпус импеллера, канал)'
+  суммарная_доля_массы: 0.08
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+- материал: ti-6al-4v
+  форма: 'титановый линер / износное кольцо'
+  суммарная_доля_массы: 0.02
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_korpus_s_kanakom_i_koltsom
+- материал: 39nicrmo3
+  форма: 'входной вал (input shaft)'
+  суммарная_доля_массы: 0.05
+  источники_частей:
+  - часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
 - материал: stal_st3
   форма: 'агрегация доминирующих материалов частей'
-  суммарная_доля_массы: 0.47
+  суммарная_доля_массы: 0.42
   источники_частей:
   - часть_vodometnyi_dvizhitel_castoldi_td490hct_reduktor_20_peredach
   - часть_vodometnyi_dvizhitel_castoldi_td490hct_gidravlicheskaya_mufta
@@ -162,9 +201,9 @@ scaling_type: количественный
 полнота_состава:
   статус: не_проверено
   охват: материалы_и_технологии
-  источник: 'https://www.scribd.com/document/1097156461/901-60900-Turbodrive-490-H-C-T-Manual-ENG; https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t'
-  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам производителя (Castoldi: Duplex micro-cast импеллер, титановое кольцо, алюминиевые компоненты с твёрдым анодированием, редуктор 20 передач, гидромуфта; сухая 890 кг + гидравлика 54 кг — nauticexpo); сверка 2026-12-29: официальная страница производителя — «the excellence of the materials used (as the Duplex micro-cast stainless steel impeller and the titanium liner)» (подтверждает импеллер/линер); manual TD490 H.C.T. (сниппет Scribd) — таблица «Material of waterjet unit main parts»: «Impeller shaft: Aquamet 17/22 stainless steel. Drive shaft: 39…» — марка вала импеллера внесена в BOM (aquamet_17_22 — заглушка по правилу 5.1 тем же коммитом; импеллер 0.15 → 0.10 + вал 0.05, сумма 1.00); полный teardown-перечень материалов и технологий не публикуется (manual — техобслуживание, полный BOM не содержит; материал вала привода 39NiCrMo… в сниппете обрезан — не указывается без верификации) — долг поиска (teardown); массы частей — честные оценки по классам узлов (основа_массы)'
-  проверено: '2026-12-29'
+  источник: 'https://www.castoldijet.it/wp-content/uploads/2023/06/TD-490-HCT.pdf; https://odysseymarinepl.com/castoldi-engine-item/turbodrive-490-h-c-t; https://www.scribd.com/document/1097156461/901-60900-Turbodrive-490-H-C-T-Manual-ENG; https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t'
+  причина: 'декомпозиция С5 (2026-12-15) выполнена по открытым источникам производителя (Castoldi: Duplex micro-cast импеллер, титановое кольцо, алюминиевые компоненты с твёрдым анодированием, редуктор 20 передач, гидромуфта; сухая 890 кг + гидравлика 54 кг — nauticexpo); сверка 2026-12-29: официальная страница производителя — «the excellence of the materials used (as the Duplex micro-cast stainless steel impeller and the titanium liner)» (подтверждает импеллер/линер); manual TD490 H.C.T. (сниппет Scribd) — «Impeller shaft: Aquamet 17/22 stainless steel» — марка вала импеллера внесена в BOM (раунд 55); сверка 2026-12-30 (раунд 56) — официальный PDF Castoldi TD-490-HCT (castoldijet.it): «Reversing shaft: AISI 316 stainless steel. Waterjet body: 18 Ni Cr Mo 5 steel», «titanium liner»; таблица компонентов дилера Odyssey Marine: «Input shaft: 39 Ni Cr Mo 3 high grade steel»; лист TD490 H.C. (Scribd): «Impeller housing: aluminium alloy, wear ring: titanium» — внесены: корпус 18nicrmo5 (al_6061-t6 0.30 → 0.20 корпус + 0.08 алюминиевые компоненты + 0.02 титановый линер ti-6al-4v классом, марка не названа), входной вал 39nicrmo3 (редуктор stal_st3 0.30 → 0.25 + вал 0.05, сумма 1.00; заглушки по правилу 5.1 тем же коммитом); реверсивный вал AISI 316 — узел реверсивного механизма (отклонителя), носителя в декомпозиции 6 частей не имеет: части не создаются без разборки (осознанное решение, прецедент thawk 2026-12-29) — долг выделения; полный teardown-перечень не публикуется (manual — техобслуживание; официальная документация — таблица main parts без распределения по узлам; пробованные запросы: «Castoldi Turbodrive 490 HCT manual drive shaft 39NiCrMo», «Castoldi TD490 material of waterjet unit main parts», «Castoldi Turbodrive teardown BOM») — долг поиска (teardown); массы частей — честные оценки по классам узлов (основа_массы)'
+  проверено: '2026-12-30'
 метаданные:
   версия_схемы: 11.1
   версия: 'реальная'
@@ -177,7 +216,7 @@ scaling_type: количественный
     url: 'https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t; https://www.castoldijet.it/marine-waterjet-propulsion-system/range'
     дата: '2026-12-13'
   создано: '2026-12-13'
-  обновлено: '2026-12-29'
+  обновлено: '2026-12-30'
 проверка_на_галлюцинации: 2026-12-13   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -240,7 +279,10 @@ graph TD
 
 - `duplex_stal_2205` (форма: микролитой импеллер) → [`duplex_stal_2205`]
 - `aquamet_17_22` (вал импеллера) → [`aquamet_17_22`](../материалы/aquamet_17_22.md)(../материалы/duplex_stal_2205.md)
-- `al_6061-t6` (форма: корпус и канал (анодированные)) → [`al_6061-t6`](../материалы/al_6061-t6.md)
+- `18nicrmo5` (форма: корпус водомёта (waterjet body)) → [`18nicrmo5`](../материалы/18nicrmo5.md)
+- `al_6061-t6` (форма: алюминиевые компоненты (корпус импеллера, канал — анодированные)) → [`al_6061-t6`](../материалы/al_6061-t6.md)
+- `ti-6al-4v` (форма: титановый линер / износное кольцо) → [`ti-6al-4v`](../материалы/ti-6al-4v.md)
+- `39nicrmo3` (форма: входной вал (input shaft)) → [`39nicrmo3`](../материалы/39nicrmo3.md)
 - `stal_st3` (форма: шестерни и валы) → [`stal_st3`](../материалы/stal_st3.md)
 - `stal_st3` (форма: диски и корпус муфты) → [`stal_st3`](../материалы/stal_st3.md)
 - `ss_aisi_304` (форма: стержни решётки) → [`ss_aisi_304`](../материалы/ss_aisi_304.md)
@@ -274,6 +316,9 @@ graph TD
 - Castoldi — Turbodrive 490 H.C.T. Manual (таблица «Material of waterjet unit main parts»: «Impeller shaft: Aquamet 17/22 stainless steel. Drive shaft: 39…»; сниппет — материал вала импеллера внесён в BOM 2026-12-29): https://www.scribd.com/document/1097156461/901-60900-Turbodrive-490-H-C-T-Manual-ENG (проверено 2026-12-29 — сниппет)
 - Castoldi Jet — Turbodrive 490 H.C.T. — сухая масса 941 кг (включая редуктор, гидромуфту, водозабор, канал, аноды, рычаги); импеллер 490 мм на входе; входная мощность до 1324 кВт (1800 л.с.); КПП 20 передаточных чисел: https://www.castoldijet.it/waterjet/model/turbodrive-490-h-c-t (проверено 2026-12-13)
 - Castoldi Jet — линейка Turbodrive (340/400/490/600 H.C./H.C.T.): https://www.castoldijet.it/marine-waterjet-propulsion-system/range (проверено 2026-12-13)
+- Castoldi — официальный PDF TD-490-HCT «Advanced Waterjet Drive» (таблица материалов: «Reversing shaft: AISI 316 stainless steel. Waterjet body: 18 Ni Cr Mo 5 steel»; «titanium liner»; сверка раунда 56): https://www.castoldijet.it/wp-content/uploads/2023/06/TD-490-HCT.pdf (проверено 2026-12-30 — сниппет)
+- Odyssey Marine (дилер Castoldi) — Turbodrive 490 H.C.T., таблица компонентов: «Input shaft: 39 Ni Cr Mo 3 high grade steel» (сверка раунда 56): https://odysseymarinepl.com/castoldi-engine-item/turbodrive-490-h-c-t (проверено 2026-12-30 — сниппет)
+- Scribd — TD490HC (лист H.C., сверка раунда 56: «Impeller housing: aluminium alloy, wear ring: titanium»): https://www.scribd.com/document/219022172/TD490HC (проверено 2026-12-30 — сниппет)
 
 - Wikipedia — Bill Hamilton (engineer) (Hamilton Jet — производство систем водомётного движения; Википедия): https://en.wikipedia.org/wiki/Bill_Hamilton_(engineer) (проверено 2026-12-23)
 - Wikipedia — Azimuth thruster (поворотные гребные колонки: руль избыточен, маневренность выше фиксированного винта; L-/Z-приводы): https://en.wikipedia.org/wiki/Azimuth_thruster (проверено 2026-12-23)
@@ -301,3 +346,4 @@ graph TD
 <!-- AI review: 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375): свежесть против шаблона зоны после правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)); структура этой карточки не менялась, пересмотр против шаблона зоны — соизменений не требуется -->
 <!-- AI review: 2026-12-17 — стадия С4 (Трекер 7 §4, зона реальные данные/изделия; запись 24 — директива владельца 2026-12-17: §4 разделяется по зонам-шагам конвейера): добавлены разделы тела шаблона «Используемые технологии» (5 BOM) и «Используемые материалы» (6 BOM) и «Варианты реализации» (линейка Turbodrive 340/400/490/600 H.C./H.C.T. — castoldijet.it range, уже в «Источниках»); front matter не менялся, кроме метаданные.обновлено = 2026-12-17 -->
 <!-- AI review: 2026-12-29 — очередь С5 «Долги сверки» (раунд 55, issue №3375): сверка по официальному manual (сниппет Scribd) — вал импеллера Aquamet 17/22 внесён в BOM (материал-заглушка aquamet_17_22 по правилу 5.1 тем же коммитом; импеллер 0.15 → 0.10 + вал 0.05, сумма 1.00); материал вала привода 39NiCrMo… в сниппете обрезан — не указывается без верификации; долг teardown остаётся признанным; check_cards.py: 0 ошибок -->
+<!-- AI review: 2026-12-30 — очередь С5 «Долги сверки» (раунд 56, issue №3375): сверка по официальному PDF Castoldi TD-490-HCT и таблице компонентов дилера Odyssey Marine — внесены: корпус 18nicrmo5 (waterjet body, 0.20), алюминиевые компоненты корпуса импеллера al_6061-t6 (0.08), титановый линер ti-6al-4v классом (0.02), входной вал 39nicrmo3 (0.05; редуктор stal_st3 0.30 → 0.25; сумма 1.00); заглушки 18nicrmo5/39nicrmo3 по правилу 5.1 тем же коммитом; реверсивный вал AISI 316 — носителя нет (узел реверсивного механизма), долг выделения; долг teardown остаётся признанным; check_cards.py: 0 ошибок -->
