@@ -99,6 +99,8 @@ id: izdelie_hasel
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/hasel.md](../../../../../реальные данные/изделия/hasel.md) (состав, параметры, полнота_состава).
+- https://www.science.org/doi/10.1126/science.aao6139 (Acome et al. 2018 — Hydraulically amplified self-healing electrostatic actuators (Science): электрогидравлический механизм HASEL — мягкие мешочки с жидким диэлектриком и электродами; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Soft_robotics (Soft robotics (Wikipedia) — Peano-HASEL: актуаторы с жидким диэлектриком и тонкой оболочкой, снижение рабочего напряжения; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
