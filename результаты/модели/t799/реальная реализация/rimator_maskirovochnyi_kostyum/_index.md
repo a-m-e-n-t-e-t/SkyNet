@@ -96,6 +96,8 @@ id: izdelie_rimator_maskirovochnyi_kostyum
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/rimator_maskirovochnyi_kostyum.md](../../../../../реальные данные/изделия/rimator_maskirovochnyi_kostyum.md) (состав, параметры, полнота_состава).
+- https://www.proapto-camouflage.com/rimator-multispectral-ghillie-suit (ProApto — Rimator: масса 3,5–6,9 кг; packed 30×30×60 см; толщина ткани 0,3–5 мм; спектры VIS/NIR/SWIR/MWIR/LWIR/LIDAR; гарантия 9 лет — перенос из карточки изделия (реальные данные/изделия/rimator_maskirovochnyi_kostyum.md), проверено 2026-12-25)
+- https://www.proapto-camouflage.com/rimator-multispectral-ghillie-suit (Цена ProApto RIMATOR (мультиспектральный костюм): предзаказ производителя — €22,023–25,600 (объявление ProApto, 2024) → нижняя €22,023 ≈ $23,564.61 (пересчёт по курсу EUR/USD 1.07); на сайте продажи — enquiries, без цены — перенос из карточки изделия (реальные данные/изделия/rimator_maskirovochnyi_kostyum.md), проверено 2026-12-25)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
