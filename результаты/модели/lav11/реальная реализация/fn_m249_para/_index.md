@@ -106,6 +106,8 @@ id: izdelie_fn_m249_para
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/fn_m249_para.md](../../../../../реальные данные/изделия/fn_m249_para.md) (состав, параметры, полнота_состава).
+- https://fnamerica.com/products/machine-guns/fn-m249-saw (FN America — FN M249 SAW (FN Minimi): производитель изделия — ресивер formed steel frame, ствол cold hammer-forged steel с хромированным каналом; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/M249_Squad_Automatic_Weapon (M249 Squad Automatic Weapon (Wikipedia) — американская версия FN Minimi, 5,56×45 мм NATO, на вооружении с 1984; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
