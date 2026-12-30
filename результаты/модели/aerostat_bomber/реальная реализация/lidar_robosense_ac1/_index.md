@@ -133,6 +133,8 @@ LIDAR RoboSense AC1
 
 ## Источники
 
+- https://www.robosense.ai/en/rslidar/16
+- https://sonnyrobotics.com/products/robosense-ac1-camera
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Декомпозиция

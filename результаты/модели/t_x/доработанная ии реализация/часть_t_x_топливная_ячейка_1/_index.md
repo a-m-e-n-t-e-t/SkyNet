@@ -134,6 +134,7 @@ real_check:
 
 ## Источники
 
+- https://terminator.fandom.com/wiki/T-X
 - Канон: декомпозиция `izdelie_SkyNet-TX` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

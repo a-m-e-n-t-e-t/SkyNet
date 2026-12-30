@@ -115,6 +115,10 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.textronsystems.com/products/ground-robotic-vehicles-family-products
+- https://www.textronsystems.com/sites/default/files/_documents/Ripsaw%20M5_Feb26.pdf
+- https://en.wikipedia.org/wiki/Ripsaw_(vehicle)
+- https://www.army-technology.com/projects/ripsaw-m5-robotic-combat-vehicle-rcv
 - Декомпозиция изделия `«izdelie_tyazheloe_gusenichnoe_shassi_ripsaw_m5»`: состав вспомогательных контуров — по классу узлов тяжёлой дизельной платформы (масса — честная оценка) — #
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)

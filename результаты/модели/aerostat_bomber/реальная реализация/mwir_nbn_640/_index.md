@@ -127,6 +127,7 @@ MWIR nBn 640
 
 ## Источники
 
+- https://shop.visiondatum.com/products/t2sl-640x512-digital-zoom-fpa-mwir-camera
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
 
 ## Декомпозиция
