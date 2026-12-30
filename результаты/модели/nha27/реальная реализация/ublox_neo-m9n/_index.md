@@ -99,6 +99,8 @@ id: izdelie_ublox_neo-m9n
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/ublox_neo-m9n.md](../../../../../реальные данные/изделия/ublox_neo-m9n.md) (состав, параметры, полнота_состава).
+- https://www.u-blox.com/en/product/neo-m9n-module (u-blox — NEO-M9N module: серийный ГНСС-модуль стандартной точности поколения M9, одновременный приём 4 ГНСС, LCC 12,2×16,0×2,4 мм; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Satellite_navigation (Satellite navigation (Wikipedia) — четыре глобальные спутниковые навигационные системы: GPS, ГЛОНАСС, BeiDou, Galileo; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
