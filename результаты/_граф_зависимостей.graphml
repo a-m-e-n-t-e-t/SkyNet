@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">0</data>
+    <data key="g4">19</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7303,7 +7303,7 @@
     <node id="реальные данные/материалы/107539-20-8.md">
       <data key="n0">material_107539-20-8</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/11135-81-2.md">
       <data key="n0">material_11135-81-2</data>
@@ -7323,7 +7323,7 @@
     <node id="реальные данные/материалы/12007-25-9.md">
       <data key="n0">material_12007-25-9</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12009-21-1.md">
       <data key="n0">material_12009-21-1</data>
@@ -7333,7 +7333,7 @@
     <node id="реальные данные/материалы/12030-85-2.md">
       <data key="n0">material_12030-85-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12031-63-9.md">
       <data key="n0">material_12031-63-9</data>
@@ -7348,12 +7348,12 @@
     <node id="реальные данные/материалы/12033-89-5.md">
       <data key="n0">material_12033-89-5</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12034-09-2.md">
       <data key="n0">material_12034-09-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-20</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12035-04-0.md">
       <data key="n0">material_12035-04-0</data>
@@ -7363,37 +7363,37 @@
     <node id="реальные данные/материалы/12036-21-4.md">
       <data key="n0">material_12036-21-4</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12036-39-4.md">
       <data key="n0">material_12036-39-4</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12039-79-1.md">
       <data key="n0">material_12039-79-1</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12047-27-7.md">
       <data key="n0">material_12047-27-7</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12055-23-1.md">
       <data key="n0">material_12055-23-1</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12059-95-9.md">
       <data key="n0">material_12059-95-9</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12060-58-1.md">
       <data key="n0">material_12060-58-1</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-30</data>
     </node>
     <node id="реальные данные/материалы/12064-03-8.md">
       <data key="n0">material_12064-03-8</data>
@@ -22649,7 +22649,7 @@
     </edge>
     <edge id="e343" source="работа и и/материалы/ir_mosi2-tasi2_tab2__ии.md" target="реальные данные/материалы/12039-79-1.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e344" source="работа и и/материалы/kompozit_amo2_v_grafitovoi_matritse__ии.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
@@ -34005,11 +34005,11 @@
     </edge>
     <edge id="e3182" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3183" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3184" source="реальные данные/изделия/eo_ir_kamera.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -35533,11 +35533,11 @@
     </edge>
     <edge id="e3564" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3565" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3566" source="реальные данные/изделия/flir.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
@@ -35749,11 +35749,11 @@
     </edge>
     <edge id="e3618" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3619" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3620" source="реальные данные/изделия/flir_boson_640.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
@@ -36281,11 +36281,11 @@
     </edge>
     <edge id="e3751" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3752" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3753" source="реальные данные/изделия/flir_lwir_2.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">id/stem</data>
@@ -77925,7 +77925,7 @@
     </edge>
     <edge id="e14162" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/12036-39-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14163" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
@@ -78497,7 +78497,7 @@
     </edge>
     <edge id="e14305" source="реальные данные/материалы/1314-62-1.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14306" source="реальные данные/материалы/1314-62-1.md" target="реальные данные/материалы/7440-62-2.md">
       <data key="e0">альтернатива</data>
@@ -79381,7 +79381,7 @@
     </edge>
     <edge id="e14526" source="реальные данные/материалы/53096-50-7.md" target="реальные данные/материалы/12036-39-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14527" source="реальные данные/материалы/53096-50-7.md" target="реальные данные/материалы/sr2ceo4.md">
       <data key="e0">альтернатива</data>
@@ -79825,7 +79825,7 @@
     </edge>
     <edge id="e14637" source="реальные данные/материалы/7440-06-4.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14638" source="реальные данные/материалы/7440-06-4.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">альтернатива</data>
@@ -81189,11 +81189,11 @@
     </edge>
     <edge id="e14978" source="реальные данные/материалы/a-si.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14979" source="реальные данные/материалы/a-si.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14980" source="реальные данные/материалы/a-si.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">md-ссылка</data>
@@ -83729,7 +83729,7 @@
     </edge>
     <edge id="e15613" source="реальные данные/материалы/knn.md" target="реальные данные/материалы/12034-09-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15614" source="реальные данные/материалы/knn.md" target="реальные данные/материалы/12626-81-2.md">
       <data key="e0">альтернатива</data>
@@ -86117,7 +86117,7 @@
     </edge>
     <edge id="e16210" source="реальные данные/материалы/sr2ceo4.md" target="реальные данные/материалы/12036-39-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16211" source="реальные данные/материалы/sr2ceo4.md" target="реальные данные/материалы/53096-50-7.md">
       <data key="e0">альтернатива</data>
@@ -86133,7 +86133,7 @@
     </edge>
     <edge id="e16214" source="реальные данные/материалы/srceo3.md" target="реальные данные/материалы/12036-39-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16215" source="реальные данные/материалы/srceo3.md" target="реальные данные/материалы/53096-50-7.md">
       <data key="e0">альтернатива</data>
@@ -103953,7 +103953,7 @@
     </edge>
     <edge id="e20669" source="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/материалы/12036-21-4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20670" source="результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
