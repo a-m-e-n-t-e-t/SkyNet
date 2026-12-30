@@ -59,6 +59,7 @@ id: tekhnologia_aktivnoe_shumopodavlenie
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Active_noise_control (Active noise control (ANC) — активное шумоподавление: компенсирующий звук, интерференционно гасящий первичный; проверено 2026-12-30)
 
 ## Входные ресурсы
 

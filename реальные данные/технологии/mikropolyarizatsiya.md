@@ -59,6 +59,7 @@ id: tekhnologia_mikropolyarizatsiya
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?article=1629&context=facpub (Jones et al., 1999 (Brigham Young University) — микрополяризаторная матрица (micropolarizer array) для ИК-поляриметрической съёмки: проволочные решётки в трёх ориентациях на пикселях; проверено 2026-12-30)
 
 ## Входные ресурсы
 

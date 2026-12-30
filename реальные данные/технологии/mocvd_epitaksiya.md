@@ -75,6 +75,7 @@ id: tekhnologia_mocvd_epitaksiya
 
 ## Источники
 
+- https://en.wikipedia.org/wiki/Metalorganic_vapour-phase_epitaxy (Metalorganic vapour-phase epitaxy (MOVPE/MOCVD) — CVD-эпитаксия гетероструктур из металлоорганических и гидридных прекурсоров (AlGaAs/GaAs, GaN); проверено 2026-12-30)
 Первоисточник — блок `метаданные.источник` front matter (тип web_search, URL в базе не зафиксирован). Дополнительные внешние источники не приложены — дополнить при верификации.
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI по схеме и инвариантам)
