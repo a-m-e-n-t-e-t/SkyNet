@@ -103,6 +103,8 @@ id: izdelie_tverdotelnyi_mmwave_radar
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/tverdotelnyi_mmwave_radar.md](../../../../../реальные данные/изделия/tverdotelnyi_mmwave_radar.md) (состав, параметры, полнота_состава).
+- https://hexagondownloads.blob.core.windows.net/public/AutonomouStuff/wp-content/uploads/2020/08/ARS-408-21-whitelabel.pdf (Continental — ARS 408-21 Long Range Radar Sensor 77 GHz, даташит: дальность до 250 м, одновременное измерение дальности/скорости/угла; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Radar_engineering (Radar engineering (Wikipedia) — принципы радаротехники, включая FMCW-радары и двухантенные схемы; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
