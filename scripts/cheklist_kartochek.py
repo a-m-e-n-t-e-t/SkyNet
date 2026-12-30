@@ -64,6 +64,12 @@ def proverit(root: pathlib.Path):
         tip = c["тип"] or "—"
         zona_rel = c["zone"] if isinstance(c["zone"], str) else str(c["rel"])
         est, nepust, url = razdel_istochniki(c["text"] or "")
+        # обёртка §12.7 (дельта ИИ-улучшения, зона «работа и и»): достаточно П1 —
+        # первичный источник дельты вывод ИИ без URL (конвенция обёрток),
+        # подтверждающие источники — в карточке предка (F26: одно значение —
+        # одно место); чеклист §2 «кроме … обёртка — канон-источник или
+        # непустой раздел», докстринг «обёртка §12.7 — П1»
+        eto_obertka = zona_rel.startswith("работа и и")
         po_tipam[tip]["всего"] += 1
         oshibki = []
         if not est:
@@ -72,7 +78,7 @@ def proverit(root: pathlib.Path):
         elif not nepust:
             oshibki.append("П1: раздел «Источники» пуст")
             po_tipam[tip]["П1 пустой раздел"] += 1
-        elif tip in TIPI_S_URL and not url:
+        elif tip in TIPI_S_URL and not url and not eto_obertka:
             oshibki.append("П2: нет URL в разделе «Источники»")
             po_tipam[tip]["П2 нет URL"] += 1
         if oshibki:
