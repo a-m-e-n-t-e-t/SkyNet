@@ -18,7 +18,7 @@
     <data key="g1">30238</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">3946</data>
+    <data key="g4">3670</data>
     <data key="g5">14</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -50657,27 +50657,27 @@
     </edge>
     <edge id="e7345" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7346" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7347" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7348" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7349" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7350" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7351" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -72449,27 +72449,27 @@
     </edge>
     <edge id="e12793" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12794" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12795" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12796" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12797" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12798" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12799" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -80157,7 +80157,7 @@
     </edge>
     <edge id="e14720" source="реальные данные/материалы/7440-44-0.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14721" source="реальные данные/материалы/7440-44-0.md" target="реальные данные/материалы/1333-86-4.md">
       <data key="e0">альтернатива</data>
@@ -87761,11 +87761,11 @@
     </edge>
     <edge id="e16621" source="реальные данные/стандарты/ASTM C1161.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16622" source="реальные данные/стандарты/ASTM C1259.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16623" source="реальные данные/стандарты/ASTM C1326.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">md-ссылка</data>
@@ -88109,7 +88109,7 @@
     </edge>
     <edge id="e16708" source="реальные данные/стандарты/ASTM E1461.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16709" source="реальные данные/стандарты/ASTM E2251.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
@@ -90093,7 +90093,7 @@
     </edge>
     <edge id="e17204" source="реальные данные/стандарты/IEC 62391-1.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17205" source="реальные данные/стандарты/IEC 62391-1.md" target="реальные данные/изделия/superkondensatory_часть_separator.md">
       <data key="e0">md-ссылка</data>
@@ -93553,7 +93553,7 @@
     </edge>
     <edge id="e18069" source="результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18070" source="результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -94101,7 +94101,7 @@
     </edge>
     <edge id="e18206" source="результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18207" source="результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -94145,11 +94145,11 @@
     </edge>
     <edge id="e18217" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18218" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18219" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/aerostat_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -94229,7 +94229,7 @@
     </edge>
     <edge id="e18238" source="результаты/модели/afj100/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18239" source="результаты/модели/afj100/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">базовая_модель</data>
@@ -94325,7 +94325,7 @@
     </edge>
     <edge id="e18262" source="результаты/модели/afj60/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18263" source="результаты/модели/afj60/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj60.md">
       <data key="e0">базовая_модель</data>
@@ -94413,7 +94413,7 @@
     </edge>
     <edge id="e18284" source="результаты/модели/afj70/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18285" source="результаты/модели/afj70/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj70.md">
       <data key="e0">базовая_модель</data>
@@ -94485,7 +94485,7 @@
     </edge>
     <edge id="e18302" source="результаты/модели/afj80/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18303" source="результаты/модели/afj80/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -94581,7 +94581,7 @@
     </edge>
     <edge id="e18326" source="результаты/модели/afj90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18327" source="результаты/модели/afj90/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -95145,7 +95145,7 @@
     </edge>
     <edge id="e18467" source="результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18468" source="результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -95189,11 +95189,11 @@
     </edge>
     <edge id="e18478" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18479" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18480" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -95281,7 +95281,7 @@
     </edge>
     <edge id="e18501" source="результаты/модели/fk/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18502" source="результаты/модели/fk/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk.md">
       <data key="e0">базовая_модель</data>
@@ -95369,7 +95369,7 @@
     </edge>
     <edge id="e18523" source="результаты/модели/fk_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18524" source="результаты/модели/fk_bomber/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -95457,7 +95457,7 @@
     </edge>
     <edge id="e18545" source="результаты/модели/fk_carrier/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18546" source="результаты/модели/fk_carrier/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -95545,7 +95545,7 @@
     </edge>
     <edge id="e18567" source="результаты/модели/fk_hover/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18568" source="результаты/модели/fk_hover/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">базовая_модель</data>
@@ -96093,11 +96093,11 @@
     </edge>
     <edge id="e18704" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18705" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18706" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -96537,11 +96537,11 @@
     </edge>
     <edge id="e18815" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18816" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18817" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -97121,7 +97121,7 @@
     </edge>
     <edge id="e18961" source="результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18962" source="результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -97165,11 +97165,11 @@
     </edge>
     <edge id="e18972" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18973" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18974" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">базовая_модель</data>
@@ -97457,11 +97457,11 @@
     </edge>
     <edge id="e19045" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19046" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19047" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -97881,11 +97881,11 @@
     </edge>
     <edge id="e19151" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19152" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19153" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -98513,7 +98513,7 @@
     </edge>
     <edge id="e19309" source="результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19310" source="результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -98557,11 +98557,11 @@
     </edge>
     <edge id="e19320" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19321" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19322" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/hk_drone.md">
       <data key="e0">базовая_модель</data>
@@ -98829,11 +98829,11 @@
     </edge>
     <edge id="e19388" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19389" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19390" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -99341,11 +99341,11 @@
     </edge>
     <edge id="e19516" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19517" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19518" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -99717,11 +99717,11 @@
     </edge>
     <edge id="e19610" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19611" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19612" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -100225,11 +100225,11 @@
     </edge>
     <edge id="e19737" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19738" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19739" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -100669,11 +100669,11 @@
     </edge>
     <edge id="e19848" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19849" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19850" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -101729,7 +101729,7 @@
     </edge>
     <edge id="e20113" source="результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20114" source="результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -101773,11 +101773,11 @@
     </edge>
     <edge id="e20124" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20125" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20126" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/hk_submarine.md">
       <data key="e0">базовая_модель</data>
@@ -102229,7 +102229,7 @@
     </edge>
     <edge id="e20238" source="результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20239" source="результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -102273,11 +102273,11 @@
     </edge>
     <edge id="e20249" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20250" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20251" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">базовая_модель</data>
@@ -102605,11 +102605,11 @@
     </edge>
     <edge id="e20332" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20333" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20334" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -103273,7 +103273,7 @@
     </edge>
     <edge id="e20499" source="результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20500" source="результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -103317,11 +103317,11 @@
     </edge>
     <edge id="e20510" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20511" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20512" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/hydrobot.md">
       <data key="e0">базовая_модель</data>
@@ -104109,7 +104109,7 @@
     </edge>
     <edge id="e20708" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20709" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -104161,11 +104161,11 @@
     </edge>
     <edge id="e20721" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20722" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20723" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -104517,7 +104517,7 @@
     </edge>
     <edge id="e20810" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20811" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -104569,11 +104569,11 @@
     </edge>
     <edge id="e20823" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20824" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20825" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -105017,7 +105017,7 @@
     </edge>
     <edge id="e20935" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20936" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -105069,11 +105069,11 @@
     </edge>
     <edge id="e20948" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20949" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20950" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -105517,7 +105517,7 @@
     </edge>
     <edge id="e21060" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21061" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -105569,11 +105569,11 @@
     </edge>
     <edge id="e21073" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21074" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21075" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -106017,7 +106017,7 @@
     </edge>
     <edge id="e21185" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21186" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -106069,11 +106069,11 @@
     </edge>
     <edge id="e21198" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21199" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21200" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -106517,7 +106517,7 @@
     </edge>
     <edge id="e21310" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21311" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -106569,11 +106569,11 @@
     </edge>
     <edge id="e21323" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21324" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21325" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -107249,7 +107249,7 @@
     </edge>
     <edge id="e21493" source="результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21494" source="результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -107293,11 +107293,11 @@
     </edge>
     <edge id="e21504" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21505" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21506" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -107393,7 +107393,7 @@
     </edge>
     <edge id="e21529" source="результаты/модели/mhk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21530" source="результаты/модели/mhk_drone/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/mhk_drone.md">
       <data key="e0">базовая_модель</data>
@@ -107481,7 +107481,7 @@
     </edge>
     <edge id="e21551" source="результаты/модели/mini_hunter/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21552" source="результаты/модели/mini_hunter/реальная реализация/superkondensatory/_index.md" target="фантастические данные/модели/mini_hunter.md">
       <data key="e0">базовая_модель</data>
@@ -107965,7 +107965,7 @@
     </edge>
     <edge id="e21672" source="результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21673" source="результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -108009,11 +108009,11 @@
     </edge>
     <edge id="e21683" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21684" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21685" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/mk_naval.md">
       <data key="e0">базовая_модель</data>
@@ -108557,7 +108557,7 @@
     </edge>
     <edge id="e21820" source="результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21821" source="результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -108601,11 +108601,11 @@
     </edge>
     <edge id="e21831" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21832" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21833" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/mk_sub.md">
       <data key="e0">базовая_модель</data>
@@ -108965,7 +108965,7 @@
     </edge>
     <edge id="e21922" source="результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21923" source="результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -109009,11 +109009,11 @@
     </edge>
     <edge id="e21933" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21934" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21935" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/moto_terminator.md">
       <data key="e0">базовая_модель</data>
@@ -109349,7 +109349,7 @@
     </edge>
     <edge id="e22018" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22019" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -109401,11 +109401,11 @@
     </edge>
     <edge id="e22031" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22032" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22033" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -109813,7 +109813,7 @@
     </edge>
     <edge id="e22134" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22135" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -109865,11 +109865,11 @@
     </edge>
     <edge id="e22147" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22148" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22149" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -110277,7 +110277,7 @@
     </edge>
     <edge id="e22250" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22251" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -110329,11 +110329,11 @@
     </edge>
     <edge id="e22263" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22264" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22265" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -110741,7 +110741,7 @@
     </edge>
     <edge id="e22366" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22367" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -110793,11 +110793,11 @@
     </edge>
     <edge id="e22379" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22380" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22381" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -111205,7 +111205,7 @@
     </edge>
     <edge id="e22482" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22483" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -111257,11 +111257,11 @@
     </edge>
     <edge id="e22495" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22496" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22497" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -111669,7 +111669,7 @@
     </edge>
     <edge id="e22598" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22599" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -111721,11 +111721,11 @@
     </edge>
     <edge id="e22611" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22612" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22613" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -112141,7 +112141,7 @@
     </edge>
     <edge id="e22716" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22717" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">используемый материал</data>
@@ -112193,11 +112193,11 @@
     </edge>
     <edge id="e22729" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22730" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22731" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -112561,7 +112561,7 @@
     </edge>
     <edge id="e22821" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22822" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -112609,11 +112609,11 @@
     </edge>
     <edge id="e22833" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22834" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22835" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -113013,7 +113013,7 @@
     </edge>
     <edge id="e22934" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22935" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -113061,11 +113061,11 @@
     </edge>
     <edge id="e22946" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22947" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22948" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -113465,7 +113465,7 @@
     </edge>
     <edge id="e23047" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23048" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -113513,11 +113513,11 @@
     </edge>
     <edge id="e23059" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23060" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23061" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -113953,7 +113953,7 @@
     </edge>
     <edge id="e23169" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23170" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -114001,11 +114001,11 @@
     </edge>
     <edge id="e23181" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23182" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23183" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -114381,7 +114381,7 @@
     </edge>
     <edge id="e23276" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23277" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -114429,11 +114429,11 @@
     </edge>
     <edge id="e23288" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23289" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23290" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -115041,7 +115041,7 @@
     </edge>
     <edge id="e23441" source="результаты/модели/rev9/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23442" source="результаты/модели/rev9/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -115085,11 +115085,11 @@
     </edge>
     <edge id="e23452" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23453" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23454" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">базовая_модель</data>
@@ -115477,7 +115477,7 @@
     </edge>
     <edge id="e23550" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23551" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -115857,7 +115857,7 @@
     </edge>
     <edge id="e23645" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23646" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -116237,7 +116237,7 @@
     </edge>
     <edge id="e23740" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23741" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -116617,7 +116617,7 @@
     </edge>
     <edge id="e23835" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23836" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -116997,7 +116997,7 @@
     </edge>
     <edge id="e23930" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23931" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -117377,7 +117377,7 @@
     </edge>
     <edge id="e24025" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24026" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -117657,7 +117657,7 @@
     </edge>
     <edge id="e24095" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24096" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -117705,11 +117705,11 @@
     </edge>
     <edge id="e24107" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24108" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24109" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -118177,7 +118177,7 @@
     </edge>
     <edge id="e24225" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24226" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -118685,7 +118685,7 @@
     </edge>
     <edge id="e24352" source="результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24353" source="результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -118741,11 +118741,11 @@
     </edge>
     <edge id="e24366" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24367" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24368" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">базовая_модель</data>
@@ -119249,7 +119249,7 @@
     </edge>
     <edge id="e24493" source="результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24494" source="результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -119305,11 +119305,11 @@
     </edge>
     <edge id="e24507" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24508" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24509" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">базовая_модель</data>
@@ -119581,7 +119581,7 @@
     </edge>
     <edge id="e24576" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24577" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -119629,11 +119629,11 @@
     </edge>
     <edge id="e24588" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24589" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24590" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -119989,7 +119989,7 @@
     </edge>
     <edge id="e24678" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24679" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -120037,11 +120037,11 @@
     </edge>
     <edge id="e24690" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24691" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24692" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -120421,7 +120421,7 @@
     </edge>
     <edge id="e24786" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24787" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -120469,11 +120469,11 @@
     </edge>
     <edge id="e24798" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24799" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24800" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -120833,7 +120833,7 @@
     </edge>
     <edge id="e24889" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24890" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -120881,11 +120881,11 @@
     </edge>
     <edge id="e24901" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24902" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24903" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -121361,7 +121361,7 @@
     </edge>
     <edge id="e25021" source="результаты/модели/t1/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25022" source="результаты/модели/t1/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -121405,11 +121405,11 @@
     </edge>
     <edge id="e25032" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25033" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25034" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t1.md">
       <data key="e0">базовая_модель</data>
@@ -122077,7 +122077,7 @@
     </edge>
     <edge id="e25200" source="результаты/модели/t1000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25201" source="результаты/модели/t1000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -122125,11 +122125,11 @@
     </edge>
     <edge id="e25212" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25213" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25214" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -122325,7 +122325,7 @@
     </edge>
     <edge id="e25262" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25263" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -122373,11 +122373,11 @@
     </edge>
     <edge id="e25274" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25275" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25276" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -123077,7 +123077,7 @@
     </edge>
     <edge id="e25450" source="результаты/модели/t1001/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25451" source="результаты/модели/t1001/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -123125,11 +123125,11 @@
     </edge>
     <edge id="e25462" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25463" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25464" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -123513,7 +123513,7 @@
     </edge>
     <edge id="e25559" source="результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25560" source="результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -123557,11 +123557,11 @@
     </edge>
     <edge id="e25570" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25571" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25572" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t100_wheeled.md">
       <data key="e0">базовая_модель</data>
@@ -123937,7 +123937,7 @@
     </edge>
     <edge id="e25665" source="результаты/модели/t20/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25666" source="результаты/модели/t20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -123981,11 +123981,11 @@
     </edge>
     <edge id="e25676" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25677" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25678" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t20.md">
       <data key="e0">базовая_модель</data>
@@ -124361,7 +124361,7 @@
     </edge>
     <edge id="e25771" source="результаты/модели/t200/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25772" source="результаты/модели/t200/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124405,11 +124405,11 @@
     </edge>
     <edge id="e25782" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25783" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25784" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t200.md">
       <data key="e0">базовая_модель</data>
@@ -124777,7 +124777,7 @@
     </edge>
     <edge id="e25875" source="результаты/модели/t202/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25876" source="результаты/модели/t202/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124821,11 +124821,11 @@
     </edge>
     <edge id="e25886" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25887" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25888" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t202.md">
       <data key="e0">базовая_модель</data>
@@ -125185,7 +125185,7 @@
     </edge>
     <edge id="e25977" source="результаты/модели/t204/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25978" source="результаты/модели/t204/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125229,11 +125229,11 @@
     </edge>
     <edge id="e25988" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25989" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25990" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t204.md">
       <data key="e0">базовая_модель</data>
@@ -125657,7 +125657,7 @@
     </edge>
     <edge id="e26095" source="результаты/модели/t300/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26096" source="результаты/модели/t300/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125701,11 +125701,11 @@
     </edge>
     <edge id="e26106" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26107" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26108" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t300.md">
       <data key="e0">базовая_модель</data>
@@ -126189,7 +126189,7 @@
     </edge>
     <edge id="e26228" source="результаты/модели/t3000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26229" source="результаты/модели/t3000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126233,11 +126233,11 @@
     </edge>
     <edge id="e26239" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26240" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26241" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t3000.md">
       <data key="e0">базовая_модель</data>
@@ -126645,7 +126645,7 @@
     </edge>
     <edge id="e26342" source="результаты/модели/t400/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26343" source="результаты/модели/t400/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126689,11 +126689,11 @@
     </edge>
     <edge id="e26353" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26354" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26355" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t400.md">
       <data key="e0">базовая_модель</data>
@@ -127085,7 +127085,7 @@
     </edge>
     <edge id="e26452" source="результаты/модели/t500/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26453" source="результаты/модели/t500/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -127141,11 +127141,11 @@
     </edge>
     <edge id="e26466" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26467" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26468" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t500.md">
       <data key="e0">базовая_модель</data>
@@ -127637,7 +127637,7 @@
     </edge>
     <edge id="e26590" source="результаты/модели/t5000/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26591" source="результаты/модели/t5000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -127681,11 +127681,11 @@
     </edge>
     <edge id="e26601" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26602" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26603" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t5000.md">
       <data key="e0">базовая_модель</data>
@@ -128273,7 +128273,7 @@
     </edge>
     <edge id="e26749" source="результаты/модели/t600/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26750" source="результаты/модели/t600/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -128317,11 +128317,11 @@
     </edge>
     <edge id="e26760" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26761" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26762" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t600.md">
       <data key="e0">базовая_модель</data>
@@ -128729,7 +128729,7 @@
     </edge>
     <edge id="e26863" source="результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26864" source="результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -128773,11 +128773,11 @@
     </edge>
     <edge id="e26874" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26875" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26876" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t600_early.md">
       <data key="e0">базовая_модель</data>
@@ -129285,7 +129285,7 @@
     </edge>
     <edge id="e27002" source="результаты/модели/t70/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27003" source="результаты/модели/t70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -129329,11 +129329,11 @@
     </edge>
     <edge id="e27013" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27014" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27015" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t70.md">
       <data key="e0">базовая_модель</data>
@@ -129853,7 +129853,7 @@
     </edge>
     <edge id="e27144" source="результаты/модели/t700/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27145" source="результаты/модели/t700/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -129909,11 +129909,11 @@
     </edge>
     <edge id="e27158" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27159" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27160" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t700.md">
       <data key="e0">базовая_модель</data>
@@ -130153,7 +130153,7 @@
     </edge>
     <edge id="e27219" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27220" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -130201,11 +130201,11 @@
     </edge>
     <edge id="e27231" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27232" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27233" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -130565,7 +130565,7 @@
     </edge>
     <edge id="e27322" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27323" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -130613,11 +130613,11 @@
     </edge>
     <edge id="e27334" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27335" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27336" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -131085,7 +131085,7 @@
     </edge>
     <edge id="e27452" source="результаты/модели/t7t/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27453" source="результаты/модели/t7t/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -131141,11 +131141,11 @@
     </edge>
     <edge id="e27466" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27467" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27468" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t7t.md">
       <data key="e0">базовая_модель</data>
@@ -131837,7 +131837,7 @@
     </edge>
     <edge id="e27640" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27641" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -131901,11 +131901,11 @@
     </edge>
     <edge id="e27656" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27657" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27658" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
@@ -132205,7 +132205,7 @@
     </edge>
     <edge id="e27732" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27733" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -132253,11 +132253,11 @@
     </edge>
     <edge id="e27744" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27745" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27746" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -132617,7 +132617,7 @@
     </edge>
     <edge id="e27835" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27836" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -132665,11 +132665,11 @@
     </edge>
     <edge id="e27847" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27848" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27849" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -133061,7 +133061,7 @@
     </edge>
     <edge id="e27946" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27947" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -133109,11 +133109,11 @@
     </edge>
     <edge id="e27958" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27959" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27960" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -133493,7 +133493,7 @@
     </edge>
     <edge id="e28054" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28055" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -133541,11 +133541,11 @@
     </edge>
     <edge id="e28066" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28067" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28068" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -133889,7 +133889,7 @@
     </edge>
     <edge id="e28153" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28154" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -133937,11 +133937,11 @@
     </edge>
     <edge id="e28165" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28166" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28167" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -134637,7 +134637,7 @@
     </edge>
     <edge id="e28340" source="результаты/модели/t850/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28341" source="результаты/модели/t850/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -134681,11 +134681,11 @@
     </edge>
     <edge id="e28351" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28352" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28353" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134933,7 +134933,7 @@
     </edge>
     <edge id="e28414" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28415" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -134981,11 +134981,11 @@
     </edge>
     <edge id="e28426" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28427" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28428" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -135601,7 +135601,7 @@
     </edge>
     <edge id="e28581" source="результаты/модели/t888/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28582" source="результаты/модели/t888/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -135657,11 +135657,11 @@
     </edge>
     <edge id="e28595" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28596" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28597" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t888.md">
       <data key="e0">базовая_модель</data>
@@ -135945,7 +135945,7 @@
     </edge>
     <edge id="e28667" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28668" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -135993,11 +135993,11 @@
     </edge>
     <edge id="e28679" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28680" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28681" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">используемый материал</data>
@@ -136741,7 +136741,7 @@
     </edge>
     <edge id="e28866" source="результаты/модели/t900/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28867" source="результаты/модели/t900/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -136785,11 +136785,11 @@
     </edge>
     <edge id="e28877" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28878" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28879" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t900.md">
       <data key="e0">базовая_модель</data>
@@ -137505,7 +137505,7 @@
     </edge>
     <edge id="e29057" source="результаты/модели/t950/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29058" source="результаты/модели/t950/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -137549,11 +137549,11 @@
     </edge>
     <edge id="e29068" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29069" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29070" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t950.md">
       <data key="e0">базовая_модель</data>
@@ -138157,7 +138157,7 @@
     </edge>
     <edge id="e29220" source="результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29221" source="результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -138201,11 +138201,11 @@
     </edge>
     <edge id="e29231" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29232" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29233" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t_rip.md">
       <data key="e0">базовая_модель</data>
@@ -138793,7 +138793,7 @@
     </edge>
     <edge id="e29379" source="результаты/модели/t_x/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29380" source="результаты/модели/t_x/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -138837,11 +138837,11 @@
     </edge>
     <edge id="e29390" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29391" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29392" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -139229,7 +139229,7 @@
     </edge>
     <edge id="e29488" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29489" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -139609,7 +139609,7 @@
     </edge>
     <edge id="e29583" source="результаты/модели/turret/реальная реализация/superkondensatory/_index.md" target="реальные данные/изделия/superkondensatory.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29584" source="результаты/модели/turret/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -139653,11 +139653,11 @@
     </edge>
     <edge id="e29594" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29595" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29596" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/turret.md">
       <data key="e0">базовая_модель</data>
