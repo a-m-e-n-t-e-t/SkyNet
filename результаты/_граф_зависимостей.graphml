@@ -18,7 +18,7 @@
     <data key="g1">30238</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">5407</data>
+    <data key="g4">5132</data>
     <data key="g5">14</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -22309,11 +22309,11 @@
     </edge>
     <edge id="e258" source="работа и и/изделия/halve.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e259" source="работа и и/изделия/halve.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e260" source="работа и и/изделия/halve.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
@@ -22869,15 +22869,15 @@
     </edge>
     <edge id="e398" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e399" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e400" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e401" source="реальные данные/изделия/3d_sic-mikropillarnyi_tritii-betavoltaik.md" target="реальные данные/технологии/cmp.md">
       <data key="e0">id/stem</data>
@@ -25785,11 +25785,11 @@
     </edge>
     <edge id="e1127" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1128" source="реальные данные/изделия/asrg.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1129" source="реальные данные/изделия/asrg.md" target="реальные данные/стандарты/NASA-STD-8729.1.md">
       <data key="e0">стандарт</data>
@@ -26281,15 +26281,15 @@
     </edge>
     <edge id="e1251" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1252" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1253" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1254" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/стандарты/ISO 2919.md">
       <data key="e0">стандарт</data>
@@ -28077,15 +28077,15 @@
     </edge>
     <edge id="e1700" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1701" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1702" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e1703" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">id/stem</data>
@@ -38977,15 +38977,15 @@
     </edge>
     <edge id="e4425" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4426" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4427" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4428" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/14808-60-7.md">
       <data key="e0">id/stem</data>
@@ -40841,15 +40841,15 @@
     </edge>
     <edge id="e4891" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4892" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4893" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4894" source="реальные данные/изделия/heartmate_3.md" target="реальные данные/технологии/fotolitografiya.md">
       <data key="e0">id/stem</data>
@@ -41229,15 +41229,15 @@
     </edge>
     <edge id="e4988" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4989" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4990" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e4991" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
@@ -45129,15 +45129,15 @@
     </edge>
     <edge id="e5963" source="реальные данные/изделия/keramo_titanovaya_broneplita.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5964" source="реальные данные/изделия/keramo_titanovaya_broneplita.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5965" source="реальные данные/изделия/keramo_titanovaya_broneplita.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e5966" source="реальные данные/изделия/keramo_titanovaya_broneplita.md" target="реальные данные/стандарты/level_iv.md">
       <data key="e0">стандарт</data>
@@ -46393,15 +46393,15 @@
     </edge>
     <edge id="e6279" source="реальные данные/изделия/kondensatory_keramicheskie.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6280" source="реальные данные/изделия/kondensatory_keramicheskie.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6281" source="реальные данные/изделия/kondensatory_keramicheskie.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e6282" source="реальные данные/изделия/kondensatory_keramicheskie.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">id/stem</data>
@@ -52405,15 +52405,15 @@
     </edge>
     <edge id="e7782" source="реальные данные/изделия/marx_generator.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7783" source="реальные данные/изделия/marx_generator.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7784" source="реальные данные/изделия/marx_generator.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e7785" source="реальные данные/изделия/marx_generator.md" target="реальные данные/материалы/1344-28-1.md">
       <data key="e0">id/stem</data>
@@ -54697,11 +54697,11 @@
     </edge>
     <edge id="e8355" source="реальные данные/изделия/minigun_m134.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8356" source="реальные данные/изделия/minigun_m134.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8357" source="реальные данные/изделия/minigun_m134.md" target="реальные данные/стандарты/MIL-STD-810.md">
       <data key="e0">стандарт</data>
@@ -55401,11 +55401,11 @@
     </edge>
     <edge id="e8531" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8532" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8533" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/12059-95-9.md">
       <data key="e0">id/stem</data>
@@ -55557,11 +55557,11 @@
     </edge>
     <edge id="e8570" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8571" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8572" source="реальные данные/изделия/mmrtg.md" target="реальные данные/стандарты/DOE 10 CFR 71.md">
       <data key="e0">стандарт</data>
@@ -56397,15 +56397,15 @@
     </edge>
     <edge id="e8780" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8781" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8782" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e8783" source="реальные данные/изделия/mr-103g_dvigatel_korrekcii.md" target="реальные данные/технологии/tokarnaya_obrabotka_chpu.md">
       <data key="e0">id/stem</data>
@@ -59121,15 +59121,15 @@
     </edge>
     <edge id="e9461" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9462" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9463" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e9464" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/стандарты/ISO 2919.md">
       <data key="e0">стандарт</data>
@@ -62785,15 +62785,15 @@
     </edge>
     <edge id="e10377" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10378" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10379" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10380" source="реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">id/stem</data>
@@ -65969,11 +65969,11 @@
     </edge>
     <edge id="e11173" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11174" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e11175" source="реальные данные/изделия/reshetchatyi_karkas.md" target="реальные данные/стандарты/ASTM A36.md">
       <data key="e0">стандарт</data>
@@ -71961,7 +71961,7 @@
     </edge>
     <edge id="e12671" source="реальные данные/изделия/titanovyi_obshivochyi_list_5mm.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e12672" source="реальные данные/изделия/titanovyi_obshivochyi_list_5mm.md" target="реальные данные/стандарты/AMS 4911.md">
       <data key="e0">стандарт</data>
@@ -77929,7 +77929,7 @@
     </edge>
     <edge id="e14163" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14164" source="реальные данные/материалы/12009-21-1.md" target="реальные данные/материалы/53096-50-7.md">
       <data key="e0">альтернатива</data>
@@ -81801,7 +81801,7 @@
     </edge>
     <edge id="e15131" source="реальные данные/материалы/bazrtio3.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15132" source="реальные данные/материалы/bazrtio3.md" target="реальные данные/материалы/bst.md">
       <data key="e0">альтернатива</data>
@@ -82249,7 +82249,7 @@
     </edge>
     <edge id="e15243" source="реальные данные/материалы/catio3.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15244" source="реальные данные/материалы/catio3.md" target="реальные данные/материалы/bazrtio3.md">
       <data key="e0">альтернатива</data>
@@ -82261,15 +82261,15 @@
     </edge>
     <edge id="e15246" source="реальные данные/материалы/ceramic_mlcc.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15247" source="реальные данные/материалы/ceramic_mlcc.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15248" source="реальные данные/материалы/ceramic_mlcc.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15249" source="реальные данные/материалы/cfrc.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">альтернатива</data>
@@ -82565,7 +82565,7 @@
     </edge>
     <edge id="e15322" source="реальные данные/материалы/duplex_stal_2205.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15323" source="реальные данные/материалы/e-steklo.md" target="реальные данные/материалы/308068-56-6.md">
       <data key="e0">альтернатива</data>
@@ -86609,7 +86609,7 @@
     </edge>
     <edge id="e16333" source="реальные данные/материалы/steel_4340.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16334" source="реальные данные/материалы/steel_6_5si.md" target="реальные данные/материалы/electrical_steel.md">
       <data key="e0">альтернатива</data>
@@ -87317,7 +87317,7 @@
     </edge>
     <edge id="e16510" source="реальные данные/стандарты/AMS 4911.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16511" source="реальные данные/стандарты/AMS 4919.md" target="реальные данные/материалы/ti-6242.md">
       <data key="e0">md-ссылка</data>
@@ -87337,11 +87337,11 @@
     </edge>
     <edge id="e16515" source="реальные данные/стандарты/AMS 4965.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16516" source="реальные данные/стандарты/AMS 4967.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16517" source="реальные данные/стандарты/AMS 4975.md" target="реальные данные/материалы/ti-6242.md">
       <data key="e0">md-ссылка</data>
@@ -87669,7 +87669,7 @@
     </edge>
     <edge id="e16598" source="реальные данные/стандарты/ASTM B265.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16599" source="реальные данные/стандарты/ASTM B3.md" target="реальные данные/изделия/mednyi_provod.md">
       <data key="e0">md-ссылка</data>
@@ -87697,7 +87697,7 @@
     </edge>
     <edge id="e16605" source="реальные данные/стандарты/ASTM B348.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16606" source="реальные данные/стандарты/ASTM B443.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">md-ссылка</data>
@@ -88125,7 +88125,7 @@
     </edge>
     <edge id="e16712" source="реальные данные/стандарты/ASTM E23.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16713" source="реальные данные/стандарты/ASTM E23.md" target="реальные данные/материалы/12064-03-8.md">
       <data key="e0">md-ссылка</data>
@@ -88193,11 +88193,11 @@
     </edge>
     <edge id="e16729" source="реальные данные/стандарты/ASTM F136.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16730" source="реальные данные/стандарты/ASTM F1472.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16731" source="реальные данные/стандарты/ASTM F2215.md" target="реальные данные/материалы/stainless_steel_440c.md">
       <data key="e0">md-ссылка</data>
@@ -90817,7 +90817,7 @@
     </edge>
     <edge id="e17385" source="реальные данные/стандарты/ISO 5832-3.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17386" source="реальные данные/стандарты/ISO 5834-1.md" target="реальные данные/материалы/9002-88-4.md">
       <data key="e0">md-ссылка</data>
@@ -93241,7 +93241,7 @@
     </edge>
     <edge id="e17991" source="результаты/модели/aerostat/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17992" source="результаты/модели/aerostat/доработанная ии реализация/_index.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">используемая технология</data>
@@ -93265,7 +93265,7 @@
     </edge>
     <edge id="e17997" source="результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_движитель/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17998" source="результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_движитель/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -93369,7 +93369,7 @@
     </edge>
     <edge id="e18023" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18024" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -93601,7 +93601,7 @@
     </edge>
     <edge id="e18081" source="результаты/модели/aerostat_bomber/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18082" source="результаты/модели/aerostat_bomber/доработанная ии реализация/_index.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">используемая технология</data>
@@ -93625,7 +93625,7 @@
     </edge>
     <edge id="e18087" source="результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_движитель/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18088" source="результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_движитель/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -93669,7 +93669,7 @@
     </edge>
     <edge id="e18098" source="результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_подвеска/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18099" source="результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_подвеска/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -93733,7 +93733,7 @@
     </edge>
     <edge id="e18114" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18115" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -94605,7 +94605,7 @@
     </edge>
     <edge id="e18332" source="результаты/модели/cameron_phillips/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18333" source="результаты/модели/cameron_phillips/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -94629,7 +94629,7 @@
     </edge>
     <edge id="e18338" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18339" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_нога_левая/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -94637,7 +94637,7 @@
     </edge>
     <edge id="e18340" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18341" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_рука_левая/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -94661,7 +94661,7 @@
     </edge>
     <edge id="e18346" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_1/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18347" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_1/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -94669,7 +94669,7 @@
     </edge>
     <edge id="e18348" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_2/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18349" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_топливная_ячейка_2/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -94677,7 +94677,7 @@
     </edge>
     <edge id="e18350" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_эндоскелет/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18351" source="результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_эндоскелет/_index.md" target="фантастические данные/модели/cameron_phillips.md">
       <data key="e0">базовая_модель</data>
@@ -94717,7 +94717,7 @@
     </edge>
     <edge id="e18360" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18361" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -94849,7 +94849,7 @@
     </edge>
     <edge id="e18393" source="результаты/модели/cameron_phillips/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18394" source="результаты/модели/cameron_phillips/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -95817,7 +95817,7 @@
     </edge>
     <edge id="e18635" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18636" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -96233,7 +96233,7 @@
     </edge>
     <edge id="e18739" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18740" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -96681,7 +96681,7 @@
     </edge>
     <edge id="e18851" source="результаты/модели/hk_aerial/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18852" source="результаты/модели/hk_aerial/доработанная ии реализация/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
@@ -96713,7 +96713,7 @@
     </edge>
     <edge id="e18859" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_крылья/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18860" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_крылья/_index.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">базовая_модель</data>
@@ -96753,7 +96753,7 @@
     </edge>
     <edge id="e18869" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_фюзеляж/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18870" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_фюзеляж/_index.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">базовая_модель</data>
@@ -96801,7 +96801,7 @@
     </edge>
     <edge id="e18881" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18882" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -97181,7 +97181,7 @@
     </edge>
     <edge id="e18976" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18977" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -97597,7 +97597,7 @@
     </edge>
     <edge id="e19080" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19081" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -98033,7 +98033,7 @@
     </edge>
     <edge id="e19189" source="результаты/модели/hk_drone/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19190" source="результаты/модели/hk_drone/доработанная ии реализация/_index.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">используемая технология</data>
@@ -98057,7 +98057,7 @@
     </edge>
     <edge id="e19195" source="результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_движитель/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19196" source="результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_движитель/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -98145,7 +98145,7 @@
     </edge>
     <edge id="e19217" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19218" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -98605,7 +98605,7 @@
     </edge>
     <edge id="e19332" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19333" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -98977,7 +98977,7 @@
     </edge>
     <edge id="e19425" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19426" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -99481,7 +99481,7 @@
     </edge>
     <edge id="e19551" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19552" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100365,7 +100365,7 @@
     </edge>
     <edge id="e19772" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19773" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -100993,7 +100993,7 @@
     </edge>
     <edge id="e19929" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19930" source="результаты/модели/hk_satellite/реальная реализация/mr-103g_dvigatel_korrekcii/_index.md" target="реальные данные/технологии/tokarnaya_obrabotka_chpu.md">
       <data key="e0">используемая технология</data>
@@ -101217,7 +101217,7 @@
     </edge>
     <edge id="e19985" source="результаты/модели/hk_submarine/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19986" source="результаты/модели/hk_submarine/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -101277,7 +101277,7 @@
     </edge>
     <edge id="e20000" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_движительный_комплекс/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20001" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_движительный_комплекс/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -101289,7 +101289,7 @@
     </edge>
     <edge id="e20003" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_прочный_корпус/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20004" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_прочный_корпус/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -101325,7 +101325,7 @@
     </edge>
     <edge id="e20012" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_энергетическая_установка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20013" source="результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_энергетическая_установка/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -101353,7 +101353,7 @@
     </edge>
     <edge id="e20019" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20020" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -101909,7 +101909,7 @@
     </edge>
     <edge id="e20158" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20159" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -102297,7 +102297,7 @@
     </edge>
     <edge id="e20255" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20256" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -102757,7 +102757,7 @@
     </edge>
     <edge id="e20370" source="результаты/модели/hydrobot/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20371" source="результаты/модели/hydrobot/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -102801,7 +102801,7 @@
     </edge>
     <edge id="e20381" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_движитель/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20382" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_движитель/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -102821,7 +102821,7 @@
     </edge>
     <edge id="e20386" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_змеевидный_корпус/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20387" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_змеевидный_корпус/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -102841,7 +102841,7 @@
     </edge>
     <edge id="e20391" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_клешня/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20392" source="результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_клешня/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -102897,7 +102897,7 @@
     </edge>
     <edge id="e20405" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20406" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -103397,7 +103397,7 @@
     </edge>
     <edge id="e20530" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20531" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -103793,7 +103793,7 @@
     </edge>
     <edge id="e20629" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20630" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -103849,7 +103849,7 @@
     </edge>
     <edge id="e20643" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20644" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -103977,7 +103977,7 @@
     </edge>
     <edge id="e20675" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20676" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/25068-38-6.md">
       <data key="e0">используемый материал</data>
@@ -104097,7 +104097,7 @@
     </edge>
     <edge id="e20705" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20706" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -104201,7 +104201,7 @@
     </edge>
     <edge id="e20731" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20732" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -104505,7 +104505,7 @@
     </edge>
     <edge id="e20807" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20808" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -104701,7 +104701,7 @@
     </edge>
     <edge id="e20856" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20857" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -105005,7 +105005,7 @@
     </edge>
     <edge id="e20932" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20933" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -105201,7 +105201,7 @@
     </edge>
     <edge id="e20981" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20982" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -105505,7 +105505,7 @@
     </edge>
     <edge id="e21057" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21058" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -105701,7 +105701,7 @@
     </edge>
     <edge id="e21106" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21107" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106005,7 +106005,7 @@
     </edge>
     <edge id="e21182" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21183" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -106201,7 +106201,7 @@
     </edge>
     <edge id="e21231" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21232" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106505,7 +106505,7 @@
     </edge>
     <edge id="e21307" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21308" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -106693,7 +106693,7 @@
     </edge>
     <edge id="e21354" source="результаты/модели/marcus_wright/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21355" source="результаты/модели/marcus_wright/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -106709,7 +106709,7 @@
     </edge>
     <edge id="e21358" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21359" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_нога_левая/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -106717,7 +106717,7 @@
     </edge>
     <edge id="e21360" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21361" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_рука_левая/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -106725,7 +106725,7 @@
     </edge>
     <edge id="e21362" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_сердце_гибрид/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21363" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_сердце_гибрид/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -106733,7 +106733,7 @@
     </edge>
     <edge id="e21364" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_топливная_ячейка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21365" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_топливная_ячейка/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -106765,7 +106765,7 @@
     </edge>
     <edge id="e21372" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_эндоскелет/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21373" source="результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_эндоскелет/_index.md" target="фантастические данные/модели/marcus_wright.md">
       <data key="e0">базовая_модель</data>
@@ -106805,7 +106805,7 @@
     </edge>
     <edge id="e21382" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21383" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -106937,7 +106937,7 @@
     </edge>
     <edge id="e21415" source="результаты/модели/marcus_wright/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21416" source="результаты/модели/marcus_wright/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -107501,7 +107501,7 @@
     </edge>
     <edge id="e21556" source="результаты/модели/mk_naval/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21557" source="результаты/модели/mk_naval/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -107529,7 +107529,7 @@
     </edge>
     <edge id="e21563" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_водомётный_комплекс/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21564" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_водомётный_комплекс/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -107565,7 +107565,7 @@
     </edge>
     <edge id="e21572" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_лёгкий_корпус/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21573" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_лёгкий_корпус/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -107605,7 +107605,7 @@
     </edge>
     <edge id="e21582" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_энергетическая_установка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21583" source="результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_энергетическая_установка/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -107653,7 +107653,7 @@
     </edge>
     <edge id="e21594" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21595" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -108045,7 +108045,7 @@
     </edge>
     <edge id="e21692" source="результаты/модели/mk_sub/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21693" source="результаты/модели/mk_sub/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -108105,7 +108105,7 @@
     </edge>
     <edge id="e21707" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_движительный_комплекс/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21708" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_движительный_комплекс/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -108117,7 +108117,7 @@
     </edge>
     <edge id="e21710" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_прочный_корпус/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21711" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_прочный_корпус/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -108153,7 +108153,7 @@
     </edge>
     <edge id="e21719" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_энергетическая_установка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21720" source="результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_энергетическая_установка/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -108181,7 +108181,7 @@
     </edge>
     <edge id="e21726" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21727" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -108645,7 +108645,7 @@
     </edge>
     <edge id="e21842" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21843" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109033,7 +109033,7 @@
     </edge>
     <edge id="e21939" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21940" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109337,7 +109337,7 @@
     </edge>
     <edge id="e22015" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22016" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -109533,7 +109533,7 @@
     </edge>
     <edge id="e22064" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22065" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -109801,7 +109801,7 @@
     </edge>
     <edge id="e22131" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22132" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -109997,7 +109997,7 @@
     </edge>
     <edge id="e22180" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22181" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110265,7 +110265,7 @@
     </edge>
     <edge id="e22247" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22248" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -110461,7 +110461,7 @@
     </edge>
     <edge id="e22296" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22297" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -110729,7 +110729,7 @@
     </edge>
     <edge id="e22363" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22364" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -110925,7 +110925,7 @@
     </edge>
     <edge id="e22412" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22413" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111193,7 +111193,7 @@
     </edge>
     <edge id="e22479" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22480" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -111389,7 +111389,7 @@
     </edge>
     <edge id="e22528" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22529" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -111657,7 +111657,7 @@
     </edge>
     <edge id="e22595" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22596" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -111861,7 +111861,7 @@
     </edge>
     <edge id="e22646" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22647" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -112129,7 +112129,7 @@
     </edge>
     <edge id="e22713" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22714" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -112333,7 +112333,7 @@
     </edge>
     <edge id="e22764" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22765" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -112785,7 +112785,7 @@
     </edge>
     <edge id="e22877" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22878" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113237,7 +113237,7 @@
     </edge>
     <edge id="e22990" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22991" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -113725,7 +113725,7 @@
     </edge>
     <edge id="e23112" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23113" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -114153,7 +114153,7 @@
     </edge>
     <edge id="e23219" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23220" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -114605,7 +114605,7 @@
     </edge>
     <edge id="e23332" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23333" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -114737,7 +114737,7 @@
     </edge>
     <edge id="e23365" source="результаты/модели/rev9/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23366" source="результаты/модели/rev9/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -115193,7 +115193,7 @@
     </edge>
     <edge id="e23479" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23480" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115589,7 +115589,7 @@
     </edge>
     <edge id="e23578" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23579" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -115969,7 +115969,7 @@
     </edge>
     <edge id="e23673" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23674" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -116349,7 +116349,7 @@
     </edge>
     <edge id="e23768" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23769" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -116729,7 +116729,7 @@
     </edge>
     <edge id="e23863" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23864" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117109,7 +117109,7 @@
     </edge>
     <edge id="e23958" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23959" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117461,7 +117461,7 @@
     </edge>
     <edge id="e24046" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24047" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -117889,7 +117889,7 @@
     </edge>
     <edge id="e24153" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24154" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -118349,7 +118349,7 @@
     </edge>
     <edge id="e24268" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24269" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -118473,7 +118473,7 @@
     </edge>
     <edge id="e24299" source="результаты/модели/skynet_core/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24300" source="результаты/модели/skynet_core/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -118721,7 +118721,7 @@
     </edge>
     <edge id="e24361" source="результаты/модели/skynet_core/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24362" source="результаты/модели/skynet_core/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/skynet_core.md">
       <data key="e0">базовая_модель</data>
@@ -118789,7 +118789,7 @@
     </edge>
     <edge id="e24378" source="результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_гарнизон_машин/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24379" source="результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_гарнизон_машин/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -118905,7 +118905,7 @@
     </edge>
     <edge id="e24407" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24408" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -119029,7 +119029,7 @@
     </edge>
     <edge id="e24438" source="результаты/модели/skynet_defense_grid/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24439" source="результаты/модели/skynet_defense_grid/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -119285,7 +119285,7 @@
     </edge>
     <edge id="e24502" source="результаты/модели/skynet_defense_grid/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24503" source="результаты/модели/skynet_defense_grid/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/skynet_defense_grid.md">
       <data key="e0">базовая_модель</data>
@@ -119337,7 +119337,7 @@
     </edge>
     <edge id="e24515" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24516" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -119745,7 +119745,7 @@
     </edge>
     <edge id="e24617" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24618" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -120153,7 +120153,7 @@
     </edge>
     <edge id="e24719" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24720" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -120621,7 +120621,7 @@
     </edge>
     <edge id="e24836" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24837" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -121017,7 +121017,7 @@
     </edge>
     <edge id="e24935" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24936" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -121469,7 +121469,7 @@
     </edge>
     <edge id="e25048" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25049" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -121617,7 +121617,7 @@
     </edge>
     <edge id="e25085" source="результаты/модели/t1000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25086" source="результаты/модели/t1000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -122173,7 +122173,7 @@
     </edge>
     <edge id="e25224" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25225" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122485,7 +122485,7 @@
     </edge>
     <edge id="e25302" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25303" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -122633,7 +122633,7 @@
     </edge>
     <edge id="e25339" source="результаты/модели/t1001/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25340" source="результаты/модели/t1001/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -123193,7 +123193,7 @@
     </edge>
     <edge id="e25479" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25480" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -123617,7 +123617,7 @@
     </edge>
     <edge id="e25585" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25586" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124041,7 +124041,7 @@
     </edge>
     <edge id="e25691" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25692" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124457,7 +124457,7 @@
     </edge>
     <edge id="e25795" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25796" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -124865,7 +124865,7 @@
     </edge>
     <edge id="e25897" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25898" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125273,7 +125273,7 @@
     </edge>
     <edge id="e25999" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26000" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125745,7 +125745,7 @@
     </edge>
     <edge id="e26117" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26118" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -125885,7 +125885,7 @@
     </edge>
     <edge id="e26152" source="результаты/модели/t3000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26153" source="результаты/модели/t3000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -126285,7 +126285,7 @@
     </edge>
     <edge id="e26252" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26253" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -126733,7 +126733,7 @@
     </edge>
     <edge id="e26364" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26365" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127121,7 +127121,7 @@
     </edge>
     <edge id="e26461" source="результаты/модели/t500/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26462" source="результаты/модели/t500/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t500.md">
       <data key="e0">базовая_модель</data>
@@ -127185,7 +127185,7 @@
     </edge>
     <edge id="e26477" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26478" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127325,7 +127325,7 @@
     </edge>
     <edge id="e26512" source="результаты/модели/t5000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26513" source="результаты/модели/t5000/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -127705,7 +127705,7 @@
     </edge>
     <edge id="e26607" source="результаты/модели/t600/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26608" source="результаты/модели/t600/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -127729,7 +127729,7 @@
     </edge>
     <edge id="e26613" source="результаты/модели/t600/доработанная ии реализация/часть_t600_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26614" source="результаты/модели/t600/доработанная ии реализация/часть_t600_нога_левая/_index.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">используемая технология</data>
@@ -127753,7 +127753,7 @@
     </edge>
     <edge id="e26619" source="результаты/модели/t600/доработанная ии реализация/часть_t600_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26620" source="результаты/модели/t600/доработанная ии реализация/часть_t600_рука_левая/_index.md" target="фантастические данные/модели/t600.md">
       <data key="e0">базовая_модель</data>
@@ -127761,7 +127761,7 @@
     </edge>
     <edge id="e26621" source="результаты/модели/t600/доработанная ии реализация/часть_t600_топливная_ячейка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26622" source="результаты/модели/t600/доработанная ии реализация/часть_t600_топливная_ячейка/_index.md" target="фантастические данные/модели/t600.md">
       <data key="e0">базовая_модель</data>
@@ -127769,7 +127769,7 @@
     </edge>
     <edge id="e26623" source="результаты/модели/t600/доработанная ии реализация/часть_t600_эндоскелет/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26624" source="результаты/модели/t600/доработанная ии реализация/часть_t600_эндоскелет/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -127813,7 +127813,7 @@
     </edge>
     <edge id="e26634" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26635" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -127953,7 +127953,7 @@
     </edge>
     <edge id="e26669" source="результаты/модели/t600/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26670" source="результаты/модели/t600/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -128361,7 +128361,7 @@
     </edge>
     <edge id="e26771" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26772" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -128833,7 +128833,7 @@
     </edge>
     <edge id="e26889" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26890" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -128973,7 +128973,7 @@
     </edge>
     <edge id="e26924" source="результаты/модели/t70/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26925" source="результаты/модели/t70/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -129373,7 +129373,7 @@
     </edge>
     <edge id="e27024" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27025" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -129505,7 +129505,7 @@
     </edge>
     <edge id="e27057" source="результаты/модели/t700/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27058" source="результаты/модели/t700/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -129889,7 +129889,7 @@
     </edge>
     <edge id="e27153" source="результаты/модели/t700/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27154" source="результаты/модели/t700/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t700.md">
       <data key="e0">базовая_модель</data>
@@ -129969,7 +129969,7 @@
     </edge>
     <edge id="e27173" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27174" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -130353,7 +130353,7 @@
     </edge>
     <edge id="e27269" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27270" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -130749,7 +130749,7 @@
     </edge>
     <edge id="e27368" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27369" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -131121,7 +131121,7 @@
     </edge>
     <edge id="e27461" source="результаты/модели/t7t/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27462" source="результаты/модели/t7t/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t7t.md">
       <data key="e0">базовая_модель</data>
@@ -131169,7 +131169,7 @@
     </edge>
     <edge id="e27473" source="результаты/модели/t800/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27474" source="результаты/модели/t800/доработанная ии реализация/_index.md" target="реальные данные/технологии/anodirovanie.md">
       <data key="e0">используемая технология</data>
@@ -131241,7 +131241,7 @@
     </edge>
     <edge id="e27491" source="результаты/модели/t800/доработанная ии реализация/часть_t800_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27492" source="результаты/модели/t800/доработанная ии реализация/часть_t800_нога_левая/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
@@ -131341,7 +131341,7 @@
     </edge>
     <edge id="e27516" source="результаты/модели/t800/доработанная ии реализация/часть_t800_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27517" source="результаты/модели/t800/доработанная ии реализация/часть_t800_рука_левая/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
@@ -131365,7 +131365,7 @@
     </edge>
     <edge id="e27522" source="результаты/модели/t800/доработанная ии реализация/часть_t800_эндоскелет_торс/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27523" source="результаты/модели/t800/доработанная ии реализация/часть_t800_эндоскелет_торс/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
@@ -131401,7 +131401,7 @@
     </edge>
     <edge id="e27531" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27532" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -131533,7 +131533,7 @@
     </edge>
     <edge id="e27564" source="результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27565" source="результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -131881,7 +131881,7 @@
     </edge>
     <edge id="e27651" source="результаты/модели/t800/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27652" source="результаты/модели/t800/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t800.md">
       <data key="e0">базовая_модель</data>
@@ -131977,7 +131977,7 @@
     </edge>
     <edge id="e27675" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27676" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -132405,7 +132405,7 @@
     </edge>
     <edge id="e27782" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27783" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -132817,7 +132817,7 @@
     </edge>
     <edge id="e27885" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27886" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -133261,7 +133261,7 @@
     </edge>
     <edge id="e27996" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27997" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -133649,7 +133649,7 @@
     </edge>
     <edge id="e28093" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28094" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -134105,7 +134105,7 @@
     </edge>
     <edge id="e28207" source="результаты/модели/t850/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28208" source="результаты/модели/t850/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -134137,7 +134137,7 @@
     </edge>
     <edge id="e28215" source="результаты/модели/t850/доработанная ии реализация/часть_t850_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28216" source="результаты/модели/t850/доработанная ии реализация/часть_t850_нога_левая/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134145,7 +134145,7 @@
     </edge>
     <edge id="e28217" source="результаты/модели/t850/доработанная ии реализация/часть_t850_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28218" source="результаты/модели/t850/доработанная ии реализация/часть_t850_рука_левая/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134161,7 +134161,7 @@
     </edge>
     <edge id="e28221" source="результаты/модели/t850/доработанная ии реализация/часть_t850_сенсоры/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28222" source="результаты/модели/t850/доработанная ии реализация/часть_t850_сенсоры/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134177,7 +134177,7 @@
     </edge>
     <edge id="e28225" source="результаты/модели/t850/доработанная ии реализация/часть_t850_топливная_ячейка_1/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28226" source="результаты/модели/t850/доработанная ии реализация/часть_t850_топливная_ячейка_1/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134185,7 +134185,7 @@
     </edge>
     <edge id="e28227" source="результаты/модели/t850/доработанная ии реализация/часть_t850_эндоскелет/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28228" source="результаты/модели/t850/доработанная ии реализация/часть_t850_эндоскелет/_index.md" target="фантастические данные/модели/t850.md">
       <data key="e0">базовая_модель</data>
@@ -134197,7 +134197,7 @@
     </edge>
     <edge id="e28230" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28231" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -134333,7 +134333,7 @@
     </edge>
     <edge id="e28264" source="результаты/модели/t850/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28265" source="результаты/модели/t850/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/технологии/vakuumnoe_spekanie.md">
       <data key="e0">используемая технология</data>
@@ -134349,7 +134349,7 @@
     </edge>
     <edge id="e28268" source="результаты/модели/t850/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28269" source="результаты/модели/t850/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -134749,7 +134749,7 @@
     </edge>
     <edge id="e28368" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28369" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -135133,7 +135133,7 @@
     </edge>
     <edge id="e28464" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28465" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -135265,7 +135265,7 @@
     </edge>
     <edge id="e28497" source="результаты/модели/t888/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28498" source="результаты/модели/t888/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -135637,7 +135637,7 @@
     </edge>
     <edge id="e28590" source="результаты/модели/t888/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28591" source="результаты/модели/t888/реальная реализация/titanovyi_obshivochyi_list_5mm/_index.md" target="фантастические данные/модели/t888.md">
       <data key="e0">базовая_модель</data>
@@ -135717,7 +135717,7 @@
     </edge>
     <edge id="e28610" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28611" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -136113,7 +136113,7 @@
     </edge>
     <edge id="e28709" source="результаты/модели/t900/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28710" source="результаты/модели/t900/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -136157,7 +136157,7 @@
     </edge>
     <edge id="e28720" source="результаты/модели/t900/доработанная ии реализация/часть_t900_многослойная_броня/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28721" source="результаты/модели/t900/доработанная ии реализация/часть_t900_многослойная_броня/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -136205,7 +136205,7 @@
     </edge>
     <edge id="e28732" source="результаты/модели/t900/доработанная ии реализация/часть_t900_эндоскелет_с_приводами/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28733" source="результаты/модели/t900/доработанная ии реализация/часть_t900_эндоскелет_с_приводами/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -136225,7 +136225,7 @@
     </edge>
     <edge id="e28737" source="результаты/модели/t900/доработанная ии реализация/часть_t900_энергоблок/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28738" source="результаты/модели/t900/доработанная ии реализация/часть_t900_энергоблок/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -136273,7 +136273,7 @@
     </edge>
     <edge id="e28749" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28750" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -136413,7 +136413,7 @@
     </edge>
     <edge id="e28784" source="результаты/модели/t900/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28785" source="результаты/модели/t900/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -136873,7 +136873,7 @@
     </edge>
     <edge id="e28899" source="результаты/модели/t950/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28900" source="результаты/модели/t950/доработанная ии реализация/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -136917,7 +136917,7 @@
     </edge>
     <edge id="e28910" source="результаты/модели/t950/доработанная ии реализация/часть_t950_гиперсплавная_броня/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28911" source="результаты/модели/t950/доработанная ии реализация/часть_t950_гиперсплавная_броня/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -136933,7 +136933,7 @@
     </edge>
     <edge id="e28914" source="результаты/модели/t950/доработанная ии реализация/часть_t950_руки_со_вооружением/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28915" source="результаты/модели/t950/доработанная ии реализация/часть_t950_руки_со_вооружением/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -136965,7 +136965,7 @@
     </edge>
     <edge id="e28922" source="результаты/модели/t950/доработанная ии реализация/часть_t950_эндоскелет_с_приводами/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28923" source="результаты/модели/t950/доработанная ии реализация/часть_t950_эндоскелет_с_приводами/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -136985,7 +136985,7 @@
     </edge>
     <edge id="e28927" source="результаты/модели/t950/доработанная ии реализация/часть_t950_энергоблок/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28928" source="результаты/модели/t950/доработанная ии реализация/часть_t950_энергоблок/_index.md" target="реальные данные/технологии/diffuzionnaya_svarka.md">
       <data key="e0">используемая технология</data>
@@ -137033,7 +137033,7 @@
     </edge>
     <edge id="e28939" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28940" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -137169,7 +137169,7 @@
     </edge>
     <edge id="e28973" source="результаты/модели/t950/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28974" source="результаты/модели/t950/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/технологии/vakuumnoe_spekanie.md">
       <data key="e0">используемая технология</data>
@@ -137185,7 +137185,7 @@
     </edge>
     <edge id="e28977" source="результаты/модели/t950/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28978" source="результаты/модели/t950/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -137653,7 +137653,7 @@
     </edge>
     <edge id="e29094" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29095" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -137785,7 +137785,7 @@
     </edge>
     <edge id="e29127" source="результаты/модели/t_rip/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29128" source="результаты/модели/t_rip/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -138217,7 +138217,7 @@
     </edge>
     <edge id="e29235" source="результаты/модели/t_x/доработанная ии реализация/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29236" source="результаты/модели/t_x/доработанная ии реализация/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
@@ -138257,7 +138257,7 @@
     </edge>
     <edge id="e29245" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_нога_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29246" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_нога_левая/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138265,7 +138265,7 @@
     </edge>
     <edge id="e29247" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_плазма_пушка/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29248" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_плазма_пушка/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138273,7 +138273,7 @@
     </edge>
     <edge id="e29249" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_рука_левая/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29250" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_рука_левая/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138281,7 +138281,7 @@
     </edge>
     <edge id="e29251" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_сенсоры/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29252" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_сенсоры/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138289,7 +138289,7 @@
     </edge>
     <edge id="e29253" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_ткань_кожа/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29254" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_ткань_кожа/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138297,7 +138297,7 @@
     </edge>
     <edge id="e29255" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_топливная_ячейка_1/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29256" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_топливная_ячейка_1/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138305,7 +138305,7 @@
     </edge>
     <edge id="e29257" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_эндоскелет/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29258" source="результаты/модели/t_x/доработанная ии реализация/часть_t_x_эндоскелет/_index.md" target="фантастические данные/модели/t_x.md">
       <data key="e0">базовая_модель</data>
@@ -138345,7 +138345,7 @@
     </edge>
     <edge id="e29267" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29268" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -138489,7 +138489,7 @@
     </edge>
     <edge id="e29303" source="результаты/модели/t_x/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/материалы/ti-6al-4v.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29304" source="результаты/модели/t_x/реальная реализация/keramo_titanovaya_broneplita/_index.md" target="реальные данные/технологии/vakuumnoe_spekanie.md">
       <data key="e0">используемая технология</data>
@@ -138505,7 +138505,7 @@
     </edge>
     <edge id="e29307" source="результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29308" source="результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
@@ -138929,7 +138929,7 @@
     </edge>
     <edge id="e29413" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29414" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -139265,7 +139265,7 @@
     </edge>
     <edge id="e29497" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29498" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/7440-21-3.md">
       <data key="e0">используемый материал</data>
@@ -139373,7 +139373,7 @@
     </edge>
     <edge id="e29524" source="результаты/модели/turret/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/12047-27-7.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29525" source="результаты/модели/turret/реальная реализация/kondensatory_keramicheskie/_index.md" target="реальные данные/материалы/7440-02-0.md">
       <data key="e0">используемый материал</data>
