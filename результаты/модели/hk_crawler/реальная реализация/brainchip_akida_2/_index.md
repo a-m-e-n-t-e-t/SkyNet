@@ -114,6 +114,9 @@ id: izdelie_brainchip_akida_2
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/brainchip_akida_2.md](../../../../../реальные данные/изделия/brainchip_akida_2.md) (состав, параметры, полнота_состава).
+- https://brainchip.com/ip (BrainChip — Akida Neuromorphic Processor (официальная страница IP: Akida 1/2/Pico, 1–8-бит веса/активации, on-chip one-shot learning, event-based ускорение); проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/BrainChip (BrainChip (Wikipedia) — нейроморфный процессор Akida 1000: edge-AI архитектура, имитация нейронной активности; проверено 2026-12-30)
+- https://open-neuromorphic.org/neuromorphic-computing/hardware/akida-brainchip (Open Neuromorphic — обзор Akida: сверхнизкое энергопотребление, событийное ускорение ИИ на краю; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
