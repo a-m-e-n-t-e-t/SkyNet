@@ -104,6 +104,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.npccable.com/blog/pvc-insulated-copper-cable-complete-guide-to-types-specs-applications.html (PVC insulated copper cable: изоляция ПВХ вокруг каждой жилы, типы и применения; проверено 2026-12-30)
 - Канон: декомпозиция `izdelie_mednyi_provod` (пользовательский ввод)
 - Материалы: реальные данные/материалы/25036-53-7.md
 

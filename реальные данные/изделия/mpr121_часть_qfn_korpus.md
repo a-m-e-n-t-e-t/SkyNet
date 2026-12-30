@@ -94,6 +94,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.nxp.com/products/MPR121 (NXP MPR121 — Proximity Capacitive Touch Sensor Controller, корпус QFN; официальный сайт производителя, проверено 2026-12-30)
 - - конструкция класса QFN-чипов
 - Декомпозиция изделия izdelie_mpr121
 

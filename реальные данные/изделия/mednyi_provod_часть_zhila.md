@@ -104,6 +104,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.farnell.com/datasheets/1829275.pdf (спецификация PVC insulated mains cable: жила — plain annealed copper wire; проверено 2026-12-30)
 - Канон: декомпозиция `izdelie_mednyi_provod` (пользовательский ввод)
 - Материалы: реальные данные/материалы/7440-50-8.md
 

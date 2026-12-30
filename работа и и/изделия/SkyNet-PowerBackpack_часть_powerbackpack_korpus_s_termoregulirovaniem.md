@@ -120,6 +120,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.emobility-engineering.com/lightweight-ev-battery-enclosures-aluminium-steel-composites (ориентир класса конструкции: алюминиевые корпуса батарейных блоков с экструдированными каналами охлаждения; состав части — собственный замысел ИИ-сборки SkyNet-PowerBackpack, проверено 2026-12-30)
 - — —
 - Декомпозиция изделия `«izdelie_SkyNet-PowerBackpack»`: частичная замена 2 заглушек (housing, mounting); существующие узлы (cells, bms) сохранены; доли пересчитаны по конструкции батарейного блока
 

@@ -104,6 +104,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://tu-dresden.de/ing/elektrotechnik/iee/hpsn/spinnaker2/at-a-glance (SpiNNaker2 — нейроморфный чип TU Dresden и University of Manchester; страница чипа — класс конструкции корпуса BGA, проверено 2026-12-30)
 - - конструкция класса BGA-чипов
 - Декомпозиция изделия izdelie_spinnaker_2
 
