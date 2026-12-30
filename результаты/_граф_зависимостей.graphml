@@ -18,7 +18,7 @@
     <data key="g1">30238</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">3213</data>
+    <data key="g4">3056</data>
     <data key="g5">14</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -87545,7 +87545,7 @@
     </edge>
     <edge id="e16567" source="реальные данные/стандарты/ASTM A36.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16568" source="реальные данные/стандарты/ASTM A36.md" target="реальные данные/изделия/reshetchatyi_karkas_часть_obshivka.md">
       <data key="e0">md-ссылка</data>
@@ -90057,7 +90057,7 @@
     </edge>
     <edge id="e17195" source="реальные данные/стандарты/IEC 62282.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17196" source="реальные данные/стандарты/IEC 62282.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element_часть_anode.md">
       <data key="e0">md-ссылка</data>
@@ -90845,7 +90845,7 @@
     </edge>
     <edge id="e17392" source="реальные данные/стандарты/ISO 630.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e17393" source="реальные данные/стандарты/ISO 630.md" target="реальные данные/изделия/reshetchatyi_karkas_часть_obshivka.md">
       <data key="e0">md-ссылка</data>
@@ -94085,7 +94085,7 @@
     </edge>
     <edge id="e18202" source="результаты/модели/aerostat_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18203" source="результаты/модели/aerostat_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -94133,7 +94133,7 @@
     </edge>
     <edge id="e18214" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18215" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -94221,7 +94221,7 @@
     </edge>
     <edge id="e18236" source="результаты/модели/afj100/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18237" source="результаты/модели/afj100/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">базовая_модель</data>
@@ -94237,7 +94237,7 @@
     </edge>
     <edge id="e18240" source="результаты/модели/afj100/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18241" source="результаты/модели/afj100/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/afj100.md">
       <data key="e0">базовая_модель</data>
@@ -94477,7 +94477,7 @@
     </edge>
     <edge id="e18300" source="результаты/модели/afj80/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18301" source="результаты/модели/afj80/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -94493,7 +94493,7 @@
     </edge>
     <edge id="e18304" source="результаты/модели/afj80/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18305" source="результаты/модели/afj80/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/afj80.md">
       <data key="e0">базовая_модель</data>
@@ -94573,7 +94573,7 @@
     </edge>
     <edge id="e18324" source="результаты/модели/afj90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18325" source="результаты/модели/afj90/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -94589,7 +94589,7 @@
     </edge>
     <edge id="e18328" source="результаты/модели/afj90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18329" source="результаты/модели/afj90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/afj90.md">
       <data key="e0">базовая_модель</data>
@@ -95177,7 +95177,7 @@
     </edge>
     <edge id="e18475" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18476" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -95273,7 +95273,7 @@
     </edge>
     <edge id="e18499" source="результаты/модели/fk/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18500" source="результаты/модели/fk/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk.md">
       <data key="e0">базовая_модель</data>
@@ -95289,7 +95289,7 @@
     </edge>
     <edge id="e18503" source="результаты/модели/fk/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18504" source="результаты/модели/fk/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/fk.md">
       <data key="e0">базовая_модель</data>
@@ -95361,7 +95361,7 @@
     </edge>
     <edge id="e18521" source="результаты/модели/fk_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18522" source="результаты/модели/fk_bomber/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -95377,7 +95377,7 @@
     </edge>
     <edge id="e18525" source="результаты/модели/fk_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18526" source="результаты/модели/fk_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/fk_bomber.md">
       <data key="e0">базовая_модель</data>
@@ -95449,7 +95449,7 @@
     </edge>
     <edge id="e18543" source="результаты/модели/fk_carrier/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18544" source="результаты/модели/fk_carrier/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -95465,7 +95465,7 @@
     </edge>
     <edge id="e18547" source="результаты/модели/fk_carrier/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18548" source="результаты/модели/fk_carrier/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="фантастические данные/модели/fk_carrier.md">
       <data key="e0">базовая_модель</data>
@@ -95537,7 +95537,7 @@
     </edge>
     <edge id="e18565" source="результаты/модели/fk_hover/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18566" source="результаты/модели/fk_hover/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/fk_hover.md">
       <data key="e0">базовая_модель</data>
@@ -95633,7 +95633,7 @@
     </edge>
     <edge id="e18589" source="результаты/модели/g22/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18590" source="результаты/модели/g22/реальная реализация/reshetchatyi_karkas/_index.md" target="фантастические данные/модели/g22.md">
       <data key="e0">базовая_модель</data>
@@ -97105,7 +97105,7 @@
     </edge>
     <edge id="e18957" source="результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18958" source="результаты/модели/hk_aerial/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97153,7 +97153,7 @@
     </edge>
     <edge id="e18969" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e18970" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -98497,7 +98497,7 @@
     </edge>
     <edge id="e19305" source="результаты/модели/hk_drone/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19306" source="результаты/модели/hk_drone/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98545,7 +98545,7 @@
     </edge>
     <edge id="e19317" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19318" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -101713,7 +101713,7 @@
     </edge>
     <edge id="e20109" source="результаты/модели/hk_submarine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20110" source="результаты/модели/hk_submarine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101761,7 +101761,7 @@
     </edge>
     <edge id="e20121" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20122" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -102213,7 +102213,7 @@
     </edge>
     <edge id="e20234" source="результаты/модели/hk_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20235" source="результаты/модели/hk_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102261,7 +102261,7 @@
     </edge>
     <edge id="e20246" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20247" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -103257,7 +103257,7 @@
     </edge>
     <edge id="e20495" source="результаты/модели/hydrobot/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20496" source="результаты/модели/hydrobot/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -103305,7 +103305,7 @@
     </edge>
     <edge id="e20507" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20508" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -104085,7 +104085,7 @@
     </edge>
     <edge id="e20702" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20703" source="результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104145,7 +104145,7 @@
     </edge>
     <edge id="e20717" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20718" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -104493,7 +104493,7 @@
     </edge>
     <edge id="e20804" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20805" source="результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104553,7 +104553,7 @@
     </edge>
     <edge id="e20819" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20820" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -104993,7 +104993,7 @@
     </edge>
     <edge id="e20929" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20930" source="результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105053,7 +105053,7 @@
     </edge>
     <edge id="e20944" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e20945" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -105493,7 +105493,7 @@
     </edge>
     <edge id="e21054" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21055" source="результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105553,7 +105553,7 @@
     </edge>
     <edge id="e21069" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21070" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -105993,7 +105993,7 @@
     </edge>
     <edge id="e21179" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21180" source="результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106053,7 +106053,7 @@
     </edge>
     <edge id="e21194" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21195" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -106493,7 +106493,7 @@
     </edge>
     <edge id="e21304" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21305" source="результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106553,7 +106553,7 @@
     </edge>
     <edge id="e21319" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21320" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -107185,7 +107185,7 @@
     </edge>
     <edge id="e21477" source="результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21478" source="результаты/модели/marcus_wright/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107281,7 +107281,7 @@
     </edge>
     <edge id="e21501" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21502" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -107949,7 +107949,7 @@
     </edge>
     <edge id="e21668" source="результаты/модели/mk_naval/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21669" source="результаты/модели/mk_naval/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107997,7 +107997,7 @@
     </edge>
     <edge id="e21680" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21681" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -108541,7 +108541,7 @@
     </edge>
     <edge id="e21816" source="результаты/модели/mk_sub/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21817" source="результаты/модели/mk_sub/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108589,7 +108589,7 @@
     </edge>
     <edge id="e21828" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21829" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -108949,7 +108949,7 @@
     </edge>
     <edge id="e21918" source="результаты/модели/moto_terminator/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21919" source="результаты/модели/moto_terminator/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108997,7 +108997,7 @@
     </edge>
     <edge id="e21930" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e21931" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -109325,7 +109325,7 @@
     </edge>
     <edge id="e22012" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22013" source="результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109385,7 +109385,7 @@
     </edge>
     <edge id="e22027" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22028" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -109789,7 +109789,7 @@
     </edge>
     <edge id="e22128" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22129" source="результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109849,7 +109849,7 @@
     </edge>
     <edge id="e22143" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22144" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -110253,7 +110253,7 @@
     </edge>
     <edge id="e22244" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22245" source="результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110313,7 +110313,7 @@
     </edge>
     <edge id="e22259" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22260" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -110717,7 +110717,7 @@
     </edge>
     <edge id="e22360" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22361" source="результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110777,7 +110777,7 @@
     </edge>
     <edge id="e22375" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22376" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -111181,7 +111181,7 @@
     </edge>
     <edge id="e22476" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22477" source="результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111241,7 +111241,7 @@
     </edge>
     <edge id="e22491" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22492" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -111645,7 +111645,7 @@
     </edge>
     <edge id="e22592" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22593" source="результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111705,7 +111705,7 @@
     </edge>
     <edge id="e22607" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22608" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -112117,7 +112117,7 @@
     </edge>
     <edge id="e22710" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22711" source="результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112177,7 +112177,7 @@
     </edge>
     <edge id="e22725" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22726" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -112545,7 +112545,7 @@
     </edge>
     <edge id="e22817" source="результаты/модели/nha20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22818" source="результаты/модели/nha20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112593,7 +112593,7 @@
     </edge>
     <edge id="e22829" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22830" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -112997,7 +112997,7 @@
     </edge>
     <edge id="e22930" source="результаты/модели/nha27/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22931" source="результаты/модели/nha27/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113045,7 +113045,7 @@
     </edge>
     <edge id="e22942" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e22943" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -113449,7 +113449,7 @@
     </edge>
     <edge id="e23043" source="результаты/модели/nha30/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23044" source="результаты/модели/nha30/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113497,7 +113497,7 @@
     </edge>
     <edge id="e23055" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23056" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -113937,7 +113937,7 @@
     </edge>
     <edge id="e23165" source="результаты/модели/rev6/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23166" source="результаты/модели/rev6/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113985,7 +113985,7 @@
     </edge>
     <edge id="e23177" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23178" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -114365,7 +114365,7 @@
     </edge>
     <edge id="e23272" source="результаты/модели/rev7/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23273" source="результаты/модели/rev7/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114413,7 +114413,7 @@
     </edge>
     <edge id="e23284" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23285" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -114977,7 +114977,7 @@
     </edge>
     <edge id="e23425" source="результаты/модели/rev9/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23426" source="результаты/модели/rev9/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -115073,7 +115073,7 @@
     </edge>
     <edge id="e23449" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e23450" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -117641,7 +117641,7 @@
     </edge>
     <edge id="e24091" source="результаты/модели/sea_scorpion/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24092" source="результаты/модели/sea_scorpion/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117689,7 +117689,7 @@
     </edge>
     <edge id="e24103" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24104" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -118729,7 +118729,7 @@
     </edge>
     <edge id="e24363" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24364" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -119293,7 +119293,7 @@
     </edge>
     <edge id="e24504" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24505" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -119565,7 +119565,7 @@
     </edge>
     <edge id="e24572" source="результаты/модели/spider_bomb/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24573" source="результаты/модели/spider_bomb/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119613,7 +119613,7 @@
     </edge>
     <edge id="e24584" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24585" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -119973,7 +119973,7 @@
     </edge>
     <edge id="e24674" source="результаты/модели/spider_mine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24675" source="результаты/модели/spider_mine/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120021,7 +120021,7 @@
     </edge>
     <edge id="e24686" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24687" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -120405,7 +120405,7 @@
     </edge>
     <edge id="e24782" source="результаты/модели/spider_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24783" source="результаты/модели/spider_tank/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120453,7 +120453,7 @@
     </edge>
     <edge id="e24794" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24795" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -120789,7 +120789,7 @@
     </edge>
     <edge id="e24878" source="результаты/модели/t000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24879" source="результаты/модели/t000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120865,7 +120865,7 @@
     </edge>
     <edge id="e24897" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e24898" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -121345,7 +121345,7 @@
     </edge>
     <edge id="e25017" source="результаты/модели/t1/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25018" source="результаты/модели/t1/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121393,7 +121393,7 @@
     </edge>
     <edge id="e25029" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25030" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -121997,7 +121997,7 @@
     </edge>
     <edge id="e25180" source="результаты/модели/t1000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25181" source="результаты/модели/t1000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122109,7 +122109,7 @@
     </edge>
     <edge id="e25208" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25209" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -122309,7 +122309,7 @@
     </edge>
     <edge id="e25258" source="результаты/модели/t1000000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25259" source="результаты/модели/t1000000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122357,7 +122357,7 @@
     </edge>
     <edge id="e25270" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25271" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -123005,7 +123005,7 @@
     </edge>
     <edge id="e25432" source="результаты/модели/t1001/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25433" source="результаты/модели/t1001/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123109,7 +123109,7 @@
     </edge>
     <edge id="e25458" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25459" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -123497,7 +123497,7 @@
     </edge>
     <edge id="e25555" source="результаты/модели/t100_wheeled/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25556" source="результаты/модели/t100_wheeled/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123545,7 +123545,7 @@
     </edge>
     <edge id="e25567" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25568" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -123921,7 +123921,7 @@
     </edge>
     <edge id="e25661" source="результаты/модели/t20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25662" source="результаты/модели/t20/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123969,7 +123969,7 @@
     </edge>
     <edge id="e25673" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25674" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -124345,7 +124345,7 @@
     </edge>
     <edge id="e25767" source="результаты/модели/t200/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25768" source="результаты/модели/t200/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124393,7 +124393,7 @@
     </edge>
     <edge id="e25779" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25780" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -124761,7 +124761,7 @@
     </edge>
     <edge id="e25871" source="результаты/модели/t202/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25872" source="результаты/модели/t202/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124809,7 +124809,7 @@
     </edge>
     <edge id="e25883" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25884" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -125169,7 +125169,7 @@
     </edge>
     <edge id="e25973" source="результаты/модели/t204/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25974" source="результаты/модели/t204/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125217,7 +125217,7 @@
     </edge>
     <edge id="e25985" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e25986" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -125625,7 +125625,7 @@
     </edge>
     <edge id="e26087" source="результаты/модели/t300/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26088" source="результаты/модели/t300/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125689,7 +125689,7 @@
     </edge>
     <edge id="e26103" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26104" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -126125,7 +126125,7 @@
     </edge>
     <edge id="e26212" source="результаты/модели/t3000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26213" source="результаты/модели/t3000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126221,7 +126221,7 @@
     </edge>
     <edge id="e26236" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26237" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -126629,7 +126629,7 @@
     </edge>
     <edge id="e26338" source="результаты/модели/t400/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26339" source="результаты/модели/t400/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126677,7 +126677,7 @@
     </edge>
     <edge id="e26350" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26351" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -127069,7 +127069,7 @@
     </edge>
     <edge id="e26448" source="результаты/модели/t500/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26449" source="результаты/модели/t500/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127129,7 +127129,7 @@
     </edge>
     <edge id="e26463" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26464" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -127573,7 +127573,7 @@
     </edge>
     <edge id="e26574" source="результаты/модели/t5000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26575" source="результаты/модели/t5000/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127669,7 +127669,7 @@
     </edge>
     <edge id="e26598" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26599" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -128193,7 +128193,7 @@
     </edge>
     <edge id="e26729" source="результаты/модели/t600/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26730" source="результаты/модели/t600/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128305,7 +128305,7 @@
     </edge>
     <edge id="e26757" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26758" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -128697,7 +128697,7 @@
     </edge>
     <edge id="e26855" source="результаты/модели/t600_early/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26856" source="результаты/модели/t600_early/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128761,7 +128761,7 @@
     </edge>
     <edge id="e26871" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26872" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -129221,7 +129221,7 @@
     </edge>
     <edge id="e26986" source="результаты/модели/t70/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e26987" source="результаты/модели/t70/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129317,7 +129317,7 @@
     </edge>
     <edge id="e27010" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27011" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -129789,7 +129789,7 @@
     </edge>
     <edge id="e27128" source="результаты/модели/t700/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27129" source="результаты/модели/t700/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129897,7 +129897,7 @@
     </edge>
     <edge id="e27155" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27156" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -130137,7 +130137,7 @@
     </edge>
     <edge id="e27215" source="результаты/модели/t720/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27216" source="результаты/модели/t720/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130185,7 +130185,7 @@
     </edge>
     <edge id="e27227" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27228" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -130521,7 +130521,7 @@
     </edge>
     <edge id="e27311" source="результаты/модели/t799/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27312" source="результаты/модели/t799/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130597,7 +130597,7 @@
     </edge>
     <edge id="e27330" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27331" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -131069,7 +131069,7 @@
     </edge>
     <edge id="e27448" source="результаты/модели/t7t/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27449" source="результаты/модели/t7t/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -131129,7 +131129,7 @@
     </edge>
     <edge id="e27463" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27464" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -131889,7 +131889,7 @@
     </edge>
     <edge id="e27653" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27654" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -132189,7 +132189,7 @@
     </edge>
     <edge id="e27728" source="результаты/модели/t808/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27729" source="результаты/модели/t808/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -132237,7 +132237,7 @@
     </edge>
     <edge id="e27740" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27741" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -132573,7 +132573,7 @@
     </edge>
     <edge id="e27824" source="результаты/модели/t810/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27825" source="результаты/модели/t810/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -132649,7 +132649,7 @@
     </edge>
     <edge id="e27843" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27844" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -133045,7 +133045,7 @@
     </edge>
     <edge id="e27942" source="результаты/модели/t820/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27943" source="результаты/модели/t820/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133093,7 +133093,7 @@
     </edge>
     <edge id="e27954" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e27955" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -133477,7 +133477,7 @@
     </edge>
     <edge id="e28050" source="результаты/модели/t831/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28051" source="результаты/модели/t831/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133525,7 +133525,7 @@
     </edge>
     <edge id="e28062" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28063" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -133873,7 +133873,7 @@
     </edge>
     <edge id="e28149" source="результаты/модели/t835/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28150" source="результаты/модели/t835/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133921,7 +133921,7 @@
     </edge>
     <edge id="e28161" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28162" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -134669,7 +134669,7 @@
     </edge>
     <edge id="e28348" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28349" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -134917,7 +134917,7 @@
     </edge>
     <edge id="e28410" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28411" source="результаты/модели/t882/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -134965,7 +134965,7 @@
     </edge>
     <edge id="e28422" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28423" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -135505,7 +135505,7 @@
     </edge>
     <edge id="e28557" source="результаты/модели/t888/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28558" source="результаты/модели/t888/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -135645,7 +135645,7 @@
     </edge>
     <edge id="e28592" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28593" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -135929,7 +135929,7 @@
     </edge>
     <edge id="e28663" source="результаты/модели/t90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28664" source="результаты/модели/t90/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -135977,7 +135977,7 @@
     </edge>
     <edge id="e28675" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28676" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -136653,7 +136653,7 @@
     </edge>
     <edge id="e28844" source="результаты/модели/t900/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28845" source="результаты/модели/t900/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -136773,7 +136773,7 @@
     </edge>
     <edge id="e28874" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e28875" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -137425,7 +137425,7 @@
     </edge>
     <edge id="e29037" source="результаты/модели/t950/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29038" source="результаты/модели/t950/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -137537,7 +137537,7 @@
     </edge>
     <edge id="e29065" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29066" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -138069,7 +138069,7 @@
     </edge>
     <edge id="e29198" source="результаты/модели/t_rip/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29199" source="результаты/модели/t_rip/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -138189,7 +138189,7 @@
     </edge>
     <edge id="e29228" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29229" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -138825,7 +138825,7 @@
     </edge>
     <edge id="e29387" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29388" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
@@ -139545,7 +139545,7 @@
     </edge>
     <edge id="e29567" source="результаты/модели/turret/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/изделия/reshetchatyi_karkas.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29568" source="результаты/модели/turret/реальная реализация/reshetchatyi_karkas/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -139641,7 +139641,7 @@
     </edge>
     <edge id="e29591" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md">
       <data key="e0">используемое</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e29592" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
