@@ -80,6 +80,37 @@ id: izdelie_liftsystem
   суммарная_доля_массы: 0.05
   источники_частей:
   - часть_liftsystem_val_i_mekhanika
+технологии_частей:
+- часть: часть_liftsystem_podiomnyi_ventilyator
+  технология: sverhplasticheskoe_formirovanie
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ti-6al-4v
+    роль: сверхпластическое формование полых лопаток блиска (Wikipedia LiftSystem)
+- часть: часть_liftsystem_podiomnyi_ventilyator
+  технология: lineyno_frikcionnaya_svarka
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: ti-6al-4v
+    роль: приварка лопаток к ступице блиска (Wikipedia LiftSystem)
+- часть: часть_liftsystem_podiomnyi_ventilyator
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: al_7075-t6
+    роль: литьё картера/обода вентилятора (класс-оценка)
+- часть: часть_liftsystem_lp_turbina_privода
+  технология: lite_pod_davleniem
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: inconel_718
+    роль: литьё корпусов и дисков LP-турбины (класс-оценка)
+- часть: часть_liftsystem_val_i_mekhanika
+  технология: tokarnaya_obrabotka_chpu
+  доля_использования: 1.0
+  материалы_для_процесса:
+  - материал: steel_4340
+    роль: токарная обработка валов и силовых элементов
 scaling_type: количественный
 соединители: []
 основные:
