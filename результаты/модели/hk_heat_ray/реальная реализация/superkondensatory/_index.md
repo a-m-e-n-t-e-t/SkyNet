@@ -103,6 +103,9 @@ id: izdelie_superkondensatory
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/superkondensatory.md](../../../../../реальные данные/изделия/superkondensatory.md) (состав, параметры, полнота_состава).
+- https://en.wikipedia.org/wiki/Supercapacitor (Supercapacitor (Wikipedia) — электролитические конденсаторы с двойным электрическим слоем (EDLC), псевдоёмкостью и гибридные типы; энергетика хранения на краю; проверено 2026-12-30)
+- https://musashienergysolutions.com (Musashi Energy Solutions — серийное производство гибридных суперконденсаторов (HSC): высокая плотность мощности, ресурс циклов, EDLC-конструкция; проверено 2026-12-30)
+- https://musashienergysolutions.com/technology (Musashi Energy Solutions — технология HSC: сочетание преимуществ EDLC и литий-ионных батарей; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
