@@ -127,6 +127,8 @@ MWIR nBn 640
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.scd-infrared.com/products/hot-pelican-d-640 (SCD — Hot Pelican-D 640: серийный MWIR-детектор на XBn «bariode» InAsSb, FPA 150 К, класс SWaP; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Indium_arsenide_antimonide (Indium arsenide antimonide (Wikipedia) — InAsSb: узкозонный III–V полупроводник для средне-/длинноволновых ИК-фотоприёмников; проверено 2026-12-30)
 
 ## Декомпозиция
 
