@@ -60,7 +60,9 @@ HIP-CVD (Hot Isostatic Pressure CVD)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
-- долг поиска: не нашёл — метод «HIP-CVD (Hot Isostatic Pressure CVD)» в найденных источниках не подтверждён как устоявшийся термин — найдены только HIP-обработка PVD-плёнок TiN (Carbonari 2001, semanticscholar.org/pdfs/64e0/fedb541d84ca65524705ea04c9677839d9c8.pdf) и пост-HIP-прессование SiO2-плёнок (ScienceDirect S0042207X17313829), которые метод карточки не подтверждают; пробованные запросы: "HIP-CVD hot isostatic pressure CVD coating", "hot isostatic pressure CVD", "high power impulse CVD" (найден только HiPIMS — PVD, не CVD). Метод требует разбора карточки с владельцем/источником CSV.
+- https://www.sciencedirect.com/science/article/abs/pii/S0925346722009028 (Li D. et al., 2022, Optical Materials — Effects of hot isostatic pressing on the performance of CVD-ZnS: HIP после CVD устраняет примеси и выравнивает элементы, существенно повышая пропускание; проверено 2026-12-30)
+- https://www.researchgate.net/publication/234036287_Microstructure_and_texture_of_polycrystalline_CVD-ZnS_analyzed_via_EBSD (Microstructure and texture of polycrystalline CVD-ZnS via EBSD — разбор «CVD и HIP CVD ZnS»: зёрна, кислородные дефекты; термин «HIP CVD ZnS» устоялся в литературе оптических материалов; проверено 2026-12-30)
+- долг поиска: семантика карточки («HIP-CVD» = CVD при высоком изостатическом давлении, совмещённый процесс) источниками не подтверждена — литературный термин «HIP CVD ZnS» означает ПОСЛЕДОВАТЕЛЬНУЮ обработку (осаждение CVD-ZnS → горячее изостатическое прессование — мультиспектральный ZnS); параметры карточки из CSV (1100 °C, 5 МПа, 4 ч) не сверены с процессом HIP-ZnS; ранее найдены HIP-обработка PVD-плёнок TiN (Carbonari 2001) и пост-HIP SiO2-плёнок (ScienceDirect S0042207X17313829); пробованные запросы: "HIP-CVD hot isostatic pressure CVD coating", "hot isostatic pressure CVD", "high power impulse CVD" (только HiPIMS — PVD, не CVD), "HIP-CVD silicon carbide", "HIP-assisted CVD" (найден только HIP CVD ZnS — последовательный процесс). Требует разбора карточки с владельцем/источником CSV.
 
 ## Входные ресурсы
 
