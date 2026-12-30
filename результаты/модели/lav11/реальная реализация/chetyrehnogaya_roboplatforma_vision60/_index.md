@@ -103,6 +103,8 @@ id: izdelie_chetyrehnogaya_roboplatforma_vision60
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md](../../../../../реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md) (состав, параметры, полнота_состава).
+- https://www.ghostrobotics.io/vision-60 (Ghost Robotics — Vision 60: серийный четырёхногий Q-UGV для оборонных и коммерческих задач, модульные нагрузки, всепогодность; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Legged_robot (Legged robot (Wikipedia) — шагающие роботы на шарнирных конечностях; четырёхногие устойчивее двуногих при движении; проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
