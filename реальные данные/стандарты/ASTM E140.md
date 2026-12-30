@@ -45,6 +45,7 @@ ASTM International — серия E — механические испытан�
 
 ## Источники
 
+- https://store.astm.org/standards/e140 (ASTM E140-26 — Standard Hardness Conversion Tables for Metals: Brinell/Vickers/Rockwell/Superficial/Knoop/Scleroscope/Leeb; официальная страница стандарта в магазине ASTM, проверено 2026-12-30)
 - Собственный веб-источник (официальная страница/текст стандарта) — долг поиска.
 - Заземление заглушки: упоминания в 16 карточках материалов (см. «Связанные карточки»).
 
