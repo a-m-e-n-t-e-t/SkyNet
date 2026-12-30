@@ -89,6 +89,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.mdpi.com/1996-1073/14/21/7009
 - Канон: декомпозиция `izdelie_svobodnoporshnevoi_stirling` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

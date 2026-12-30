@@ -97,6 +97,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://ntrs.nasa.gov/api/citations/20130010781/downloads/20130010781.pdf
 - Канон: декомпозиция `izdelie_nasa_asc-e_srsc` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

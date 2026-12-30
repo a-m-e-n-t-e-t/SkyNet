@@ -98,6 +98,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.thermonamic.com/TEC1-12706-English-%2020220521.pdf
 - Канон: декомпозиция `izdelie_termoelektricheskii_postoyannyi_magnit` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

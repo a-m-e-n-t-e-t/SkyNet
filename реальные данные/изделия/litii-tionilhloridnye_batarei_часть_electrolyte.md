@@ -89,6 +89,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://tadiranbatteries.de/lithium-thionyl-chloride
 - Канон: декомпозиция `izdelie_litii-tionilhloridnye_batarei` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

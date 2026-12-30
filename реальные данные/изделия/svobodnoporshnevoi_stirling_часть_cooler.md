@@ -89,6 +89,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.sunpowerinc.com/Cryocoolers-Products/CryoTel-Cryocoolers-Products/CryoTel-GT-and-GTLT
 - Канон: декомпозиция `izdelie_svobodnoporshnevoi_stirling` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

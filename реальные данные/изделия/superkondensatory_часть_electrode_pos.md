@@ -98,6 +98,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://rutronik-tec.com/maxwell-30v-540f-ultracapacitor-cell-bcap0540-p300-s18
 - Канон: декомпозиция `izdelie_superkondensatory` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

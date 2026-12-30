@@ -101,6 +101,7 @@ Transfer molding: жидкая композиция Epon 828 (13 phr TETA) за�
 
 ## Источники
 
+- https://citylabs.net/betavoltaics-explained
 - Канон: декомпозиция `izdelie_betavoltaiki` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

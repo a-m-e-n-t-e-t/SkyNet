@@ -95,6 +95,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.gaisler.com/products/gr801
 - Канон: декомпозиция `izdelie_gr801_noel-v_risc-v` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

@@ -88,6 +88,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://patents.google.com/patent/US11664517B2/en
 - Канон: декомпозиция `izdelie_lt-sofc` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

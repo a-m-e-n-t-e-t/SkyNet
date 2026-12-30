@@ -88,6 +88,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9007744
 - Канон: декомпозиция `izdelie_tpv-lenty` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 

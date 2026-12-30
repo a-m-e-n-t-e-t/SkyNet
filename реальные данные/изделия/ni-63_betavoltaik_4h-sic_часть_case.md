@@ -87,6 +87,7 @@ scaling_type: количественный
 
 ## Источники
 
+- https://www.widetronix.com/products
 - Канон: декомпозиция `izdelie_ni-63_betavoltaik_4h-sic` (web search 2026-11-03)
 - Материалы: реальные данные/материалы/
 
