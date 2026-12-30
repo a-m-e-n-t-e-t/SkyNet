@@ -99,6 +99,8 @@ id: izdelie_boston_dynamics_atlas
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/boston_dynamics_atlas.md](../../../../../реальные данные/изделия/boston_dynamics_atlas.md) (состав, параметры, полнота_состава).
+- https://bostondynamics.com/products/atlas (Boston Dynamics — продукт Atlas (высота 1.9 м, масса 90 кг, 56 DoF, грузоподъёмность 50/30 кг, досягаемость 2.3 м, батарея 4 ч, IP67, -20…+40 °C, тактильные сенсоры + 360° камера) — перенос из карточки изделия (реальные данные/изделия/boston_dynamics_atlas.md), проверено 2026-12-17)
+- https://bostondynamics.com/blog/electric-new-era-for-atlas (Boston Dynamics — «An Electric New Era for Atlas» (переход на полностью электрическую платформу) — перенос из карточки изделия (реальные данные/изделия/boston_dynamics_atlas.md), проверено 2026-12-17)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
