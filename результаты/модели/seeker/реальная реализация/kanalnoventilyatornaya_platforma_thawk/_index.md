@@ -103,6 +103,8 @@ id: izdelie_kanalnoventilyatornaya_platforma_thawk
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md](../../../../../реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md) (состав, параметры, полнота_состава).
+- https://airandspace.si.edu/collection-objects/micro-uav-honeywell-rq-16-t-hawk/nasm_A20120319000 (Smithsonian NASM — материалы T-Hawk: углепластик с полиэфирной смолой, литой алюминий, пена, резина, пластик — перенос из карточки изделия (реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md), проверено 2026-12-15)
+- https://airandspace.si.edu/collection-objects/micro-uav-honeywell-rq-16-t-hawk/nasm_A20120319000 (Smithsonian NASM — страница коллекции T-Hawk (раздел Materials подтверждён целиком 2026-12-30: Carbon fiber with polyester resin surface, cast aluminum, foam, rubber, plastic, plastic tubing, wire casings, bungee cords, brass, Phenolic resin, gold plating; габариты 51 x 63 x 38 см) — перенос из карточки изделия (реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md), проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

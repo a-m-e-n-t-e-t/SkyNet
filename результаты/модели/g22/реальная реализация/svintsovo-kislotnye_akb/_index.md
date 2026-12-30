@@ -88,6 +88,8 @@ id: izdelie_svintsovo-kislotnye_akb
 ## Источники
 
 - Карточка-оригинал изделия — реальные данные/изделия/svintsovo-kislotnye_akb.md (источники канонических параметров).
+- https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery (Wikipedia — Lead–acid battery (E°cell = 2.05 В; КПД заряда/разряда 50–95 %; реакции пластин Pb/PbO2) — перенос из карточки изделия (реальные данные/изделия/svintsovo-kislotnye_akb.md), проверено не указана)
+- https://batteryuniversity.com/article/bu-802a-how-does-rising-internal-resistance-affect-performance (Battery University BU-802a — How does Rising Internal Resistance Affect Performance (I²R — принятая производителями оценка тепловыделения при разряде) — перенос из карточки изделия (реальные данные/изделия/svintsovo-kislotnye_akb.md), проверено не указана)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

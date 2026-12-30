@@ -114,6 +114,8 @@ id: izdelie_optovolokonnaya_shina
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/optovolokonnaya_shina.md](../../../../../реальные данные/изделия/optovolokonnaya_shina.md) (состав, параметры, полнота_состава).
+- https://corporate.murata.com/en-us/technology/techmag/metamorphosis20/productsmarket/module (Murata — Fiber Optical Transceiver (metal cover-shielded module, VCSEL/photodiode) — перенос из карточки изделия (реальные данные/изделия/optovolokonnaya_shina.md), проверено не указана)
+- https://www.weunionfiber.com/optical-module-working-principle-a-complete-technical-guide-for-sfp-transceivers (Weunionfiber — Optical Module (VCSEL 850 нм, MMF) — перенос из карточки изделия (реальные данные/изделия/optovolokonnaya_shina.md), проверено не указана)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

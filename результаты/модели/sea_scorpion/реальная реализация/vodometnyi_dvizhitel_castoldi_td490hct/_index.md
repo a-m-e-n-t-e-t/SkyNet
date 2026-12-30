@@ -105,6 +105,8 @@ id: izdelie_vodometnyi_dvizhitel_castoldi_td490hct
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md](../../../../../реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md) (состав, параметры, полнота_состава).
+- https://pdf.nauticexpo.com/pdf/castoldi/td490-hc/25307-10302.html (Nauticexpo — TD490 HC Castoldi — импеллер 3 лопатки одноступенчатый осевой; редуктор 20 передач; сухая 890 кг + гидравлика 54 кг; материалы: нерж., титан, бронза, алюм. сплав — перенос из карточки изделия (реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md), проверено 2026-12-15)
+- https://www.scribd.com/document/1097156461/901-60900-Turbodrive-490-H-C-T-Manual-ENG (Castoldi — Turbodrive 490 H.C.T. Manual (таблица «Material of waterjet unit main parts»: «Impeller shaft: Aquamet 17/22 stainless steel. Drive shaft: 39…»; сниппет — материал вала импеллера внесён в BOM 2026-12-29) — перенос из карточки изделия (реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md), проверено 2026-12-29)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

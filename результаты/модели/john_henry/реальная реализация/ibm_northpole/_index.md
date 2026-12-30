@@ -110,6 +110,8 @@ id: izdelie_ibm_northpole
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/ibm_northpole.md](../../../../../реальные данные/изделия/ibm_northpole.md) (состав, параметры, полнота_состава).
+- https://research.ibm.com/blog/northpole-ibm-ai-chip (IBM Research — IBM's new NorthPole AI chip (12 нм, 22 млрд транзисторов в 800 мм², 256 ядер) — перенос из карточки изделия (реальные данные/изделия/ibm_northpole.md), проверено 2026-11-08)
+- https://www.science.org/doi/10.1126/science.adh1174 (Modha D.S. et al. — Neural inference at the frontier of energy, space, and time, Science 382 (2023-10-20), DOI 10.1126/science.adh1174 — перенос из карточки изделия (реальные данные/изделия/ibm_northpole.md), проверено 2026-11-08)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

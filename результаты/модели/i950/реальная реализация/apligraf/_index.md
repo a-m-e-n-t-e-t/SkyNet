@@ -93,6 +93,8 @@ id: izdelie_apligraf
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/apligraf.md](../../../../../реальные данные/изделия/apligraf.md) (состав, параметры, полнота_состава).
+- https://www.accessdata.fda.gov/cdrh_docs/pdf/P950032c.pdf, (Габариты диска: «circular disk approximately 75 mm in diameter and 0.75 mm thick» — FDA P950032c + package insert Organogenesis (сниппеты двух независимых документов; прежний каталожный сниппет 2×3 дюйма — упаковка, снят) — перенос из карточки изделия (реальные данные/изделия/apligraf.md), проверено 2026-12-26)
+- https://www.accessdata.fda.gov/cdrh_docs/pdf/P950032c.pdf (FDA P950032 (Summary): bilayered viable skin construct; neonatal foreskin keratinocytes and fibroblasts; bovine Type I collagen — перенос из карточки изделия (реальные данные/изделия/apligraf.md), проверено 2026-12-25)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

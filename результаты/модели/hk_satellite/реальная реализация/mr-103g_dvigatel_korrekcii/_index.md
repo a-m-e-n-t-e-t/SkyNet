@@ -96,6 +96,7 @@ id: izdelie_mr-103g_dvigatel_korrekcii
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/mr-103g_dvigatel_korrekcii.md](../../../../../реальные данные/изделия/mr-103g_dvigatel_korrekcii.md) (состав, параметры, полнота_состава).
+- https://www.popularmechanics.com/military/weapons/a18187/here-is-the-soviet-unions-secret-space-cannon (Popular Mechanics — советская пушка Р-23М «Алмаза» (контекст класса «орбитальное вооружение»): единственное реальное испытание на орбите 1975 — перенос из карточки изделия (реальные данные/изделия/mr-103g_dvigatel_korrekcii.md), проверено 2026-12-25)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

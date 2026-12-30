@@ -120,6 +120,8 @@ id: izdelie_eo_ir_kamera
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/eo_ir_kamera.md](../../../../../реальные данные/изделия/eo_ir_kamera.md) (состав, параметры, полнота_состава).
+- https://oem.flir.com/products/duo-pro-r (FLIR Duo Pro R — OEM-страница Teledyne FLIR — перенос из карточки изделия (реальные данные/изделия/eo_ir_kamera.md), проверено не указана)
+- https://vizaar-xtra.de/wp-content/uploads/2021/02/Duo-Pro-R-Datasheet-US.pdf (FLIR Duo Pro R Datasheet (viZaar) — 325 г / 375 г (640-25 мм) — перенос из карточки изделия (реальные данные/изделия/eo_ir_kamera.md), проверено не указана)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

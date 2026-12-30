@@ -79,6 +79,8 @@ id: izdelie_bronevaya_plita_rha
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/bronevaya_plita_rha.md](../../../../../реальные данные/изделия/bronevaya_plita_rha.md) (состав, параметры, полнота_состава).
+- https://www.cliftonsteel.com/steel-products/steel-armor-plate/mil-a-12560 (Clifton Steel — MIL A 12560 Armor Steel Plate: классы 1–4, инвентарные толщины 0,187″/0,25″/0,375″, форматы 48″×96″…60″×120″, класс 1 до 6″ — перенос из карточки изделия (реальные данные/изделия/bronevaya_plita_rha.md), проверено 2026-12-13)
+- https://www.ssab.com/en-us/brands-and-products/armox/product-offer/armox-370t-class-1 (SSAB — Armox 370T Class 1 (rolled homogeneous armor): 340–390 HBW в 20–39,9 мм, Rp0.2 ≥ 900 МПа, Rm 1050–1250 МПа, CVN 40 Дж при −40 °C, поставка QT — перенос из карточки изделия (реальные данные/изделия/bronevaya_plita_rha.md), проверено 2026-12-13)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)

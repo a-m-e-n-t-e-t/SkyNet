@@ -86,6 +86,8 @@ id: izdelie_flir_lepton_3_5
 ## Источники
 
 - Карточка-оригинал изделия — реальные данные/изделия/flir_lepton_3_5.md (источники параметров).
+- https://www.mouser.com/datasheet/2/227/Lepton3_3_5_Data_Sheet-2580086.pdf (Mouser — Lepton 3 & 3.5 Data Sheet (160×120, 12 µm, <50 mK, 140 mW, 11.5×12.7×6.9/11.8×12.7×7.2 mm) — перенос из карточки изделия (реальные данные/изделия/flir_lepton_3_5.md), проверено 2026-12-24)
+- https://oem.flir.com/products/lepton (FLIR OEM — Lepton LWIR Micro Thermal Camera Module (57°, 8.7 Hz, radiometric) — перенос из карточки изделия (реальные данные/изделия/flir_lepton_3_5.md), проверено 2026-12-24)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

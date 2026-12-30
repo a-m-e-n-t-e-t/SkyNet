@@ -86,6 +86,8 @@ id: izdelie_dvoinaya_sshitaya_magnitnaya_myshtsa_unist
 ## Источники
 
 - Карточка-оригинал изделия — реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md (источники параметров).
+- https://www.nature.com/articles/s41467-024-52347-w (Seong et al. 2024 — Multifunctional Magnetic Muscles for Soft Robotics (Nature Communications) — перенос из карточки изделия (реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md), проверено не указана)
+- https://www.zmescience.com/science/news-science/this-new-artificial-muscle-could-let-humanoid-robots-lift-4000-times-their-own-weight (ZME Science — UNIST magnetic muscle (twisted fibers, 4000× own weight) — перенос из карточки изделия (реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md), проверено не указана)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 

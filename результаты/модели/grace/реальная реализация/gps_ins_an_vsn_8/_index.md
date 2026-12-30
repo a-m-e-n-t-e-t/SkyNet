@@ -86,6 +86,8 @@ id: izdelie_gps_ins_an_vsn_8
 ## Источники
 
 - Карточка-оригинал изделия — реальные данные/изделия/gps_ins_an_vsn_8.md (источники параметров).
+- https://www.prc68.com/I/PSN8.shtml (prc68 — PSN-8/VSN-8 GPS Receiver — состав vehicular-комплекта: R-2401D/U, C-11989/URN (CDU), PP-8229/V, монтажи — перенос из карточки изделия (реальные данные/изделия/gps_ins_an_vsn_8.md), проверено 2026-12-15)
+- https://timeandnavigation.si.edu/multimedia-asset/psn-8-manpack-gps-receiver (Smithsonian National Air and Space Museum, Time and Navigation — PSN-8 Manpack GPS Receiver (один из первых портативных GPS-приёмников боевых войск, ~8 кг, ~1400 шт с 1988) — перенос из карточки изделия (реальные данные/изделия/gps_ins_an_vsn_8.md), проверено 2026-12-29)
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
 
