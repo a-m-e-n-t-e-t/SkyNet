@@ -59,6 +59,7 @@ id: tekhnologia_sborka_v_termoizolyatsionnoi_opravke
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Thermal_insulation (Thermal insulation — термоизоляция узлов: оправка из теплоизоляционного материала снижает теплоперенос от рабочих зон сборки (контекст батарей и топливных элементов базы); проверено 2026-12-30)
 
 ## Входные ресурсы
 

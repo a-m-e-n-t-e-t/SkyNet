@@ -60,6 +60,7 @@ id: tekhnologia_mikrotubulyarnaya_konstruktsiya
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://www.sciencedirect.com/science/article/abs/pii/S0925838807008948 (Suzuki et al., Journal of Alloys and Compounds, 2008 — изготовление микротубулярных SOFC-элементов: трубчатая конструкция улучшает массо- и теплообмен; проверено 2026-12-30)
 
 ## Входные ресурсы
 

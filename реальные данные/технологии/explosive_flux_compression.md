@@ -60,6 +60,7 @@ Explosive flux compression
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Explosively_pumped_flux_compression_generator (Explosively pumped flux compression generator (EPFCG) — взрывное сжатие магнитного потока для генерации мощного электромагнитного импульса; проверено 2026-12-30)
 
 ## Входные ресурсы
 

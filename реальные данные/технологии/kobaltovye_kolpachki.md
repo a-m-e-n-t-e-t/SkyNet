@@ -60,6 +60,7 @@ id: tekhnologia_kobaltovye_kolpachki
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://ieeexplore.ieee.org/document/6532002 (Simon et al., IITC, 2013 — сравнение электромиграционной стойкости Cu-межсоединений 22 нм: селективное CVD-кобальтовое покрытие (Co capping) против PVD Ta(N) и CVD Co-подложек; проверено 2026-12-30)
 
 ## Входные ресурсы
 

@@ -61,6 +61,7 @@ id: tekhnologia_vakuumnaya_infiltratsiya_mos2
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11277858 (Kasar et al., 2024 — вакуумная импрегнация (vacuum impregnation) при повышенной температуре: заполнение пористых подложек твёрдой смазкой (MoS2) для самосмазывающихся покрытий; проверено 2026-12-30)
 
 ## Входные ресурсы
 

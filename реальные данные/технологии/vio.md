@@ -59,6 +59,7 @@ VIO (Visual-Inertial Odometry):
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Visual_odometry (Visual odometry — оценка перемещения по последовательности изображений; с ИМУ носит название visual-inertial odometry (VIO); проверено 2026-12-30)
 
 ## Входные ресурсы
 

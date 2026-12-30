@@ -60,6 +60,8 @@ id: tekhnologia_anderfill
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Flip_chip (Flip chip — под компаундированный кристалл наносится underfill: распределяет рассогласование КТР чипа и платы, снимая концентрацию напряжений с паяных соединений; проверено 2026-12-30)
+- https://www.nordson.com/en/divisions/electronics-solutions/your-process/fluid-types/underfill (Nordson — underfill: эпоксидный состав заполняет зазор между кристаллом и подложкой капиллярным действием, защита от удара/вибрации; проверено 2026-12-30)
 
 ## Входные ресурсы
 

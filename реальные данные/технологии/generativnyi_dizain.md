@@ -58,6 +58,7 @@ id: tekhnologia_generativnyi_dizain
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Generative_design (Generative design — итеративный процесс проектирования: ПО генерирует варианты по ограничениям, дизайнер корректирует; проверено 2026-12-30)
 
 ## Входные ресурсы
 

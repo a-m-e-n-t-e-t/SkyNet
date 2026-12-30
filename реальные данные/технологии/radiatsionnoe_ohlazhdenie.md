@@ -59,6 +59,8 @@ id: tekhnologia_radiatsionnoe_ohlazhdenie
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://en.wikipedia.org/wiki/Radiative_cooling (Radiative cooling — охлаждение излучением: тело теряет тепло тепловым излучением (закон Планка); пассивное радиационное охлаждение рассеивает тепло в космос; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling (Passive daytime radiative cooling (PDRC) — пассивное дневное радиационное охлаждение без затрат энергии; проверено 2026-12-30)
 
 ## Входные ресурсы
 

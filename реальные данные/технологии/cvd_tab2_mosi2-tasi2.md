@@ -60,6 +60,8 @@ CVD TaB₂ + MoSi₂-TaSi₂ (покрытие)
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://link.springer.com/article/10.1007/s40145-020-0406-5 (Ren et al., Journal of Advanced Ceramics, 2020 — вклад MoSi2 в окислительную защиту покрытия TaB2-SiC в широком диапазоне температур (защита углеродных материалов); проверено 2026-12-30)
+- https://www.sciencedirect.com/science/article/abs/pii/S0955221919305072 (Ren et al., Journal of the European Ceramic Society, 2019 — TaB2 в составе защитных покрытий: препятствие прямому контакту углеродной подложки с кислородом; проверено 2026-12-30)
 
 ## Входные ресурсы
 

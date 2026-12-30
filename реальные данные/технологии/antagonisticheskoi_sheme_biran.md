@@ -59,6 +59,7 @@ id: tekhnologia_antagonisticheskoi_sheme_biran
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC11914154 (Barakat et al., 2025 — BIRAN (bidirectional rotational antagonistic) SMA-привод: пучки тонких SMA-проволок в антагонистической схеме, частоты до 200 Гц; проверено 2026-12-30)
 
 ## Входные ресурсы
 

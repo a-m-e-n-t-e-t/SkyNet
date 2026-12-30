@@ -59,6 +59,8 @@ id: tekhnologia_pogruzhenie_v_mo-shliker
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8618871 (Kochmańska & Pilkah, 2021 — шликерная цементация (slurry cementation): силицидные защитные покрытия на молибденовом сплаве TZM; проверено 2026-12-30)
+- https://www.hitemco.com/fused-slurry-silicide-coatings (Hitemco — fused slurry silicide coatings: высокотемпературная окислительная защита тугоплавких сплавов (Mo, W, Nb, Re), применение в РД РКС; проверено 2026-12-30)
 
 ## Входные ресурсы
 
