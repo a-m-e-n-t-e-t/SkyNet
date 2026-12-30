@@ -97,6 +97,8 @@ id: izdelie_ads-b_priemnik
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/ads-b_priemnik.md](../../../../../реальные данные/изделия/ads-b_priemnik.md) (состав, параметры, полнота_состава).
+- https://www.flightaware.com/adsb/prostick (FlightAware — Pro Stick / Pro Stick Plus: серийный USB-приёмник ADS-B на RTL-SDR со встроенным фильтром 1090 МГц; проверено 2026-12-30)
+- https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast (Automatic Dependent Surveillance–Broadcast (Wikipedia) — кооперативное наблюдение: воздушное судно само передаёт позицию, основной канал 1090 МГц (Mode S ES); проверено 2026-12-30)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
