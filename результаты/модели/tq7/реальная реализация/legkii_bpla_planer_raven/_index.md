@@ -99,6 +99,8 @@ id: izdelie_legkii_bpla_planer_raven
 ## Источники
 
 - Карточка-оригинал изделия — [реальные данные/изделия/legkii_bpla_planer_raven.md](../../../../../реальные данные/изделия/legkii_bpla_planer_raven.md) (состав, параметры, полнота_состава).
+- https://www.avinc.com/solution/raven-b (AeroVironment — Raven B (портфель решения; Group 1, hand-launchable) — перенос из карточки изделия (реальные данные/изделия/legkii_bpla_planer_raven.md), проверено 2026-12-15)
+- https://en.wikipedia.org/wiki/AeroVironment_RQ-11_Raven (Wikipedia — AeroVironment RQ-11 Raven — размах 4,5 фута (1,37 м); длина 3 фута (0,91 м); масса 4,2 фунта (1,9 кг); электромотор Aveox 27/26/7-AV; крейсерская ~30 км/ч; 60–90 мин; радиус ~10 км — перенос из карточки изделия (реальные данные/изделия/legkii_bpla_planer_raven.md), проверено 2026-12-13)
 
 
 ## Чек-лист (только неавтоматизируемое; остальное — CI)
