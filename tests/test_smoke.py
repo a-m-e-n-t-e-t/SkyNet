@@ -468,3 +468,27 @@ def test_shag_h_slovar_cas(tmp_path):
         assert any("bez_nichego" in r for r in rez)
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_letopis_shapok_shablonov():
+    """Запись 3.7 «проблемы/нерешенные проблемы.md» (раунд 9, 2026-12-30):
+    датированные летописные записи пересмотров — в шаблоны/CHANGELOG.md,
+    в шапке шаблона их нет (критерий вычислим — расширение №30 реестра
+    улучшений на шаблоны). Порог ≤3 — с запасом на переходный период;
+    после партии 3.7 факт = 0 во всех шаблонах."""
+    import re
+    koren = pathlib.Path(__file__).resolve().parent.parent
+    re_let = re.compile(r"^#\s*2026-\d\d-\d\d")
+    naideno = []
+    for p in sorted((koren / "шаблоны").glob("*.md")):
+        if p.name in ("README.md", "CHANGELOG.md"):
+            continue
+        tekst = p.read_text(encoding="utf-8")
+        m = re.match(r"\A---\n(.*?)\n---\n", tekst, re.S)
+        assert m, f"{p.name}: front matter шаблона не распознан"
+        let = [s for s in m.group(1).split("\n") if re_let.match(s)]
+        if len(let) > 3:
+            naideno.append(f"{p.name}: {len(let)}")
+    assert not naideno, (
+        "летописные записи в шапках шаблонов (перенести в "
+        f"шаблоны/CHANGELOG.md): {', '.join(naideno)}")

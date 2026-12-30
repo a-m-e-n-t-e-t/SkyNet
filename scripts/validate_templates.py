@@ -182,7 +182,7 @@ report: list[str] = []
 
 
 expected = (CARD_TEMPLATES | set(LIST_ENUM_SECTIONS) | set(LIST_PLAIN)
-            | {REGISTRY, "README.md"})
+            | {REGISTRY, "README.md", "CHANGELOG.md"})   # CHANGELOG — летопись пересмотров шаблонов (запись 3.7, раунд 9)
 present = {p.name for p in BASE.glob("*.md")} if BASE.is_dir() else set()
 for name in sorted(expected - present):
     errors.append(f"состав: отсутствует файл {name}")
@@ -190,7 +190,8 @@ for name in sorted(present - expected):
     errors.append(f"состав: лишний файл {name} (не входит в систему 21 шаблона)")
 report.append(f"состав: {len(present)} файлов (ожидается {len(expected)})")
 
-for name in sorted((expected - {"README.md"}) & present):
+for name in sorted((expected - {"README.md", "CHANGELOG.md"}) & present):
+    # CHANGELOG — летопись (3.7): не карточный шаблон, без front matter
     path = BASE / name
     text = path.read_text(encoding="utf-8")
     lines = text.splitlines()
