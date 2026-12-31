@@ -37,7 +37,10 @@
 (чистая функция, переиспользуется `issue_trackers.py`; 2026-12-10 — П6:
 кэшируется декоратором `baza.kesh_sobralki` по корню базы, повторные
 вызовы в одном прогоне бесплатны) + CLI `--check` и
-реестр в `результаты/`. Документированные отступления: `fond_bazy.py` и
+реестр в `результаты/`; `--json` — машинный дамп очереди в stdout
+(2026-12-31, записи 3.8/3.14: `ai_improvements`/`realizations`/
+`check_requirements` — дамп `sobrat_dannye`, `cascade_invalidate` —
+snake_case-снимок; `fond_bazy` — счётчики через `master_cycle.py --json`). Документированные отступления: `fond_bazy.py` и
 `cascade_invalidate.py` — сборщики БЕЗ собственного реестра (стадии
 fond_bazy — в реестре единого цикла `master_cycle.py`, аудиты
 cascade_invalidate — в едином трекере `ediny_treker.py`; детальные

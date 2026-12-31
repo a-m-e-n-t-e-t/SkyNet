@@ -458,6 +458,19 @@ def test_cli_cascade_invalidate_json():
     assert rn.returncode == 2, "неизвестный флаг должен давать exit 2"
 
 
+def test_cli_sborshhiki_json():
+    """Записи 3.8/3.14 «проблемы/нерешенные проблемы.md» (2026-12-31):
+    сборщики слоёв реестров 2–4 — --json (дамп sobrat_dannye в stdout,
+    только JSON, не текстовая сводка)."""
+    import json as _json
+    for imja in ("ai_improvements.py", "realizations.py",
+                 "check_requirements.py"):
+        rj = _prog(imja, "--json")
+        assert rj.returncode == 0, f"{imja}: --json упал: {rj.stderr[-300:]}"
+        d = _json.loads(rj.stdout)
+        assert isinstance(d, dict) and d, f"{imja}: пустой дамп"
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по
