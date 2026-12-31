@@ -631,6 +631,13 @@ SKRIPTY_SHABLONOV = {
         "«нерешенных проблем»; потребители — ре-экспорт в issue_trackers.py, "
         "вызовы master_cycle.py; контракт: маркеры «# →» обязательности, "
         "разделы «##», метаданные.версия_схема)"),
+    "scripts/treker1_materialy.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 1 — материалы: null-долг/дубли CAS/заглушки/наихудшие значения — "
+        "build_1 (вынесен из issue_trackers.py 2026-12-31, запись 3.9 «нерешенных "
+        "проблем», шаг 3; потребители — ре-экспорт в issue_trackers.py, реестр "
+        "TRACKERY; режим рендера — через модуль-геттер `it.` в момент вызова; "
+        "сбор — scripts/fond_bazy.py, константы — scripts/konstanty.py)"),
     "scripts/treker7_sootvetstvie.py": (
         tuple(TEMPLATY_ZONY),
         "Трекер 7 — соответствие карточек шаблонам зон: _dannye_7/"
@@ -647,7 +654,8 @@ SKRIPTY_SHABLONOV = {
         "build-функций для ediny_treker.py; блок разбора карточек — "
         "ре-экспорт из scripts/razbor_kartochek.py 2026-12-31; группа "
         "Трекера 7 — ре-экспорт из scripts/treker7_sootvetstvie.py "
-        "2026-12-31; скан базы — "
+        "2026-12-31; build_1 (Трекер 1) — ре-экспорт из "
+        "scripts/treker1_materialy.py 2026-12-31; скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
