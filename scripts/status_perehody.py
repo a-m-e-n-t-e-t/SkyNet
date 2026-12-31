@@ -193,27 +193,28 @@ def proverit_perehody(istoriya: dict[str, list[tuple[str, str, str, str]]],
 
 
 def main() -> int:
-    argv = sys.argv[1:]
-    diapazon = None
-    poz = []                            # позиционные аргументы (КОРЕНЬ)
-    i = 0
-    while i < len(argv):
-        a = argv[i]
-        if a == "--после" and i + 1 < len(argv):
-            diapazon = argv[i + 1] + "..HEAD"
-            i += 2
-            continue
-        if a.startswith("--после="):
-            diapazon = a.split("=", 1)[1].strip() + "..HEAD"
-            i += 1
-            continue
-        if a == "--после":               # значение не передано
-            print("! --после требует хеш коммита")
-            return 2
-        if not a.startswith("--"):
-            poz.append(a)
-        i += 1
-    koren = pathlib.Path(poz[0]).resolve() if poz else \
+    """CLI — argparse (запись 3.8 «проблемы/нерешенные проблемы.md»,
+    2026-12-31: прежде sys.argv разбирался вручную, «--»-аргументы
+    молча игнорировались); контракт прежнего вызова ([КОРЕНЬ]
+    [--после ХЕШ]) сохранён; --json — машиночитаемый отчёт (ключи
+    snake_case — конвенция У2); неизвестный флаг — exit 2."""
+    import argparse  # noqa: PLC0415 — только CLI нужен
+    import json as _json  # noqa: PLC0415 — только CLI-режиму --json нужен
+    ap = argparse.ArgumentParser(
+        description="Контроль переходов статусов карточек по git-истории "
+                    "(машина состояний §2.14)")
+    ap.add_argument("koren", nargs="?",
+                    help="корень базы (по умолчанию — родитель scripts/)")
+    ap.add_argument("--после", metavar="ХЕШ",
+                    help="контролировать только коммиты после ХЕША "
+                         "(диапазон ХЕШ..HEAD — для проверки партии)")
+    ap.add_argument("--json", action="store_true",
+                    help="машиночитаемый отчёт JSON в stdout (ключи "
+                         "snake_case — конвенция У2), без текстовой сводки")
+    args = ap.parse_args()
+
+    diapazon = (args.после + "..HEAD") if args.после else None
+    koren = pathlib.Path(args.koren).resolve() if args.koren else \
         pathlib.Path(__file__).resolve().parent.parent
     if not (koren / ".git").exists():
         print(f"! {koren} — не репозиторий git (контроль по истории невозможен)")
@@ -222,7 +223,6 @@ def main() -> int:
         print("! git-история не читается")
         return 2
 
-    vsego_narusheniy = 0
     novye = None
     if diapazon:
         granitsa = diapazon.split("..")[0]
@@ -232,31 +232,57 @@ def main() -> int:
             return 2
         novye = set(_git(koren, "rev-list", granitsa + "..HEAD")
                     .decode("utf-8", "replace").split())
+
+    itogi: list[dict] = []
+    vsego_narusheniy = 0
     for (zona, pole), tsep in sorted(PEREHODY_STATUSOV.items()):
         istoriya = sobrat_istoriyu(koren, zona, pole)
         narusheniya = proverit_perehody(istoriya, tsep, novye)
         rozhdeny = sum(1 for s in istoriya.values() if s)
         perehody = sum(1 for s in istoriya.values()
-                        for a, b in zip(s, s[1:])
-                        if a[3] != b[3]
-                        and (novye is None or b[0] in novye))
+                       for a, b in zip(s, s[1:])
+                       if a[3] != b[3]
+                       and (novye is None or b[0] in novye))
         legal = perehody - len(narusheniya)
-        print(f"== {zona} | поле «{pole}» ==")
-        print(f"   файлов в слежении: {rozhdeny}; переходов значения: "
-              f"{perehody} (легальных {legal}, нелегальных {len(narusheniya)})")
-        for fail, k1, k2, bylo, stalo in narusheniya:
-            print(f"   ! {fail}: {k1} → {k2}: «{bylo}» → «{stalo}»")
         vsego_narusheniy += len(narusheniya)
+        itogi.append({
+            "zona": zona,
+            "pole": pole,
+            "tracked_files": rozhdeny,
+            "transitions": perehody,
+            "legal": legal,
+            "violations_total": len(narusheniya),
+            "violations": [
+                {"file": fail, "from_key": k1, "to_key": k2,
+                 "was": bylo, "became": stalo}
+                for fail, k1, k2, bylo, stalo in narusheniya],
+        })
 
-    print()
-    if vsego_narusheniy:
-        print(f"ИТОГО нелегальных переходов: {vsego_narusheniy} — "
-              f"машина состояний §2.14 нарушена (устранить и зафиксировать)")
-        return 1
-    print("ИТОГО нелегальных переходов: 0 — машина состояний §2.14 соблюдена "
-          "(все переходы смежные, вперёд по цепочке)")
-    return 0
+    if args.json:
+        print(_json.dumps(
+            {"after": args.после, "violations_total": vsego_narusheniy,
+             "fields": itogi},
+            ensure_ascii=False, indent=1))
+    else:
+        for it in itogi:
+            print(f"== {it['zona']} | поле «{it['pole']}» ==")
+            print(f"   файлов в слежении: {it['tracked_files']}; переходов значения: "
+                  f"{it['transitions']} (легальных {it['legal']}, "
+                  f"нелегальных {it['violations_total']})")
+            for v in it["violations"]:
+                print(f"   ! {v['file']}: {v['from_key']} → {v['to_key']}: "
+                      f"«{v['was']}» → «{v['became']}»")
+        print()
+        if vsego_narusheniy:
+            print(f"ИТОГО нелегальных переходов: {vsego_narusheniy} — "
+                  f"машина состояний §2.14 нарушена (устранить и зафиксировать)")
+        else:
+            print("ИТОГО нелегальных переходов: 0 — машина состояний §2.14 "
+                  "соблюдена (все переходы смежные, вперёд по цепочке)")
+    return 1 if vsego_narusheniy else 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# 2026-12-31 (запись 3.8 «проблемы/нерешенные проблемы.md»; раунд 73, issue №3375): CLI переведён на argparse (--json — машиночитаемый отчёт, snake_case — конвенция У2; неизвестный флаг — exit 2 вместо молчаливого игнорирования); контракт [КОРЕНЬ] [--после ХЕШ] и коды возврата (0/1/2) сохранены.

@@ -412,11 +412,38 @@ def _shag_i() -> list[str]:
 
 
 def main() -> int:
-    print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
+    import argparse  # noqa: PLC0415 — только CLI нужен
+    import json as _json  # noqa: PLC0415 — только CLI-режиму --json нужен
+    ap = argparse.ArgumentParser(
+        description="Аудит консистентности: алгоритм ↔ konstanty ↔ воркфлоу "
+                    "(exit 1 при расхождении)")
+    ap.add_argument("--json", action="store_true",
+                    help="машиночитаемый отчёт JSON в stdout (ключи "
+                         "snake_case — конвенция У2), без текстовой сводки "
+                         "(запись 3.8 «нерешенные проблемы», 2026-12-31)")
+    args = ap.parse_args()
+
+    if not args.json:
+        print("=== АУДИТ КОНСИСТЕНТНОСТИ: алгоритм ↔ konstanty ↔ воркфлоу ===")
     problemy: list[str] = []
     for shag in (_shag_a, _shag_b, _shag_c, _shag_d, _shag_e, _shag_f,
                  _shag_g, _shag_h, _shag_i):
         problemy.extend(shag())
+
+    if args.json:
+        # факт скана — всегда в выводе (запись 4.3, 2026-12-29);
+        # ключи факта — латиницей snake_case (конвенция У2)
+        fakty = None
+        if _FAKT_NAVIGATSII:
+            fakty = {"cards": _FAKT_NAVIGATSII["карточек"],
+                     "zones": _FAKT_NAVIGATSII["зон"],
+                     "workflows": _FAKT_NAVIGATSII["воркфлоу"]}
+        print(_json.dumps(
+            {"facts": fakty, "problems_total": len(problemy),
+             "problems": problemy},
+            ensure_ascii=False, indent=1))
+        return 1 if problemy else 0
+
     # факт скана — всегда в выводе (запись 4.3 «нерешенные проблемы.md»,
     # 2026-12-29: ручная сверка чисел AGENTS.md без красного прогона;
     # допуск 5 % по карточкам — намерение, документировано в _shag_f)
@@ -436,3 +463,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
+
+# 2026-12-31 (запись 3.8 «проблемы/нерешенные проблемы.md»; раунд 73, issue №3375): CLI --json — машиночитаемый отчёт (facts/problems; snake_case — конвенция У2); текстовый вывод по умолчанию и коды возврата (0/1) не менялись.

@@ -1427,6 +1427,10 @@ def main() -> int:
                     help="корень базы знаний (по умолчанию — родитель scripts/)")
     ap.add_argument("--fix", action="store_true",
                     help="применить безопасные автоисправления формата")
+    ap.add_argument("--json", action="store_true",
+                    help="машиночитаемый отчёт JSON в stdout (ключи "
+                         "snake_case — конвенция У2), без текстовой сводки "
+                         "(запись 3.8 «нерешенные проблемы», 2026-12-31)")
     args = ap.parse_args()
 
     root = pathlib.Path(args.root).resolve()
@@ -1434,11 +1438,23 @@ def main() -> int:
     for c in cards:
         c["_root"] = root
 
-    print(f"=== КАРТОЧКИ: {len(cards)} ===")
-    if not cards:
-        print("  Карточек базы знаний не найдено — проверять нечего.")
-        print("  (шаблоны проверяет validate_templates.py, списки — generate_lists.py --check)")
-        return 0
+    import json as _json  # noqa: PLC0415 — только CLI-режиму --json нужен
+    if args.json:
+        # машиночитаемый режим: весь stdout — один JSON-документ;
+        # код возврата и порог «0 ошибок» не меняются (запись 3.8)
+        if not cards:
+            print(_json.dumps({"root": str(root), "cards_total": 0,
+                               "errors_total": 0, "errors": [],
+                               "fixes_total": 0, "fixes": [],
+                               "fix_mode": bool(args.fix)},
+                              ensure_ascii=False, indent=1))
+            return 0
+    else:
+        print(f"=== КАРТОЧКИ: {len(cards)} ===")
+        if not cards:
+            print("  Карточек базы знаний не найдено — проверять нечего.")
+            print("  (шаблоны проверяет validate_templates.py, списки — generate_lists.py --check)")
+            return 0
 
     errors: list[str] = []
     fixes: list[str] = []
@@ -1451,7 +1467,14 @@ def main() -> int:
     # сквозные проверки (уникальность id, §12.7: предок существует)
     errors.extend(cross_check_errors(cards, root))
 
-    if fixes:
+    if args.json:
+        print(_json.dumps(
+            {"root": str(root), "cards_total": len(cards),
+             "errors_total": len(errors), "errors": errors,
+             "fixes_total": len(fixes), "fixes": fixes,
+             "fix_mode": bool(args.fix)},
+            ensure_ascii=False, indent=1))
+    elif fixes:
         print(f"=== {'АВТОИСПРАВЛЕНО' if args.fix else 'ИСПРАВИМО (запустите с --fix)'}: "
               f"{len(fixes)} ===")
         for f in fixes:
@@ -1459,10 +1482,11 @@ def main() -> int:
     else:
         print("=== ФОРМАТ: нареканий нет ===")
 
-    print(f"=== ОШИБКИ: {len(errors)} ===" if errors else "=== ОШИБКИ: 0 (все карточки "
-          "соответствуют шаблонам) ===")
-    for e in errors:
-        print(f"  ! {e}")
+    if not args.json:
+        print(f"=== ОШИБКИ: {len(errors)} ===" if errors else "=== ОШИБКИ: 0 (все карточки "
+              "соответствуют шаблонам) ===")
+        for e in errors:
+            print(f"  ! {e}")
 
     if errors:
         return 1
@@ -1480,3 +1504,5 @@ if __name__ == "__main__":
 # 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375) (волна С0): пересмотрен против правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)) — анализ: правки алгоритма — разделы 2.12 (маркер в причинах-долгах полей) и 1.5 (повторяющийся аудит фонда Б1): конвейеры карточек, структура шаблонов и обязательные поля не менялись (маркер — конвенция текста причин, не схема; аудит — скрипт сбора, не шаблон) — правки не требуются.
 
 # 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375) (волна С0): пересмотрен против правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)) — анализ: правка алгоритма — раздел 4.0 (описание С0 без разделов тела) и konstanty.py STADIYA_SOIZMENENY: конвейеры карточек, структура шаблонов и обязательные поля не менялись (перераспределение очередей между стадиями — логика master_cycle.py, не шаблоны и не карточки) — правки не требуются.
+
+# 2026-12-31 (запись 3.8 «проблемы/нерешенные проблемы.md»; раунд 73, issue №3375): CLI --json — машиночитаемый отчёт (cards_total/errors/fixes; snake_case — конвенция У2); текстовый вывод по умолчанию и коды возврата (0/1) не менялись.

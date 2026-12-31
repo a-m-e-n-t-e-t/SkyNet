@@ -471,6 +471,76 @@ def test_cli_sborshhiki_json():
         assert isinstance(d, dict) and d, f"{imja}: пустой дамп"
 
 
+def test_cli_validatory_json():
+    """Запись 3.8 «проблемы/нерешенные проблемы.md» (2026-12-31, раунд 73):
+    --json у валидаторов слоя 2 (check_cards, validate_templates,
+    audit_konsistentsii, status_perehody) и планировщика dependency_map —
+    машиночитаемый отчёт (латиница snake_case — конвенция У2); текстовый
+    вывод по умолчанию и коды возврата сохранены; неизвестный флаг —
+    exit 2 (argparse)."""
+    import json as _json
+    import subprocess as _sp
+
+    rj = _prog("check_cards.py", "--json")
+    assert rj.returncode == 0, f"check_cards --json упал: {rj.stderr[-300:]}"
+    d = _json.loads(rj.stdout)
+    assert d["cards_total"] > 0 and d["errors_total"] == 0
+    assert all(k.isascii() and (" " not in k) for k in d), \
+        "ключи отчёта — латиницей snake_case"
+
+    rj = _prog("validate_templates.py", "--json")
+    assert rj.returncode == 0, f"validate_templates --json упал: {rj.stderr[-300:]}"
+    d = _json.loads(rj.stdout)
+    assert d["errors_total"] == 0 and d["report_total"] > 0
+
+    rj = _prog("audit_konsistentsii.py", "--json")
+    assert rj.returncode == 0, f"audit_konsistentsii --json упал: {rj.stderr[-300:]}"
+    d = _json.loads(rj.stdout)
+    assert d["problems_total"] == 0
+    assert d["facts"] and d["facts"]["cards"] > 0
+
+    rj = _prog("status_perehody.py", "--json")
+    assert rj.returncode == 0 or rj.returncode == 1, \
+        f"status_perehody --json упал: {rj.stderr[-300:]}"
+    d = _json.loads(rj.stdout)
+    # нулевое значение НЕ утверждается: аудит диагностический, вне CI —
+    # на живой main есть исторические нелегальные переходы (долг данных)
+    assert d["fields"]
+    assert all(set(f) == {"zona", "pole", "tracked_files", "transitions",
+                          "legal", "violations_total", "violations"}
+               for f in d["fields"])
+    assert sum(f["violations_total"] for f in d["fields"]) == \
+        d["violations_total"]
+
+    melkii = _sp.run(
+        ["git", "-C", str(KOREN), "rev-parse", "--is-shallow-repository"],
+        capture_output=True, text=True, check=False
+    ).stdout.strip() == "true"   # PLW1510: возврат проверяется сравнением
+    if melkii:
+        # CI-джоба smoke работает в мелком клоне: dependency_map честно
+        # поднимает MelkiiKlon (записи 2.1/3.3) — контракт CLI: exit 2,
+        # человекочитаемая диагностика (JSON не печатается)
+        r = _prog("dependency_map.py", "--state", "--json")
+        assert r.returncode == 2 and "мелкий клон" in (r.stdout + r.stderr), \
+            "мелкий клон: ожидаем MelkiiKlon-диагностику exit 2"
+    else:
+        rj = _prog("dependency_map.py", "--state", "--json")
+        assert rj.returncode == 0, \
+            f"dependency_map --state --json упал: {rj.stderr[-300:]}"
+        d = _json.loads(rj.stdout)
+        assert d["mode"] == "state"
+        assert len(d["violations"]) == d["violations_total"]
+        assert all(set(v) == {"key", "title", "category", "importance",
+                              "files"} for v in d["violations"])
+
+    for imja in ("check_cards.py", "validate_templates.py",
+                 "audit_konsistentsii.py", "status_perehody.py",
+                 "dependency_map.py"):
+        rn = _prog(imja, "--net-takogo")
+        assert rn.returncode == 2, \
+            f"{imja}: неизвестный флаг должен давать exit 2"
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по
