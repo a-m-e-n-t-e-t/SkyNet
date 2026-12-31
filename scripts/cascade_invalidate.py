@@ -104,10 +104,12 @@ dependency_map.pokryto_protokolom_po_date (общий парсер реестр�
 Использование:
   python3 scripts/cascade_invalidate.py --report            # полный отчёт
   python3 scripts/cascade_invalidate.py --card <rel> [...]   # зависимые карточки
+  python3 scripts/cascade_invalidate.py --json             # очереди машинно (snake_case)
 """
 from __future__ import annotations
 
 import argparse
+import json as _json
 import pathlib
 import sys
 from collections import defaultdict
@@ -438,10 +440,32 @@ def zavisimye_kartochki(b: Baza, d: dict, rel: str) -> str:
     return "\n".join(ch)
 
 
+def json_dump(d: dict) -> str:
+    """Машиночитаемый снимок очередей каскада (CLI --json; записи 3.8/3.14
+    «проблемы/нерешенные проблемы.md», 2026-12-31). Ключи — латиница
+    snake_case (конвенция У2); строки карточек — repo-относительные пути.
+    Файлы не пишет: артефакты вне git создают воркфлоу, здесь только stdout
+    (диффы между прогонами — потребитель)."""
+    pary = [{"osnovanie": src, "zavisimyi": cel, "tip": tip}
+            for src, cel, tip in d["ustarshie"]]
+    top = [{"osnovanie": cel, "ustarevshih_par": n}
+           for cel, n in d["svodka"]["top_osnovaniy"]]
+    sv = {k: v for k, v in d["svodka"].items() if k != "top_osnovaniy"}
+    return _json.dumps({
+        "svodka": sv,
+        "top_osnovaniy": top,
+        "ustarevshie_pary": pary,
+        "odnostoronnie_alternativy": [{"ot": a, "to": b} for a, b in d["simmetriya"]],
+    }, ensure_ascii=False, indent=1)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--report", action="store_true",
                     help="полный отчёт каскадной перепроверки в stdout")
+    ap.add_argument("--json", action="store_true",
+                    help="очереди машинно (JSON, snake_case) в stdout; "
+                         "сводка без полного перечня покрытых протоколом")
     ap.add_argument("--card", nargs="+", metavar="REL",
                     help="зависимые карточки указанного основания "
                          "(repo-относительный путь, например "
@@ -464,7 +488,7 @@ def main() -> int:
         for rel in args.card:
             print(zavisimye_kartochki(b, d, rel))
         return 0
-    print(otchet(d))
+    print(json_dump(d) if args.json else otchet(d))
     return 0
 
 
@@ -481,3 +505,5 @@ if __name__ == "__main__":
 # 2026-12-20 (улучшение 3 «проблемы/реестр_улучшений.md» — симметрия рёбер графа АП12, закрыто; issue №3375): расширение за пределы R2/осиротевших (АП12 — анализ/2026-12-10_анализ_ии_улучшений.md): в sobrat_dannye добавлен расчёт односторонних альтернатив (A включает B в поле «альтернативы», B не включает A) — единственный семантически симметричный тип ребра (взаимные аналоги — директива полного подбора §3.1 этап 4; остальные 8 типов направлены по схеме «зависимый → основание» — симметрия обратного дала бы ложный шум: материал не обязан ссылаться на BOM); ключи: svodka.odnostoronnih_alternativ + simmetriya (список пар); otchet() — раздел «Симметрия рёбер»; соизменение R12 равными датами — export_grafa.py (секция реестра + маркер-сводка); воркфлоу не тронуты (потребители читают прежние ключи — ediny_treker/export_grafa совместимы).
 
 # 2026-12-30 (запись 2.6 «проблемы/нерешенные проблемы.md» — решение владельца: «оптимальным будет вариант а» — научить каскад уважать протоколы пересмотров; раунд 56, issue №3375): расширение записи 19 на каскад — пары «зависимый ← основание», покрытые протоколом реестра «проблемы/протоколы_пересмотров.md» со звеном «каскад» (якорь — rel основания, дата протокола ≥ метаданные.обновлено якоря — ось данных каскада, git-даты не привлекаются: daty_failov — полный git log ~50 с — 3.3/3.13), исключаются из очереди устаревших в отдельный список pokrytye_protokolom (svodka.pokrytyh_protokolom; top_osnovaniy — по непокрытым парам); otchet() — раздел «Пары, покрытые протоколами»; --card — статус «протокол» вместо «да». Механика покрытия — НОВЫЙ dependency_map.pokryto_protokolom_po_date (дата якоря напрямую; рефакторинг dependency_map: _naivno_utc/_pokryvaet/luchshiy_protokol — поведение pokryto_protokolom (git-ось R7/R11/R12) сохранено; смешанные naive/aware даты больше не падают TypeError). Соизменения тем же коммитом: алгоритмы/00_единый_алгоритм.md (раздел 5.2 — абзац о звене «каскад»), шапка реестра «проблемы/протоколы_пересмотров.md» (звено «каскад» + ось дат каскада), scripts/README.md (строка каскада), tests/test_smoke.py (test_pokryto_protokolom_po_date). Потребители прежних ключей (ediny_treker/master_cycle/export_grafa) совместимы — ключи добавлены, не переименованы.
+
+# 2026-12-31 (записи 3.8/3.14 «проблемы/нерешенные проблемы.md»; раунд 18, issue №3375): CLI --json — машиночитаемый снимок очередей каскада (svodka, top_osnovaniy, ustarevshie_pary, odnostoronnie_alternativy; ключи латиницей snake_case — конвенция У2; только stdout, файлов не пишет — артефакты создают воркфлоу). Функции сбора и отчёт --report не менялись; потребители (ediny_treker/master_cycle/export_grafa) читают sobrat_dannye — совместимы. Соизменения: scripts/README.md (строка CLI), tests/test_smoke.py (test_cli_cascade_invalidate_json).

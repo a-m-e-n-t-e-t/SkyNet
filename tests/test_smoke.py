@@ -434,6 +434,30 @@ def test_cli_master_cycle_argparse():
     assert rn.returncode == 2, "неизвестный флаг должен давать exit 2"
 
 
+def test_cli_cascade_invalidate_json():
+    """Записи 3.8/3.14 «проблемы/нерешенные проблемы.md» (2026-12-31):
+    cascade_invalidate.py --json — машиночитаемый снимок очередей
+    (латиница snake_case — конвенция У2); состав очереди согласован со
+    сводкой; неизвестный флаг — exit 2 (argparse)."""
+    import json as _json
+    rj = _prog("cascade_invalidate.py", "--json")
+    assert rj.returncode == 0, f"--json упал: {rj.stderr[-300:]}"
+    d = _json.loads(rj.stdout)
+    for k in ("svodka", "top_osnovaniy", "ustarevshie_pary",
+              "odnostoronnie_alternativy"):
+        assert k in d, f"нет ключа {k} в --json"
+    assert all(k.isascii() and (" " not in k) for k in d["svodka"]), \
+        "ключи сводки — латиницей snake_case"
+    pary = d["ustarevshie_pary"]
+    assert len(pary) == d["svodka"]["ustarevshih_par"]
+    assert all(set(p) == {"osnovanie", "zavisimyi", "tip"} for p in pary)
+    assert len(d["odnostoronnie_alternativy"]) == \
+        d["svodka"]["odnostoronnih_alternativ"]
+    assert sum(t["ustarevshih_par"] for t in d["top_osnovaniy"]) <= len(pary)
+    rn = _prog("cascade_invalidate.py", "--net-takogo")
+    assert rn.returncode == 2, "неизвестный флаг должен давать exit 2"
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по
