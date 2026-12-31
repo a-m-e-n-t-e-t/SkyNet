@@ -15,57 +15,12 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 7,
-  "pokrytyh_protokolom": 8770,
+  "ustarevshih_par": 0,
+  "pokrytyh_protokolom": 8777,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [
-  {
-   "osnovanie": "реальные данные/материалы/bainitic_rail_steel.md",
-   "ustarevshih_par": 6
-  },
-  {
-   "osnovanie": "реальные данные/материалы/niooh.md",
-   "ustarevshih_par": 1
-  }
- ],
- "ustarevshie_pary": [
-  {
-   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "id/stem"
-  },
-  {
-   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "материал"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/1313-13-9.md",
-   "zavisimyi": "реальные данные/материалы/niooh.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/hadfield_steel.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/steel_track.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md",
-   "zavisimyi": "реальные данные/материалы/bainitic_rail_steel.md",
-   "tip": "используемый материал"
-  }
- ],
+ "top_osnovaniy": [],
+ "ustarevshie_pary": [],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",

@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">7</data>
+    <data key="g4">0</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -64841,15 +64841,15 @@
     </edge>
     <edge id="e10891" source="реальные данные/изделия/r23m_kartech.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">id/stem</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10892" source="реальные данные/изделия/r23m_kartech.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10893" source="реальные данные/изделия/r23m_kartech.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e10894" source="реальные данные/изделия/r23m_kartech.md" target="реальные данные/материалы/hadfield_steel.md">
       <data key="e0">id/stem</data>
@@ -78461,7 +78461,7 @@
     </edge>
     <edge id="e14296" source="реальные данные/материалы/1313-13-9.md" target="реальные данные/материалы/niooh.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14297" source="реальные данные/материалы/1314-23-4.md" target="реальные данные/материалы/12055-23-1.md">
       <data key="e0">альтернатива</data>
@@ -83397,7 +83397,7 @@
     </edge>
     <edge id="e15530" source="реальные данные/материалы/hadfield_steel.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15531" source="реальные данные/материалы/hadfield_steel.md" target="реальные данные/материалы/steel_4140.md">
       <data key="e0">альтернатива</data>
@@ -86777,7 +86777,7 @@
     </edge>
     <edge id="e16375" source="реальные данные/материалы/steel_track.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16376" source="реальные данные/материалы/steel_track.md" target="реальные данные/материалы/cast_iron.md">
       <data key="e0">альтернатива</data>
@@ -101053,7 +101053,7 @@
     </edge>
     <edge id="e19944" source="результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md" target="реальные данные/материалы/bainitic_rail_steel.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e19945" source="результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md" target="реальные данные/материалы/hadfield_steel.md">
       <data key="e0">используемый материал</data>
