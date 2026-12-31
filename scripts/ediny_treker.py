@@ -18,6 +18,11 @@
 # тем же единым сканом — --out пишет root/export_grafa.PUT_GRAFA,
 # --check дополнен сверкой GraphML; REESTRY — (маркер, заголовок,
 # примечание); readme_papki — текст артефактов дополнен файлом графа;
+# запись 3.14 (2026-12-31, раунд 18): --out дополнительно пишет дампы очередей
+# аудитов результаты/_очереди/{kaskad,cheklist,gallyutsinatsii}.json
+# (машинный формат сверх GraphML; kaskad — snake_case; --check сверяет
+# детерминированные от карточек kaskad/cheklist; gallyutsinatsii — от
+# git-дат, вне сверки; коммитит воркфлоу шагом commit_if_changed);
 # воркфлоу ediny-treker.yml — соизменение R12 тем же коммитом
 # (path-фильтр + export_grafa.py, коммит ТРЁХ артефактов).
 # 2026-12-23 (слияние генераторов И ФАЙЛОВ реестров — запись «файлы в корне
@@ -112,6 +117,7 @@ file-dependencies.yml (dependency_map.py), НЕ этого трекера; по�
 from __future__ import annotations
 
 import argparse
+import json as _json
 import pathlib
 import re
 import subprocess
@@ -906,6 +912,36 @@ def razdel_reestra(root: pathlib.Path, marker: str) -> str | None:
     return "\n".join(stroki[start:end])
 
 
+PUT_OCHEREDI = pathlib.Path("результаты/_очереди")   # дампы очередей аудитов (запись 3.14)
+
+
+def ocheredi_dampa(root: pathlib.Path, b) -> dict[str, str]:
+    """Дампы очередей аудитов в JSON — запись 3.14 «проблемы/нерешенные
+    проблемы.md» (2026-12-31, раунд 18): каскад (kaskad.json — snake_case
+    снимок cascade_invalidate.json_dump), чеклист (cheklist.json — отчёт
+    proverit), галлюцинации (gallyutsinatsii.json — svodka + ochered
+    build_queue; ключи сборщиков кириллицей — доменные поля карточек).
+    Пишутся только шагом --out (воркфлоу коммитит артефакты); сессия их
+    не регенерирует. --check сверяет детерминированные от карточек
+    kaskad/cheklist; gallyutsinatsii зависит от git-дат (daty_failov) —
+    вне сверки, в мелком клоне не пишется (MelkiiKlon)."""
+    dumpi: dict[str, str] = {
+        "kaskad.json": kaskad.json_dump(kaskad.sobrat_dannye(b)),
+    }
+    try:
+        import cheklist_kartochek as chk  # noqa: PLC0415 — ленивый
+        dumpi["cheklist.json"] = _json.dumps(chk.proverit(root),
+                                             ensure_ascii=False, indent=1)
+        import proverka_gallyutsinatsiy as pg  # noqa: PLC0415 — ленивый
+        stats, ochered, _stroki = pg.build_queue()
+        dumpi["gallyutsinatsii.json"] = _json.dumps(
+            {"svodka": stats, "ochered": ochered},
+            ensure_ascii=False, indent=1)
+    except dm.MelkiiKlon:
+        pass  # мелкий клон: дамп галлюцинаций недостоверен — не пишется
+    return dumpi
+
+
 def main() -> int:
     """Точка входа: MelkiiKlon (мелкий клон без обхода) — человекочитаемая
     диагностика с инструкцией восстановления, без трейсбека (запись 2.1
@@ -980,6 +1016,10 @@ def _main() -> int:
     # уже собран — второй скан базы не нужен)
     graf_put = root / egraf.PUT_GRAFA
     graf_xml = egraf.graphml_xml(b, d_k)
+    # запись 3.14 (2026-12-31): дампы очередей аудитов — отдельные JSON
+    # рядом с GraphML (детерминированные от карточек kaskad/cheklist —
+    # сверяются --check; галлюцинации — от git-дат)
+    ocheredi = ocheredi_dampa(root, b)
 
     if args.check:
         ustarshie = []
@@ -995,6 +1035,12 @@ def _main() -> int:
             ustarshie.append(f"нет файла графа — {graf_put}")
         elif graf_put.read_text(encoding="utf-8") != graf_xml:
             ustarshie.append(f"граф GraphML устарел — {graf_put}")
+        for imja in ("kaskad.json", "cheklist.json"):
+            f = root / PUT_OCHEREDI / imja
+            if not f.is_file():
+                ustarshie.append(f"нет файла очереди — {f}")
+            elif f.read_text(encoding="utf-8").rstrip("\n") != ocheredi[imja]:
+                ustarshie.append(f"очередь устарела — {f}")
         if ustarshie:
             print("ПРОВЕРКА: единый трекер не актуален — "
                   + "; ".join(ustarshie)
@@ -1014,6 +1060,10 @@ def _main() -> int:
     put.write_text(polnyi, encoding="utf-8", newline="\n")
     put_readme.write_text(readme, encoding="utf-8", newline="\n")
     egraf.zapisy_graphml(b, d_k, graf_put)
+    kat = root / PUT_OCHEREDI
+    kat.mkdir(parents=True, exist_ok=True)
+    for imja, tekst in ocheredi.items():
+        (kat / imja).write_text(tekst + "\n", encoding="utf-8", newline="\n")
     print(f"Единый трекер: {put} — {len(polnyi)} символов; разделов "
           f"по стадиям ({len(tela)}), стадий {len(d_cikl['стадии'])}; "
           f"следующий шаг: {s['_следующий_шаг']}; осиротевших "
@@ -1033,3 +1083,5 @@ if __name__ == "__main__":
 # 2026-12-17 — волна соизменений С0 (замыкание после партий 1–2, issue №3375) (волна С0): пересмотрен против правок партии (унификация долгов поиска (запись 1: единый маркер «долг поиска» — NET_DANNYH_RE ловит маркер) и повторяющийся аудит упоминаний стандартов без карточек (запись 9: _upomyanutye_standarty — Трекер 3 §6, заглушки по п. 5.1)) — анализ: правки алгоритма — разделы 2.12 (маркер в причинах-долгах полей) и 1.5 (повторяющийся аудит фонда Б1): конвейеры карточек, структура шаблонов и обязательные поля не менялись (маркер — конвенция текста причин, не схема; аудит — скрипт сбора, не шаблон) — правки не требуются.
 
 # 2026-12-17 — волна соизменений С0 (замыкание после партии 3, issue №3375) (волна С0): пересмотрен против правок партии (разгрузка С0 от Трекера 7 §4 — разделы тела материалов возвращены в Б2 (запись 23: текстовый долг — контентная работа, не соизменение; С0 — только звенья линии следования и дрейф полей/версий)) — анализ: правка алгоритма — раздел 4.0 (описание С0 без разделов тела) и konstanty.py STADIYA_SOIZMENENY: конвейеры карточек, структура шаблонов и обязательные поля не менялись (перераспределение очередей между стадиями — логика master_cycle.py, не шаблоны и не карточки) — правки не требуются.
+
+# 2026-12-31 (запись 3.14 «проблемы/нерешенные проблемы.md»; раунд 18, issue №3375): --out пишет дампы очередей аудитов результаты/_очереди/{kaskad,cheklist,gallyutsinatsii}.json (машинный формат сверх GraphML); --check сверяет kaskad/cheklist (детерминированы от карточек), gallyutsinatsii — от git-дат (daty_failov), в мелком клоне не пишется (MelkiiKlon пойман). Соизменения тем же коммитом: ediny-treker.yml (список артефактов коммита 3→6, комментарии), scripts/README.md (строка генератора), запись 3.14, протоколы (звено2/R12).
