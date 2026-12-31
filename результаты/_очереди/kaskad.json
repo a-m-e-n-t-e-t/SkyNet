@@ -15,12 +15,87 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
+  "ustarevshih_par": 13,
   "pokrytyh_protokolom": 8763,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/39nicrmo3.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/18nicrmo5.md",
+   "ustarevshih_par": 6
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_6061-t6.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/aquamet_17_22.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/duplex_stal_2205.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/duplex_stal_2205.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ss_aisi_304.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stal_st3.md",
+   "zavisimyi": "реальные данные/материалы/18nicrmo5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stal_st3.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
