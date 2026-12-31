@@ -592,6 +592,9 @@ SKRIPTY_SHABLONOV = {
     "scripts/treker6_svezhost.py": (
         tuple(TEMPLATY_ZONY),
         "Трекер 6 — свежесть взаимосвязей по датам файлов: линия следования R7/R11/R12 и enum-синхронизация §6 — ENUM_SOOTVETSTVIYA/enum_iz_shablona/build_6 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 15; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера — через модуль-геттер `it.` в момент вызова; сбор — scripts/dependency_map.py — даты файлов (daty_istorii.py), протоколы (protokoly_peresmotra.py), карты (pravila_sozmenenij.py), scripts/check_cards.py — enum-константы §6; константы — scripts/konstanty.py)"),
+    "scripts/treker9_ii_uluchsheniya.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 9 — ИИ-улучшения изделий: подбор альтернатив — build_9 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 16; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера и режим REZHIM_FAYLA — через модуль-геттер `it.` в момент вызова; сбор — scripts/ai_improvements.py — sobrat_dannye/reestr_md; константы — scripts/konstanty.py)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
@@ -606,7 +609,8 @@ SKRIPTY_SHABLONOV = {
         "Трекер 3 — ре-экспорт из scripts/treker3_visyachie_ssyilki.py "
         "2027-01-01 (шестой ре-экспорт); Трекер 6 — ре-экспорт из "
         "scripts/treker6_svezhost.py 2027-01-01 (седьмой ре-экспорт); "
-        "скан базы — "
+        "Трекер 9 — ре-экспорт из scripts/treker9_ii_uluchsheniya.py "
+        "2027-01-01 (восьмой ре-экспорт); скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
