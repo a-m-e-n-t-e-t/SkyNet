@@ -171,8 +171,6 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 
-import yaml
-
 # sync_materials.py — единственный источник псевдонимов материалов (ALIASES)
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import sync_materials as sm  # noqa: E402
