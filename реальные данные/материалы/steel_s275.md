@@ -78,7 +78,7 @@ cas: null   # не заполняется по причине: S275 — марк
     url: 'https://mercura.ai/tools/materials/s275jr; https://gvsteels.com/resources/cross-reference/structural-steel-grades; https://www.emerald.com/books/edited-volume/17544/chapter/95774395/Chapter-45-Structural-steel'
     проверено: '2026-12-19'
   создано: '2026-12-19'
-  обновлено: '2026-12-19'
+  обновлено: '2026-12-31'
 ---
 
 # S275JR — европейская нелегированная конструкционная сталь (EN 10025-2)
