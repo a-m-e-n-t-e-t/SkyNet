@@ -577,3 +577,25 @@ def test_pokryto_protokolom_po_date(tmp_path):
             "2026-12-30") != ""
     finally:
         sys.path.remove(put_skriptov)
+
+
+def test_letopis_shapok_vorkflou():
+    """Ревизия автоматики §8 правил коммитов (партия 2026-12-31, issue
+    №3375): датированные R12-записи пересмотров — в
+    .github/workflows/CHANGELOG.md, в шапке воркфлоу — ≤3 (прецедент —
+    test_letopis_shapok_shablonov, партия 3.7). Шапка — блок
+    комментариев до первой содержательной строки; полная история —
+    git log файла воркфлоу."""
+    import re
+    koren = pathlib.Path(__file__).resolve().parent.parent
+    re_r12 = re.compile(r"^# R12 \(")
+    naideno = []
+    for p in sorted((koren / ".github" / "workflows").glob("*.yml")):
+        stroki = p.read_text(encoding="utf-8").split("\n")
+        let = [s for s in stroki if re_r12.match(s)]
+        if len(let) > 3:
+            naideno.append(f"{p.name}: {len(let)}")
+    assert not naideno, (
+        "летописные R12-записи в воркфлоу (перенести в "
+        ".github/workflows/CHANGELOG.md — во всём файле порог ≤3): "
+        + ", ".join(naideno))
