@@ -580,6 +580,9 @@ SKRIPTY_SHABLONOV = {
         "CHASTI_TREKEROV; режим рендера трекера — через модуль-геттер `it.` "
         "в момент вызова; сбор — scripts/razbor_kartochek.py, зоны — "
         "scripts/konstanty.py)"),
+    "scripts/treker10_realizacii.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 10 — реализации моделей: проценты выполнения — build_10/telo_10_s2/s3/s6/TELA_CHASTEY_10 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 12; потребители — ре-экспорт в issue_trackers.py, реестры TRACKERY/TELA_CHASTEY_10, ediny_treker.py — tela_razdelov; режим рендера трекера — через модуль-геттер `it.` в момент вызова; сбор — scripts/realizations.py (кэш F26), константы — scripts/konstanty.py)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
@@ -588,7 +591,8 @@ SKRIPTY_SHABLONOV = {
         "ре-экспорт из scripts/razbor_kartochek.py 2026-12-31; группа "
         "Трекера 7 — ре-экспорт из scripts/treker7_sootvetstvie.py "
         "2026-12-31; build_1 (Трекер 1) — ре-экспорт из "
-        "scripts/treker1_materialy.py 2026-12-31; скан базы — "
+        "scripts/treker1_materialy.py 2026-12-31; Трекер 10 — ре-экспорт "
+        "из scripts/treker10_realizacii.py 2027-01-01; скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
