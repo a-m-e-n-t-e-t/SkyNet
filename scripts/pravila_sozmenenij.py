@@ -589,6 +589,9 @@ SKRIPTY_SHABLONOV = {
     "scripts/treker3_visyachie_ssyilki.py": (
         tuple(TEMPLATY_ZONY),
         "Трекер 3 — висячие ссылки: материалы/технологии/группы/модели, битые md-ссылки, упомянутые стандарты — build_3 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 14; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера — через модуль-геттер `it.` в момент вызова; сбор — scripts/baza.py (ссылки и стемы), scripts/fond_bazy.py — упомянутые стандарты (запись 9, ре-экспорт diapazony_standarty.py), scripts/sync_materials.py — стемы технологий; константы — scripts/konstanty.py)"),
+    "scripts/treker6_svezhost.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 6 — свежесть взаимосвязей по датам файлов: линия следования R7/R11/R12 и enum-синхронизация §6 — ENUM_SOOTVETSTVIYA/enum_iz_shablona/build_6 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 15; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера — через модуль-геттер `it.` в момент вызова; сбор — scripts/dependency_map.py — даты файлов (daty_istorii.py), протоколы (protokoly_peresmotra.py), карты (pravila_sozmenenij.py), scripts/check_cards.py — enum-константы §6; константы — scripts/konstanty.py)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
@@ -601,7 +604,9 @@ SKRIPTY_SHABLONOV = {
         "из scripts/treker10_realizacii.py 2027-01-01; Трекер 2 — "
         "ре-экспорт из scripts/treker2_dekompoziciya.py 2027-01-01; "
         "Трекер 3 — ре-экспорт из scripts/treker3_visyachie_ssyilki.py "
-        "2027-01-01 (шестой ре-экспорт); скан базы — "
+        "2027-01-01 (шестой ре-экспорт); Трекер 6 — ре-экспорт из "
+        "scripts/treker6_svezhost.py 2027-01-01 (седьмой ре-экспорт); "
+        "скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
