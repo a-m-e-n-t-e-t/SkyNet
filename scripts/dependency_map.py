@@ -631,12 +631,23 @@ SKRIPTY_SHABLONOV = {
         "«нерешенных проблем»; потребители — ре-экспорт в issue_trackers.py, "
         "вызовы master_cycle.py; контракт: маркеры «# →» обязательности, "
         "разделы «##», метаданные.версия_схема)"),
+    "scripts/treker7_sootvetstvie.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 7 — соответствие карточек шаблонам зон: _dannye_7/"
+        "_chasti_7_*/build_7/telo_7_dreif/telo_7_tela (вынесен из "
+        "issue_trackers.py 2026-12-31, запись 3.9 «нерешенных проблем», шаг 2; "
+        "потребители — ре-экспорт в issue_trackers.py, реестры TRACKERY/"
+        "CHASTI_TREKEROV; режим рендера трекера — через модуль-геттер `it.` "
+        "в момент вызова; сбор — scripts/razbor_kartochek.py, зоны — "
+        "scripts/konstanty.py)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
         "по стадиям, бывшие трекеры 0–12 (библиотека "
         "build-функций для ediny_treker.py; блок разбора карточек — "
-        "ре-экспорт из scripts/razbor_kartochek.py 2026-12-31; скан базы — "
+        "ре-экспорт из scripts/razbor_kartochek.py 2026-12-31; группа "
+        "Трекера 7 — ре-экспорт из scripts/treker7_sootvetstvie.py "
+        "2026-12-31; скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
