@@ -623,11 +623,20 @@ SKRIPTY_SHABLONOV = {
         "импортируются (realizations.py, check_requirements.py, "
         "ai_improvements.py); конвейер — единый алгоритм, разделы 1 и 4; "
         "тот же сбор — Трекер 12 (issue_trackers.py)"),
+    "scripts/razbor_kartochek.py": (
+        tuple(TEMPLATY_ZONY),
+        "разбор карточек против шаблона зоны — RE_OBYAZATELNO_USLOVNO, "
+        "razbor_shablona/razdely_tela/_ssylki_bom/net_razdely_kartochki/"
+        "diff_kartochki (вынесен из issue_trackers.py 2026-12-31, запись 3.9 "
+        "«нерешенных проблем»; потребители — ре-экспорт в issue_trackers.py, "
+        "вызовы master_cycle.py; контракт: маркеры «# →» обязательности, "
+        "разделы «##», метаданные.версия_схема)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
         "по стадиям, бывшие трекеры 0–12 (библиотека "
-        "build-функций для ediny_treker.py; скан базы — "
+        "build-функций для ediny_treker.py; блок разбора карточек — "
+        "ре-экспорт из scripts/razbor_kartochek.py 2026-12-31; скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
