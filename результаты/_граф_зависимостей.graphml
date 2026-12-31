@@ -7283,12 +7283,12 @@
     <node id="реальные данные/материалы/09g2.md">
       <data key="n0">material_09g2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-17</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/09g2s.md">
       <data key="n0">material_09g2s</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-30</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/10028-17-8.md">
       <data key="n0">material_10028-17-8</data>
@@ -8223,12 +8223,12 @@
     <node id="реальные данные/материалы/bs4360_50c.md">
       <data key="n0">material_bs4360_50c</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/bs4360_50d.md">
       <data key="n0">material_bs4360_50d</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/bscco.md">
       <data key="n0">material_bscco</data>
@@ -8408,12 +8408,12 @@
     <node id="реальные данные/материалы/e250.md">
       <data key="n0">material_e250</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/e350.md">
       <data key="n0">material_e350</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/e450.md">
       <data key="n0">material_e450</data>
@@ -9183,12 +9183,12 @@
     <node id="реальные данные/материалы/q345b.md">
       <data key="n0">material_q345b</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/q355b.md">
       <data key="n0">material_q355b</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/rezina.md">
       <data key="n0">material_rezina</data>
@@ -9363,12 +9363,12 @@
     <node id="реальные данные/материалы/ss400.md">
       <data key="n0">material_ss400</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/ss490.md">
       <data key="n0">material_ss490</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/ss_316l.md">
       <data key="n0">material_ss_316l</data>
@@ -9383,7 +9383,7 @@
     <node id="реальные данные/материалы/st52-3.md">
       <data key="n0">material_st52-3</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/stainless_steel_440c.md">
       <data key="n0">material_stainless_steel_440c</data>
@@ -9398,17 +9398,17 @@
     <node id="реальные данные/материалы/steel_1045.md">
       <data key="n0">material_steel_1045</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_1050.md">
       <data key="n0">material_steel_1050</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-18</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_1060.md">
       <data key="n0">material_steel_1060</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-18</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_154cm.md">
       <data key="n0">material_steel_154cm</data>
@@ -9428,7 +9428,7 @@
     <node id="реальные данные/материалы/steel_4140.md">
       <data key="n0">material_steel_4140</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_4150.md">
       <data key="n0">material_steel_4150</data>
@@ -9438,7 +9438,7 @@
     <node id="реальные данные/материалы/steel_4340.md">
       <data key="n0">material_steel_4340</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_6_5si.md">
       <data key="n0">material_steel_6_5si</data>
@@ -9453,12 +9453,12 @@
     <node id="реальные данные/материалы/steel_s275.md">
       <data key="n0">material_steel_s275</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_s355.md">
       <data key="n0">material_steel_s355</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2026-12-31</data>
     </node>
     <node id="реальные данные/материалы/steel_track.md">
       <data key="n0">material_steel_track</data>
