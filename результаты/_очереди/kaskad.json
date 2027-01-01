@@ -1,7 +1,7 @@
 {
  "svodka": {
   "kartochek": 4374,
-  "s_datami": 3055,
+  "s_datami": 3061,
   "reber_vsego": 30249,
   "reber_po_tipam": {
    "id/stem": 7693,
@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1712,
-  "pokrytyh_protokolom": 7460,
+  "ustarevshih_par": 1724,
+  "pokrytyh_protokolom": 7459,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -169,10 +169,6 @@
    "ustarevshih_par": 7
   },
   {
-   "osnovanie": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
-   "ustarevshih_par": 7
-  },
-  {
    "osnovanie": "реальные данные/материалы/kollagen.md",
    "ustarevshih_par": 6
   },
@@ -189,7 +185,19 @@
    "ustarevshih_par": 6
   },
   {
+   "osnovanie": "реальные данные/материалы/gallinstan.md",
+   "ustarevshih_par": 6
+  },
+  {
    "osnovanie": "реальные данные/материалы/bi-sb.md",
+   "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ti-6242.md",
    "ustarevshih_par": 6
   },
   {
@@ -285,6 +293,10 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/ti-5553.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/plastic_qfp.md",
    "ustarevshih_par": 3
   },
@@ -310,10 +322,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/bnt.md",
-   "ustarevshih_par": 3
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-55-3.md",
    "ustarevshih_par": 3
   },
   {
@@ -369,10 +377,6 @@
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/termodprokladka.md",
-   "ustarevshih_par": 2
-  },
-  {
    "osnovanie": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
    "ustarevshih_par": 2
   },
@@ -382,6 +386,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/cuag0_1.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-55-3.md",
    "ustarevshih_par": 2
   },
   {
@@ -410,14 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/p_vdf-trfe.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/silica_aerogel_blanket.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/grafenovyi_kompozit.md",
    "ustarevshih_par": 1
   }
  ],
@@ -2638,6 +2638,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/7440-32-6.md",
+   "zavisimyi": "реальные данные/материалы/ti-5553.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-32-6.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/7440-50-8.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "альтернатива"
@@ -2973,11 +2983,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/gallinstan.md",
-   "zavisimyi": "реальные данные/материалы/7440-55-3.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/grafen.md",
    "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
    "tip": "альтернатива"
@@ -3070,6 +3075,11 @@
   {
    "osnovanie": "реальные данные/материалы/nitinol.md",
    "zavisimyi": "реальные данные/материалы/cu_al_mn.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nitinol.md",
+   "zavisimyi": "реальные данные/материалы/ti-nb.md",
    "tip": "альтернатива"
   },
   {
@@ -3243,24 +3253,29 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
-   "zavisimyi": "реальные данные/материалы/termodprokladka.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
-   "zavisimyi": "реальные данные/материалы/termodprokladka.md",
+   "osnovanie": "реальные данные/материалы/ti-6al-4v.md",
+   "zavisimyi": "реальные данные/материалы/ti-5553.md",
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
-   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
-   "tip": "md-ссылка"
+   "osnovanie": "реальные данные/материалы/ti-6al-4v.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
+   "tip": "альтернатива"
   },
   {
    "osnovanie": "реальные данные/материалы/zns.md",
    "zavisimyi": "реальные данные/материалы/caf2.md",
    "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 4919.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 4975.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
+   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/стандарты/AMS 5528.md",
@@ -3285,6 +3300,11 @@
   {
    "osnovanie": "реальные данные/стандарты/AMS 6491.md",
    "zavisimyi": "реальные данные/материалы/m50.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 7026.md",
+   "zavisimyi": "реальные данные/материалы/ti-5553.md",
    "tip": "md-ссылка"
   },
   {
@@ -3475,6 +3495,11 @@
   {
    "osnovanie": "реальные данные/стандарты/EN 573-1.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/GE C50TF22.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
    "tip": "md-ссылка"
   },
   {
@@ -3693,6 +3718,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/MIL-T-9047.md",
+   "zavisimyi": "реальные данные/материалы/ti-6242.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/MIL-W-22759.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "md-ссылка"
@@ -3705,6 +3735,11 @@
   {
    "osnovanie": "реальные данные/стандарты/Resonac CEL leadframe EMC.md",
    "zavisimyi": "реальные данные/материалы/plastic_qfp.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/RoHS.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
    "tip": "md-ссылка"
   },
   {
@@ -6708,6 +6743,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1000/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/доработанная ии реализация/часть_t1000_миметический_полисплав/_index.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -6770,6 +6815,16 @@
   {
    "osnovanie": "результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/ni-ysz.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/доработанная ии реализация/часть_t1001_миметический_полисплав/_index.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
    "tip": "используемый материал"
   },
   {
@@ -8830,6 +8885,11 @@
   {
    "osnovanie": "результаты/модели/t_x/доработанная ии реализация/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/доработанная ии реализация/часть_t_x_нанотех_инъектор/_index.md",
+   "zavisimyi": "реальные данные/материалы/gallinstan.md",
    "tip": "используемый материал"
   },
   {
