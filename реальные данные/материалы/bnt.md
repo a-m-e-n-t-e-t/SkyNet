@@ -45,6 +45,7 @@ cas: null                        # не заполняется по причин
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: изолятор — проводимость зависит от рабочей точки (поля/температуры) — долг поиска'
     магнитная_проницаемость: 1.0   # оксидная керамика без магнитных ионов (Bi³⁺/Na⁺/Ti⁴⁺ — замкнутые оболочки) — диамагнетик класса µr ≈ 1 (прецедент полистирола)
+    диэлектрическая_проницаемость: 6000   # наихудшее (макс) диапазона 2500–6000 @RT — сегнетоэлектрическая пьезокерамика, сильная частотная дисперсия ниже 1 МГц (PatSnap Eureka — Bismuth Sodium Titanate: Comprehensive Analysis) — правило наихудших значений 2026-12-20
   прочее:
     пористость_pct: 'не заполняется по причине: пористость задаётся технологией спекания'
   химическая_стойкость:
@@ -93,7 +94,7 @@ cas: null                        # не заполняется по причин
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5458809; https://eureka.patsnap.com/materials/bismuth-sodium-titanate'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 187 МПа (Takahashi 2017) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — наихудшее (макс) 6000 из 2500–6000 @RT (PatSnap) (issue №3375)
 ---
 
 # Титанат висмута-натрия (BNT, Bi0.5Na0.5TiO3)
@@ -134,6 +135,8 @@ PZT (карточка 12626-81-2 — эталон с свинцом), PVDF (ка
 - Patsnap Eureka — Bismuth Sodium Titanate: Comprehensive Analysis (d33 ≈ 73 пКл/Н у чистой композиции): https://eureka.patsnap.com/materials/bismuth-sodium-titanate (проверено 2026-12-16)
 - Reséndiz-Trejo 2025, Ceramics International — Dielectric and piezoelectric enhancement in lead-free Bi0.5Na0.5TiO3: https://www.sciencedirect.com/science/article/abs/pii/S027288422504684X (проверено 2026-12-16)
 - FabDigit Materials — BNT: Properties, Condition & Uses (плотность 5,85 г/см³, модуль упругости 110 ГПа при 16 Msi, спекание без давления): https://www.fabdigit.com/materials/ceramic-bnt/bnt (проверено 2026-12-27 — сниппет)
+- PatSnap Eureka — Bismuth Sodium Titanate: Comprehensive Analysis (εr чистой BNT 2500–6000 @RT, сильная частотная дисперсия ниже 1 МГц; tan δ 0.02–0.08 @1 кГц — доменное демпфирование и пространственный заряд): https://eureka.patsnap.com/materials/bismuth-sodium-titanate (проверено 2027-01-01 — сниппет поиска)
+- PatSnap Eureka — Bismuth Sodium Titanate: Comprehensive Analysis (εr чистой BNT 2500–6000 @RT, сильная частотная дисперсия ниже 1 МГц; tan δ 0.02–0.08 @1 кГц — доменное демпфирование и пространственный заряд): https://eureka.patsnap.com/materials/bismuth-sodium-titanate (проверено 2027-01-01 — сниппет поиска)
 - Takahashi et al. 2017 (J. Asian Ceram. Soc. 5, DOI 10.1016/j.jascer.2017.03.002) — Mechanical bending strength of (Bi0.5Na0.5)TiO3-based lead-free piezoelectric ceramics (трёхточечный изгиб JIS 12.0×4.0×1.0 мм: чистый BNT 1100 °C 2/12/24 ч — 217/195/187 МПа; HP-BNT 245; BNT-Nb0.5 222; BNT-Mn0.5 188) (детали — поле предел_прочности_на_изгиб_МПа): https://www.tandfonline.com/doi/full/10.1016/j.jascer.2017.03.002 (проверено 2027-01-01 — сниппет поиска)
 
 ## Чек-лист заполнения

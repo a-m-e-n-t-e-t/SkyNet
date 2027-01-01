@@ -36,6 +36,7 @@ cas: null   # LLZO-гранат; у допированных форм свои �
   электрические_магнитные:
     электропроводность_S_м: 0.05   # суммарная ионная (Li⁺) 5×10⁻⁴ См/см при 33 °C (encyclopedia MDPI); электронная — на порядки ниже
     магнитная_проницаемость: 'не заполняется по причине: диамагнитная оксидная керамика (µr ≈ 1)'
+    диэлектрическая_проницаемость: 60   # наихудшее (макс) диапазона 40–60 — допированные кубические LLZO (Yang T. 2017 ACS Appl. Mater. Interfaces) — правило наихудших значений 2026-12-20
   прочее:
     пористость_pct: 6   # отн. плотность 94.25 % после многоступенчатого спекания (PMC 2020); спечённая 90–94 % → пористость 6–10 %
   химическая_стойкость:
@@ -112,7 +113,7 @@ cas: null   # LLZO-гранат; у допированных форм свои �
     url: 'https://public.websites.umich.edu/~djsiege/Energy_Storage_Lab/Publications_files/CM_LLZO.pdf + https://digitalcommons.mtu.edu/michigantech-p/7796'
     проверено: '2026-12-02'
   создано: '2026-11-03'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — наихудшее (макс) 60 из 40–60 (Yang 2017) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # li7la3zr2o12
@@ -170,6 +171,7 @@ Li₇La₃Zr₂O₁₂ (LLZO) — гранатовая литий-проводя
 - J. Sastre et al., «Lithium Garnet Li₇La₃Zr₂O₁₂ Electrolyte for All-Solid-State Batteries», Adv. Mater. Interfaces 2020 — σ 0.1–1 мС/см: <https://advanced.onlinelibrary.wiley.com/doi/10.1002/admi.202000425> (проверено 2026-11-06)
 - E.J. Cheng et al., «Li-stuffed garnet solid electrolytes: Current status» 2025 — кубический LLZO до 10⁻³ См/см при КТ: <https://www.sciencedirect.com/science/article/pii/S2405829724007979> (проверено 2026-11-06)
 - A. Lisa, «Systematic Study of Ta-doped LLZO Synthesis», Ohio State 2023 — ρ_теор Ta-LLZO 5.5 г/см³, пеллеты 5.7 ± 0.4 г/см³: <https://kb.osu.edu/bitstreams/f2fad28b-cc53-4f86-b103-7c036bac48e1/download> (проверено 2026-11-06)
+- Yang T. et al. 2017, ACS Appl. Mater. Interfaces — Composite Polymer Electrolytes with Li7La3Zr2O12 (εr допированных c-LLZO в литературе 40–60): https://pubs.acs.org/doi/abs/10.1021/acsami.7b03806 (проверено 2027-01-01 — сниппет поиска)
 - L. Lin et al., «Ultrafast Sintering and Dopant Effects in Garnet LLZO», OSTI 2025 — спекание >1200 °C для плотности >90%: <https://www.osti.gov/servlets/purl/3014631> (проверено 2026-11-06)
 - J. Qu et al. 2025 — спекание >1200 °C, относительная плотность 94.19%: <https://pmc.ncbi.nlm.nih.gov/articles/PMC12073242> (проверено 2026-11-06)
 - «Li₇La₃Zr₂O₁₂ (LLZO): An Overview», Encyclopedia MDPI — 5×10⁻⁴ См/см при 33 °C, Ea 0.32 эВ: <https://encyclopedia.pub/entry/12681> (проверено 2026-11-06)

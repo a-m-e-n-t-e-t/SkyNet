@@ -37,6 +37,7 @@ cas: null   # нанопористая аморфная форма SiO₂ (аэ�
     электрические_магнитные:
       электропроводность_S_м: 'не заполняется по причине: диэлектрик (аморфный SiO₂); удельная проводимость не нормируется — изолятор'
       магнитная_проницаемость: 'не заполняется по причине: диамагнетик, слабо'
+      диэлектрическая_проницаемость: 2.5   # наихудшее (макс) диапазона по плотности/пористости 1.03–2.5: ε < 1.03 при пористости >99 % (Hrubesh 1993 J Mater Res); 1.28–2.5 по плотности (PatSnap Silica Aerogel Low Dielectric); SiO₂ 4 / воздух 1 — смесь по пористости (Kim 2021 Ceram. Int.) — правило наихудших значений 2026-12-20
     прочее:
       пористость_pct: 95   # наихудшее (минимум) диапазона 90–99,8 % (Wikipedia Aerogel) — правило наихудших значений 2026-12-20
     химическая_стойкость:
@@ -70,7 +71,7 @@ cas: null   # нанопористая аморфная форма SiO₂ (аэ�
     url: https://en.wikipedia.org/wiki/Aerogel
     дата: 2026-12-22
   создано: 2026-12-22
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — физика нанопористого каркаса (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — наихудшее (макс) диапазона 1.03–2.5 (issue №3375)
 ---
 
 # aerogel (кремнезёмный аэрогель)
@@ -131,3 +132,9 @@ cas: null   # нанопористая аморфная форма SiO₂ (аэ�
 - Wikipedia — Aerogel (λ форм, пористость, t плавления SiO₂, записи плотностей): https://en.wikipedia.org/wiki/Aerogel
 - Neugebauer 2013, «Thermal Properties of Granular Silica Aerogel» (150 кг/м³ ↔ 13 мВт/м·К): поиск сессии 2026-12-22
 - Alibaba — High Purity Silica Aerogel Powder/Granules ($45–75/кг): поиск сессии 2026-12-22
+- Hrubesh L.W. et al. 1993, J. Mater. Res. — Dielectric properties of aerogels (ε < 1.03 при пористости >99 % — рекордно низкие; диапазон по плотности 0.01–0.6 г/см³): https://ui.adsabs.harvard.edu/abs/1993JMatR...8.1736H/abstract (проверено 2027-01-01 — сниппет поиска)
+- PatSnap Eureka — Silica Aerogel Low Dielectric Materials (εr 1.28–2.5 в зависимости от плотности): https://eureka.patsnap.com/materials/silica-aerogel-low-dielectric (проверено 2027-01-01 — сниппет поиска)
+- Kim Y.J. et al. 2021, Ceramics International — Structural Analysis of silica aerogels for the interlayer (SiO₂ 4 / воздух 1 — смесь по пористости): https://www.sciencedirect.com/science/article/pii/S0272884221021866 (проверено 2027-01-01 — сниппет поиска)
+- Hrubesh L.W. et al. 1993, J. Mater. Res. — Dielectric properties of aerogels (ε < 1.03 при пористости >99 % — рекордно низкие; диапазон по плотности 0.01–0.6 г/см³): https://ui.adsabs.harvard.edu/abs/1993JMatR...8.1736H/abstract (проверено 2027-01-01 — сниппет поиска)
+- PatSnap Eureka — Silica Aerogel Low Dielectric Materials (εr 1.28–2.5 в зависимости от плотности): https://eureka.patsnap.com/materials/silica-aerogel-low-dielectric (проверено 2027-01-01 — сниппет поиска)
+- Kim Y.J. et al. 2021, Ceramics International — Structural Analysis of silica aerogels for the interlayer (SiO₂ 4 / воздух 1 — смесь по пористости): https://www.sciencedirect.com/science/article/pii/S0272884221021866 (проверено 2027-01-01 — сниппет поиска)

@@ -36,6 +36,7 @@ cas: null   # стеклокерамика BCAS (смесь) — единого 
   электрические_магнитные:
     электропроводность_S_м: 2.5e-05   # BCABS+0.4ZrO2: ρ 4 МОм·см (применения_структур карточки) = 2.5e-5 См/м
     магнитная_проницаемость: 1.0   # оксидное стекло (Ba/Ca/Al/Si-оксиды) — диамагнетик (μr ≈ 1)
+    диэлектрическая_проницаемость: 6.63   # наихудшее (макс) диапазона 5.9 ≤ εr ≤ 6.63 BCAS стеклокерамик — герметики крупноразмерных планарных IT-SOFC (Luo 2015 Ceramics International) — правило наихудших значений 2026-12-20
   прочее:
     пористость_pct: 'не заполняется по причине: герметик — плотное стекло (пористость = утечка; закрыта назначением)'
   химическая_стойкость:
@@ -107,7 +108,7 @@ cas: null   # стеклокерамика BCAS (смесь) — единого 
     url: 'https://www.osti.gov/biblio/943397'
     проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — наихудшее (макс) 6.63 из 5.9–6.63 (Luo 2015) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # glass_ceramic_bcas
@@ -173,6 +174,7 @@ cas: null   # стеклокерамика BCAS (смесь) — единого 
 - [RG (2017): SOFC glass-ceramic sealants BaO/SrO-MgO-B2O3-SiO2 (изгибная 84±14 МПа для Ba-Ca-Al-B-SiO)](https://www.researchgate.net/publication/316470062_Mechanical_properties_of_solid_oxide_fuel_cell_glass-ceramic_sealants_in_the_system_BaOSrO-MgO-B_2_O_3_-SiO_2) (обращение 2026-12-03)
 - [Sciopen (2023): BCBAS уплотнительные стёкла (HV 677 кгс/мм², прочность герметизации 4.22 МПа)](https://www.sciopen.com/article/10.14062/j.issn.0454-5648.20230293) (обращение 2026-12-03)
 - [RWTH: Thermo-Mechanical Properties of SOFC Sealants (твёрдость стёкол BaO-CaO-SiO2, ГПа)](https://publications.rwth-aachen.de/record/229733/files/4791.pdf?version=2) (обращение 2026-12-03)
+- Luo L. et al. 2015, Ceramics International — B2O3–SiO2 glass-ceramic seals in large size planar IT-SOFC (εr 5.9–6.63 — низкая проницаемость как критерий герметика): https://www.sciencedirect.com/science/article/abs/pii/S0272884215001388 (проверено 2027-01-01 — сниппет поиска)
 
 <!-- AI review: confirmed template freshness -->
 

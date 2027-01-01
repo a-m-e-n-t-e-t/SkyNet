@@ -43,6 +43,7 @@ cas: 15365-14-7
   электрические_магнитные:
     электропроводность_S_м: 1.0e-7        # электронная ~10⁻⁹ S/см при КТ (Liu 2013 J. Alloys Compd.; ChemElectroChem 2015) — intrinsic оливин; углеродное покрытие варианта повышает проводимость композита на порядки
     магнитная_проницаемость: 1.0          # парамагнетик (высокоспиновый Fe²⁺ в оливине); μr ≈ 1
+    диэлектрическая_проницаемость: 'не заполняется по причине: числовое значение εr оливина LiFePO4 в открытых источниках сессии не зафиксировано — импедансные и ВЧ-работы (Biendicho 2012 Solid State Ionics; Orliukas 2014 Lith. J. Phys.; Seo 2019 TKMS: ε между 50 МГц и 4 ГГц) числа в сниппетах не приводят — долг поиска'
   химическая_стойкость:
     вода_и_влажность: 4                   # фосфат малорастворим; длительный контакт с влагой — поверхностные Li₃PO₄/LiOH (стареет в воздухе при 55 °C/100 % RH)
     кислоты: 2                            # фосфаты железа растворяются в сильных кислотах, Li выщелачивается
@@ -74,7 +75,7 @@ cas: 15365-14-7
     url: 'https://amsdottorato.unibo.it/id/eprint/10682/1/PhD_Lacarbonara.pdf'
     проверено: '2026-12-20'
   создано: 2026-12-16
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — свойство электродной массы, не порошка (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — долг поиска (εr LiFePO4) (issue №3375)
 ---
 # lifepo4
 
@@ -163,6 +164,7 @@ LFP — самая безопасная из массовых литиевых �
 - J. Nanda et al., J. Power Sources 2014 (теплоёмкость электрода 0,4–1,05 Дж/(г·К) на −140…500 °C; диффузивность 0,0016–0,0032 см²/с; декомпозиция 200–300 °C в воздухе): <https://public.websites.umich.edu/~djsiege/Energy_Storage_Lab/Publications_files/JPS_LFP.pdf> (проверено 2026-12-20)
 - IMARC, Lithium Iron Phosphate Price Trend (9975 USD/т, сентябрь 2025, Китай): <https://www.imarcgroup.com/lithium-iron-phosphate-pricing-report> (проверено 2026-12-20)
 - IEA, Global EV Outlook 2026 (LFP-паки >40 % дешевле NMC на кВт·ч): <https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries> (проверено 2026-12-20)
+- Seo J.Y. et al. 2019, TKMS — Magnetic and Dielectric Properties of LiFePO4 (ε между 50 МГц и 4 ГГц — численное значение в открытом сниппете не опубликовано): https://tkms.allforone21.com/tkms/images/pdf/E1MGAB/E1MGAB_2019_v24n1_101.pdf (проверено 2027-01-01 — сниппет поиска)
 - ECHA, lambda2-iron(2+) lithium(1+) phosphate (CAS 15365-14-7): <https://www.pro-fire.org/images/RischiConnessiConLoStoccaggioDiSistemiDiAccumuloLitio-Ione_V2.pdf> (проверено 2026-12-20)
 - S. Ishtiaq et al., Recent progress in carbon coating and surface modification of LiFePO4 cathodes, PMC12580908 2025 (кристаллические частицы LFP в C-оболочке 100–200 нм): <https://pmc.ncbi.nlm.nih.gov/articles/PMC12580908> (проверено 2026-12-20)
 - S. Raffenberg et al., J. Energy Storage 2026, S2352152X26007152 (LScherrer промышленных LFP-порошков 63–69 нм): <https://www.sciencedirect.com/science/article/pii/S2352152X26007152> (проверено 2026-12-20)
