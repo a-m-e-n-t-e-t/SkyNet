@@ -17,6 +17,7 @@ cas: '25101-45-5'   # CAS сополимера этилен-хлортрифто
   механические:
     плотность_кг_м3: 1680   # SG 1.68 @23 °C (Solvay Halar typical properties — nevicolor datasheet; microsurfacecorp); fabdigit: 1.68 г/см³ — совпадение (сверка Б2)
     предел_прочности_МПа: 48   # Tensile Strength at Break @22 °C (microsurfacecorp); fabdigit: 45; Solvay Halar 902: 47 — согласовано (сверка Б2)
+    предел_прочности_на_изгиб_МПа: 45   # наихудшее (минимум) диапазона Halar ECTFE 45–55 МПа (Lesker, ASTM D790); datasheet-номиналы 47.0 МПа @ 23 °C (Curbell, Kerstencoating, Professional Plastics)
     предел_текучести_МПа: 32   # Yield Stress @22 °C (microsurfacecorp); fabdigit: 31 — согласовано (сверка Б2)
     модуль_юна_ГПа: 1.7   # Tensile Modulus @22 °C = 1700 МПа (microsurfacecorp; flexural modulus 1700 МПа)
     коэффициент_пуассона: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
@@ -81,7 +82,7 @@ cas: '25101-45-5'   # CAS сополимера этилен-хлортрифто
     url: 'https://www.microsurfacecorp.com/Halar_ECTFE.php; https://www.lesker.com/corrosion-additive-solutions/pdf/halar_ectfe_design_and_processing_guide_en_v2.8.pdf; https://www.ipolymer.com/pdf/Halar.pdf; https://www.sciencedirect.com/topics/engineering/ethylene-chlorotrifluoroethylene; https://www.nevicolor.it/prodotti/ricerca-polimero/solvay/halar-ectfe-drink/documenti/halar-ectfe-typical-properites-en.pdf; сверка верификации Б2: https://www.fabdigit.com/materials/polymer-ectfe (свойства, стойкость); https://www.lookpolymers.com/pdf/Solvay-Specialty-Polymers-Halar-902-Ethylene-Chlorotrifluoroethylene-Copolymer-ECTFE.pdf (Tm 225 °C, 47 МПа) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2026-12-22'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 45 МПа (Lesker/Curbell) (issue №3375)
 ---
 
 # Этилен-хлортрифторэтилен ECTFE (Halar)
@@ -122,6 +123,8 @@ PTFE (карточка 9002-84-0 — выше термопредел 260 °C, н
 - I.Polymer — Typical Properties of Halar (resistant to most chemicals except hot amines and ketones): https://www.ipolymer.com/pdf/Halar.pdf (проверено 2026-12-16)
 - ScienceDirect Topics — Ethylene Chlorotrifluoroethylene (melt-processible, semicrystalline, barrier properties, expensive): https://www.sciencedirect.com/topics/engineering/ethylene-chlorotrifluoroethylene (проверено 2026-12-16)
 - Curbell Plastics — ECTFE (больше прочность/жёсткость/истирание/ползучесть, чем у PTFE): https://www.curbellplastics.com/materials/plastics/ectfe/ (проверено 2026-12-16)
+- Lesker — Halar ECTFE Design & Processing Guide (flexural strength 45–55 МПа, ASTM D790; tensile modulus 1400–2100 МПа) (детали — поле предел_прочности_на_изгиб_МПа): https://www.lesker.com/corrosion-additive-solutions/pdf/halar_ectfe_design_and_processing_guide_en_v2.8.pdf (проверено 2027-01-01 — сниппет поиска)
+- Curbell Plastics — ECTFE Halar 901 Data Sheet (Flexural Strength 47.0 МПа @ 23 °C, ASTM D790) (детали — поле предел_прочности_на_изгиб_МПа): https://www.curbellplastics.com/wp-content/uploads/2022/11/ECTFE-Halar-901-Data-Sheet.pdf (проверено 2027-01-01 — сниппет поиска)
 
 ## Чек-лист заполнения
 
