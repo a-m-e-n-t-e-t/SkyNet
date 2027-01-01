@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1848,
-  "pokrytyh_protokolom": 7338,
+  "ustarevshih_par": 1859,
+  "pokrytyh_protokolom": 7329,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -169,6 +169,10 @@
    "ustarevshih_par": 8
   },
   {
+   "osnovanie": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "ustarevshih_par": 8
+  },
+  {
    "osnovanie": "реальные данные/материалы/hadfield_steel.md",
    "ustarevshih_par": 8
   },
@@ -293,6 +297,10 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/nizn_ferrit.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/coefeb_mgo.md",
    "ustarevshih_par": 3
   },
@@ -410,14 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/csm.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sbr.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/snr.md",
    "ustarevshih_par": 2
   }
  ],
@@ -948,6 +948,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md",
+   "zavisimyi": "реальные данные/материалы/nizn_ferrit.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md",
+   "zavisimyi": "реальные данные/материалы/nizn_ferrit.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md",
+   "zavisimyi": "реальные данные/материалы/nizn_ferrit.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/flat-face_couplings_iso_16028.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "id/stem"
@@ -1938,6 +1953,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "id/stem"
@@ -1945,6 +1975,21 @@
   {
    "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
    "tip": "материал"
   },
   {
@@ -7308,6 +7353,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
    "zavisimyi": "реальные данные/материалы/nife_gdc.md",
    "tip": "используемый материал"
@@ -7395,6 +7445,11 @@
   {
    "osnovanie": "результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/ndfeb.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md",
    "tip": "используемый материал"
   },
   {

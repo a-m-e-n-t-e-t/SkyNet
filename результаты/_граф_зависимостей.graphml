@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3061</data>
     <data key="g3">2431</data>
-    <data key="g4">1848</data>
+    <data key="g4">1859</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8938,7 +8938,7 @@
     <node id="реальные данные/материалы/nizn_ferrit.md">
       <data key="n0">material_nizn_ferrit</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/nmc_graphite.md">
       <data key="n0">material_nmc_graphite</data>
@@ -9238,7 +9238,7 @@
     <node id="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="n0">material_sic_b4c_nanostrukturirovannyi_gibrid</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/sige.md">
       <data key="n0">material_sige</data>
@@ -34873,15 +34873,15 @@
     </edge>
     <edge id="e3399" source="реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md" target="реальные данные/материалы/nizn_ferrit.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3400" source="реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md" target="реальные данные/материалы/nizn_ferrit.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3401" source="реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md" target="реальные данные/материалы/nizn_ferrit.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e3402" source="реальные данные/изделия/ferritovye_klinya_na_kabelyah_sensorov.md" target="реальные данные/материалы/spring_steel.md">
       <data key="e0">id/stem</data>
@@ -63789,15 +63789,15 @@
     </edge>
     <edge id="e10628" source="реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10629" source="реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10630" source="реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10631" source="реальные данные/изделия/poristyi_gazovyi_podshipnik_iz_sic.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">id/stem</data>
@@ -63965,15 +63965,15 @@
     </edge>
     <edge id="e10672" source="реальные данные/изделия/povorotnoe_uplotnenie.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10673" source="реальные данные/изделия/povorotnoe_uplotnenie.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10674" source="реальные данные/изделия/povorotnoe_uplotnenie.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10675" source="реальные данные/изделия/povorotnoe_uplotnenie.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">id/stem</data>
@@ -121953,7 +121953,7 @@
     </edge>
     <edge id="e25169" source="результаты/модели/t1000/реальная реализация/povorotnoe_uplotnenie/_index.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25170" source="результаты/модели/t1000/реальная реализация/povorotnoe_uplotnenie/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
@@ -122961,7 +122961,7 @@
     </edge>
     <edge id="e25421" source="результаты/модели/t1001/реальная реализация/povorotnoe_uplotnenie/_index.md" target="реальные данные/материалы/sic_b4c_nanostrukturirovannyi_gibrid.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25422" source="результаты/модели/t1001/реальная реализация/povorotnoe_uplotnenie/_index.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">используемый материал</data>
