@@ -39,6 +39,7 @@ cas: '26655-00-5'   # перфторалкокси-сополимер (PFA, TFE 
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: диэлектрик (изоляция высокотемпературных кабелей — Wikipedia; ε 2.1 — Wikipedia); номинал проводимости в источниках сессии не приводится — долг поиска'
     магнитная_проницаемость: 1.0   # органический диамагнетик: µr ≈ 1
+    диэлектрическая_проницаемость: 2.10   # наихудшее (макс) диапазона 2.03–2.10 @1 МГц — два независимых источника согласованы (caterpillar-red IEC 60250; Zeus D150) — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
   прочее:
     пористость_pct: 'не заполняется по причине: сплошной расплавный передел (экструзия/литьё) — беспористый'
   химическая_стойкость:
@@ -80,7 +81,7 @@ cas: '26655-00-5'   # перфторалкокси-сополимер (PFA, TFE 
     url: 'https://en.wikipedia.org/wiki/Perfluoroalkoxy_alkane (ρ 2150, 24 МПа, 300 %, Tm 315 °C, 260 °C, ε 2.1, состав TFE+перфторэфиры, применения); https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/high-temperature-resistant-thermoplastics/pfa-perfluoroalkoxy (полукристаллический, переработка экструзией/литьём); https://www.fluorotec.com/news/blog/pfa-vs-fep-high-temperature-chemical-processing (PFA непрерывно 260 °C, FEP 204 °C); https://eureka.patsnap.com/materials/pfa-chemical-resistant-polymer (Tm 305–310 против 327 у PTFE); https://www.mebraplastik.com/en/raw-material/fluoropolymers/pfa (термопласт в диапазоне температур PTFE); сверка верификации Б2: https://www.fabdigit.com/materials/polymer-pfa (ρ 2.15, 30/14 МПа, 330 %, Tm 305, Шор D60, служба 260 °C) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2027-01-01'   # Б2: твердость_shore_a — причина: жёсткий пластик нормируется Shore D (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — 2.10 @1 МГц (наихудшее макс) (issue №3375)
 ---
 
 # Перфторалкоксильный полимер (PFA)
@@ -148,6 +149,7 @@ eureka/MHCompounds: 295–310 °C — см. front matter).
 - `25038-71-5` (ETFE) — фторполимер той же роли (плёнки/покрытия): жёстче и дешевле, ниже химическая инертность
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (Dk), 2027-01-01] caterpillar-red PFA datasheet — Dk 2.03–2.10 @1 МГц (IEC 60250): https://caterpillar-red.com/content/Material%5FData%5FSheets/PFA%5FMaterial%5FDatasheet.pdf ; Zeus PFA — 2.03–2.10 @1 МГц (D150): https://www.zeusinc.com/wp-content/uploads/2023/03/PFA-Material-V2R1.pdf (проверено 2027-01-01 — сниппеты поиска)
 - Wikipedia «Perfluoroalkoxy alkane» — ρ 2150 кг/м³, 24 МПа, 300 %, Tm 315 °C, 260 °C, ε 2.1, состав (TFE + перфторэфиры C2F3ORf), применения (проверено 2026-12-16)
 - [CAS-верификация, 2026-12-26] Daikin Chemicals — SDS серии AP (CAS: 26655-00-5 Perfluoro(alkoxy alkane)): https://www.daikinchemicals.com/library/pb_common/pdf/sds/Fluoropolymer/PFA_AP-series/sds-ap-215sh-E_20260310.pdf; peflon.com (PFA resin, CAS 26655-00-5): https://peflon.com/pfa-resin (проверено 2026-12-26)
 - NETZSCH Analyzing & Testing «PFA» — полукристаллический, экструзия/литьё, высокая химстойкость (проверено 2026-12-16)

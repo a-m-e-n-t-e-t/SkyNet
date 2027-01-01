@@ -39,6 +39,7 @@ cas: '9003-56-9'   # CAS терполимера ABS (Wikipedia); имя файл
   электрические_магнитные:
     электропроводность_S_м: 3.3e-15   # объёмное сопротивление 3.3×10¹⁵–3×10¹⁶ Ом·см (modulusmetal ABS unfilled — одинаково на всех 8 марках, пересчёт из мкОм·см; сверено с проводимостью 5.75×10⁻²¹ % IACS) → σ = 3.3×10⁻¹⁵–3×10⁻¹⁴ См/м — наихудшее (минимум) 3.3×10⁻¹⁵ (диэлектрик; пересчёт помечен; специальные марки ABS-ESD — проводящие, вне семейства unfilled) — проверено 2026-12-27
     магнитная_проницаемость: 1.0   # органический диамагнетик-класс (оценка класса)
+    диэлектрическая_проницаемость: 3.8   # наихудшее (макс) встреченных точек: 3.8 (globalspec Appendix E: ABS 2.4–3.8); rfcafe molded 2.0–3.5; PMC ε' ≈ 3.5 @1 кГц (чистый ABS) — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
     пробивная_напряжённость_кВ_мм: 15.7   # наихудшее (мин) диапазона 15.7–34 кВ/мм (specialchem ABS); прочие: 32 (powertec), 719 кВ/дюйм ≈ 28.3 (eckplastics), 20 (nordon) — нижняя граница семейства
     тангенс_потерь: 0.02   # Plastim «ABS Technical Data Sheet» (ISO 250): tan δ 0.02 @1 МГц; fabdigit (ABS): 0.009 @1 МГц (Dk 2.9) — наихудшее (макс) 0.02 — правило наихудших значений (веб-поиск 2027-01-01; поле 2026-12-29)
   прочее:
@@ -82,7 +83,7 @@ cas: '9003-56-9'   # CAS терполимера ABS (Wikipedia); имя файл
     url: 'https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene'
     проверено: '2026-12-23'
   создано: '2026-12-23'   # авто-заглушка sync_materials.py, заполнено волной Б
-  обновлено: '2027-01-01'   # Б2: твердость_shore_a — причина: жёсткий пластик нормируется Shore D (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — 3.8 (наихудшее макс) (issue №3375)
 ---
 
 # АБС-пластик (ABS)
@@ -131,6 +132,7 @@ cas: '9003-56-9'   # CAS терполимера ABS (Wikipedia); имя файл
 - [pc_pbt_splav](pc_pbt_splav.md) (PC/PBT) — инженерные термопласты (сплав — химстойкость, ABS — дешевле)
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (Dk), 2027-01-01] globalspec Appendix E Dielectric Constants — ABS 2.4–3.8: https://www.globalspec.com/reference/46561/203279/appendix-e-dielectric-constants ; rfcafe — molded ABS 2.0–3.5: https://www.rfcafe.com/references/electrical/dielectric-constants-strengths.htm ; PMC ABS composites — ε' ≈ 3.5 @1 кГц: https://pmc.ncbi.nlm.nih.gov/articles/PMC9920037 (проверено 2027-01-01 — сниппеты поиска)
 - [партия Б2 «причины „нет данных“», 2026-12-27, сессия 5] modulusmetal ABS unfilled — все 8 марочных даташитов семейства (extrusion: HV 9–13, Пуассон 0.394–0.422, tan δ (мех.) 0.0138–0.0446, усталостная 12–20, λ 0.226–0.235, Cp 1390–1410, CTE 108–234; flame retarded: HV 8–15, удлинение 1.5–80 %, усталостная 11–22.1, λ 0.259–0.269, Cp 1550–1610, CTE 117–171; heat resistant: HV 9–15, удлинение 3–45, λ 0.21–0.26, Cp 1350–1450, CTE 108–234; high-impact: HV 6–12, E 1.1–2.41, λ 0.19–0.21, Cp 1390–1410, CTE 171–198; platable: HV 13–15, λ 0.254–0.264, Cp 1680–1750, CTE 84.6–95.4; medium-impact: HV 10–15, tan δ 0.0145–0.0193, λ 0.253–0.263, Cp 1690–1760, CTE 74–123; rubber modified: HV 12–13, tan δ 0.0183–0.0191, λ 0.249–0.259, Cp 1620–1690, CTE 127–129; transparent: HV 14–15, λ 0.24–0.26, Cp 1580–1620, CTE 108–234; ρ у всех 3.3×10¹⁵–3×10¹⁶ Ом·см (5.75×10⁻²¹ % IACS), Tmin −45…−35, Tmax 62–77 °C): https://www.modulusmetal.com/abs/unfilled (марки — abs-extrusion-, abs-flame-retarded-, abs-heat-resistant-, abs-high-impact-, abs-injection-molding-platable-, abs-medium-impact-, abs-rubber-modified-, abs-transparent-…-material-data-sheet; проверено 2026-12-27)
 
 - Wikipedia «Acrylonitrile butadiene styrene» — состав 15–35/5–30/40–60 %; плотность 1,06–1,08 г/см³; E 2,28 ГПа; σ 43 МПа; изгиб 77 МПа; Изод 0,203 кДж/м; −20…+80 °C; Tg ~105 °C; HDT 81 °C; разложение ~400 °C; переработка; применения; энергия 95,34 МДж/кг: https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene (проверено 2026-12-23)

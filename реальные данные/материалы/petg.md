@@ -36,6 +36,7 @@ cas: null   # PETG — гликоль-модифицированный сопо�
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: диэлектрик — в источниках сессии удельное сопротивление не приведено (долг поиска)'
     магнитная_проницаемость: 1.0   # немагнитный органический полимер — μr ≈ 1
+    диэлектрическая_проницаемость: 3.2   # наихудшее (макс) встреченных точек @1 МГц: 3.2 (polymerplastics PETG); angliaplastics IEC 250 2.6; Rigid Ink D150 2.4; ResearchGate 2.8 @4 МГц с НЧ-ростом до 3.3 — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
   прочее:
     пористость_pct: 'не заполняется по причине: литой лист/гранулы плотные; пористость печати FDM — свойство технологии, не вещества'
   химическая_стойкость:
@@ -69,7 +70,7 @@ cas: null   # PETG — гликоль-модифицированный сопо�
     url: 'https://www.plasticsinfinity.com/materials/petg'
     проверено: '2026-12-20'
   создано: '2026-12-16'
-  обновлено: '2027-01-01'   # Б2: твердость_shore_a — причина: жёсткий пластик нормируется Shore D (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — 3.2 @1 МГц (наихудшее макс) (issue №3375)
 ---
 
 # petg
@@ -120,6 +121,7 @@ PETG (glycol-modified PET) — аморфный прозрачный термо�
 
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (Dk), 2027-01-01] polymerplastics PETG — Dk @1 МГц 3.2: https://polymerplastics.com/download-plastic-data-sheets-for-various-polymers/petg-data-sheet ; angliaplastics PETG — 2.6 @1 МГц (IEC 250): https://www.angliaplastics.co.uk/pdfs/petg.pdf ; Rigid Ink PETG — 2.4 @1 МГц (D150): https://devel.lulzbot.com/filament/Rigid_Ink/PETG%20DATA%20SHEET.pdf ; ResearchGate (частотная зависимость чистого PETG): https://www.researchgate.net/figure/Frequency-dependence-of-permittivity-for-pure-PETG-PETG-with-10wt-TiO2-and-PETG-with_fig6_367968166 (проверено 2027-01-01 — сниппеты поиска)
 - [Plastics Infinity — PETG: ρ 1.27 г/см³, прочность ~50 МПа, модуль 2.0–2.1 ГПа, HDT 64–70 °C, макс 60 °C](https://www.plasticsinfinity.com/materials/petg) (проверено 2026-12-20)
 - [MakeItFrom — PETG: сжимающая 55 МПа, модуль 2.2 ГПа, модуль изгиба 2.1 ГПа](https://www.makeitfrom.com/material-properties/Glycol-Modified-Polyethylene-Terephthalate-PETG-PET-G) (проверено 2026-12-20)
 - [3faktur — PETG FDM: прочность XY/Z 51/35 МПа, модуль XY 2.78 ГПа](https://3faktur.com/en/materials/petg) (проверено 2026-12-20)

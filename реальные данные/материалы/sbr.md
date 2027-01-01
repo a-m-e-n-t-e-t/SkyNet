@@ -43,6 +43,7 @@ cas: '9003-55-8'   # стирол-бутадиеновый каучук; Wikiped
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: диэлектрик; номинал зависит от марки/наполнителя (сажа проводит) — в источниках сессии не приводится — долг поиска'
     магнитная_проницаемость: 1.0   # органический диамагнетик: µr ≈ 1
+    диэлектрическая_проницаемость: 3.2   # наихудшее (макс) встреченных точек @1 МГц: 3.2 (fabdigit SBR, tan δ 0.01); AZoM E-SBR 2.5–3.0 (частота не указана); наполнитель сажи повышает εr и потери (качественно) — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
   прочее:
     пористость_pct: 'не заполняется по причине: сплошной вулканизат — беспористый'
   химическая_стойкость:
@@ -84,7 +85,7 @@ cas: '9003-55-8'   # стирол-бутадиеновый каучук; Wikiped
     url: 'https://en.wikipedia.org/wiki/Styrene-butadiene (CAS 9003-55-8, E-SBR 20 МПа/635 %, S-SBR 36 МПа/565 %, Tg −50/−65 °C, 50 % шин); https://rahco-rubber.com/materials/sbr-styrene-butadiene-rubber (Шор A 30–95, 500–3000 psi, 450–600 %, −51…+107 °C, стойкость к средам); https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/elastomers/sbr-styrene-butadiene-rubber (23.5 % стирола / 76.5 % бутадиена); https://www.azom.com/properties.aspx?ArticleID=1844 (E-SBR 12–21 МПа); https://www.sciencedirect.com/science/article/abs/pii/S0014305708000815 (Goyanes 2008: ρ = 0.935 г/см³, RT); сверка верификации Б2: https://eureka.patsnap.com/materials/sbr-synthesis-properties (сdjенаполненные 15–25 МПа, Tg ESBR −50…−45 °C, Td5% 350–380 °C в азоте, модуль 1–10 МПа) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2027-01-01'   # Б2: твердость_shore_a — 30 (мин диапазона класса) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — 3.2 @1 МГц (наихудшее макс) (issue №3375)
 ---
 
 # Стирол-бутадиеновый каучук (SBR)
@@ -149,6 +150,7 @@ Tg, эмульсионный — дешевле. Вулканизационна�
 
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (Dk), 2027-01-01] fabdigit SBR — Dk 3.2 @1 МГц: https://www.fabdigit.com/materials/polymer-sbr ; AZoM Emulsion Polymerised SBR — 2.5–3.0: https://www.azom.com/properties.aspx?ArticleID=1844 (проверено 2027-01-01 — сниппеты поиска)
 - https://en.wikipedia.org/wiki/Styrene-butadiene (CAS 9003-55-8, E-SBR 20 МПа/635 %, S-SBR 36 МПа/565 %, Tg −50/−65 °C, 50 % шин)
 - https://rahco-rubber.com/materials/sbr-styrene-butadiene-rubber (Шор A 30–95, 500–3000 psi, 450–600 %, −51…+107 °C, стойкость к средам)
 - https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/elastomers/sbr-styrene-butadiene-rubber (23.5 % стирола / 76.5 % бутадиена)
