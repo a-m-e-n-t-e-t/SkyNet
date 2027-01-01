@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1099,
-  "pokrytyh_protokolom": 8056,
+  "ustarevshih_par": 1106,
+  "pokrytyh_protokolom": 8051,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -129,6 +129,10 @@
    "ustarevshih_par": 7
   },
   {
+   "osnovanie": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "ustarevshih_par": 7
+  },
+  {
    "osnovanie": "реальные данные/материалы/kollagen.md",
    "ustarevshih_par": 6
   },
@@ -225,10 +229,6 @@
    "ustarevshih_par": 3
   },
   {
-   "osnovanie": "реальные данные/материалы/nd_yvo4.md",
-   "ustarevshih_par": 2
-  },
-  {
    "osnovanie": "реальные данные/материалы/silikon-pena_20_30_shore_a.md",
    "ustarevshih_par": 2
   },
@@ -305,6 +305,10 @@
    "ustarevshih_par": 1
   },
   {
+   "osnovanie": "реальные данные/материалы/yb_kgw_kristall.md",
+   "ustarevshih_par": 1
+  },
+  {
    "osnovanie": "реальные данные/материалы/rvc.md",
    "ustarevshih_par": 1
   },
@@ -362,6 +366,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/ptni.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/yb_yag.md",
    "ustarevshih_par": 1
   },
   {
@@ -1791,6 +1799,11 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/zhidkometallicheskaya_obolochka_galinstan.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/изделия/zubchataya_mufta.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "id/stem"
@@ -2033,6 +2046,16 @@
   {
    "osnovanie": "реальные данные/материалы/alnico.md",
    "zavisimyi": "реальные данные/материалы/magnitnaya_rezina_ferritovyi_poroshok.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/avesta_yfoa_yb_caf2.md",
+   "zavisimyi": "реальные данные/материалы/yb_kgw_kristall.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/avesta_yfoa_yb_caf2.md",
+   "zavisimyi": "реальные данные/материалы/yb_yag.md",
    "tip": "альтернатива"
   },
   {
@@ -2296,16 +2319,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/yb_kgw_kristall.md",
-   "zavisimyi": "реальные данные/материалы/nd_yvo4.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/yb_yag.md",
-   "zavisimyi": "реальные данные/материалы/nd_yvo4.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
    "zavisimyi": "реальные данные/материалы/termodprokladka.md",
    "tip": "md-ссылка"
@@ -2314,6 +2327,11 @@
    "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
    "zavisimyi": "реальные данные/материалы/termodprokladka.md",
    "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/материалы/zns.md",
@@ -2446,6 +2464,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM E2251.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM E794.md",
    "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "md-ссылка"
@@ -2496,6 +2519,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/IEEE 2700-2017.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/IPC-4101.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "md-ссылка"
@@ -2523,6 +2551,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ISO 10993.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 10993.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
    "tip": "md-ссылка"
   },
   {
@@ -4376,8 +4409,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev9/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev9/доработанная ии реализация/часть_rev9_endoskeleton/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/доработанная ии реализация/часть_rev9_полисплав_оболочка/_index.md",
+   "zavisimyi": "реальные данные/материалы/zhidkometallicheskii_elastomer.md",
    "tip": "используемый материал"
   },
   {

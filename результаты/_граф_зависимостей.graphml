@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3054</data>
     <data key="g3">2431</data>
-    <data key="g4">1099</data>
+    <data key="g4">1106</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9568,12 +9568,12 @@
     <node id="реальные данные/материалы/yb_kgw_kristall.md">
       <data key="n0">material_yb_kgw_kristall</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/yb_yag.md">
       <data key="n0">material_yb_yag</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/zhidkiy_metal_tim.md">
       <data key="n0">material_zhidkiy_metal_tim</data>
@@ -9583,7 +9583,7 @@
     <node id="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="n0">material_zhidkometallicheskii_elastomer</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-09</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/zno_al.md">
       <data key="n0">material_zno_al</data>
@@ -77033,7 +77033,7 @@
     </edge>
     <edge id="e13939" source="реальные данные/изделия/zhidkometallicheskaya_obolochka_galinstan.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13940" source="реальные данные/изделия/zubchataya_mufta.md" target="реальные данные/изделия/zubchataya_mufta_часть_krepezh.md">
       <data key="e0">id/stem</data>
@@ -81793,11 +81793,11 @@
     </edge>
     <edge id="e15129" source="реальные данные/материалы/avesta_yfoa_yb_caf2.md" target="реальные данные/материалы/yb_kgw_kristall.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15130" source="реальные данные/материалы/avesta_yfoa_yb_caf2.md" target="реальные данные/материалы/yb_yag.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15131" source="реальные данные/материалы/avesta_yfoa_yb_caf2.md" target="реальные данные/технологии/metod_chohralskogo.md">
       <data key="e0">md-ссылка</data>
@@ -87209,7 +87209,7 @@
     </edge>
     <edge id="e16483" source="реальные данные/материалы/yb_kgw_kristall.md" target="реальные данные/материалы/nd_yvo4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16484" source="реальные данные/материалы/yb_kgw_kristall.md" target="реальные данные/материалы/yb_yag.md">
       <data key="e0">альтернатива</data>
@@ -87225,7 +87225,7 @@
     </edge>
     <edge id="e16487" source="реальные данные/материалы/yb_yag.md" target="реальные данные/материалы/nd_yvo4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16488" source="реальные данные/материалы/yb_yag.md" target="реальные данные/материалы/yb_kgw_kristall.md">
       <data key="e0">альтернатива</data>
@@ -87253,7 +87253,7 @@
     </edge>
     <edge id="e16494" source="реальные данные/материалы/zhidkiy_metal_tim.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16495" source="реальные данные/материалы/zhidkometallicheskii_elastomer.md" target="реальные данные/стандарты/ASTM E2251.md">
       <data key="e0">стандарт</data>
@@ -88157,7 +88157,7 @@
     </edge>
     <edge id="e16720" source="реальные данные/стандарты/ASTM E2251.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16721" source="реальные данные/стандарты/ASTM E228.md" target="реальные данные/материалы/25036-53-7.md">
       <data key="e0">md-ссылка</data>
@@ -90185,7 +90185,7 @@
     </edge>
     <edge id="e17227" source="реальные данные/стандарты/IEEE 2700-2017.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17228" source="реальные данные/стандарты/IEEE C57.12.00.md" target="реальные данные/изделия/marx_generator.md">
       <data key="e0">md-ссылка</data>
@@ -90341,7 +90341,7 @@
     </edge>
     <edge id="e17266" source="реальные данные/стандарты/ISO 10993.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17267" source="реальные данные/стандарты/ISO 11359.md" target="реальные данные/материалы/31694-16-3.md">
       <data key="e0">md-ссылка</data>
@@ -114581,7 +114581,7 @@
     </edge>
     <edge id="e23326" source="результаты/модели/rev9/доработанная ии реализация/_index.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23327" source="результаты/модели/rev9/доработанная ии реализация/_index.md" target="реальные данные/технологии/autoclave_composite_curing.md">
       <data key="e0">используемая технология</data>
@@ -114609,7 +114609,7 @@
     </edge>
     <edge id="e23333" source="результаты/модели/rev9/доработанная ии реализация/часть_rev9_полисплав_оболочка/_index.md" target="реальные данные/материалы/zhidkometallicheskii_elastomer.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23334" source="результаты/модели/rev9/доработанная ии реализация/часть_rev9_полисплав_оболочка/_index.md" target="фантастические данные/модели/rev9.md">
       <data key="e0">базовая_модель</data>
