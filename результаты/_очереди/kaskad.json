@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1559,
-  "pokrytyh_protokolom": 7603,
+  "ustarevshih_par": 1596,
+  "pokrytyh_protokolom": 7569,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -62,7 +62,7 @@
   },
   {
    "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
-   "ustarevshih_par": 38
+   "ustarevshih_par": 37
   },
   {
    "osnovanie": "реальные данные/материалы/rubber.md",
@@ -137,6 +137,10 @@
    "ustarevshih_par": 8
   },
   {
+   "osnovanie": "реальные данные/материалы/hadfield_steel.md",
+   "ustarevshih_par": 8
+  },
+  {
    "osnovanie": "реальные данные/материалы/c_4.md",
    "ustarevshih_par": 7
   },
@@ -161,6 +165,10 @@
    "ustarevshih_par": 6
   },
   {
+   "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
+   "ustarevshih_par": 6
+  },
+  {
    "osnovanie": "реальные данные/материалы/pt_carbon.md",
    "ustarevshih_par": 5
   },
@@ -181,6 +189,10 @@
    "ustarevshih_par": 5
   },
   {
+   "osnovanie": "реальные данные/материалы/m50.md",
+   "ustarevshih_par": 5
+  },
+  {
    "osnovanie": "реальные данные/материалы/silikonovyi_elastomer.md",
    "ustarevshih_par": 4
   },
@@ -190,6 +202,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/7440-23-5.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_300m.md",
    "ustarevshih_par": 4
   },
   {
@@ -246,6 +262,26 @@
   },
   {
    "osnovanie": "реальные данные/материалы/plastic_qfp.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/maraging_200.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/maraging_250.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/maraging_300.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/maraging_350.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_154cm.md",
    "ustarevshih_par": 3
   },
   {
@@ -382,26 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/sioc.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/e-steklo.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ptco.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ptni.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/yb_yag.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/caf2.md",
    "ustarevshih_par": 1
   }
  ],
@@ -872,6 +888,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
    "zavisimyi": "реальные данные/материалы/petg.md",
    "tip": "id/stem"
@@ -1589,6 +1620,21 @@
   {
    "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/r23m_kartech.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
    "tip": "материал"
   },
   {
@@ -2027,6 +2073,21 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/исследовательские_группы/wadc.md",
+   "zavisimyi": "реальные данные/материалы/steel_154cm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/100cr6.md",
+   "zavisimyi": "реальные данные/материалы/m50.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/100cr6.md",
+   "zavisimyi": "реальные данные/материалы/steel_154cm.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/12033-89-5.md",
    "zavisimyi": "реальные данные/материалы/sioc.md",
    "tip": "альтернатива"
@@ -2367,6 +2428,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/bainitic_rail_steel.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/becu.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/bronze_cusn.md",
    "zavisimyi": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
    "tip": "альтернатива"
@@ -2632,6 +2703,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/spring_steel.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/ss490.md",
    "zavisimyi": "реальные данные/материалы/a572.md",
    "tip": "альтернатива"
@@ -2642,13 +2718,78 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
-   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "osnovanie": "реальные данные/материалы/stainless_steel_440c.md",
+   "zavisimyi": "реальные данные/материалы/m50.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stainless_steel_440c.md",
+   "zavisimyi": "реальные данные/материалы/steel_154cm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/maraging_200.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/maraging_250.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/maraging_300.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/maraging_350.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4140.md",
+   "zavisimyi": "реальные данные/материалы/steel_300m.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4340.md",
+   "zavisimyi": "реальные данные/материалы/maraging_200.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4340.md",
+   "zavisimyi": "реальные данные/материалы/maraging_250.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4340.md",
+   "zavisimyi": "реальные данные/материалы/maraging_300.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4340.md",
+   "zavisimyi": "реальные данные/материалы/maraging_350.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_4340.md",
+   "zavisimyi": "реальные данные/материалы/steel_300m.md",
    "tip": "альтернатива"
   },
   {
    "osnovanie": "реальные данные/материалы/steel_s355.md",
    "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_track.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
    "tip": "альтернатива"
   },
   {
@@ -2685,6 +2826,36 @@
    "osnovanie": "реальные данные/материалы/zns.md",
    "zavisimyi": "реальные данные/материалы/caf2.md",
    "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 5528.md",
+   "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 6417.md",
+   "zavisimyi": "реальные данные/материалы/steel_300m.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 6419.md",
+   "zavisimyi": "реальные данные/материалы/steel_300m.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 6490.md",
+   "zavisimyi": "реальные данные/материалы/m50.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 6491.md",
+   "zavisimyi": "реальные данные/материалы/m50.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM A128.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/стандарты/ASTM A572.md",
@@ -2824,6 +2995,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ASTM E140.md",
    "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM E140.md",
+   "zavisimyi": "реальные данные/материалы/m50.md",
    "tip": "md-ссылка"
   },
   {
@@ -3044,6 +3220,26 @@
   {
    "osnovanie": "реальные данные/стандарты/MGC HFBT.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MIL-S-46850D.md",
+   "zavisimyi": "реальные данные/материалы/maraging_200.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MIL-S-46850D.md",
+   "zavisimyi": "реальные данные/материалы/maraging_250.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MIL-S-46850D.md",
+   "zavisimyi": "реальные данные/материалы/maraging_300.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MIL-S-46850D.md",
+   "zavisimyi": "реальные данные/материалы/maraging_350.md",
    "tip": "md-ссылка"
   },
   {
@@ -3884,6 +4080,11 @@
   {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md",
+   "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
    "tip": "используемый материал"
   },
   {
