@@ -15,12 +15,2481 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
-  "pokrytyh_protokolom": 8929,
+  "ustarevshih_par": 491,
+  "pokrytyh_protokolom": 8467,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/fr4.md",
+   "ustarevshih_par": 463
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pa6.md",
+   "ustarevshih_par": 19
+  },
+  {
+   "osnovanie": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "ustarevshih_par": 9
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ads-b_priemnik.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ads-b_priemnik.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ads-b_priemnik.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bno085.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bno085.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bno085.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_boson_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_boson_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_boson_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/griffon_8000td.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/griffon_8000td.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/griffon_8000td.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gusenichnaya_platforma_themis.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gusenichnaya_platforma_themis.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gusenichnaya_platforma_themis.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_sbd.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_sbd.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kaskadnyi_stirling-kriokuler.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kaskadnyi_stirling-kriokuler.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_roboplatforma_kiva.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_roboplatforma_kiva.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_roboplatforma_kiva.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkaya_gusenichnaya_platforma_talon.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkaya_gusenichnaya_platforma_talon.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkaya_gusenichnaya_platforma_talon.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-imu.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-imu.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-imu.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mpr121.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mpr121.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mpr121.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/obd-ii.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/obd-ii.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/optovolokonnaya_shina.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/optovolokonnaya_shina.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/patrulnyi_kolesnyi_ugv_guardium.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/patrulnyi_kolesnyi_ugv_guardium.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/patrulnyi_kolesnyi_ugv_guardium.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/raytheon_an_vlg8_flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/raytheon_an_vlg8_flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/raytheon_an_vlg8_flir.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spektrum_a2005.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spinnaker_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spinnaker_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/spinnaker_2.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/starlink_mini.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/starlink_mini.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/starlink_mini.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/xbee_s2c.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/xbee_s2c.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/xbee_s2c.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14808-60-7.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25068-38-6.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/32131-17-2.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bt_resin.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bt_resin.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/htcc.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ltcc_substrate.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pa11.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pa12.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pa66_gf30.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pa6_gf30.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pom.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/soda_izvestkovoe_steklo.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stekloplastik.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM E23.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IPC-4101.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 148.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/UL 94.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td/_index.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/asrg/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/flir_boson_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/iridium_9602/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/mems-imu/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/mems-imu/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/flir_boson_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/unitree_g1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/xbee_s2c/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/optovolokonnaya_shina/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/mems-imu/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/legkii_bpla_planer_raven/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/aesa_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/aesa_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/tyazheloe_gusenichnoe_shassi_ripsaw_m5/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/ads-b_priemnik/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/bldc/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/legkii_bpla_planer_raven/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
