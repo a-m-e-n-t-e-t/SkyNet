@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3046</data>
     <data key="g3">2431</data>
-    <data key="g4">1919</data>
+    <data key="g4">2039</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7913,7 +7913,7 @@
     <node id="реальные данные/материалы/77-73-6.md">
       <data key="n0">material_77-73-6</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/7719-09-7.md">
       <data key="n0">material_7719-09-7</data>
@@ -7938,7 +7938,7 @@
     <node id="реальные данные/материалы/7782-42-5.md">
       <data key="n0">material_7782-42-5</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/7789-53-9.md">
       <data key="n0">material_7789-53-9</data>
@@ -7968,7 +7968,7 @@
     <node id="реальные данные/материалы/8ysz.md">
       <data key="n0">material_8ysz</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/9002-83-9.md">
       <data key="n0">material_9002-83-9</data>
@@ -22653,7 +22653,7 @@
     </edge>
     <edge id="e344" source="работа и и/материалы/kompozit_amo2_v_grafitovoi_matritse__ии.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e345" source="работа и и/материалы/kompozit_amo2_v_grafitovoi_matritse__ии.md" target="реальные данные/материалы/am241_oxide.md">
       <data key="e0">материал</data>
@@ -31201,15 +31201,15 @@
     </edge>
     <edge id="e2481" source="реальные данные/изделия/dmfc_generator_efoy.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2482" source="реальные данные/изделия/dmfc_generator_efoy.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2483" source="реальные данные/изделия/dmfc_generator_efoy.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2484" source="реальные данные/изделия/dmfc_generator_efoy.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -50621,15 +50621,15 @@
     </edge>
     <edge id="e7336" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7337" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7338" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7339" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">id/stem</data>
@@ -54313,15 +54313,15 @@
     </edge>
     <edge id="e8259" source="реальные данные/изделия/mikroreaktor_deleniya.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8260" source="реальные данные/изделия/mikroreaktor_deleniya.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8261" source="реальные данные/изделия/mikroreaktor_deleniya.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8262" source="реальные данные/изделия/mikroreaktor_deleniya.md" target="реальные данные/материалы/concrete_barite.md">
       <data key="e0">id/stem</data>
@@ -72205,15 +72205,15 @@
     </edge>
     <edge id="e12732" source="реальные данные/изделия/tpv.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12733" source="реальные данные/изделия/tpv.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12734" source="реальные данные/изделия/tpv.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12735" source="реальные данные/изделия/tpv.md" target="реальные данные/материалы/ingaas.md">
       <data key="e0">id/stem</data>
@@ -72413,15 +72413,15 @@
     </edge>
     <edge id="e12784" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12785" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12786" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12787" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">id/stem</data>
@@ -72701,15 +72701,15 @@
     </edge>
     <edge id="e12856" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12857" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12858" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12859" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -80173,7 +80173,7 @@
     </edge>
     <edge id="e14724" source="реальные данные/материалы/7440-44-0.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14725" source="реальные данные/материалы/7440-47-3.md" target="реальные данные/материалы/nichrome.md">
       <data key="e0">альтернатива</data>
@@ -80581,7 +80581,7 @@
     </edge>
     <edge id="e14826" source="реальные данные/материалы/77-73-6.md" target="реальные данные/материалы/9009-54-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14827" source="реальные данные/материалы/77-73-6.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">альтернатива</data>
@@ -80793,7 +80793,7 @@
     </edge>
     <edge id="e14879" source="реальные данные/материалы/8ysz.md" target="реальные данные/материалы/1314-23-4.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e14880" source="реальные данные/материалы/8ysz.md" target="реальные данные/стандарты/ASTM C1161.md">
       <data key="e0">стандарт</data>
@@ -82289,7 +82289,7 @@
     </edge>
     <edge id="e15253" source="реальные данные/материалы/cfrc.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15254" source="реальные данные/материалы/cfrc.md" target="реальные данные/материалы/cuchr1zr.md">
       <data key="e0">альтернатива</data>
@@ -82949,7 +82949,7 @@
     </edge>
     <edge id="e15418" source="реальные данные/материалы/epoksid_epon_828_teta.md" target="реальные данные/материалы/77-73-6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15419" source="реальные данные/материалы/epoksid_epon_828_teta.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">альтернатива</data>
@@ -83325,7 +83325,7 @@
     </edge>
     <edge id="e15512" source="реальные данные/материалы/grafen.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15513" source="реальные данные/материалы/grafen.md" target="реальные данные/материалы/sacnt_sf.md">
       <data key="e0">альтернатива</data>
@@ -86809,7 +86809,7 @@
     </edge>
     <edge id="e16383" source="реальные данные/материалы/steklouglerod.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16384" source="реальные данные/материалы/steklouglerod.md" target="реальные данные/материалы/cfrc.md">
       <data key="e0">альтернатива</data>
@@ -87801,7 +87801,7 @@
     </edge>
     <edge id="e16631" source="реальные данные/стандарты/ASTM C1161.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16632" source="реальные данные/стандарты/ASTM C1161.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
@@ -87817,11 +87817,11 @@
     </edge>
     <edge id="e16635" source="реальные данные/стандарты/ASTM C1327.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16636" source="реальные данные/стандарты/ASTM C1421.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16637" source="реальные данные/стандарты/ASTM C1728.md" target="реальные данные/изделия/termoelektricheskii_postoyannyi_magnit_часть_insulation.md">
       <data key="e0">md-ссылка</data>
@@ -88049,7 +88049,7 @@
     </edge>
     <edge id="e16693" source="реальные данные/стандарты/ASTM D7219.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16694" source="реальные данные/стандарты/ASTM D7290.md" target="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="e0">md-ссылка</data>
@@ -88205,7 +88205,7 @@
     </edge>
     <edge id="e16732" source="реальные данные/стандарты/ASTM E23.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16733" source="реальные данные/стандарты/ASTM E23.md" target="реальные данные/материалы/borosilikatnoe_steklo.md">
       <data key="e0">md-ссылка</data>
@@ -90409,7 +90409,7 @@
     </edge>
     <edge id="e17283" source="реальные данные/стандарты/ISO 148.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17284" source="реальные данные/стандарты/ISO 148.md" target="реальные данные/материалы/borosilikatnoe_steklo.md">
       <data key="e0">md-ссылка</data>
@@ -90925,7 +90925,7 @@
     </edge>
     <edge id="e17412" source="реальные данные/стандарты/ISO 6872.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17413" source="реальные данные/стандарты/ISO 75.md" target="реальные данные/материалы/31694-16-3.md">
       <data key="e0">md-ссылка</data>
@@ -93113,7 +93113,7 @@
     </edge>
     <edge id="e17959" source="реальные данные/технологии/mokroe_osazhdenie.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17960" source="реальные данные/технологии/molding_pad_casting.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">материал</data>
@@ -93185,7 +93185,7 @@
     </edge>
     <edge id="e17977" source="реальные данные/технологии/tape_casting.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17978" source="реальные данные/технологии/termosvarka_plenok.md" target="реальные данные/материалы/p_vdf-trfe-cfe.md">
       <data key="e0">материал</data>
@@ -93205,7 +93205,7 @@
     </edge>
     <edge id="e17982" source="реальные данные/технологии/ustanovka_pctfe-kapsul_s_srbr2_mikrokanalov_dlya_h2o.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17983" source="реальные данные/технологии/ustanovka_pctfe-kapsul_s_srbr2_mikrokanalov_dlya_h2o.md" target="реальные данные/материалы/7789-53-9.md">
       <data key="e0">материал</data>
@@ -93237,7 +93237,7 @@
     </edge>
     <edge id="e17990" source="реальные данные/технологии/vvedenie_dcpd-kapsul.md" target="реальные данные/материалы/77-73-6.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17991" source="реальные данные/технологии/vyrubka_listovyh_elastomerov.md" target="реальные данные/материалы/9009-54-5.md">
       <data key="e0">материал</data>
@@ -93245,7 +93245,7 @@
     </edge>
     <edge id="e17992" source="реальные данные/технологии/zalivka_pcm_rt35.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17993" source="реальные данные/технологии/zalivka_pcm_rt35.md" target="реальные данные/материалы/pcm_rt35.md">
       <data key="e0">материал</data>
@@ -94181,7 +94181,7 @@
     </edge>
     <edge id="e18226" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18227" source="результаты/модели/aerostat_bomber/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -95225,7 +95225,7 @@
     </edge>
     <edge id="e18487" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18488" source="результаты/модели/cameron_phillips/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -96125,7 +96125,7 @@
     </edge>
     <edge id="e18712" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18713" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -96569,7 +96569,7 @@
     </edge>
     <edge id="e18823" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18824" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -97201,7 +97201,7 @@
     </edge>
     <edge id="e18981" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18982" source="результаты/модели/hk_aerial/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -97489,7 +97489,7 @@
     </edge>
     <edge id="e19053" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19054" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -97913,7 +97913,7 @@
     </edge>
     <edge id="e19159" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19160" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -98593,7 +98593,7 @@
     </edge>
     <edge id="e19329" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19330" source="результаты/модели/hk_drone/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -98861,7 +98861,7 @@
     </edge>
     <edge id="e19396" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19397" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -99373,7 +99373,7 @@
     </edge>
     <edge id="e19524" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19525" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -99749,7 +99749,7 @@
     </edge>
     <edge id="e19618" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19619" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -100257,7 +100257,7 @@
     </edge>
     <edge id="e19745" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19746" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -100701,7 +100701,7 @@
     </edge>
     <edge id="e19856" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19857" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -101809,7 +101809,7 @@
     </edge>
     <edge id="e20133" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20134" source="результаты/модели/hk_submarine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -102309,7 +102309,7 @@
     </edge>
     <edge id="e20258" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20259" source="результаты/модели/hk_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -102637,7 +102637,7 @@
     </edge>
     <edge id="e20340" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20341" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -103353,7 +103353,7 @@
     </edge>
     <edge id="e20519" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20520" source="результаты/модели/hydrobot/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -103509,7 +103509,7 @@
     </edge>
     <edge id="e20558" source="результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20559" source="результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104193,7 +104193,7 @@
     </edge>
     <edge id="e20729" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20730" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -104601,7 +104601,7 @@
     </edge>
     <edge id="e20831" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20832" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -105101,7 +105101,7 @@
     </edge>
     <edge id="e20956" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20957" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -105601,7 +105601,7 @@
     </edge>
     <edge id="e21081" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21082" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -106101,7 +106101,7 @@
     </edge>
     <edge id="e21206" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21207" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -106601,7 +106601,7 @@
     </edge>
     <edge id="e21331" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21332" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -107329,7 +107329,7 @@
     </edge>
     <edge id="e21513" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21514" source="результаты/модели/marcus_wright/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -108045,7 +108045,7 @@
     </edge>
     <edge id="e21692" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21693" source="результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -108637,7 +108637,7 @@
     </edge>
     <edge id="e21840" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21841" source="результаты/модели/mk_sub/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -109045,7 +109045,7 @@
     </edge>
     <edge id="e21942" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21943" source="результаты/модели/moto_terminator/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -109433,7 +109433,7 @@
     </edge>
     <edge id="e22039" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22040" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -109897,7 +109897,7 @@
     </edge>
     <edge id="e22155" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22156" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -110361,7 +110361,7 @@
     </edge>
     <edge id="e22271" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22272" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -110825,7 +110825,7 @@
     </edge>
     <edge id="e22387" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22388" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -111289,7 +111289,7 @@
     </edge>
     <edge id="e22503" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22504" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -111753,7 +111753,7 @@
     </edge>
     <edge id="e22619" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22620" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -112225,7 +112225,7 @@
     </edge>
     <edge id="e22737" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22738" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -112641,7 +112641,7 @@
     </edge>
     <edge id="e22841" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22842" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -113093,7 +113093,7 @@
     </edge>
     <edge id="e22954" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22955" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -113545,7 +113545,7 @@
     </edge>
     <edge id="e23067" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23068" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -114033,7 +114033,7 @@
     </edge>
     <edge id="e23189" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23190" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -114461,7 +114461,7 @@
     </edge>
     <edge id="e23296" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23297" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -115121,7 +115121,7 @@
     </edge>
     <edge id="e23461" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23462" source="результаты/модели/rev9/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -117737,7 +117737,7 @@
     </edge>
     <edge id="e24115" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24116" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -118777,7 +118777,7 @@
     </edge>
     <edge id="e24375" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24376" source="результаты/модели/skynet_core/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -119341,7 +119341,7 @@
     </edge>
     <edge id="e24516" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24517" source="результаты/модели/skynet_defense_grid/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -119661,7 +119661,7 @@
     </edge>
     <edge id="e24596" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24597" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -120069,7 +120069,7 @@
     </edge>
     <edge id="e24698" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24699" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -120501,7 +120501,7 @@
     </edge>
     <edge id="e24806" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24807" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -120913,7 +120913,7 @@
     </edge>
     <edge id="e24909" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24910" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -121441,7 +121441,7 @@
     </edge>
     <edge id="e25041" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25042" source="результаты/модели/t1/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -122157,7 +122157,7 @@
     </edge>
     <edge id="e25220" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25221" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -122405,7 +122405,7 @@
     </edge>
     <edge id="e25282" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25283" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -123157,7 +123157,7 @@
     </edge>
     <edge id="e25470" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25471" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -123593,7 +123593,7 @@
     </edge>
     <edge id="e25579" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25580" source="результаты/модели/t100_wheeled/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -124017,7 +124017,7 @@
     </edge>
     <edge id="e25685" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25686" source="результаты/модели/t20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -124441,7 +124441,7 @@
     </edge>
     <edge id="e25791" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25792" source="результаты/модели/t200/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -124857,7 +124857,7 @@
     </edge>
     <edge id="e25895" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25896" source="результаты/модели/t202/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -125265,7 +125265,7 @@
     </edge>
     <edge id="e25997" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25998" source="результаты/модели/t204/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -125737,7 +125737,7 @@
     </edge>
     <edge id="e26115" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26116" source="результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -126269,7 +126269,7 @@
     </edge>
     <edge id="e26248" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26249" source="результаты/модели/t3000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -126725,7 +126725,7 @@
     </edge>
     <edge id="e26362" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26363" source="результаты/модели/t400/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -127177,7 +127177,7 @@
     </edge>
     <edge id="e26475" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26476" source="результаты/модели/t500/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -127717,7 +127717,7 @@
     </edge>
     <edge id="e26610" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26611" source="результаты/модели/t5000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -128353,7 +128353,7 @@
     </edge>
     <edge id="e26769" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26770" source="результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -128809,7 +128809,7 @@
     </edge>
     <edge id="e26883" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26884" source="результаты/модели/t600_early/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -129365,7 +129365,7 @@
     </edge>
     <edge id="e27022" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27023" source="результаты/модели/t70/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -129945,7 +129945,7 @@
     </edge>
     <edge id="e27167" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27168" source="результаты/модели/t700/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -130233,7 +130233,7 @@
     </edge>
     <edge id="e27239" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27240" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -130645,7 +130645,7 @@
     </edge>
     <edge id="e27342" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27343" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -131177,7 +131177,7 @@
     </edge>
     <edge id="e27475" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27476" source="результаты/модели/t7t/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -131937,7 +131937,7 @@
     </edge>
     <edge id="e27665" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27666" source="результаты/модели/t800/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -132285,7 +132285,7 @@
     </edge>
     <edge id="e27752" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27753" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -132697,7 +132697,7 @@
     </edge>
     <edge id="e27855" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27856" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -133141,7 +133141,7 @@
     </edge>
     <edge id="e27966" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27967" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -133573,7 +133573,7 @@
     </edge>
     <edge id="e28074" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28075" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -133969,7 +133969,7 @@
     </edge>
     <edge id="e28173" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28174" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -134717,7 +134717,7 @@
     </edge>
     <edge id="e28360" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28361" source="результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -135013,7 +135013,7 @@
     </edge>
     <edge id="e28434" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28435" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -135693,7 +135693,7 @@
     </edge>
     <edge id="e28604" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28605" source="результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -136025,7 +136025,7 @@
     </edge>
     <edge id="e28687" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28688" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -136821,7 +136821,7 @@
     </edge>
     <edge id="e28886" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28887" source="результаты/модели/t900/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -136857,7 +136857,7 @@
     </edge>
     <edge id="e28895" source="результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28896" source="результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -137585,7 +137585,7 @@
     </edge>
     <edge id="e29077" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29078" source="результаты/модели/t950/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -137621,7 +137621,7 @@
     </edge>
     <edge id="e29086" source="результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29087" source="результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -138237,7 +138237,7 @@
     </edge>
     <edge id="e29240" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29241" source="результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -138873,7 +138873,7 @@
     </edge>
     <edge id="e29399" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29400" source="результаты/модели/t_x/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
@@ -139689,7 +139689,7 @@
     </edge>
     <edge id="e29603" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/8ysz.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29604" source="результаты/модели/turret/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/crofer_22_apu.md">
       <data key="e0">используемый материал</data>
