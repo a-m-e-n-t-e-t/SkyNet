@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1845,
-  "pokrytyh_protokolom": 7343,
+  "ustarevshih_par": 1848,
+  "pokrytyh_protokolom": 7338,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -46,7 +46,7 @@
   },
   {
    "osnovanie": "реальные данные/материалы/ndfeb.md",
-   "ustarevshih_par": 62
+   "ustarevshih_par": 61
   },
   {
    "osnovanie": "реальные данные/материалы/glass_ceramic_bcas.md",
@@ -81,12 +81,12 @@
    "ustarevshih_par": 30
   },
   {
-   "osnovanie": "реальные данные/материалы/tedlar_pet.md",
+   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
    "ustarevshih_par": 29
   },
   {
-   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
-   "ustarevshih_par": 29
+   "osnovanie": "реальные данные/материалы/tedlar_pet.md",
+   "ustarevshih_par": 28
   },
   {
    "osnovanie": "реальные данные/материалы/karbon.md",
@@ -178,6 +178,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/nife_gdc.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/low_iron_glass.md",
    "ustarevshih_par": 7
   },
   {
@@ -414,10 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/snr.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ti3c2tx.md",
    "ustarevshih_par": 2
   }
  ],
@@ -1884,6 +1884,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "id/stem"
   },
@@ -3283,26 +3298,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/low_iron_glass.md",
-   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/magnitotverdyi_ferrit.md",
-   "zavisimyi": "реальные данные/материалы/alnico.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/magnitotverdyi_ferrit.md",
-   "zavisimyi": "реальные данные/материалы/ndfeb.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/magnitotverdyi_ferrit.md",
-   "zavisimyi": "реальные данные/материалы/srfe12o19.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/n42.md",
    "zavisimyi": "реальные данные/материалы/invar_36.md",
    "tip": "альтернатива"
@@ -3763,6 +3758,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM E23.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM E794.md",
    "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "md-ссылка"
@@ -3814,7 +3814,17 @@
   },
   {
    "osnovanie": "реальные данные/стандарты/IEC 61215.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 61215.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 61730.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
    "tip": "md-ссылка"
   },
   {
@@ -3885,6 +3895,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ISO 1183-1.md",
    "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 148.md",
+   "zavisimyi": "реальные данные/материалы/low_iron_glass.md",
    "tip": "md-ссылка"
   },
   {
