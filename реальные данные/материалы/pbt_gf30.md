@@ -15,6 +15,7 @@ cas: null   # композит PBT + 30 % стекловолокна
   механические:
     плотность_кг_м3: 1530
     предел_прочности_МПа: 140   # stress at break — Ultradur B4300 G6 (resinbridge/albis)
+    предел_прочности_на_изгиб_МПа: 190   # PBT GF30 (литьевой компаунд — форма карточки): nylonplastic 190 МПа (ISO 178); kern.de 200 МПа — наихудшее (минимум); Ensinger TECADUR 78 МПа — сток-фигуры (полуфабрикаты, вне формы «литьё под давлением») — правило наихудших значений 2026-12-20
     предел_текучести_МПа: 'не заполняется по причине: стеклонаполненный композит разрушается хрупко до выраженной текучести; datasheet BASF нормирует stress at break'
     модуль_юна_ГПа: 9.8
     коэффициент_пуассона: 'не заполняется по причине: анизотропен (ориентация волокон при литье) — одно значение не определено'
@@ -66,7 +67,7 @@ cas: null   # композит PBT + 30 % стекловолокна
     url: 'https://en.wikipedia.org/wiki/Polybutylene_terephthalate'
     проверено: '2026-12-02'
   создано: '2026-11-29'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — 190 МПа (минимум nylonplastic/kern; Ensinger 78 — сток-фигуры, вне формы) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -116,6 +117,9 @@ cas: null   # композит PBT + 30 % стекловолокна
 ## Источники
 
 - https://en.wikipedia.org/wiki/Polybutylene_terephthalate
+- kern.de, PBT GF30 (технический лист) — flexural strength 200 МПа, flexural fatigue 37 МПа (ISO 178/ASTM D671) (сниппет поиска): https://www.kern.de/de/technical-datasheet/polybutylene-pbt-gf30?n=1323_2 (проверено 2027-01-01 — сниппет поиска)
+- nylonplastic, PBT GF30 guide — flexural strength 190 МПа, flexural modulus 7860 МПа (ISO 178) (сниппет поиска): https://nylonplastic.com/pbt-gf30-glass-filled-polybutylene-terephthalate-guide/ (проверено 2027-01-01 — сниппет поиска)
+- Ensinger, TECADUR PBT GF30 natural — flexural strength 78 МПа (DIN EN ISO 178, сток-фигуры — полуфабрикаты; вне формы карточки «литьё под давлением») (сниппет поиска): https://www.ensingerplastics.com/en/shapes/tecadur-pbt-gf30-natural (проверено 2027-01-01 — сниппет поиска)
 - Веб-ресёрч декомпозиции изделий 2026-11-29 (материал фигурирует в B-BOM реальных продуктов)
 
 <!-- AI review: confirmed template freshness -->
