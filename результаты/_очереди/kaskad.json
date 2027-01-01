@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1702,
-  "pokrytyh_protokolom": 7469,
+  "ustarevshih_par": 1712,
+  "pokrytyh_protokolom": 7460,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -186,6 +186,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
+   "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bi-sb.md",
    "ustarevshih_par": 6
   },
   {
@@ -385,6 +389,10 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/sac305.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/stekloplastik.md",
    "ustarevshih_par": 1
   },
@@ -410,14 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/grafenovyi_kompozit.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/nikasil.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/elektrohromnyi_polimer_ecp.md",
    "ustarevshih_par": 1
   }
  ],
@@ -2453,6 +2453,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/1304-82-1.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/1317-33-5.md",
    "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
    "tip": "альтернатива"
@@ -2678,6 +2683,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/7440-69-9.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-69-9.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/7440-74-6.md",
    "zavisimyi": "реальные данные/материалы/7440-55-3.md",
    "tip": "альтернатива"
@@ -2735,6 +2750,16 @@
   {
    "osnovanie": "реальные данные/материалы/becu.md",
    "zavisimyi": "реальные данные/материалы/steel_17-7ph.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bi2se3.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bi2se3.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
    "tip": "альтернатива"
   },
   {
@@ -3048,6 +3073,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/pb93sn5_5ag1_5.md",
+   "zavisimyi": "реальные данные/материалы/sac305.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/q345b.md",
    "zavisimyi": "реальные данные/материалы/a572.md",
    "tip": "альтернатива"
@@ -3068,8 +3098,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/sige.md",
+   "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/sm490.md",
    "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/splav_sn-pb.md",
+   "zavisimyi": "реальные данные/материалы/sac305.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/splav_sn-pb.md",
+   "zavisimyi": "реальные данные/материалы/sn100c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/splav_sn-pb.md",
+   "zavisimyi": "реальные данные/материалы/sn57bi1ag.md",
    "tip": "альтернатива"
   },
   {
