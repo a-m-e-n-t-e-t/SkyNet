@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">617</data>
+    <data key="g4">769</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -7523,7 +7523,7 @@
     <node id="реальные данные/материалы/143314-16-3.md">
       <data key="n0">material_143314-16-3</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-20</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/14596-10-2.md">
       <data key="n0">material_14596-10-2</data>
@@ -7548,7 +7548,7 @@
     <node id="реальные данные/материалы/174899-82-2.md">
       <data key="n0">material_174899-82-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/18nicrmo5.md">
       <data key="n0">material_18nicrmo5</data>
@@ -8053,7 +8053,7 @@
     <node id="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="n0">material_acetonitrile_teabf4</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/aerogel.md">
       <data key="n0">material_aerogel</data>
@@ -8738,7 +8738,7 @@
     <node id="реальные данные/материалы/li_clo4_pc_dme_electrolit.md">
       <data key="n0">material_li_clo4_pc_dme_electrolit</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-23</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/lifepo4.md">
       <data key="n0">material_lifepo4</data>
@@ -8753,7 +8753,7 @@
     <node id="реальные данные/материалы/lipf6_ec_dmc.md">
       <data key="n0">material_lipf6_ec_dmc</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-13</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/low_iron_glass.md">
       <data key="n0">material_low_iron_glass</data>
@@ -9323,7 +9323,7 @@
     <node id="реальные данные/материалы/socl2_lialcl4_electrolit.md">
       <data key="n0">material_socl2_lialcl4_electrolit</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/soda_izvestkovoe_steklo.md">
       <data key="n0">material_soda_izvestkovoe_steklo</data>
@@ -9493,7 +9493,7 @@
     <node id="реальные данные/материалы/tebabf4_acn.md">
       <data key="n0">material_tebabf4_acn</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/tedlar_pet.md">
       <data key="n0">material_tedlar_pet</data>
@@ -40573,11 +40573,11 @@
     </edge>
     <edge id="e4824" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4825" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4826" source="реальные данные/изделия/hasel.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">id/stem</data>
@@ -50233,15 +50233,15 @@
     </edge>
     <edge id="e7239" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/socl2_lialcl4_electrolit.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7240" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/socl2_lialcl4_electrolit.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7241" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/socl2_lialcl4_electrolit.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7242" source="реальные данные/изделия/litii-tionilhloridnye_batarei.md" target="реальные данные/материалы/ss_aisi_304.md">
       <data key="e0">id/stem</data>
@@ -69717,15 +69717,15 @@
     </edge>
     <edge id="e12110" source="реальные данные/изделия/superkondensatory.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12111" source="реальные данные/изделия/superkondensatory.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12112" source="реальные данные/изделия/superkondensatory.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12113" source="реальные данные/изделия/superkondensatory.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -81313,7 +81313,7 @@
     </edge>
     <edge id="e15009" source="реальные данные/материалы/acetonitrile_teabf4.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15010" source="реальные данные/материалы/acetonitrile_teabf4.md" target="реальные данные/материалы/lipf6_ec_dmc.md">
       <data key="e0">альтернатива</data>
@@ -83669,7 +83669,7 @@
     </edge>
     <edge id="e15598" source="реальные данные/материалы/ionogel.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15599" source="реальные данные/материалы/ito.md" target="реальные данные/материалы/155090-83-8.md">
       <data key="e0">альтернатива</data>
@@ -86869,7 +86869,7 @@
     </edge>
     <edge id="e16398" source="реальные данные/материалы/tebabf4_acn.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16399" source="реальные данные/материалы/tebabf4_acn.md" target="реальные данные/материалы/lipf6_ec_dmc.md">
       <data key="e0">альтернатива</data>
@@ -90153,19 +90153,19 @@
     </edge>
     <edge id="e17219" source="реальные данные/стандарты/IEC 62391-1.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17220" source="реальные данные/стандарты/IEC 62391-1.md" target="реальные данные/материалы/tebabf4_acn.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17221" source="реальные данные/стандарты/IEC 62576.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17222" source="реальные данные/стандарты/IEC 62576.md" target="реальные данные/материалы/tebabf4_acn.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17223" source="реальные данные/стандарты/IEC 62619.md" target="реальные данные/материалы/pcm_rt35.md">
       <data key="e0">md-ссылка</data>
@@ -93613,7 +93613,7 @@
     </edge>
     <edge id="e18084" source="результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18085" source="результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -93837,7 +93837,7 @@
     </edge>
     <edge id="e18140" source="результаты/модели/aerostat_bomber/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18141" source="результаты/модели/aerostat_bomber/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -94161,7 +94161,7 @@
     </edge>
     <edge id="e18221" source="результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18222" source="результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -94821,7 +94821,7 @@
     </edge>
     <edge id="e18386" source="результаты/модели/cameron_phillips/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18387" source="результаты/модели/cameron_phillips/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -95205,7 +95205,7 @@
     </edge>
     <edge id="e18482" source="результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18483" source="результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96105,7 +96105,7 @@
     </edge>
     <edge id="e18707" source="результаты/модели/harvester/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18708" source="результаты/модели/harvester/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96549,7 +96549,7 @@
     </edge>
     <edge id="e18818" source="результаты/модели/hk003/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18819" source="результаты/модели/hk003/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -96905,7 +96905,7 @@
     </edge>
     <edge id="e18907" source="результаты/модели/hk_aerial/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18908" source="результаты/модели/hk_aerial/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -97181,7 +97181,7 @@
     </edge>
     <edge id="e18976" source="результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18977" source="результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97469,7 +97469,7 @@
     </edge>
     <edge id="e19048" source="результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19049" source="результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -97893,7 +97893,7 @@
     </edge>
     <edge id="e19154" source="результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19155" source="результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98249,7 +98249,7 @@
     </edge>
     <edge id="e19243" source="результаты/модели/hk_drone/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19244" source="результаты/модели/hk_drone/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -98573,7 +98573,7 @@
     </edge>
     <edge id="e19324" source="результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19325" source="результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -98841,7 +98841,7 @@
     </edge>
     <edge id="e19391" source="результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19392" source="результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -99353,7 +99353,7 @@
     </edge>
     <edge id="e19519" source="результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19520" source="результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -99729,7 +99729,7 @@
     </edge>
     <edge id="e19613" source="результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19614" source="результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -100237,7 +100237,7 @@
     </edge>
     <edge id="e19740" source="результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19741" source="результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -100681,7 +100681,7 @@
     </edge>
     <edge id="e19851" source="результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19852" source="результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101153,7 +101153,7 @@
     </edge>
     <edge id="e19969" source="результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19970" source="результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -101457,7 +101457,7 @@
     </edge>
     <edge id="e20045" source="результаты/модели/hk_submarine/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20046" source="результаты/модели/hk_submarine/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -101789,7 +101789,7 @@
     </edge>
     <edge id="e20128" source="результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20129" source="результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102021,7 +102021,7 @@
     </edge>
     <edge id="e20186" source="результаты/модели/hk_tank/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20187" source="результаты/модели/hk_tank/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -102289,7 +102289,7 @@
     </edge>
     <edge id="e20253" source="результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20254" source="результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -102617,7 +102617,7 @@
     </edge>
     <edge id="e20335" source="результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20336" source="результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -103001,7 +103001,7 @@
     </edge>
     <edge id="e20431" source="результаты/модели/hydrobot/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20432" source="результаты/модели/hydrobot/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -103333,7 +103333,7 @@
     </edge>
     <edge id="e20514" source="результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20515" source="результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -103709,7 +103709,7 @@
     </edge>
     <edge id="e20608" source="результаты/модели/i950/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20609" source="результаты/модели/i950/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104173,7 +104173,7 @@
     </edge>
     <edge id="e20724" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20725" source="результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104389,7 +104389,7 @@
     </edge>
     <edge id="e20778" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20779" source="результаты/модели/lav11/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -104581,7 +104581,7 @@
     </edge>
     <edge id="e20826" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20827" source="результаты/модели/lav11/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -104889,7 +104889,7 @@
     </edge>
     <edge id="e20903" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20904" source="результаты/модели/lav21/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -105081,7 +105081,7 @@
     </edge>
     <edge id="e20951" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20952" source="результаты/модели/lav21/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105389,7 +105389,7 @@
     </edge>
     <edge id="e21028" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21029" source="результаты/модели/lav31/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -105581,7 +105581,7 @@
     </edge>
     <edge id="e21076" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21077" source="результаты/модели/lav31/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -105889,7 +105889,7 @@
     </edge>
     <edge id="e21153" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21154" source="результаты/модели/lav41/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -106081,7 +106081,7 @@
     </edge>
     <edge id="e21201" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21202" source="результаты/модели/lav41/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106389,7 +106389,7 @@
     </edge>
     <edge id="e21278" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21279" source="результаты/модели/lav51/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -106581,7 +106581,7 @@
     </edge>
     <edge id="e21326" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21327" source="результаты/модели/lav51/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -106909,7 +106909,7 @@
     </edge>
     <edge id="e21408" source="результаты/модели/marcus_wright/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21409" source="результаты/модели/marcus_wright/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -107309,7 +107309,7 @@
     </edge>
     <edge id="e21508" source="результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21509" source="результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -107757,7 +107757,7 @@
     </edge>
     <edge id="e21620" source="результаты/модели/mk_naval/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21621" source="результаты/модели/mk_naval/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -108025,7 +108025,7 @@
     </edge>
     <edge id="e21687" source="результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21688" source="результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108285,7 +108285,7 @@
     </edge>
     <edge id="e21752" source="результаты/модели/mk_sub/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21753" source="результаты/модели/mk_sub/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -108617,7 +108617,7 @@
     </edge>
     <edge id="e21835" source="результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21836" source="результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -108749,7 +108749,7 @@
     </edge>
     <edge id="e21868" source="результаты/модели/moto_terminator/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21869" source="результаты/модели/moto_terminator/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -109025,7 +109025,7 @@
     </edge>
     <edge id="e21937" source="результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21938" source="результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109221,7 +109221,7 @@
     </edge>
     <edge id="e21986" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21987" source="результаты/модели/nh101/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -109413,7 +109413,7 @@
     </edge>
     <edge id="e22034" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22035" source="результаты/модели/nh101/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -109685,7 +109685,7 @@
     </edge>
     <edge id="e22102" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22103" source="результаты/модели/nh107/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -109877,7 +109877,7 @@
     </edge>
     <edge id="e22150" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22151" source="результаты/модели/nh107/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110149,7 +110149,7 @@
     </edge>
     <edge id="e22218" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22219" source="результаты/модели/nh201/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -110341,7 +110341,7 @@
     </edge>
     <edge id="e22266" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22267" source="результаты/модели/nh201/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -110605,7 +110605,7 @@
     </edge>
     <edge id="e22332" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22333" source="результаты/модели/nh207/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -110805,7 +110805,7 @@
     </edge>
     <edge id="e22382" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22383" source="результаты/модели/nh207/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111069,7 +111069,7 @@
     </edge>
     <edge id="e22448" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22449" source="результаты/модели/nh301/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -111269,7 +111269,7 @@
     </edge>
     <edge id="e22498" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22499" source="результаты/модели/nh301/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -111541,7 +111541,7 @@
     </edge>
     <edge id="e22566" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22567" source="результаты/модели/nha10/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -111733,7 +111733,7 @@
     </edge>
     <edge id="e22614" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22615" source="результаты/модели/nha10/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112013,7 +112013,7 @@
     </edge>
     <edge id="e22684" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22685" source="результаты/модели/nha17/реальная реализация/hasel/_index.md" target="реальные данные/материалы/25038-59-9.md">
       <data key="e0">используемый материал</data>
@@ -112205,7 +112205,7 @@
     </edge>
     <edge id="e22732" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22733" source="результаты/модели/nha17/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -112621,7 +112621,7 @@
     </edge>
     <edge id="e22836" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22837" source="результаты/модели/nha20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113073,7 +113073,7 @@
     </edge>
     <edge id="e22949" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22950" source="результаты/модели/nha27/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -113525,7 +113525,7 @@
     </edge>
     <edge id="e23062" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23063" source="результаты/модели/nha30/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114013,7 +114013,7 @@
     </edge>
     <edge id="e23184" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23185" source="результаты/модели/rev6/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114441,7 +114441,7 @@
     </edge>
     <edge id="e23291" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23292" source="результаты/модели/rev7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -114709,7 +114709,7 @@
     </edge>
     <edge id="e23358" source="результаты/модели/rev9/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23359" source="результаты/модели/rev9/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -115101,7 +115101,7 @@
     </edge>
     <edge id="e23456" source="результаты/модели/rev9/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23457" source="результаты/модели/rev9/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -115537,7 +115537,7 @@
     </edge>
     <edge id="e23565" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23566" source="результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -115917,7 +115917,7 @@
     </edge>
     <edge id="e23660" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23661" source="результаты/модели/sd50/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116297,7 +116297,7 @@
     </edge>
     <edge id="e23755" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23756" source="результаты/модели/sd60/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -116677,7 +116677,7 @@
     </edge>
     <edge id="e23850" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23851" source="результаты/модели/sd70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117057,7 +117057,7 @@
     </edge>
     <edge id="e23945" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23946" source="результаты/модели/sd80/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117437,7 +117437,7 @@
     </edge>
     <edge id="e24040" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24041" source="результаты/модели/sd90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -117717,7 +117717,7 @@
     </edge>
     <edge id="e24110" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24111" source="результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118237,7 +118237,7 @@
     </edge>
     <edge id="e24240" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24241" source="результаты/модели/seeker/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -118745,7 +118745,7 @@
     </edge>
     <edge id="e24367" source="результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24368" source="результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119309,7 +119309,7 @@
     </edge>
     <edge id="e24508" source="результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24509" source="результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -119641,7 +119641,7 @@
     </edge>
     <edge id="e24591" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24592" source="результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120049,7 +120049,7 @@
     </edge>
     <edge id="e24693" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24694" source="результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120481,7 +120481,7 @@
     </edge>
     <edge id="e24801" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24802" source="результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -120893,7 +120893,7 @@
     </edge>
     <edge id="e24904" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24905" source="результаты/модели/t000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -121129,7 +121129,7 @@
     </edge>
     <edge id="e24963" source="результаты/модели/t1/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24964" source="результаты/модели/t1/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -121421,7 +121421,7 @@
     </edge>
     <edge id="e25036" source="результаты/модели/t1/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25037" source="результаты/модели/t1/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122137,7 +122137,7 @@
     </edge>
     <edge id="e25215" source="результаты/модели/t1000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25216" source="результаты/модели/t1000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -122385,7 +122385,7 @@
     </edge>
     <edge id="e25277" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25278" source="результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123137,7 +123137,7 @@
     </edge>
     <edge id="e25465" source="результаты/модели/t1001/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25466" source="результаты/модели/t1001/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123297,7 +123297,7 @@
     </edge>
     <edge id="e25505" source="результаты/модели/t100_wheeled/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25506" source="результаты/модели/t100_wheeled/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -123573,7 +123573,7 @@
     </edge>
     <edge id="e25574" source="результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25575" source="результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -123721,7 +123721,7 @@
     </edge>
     <edge id="e25611" source="результаты/модели/t20/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25612" source="результаты/модели/t20/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -123997,7 +123997,7 @@
     </edge>
     <edge id="e25680" source="результаты/модели/t20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25681" source="результаты/модели/t20/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124145,7 +124145,7 @@
     </edge>
     <edge id="e25717" source="результаты/модели/t200/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25718" source="результаты/модели/t200/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124421,7 +124421,7 @@
     </edge>
     <edge id="e25786" source="результаты/модели/t200/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25787" source="результаты/модели/t200/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124561,7 +124561,7 @@
     </edge>
     <edge id="e25821" source="результаты/модели/t202/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25822" source="результаты/модели/t202/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -124837,7 +124837,7 @@
     </edge>
     <edge id="e25890" source="результаты/модели/t202/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25891" source="результаты/модели/t202/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -124969,7 +124969,7 @@
     </edge>
     <edge id="e25923" source="результаты/модели/t204/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25924" source="результаты/модели/t204/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125245,7 +125245,7 @@
     </edge>
     <edge id="e25992" source="результаты/модели/t204/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25993" source="результаты/модели/t204/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125393,7 +125393,7 @@
     </edge>
     <edge id="e26029" source="результаты/модели/t300/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26030" source="результаты/модели/t300/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -125717,7 +125717,7 @@
     </edge>
     <edge id="e26110" source="результаты/модели/t300/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26111" source="результаты/модели/t300/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -125849,7 +125849,7 @@
     </edge>
     <edge id="e26143" source="результаты/модели/t3000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26144" source="результаты/модели/t3000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126249,7 +126249,7 @@
     </edge>
     <edge id="e26243" source="результаты/модели/t3000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26244" source="результаты/модели/t3000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126397,7 +126397,7 @@
     </edge>
     <edge id="e26280" source="результаты/модели/t400/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26281" source="результаты/модели/t400/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -126705,7 +126705,7 @@
     </edge>
     <edge id="e26357" source="результаты/модели/t400/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26358" source="результаты/модели/t400/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -126837,7 +126837,7 @@
     </edge>
     <edge id="e26390" source="результаты/модели/t500/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26391" source="результаты/модели/t500/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -127145,7 +127145,7 @@
     </edge>
     <edge id="e26467" source="результаты/модели/t500/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26468" source="результаты/модели/t500/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127289,7 +127289,7 @@
     </edge>
     <edge id="e26503" source="результаты/модели/t5000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26504" source="результаты/модели/t5000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -127697,7 +127697,7 @@
     </edge>
     <edge id="e26605" source="результаты/модели/t5000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26606" source="результаты/модели/t5000/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -127917,7 +127917,7 @@
     </edge>
     <edge id="e26660" source="результаты/модели/t600/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26661" source="результаты/модели/t600/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -128333,7 +128333,7 @@
     </edge>
     <edge id="e26764" source="результаты/модели/t600/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26765" source="результаты/модели/t600/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128465,7 +128465,7 @@
     </edge>
     <edge id="e26797" source="результаты/модели/t600_early/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26798" source="результаты/модели/t600_early/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -128789,7 +128789,7 @@
     </edge>
     <edge id="e26878" source="результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26879" source="результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -128937,7 +128937,7 @@
     </edge>
     <edge id="e26915" source="результаты/модели/t70/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26916" source="результаты/модели/t70/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -129345,7 +129345,7 @@
     </edge>
     <edge id="e27017" source="результаты/модели/t70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27018" source="результаты/модели/t70/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129477,7 +129477,7 @@
     </edge>
     <edge id="e27050" source="результаты/модели/t700/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27051" source="результаты/модели/t700/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -129913,7 +129913,7 @@
     </edge>
     <edge id="e27159" source="результаты/модели/t700/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27160" source="результаты/модели/t700/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130213,7 +130213,7 @@
     </edge>
     <edge id="e27234" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27235" source="результаты/модели/t720/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130625,7 +130625,7 @@
     </edge>
     <edge id="e27337" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27338" source="результаты/модели/t799/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -130861,7 +130861,7 @@
     </edge>
     <edge id="e27396" source="результаты/модели/t7t/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27397" source="результаты/модели/t7t/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -131145,7 +131145,7 @@
     </edge>
     <edge id="e27467" source="результаты/модели/t7t/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27468" source="результаты/модели/t7t/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -131505,7 +131505,7 @@
     </edge>
     <edge id="e27557" source="результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27558" source="результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -131897,7 +131897,7 @@
     </edge>
     <edge id="e27655" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27656" source="результаты/модели/t800/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -132265,7 +132265,7 @@
     </edge>
     <edge id="e27747" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27748" source="результаты/модели/t808/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -132677,7 +132677,7 @@
     </edge>
     <edge id="e27850" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27851" source="результаты/модели/t810/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133121,7 +133121,7 @@
     </edge>
     <edge id="e27961" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27962" source="результаты/модели/t820/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133553,7 +133553,7 @@
     </edge>
     <edge id="e28069" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28070" source="результаты/модели/t831/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -133949,7 +133949,7 @@
     </edge>
     <edge id="e28168" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28169" source="результаты/модели/t835/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -134301,7 +134301,7 @@
     </edge>
     <edge id="e28256" source="результаты/модели/t850/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28257" source="результаты/модели/t850/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -134697,7 +134697,7 @@
     </edge>
     <edge id="e28355" source="результаты/модели/t850/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28356" source="результаты/модели/t850/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -134993,7 +134993,7 @@
     </edge>
     <edge id="e28429" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28430" source="результаты/модели/t882/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -135237,7 +135237,7 @@
     </edge>
     <edge id="e28490" source="результаты/модели/t888/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28491" source="результаты/модели/t888/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -135661,7 +135661,7 @@
     </edge>
     <edge id="e28596" source="результаты/модели/t888/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28597" source="результаты/модели/t888/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -136005,7 +136005,7 @@
     </edge>
     <edge id="e28682" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28683" source="результаты/модели/t90/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -136385,7 +136385,7 @@
     </edge>
     <edge id="e28777" source="результаты/модели/t900/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28778" source="результаты/модели/t900/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -136801,7 +136801,7 @@
     </edge>
     <edge id="e28881" source="результаты/модели/t900/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28882" source="результаты/модели/t900/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -137137,7 +137137,7 @@
     </edge>
     <edge id="e28965" source="результаты/модели/t950/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28966" source="результаты/модели/t950/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -137565,7 +137565,7 @@
     </edge>
     <edge id="e29072" source="результаты/модели/t950/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29073" source="результаты/модели/t950/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -137757,7 +137757,7 @@
     </edge>
     <edge id="e29120" source="результаты/модели/t_rip/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29121" source="результаты/модели/t_rip/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -138217,7 +138217,7 @@
     </edge>
     <edge id="e29235" source="результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29236" source="результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -138449,7 +138449,7 @@
     </edge>
     <edge id="e29293" source="результаты/модели/t_x/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/174899-82-2.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29294" source="результаты/модели/t_x/реальная реализация/elektroflyuidnye_volokna_mit/_index.md" target="реальные данные/материалы/7429-90-5.md">
       <data key="e0">используемый материал</data>
@@ -138853,7 +138853,7 @@
     </edge>
     <edge id="e29394" source="результаты/модели/t_x/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29395" source="результаты/модели/t_x/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -139289,7 +139289,7 @@
     </edge>
     <edge id="e29503" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29504" source="результаты/модели/tq7/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -139669,7 +139669,7 @@
     </edge>
     <edge id="e29598" source="результаты/модели/turret/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/acetonitrile_teabf4.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29599" source="результаты/модели/turret/реальная реализация/superkondensatory/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>

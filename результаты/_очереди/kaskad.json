@@ -15,14 +15,22 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 617,
-  "pokrytyh_protokolom": 8356,
+  "ustarevshih_par": 769,
+  "pokrytyh_protokolom": 8200,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
   {
    "osnovanie": "реальные данные/материалы/fr4.md",
    "ustarevshih_par": 463
+  },
+  {
+   "osnovanie": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "ustarevshih_par": 99
+  },
+  {
+   "osnovanie": "реальные данные/материалы/174899-82-2.md",
+   "ustarevshih_par": 50
   },
   {
    "osnovanie": "реальные данные/материалы/abs_plastik.md",
@@ -57,15 +65,19 @@
    "ustarevshih_par": 6
   },
   {
-   "osnovanie": "реальные данные/материалы/koh_aqueous.md",
-   "ustarevshih_par": 5
-  },
-  {
    "osnovanie": "реальные данные/материалы/67-56-1.md",
    "ustarevshih_par": 4
   },
   {
+   "osnovanie": "реальные данные/материалы/koh_aqueous.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/h2so4_aqueous.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
    "ustarevshih_par": 3
   },
   {
@@ -74,6 +86,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/2551-62-4.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/tebabf4_acn.md",
    "ustarevshih_par": 2
   },
   {
@@ -483,6 +499,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -685,6 +711,21 @@
   {
    "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
    "tip": "материал"
   },
   {
@@ -1085,6 +1126,21 @@
   {
    "osnovanie": "реальные данные/изделия/starlink_mini.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "материал"
   },
   {
@@ -1283,11 +1339,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/acetonitrile_teabf4.md",
-   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "альтернатива"
@@ -1305,6 +1356,11 @@
   {
    "osnovanie": "реальные данные/материалы/htcc.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ionogel.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
    "tip": "альтернатива"
   },
   {
@@ -1378,13 +1434,28 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/tebabf4_acn.md",
-   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/стандарты/ASTM E23.md",
    "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62391-1.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62391-1.md",
+   "zavisimyi": "реальные данные/материалы/tebabf4_acn.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62576.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62576.md",
+   "zavisimyi": "реальные данные/материалы/tebabf4_acn.md",
    "tip": "md-ссылка"
   },
   {
@@ -1428,6 +1499,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1438,8 +1514,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
    "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1450,6 +1536,16 @@
   {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1465,6 +1561,11 @@
   {
    "osnovanie": "результаты/модели/harvester/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1498,6 +1599,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk003/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1518,6 +1624,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1530,6 +1646,11 @@
   {
    "osnovanie": "результаты/модели/hk_ball/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1558,6 +1679,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1578,8 +1704,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_drone/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
    "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1590,6 +1726,11 @@
   {
    "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1628,6 +1769,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1653,6 +1799,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1675,6 +1826,11 @@
   {
    "osnovanie": "результаты/модели/hk_jet/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1708,6 +1864,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1738,6 +1899,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1745,6 +1911,11 @@
   {
    "osnovanie": "результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
    "tip": "используемый материал"
   },
   {
@@ -1758,6 +1929,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_tank/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1765,6 +1941,16 @@
   {
    "osnovanie": "результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1783,6 +1969,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1798,6 +1989,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
    "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
@@ -1805,6 +2001,11 @@
   {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/mems-imu/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1838,6 +2039,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/i950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/i950/реальная реализация/unitree_g1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1868,6 +2074,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1883,6 +2094,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1890,6 +2106,11 @@
   {
    "osnovanie": "результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1913,6 +2134,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav21/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1920,6 +2146,11 @@
   {
    "osnovanie": "результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1943,6 +2174,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1950,6 +2186,11 @@
   {
    "osnovanie": "результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -1973,6 +2214,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav41/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1980,6 +2226,11 @@
   {
    "osnovanie": "результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2003,6 +2254,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav51/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2010,6 +2266,11 @@
   {
    "osnovanie": "результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2028,6 +2289,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_naval/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2038,8 +2309,23 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
    "tip": "используемый материал"
   },
   {
@@ -2053,6 +2339,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/moto_terminator/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2060,6 +2351,16 @@
   {
    "osnovanie": "результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2078,6 +2379,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh101/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2085,6 +2391,11 @@
   {
    "osnovanie": "результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2103,6 +2414,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh107/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2110,6 +2426,11 @@
   {
    "osnovanie": "результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2128,6 +2449,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh201/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2135,6 +2461,11 @@
   {
    "osnovanie": "результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2153,6 +2484,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh207/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2160,6 +2496,11 @@
   {
    "osnovanie": "результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2178,6 +2519,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh301/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2185,6 +2531,11 @@
   {
    "osnovanie": "результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2203,6 +2554,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2210,6 +2566,11 @@
   {
    "osnovanie": "результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2228,6 +2589,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha17/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2235,6 +2601,11 @@
   {
    "osnovanie": "результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2255,6 +2626,11 @@
   {
    "osnovanie": "результаты/модели/nha20/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2283,6 +2659,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha27/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2305,6 +2686,11 @@
   {
    "osnovanie": "результаты/модели/nha30/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2333,6 +2719,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev6/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2353,6 +2744,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev7/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2365,6 +2761,16 @@
   {
    "osnovanie": "результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2398,6 +2804,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd50/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2420,6 +2831,11 @@
   {
    "osnovanie": "результаты/модели/sd50/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2448,6 +2864,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd70/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2470,6 +2891,11 @@
   {
    "osnovanie": "результаты/модели/sd70/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2498,6 +2924,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd90/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2523,6 +2954,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/bldc/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2540,6 +2976,11 @@
   {
    "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2568,6 +3009,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_core/реальная реализация/aesa_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2578,6 +3024,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/aesa_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2585,6 +3036,11 @@
   {
    "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2600,6 +3056,11 @@
   {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2623,6 +3084,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2640,6 +3106,11 @@
   {
    "osnovanie": "результаты/модели/spider_tank/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2663,6 +3134,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t000/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2675,6 +3151,16 @@
   {
    "osnovanie": "результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2708,6 +3194,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2715,6 +3206,11 @@
   {
    "osnovanie": "результаты/модели/t1000000/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2748,6 +3244,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2755,6 +3256,16 @@
   {
    "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2768,6 +3279,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t20/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t200/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2775,6 +3296,16 @@
   {
    "osnovanie": "результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2788,6 +3319,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t202/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t204/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2795,6 +3336,16 @@
   {
    "osnovanie": "результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2808,6 +3359,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t300/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t3000/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2815,6 +3376,16 @@
   {
    "osnovanie": "результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2828,6 +3399,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t400/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t500/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2835,6 +3416,16 @@
   {
    "osnovanie": "результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2848,6 +3439,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2855,6 +3456,16 @@
   {
    "osnovanie": "результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2868,6 +3479,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t70/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2875,6 +3496,16 @@
   {
    "osnovanie": "результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2888,8 +3519,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t700/реальная реализация/mmrtg/_index.md",
    "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2900,6 +3541,11 @@
   {
    "osnovanie": "результаты/модели/t720/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2923,6 +3569,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t799/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t799/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2938,8 +3589,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2950,6 +3621,11 @@
   {
    "osnovanie": "результаты/модели/t808/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -2973,6 +3649,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t810/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t810/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2993,6 +3674,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t820/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t820/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -3005,6 +3691,11 @@
   {
    "osnovanie": "результаты/модели/t831/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3023,6 +3714,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t835/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t835/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -3038,6 +3734,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -3045,6 +3751,11 @@
   {
    "osnovanie": "результаты/модели/t882/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3063,6 +3774,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -3075,6 +3796,11 @@
   {
    "osnovanie": "результаты/модели/t90/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3093,6 +3819,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t900/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t950/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -3100,6 +3836,16 @@
   {
    "osnovanie": "результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3113,8 +3859,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/mmrtg/_index.md",
    "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3125,6 +3881,16 @@
   {
    "osnovanie": "результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/174899-82-2.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
@@ -3158,8 +3924,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/acetonitrile_teabf4.md",
    "tip": "используемый материал"
   },
   {
