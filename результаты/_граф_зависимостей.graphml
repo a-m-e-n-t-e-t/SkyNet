@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3061</data>
     <data key="g3">2431</data>
-    <data key="g4">1784</data>
+    <data key="g4">1845</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8553,7 +8553,7 @@
     <node id="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="n0">material_glass_ceramic_bcas</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/grafen.md">
       <data key="n0">material_grafen</data>
@@ -8733,7 +8733,7 @@
     <node id="реальные данные/материалы/li7la3zr2o12.md">
       <data key="n0">material_li7la3zr2o12</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/li_clo4_pc_dme_electrolit.md">
       <data key="n0">material_li_clo4_pc_dme_electrolit</data>
@@ -50645,15 +50645,15 @@
     </edge>
     <edge id="e7342" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7343" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7344" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7345" source="реальные данные/изделия/lt-sofc.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">id/stem</data>
@@ -72437,15 +72437,15 @@
     </edge>
     <edge id="e12790" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12791" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12792" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12793" source="реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">id/stem</data>
@@ -72725,15 +72725,15 @@
     </edge>
     <edge id="e12862" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12863" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12864" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12865" source="реальные данные/изделия/tverdotelnye_akkumulyatory.md" target="реальные данные/материалы/lini_mn_co_o2.md">
       <data key="e0">id/stem</data>
@@ -78613,11 +78613,11 @@
     </edge>
     <edge id="e14334" source="реальные данные/материалы/1344-28-1.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14335" source="реальные данные/материалы/1344-28-1.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14336" source="реальные данные/материалы/1344-28-1.md" target="реальные данные/материалы/rha_steel.md">
       <data key="e0">альтернатива</data>
@@ -90485,7 +90485,7 @@
     </edge>
     <edge id="e17302" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17303" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">md-ссылка</data>
@@ -93025,7 +93025,7 @@
     </edge>
     <edge id="e17937" source="реальные данные/технологии/legirovanie_al_ta.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17938" source="реальные данные/технологии/lite_dermy.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">материал</data>
@@ -93201,7 +93201,7 @@
     </edge>
     <edge id="e17981" source="реальные данные/технологии/tverdofaznyi_sintez.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17982" source="реальные данные/технологии/ustanovka_pctfe-kapsul_s_srbr2_mikrokanalov_dlya_h2o.md" target="реальные данные/материалы/7782-42-5.md">
       <data key="e0">материал</data>
@@ -96133,7 +96133,7 @@
     </edge>
     <edge id="e18714" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18715" source="результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -96577,7 +96577,7 @@
     </edge>
     <edge id="e18825" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18826" source="результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -97497,7 +97497,7 @@
     </edge>
     <edge id="e19055" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19056" source="результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -97921,7 +97921,7 @@
     </edge>
     <edge id="e19161" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19162" source="результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -98869,7 +98869,7 @@
     </edge>
     <edge id="e19398" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19399" source="результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -99381,7 +99381,7 @@
     </edge>
     <edge id="e19526" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19527" source="результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -99757,7 +99757,7 @@
     </edge>
     <edge id="e19620" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19621" source="результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -100265,7 +100265,7 @@
     </edge>
     <edge id="e19747" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19748" source="результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -100709,7 +100709,7 @@
     </edge>
     <edge id="e19858" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19859" source="результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -102645,7 +102645,7 @@
     </edge>
     <edge id="e20342" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20343" source="результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -104201,7 +104201,7 @@
     </edge>
     <edge id="e20731" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20732" source="результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -104609,7 +104609,7 @@
     </edge>
     <edge id="e20833" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20834" source="результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -105109,7 +105109,7 @@
     </edge>
     <edge id="e20958" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20959" source="результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -105609,7 +105609,7 @@
     </edge>
     <edge id="e21083" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21084" source="результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -106109,7 +106109,7 @@
     </edge>
     <edge id="e21208" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21209" source="результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -106609,7 +106609,7 @@
     </edge>
     <edge id="e21333" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21334" source="результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -109441,7 +109441,7 @@
     </edge>
     <edge id="e22041" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22042" source="результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -109905,7 +109905,7 @@
     </edge>
     <edge id="e22157" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22158" source="результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -110369,7 +110369,7 @@
     </edge>
     <edge id="e22273" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22274" source="результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -110833,7 +110833,7 @@
     </edge>
     <edge id="e22389" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22390" source="результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -111297,7 +111297,7 @@
     </edge>
     <edge id="e22505" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22506" source="результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -111761,7 +111761,7 @@
     </edge>
     <edge id="e22621" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22622" source="результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -112233,7 +112233,7 @@
     </edge>
     <edge id="e22739" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22740" source="результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -112649,7 +112649,7 @@
     </edge>
     <edge id="e22843" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22844" source="результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -113101,7 +113101,7 @@
     </edge>
     <edge id="e22956" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22957" source="результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -113553,7 +113553,7 @@
     </edge>
     <edge id="e23069" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23070" source="результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -114041,7 +114041,7 @@
     </edge>
     <edge id="e23191" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23192" source="результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -114469,7 +114469,7 @@
     </edge>
     <edge id="e23298" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23299" source="результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -117745,7 +117745,7 @@
     </edge>
     <edge id="e24117" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24118" source="результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -119669,7 +119669,7 @@
     </edge>
     <edge id="e24598" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24599" source="результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -120077,7 +120077,7 @@
     </edge>
     <edge id="e24700" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24701" source="результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -120509,7 +120509,7 @@
     </edge>
     <edge id="e24808" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24809" source="результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -120921,7 +120921,7 @@
     </edge>
     <edge id="e24911" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24912" source="результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -122165,7 +122165,7 @@
     </edge>
     <edge id="e25222" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25223" source="результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -122413,7 +122413,7 @@
     </edge>
     <edge id="e25284" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25285" source="результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -123165,7 +123165,7 @@
     </edge>
     <edge id="e25472" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25473" source="результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -130241,7 +130241,7 @@
     </edge>
     <edge id="e27241" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27242" source="результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -130653,7 +130653,7 @@
     </edge>
     <edge id="e27344" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27345" source="результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -132293,7 +132293,7 @@
     </edge>
     <edge id="e27754" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27755" source="результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -132705,7 +132705,7 @@
     </edge>
     <edge id="e27857" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27858" source="результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -133149,7 +133149,7 @@
     </edge>
     <edge id="e27968" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27969" source="результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -133581,7 +133581,7 @@
     </edge>
     <edge id="e28076" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28077" source="результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -133977,7 +133977,7 @@
     </edge>
     <edge id="e28175" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28176" source="результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -135021,7 +135021,7 @@
     </edge>
     <edge id="e28436" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28437" source="результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -136033,7 +136033,7 @@
     </edge>
     <edge id="e28689" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/glass_ceramic_bcas.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28690" source="результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md" target="реальные данные/материалы/lsm_cathode.md">
       <data key="e0">используемый материал</data>
@@ -136865,7 +136865,7 @@
     </edge>
     <edge id="e28897" source="результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28898" source="результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/lini_mn_co_o2.md">
       <data key="e0">используемый материал</data>
@@ -137629,7 +137629,7 @@
     </edge>
     <edge id="e29088" source="результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/li7la3zr2o12.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29089" source="результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md" target="реальные данные/материалы/lini_mn_co_o2.md">
       <data key="e0">используемый материал</data>

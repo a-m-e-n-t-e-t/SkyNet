@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1784,
-  "pokrytyh_protokolom": 7402,
+  "ustarevshih_par": 1845,
+  "pokrytyh_protokolom": 7343,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -47,6 +47,10 @@
   {
    "osnovanie": "реальные данные/материалы/ndfeb.md",
    "ustarevshih_par": 62
+  },
+  {
+   "osnovanie": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "ustarevshih_par": 53
   },
   {
    "osnovanie": "реальные данные/материалы/pbt_gf30.md",
@@ -166,6 +170,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/hadfield_steel.md",
+   "ustarevshih_par": 8
+  },
+  {
+   "osnovanie": "реальные данные/материалы/li7la3zr2o12.md",
    "ustarevshih_par": 8
   },
   {
@@ -410,14 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/ti3c2tx.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/po-210.md",
    "ustarevshih_par": 2
   }
  ],
@@ -1414,6 +1414,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/lt-sofc.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lt-sofc.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lt-sofc.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lt-sofc.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "id/stem"
   },
@@ -2244,6 +2259,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdooksidnyi_toplivnyi_element.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "id/stem"
   },
@@ -2285,6 +2315,21 @@
   {
    "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
    "tip": "материал"
   },
   {
@@ -2590,6 +2635,16 @@
   {
    "osnovanie": "реальные данные/материалы/1317-33-5.md",
    "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1344-28-1.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1344-28-1.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "альтернатива"
   },
   {
@@ -3844,6 +3899,11 @@
   },
   {
    "osnovanie": "реальные данные/стандарты/ISO 179.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 179.md",
    "zavisimyi": "реальные данные/материалы/pbt_gf30.md",
    "tip": "md-ссылка"
   },
@@ -4063,6 +4123,11 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/технологии/legirovanie_al_ta.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/технологии/lite_dermy.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "материал"
@@ -4095,6 +4160,11 @@
   {
    "osnovanie": "реальные данные/технологии/termosvarka_plenok.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/tverdofaznyi_sintez.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
    "tip": "материал"
   },
   {
@@ -4359,6 +4429,11 @@
   },
   {
    "osnovanie": "результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -4395,6 +4470,11 @@
   {
    "osnovanie": "результаты/модели/hk003/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -4509,6 +4589,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -4560,6 +4645,11 @@
   {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -4674,6 +4764,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -4729,6 +4824,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -4755,6 +4855,11 @@
   {
    "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -4804,6 +4909,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -4840,6 +4950,11 @@
   {
    "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -5064,6 +5179,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -5249,6 +5369,11 @@
   },
   {
    "osnovanie": "результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -5295,6 +5420,11 @@
   {
    "osnovanie": "результаты/модели/lav11/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -5359,6 +5489,11 @@
   },
   {
    "osnovanie": "результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -5415,6 +5550,11 @@
   {
    "osnovanie": "результаты/модели/lav31/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -5479,6 +5619,11 @@
   },
   {
    "osnovanie": "результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -5535,6 +5680,11 @@
   {
    "osnovanie": "результаты/модели/lav51/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -5894,6 +6044,11 @@
   },
   {
    "osnovanie": "результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -5950,6 +6105,11 @@
   {
    "osnovanie": "результаты/модели/nh107/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6014,6 +6174,11 @@
   },
   {
    "osnovanie": "результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6070,6 +6235,11 @@
   {
    "osnovanie": "результаты/модели/nh207/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6134,6 +6304,11 @@
   },
   {
    "osnovanie": "результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6185,6 +6360,11 @@
   {
    "osnovanie": "результаты/модели/nha10/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6244,6 +6424,11 @@
   },
   {
    "osnovanie": "результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6275,6 +6460,11 @@
   {
    "osnovanie": "результаты/модели/nha20/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6314,6 +6504,11 @@
   },
   {
    "osnovanie": "результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6345,6 +6540,11 @@
   {
    "osnovanie": "результаты/модели/nha30/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6389,6 +6589,11 @@
   },
   {
    "osnovanie": "результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6425,6 +6630,11 @@
   {
    "osnovanie": "результаты/модели/rev7/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6624,6 +6834,11 @@
   },
   {
    "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6799,6 +7014,11 @@
   },
   {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6854,6 +7074,11 @@
   },
   {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -6890,6 +7115,11 @@
   {
    "osnovanie": "результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -6940,6 +7170,11 @@
   {
    "osnovanie": "результаты/модели/t000/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -7079,6 +7314,11 @@
   },
   {
    "osnovanie": "результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -7095,6 +7335,11 @@
   {
    "osnovanie": "результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -7155,6 +7400,11 @@
   {
    "osnovanie": "результаты/модели/t1001/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -8214,6 +8464,11 @@
   },
   {
    "osnovanie": "результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8260,6 +8515,11 @@
   {
    "osnovanie": "результаты/модели/t799/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -8459,6 +8719,11 @@
   },
   {
    "osnovanie": "результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8509,6 +8774,11 @@
   },
   {
    "osnovanie": "результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8554,6 +8824,11 @@
   },
   {
    "osnovanie": "результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8594,6 +8869,11 @@
   },
   {
    "osnovanie": "результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8625,6 +8905,11 @@
   {
    "osnovanie": "результаты/модели/t835/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
    "tip": "используемый материал"
   },
   {
@@ -8759,6 +9044,11 @@
   },
   {
    "osnovanie": "результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8884,6 +9174,11 @@
   },
   {
    "osnovanie": "результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
+   "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
   },
@@ -8994,6 +9289,11 @@
   },
   {
    "osnovanie": "результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
    "zavisimyi": "реальные данные/материалы/lini_mn_co_o2.md",
    "tip": "используемый материал"
   },
@@ -9080,6 +9380,11 @@
   {
    "osnovanie": "результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/li7la3zr2o12.md",
    "tip": "используемый материал"
   },
   {
