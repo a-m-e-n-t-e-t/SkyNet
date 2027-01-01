@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3061</data>
     <data key="g3">2431</data>
-    <data key="g4">1724</data>
+    <data key="g4">1745</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8723,7 +8723,7 @@
     <node id="реальные данные/материалы/laurin.md">
       <data key="n0">material_laurin</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/lead_free_solder.md">
       <data key="n0">material_lead_free_solder</data>
@@ -8823,7 +8823,7 @@
     <node id="реальные данные/материалы/mcraly.md">
       <data key="n0">material_mcraly</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-12</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/membrannye_belki.md">
       <data key="n0">material_membrannye_belki</data>
@@ -9483,7 +9483,7 @@
     <node id="реальные данные/материалы/ta-10w.md">
       <data key="n0">material_ta-10w</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/tags-85.md">
       <data key="n0">material_tags-85</data>
@@ -9553,12 +9553,12 @@
     <node id="реальные данные/материалы/w-ni-cu.md">
       <data key="n0">material_w-ni-cu</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-20</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/w-ni-fe.md">
       <data key="n0">material_w-ni-fe</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/xnbr.md">
       <data key="n0">material_xnbr</data>
@@ -22245,7 +22245,7 @@
     </edge>
     <edge id="e242" source="работа и и/изделия/asrg__ии_часть_isotope__ии.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e243" source="работа и и/изделия/asrg__ии_часть_korpus_izolyaciya__ии.md" target="работа и и/изделия/asrg__ии.md">
       <data key="e0">id/stem</data>
@@ -76901,15 +76901,15 @@
     </edge>
     <edge id="e13906" source="реальные данные/изделия/zeno_power_am-241.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13907" source="реальные данные/изделия/zeno_power_am-241.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13908" source="реальные данные/изделия/zeno_power_am-241.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e13909" source="реальные данные/изделия/zeno_power_am-241.md" target="реальные данные/стандарты/ISO 2919.md">
       <data key="e0">стандарт</data>
@@ -79769,11 +79769,11 @@
     </edge>
     <edge id="e14623" source="реальные данные/материалы/7440-03-1.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14624" source="реальные данные/материалы/7440-03-1.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14625" source="реальные данные/материалы/7440-03-1.md" target="реальные данные/стандарты/IEC 61788.md">
       <data key="e0">стандарт</data>
@@ -80025,11 +80025,11 @@
     </edge>
     <edge id="e14687" source="реальные данные/материалы/7440-25-7.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14688" source="реальные данные/материалы/7440-25-7.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14689" source="реальные данные/материалы/7440-25-7.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">md-ссылка</data>
@@ -80105,15 +80105,15 @@
     </edge>
     <edge id="e14707" source="реальные данные/материалы/7440-33-7.md" target="реальные данные/материалы/ta-10w.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14708" source="реальные данные/материалы/7440-33-7.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14709" source="реальные данные/материалы/7440-33-7.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14710" source="реальные данные/материалы/7440-33-7.md" target="реальные данные/стандарты/ASTM B760.md">
       <data key="e0">стандарт</data>
@@ -80405,7 +80405,7 @@
     </edge>
     <edge id="e14782" source="реальные данные/материалы/7440-61-1.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14783" source="реальные данные/материалы/7440-62-2.md" target="реальные данные/материалы/1314-62-1.md">
       <data key="e0">альтернатива</data>
@@ -87457,7 +87457,7 @@
     </edge>
     <edge id="e16545" source="реальные данные/стандарты/AMS 7725.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16546" source="реальные данные/стандарты/API 6A.md" target="реальные данные/материалы/inconel_718.md">
       <data key="e0">md-ссылка</data>
@@ -87781,7 +87781,7 @@
     </edge>
     <edge id="e16626" source="реальные данные/стандарты/ASTM B777.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16627" source="реальные данные/стандарты/ASTM B929.md" target="реальные данные/материалы/cunisn.md">
       <data key="e0">md-ссылка</data>
@@ -88149,7 +88149,7 @@
     </edge>
     <edge id="e16718" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16719" source="реальные данные/стандарты/ASTM E1461.md" target="реальные данные/материалы/ni-ysz.md">
       <data key="e0">md-ссылка</data>
@@ -92573,7 +92573,7 @@
     </edge>
     <edge id="e17824" source="реальные данные/стандарты/MIL-T-21014D.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17825" source="реальные данные/стандарты/MIL-T-9047.md" target="реальные данные/материалы/ti-6242.md">
       <data key="e0">md-ссылка</data>
@@ -92681,7 +92681,7 @@
     </edge>
     <edge id="e17851" source="реальные данные/стандарты/SAE AMS-T-21014.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17852" source="реальные данные/стандарты/SAE J1962.md" target="реальные данные/изделия/obd-ii.md">
       <data key="e0">md-ссылка</data>
@@ -96729,7 +96729,7 @@
     </edge>
     <edge id="e18863" source="результаты/модели/hk_aerial/доработанная ии реализация/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18864" source="результаты/модели/hk_aerial/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
@@ -96773,7 +96773,7 @@
     </edge>
     <edge id="e18874" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_плазма_пушка/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18875" source="результаты/модели/hk_aerial/доработанная ии реализация/часть_hk_aerial_плазма_пушка/_index.md" target="фантастические данные/модели/hk_aerial.md">
       <data key="e0">базовая_модель</data>
@@ -101897,7 +101897,7 @@
     </edge>
     <edge id="e20155" source="результаты/модели/hk_tank/доработанная ии реализация/часть_hk_tank_плазма_пушка_1/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20156" source="результаты/модели/hk_tank/доработанная ии реализация/часть_hk_tank_плазма_пушка_1/_index.md" target="фантастические данные/модели/hk_tank.md">
       <data key="e0">базовая_модель</data>
@@ -138265,7 +138265,7 @@
     </edge>
     <edge id="e29247" source="результаты/модели/t_x/доработанная ии реализация/_index.md" target="реальные данные/материалы/w-ni-fe.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29248" source="результаты/модели/t_x/доработанная ии реализация/_index.md" target="реальные данные/технологии/ebw.md">
       <data key="e0">используемая технология</data>
