@@ -15,12 +15,67 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
-  "pokrytyh_protokolom": 8926,
+  "ustarevshih_par": 9,
+  "pokrytyh_protokolom": 8918,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/nbti.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/cr2o3.md",
+   "ustarevshih_par": 2
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "реальные данные/материалы/107539-20-8.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12007-25-9.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12035-04-0.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1309-48-4.md",
+   "zavisimyi": "реальные данные/материалы/cr2o3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1314-61-0.md",
+   "zavisimyi": "реальные данные/материалы/cr2o3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bscco.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/gdbco.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ndbco.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/smbco.md",
+   "zavisimyi": "реальные данные/материалы/nbti.md",
+   "tip": "альтернатива"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
