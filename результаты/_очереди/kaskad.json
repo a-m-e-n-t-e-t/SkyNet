@@ -15,14 +15,18 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 127,
-  "pokrytyh_protokolom": 8919,
+  "ustarevshih_par": 182,
+  "pokrytyh_protokolom": 8881,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
   {
    "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
    "ustarevshih_par": 40
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fkm-silikon.md",
+   "ustarevshih_par": 30
   },
   {
    "osnovanie": "реальные данные/материалы/carbon_ptfe.md",
@@ -37,6 +41,10 @@
    "ustarevshih_par": 9
   },
   {
+   "osnovanie": "реальные данные/материалы/epm.md",
+   "ustarevshih_par": 8
+  },
+  {
    "osnovanie": "реальные данные/материалы/biir.md",
    "ustarevshih_par": 8
   },
@@ -46,6 +54,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/c_4.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/csm.md",
    "ustarevshih_par": 7
   },
   {
@@ -59,6 +71,14 @@
   {
    "osnovanie": "реальные данные/материалы/cnt_kompozit.md",
    "ustarevshih_par": 5
+  },
+  {
+   "osnovanie": "реальные данные/материалы/eco.md",
+   "ustarevshih_par": 5
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fe_n_c.md",
+   "ustarevshih_par": 4
   },
   {
    "osnovanie": "реальные данные/материалы/bscco.md",
@@ -79,6 +99,10 @@
   {
    "osnovanie": "реальные данные/материалы/caf2.md",
    "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/elektrohromnyi_polimer_ecp.md",
+   "ustarevshih_par": 1
   },
   {
    "osnovanie": "реальные данные/материалы/chemraz.md",
@@ -112,6 +136,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "id/stem"
@@ -137,6 +171,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
    "zavisimyi": "реальные данные/материалы/ceramic_mlcc.md",
    "tip": "id/stem"
@@ -157,6 +201,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/flat-face_couplings_iso_16028.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flat-face_couplings_iso_16028.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/ibm_northpole.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "id/stem"
@@ -209,6 +263,16 @@
   {
    "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
    "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "материал"
   },
   {
@@ -244,6 +308,36 @@
   {
    "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
    "zavisimyi": "реальные данные/материалы/ceramic_mlcc.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/razryvnye_mufty_iso_16028.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/razryvnye_mufty_iso_16028.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "материал"
   },
   {
@@ -294,6 +388,36 @@
   {
    "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zubchataya_mufta.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zubchataya_mufta.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zubchataya_mufta.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "материал"
   },
   {
@@ -357,6 +481,36 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fvmq.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fvmq.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/gdbco.md",
    "zavisimyi": "реальные данные/материалы/bscco.md",
    "tip": "альтернатива"
@@ -372,6 +526,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/hnbr.md",
+   "zavisimyi": "реальные данные/материалы/eco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/hnbr.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/iir.md",
    "zavisimyi": "реальные данные/материалы/biir.md",
    "tip": "альтернатива"
@@ -379,6 +543,11 @@
   {
    "osnovanie": "реальные данные/материалы/iir.md",
    "zavisimyi": "реальные данные/материалы/ciir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/iir.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
    "tip": "альтернатива"
   },
   {
@@ -412,6 +581,41 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/eco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/ndbco.md",
    "zavisimyi": "реальные данные/материалы/bscco.md",
    "tip": "альтернатива"
@@ -437,8 +641,58 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/eco.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/eco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
    "zavisimyi": "реальные данные/материалы/caf2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pd_c.md",
+   "zavisimyi": "реальные данные/материалы/fe_n_c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pt_carbon.md",
+   "zavisimyi": "реальные данные/материалы/fe_n_c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ptco.md",
+   "zavisimyi": "реальные данные/материалы/fe_n_c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ptni.md",
+   "zavisimyi": "реальные данные/материалы/fe_n_c.md",
    "tip": "альтернатива"
   },
   {
@@ -449,6 +703,16 @@
   {
    "osnovanie": "реальные данные/материалы/rubber.md",
    "zavisimyi": "реальные данные/материалы/ciir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/rubber.md",
+   "zavisimyi": "реальные данные/материалы/csm.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/rubber.md",
+   "zavisimyi": "реальные данные/материалы/epm.md",
    "tip": "альтернатива"
   },
   {
@@ -487,6 +751,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/xnbr.md",
+   "zavisimyi": "реальные данные/материалы/eco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/xnbr.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/zns.md",
    "zavisimyi": "реальные данные/материалы/caf2.md",
    "tip": "альтернатива"
@@ -494,6 +768,16 @@
   {
    "osnovanie": "реальные данные/стандарты/ASTM C638.md",
    "zavisimyi": "реальные данные/материалы/concrete_barite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D1418.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D2240.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "md-ссылка"
   },
   {
@@ -537,6 +821,16 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ISO 179.md",
+   "zavisimyi": "реальные данные/материалы/elektrohromnyi_polimer_ecp.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 3601.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/JEDEC JESD22-A104.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "md-ссылка"
@@ -560,6 +854,11 @@
    "osnovanie": "реальные данные/стандарты/ГОСТ 27006-2019.md",
    "zavisimyi": "реальные данные/материалы/concrete_barite.md",
    "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/lite_dermy.md",
+   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "материал"
   },
   {
    "osnovanie": "реальные данные/технологии/pressovanie_blokov_vv.md",
