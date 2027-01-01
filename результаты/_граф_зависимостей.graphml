@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3046</data>
     <data key="g3">2431</data>
-    <data key="g4">182</data>
+    <data key="g4">358</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8403,7 +8403,7 @@
     <node id="реальные данные/материалы/e-steklo.md">
       <data key="n0">material_e-steklo</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/e250.md">
       <data key="n0">material_e250</data>
@@ -8428,7 +8428,7 @@
     <node id="реальные данные/материалы/ectfe.md">
       <data key="n0">material_ectfe</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-22</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/electrical_steel.md">
       <data key="n0">material_electrical_steel</data>
@@ -8443,12 +8443,12 @@
     <node id="реальные данные/материалы/emc_underfill.md">
       <data key="n0">material_emc_underfill</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/epdm-kevlar.md">
       <data key="n0">material_epdm-kevlar</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/epdm.md">
       <data key="n0">material_epdm</data>
@@ -8463,17 +8463,17 @@
     <node id="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="n0">material_epoksid_epon_828_teta</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/epotek_301-2.md">
       <data key="n0">material_epotek_301-2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-13</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/epoxy_molding.md">
       <data key="n0">material_epoxy_molding</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/fe_n_c.md">
       <data key="n0">material_fe_n_c</data>
@@ -8513,7 +8513,7 @@
     <node id="реальные данные/материалы/fvmq.md">
       <data key="n0">material_fvmq</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/gallinstan.md">
       <data key="n0">material_gallinstan</data>
@@ -8538,7 +8538,7 @@
     <node id="реальные данные/материалы/gdbco.md">
       <data key="n0">material_gdbco</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/gete_n.md">
       <data key="n0">material_gete_n</data>
@@ -22365,11 +22365,11 @@
     </edge>
     <edge id="e272" source="работа и и/изделия/halve.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e273" source="работа и и/изделия/halve.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e274" source="работа и и/изделия/halve.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -24473,11 +24473,11 @@
     </edge>
     <edge id="e799" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e800" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e801" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -26257,15 +26257,15 @@
     </edge>
     <edge id="e1245" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1246" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1247" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1248" source="реальные данные/изделия/betavoltaiki.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">id/stem</data>
@@ -26485,11 +26485,11 @@
     </edge>
     <edge id="e1302" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1303" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1304" source="реальные данные/изделия/bldc.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -28125,15 +28125,15 @@
     </edge>
     <edge id="e1712" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1713" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1714" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e1715" source="реальные данные/изделия/brainchip_akida_2.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -29721,11 +29721,11 @@
     </edge>
     <edge id="e2111" source="реальные данные/изделия/copv.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2112" source="реальные данные/изделия/copv.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2113" source="реальные данные/изделия/copv.md" target="реальные данные/материалы/ss_316l.md">
       <data key="e0">id/stem</data>
@@ -33145,11 +33145,11 @@
     </edge>
     <edge id="e2967" source="реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2968" source="реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2969" source="реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md" target="реальные данные/материалы/fkm-silikon.md">
       <data key="e0">id/stem</data>
@@ -39045,15 +39045,15 @@
     </edge>
     <edge id="e4442" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4443" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4444" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4445" source="реальные данные/изделия/gr801_noel-v_risc-v.md" target="реальные данные/материалы/splav_sn-pb.md">
       <data key="e0">id/stem</data>
@@ -41293,15 +41293,15 @@
     </edge>
     <edge id="e5004" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5005" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5006" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5007" source="реальные данные/изделия/ibm_northpole.md" target="реальные данные/технологии/anderfill.md">
       <data key="e0">id/stem</data>
@@ -44249,11 +44249,11 @@
     </edge>
     <edge id="e5743" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5744" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e5745" source="реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -45889,11 +45889,11 @@
     </edge>
     <edge id="e6153" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6154" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6155" source="реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -47553,11 +47553,11 @@
     </edge>
     <edge id="e6569" source="реальные данные/изделия/legkii_bpla_planer_raven.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6570" source="реальные данные/изделия/legkii_bpla_planer_raven.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e6571" source="реальные данные/изделия/legkii_bpla_planer_raven.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -53329,11 +53329,11 @@
     </edge>
     <edge id="e8013" source="реальные данные/изделия/mems-imu.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8014" source="реальные данные/изделия/mems-imu.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8015" source="реальные данные/изделия/mems-imu.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -59097,15 +59097,15 @@
     </edge>
     <edge id="e9455" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9456" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9457" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9458" source="реальные данные/изделия/ni-63_betavoltaik_4h-sic.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">id/stem</data>
@@ -59357,15 +59357,15 @@
     </edge>
     <edge id="e9520" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9521" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9522" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9523" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">id/stem</data>
@@ -67753,15 +67753,15 @@
     </edge>
     <edge id="e11619" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11620" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11621" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11622" source="реальные данные/изделия/sic_mosfet.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">id/stem</data>
@@ -69237,15 +69237,15 @@
     </edge>
     <edge id="e11990" source="реальные данные/изделия/stm32.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11991" source="реальные данные/изделия/stm32.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11992" source="реальные данные/изделия/stm32.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11993" source="реальные данные/изделия/stm32.md" target="реальные данные/стандарты/ETSI EN 301 489.md">
       <data key="e0">стандарт</data>
@@ -69473,15 +69473,15 @@
     </edge>
     <edge id="e12049" source="реальные данные/изделия/stm32h743.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12050" source="реальные данные/изделия/stm32h743.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12051" source="реальные данные/изделия/stm32h743.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12052" source="реальные данные/изделия/stm32h743.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">id/stem</data>
@@ -78021,7 +78021,7 @@
     </edge>
     <edge id="e14186" source="реальные данные/материалы/12035-04-0.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14187" source="реальные данные/материалы/12035-04-0.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -78885,7 +78885,7 @@
     </edge>
     <edge id="e14402" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/материалы/ectfe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14403" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/материалы/fep.md">
       <data key="e0">альтернатива</data>
@@ -79185,7 +79185,7 @@
     </edge>
     <edge id="e14477" source="реальные данные/материалы/308068-56-6.md" target="реальные данные/материалы/e-steklo.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14478" source="реальные данные/материалы/308068-56-6.md" target="реальные данные/материалы/grafen.md">
       <data key="e0">альтернатива</data>
@@ -83033,7 +83033,7 @@
     </edge>
     <edge id="e15439" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/ectfe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15440" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">md-ссылка</data>
@@ -83169,11 +83169,11 @@
     </edge>
     <edge id="e15473" source="реальные данные/материалы/fvmq.md" target="реальные данные/материалы/fkm-silikon.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15474" source="реальные данные/материалы/fvmq.md" target="реальные данные/материалы/fkm-silikon.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15475" source="реальные данные/материалы/fvmq.md" target="реальные данные/материалы/hnbr.md">
       <data key="e0">md-ссылка</data>
@@ -83273,7 +83273,7 @@
     </edge>
     <edge id="e15499" source="реальные данные/материалы/gdbco.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15500" source="реальные данные/материалы/gdbco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -83465,7 +83465,7 @@
     </edge>
     <edge id="e15547" source="реальные данные/материалы/hnbr.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15548" source="реальные данные/материалы/hnbr.md" target="реальные данные/материалы/nbr.md">
       <data key="e0">альтернатива</data>
@@ -83705,7 +83705,7 @@
     </edge>
     <edge id="e15607" source="реальные данные/материалы/karbon.md" target="реальные данные/материалы/e-steklo.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15608" source="реальные данные/материалы/karbon.md" target="реальные данные/материалы/steklouglerod.md">
       <data key="e0">альтернатива</data>
@@ -84245,11 +84245,11 @@
     </edge>
     <edge id="e15742" source="реальные данные/материалы/nbr.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15743" source="реальные данные/материалы/nbr.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15744" source="реальные данные/материалы/nbr.md" target="реальные данные/материалы/hnbr.md">
       <data key="e0">md-ссылка</data>
@@ -84385,7 +84385,7 @@
     </edge>
     <edge id="e15777" source="реальные данные/материалы/ndbco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15778" source="реальные данные/материалы/ndbco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -84477,11 +84477,11 @@
     </edge>
     <edge id="e15800" source="реальные данные/материалы/neopren.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15801" source="реальные данные/материалы/neopren.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15802" source="реальные данные/материалы/neopren.md" target="реальные данные/материалы/hnbr.md">
       <data key="e0">md-ссылка</data>
@@ -85189,7 +85189,7 @@
     </edge>
     <edge id="e15978" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/ectfe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15979" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/fep.md">
       <data key="e0">md-ссылка</data>
@@ -85201,7 +85201,7 @@
     </edge>
     <edge id="e15981" source="реальные данные/материалы/plastic_qfp.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15982" source="реальные данные/материалы/pm-147.md" target="реальные данные/материалы/ni-63.md">
       <data key="e0">альтернатива</data>
@@ -85933,7 +85933,7 @@
     </edge>
     <edge id="e16164" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16165" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -87189,7 +87189,7 @@
     </edge>
     <edge id="e16478" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16479" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/hnbr.md">
       <data key="e0">альтернатива</data>
@@ -87869,7 +87869,7 @@
     </edge>
     <edge id="e16648" source="реальные данные/стандарты/ASTM D1002.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16649" source="реальные данные/стандарты/ASTM D1418.md" target="реальные данные/материалы/fkm-silikon.md">
       <data key="e0">md-ссылка</data>
@@ -90333,7 +90333,7 @@
     </edge>
     <edge id="e17264" source="реальные данные/стандарты/ISO 10993.md" target="реальные данные/материалы/epotek_301-2.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17265" source="реальные данные/стандарты/ISO 10993.md" target="реальные данные/материалы/silicone-textile_composite.md">
       <data key="e0">md-ссылка</data>
@@ -91545,7 +91545,7 @@
     </edge>
     <edge id="e17567" source="реальные данные/стандарты/JEDEC JESD22-A104.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17568" source="реальные данные/стандарты/JEDEC JESD22.md" target="реальные данные/изделия/memristornye_matritsy_часть_bit_sense.md">
       <data key="e0">md-ссылка</data>
@@ -92705,7 +92705,7 @@
     </edge>
     <edge id="e17857" source="реальные данные/стандарты/SB-U-01…04.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17858" source="реальные данные/стандарты/SEMI M1.md" target="реальные данные/изделия/brainchip_akida_2_часть_die.md">
       <data key="e0">md-ссылка</data>
@@ -92773,7 +92773,7 @@
     </edge>
     <edge id="e17874" source="реальные данные/стандарты/UL 94.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17875" source="реальные данные/стандарты/UL 94.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">md-ссылка</data>
@@ -93429,7 +93429,7 @@
     </edge>
     <edge id="e18038" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18039" source="результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -93793,7 +93793,7 @@
     </edge>
     <edge id="e18129" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18130" source="результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -94777,7 +94777,7 @@
     </edge>
     <edge id="e18375" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18376" source="результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -95149,7 +95149,7 @@
     </edge>
     <edge id="e18468" source="результаты/модели/cameron_phillips/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18469" source="результаты/модели/cameron_phillips/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -95877,7 +95877,7 @@
     </edge>
     <edge id="e18650" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18651" source="результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -96293,7 +96293,7 @@
     </edge>
     <edge id="e18754" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18755" source="результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -96861,7 +96861,7 @@
     </edge>
     <edge id="e18896" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18897" source="результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -97241,7 +97241,7 @@
     </edge>
     <edge id="e18991" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18992" source="результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -97657,7 +97657,7 @@
     </edge>
     <edge id="e19095" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19096" source="результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -98205,7 +98205,7 @@
     </edge>
     <edge id="e19232" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19233" source="результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -98665,7 +98665,7 @@
     </edge>
     <edge id="e19347" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19348" source="результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -99037,7 +99037,7 @@
     </edge>
     <edge id="e19440" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19441" source="результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -99541,7 +99541,7 @@
     </edge>
     <edge id="e19566" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19567" source="результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -100425,7 +100425,7 @@
     </edge>
     <edge id="e19787" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19788" source="результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -101413,7 +101413,7 @@
     </edge>
     <edge id="e20034" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20035" source="результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -101969,7 +101969,7 @@
     </edge>
     <edge id="e20173" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20174" source="результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -102357,7 +102357,7 @@
     </edge>
     <edge id="e20270" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20271" source="результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -102957,7 +102957,7 @@
     </edge>
     <edge id="e20420" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20421" source="результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -103457,7 +103457,7 @@
     </edge>
     <edge id="e20545" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20546" source="результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -103853,7 +103853,7 @@
     </edge>
     <edge id="e20644" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20645" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -103909,7 +103909,7 @@
     </edge>
     <edge id="e20658" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20659" source="результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -104045,7 +104045,7 @@
     </edge>
     <edge id="e20692" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/материалы/emc_underfill.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20693" source="результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md" target="реальные данные/технологии/anderfill.md">
       <data key="e0">используемая технология</data>
@@ -104261,7 +104261,7 @@
     </edge>
     <edge id="e20746" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20747" source="результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -104761,7 +104761,7 @@
     </edge>
     <edge id="e20871" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20872" source="результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -105261,7 +105261,7 @@
     </edge>
     <edge id="e20996" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20997" source="результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -105761,7 +105761,7 @@
     </edge>
     <edge id="e21121" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21122" source="результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -106261,7 +106261,7 @@
     </edge>
     <edge id="e21246" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21247" source="результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -106865,7 +106865,7 @@
     </edge>
     <edge id="e21397" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21398" source="результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -107261,7 +107261,7 @@
     </edge>
     <edge id="e21496" source="результаты/модели/marcus_wright/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21497" source="результаты/модели/marcus_wright/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -107713,7 +107713,7 @@
     </edge>
     <edge id="e21609" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21610" source="результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -108241,7 +108241,7 @@
     </edge>
     <edge id="e21741" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21742" source="результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -108705,7 +108705,7 @@
     </edge>
     <edge id="e21857" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21858" source="результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -109093,7 +109093,7 @@
     </edge>
     <edge id="e21954" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e21955" source="результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -109593,7 +109593,7 @@
     </edge>
     <edge id="e22079" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22080" source="результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -110057,7 +110057,7 @@
     </edge>
     <edge id="e22195" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22196" source="результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -110521,7 +110521,7 @@
     </edge>
     <edge id="e22311" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22312" source="результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -110985,7 +110985,7 @@
     </edge>
     <edge id="e22427" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22428" source="результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -111449,7 +111449,7 @@
     </edge>
     <edge id="e22543" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22544" source="результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -111921,7 +111921,7 @@
     </edge>
     <edge id="e22661" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22662" source="результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -112393,7 +112393,7 @@
     </edge>
     <edge id="e22779" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22780" source="результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -112845,7 +112845,7 @@
     </edge>
     <edge id="e22892" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e22893" source="результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -113297,7 +113297,7 @@
     </edge>
     <edge id="e23005" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23006" source="результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -113785,7 +113785,7 @@
     </edge>
     <edge id="e23127" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23128" source="результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -114213,7 +114213,7 @@
     </edge>
     <edge id="e23234" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23235" source="результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -114665,7 +114665,7 @@
     </edge>
     <edge id="e23347" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23348" source="результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -115053,7 +115053,7 @@
     </edge>
     <edge id="e23444" source="результаты/модели/rev9/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23445" source="результаты/модели/rev9/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -115253,7 +115253,7 @@
     </edge>
     <edge id="e23494" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23495" source="результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -115649,7 +115649,7 @@
     </edge>
     <edge id="e23593" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23594" source="результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -116029,7 +116029,7 @@
     </edge>
     <edge id="e23688" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23689" source="результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -116409,7 +116409,7 @@
     </edge>
     <edge id="e23783" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23784" source="результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -116789,7 +116789,7 @@
     </edge>
     <edge id="e23878" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23879" source="результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -117169,7 +117169,7 @@
     </edge>
     <edge id="e23973" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e23974" source="результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -117521,7 +117521,7 @@
     </edge>
     <edge id="e24061" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24062" source="результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -117949,7 +117949,7 @@
     </edge>
     <edge id="e24168" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24169" source="результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -118409,7 +118409,7 @@
     </edge>
     <edge id="e24283" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24284" source="результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -118697,7 +118697,7 @@
     </edge>
     <edge id="e24355" source="результаты/модели/skynet_core/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24356" source="результаты/модели/skynet_core/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -118965,7 +118965,7 @@
     </edge>
     <edge id="e24422" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24423" source="результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -119261,7 +119261,7 @@
     </edge>
     <edge id="e24496" source="результаты/модели/skynet_defense_grid/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24497" source="результаты/модели/skynet_defense_grid/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -119397,7 +119397,7 @@
     </edge>
     <edge id="e24530" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24531" source="результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -119805,7 +119805,7 @@
     </edge>
     <edge id="e24632" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24633" source="результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -120213,7 +120213,7 @@
     </edge>
     <edge id="e24734" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24735" source="результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -120681,7 +120681,7 @@
     </edge>
     <edge id="e24851" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24852" source="результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -121077,7 +121077,7 @@
     </edge>
     <edge id="e24950" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24951" source="результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -121529,7 +121529,7 @@
     </edge>
     <edge id="e25063" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25064" source="результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -122073,7 +122073,7 @@
     </edge>
     <edge id="e25199" source="результаты/модели/t1000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25200" source="результаты/модели/t1000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -122233,7 +122233,7 @@
     </edge>
     <edge id="e25239" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25240" source="результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -122545,7 +122545,7 @@
     </edge>
     <edge id="e25317" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25318" source="результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -123081,7 +123081,7 @@
     </edge>
     <edge id="e25451" source="результаты/модели/t1001/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25452" source="результаты/модели/t1001/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -123253,7 +123253,7 @@
     </edge>
     <edge id="e25494" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25495" source="результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -123677,7 +123677,7 @@
     </edge>
     <edge id="e25600" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25601" source="результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -124101,7 +124101,7 @@
     </edge>
     <edge id="e25706" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25707" source="результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -124517,7 +124517,7 @@
     </edge>
     <edge id="e25810" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25811" source="результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -124925,7 +124925,7 @@
     </edge>
     <edge id="e25912" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e25913" source="результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -125333,7 +125333,7 @@
     </edge>
     <edge id="e26014" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26015" source="результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -125805,7 +125805,7 @@
     </edge>
     <edge id="e26132" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26133" source="результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -126201,7 +126201,7 @@
     </edge>
     <edge id="e26231" source="результаты/модели/t3000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26232" source="результаты/модели/t3000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -126345,7 +126345,7 @@
     </edge>
     <edge id="e26267" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26268" source="результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -126793,7 +126793,7 @@
     </edge>
     <edge id="e26379" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26380" source="результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -127245,7 +127245,7 @@
     </edge>
     <edge id="e26492" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26493" source="результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -127649,7 +127649,7 @@
     </edge>
     <edge id="e26593" source="результаты/модели/t5000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26594" source="результаты/модели/t5000/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -127873,7 +127873,7 @@
     </edge>
     <edge id="e26649" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26650" source="результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -128269,7 +128269,7 @@
     </edge>
     <edge id="e26748" source="результаты/модели/t600/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26749" source="результаты/модели/t600/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -128421,7 +128421,7 @@
     </edge>
     <edge id="e26786" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26787" source="результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -128893,7 +128893,7 @@
     </edge>
     <edge id="e26904" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e26905" source="результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -129297,7 +129297,7 @@
     </edge>
     <edge id="e27005" source="результаты/модели/t70/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27006" source="результаты/модели/t70/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -129433,7 +129433,7 @@
     </edge>
     <edge id="e27039" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27040" source="результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -129865,7 +129865,7 @@
     </edge>
     <edge id="e27147" source="результаты/модели/t700/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27148" source="результаты/модели/t700/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -130029,7 +130029,7 @@
     </edge>
     <edge id="e27188" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27189" source="результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -130413,7 +130413,7 @@
     </edge>
     <edge id="e27284" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27285" source="результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -130809,7 +130809,7 @@
     </edge>
     <edge id="e27383" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27384" source="результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -131461,7 +131461,7 @@
     </edge>
     <edge id="e27546" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27547" source="результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -131833,7 +131833,7 @@
     </edge>
     <edge id="e27639" source="результаты/модели/t800/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27640" source="результаты/модели/t800/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -132037,7 +132037,7 @@
     </edge>
     <edge id="e27690" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27691" source="результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -132465,7 +132465,7 @@
     </edge>
     <edge id="e27797" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27798" source="результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -132877,7 +132877,7 @@
     </edge>
     <edge id="e27900" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27901" source="результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -133321,7 +133321,7 @@
     </edge>
     <edge id="e28011" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28012" source="результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -133709,7 +133709,7 @@
     </edge>
     <edge id="e28108" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28109" source="результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -134257,7 +134257,7 @@
     </edge>
     <edge id="e28245" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28246" source="результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -134649,7 +134649,7 @@
     </edge>
     <edge id="e28343" source="результаты/модели/t850/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28344" source="результаты/модели/t850/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -134809,7 +134809,7 @@
     </edge>
     <edge id="e28383" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28384" source="результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -135193,7 +135193,7 @@
     </edge>
     <edge id="e28479" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28480" source="результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -135581,7 +135581,7 @@
     </edge>
     <edge id="e28576" source="результаты/модели/t888/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28577" source="результаты/модели/t888/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -135777,7 +135777,7 @@
     </edge>
     <edge id="e28625" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28626" source="результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -136333,7 +136333,7 @@
     </edge>
     <edge id="e28764" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28765" source="результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -136729,7 +136729,7 @@
     </edge>
     <edge id="e28863" source="результаты/модели/t900/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28864" source="результаты/модели/t900/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -137093,7 +137093,7 @@
     </edge>
     <edge id="e28954" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e28955" source="результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -137501,7 +137501,7 @@
     </edge>
     <edge id="e29056" source="результаты/модели/t950/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29057" source="результаты/модели/t950/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -137713,7 +137713,7 @@
     </edge>
     <edge id="e29109" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29110" source="результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -138145,7 +138145,7 @@
     </edge>
     <edge id="e29217" source="результаты/модели/t_rip/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29218" source="результаты/модели/t_rip/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -138405,7 +138405,7 @@
     </edge>
     <edge id="e29282" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29283" source="результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -138805,7 +138805,7 @@
     </edge>
     <edge id="e29382" source="результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29383" source="результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
@@ -138989,7 +138989,7 @@
     </edge>
     <edge id="e29428" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29429" source="результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -139325,7 +139325,7 @@
     </edge>
     <edge id="e29512" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29513" source="результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">используемый материал</data>
@@ -139621,7 +139621,7 @@
     </edge>
     <edge id="e29586" source="результаты/модели/turret/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/epoxy_molding.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29587" source="результаты/модели/turret/реальная реализация/sic_mosfet/_index.md" target="реальные данные/материалы/lead_free_solder.md">
       <data key="e0">используемый материал</data>
