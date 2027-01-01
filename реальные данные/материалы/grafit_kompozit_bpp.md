@@ -14,6 +14,7 @@ cas: null   # графитовый композит BPP (смесь) — еди�
   механические:
     плотность_кг_м3: 1950
     предел_прочности_МПа: 50   # 50 — номинал; диапазон 50–null (legacy-диапазон карточки; изостатический графит)
+    предел_прочности_на_изгиб_МПа: 38   # наихудшее табулированных композитных BPP: пропитанные пластины 65 об.% SG / 35 % смолы — 38 МПа (Guo, UT Austin; до пропитки 1.56) — низ; EG-композит 109 МПа (Yao 2017, ACS Energy Fuels); DOE target ≥ 25 МПа — требование, не измерение
     предел_текучести_МПа: 'не заполняется по причине: графит — хрупкое разрушение без текучести'
     модуль_юна_ГПа: 8   # изостатический графит ~8–11 ГПа (комментарий; карточка graphite базы) — наихудшее (минимум) диапазона 8–11: 8 — правило наихудших значений 2026-12-20
     коэффициент_пуассона: 0.2   # ~0.2 (комментарий карточки; как у изостатического графита)
@@ -106,7 +107,7 @@ cas: null   # графитовый композит BPP (смесь) — еди�
     url: 'https://www.cfccarbon.com/news/properties-of-fuel-cell-graphite-bipolar-plates.html'
     проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 38 МПа (Guo, UT Austin) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # grafit_kompozit_bpp
@@ -168,6 +169,8 @@ cas: null   # графитовый композит BPP (смесь) — еди�
 - DOE FCTO Bipolar Plates Workshop (Norley 2017) — Expanded graphite: интеркалированный flake graphite: https://www.energy.gov/sites/prod/files/2017/05/f34/fcto_bipolar_plates_workshop_norley.pdf
 - Dhakate et al. (2008), IJHE 33, 7146 — Expanded graphite-based composite bipolar plates: http://ui.adsabs.harvard.edu/abs/2008IJHE...33.7146D/abstract
 - Schunk Carbon Technology — Bipolar Plates (Durapower для PEMFC/DMFC): https://www.schunk-group.com/carbon-technology/en/products/bipolar-plates
+- Guo et al. (UT Austin) — Effect of Different Graphite Materials on Electrical and Mechanical Properties of Composite Bipolar Plates (пластины 65 об.% синтетический графит / 35 % смолы после пропитки: flexural 1.56 → 38 МПа) (детали — поле предел_прочности_на_изгиб_МПа): https://repositories.lib.utexas.edu/server/api/core/bitstreams/7324bb24-8b98-4583-9b83-1c7d43b10eec/content (проверено 2027-01-01 — сниппет поиска)
+- Yao et al. 2017 (ACS Energy Fuels 31(12):14320) — Highly Conductive and Strong Graphite-Phenolic Resin Composite for Bipolar Plates (EG-композит: плотность ~1.55 г/см³, flexural 109 МПа, модуль 24 ГПа) (детали — поле предел_прочности_на_изгиб_МПа): https://pubs.acs.org/en/fuem/article/31/12/14320/1514082 (проверено 2027-01-01 — сниппет поиска)
 
 ## Применение
 
