@@ -23,6 +23,7 @@ cas: null   # не заполняется по причине: многоком�
   механические:
     плотность_кг_м3: 1080   # оценка класса ABS: Wikipedia ABS 1,060–1,080 г/см³ — наихудшее (максимум) диапазона — правило наихудших значений 2026-12-20; инвариант семейства — карточка abs_plastik (1060); MABS-специфика — верификация
     предел_прочности_МПа: 43   # оценка класса ABS: Wikipedia-таблица ABS (tensile strength 43 МПа — карточка abs_plastik, тот же якорь); MABS-специфика — верификация
+    предел_прочности_на_изгиб_МПа: 68   # MABS: fabdigit ABS-vs-MABS 68 МПа; makeitfrom Transparent ABS 72 МПа — наихудшее (минимум) — правило наихудших значений 2026-12-20
     предел_текучести_МПа: 'не заполняется по причине: числового номинала в источниках сессии нет — долг поиска'
     модуль_юна_ГПа: 2.48   # оценка класса ABS: Wikipedia ABS (flexural modulus 2,48 ГПа); MABS-специфика — верификация
     коэффициент_пуассона: 'не заполняется по причине: в источниках сессии нет — долг поиска'
@@ -80,7 +81,7 @@ cas: null   # не заполняется по причине: многоком�
     url: 'https://en.wikipedia.org/wiki/Acrylonitrile_butadiene_styrene'
     проверено: '2026-12-26'
   создано: '2026-12-23'   # авто-заглушка sync_materials.py (альтернативы abs_plastik), заполнено партией CN-9 (issue №3375)
-  обновлено: '2026-12-26'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — 68 МПа (минимум fabdigit/makeitfrom) (issue №3375)
 ---
 
 # MABS (прозрачный ABS)
@@ -128,4 +129,6 @@ MABS (метилметакрилат-акрилонитрил-бутадиен-�
 - salesplastics «MABS Polymer for Impact Resistance & Clarity» (MABS = прозрачный ABS, «Clear ABS»): https://salesplastics.com/mabs (проверено 2026-12-26 — сниппет)
 - JMMCE 2012 «Effect of MMA–AN–BD–S» (отличная прозрачность и хорошая прочность): https://file.scirp.org/pdf/JMMCE20120400003_55334131.pdf (проверено 2026-12-26 — сниппет)
 - SAGE 2023 «Influence of construction method of submicron polybutadiene…» (MABS — спецгрейд на базе ABS, субмикронная морфология): https://journals.sagepub.com/doi/10.1177/08927057231158533 (проверено 2026-12-26 — сниппет)
+- fabdigit «ABS vs MABS: Key Differences & Uses» (MABS flexural strength 68 МПа; ABS 70 МПа): https://www.fabdigit.com/materials/compare/polymer-abs-vs-polymer-mabs (проверено 2027-01-01 — сниппет поиска)
+- makeitfrom «Transparent ABS» (flexural strength 72 МПа): https://www.makeitfrom.com/material-properties/Transparent-ABS (проверено 2027-01-01 — сниппет поиска)
 <!-- AI review: 2026-12-26 — партия CN-9 «полимеры» (issue №3375): карточка заполнена; cas null с причиной (сополимер); числовые свойства — честные долги поиска (в источниках сессии MABS описан качественно); химическая_стойкость v10.3 — числа 0–5 (оценки класса ABS); статус: пустой_шаблон → извлечено; check_cards.py: 0 ошибок -->
