@@ -15,12 +15,490 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
-  "pokrytyh_protokolom": 9009,
+  "ustarevshih_par": 88,
+  "pokrytyh_protokolom": 8956,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
+   "ustarevshih_par": 40
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bt_resin.md",
+   "ustarevshih_par": 11
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
+   "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/biir.md",
+   "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/c_4.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bscco.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bst.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bnt.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/caf2.md",
+   "ustarevshih_par": 2
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/copv.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/copv.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/copv.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/reshetchatyi_karkas.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/reshetchatyi_karkas.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/stm32h743.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/stm32h743.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12035-04-0.md",
+   "zavisimyi": "реальные данные/материалы/bscco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12626-81-2.md",
+   "zavisimyi": "реальные данные/материалы/bnt.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12626-81-2.md",
+   "zavisimyi": "реальные данные/материалы/bst.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12626-81-2.md",
+   "zavisimyi": "реальные данные/материалы/bst.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/bnt.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7429-90-5.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/catio3.md",
+   "zavisimyi": "реальные данные/материалы/bst.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ciir.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/gdbco.md",
+   "zavisimyi": "реальные данные/материалы/bscco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/iir.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/knn.md",
+   "zavisimyi": "реальные данные/материалы/bnt.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ndbco.md",
+   "zavisimyi": "реальные данные/материалы/bscco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
+   "zavisimyi": "реальные данные/материалы/caf2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/rubber.md",
+   "zavisimyi": "реальные данные/материалы/biir.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/smbco.md",
+   "zavisimyi": "реальные данные/материалы/bscco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/spring_steel.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stekloplastik.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/zns.md",
+   "zavisimyi": "реальные данные/материалы/caf2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D4018.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D7290.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IPC-4101.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IPC-4101.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IPC-6012.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/JEDEC JESD22-A104.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MGC BT resin.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MGC HFBT.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/US4456712A.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/pressovanie_blokov_vv.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_корпус/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_планер/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_планер/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md",
+   "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md",
+   "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/reshetchatyi_karkas/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/доработанная ии реализация/часть_rev9_endoskeleton/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/часть_core_бронекапсула/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_укрепления/_index.md",
+   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "используемый материал"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
