@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1745,
-  "pokrytyh_protokolom": 7440,
+  "ustarevshih_par": 1766,
+  "pokrytyh_protokolom": 7431,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -125,10 +125,6 @@
    "ustarevshih_par": 11
   },
   {
-   "osnovanie": "реальные данные/материалы/bronze_cusn.md",
-   "ustarevshih_par": 11
-  },
-  {
    "osnovanie": "реальные данные/материалы/bt_resin.md",
    "ustarevshih_par": 11
   },
@@ -138,6 +134,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/7439-93-2.md",
+   "ustarevshih_par": 10
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bronze_cusn.md",
    "ustarevshih_par": 10
   },
   {
@@ -159,6 +159,10 @@
   {
    "osnovanie": "реальные данные/материалы/hadfield_steel.md",
    "ustarevshih_par": 8
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nife_gdc.md",
+   "ustarevshih_par": 7
   },
   {
    "osnovanie": "реальные данные/материалы/c_4.md",
@@ -257,6 +261,10 @@
    "ustarevshih_par": 4
   },
   {
+   "osnovanie": "реальные данные/материалы/invar_36.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/mrnk.md",
    "ustarevshih_par": 3
   },
@@ -329,7 +337,19 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/sr-90.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/bnt.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/skutterudit.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/half-heusler.md",
    "ustarevshih_par": 3
   },
   {
@@ -389,36 +409,16 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/po-210.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/ectfe.md",
    "ustarevshih_par": 2
   },
   {
    "osnovanie": "реальные данные/материалы/cuag0_1.md",
    "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-55-3.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/metglas.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sac305.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/stekloplastik.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pc_pbt_splav.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/yb_kgw_kristall.md",
-   "ustarevshih_par": 1
   }
  ],
  "ustarevshie_pary": [
@@ -1863,6 +1863,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/razryvnye_mufty_iso_16028.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
    "tip": "id/stem"
@@ -2478,8 +2493,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/1304-82-1.md",
+   "zavisimyi": "реальные данные/материалы/half-heusler.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1304-82-1.md",
+   "zavisimyi": "реальные данные/материалы/skutterudit.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/1317-33-5.md",
    "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14596-10-2.md",
+   "zavisimyi": "реальные данные/материалы/po-210.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14596-10-2.md",
+   "zavisimyi": "реальные данные/материалы/sr-90.md",
    "tip": "альтернатива"
   },
   {
@@ -2793,6 +2828,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/ac-227.md",
+   "zavisimyi": "реальные данные/материалы/po-210.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/al_6061-t6.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "альтернатива"
@@ -2800,6 +2840,11 @@
   {
    "osnovanie": "реальные данные/материалы/al_6063-t5.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/am241_oxide.md",
+   "zavisimyi": "реальные данные/материалы/sr-90.md",
    "tip": "альтернатива"
   },
   {
@@ -3088,6 +3133,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/kovar.md",
+   "zavisimyi": "реальные данные/материалы/invar_36.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/latun_c36000.md",
    "zavisimyi": "реальные данные/материалы/bronze_cusn.md",
    "tip": "альтернатива"
@@ -3098,8 +3148,8 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/latun_cw724r.md",
-   "zavisimyi": "реальные данные/материалы/bronze_cusn.md",
+   "osnovanie": "реальные данные/материалы/latun_c36000.md",
+   "zavisimyi": "реальные данные/материалы/latun_cw724r.md",
    "tip": "альтернатива"
   },
   {
@@ -3120,6 +3170,16 @@
   {
    "osnovanie": "реальные данные/материалы/magnitotverdyi_ferrit.md",
    "zavisimyi": "реальные данные/материалы/srfe12o19.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/n42.md",
+   "zavisimyi": "реальные данные/материалы/invar_36.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ni-63.md",
+   "zavisimyi": "реальные данные/материалы/sr-90.md",
    "tip": "альтернатива"
   },
   {
@@ -3148,6 +3208,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/pbte_te1010.md",
+   "zavisimyi": "реальные данные/материалы/half-heusler.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pbte_te1010.md",
+   "zavisimyi": "реальные данные/материалы/skutterudit.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/q345b.md",
    "zavisimyi": "реальные данные/материалы/a572.md",
    "tip": "альтернатива"
@@ -3170,6 +3240,16 @@
   {
    "osnovanie": "реальные данные/материалы/sige.md",
    "zavisimyi": "реальные данные/материалы/bi-sb.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sige.md",
+   "zavisimyi": "реальные данные/материалы/half-heusler.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sige.md",
+   "zavisimyi": "реальные данные/материалы/skutterudit.md",
    "tip": "альтернатива"
   },
   {
@@ -3310,6 +3390,11 @@
   {
    "osnovanie": "реальные данные/материалы/steklouglerod.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/superinvar.md",
+   "zavisimyi": "реальные данные/материалы/invar_36.md",
    "tip": "альтернатива"
   },
   {
@@ -4618,6 +4703,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
@@ -4695,6 +4785,11 @@
   {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/r23m_kartech/_index.md",
    "zavisimyi": "реальные данные/материалы/hadfield_steel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
    "tip": "используемый материал"
   },
   {
@@ -6873,6 +6968,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
@@ -6945,6 +7045,11 @@
   {
    "osnovanie": "результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/ndfeb.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/nife_gdc.md",
    "tip": "используемый материал"
   },
   {
