@@ -1,7 +1,7 @@
 {
  "svodka": {
   "kartochek": 4374,
-  "s_datami": 3053,
+  "s_datami": 3054,
   "reber_vsego": 30249,
   "reber_po_tipam": {
    "id/stem": 7693,
@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 983,
-  "pokrytyh_protokolom": 8172,
+  "ustarevshih_par": 1059,
+  "pokrytyh_protokolom": 8121,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -61,6 +61,10 @@
    "ustarevshih_par": 40
   },
   {
+   "osnovanie": "реальные данные/материалы/rubber.md",
+   "ustarevshih_par": 35
+  },
+  {
    "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
    "ustarevshih_par": 30
   },
@@ -77,6 +81,14 @@
    "ustarevshih_par": 25
   },
   {
+   "osnovanie": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "ustarevshih_par": 22
+  },
+  {
+   "osnovanie": "реальные данные/материалы/silicone-textile_composite.md",
+   "ustarevshih_par": 20
+  },
+  {
    "osnovanie": "реальные данные/материалы/carbon_ptfe.md",
    "ustarevshih_par": 13
   },
@@ -85,15 +97,7 @@
    "ustarevshih_par": 12
   },
   {
-   "osnovanie": "реальные данные/материалы/nbr.md",
-   "ustarevshih_par": 12
-  },
-  {
    "osnovanie": "реальные данные/материалы/bt_resin.md",
-   "ustarevshih_par": 11
-  },
-  {
-   "osnovanie": "реальные данные/материалы/neopren.md",
    "ustarevshih_par": 11
   },
   {
@@ -101,8 +105,16 @@
    "ustarevshih_par": 11
   },
   {
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "ustarevshih_par": 9
+  },
+  {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
    "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
+   "ustarevshih_par": 8
   },
   {
    "osnovanie": "реальные данные/материалы/c_4.md",
@@ -141,23 +153,11 @@
    "ustarevshih_par": 5
   },
   {
-   "osnovanie": "реальные данные/материалы/polibutadien.md",
-   "ustarevshih_par": 5
+   "osnovanie": "реальные данные/материалы/silikonovyi_elastomer.md",
+   "ustarevshih_par": 4
   },
   {
    "osnovanie": "реальные данные/материалы/petg.md",
-   "ustarevshih_par": 4
-  },
-  {
-   "osnovanie": "реальные данные/материалы/epm.md",
-   "ustarevshih_par": 4
-  },
-  {
-   "osnovanie": "реальные данные/материалы/biir.md",
-   "ustarevshih_par": 4
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ciir.md",
    "ustarevshih_par": 4
   },
   {
@@ -189,7 +189,23 @@
    "ustarevshih_par": 3
   },
   {
-   "osnovanie": "реальные данные/материалы/csm.md",
+   "osnovanie": "реальные данные/материалы/epm.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/biir.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/polibutadien.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ciir.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sbr.md",
    "ustarevshih_par": 3
   },
   {
@@ -217,6 +233,10 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/silikon-pena_20_30_shore_a.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/bst.md",
    "ustarevshih_par": 2
   },
@@ -234,6 +254,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/magnitnaya_rezina_ferritovyi_poroshok.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/csm.md",
    "ustarevshih_par": 2
   },
   {
@@ -257,7 +281,15 @@
    "ustarevshih_par": 1
   },
   {
+   "osnovanie": "реальные данные/материалы/rvc.md",
+   "ustarevshih_par": 1
+  },
+  {
    "osnovanie": "реальные данные/материалы/p_vdf-trfe.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/silica_aerogel_blanket.md",
    "ustarevshih_par": 1
   },
   {
@@ -398,6 +430,11 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/anehoichnye_plitki.md",
+   "zavisimyi": "реальные данные/материалы/silikon-pena_20_30_shore_a.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/изделия/apligraf.md",
    "zavisimyi": "реальные данные/материалы/kollagen.md",
    "tip": "id/stem"
@@ -558,6 +595,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "id/stem"
@@ -688,6 +735,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/silikonovyi_elastomer.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/silikonovyi_elastomer.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/silikonovyi_elastomer.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/gr801_noel-v_risc-v.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -730,6 +792,16 @@
   {
    "osnovanie": "реальные данные/изделия/hasel.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "материал"
   },
   {
@@ -830,6 +902,21 @@
   {
    "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "материал"
   },
   {
@@ -983,6 +1070,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
    "zavisimyi": "реальные данные/материалы/neilonovaya_nit.md",
    "tip": "id/stem"
@@ -995,6 +1097,21 @@
   {
    "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
    "zavisimyi": "реальные данные/материалы/neilonovaya_nit.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "материал"
   },
   {
@@ -1128,6 +1245,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/ni-63_betavoltaik_4h-sic.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -1258,6 +1390,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/sic_mosfet.md",
    "zavisimyi": "реальные данные/материалы/epotek_301-2.md",
    "tip": "id/stem"
@@ -1271,6 +1413,11 @@
    "osnovanie": "реальные данные/изделия/sic_mosfet.md",
    "zavisimyi": "реальные данные/материалы/epotek_301-2.md",
    "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/silikonovaya_kozha_epidermis.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/изделия/sot-mram.md",
@@ -1295,6 +1442,21 @@
   {
    "osnovanie": "реальные данные/изделия/starlink_mini.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/steel_track_links_t158.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/steel_track_links_t158.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/steel_track_links_t158.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "материал"
   },
   {
@@ -1788,6 +1950,26 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/sbr.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/sbr.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/fep.md",
    "zavisimyi": "реальные данные/материалы/ectfe.md",
    "tip": "альтернатива"
@@ -1828,6 +2010,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/iir.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/ito.md",
    "zavisimyi": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
    "tip": "альтернатива"
@@ -1838,46 +2025,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/biir.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/ciir.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/csm.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/epm.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/neopren.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/rubber.md",
-   "zavisimyi": "реальные данные/материалы/polibutadien.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/sacnt_sf.md",
    "zavisimyi": "реальные данные/материалы/cnt_kompozit.md",
    "tip": "md-ссылка"
@@ -1885,26 +2032,6 @@
   {
    "osnovanie": "реальные данные/материалы/sacnt_sf.md",
    "zavisimyi": "реальные данные/материалы/cnt_kompozit.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sbr.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sbr.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sbr.md",
-   "zavisimyi": "реальные данные/материалы/polibutadien.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/silicone-textile_composite.md",
-   "zavisimyi": "реальные данные/материалы/neopren.md",
    "tip": "альтернатива"
   },
   {
@@ -1930,6 +2057,16 @@
   {
    "osnovanie": "реальные данные/материалы/snr.md",
    "zavisimyi": "реальные данные/материалы/polibutadien.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/snr.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/snr.md",
+   "zavisimyi": "реальные данные/материалы/sbr.md",
    "tip": "альтернатива"
   },
   {
@@ -2023,6 +2160,16 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM C1728.md",
+   "zavisimyi": "реальные данные/материалы/silica_aerogel_blanket.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM C518.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM C638.md",
    "zavisimyi": "реальные данные/материалы/concrete_barite.md",
    "tip": "md-ссылка"
@@ -2035,6 +2182,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ASTM D1418.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D1621.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "md-ссылка"
   },
   {
@@ -2053,6 +2205,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM D3786.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM D4018.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "md-ссылка"
@@ -2068,13 +2225,33 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM D578.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D6413.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM D6641.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM D695.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM D7290.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D751.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
    "tip": "md-ссылка"
   },
   {
@@ -2100,6 +2277,11 @@
   {
    "osnovanie": "реальные данные/стандарты/DIN 1494.md",
    "zavisimyi": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 60243-1.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "md-ссылка"
   },
   {
@@ -2148,6 +2330,16 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ISO 10993.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 1183-1.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ISO 179.md",
    "zavisimyi": "реальные данные/материалы/elektrohromnyi_polimer_ecp.md",
    "tip": "md-ссылка"
@@ -2160,6 +2352,21 @@
   {
    "osnovanie": "реальные данные/стандарты/ISO 179.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 22007-2.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 2286-2.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 2781.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "md-ссылка"
   },
   {
@@ -2253,6 +2460,11 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/технологии/lite_podlozhki.md",
+   "zavisimyi": "реальные данные/материалы/silikon-pena_20_30_shore_a.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/технологии/medlennoe_ohlazhdenie.md",
    "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "материал"
@@ -2280,6 +2492,11 @@
   {
    "osnovanie": "реальные данные/технологии/zalivka_pcm_rt35.md",
    "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/zapolnenie_por_rvc-matriksa_solevym_rastvorom.md",
+   "zavisimyi": "реальные данные/материалы/rvc.md",
    "tip": "материал"
   },
   {
@@ -2338,6 +2555,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/cameron_phillips/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/доработанная ии реализация/часть_cameron_ткань_кожа/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -2375,6 +2602,11 @@
   {
    "osnovanie": "результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md",
    "zavisimyi": "реальные данные/материалы/petg.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikonovyi_elastomer.md",
    "tip": "используемый материал"
   },
   {
@@ -2525,6 +2757,11 @@
   {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md",
    "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "используемый материал"
   },
   {
@@ -2688,6 +2925,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -2755,6 +2997,16 @@
   {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_акустическая_облицовка/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "используемый материал"
   },
   {
@@ -2840,6 +3092,21 @@
   {
    "osnovanie": "результаты/модели/hk_walker/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_змеевидный_корпус/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "используемый материал"
   },
   {
@@ -2958,6 +3225,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3005,6 +3277,11 @@
   {
    "osnovanie": "результаты/модели/lav21/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "используемый материал"
   },
   {
@@ -3058,6 +3335,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3105,6 +3387,11 @@
   {
    "osnovanie": "результаты/модели/lav41/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "используемый материал"
   },
   {
@@ -3158,6 +3445,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav51/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3190,6 +3482,16 @@
   {
    "osnovanie": "результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/доработанная ии реализация/часть_marcus_человеческий_мозг/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
    "tip": "используемый материал"
   },
   {
@@ -3245,6 +3547,16 @@
   {
    "osnovanie": "результаты/модели/mk_naval/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/ni-ysz.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_акустическая_облицовка/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "используемый материал"
   },
   {
@@ -3313,6 +3625,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh101/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3360,6 +3677,11 @@
   {
    "osnovanie": "результаты/модели/nh107/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "используемый материал"
   },
   {
@@ -3413,6 +3735,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh201/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3460,6 +3787,11 @@
   {
    "osnovanie": "результаты/модели/nh207/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "используемый материал"
   },
   {
@@ -3513,6 +3845,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh301/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3558,6 +3895,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/ptfe_microwave_substrate.md",
    "tip": "используемый материал"
@@ -3600,6 +3942,11 @@
   {
    "osnovanie": "результаты/модели/nha17/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "используемый материал"
   },
   {
@@ -3898,6 +4245,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/kanalnoventilyatornaya_platforma_thawk/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "используемый материал"
@@ -3978,6 +4330,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4015,6 +4372,11 @@
   {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md",
    "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
    "tip": "используемый материал"
   },
   {
@@ -4358,6 +4720,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t300/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t300/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4498,6 +4865,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4520,6 +4892,11 @@
   {
    "osnovanie": "результаты/модели/t600_early/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
    "tip": "используемый материал"
   },
   {
@@ -4748,6 +5125,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t808/реальная реализация/m2a1-7_ognemyot/_index.md",
+   "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4918,6 +5300,16 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/доработанная ии реализация/часть_t850_ткань_кожа/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -5003,6 +5395,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5065,6 +5462,11 @@
   {
    "osnovanie": "результаты/модели/t900/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
    "tip": "используемый материал"
   },
   {
@@ -5138,6 +5540,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5145,6 +5552,11 @@
   {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/ni-ysz.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
    "tip": "используемый материал"
   },
   {
