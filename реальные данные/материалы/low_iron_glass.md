@@ -36,6 +36,7 @@ cas: null   # стекло с низким содержанием железа (
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: диэлектрик — объёмное сопротивление стекла экспоненциально зависит от T; в TDS производителя не нормируется (BOROFLOAT 33 — боросиликат — lg ρ = 14,8 Ом·см при 25 °C, на содовое стекло не переносится)'
     магнитная_проницаемость: 'не заполняется по причине: диамагнетик класса — μ ≈ 1,0'
+    диэлектрическая_проницаемость: 7.0   # наихудшее (макс) встреченных точек: 7.0 @1 МГц 20 °C — low iron soda-lime (SGP Materials); 6.75 @100 МГц — Corning 0080 soda-lime (Rubin 1985, LBNL) — правило наихудших значений 2026-12-20
   прочее:
     пористость_pct: 'не заполняется по причине: плотное флоат-стекло (варка при 1550–1650 °C) — пористости нет'
     propuskanie_vidimogo_pct: 91
@@ -78,7 +79,7 @@ cas: null   # стекло с низким содержанием железа (
     url: 'https://www.pilkington.com/en-us/united-states-and-canada/architectural-and-technical-glass/product-categories/enhanced-visibility/pilkington-optiwhite'
     проверено: '2026-12-02'
   создано: 2026-11-27
-  обновлено: '2026-12-13'
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — наихудшее (макс) 7.0 @1 МГц (SGP; Rubin 1985) (issue №3375)
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -154,6 +155,8 @@ cas: null   # стекло с низким содержанием железа (
 - Pilkington Optiwhite TDS (Asset USA192): свойства листа —
   https://assetmanager-ws.pilkington.com/fileserver.aspx?cmd=get_file&ref=USA192&cd=cd
   (проверено 2026-11-30)
+- SGP Materials — Low Iron Soda Lime Glass (εr 7.0 @1 МГц 20 °C): https://www.sgpinc.com/materials/soda-lime/low-iron (проверено 2027-01-01 — сниппет поиска)
+- Rubin M. 1985, LBNL — Optical constants of soda lime glass (Corning 0080: ε 6.75 @100 МГц): https://escholarship.org/content/qt8vm0x7jd/qt8vm0x7jd.pdf (проверено 2027-01-01 — сниппет поиска)
 - Pilkington ATS-129 «Properties of Soda-Lime Silica Float Glass» (09/2026):
   cp 0,88 кДж/(кг·К) при 24 °C, Моос 5–6, размягчение 715 °C (Optiwhite ~732 °C),
   отжиг 548 °C (Optiwhite ~559 °C), E 72 ГПа, λ 0,937 Вт/(м·К), ρ 2500 кг/м³:

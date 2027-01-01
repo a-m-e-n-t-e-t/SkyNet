@@ -37,6 +37,7 @@ cas: null   # LSM-катод (La,Sr)MnO₃ — твёрдый раствор, е
   электрические_магнитные:
     электропроводность_S_м: 19000
     магнитная_проницаемость: 1.0   # Mn-манганит: парамагнетик при рабочих T (μr ≈ 1)
+    диэлектрическая_проницаемость: 'не заполняется по причине: εr проводящего манганита (La,Sr)MnO₃ в открытых источниках сессии не зафиксировано — диэлектрические исследования касаются композитов (Jia 2020: permittivity растёт с содержанием LSM) и замещённых составов (Mohamed 2024) без числа чистого LSM в сниппетах; объёмная проводимость σ ~ 1.9×10⁴ См/м делает значение постановочно-зависимым — долг поиска'
   прочее:
     пористость_pct: 'не заполняется по причине: пористый катодный композит (расширение тройной границы — тело карточки); численного значения в источниках нет'
   химическая_стойкость:
@@ -124,7 +125,7 @@ cas: null   # LSM-катод (La,Sr)MnO₃ — твёрдый раствор, е
     url: 'https://www.oerlikon.com/ecoma/files/DSM-0277_LSM.pdf?download=true'
     проверено: '2026-12-02'
   создано: '2026-11-05'
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — свойство пористого слоя, не материала (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — долг поиска (εr LSM) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # lsm_cathode
@@ -186,6 +187,8 @@ LSM-20 — стронций-легированный манганит ланта
 
 - https://encyclopedia.pub/entry/47142 (Functional Properties of LSM and LSCF Air Electrodes)
 - https://www.osti.gov/biblio/1844391 (NETL: Nanoscale Analysis of LSM/YSZ Interfaces within Composite Cathodes for Commercial SOFCs, SOFC-XVII 2021)
+- Jia H. et al. 2020, J. Eur. Ceram. Soc. — Enhanced high temperature microwave absorption of La0.9Sr0.1MnO3 composite ceramics (permittivity растёт с содержанием LSM — число чистого LSM не даёт): https://www.sciencedirect.com/science/article/abs/pii/S0955221920300108 (проверено 2027-01-01 — сниппет поиска)
+- Mohamed M. et al. 2024, Crystals — Structural, Optical, Magnetic, and Dielectric Investigations of La0.67Sr0.33Mn1-x-yZnxCoyO3 (замещённые составы): https://www.mdpi.com/2073-4352/14/11/981 (проверено 2027-01-01 — сниппет поиска)
 - https://www.fuelcellstore.com/lsm-ysz-composite-cathode-powder (Fuel Cell Store: LSM-YSZ Composite Cathode Powder, 50/50 wt%)
 
 <!-- AI review: confirmed template freshness -->

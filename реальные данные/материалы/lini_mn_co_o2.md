@@ -37,6 +37,7 @@ cas: null   # NMC-катодный оксид (твёрдый раствор LiN
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: оксид-полупроводник (электронная проводимость зависит от степени заряда); как порошок не нормируется'
     магнитная_проницаемость: 1.0   # парамагнитные ионы Ni/Mn/Co: μr ≈ 1 (слабый парамагнетизм — комментарий карточки)
+    диэлектрическая_проницаемость: 'не заполняется по причине: числовое значение εr NMC-катодного оксида (LiNiMnCoO₂ твёрдый раствор) в открытых источниках сессии не зафиксировано — импедансные работы приводят модифицированные составы (LiNi1-xMgxO2: εr ~ 74 — ResearchGate) и частотные зависимости без числа чистого NMC — долг поиска'
   прочее:
     пористость_pct: 'не заполняется по причине: катодный порошок; пористость электрода ~30–35 % — свойство электрода, не материала'
   химическая_стойкость:
@@ -103,7 +104,7 @@ cas: null   # NMC-катодный оксид (твёрдый раствор LiN
     url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11862042/'
     проверено: '2026-12-02'
   создано: '2026-11-09'
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — свойство электродной массы, не порошка (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — долг поиска (εr NMC) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # lini_mn_co_o2
@@ -166,6 +167,7 @@ cas: null   # NMC-катодный оксид (твёрдый раствор LiN
 - Full Cell Battery Metrics for LiNixMnyCozO2 (NMC811: 200 мАч/г при 4.3 В): https://www.google.com/search?q=Full+Cell+Battery+Metrics+for+LiNixMnyCozO2
 - NEI Corporation — NMC811 cathode electrode sheets (NANOMYTE BE-56E, готовые ленты): https://neicorporation.com/products/cathode-electrode-tapes/
 - Li-Ion Battery Cathode — Aluminum Foil Single Side Coated LiNiCoMnO2 (Al-фольга, 155 мАч/г, 500 циклов @ 0.2C): https://www.google.com/search?q=Li-Ion+Battery+Cathode+Aluminum+Foil+Single+Side+Coated
+- ResearchGate — Preparation, dielectric and conductivity studies of LiNi1-xMgxO2 cathode materials (модифицированный состав: εr ~ 74 — чистый NMC числа не даёт): https://www.researchgate.net/publication/316919129 (проверено 2027-01-01 — сниппет поиска)
 - Материалы: реальные данные/материалы/
 
 <!-- AI review: confirmed template freshness -->
