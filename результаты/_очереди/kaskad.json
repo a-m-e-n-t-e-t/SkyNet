@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 573,
-  "pokrytyh_protokolom": 8379,
+  "ustarevshih_par": 607,
+  "pokrytyh_protokolom": 8366,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -37,12 +37,32 @@
    "ustarevshih_par": 19
   },
   {
+   "osnovanie": "реальные данные/материалы/7732-18-5.md",
+   "ustarevshih_par": 14
+  },
+  {
    "osnovanie": "реальные данные/материалы/9002-86-2.md",
    "ustarevshih_par": 10
   },
   {
    "osnovanie": "реальные данные/материалы/borosilikatnoe_steklo.md",
    "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-59-7.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-37-1.md",
+   "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/67-56-1.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7664-41-7.md",
+   "ustarevshih_par": 3
   },
   {
    "osnovanie": "реальные данные/материалы/polystyrene.md",
@@ -122,6 +142,16 @@
   },
   {
    "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
   },
@@ -228,6 +258,21 @@
   {
    "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/67-56-1.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/67-56-1.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/67-56-1.md",
    "tip": "материал"
   },
   {
@@ -491,6 +536,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/kaskadnyi_stirling-kriokuler.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -598,6 +658,21 @@
   {
    "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/loop_heat_pipe.md",
+   "zavisimyi": "реальные данные/материалы/7664-41-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/loop_heat_pipe.md",
+   "zavisimyi": "реальные данные/материалы/7664-41-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/loop_heat_pipe.md",
+   "zavisimyi": "реальные данные/материалы/7664-41-7.md",
    "tip": "материал"
   },
   {
@@ -743,6 +818,16 @@
   {
    "osnovanie": "реальные данные/изделия/mpr121.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mptm.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mptm.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
    "tip": "материал"
   },
   {
@@ -981,6 +1066,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/svobodnoporshnevoi_stirling.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svobodnoporshnevoi_stirling.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md",
    "zavisimyi": "реальные данные/материалы/7631-86-9.md",
    "tip": "id/stem"
@@ -993,6 +1088,16 @@
   {
    "osnovanie": "реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md",
    "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
    "tip": "материал"
   },
   {
@@ -1038,6 +1143,16 @@
   {
    "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
    "tip": "материал"
   },
   {
@@ -1226,6 +1341,16 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/технологии/diffuzionnaya_svarka.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/hip.md",
+   "zavisimyi": "реальные данные/материалы/7440-37-1.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1236,6 +1361,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1243,6 +1373,11 @@
   {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
@@ -1378,6 +1513,11 @@
   {
    "osnovanie": "результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
@@ -1517,6 +1657,11 @@
   },
   {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/asrg/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-59-7.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/asrg/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
   },
@@ -1538,6 +1683,11 @@
   {
    "osnovanie": "результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
@@ -1586,6 +1736,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/mems-imu/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1598,6 +1753,11 @@
   {
    "osnovanie": "результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/dmfc_generator_efoy/_index.md",
+   "zavisimyi": "реальные данные/материалы/67-56-1.md",
    "tip": "используемый материал"
   },
   {
@@ -1818,6 +1978,11 @@
   {
    "osnovanie": "результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2186,6 +2351,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd50/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2203,6 +2373,11 @@
   {
    "osnovanie": "результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2226,6 +2401,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd70/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2246,6 +2426,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd80/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2263,6 +2448,11 @@
   {
    "osnovanie": "результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7732-18-5.md",
    "tip": "используемый материал"
   },
   {
