@@ -28,6 +28,7 @@ cas: null   # стеклотекстолит FR-4 (композит эпокси
   электрические_магнитные:
     диэлектрическая_проницаемость: 3.68   # Dk @ 1 ГГц (Isola FR408HR — перенос из тела карточки, партия миграции 2026-12-22; поле 2026-12-29)
     тангенс_потерь: 0.0092   # Df @ 1 ГГц (Isola FR408HR — перенос из тела карточки; поле 2026-12-29)
+    пробивная_напряжённость_кВ_мм: 20   # наихудшее (мин) встреченных точек FR-4-класса: ~500 В/мил ≈ 20 кВ/мм через толщину ламината (readyplastics, ASTM D149 short-time); Isola IS410: dielectric breakdown >50 кВ (тест листа, не кВ/мм) — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
   химическая_стойкость:
     вода_и_влажность: 4
     кислоты: 3
@@ -66,7 +67,7 @@ cas: null   # стеклотекстолит FR-4 (композит эпокси
     url: 'https://www.lesscad.com/materials/pcb-laminate-fr-4'
     проверено: '2026-12-02'
   создано: 2026-11-27
-  обновлено: '2027-01-01'
+  обновлено: '2027-01-01'   # Б2: пробивная_напряжённость_кВ_мм — 20 (наихудшее мин FR-4-класса, ASTM D149) (issue №3375)
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -155,6 +156,8 @@ FR-4 — NEMA-класс огнестойкого стеклотекстолит
 
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (пробивная), 2027-01-01] Ready Plastics, FR4 Properties: dielectric strength ~500 В/мил ≈ 20 кВ/мм (через толщину, ASTM D149 short-time): <https://www.readyplastics.com/resources/materials/fr4/properties> (проверено 2027-01-01 — сниппеты поиска)
+- Isola Group, IS410 FR-4 datasheet: dielectric breakdown >50 кВ (тест листа ламината — не кВ/мм): <https://www.isola-group.com/wp-content/uploads/data-sheets/is410-fr-4-epoxy-laminate-and-prepreg.pdf> (проверено 2027-01-01 — сниппеты поиска)
 - Aivon, High Tg FR-4: Material Properties (Td стандартного FR-4 310–320 °C, высокотемпературного ≥340 °C) — https://www.aivon.com/blog/pcb-knowledge/high-tg-fr-4-pcb-what-it-is-benefits-and-applications (проверено 2026-12-11)
 - Isola Group, IS420 (FR-4 Tg 170 °C) / IS410 (Td по TGA) — https://www.isola-group.com/wp-content/uploads/data-sheets/is420-high-performance-laminate-and-prepreg.pdf (проверено 2026-12-11)
 - Lesscad, материалы PCB Laminate FR-4 (данные CoorsTek-класса): плотность, прочность, модуль,
