@@ -23,6 +23,7 @@ cas: null                        # не заполняется по причин
   механические:
     плотность_кг_м3: 6310   # теоретическая плотность фазы Bi-2223 (Springer «Microstructure and Properties of HTS»: hot-pressing доводит до ~6.31 г/см³); ANL: монолитная поковка 6.105 г/см³ ≈ 97 % теоретической; лента ПВТ с серебряной матрицей — композит, эффективная плотность отличается
     предел_прочности_МПа: 'не заполняется по причине: прочность ленты определяется серебряной матрицей/усилением ламината (SEI 84-03: высокопрочный ламинат с Ni-сплавом — критическое растягивающее напряжение повышено; числа в извлечённой части обрезаны) — долг поиска'
+    предел_прочности_на_изгиб_МПа: 40   # наихудшее: Ag-clad лента Bi-2223 бенд-тест ≈40 МПа (OSTI 11188); bulk 2223 без Ag — 41 МПа трёхточечный flexural (Joo 1994: +30 % Ag → 90 МПа); 2212: 58 → 107 МПа
     предел_текучести_МПа: 'не заполняется по причине: керамика — текучесть не нормируется'
     модуль_юна_ГПа: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
     коэффициент_пуассона: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
@@ -92,7 +93,7 @@ cas: null                        # не заполняется по причин
     url: 'https://en.wikipedia.org/wiki/Bismuth_strontium_calcium_copper_oxide; https://global-sei.com/technology/tr/bn91/pdf/E91-12.pdf; https://sumitomoelectric.com/sites/default/files/2020-12/download_documents/84-03.pdf; https://patents.google.com/patent/US5661114A/en'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-27'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 40 МПа (OSTI 11188, Joo 1994) (issue №3375)
 ---
 
 # BSCCO (Bi-2223) — висмут-стронций-кальций-медный сверхпроводник
@@ -138,6 +139,8 @@ YBCO YBa₂Cu₃O₇₋δ (карточка 107539-20-8 — REBCO «2G»-сем�
 - Kikuchi 2008, SEI Technical Review 66 — Development of New Types of DI-BSCCO Wire (отличные критические токи выше 10 Тл): https://global-sei.com/technology/tr/bn66/pdf/66-09.pdf (проверено 2026-12-16)
 - US5661114A — Process of annealing BSCCO-2223 superconductors (отжиг 500–787 °C, Tc ~110 К): https://patents.google.com/patent/US5661114A/en (проверено 2026-12-16)
 - OSTI (Scanlan 2004) — High transition temperature superconducting materials (Tc ~110 K BSCCO-2223, сравнение с LTS 23 К): https://www.osti.gov/servlets/purl/883097 (проверено 2026-12-16)
+- Joo et al. 1994 (Physica C) — Role of silver addition on mechanical and superconducting properties of BSCCO (трёхточечный flexural: 2223 без Ag 41 МПа → +30 % Ag 90; 2212: 58 → 107) (детали — поле предел_прочности_на_изгиб_МПа): https://www.sciencedirect.com/science/article/abs/pii/0964180794900876 (проверено 2027-01-01 — сниппет поиска)
+- OSTI 11188 (U.S. DOE) — Fabrication and characterization of Ag-clad Bi-2223 tape (бенд-тест ленты Bi-2223/Ag ≈40 МПа) (детали — поле предел_прочности_на_изгиб_МПа): https://www.osti.gov/servlets/purl/11188 (проверено 2027-01-01 — сниппет поиска)
 
 ## Чек-лист заполнения
 

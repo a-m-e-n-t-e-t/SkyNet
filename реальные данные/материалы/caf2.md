@@ -23,6 +23,7 @@ cas: '7789-75-5'   # верифицировано 2026-12-21 веб-поиско
   механические:
     плотность_кг_м3: 3180   # Crystran: 3.18 г/cc; Fairfield Crystal: 3.18 г/см³ — согласованы
     предел_прочности_МПа: 'не заполняется по причине: для оптических кристаллов нормируется предел упругости; apparent elastic limit 36.54 МПа (Crystran) — внесён в механические как предел упругости см. ниже; прочность на разрыв в источниках сессии не нормируется — долг поиска'
+    предел_прочности_на_изгиб_МПа: 34.1   # наихудшее (минимум) fracture strength монокристалла 34.1±15.1 МПа (грубая обработка поверхности) — 157.2±13.7 МПа (оптическая полировка, отжиг) — Raytheon/LightMachinery; impex-hightech: flexural 40; AIP JAP 100:083101: characteristic 53 МПа single crystal
     предел_текучести_МПа: 'не заполняется по причине: хрупкий кристалл — площадки текучести нет'
     модуль_юна_ГПа: 75.8   # Crystran (Youngs Modulus E)
     коэффициент_пуассона: 0.26   # Crystran
@@ -93,7 +94,7 @@ cas: '7789-75-5'   # верифицировано 2026-12-21 веб-поиско
     url: 'https://www.crystran.com/optical-materials/calcium-fluoride-caf2; https://fairfieldcrystal.com/wp-content/uploads/2024/02/Binder3.pdf'
     проверено: '2026-12-16'
   создано: '2026-12-16'
-  обновлено: '2026-12-19'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 34.1 МПа (Raytheon/LightMachinery) (issue №3375)
 ---
 
 # Фторид кальция (CaF2)
@@ -133,6 +134,9 @@ CaF2 (флюорит) — кубический оптический криста
 - Crystran — Calcium Fluoride CaF2 Data Sheet (полная таблица свойств: плотность, плавление, λ, C, КТР, E/ν, Кнуп, растворимость, структура Fm3m): https://www.crystran.com/optical-materials/calcium-fluoride-caf2 (проверено 2026-12-16)
 - Fairfield Crystal — CaF2 (высокая чистота; внутреннее пропускание >99.7 % на 193 нм; плотность 3.18): https://fairfieldcrystal.com/wp-content/uploads/2024/02/Binder3.pdf (проверено 2026-12-16)
 - Crylink/Tydex — обзоры диапазона пропускания (0.125–10 мкм): https://www.crylink.com/fluoride-crystal/caf2-crystal ; https://www.tydexoptics.com/materials1/for_transmission_optics/caf2 (проверено 2026-12-16)
+- LightMachinery — CaF2 Product Sheet (замеры Raytheon на монокристаллах и fusion cast: fracture strength 34.1±15.1 МПа грубая поверхность → 157.2±13.7 МПа оптическая полировка/отжиг) (детали — поле предел_прочности_на_изгиб_МПа): https://lightmachinery.com/media/1542/h0607_caf2_product_sheet.pdf (проверено 2027-01-01 — сниппет поиска)
+- IMPEX HighTech — CaF2 (монокристалл синтетический: flexural strength 40 МПа, предел упругости 36.5 МПа, образец 2 мм): https://www.impex-hightech.de/en/caf2 (проверено 2027-01-01 — сниппет поиска)
+- J. Appl. Phys. 100, 083101 (2006) — Calcium fluoride windows for high-energy chemical lasers (characteristic strength: поликристалл σC ≈ 71 МПа vs 53 МПа монокристалл) (детали — поле предел_прочности_на_изгиб_МПа): https://pubs.aip.org/aip/jap/article/100/8/083101/930913 (проверено 2027-01-01 — сниппет поиска)
 
 ## Чек-лист заполнения
 

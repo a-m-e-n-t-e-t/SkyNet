@@ -14,6 +14,7 @@ cas: null   # углепластик CFRP (композит) — единого 
   механические:
     плотность_кг_м3: 1600   # тело карточки: 1.55 г/см³ (legacy: 1.5–1.6) — наихудшее (максимум) диапазона legacy 1.5–1.6 г/см³ = 1500–1600 кг/м³ — правило наихудших значений 2026-12-20
     предел_прочности_МПа: 800   # квази-изотропный ламинат [0/90/±45]s — тело карточки; волокно T700S 4900 (химсостав)
+    предел_прочности_на_изгиб_МПа: 500   # наихудшее (минимум) табулированных форм CF/epoxy: prepreg-лист ≥500 МПа (cnccarbonfiber 3mm sheet, ASTM D790); UD longitudinal 1200 МПа (AZO Materials Carbon/Epoxy Composite Materials)
     предел_текучести_МПа: 'не заполняется по причине: композит разрушается без текучести (хрупкое волокно в эластичной матрице)'
     модуль_юна_ГПа: 60   # квази-изотропный ламинат (legacy-диапазон 60–230: 60 — квази-изотропия, 230 — волокно) — наихудшее не применимо — не диапазон одного состояния: 60 — квази-изотропный ламинат (база), 230 — волокно (другая структура) — правило наихудших значений 2026-12-20
     коэффициент_пуассона: 0.3   # квази-изотропная укладка [0/90/±45]s: ν_xy ≈ 0.3 (CLT из ν12 слоя 0.3; техн. литература QI-ламинатов)
@@ -89,7 +90,7 @@ cas: null   # углепластик CFRP (композит) — единого 
     url: 'https://www.toraycma.com/products/carbon-fiber-t700s/'
     проверено: '2026-12-02'
   создано: '2026-11-11'
-  обновлено: '2026-12-09'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 500 МПа (cnccarbonfiber) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # carbon_fiber_composite
@@ -160,6 +161,8 @@ Carbon fiber composite (CFRP — Carbon Fiber Reinforced Polymer) — слоис
 - [Flex Composite Eng.: CFRP vs Al7075 Fatigue (QI: 50–60 % σв при 10⁷ циклов, S-N b = −0.08)](https://flexcompositeeng.com/insights/guide-cfrp-vs-al7075-fatigue-robotic-actuator-housings-202608) (обращение 2026-12-03)
 - [Baker, 2011 (NCA&T): Thermal Characterization of Carbon Composites (Cp AS4/3501-6 ~1→1.3 Дж/(г·К))](https://digital.library.ncat.edu/cgi/viewcontent.cgi?article=1012&context=theses) (обращение 2026-12-03)
 - [CompositesWorld: Out-of-autoclave processing <1 % void content (норматив пустот автоклава 1–2 %)](https://www.compositesworld.com/articles/out-of-autoclave-processing-1-void-content) (обращение 2026-12-03)
+- CNC Carbon Fiber — Technical Data Sheet 3mm Carbon Fiber Sheet (prepreg-лист: tensile ≥600 МПа, flexural ≥500 МПа ASTM D790, объёмная доля волокон ≥60 %) (детали — поле предел_прочности_на_изгиб_МПа): https://www.cnccarbonfiber.com/resources/technical-data-sheet-3mm-carbon-fiber-sheet.pdf (проверено 2027-01-01 — сниппет поиска)
+- AZO Materials — Carbon/Epoxy Composite Materials Properties (UD longitudinal: flexural 1200 МПа; tensile longitudinal 1100–1900 МПа) (детали — поле предел_прочности_на_изгиб_МПа): https://www.azom.com/article.aspx?ArticleID=1995 (проверено 2027-01-01 — сниппет поиска)
 
 <!-- AI review: confirmed template freshness -->
 
