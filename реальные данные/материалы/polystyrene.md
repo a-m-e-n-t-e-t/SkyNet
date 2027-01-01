@@ -43,6 +43,7 @@ cas: '9003-53-6'
   электрические_магнитные:
     электропроводность_S_м: 1.0e-16   # диэлектрик: Bangs Labs TSD 0021 — электропроводность 10⁻¹⁶ S/m (объёмное сопротивление 10¹⁷–10²² Ом·см); Plaskolite — объёмное сопротивление >10¹⁸ Ом·см (σ ≤ 10⁻¹⁶ S/m) — порядок класса
     магнитная_проницаемость: 1.0   # органический диамагнетик (µr ≈ 1, оценка класса)
+    тангенс_потерь: 0.002   # midlandplastics «Polystyrene (PS)» (IEC 250, @1 кГц): GPPS 0.0001–0.0003, HIPS 0.0004–0.0020 — наихудшее (макс семейства) 0.002 — правило наихудших значений; прочие: 0.0002 @1 кГц (Goodfellow, AZoM), 0.0004 @1 кГц (emico), 0.0001–0.0005 @1 МГц (Eureka Patsnap HIPS) (веб-поиск 2027-01-01; поле 2026-12-29)
   прочее:
     пористость_pct: 'не заполняется по причине: монолитный термопласт — беспористый (пенопласты EPS/XPS — отдельные формы изделий: 95–98 % воздуха)'
   химическая_стойкость:
@@ -100,7 +101,7 @@ cas: '9003-53-6'
     url: 'https://en.wikipedia.org/wiki/Polystyrene'
     проверено: '2026-12-26'
   создано: '2026-12-23'   # авто-заглушка sync_materials.py (альтернативы abs_plastik), заполнено партией CN-9 (issue №3375)
-  обновлено: '2026-12-28'   # партия Б2-2: закрыты 4 долга поиска (усталостная 14.4, HV 9, демпфирование 0.0122 — ModulusMetal; Моос — причина), предел текучести ужесточён до 28.7 (объединение с 28.7–41.4) (issue №3375)
+  обновлено: '2027-01-01'   # партия Б2-2: закрыты 4 долга поиска (усталостная 14.4, HV 9, демпфирование 0.0122 — ModulusMetal; Моос — причина), предел текучести ужесточён до 28.7 (объединение с 28.7–41.4) (issue №3375); Б2-3: тангенс_потерь 0.002 (midlandplastics IEC 250 — макс семейства) (issue №3375)
 ---
 
 # Полистирол (PS)
@@ -154,6 +155,8 @@ cas: '9003-53-6'
 - Eureka Patsnap «General Purpose Polystyrene: Comprehensive Analysis» — предел текучести GPPS 40–55 МПа (ASTM D638), модуль 3,0–3,3 ГПа: https://eureka.patsnap.com/materials/general-purpose-polystyrene (проверено 2026-12-28)
 - Baniar Polymer «GPPS | General Purpose Polystyrene» — предел текучести / предел прочности при разрыве 35–60 МПа: https://baniarpolymer.com/gpps-general-purpose-polystyrene (проверено 2026-12-28)
 - ModulusMetal «PS (General Purpose, Crystal) Material Data Sheet» — предел текучести 28.7–41.4 МПа, прочность при растяжении 35.9–51.7 МПа, E 2.28–3.28 ГПа, усталостная при 10⁷ циклов 14.4–20.7 МПа, твёрдость 9–12 HV / Rockwell M 60–75 / R 99–109, механический tan δ 0.0122–0.0175: https://www.modulusmetal.com/ps-polystyrene/ps-general-purpose-crystal-material-data-sheet (проверено 2026-12-28)
+- Midland Plastics «Polystyrene (PS)» — IEC 250 Df @1 кГц: GPPS 0.0001–0.0003, HIPS 0.0004–0.0020 (поле тангенс_потерь, наихудшее 0.002): https://midlandplastics.com/download_file/force/82/212 (проверено 2027-01-01)
+- Goodfellow «Polystyrene Film/Sheet» — Df 0.0002 @1 кГц, Dk 2.4–3.1 @1 МГц; AZoM «Polystyrene» — Df 0.0002 @1 кГц; emico «PS Materialdatenblatt» — tan δ 0.0004 @1 кГц; Eureka Patsnap «HIPS Dielectric» — 0.0001–0.0005 @1 МГц (сверки): https://www.goodfellow.com/uk/technical_data/pdf/download?sku=1000006572 ; https://www.azom.com/article.aspx?ArticleID=798 ; https://www.emico.com/media/fc/60/d1/1796826930/PS_Materialdatenblatt_emico_Englisch_19.pdf ; https://eureka.patsnap.com/materials/hips-dielectric-material (проверено 2027-01-01)
 - Chatani et al. 1993 «Structural study on syndiotactic polystyrene: 3. Crystal structure of the β form» (Polymer 34(7):1423–1428; с De Rosa 1992 «On the crystal structure of the orthorhombic form of sPS») — β-форма орторомбическая P2₁2₁2₁ (a=8,79, b=28,61, c=5,04 Å), trans-планарная конформация: https://www.sciencedirect.com/science/article/abs/pii/0032386193903196 (проверено 2026-12-28)
 - Wang 2006 «Crystallization and Morphological Features of Syndiotactic Polystyrene» (Macromolecules 39(26):9267; с Wang 2005 Polymer 46:?) — сферолиты холодной кристаллизации sPS/aPS «ca. 8 μm»; скорости роста сферолитов при Tc 115–240 °C: https://pubs.acs.org/doi/10.1021/ma061031h (проверено 2026-12-28)
 - arXiv 1805.10147 «Polymorphism of syndiotactic polystyrene crystals from atomistic simulations» — сводка кристаллических форм: α — P3 (a=25,82 Å, γ=119,9°), β — P2₁2₁2₁, δ — P2₁/a (приведены плотности фаз): https://arxiv.org/html/1805.10147v1 (проверено 2026-12-28)
