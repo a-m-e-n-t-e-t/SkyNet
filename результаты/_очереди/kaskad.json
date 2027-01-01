@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 609,
-  "pokrytyh_protokolom": 8362,
+  "ustarevshih_par": 617,
+  "pokrytyh_protokolom": 8356,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -57,8 +57,16 @@
    "ustarevshih_par": 6
   },
   {
+   "osnovanie": "реальные данные/материалы/koh_aqueous.md",
+   "ustarevshih_par": 5
+  },
+  {
    "osnovanie": "реальные данные/материалы/67-56-1.md",
    "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/h2so4_aqueous.md",
+   "ustarevshih_par": 3
   },
   {
    "osnovanie": "реальные данные/материалы/7664-41-7.md",
@@ -110,6 +118,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/an_prc-117g.md",
    "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "id/stem"
@@ -1077,6 +1100,21 @@
   {
    "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
    "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/h2so4_aqueous.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/h2so4_aqueous.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/h2so4_aqueous.md",
    "tip": "материал"
   },
   {
@@ -1245,6 +1283,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/acetonitrile_teabf4.md",
+   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "альтернатива"
@@ -1332,6 +1375,11 @@
   {
    "osnovanie": "реальные данные/материалы/stekloplastik.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/tebabf4_acn.md",
+   "zavisimyi": "реальные данные/материалы/koh_aqueous.md",
    "tip": "альтернатива"
   },
   {

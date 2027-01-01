@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3043</data>
     <data key="g3">2431</data>
-    <data key="g4">609</data>
+    <data key="g4">617</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8493,7 +8493,7 @@
     <node id="реальные данные/материалы/fluosol.md">
       <data key="n0">material_fluosol</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/fosfornaya_bronza.md">
       <data key="n0">material_fosfornaya_bronza</data>
@@ -8583,7 +8583,7 @@
     <node id="реальные данные/материалы/h2so4_aqueous.md">
       <data key="n0">material_h2so4_aqueous</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/hadfield_steel.md">
       <data key="n0">material_hadfield_steel</data>
@@ -8688,7 +8688,7 @@
     <node id="реальные данные/материалы/koh_aqueous.md">
       <data key="n0">material_koh_aqueous</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-02</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/kollagen.md">
       <data key="n0">material_kollagen</data>
@@ -8958,12 +8958,12 @@
     <node id="реальные данные/материалы/oxycyte.md">
       <data key="n0">material_oxycyte</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/oxygent.md">
       <data key="n0">material_oxygent</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/p_vdf-trfe-cfe-fa.md">
       <data key="n0">material_p_vdf-trfe-cfe-fa</data>
@@ -9073,7 +9073,7 @@
     <node id="реальные данные/материалы/perftoran.md">
       <data key="n0">material_perftoran</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-24</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/permalloy.md">
       <data key="n0">material_permalloy</data>
@@ -24225,15 +24225,15 @@
     </edge>
     <edge id="e737" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e738" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e739" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e740" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/pt_carbon.md">
       <data key="e0">id/stem</data>
@@ -69957,15 +69957,15 @@
     </edge>
     <edge id="e12170" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/h2so4_aqueous.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12171" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/h2so4_aqueous.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12172" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/h2so4_aqueous.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12173" source="реальные данные/изделия/svintsovo-kislotnye_akb.md" target="реальные данные/материалы/latun_c36000.md">
       <data key="e0">id/stem</data>
@@ -81313,7 +81313,7 @@
     </edge>
     <edge id="e15009" source="реальные данные/материалы/acetonitrile_teabf4.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15010" source="реальные данные/материалы/acetonitrile_teabf4.md" target="реальные данные/материалы/lipf6_ec_dmc.md">
       <data key="e0">альтернатива</data>
@@ -86869,7 +86869,7 @@
     </edge>
     <edge id="e16398" source="реальные данные/материалы/tebabf4_acn.md" target="реальные данные/материалы/koh_aqueous.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16399" source="реальные данные/материалы/tebabf4_acn.md" target="реальные данные/материалы/lipf6_ec_dmc.md">
       <data key="e0">альтернатива</data>
