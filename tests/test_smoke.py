@@ -600,6 +600,41 @@ def test_cli_validatory_json():
             f"{imja}: неизвестный флаг должен давать exit 2"
 
 
+def test_propuski_cikla(tmp_path):
+    """Запись 28 «проблемы/нерешенные проблемы.md» (2027-01-01 — запрос
+    владельца): механизм временного пропуска подшагов — парсер реестра,
+    правило «С0 не пропускается», сопоставление стадия/стадия:очередь."""
+    import sys as _sys
+    _sys.path.insert(0, str(KOREN / "scripts"))
+    import propuski_cikla as _pc
+    melk = _pc.chitat_propuski(KOREN)
+    assert isinstance(melk, list)
+    assert all(not p["podshag"].upper().startswith("C0") for p in melk), \
+        "С0 не пропускается (директива 2026-12-14)"
+    fikst = [{"podshag": "Б2", "prichina": "тест", "uslovie": "дата",
+              "data": "2027-01-01"},
+             {"podshag": "С8: осиротевшие", "prichina": "тест-очередь",
+              "uslovie": "решение", "data": "2027-01-01"},
+             {"podshag": "С0", "prichina": "запрещено", "uslovie": "нет",
+              "data": "2027-01-01"}]
+    assert _pc.propushen("Б2", "заполнение новых полей", fikst) is fikst[0]
+    assert _pc.propushen("С8", "осиротевшие карточки по зонам", fikst) \
+        is fikst[1]
+    assert _pc.propushen("С8", "другая очередь", fikst) is None
+    # С0 отбрасывается ПАРСЕРОМ при чтении реестра (не propushen):
+    (tmp_path / "проблемы").mkdir()
+    tmp = tmp_path / "проблемы" / "пропуски_цикла.md"
+    tmp.write_text(
+        "# заголовок\n"
+        "| дата | подшаг | причина | условие возврата |\n"
+        "|---|---|---|---|\n"
+        "| 2027-01-01 | С0 | запрещено | нет |\n"
+        "| 2027-01-01 | Б2 | тест | дата |\n", encoding="utf-8")
+    proch = _pc.chitat_propuski(tmp_path)
+    assert [p["podshag"] for p in proch] == ["Б2"], \
+        "С0-строки парсер отбрасывает"
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по

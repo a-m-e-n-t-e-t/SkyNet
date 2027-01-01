@@ -81,6 +81,7 @@ import sync_materials as sm  # noqa: E402 — С5: ref_to_stem/resolve_alias (F6
 # build_12 Трекера 12), каждый вызов пересчитывал и всех
 # вложенных сборщиков (aim/rlz/treq/fb/кaskad).
 from baza import Baza, kesh_sobralki  # noqa: E402 — единый скан базы
+import propuski_cikla as prop_ch  # noqa: E402 — реестр временных пропусков подшагов
 from konstanty import (segodnya,  # единая инъекция (запись 4.2)
           # noqa: E402 — единый источник констант
     EDINYI_TSIKL,
@@ -1260,9 +1261,22 @@ def sobrat_dannye(b: Baza) -> dict:
     # → С1→С2→С3 → С6 → С4→С5 → Б2 → С7→С8 → Б1→Б3; внутри стадии — первая
     # НЕПУСТАЯ очередь: имя пустой очереди
     # вводило в заблуждение — «изделия без декомпозиции» при 0 строк)
+    # ── временный пропуск подшагов (запись 28 «нерешенные проблемы.md»,
+    # запрос владельца 2027-01-01; прецедент «временного пропуска Orb»):
+    # подшаг в реестре «проблемы/пропуски_цикла.md» (причина + условие
+    # возврата; С0 не пропускается — директива 2026-12-14) не выбирается
+    # «Следующим шагом», но очередь остаётся видимой в трекере и в сводке
+    # (ключи _propusheno/_propusheno_spisok) ──
+    propuski = prop_ch.chitat_propuski(b.root)
+    propusheno = [(f"{s['id']} — {s['стадия']}: {q[0]}",
+                   prop_ch.propushen(s["id"], q[0], propuski))
+                  for s in stadii for q in s["очереди"]
+                  if q[2] and prop_ch.propushen(s["id"], q[0], propuski)]
     sleduyushchiy = next((f"{s['id']} — {s['стадия']}: {q[0]}"
                           for s in stadii
-                          for q in s["очереди"] if q[2]), None)
+                          for q in s["очереди"]
+                          if q[2] and not prop_ch.propushen(s["id"], q[0],
+                                                            propuski)), None)
 
     svodka = {
         "_дата": TODAY,
@@ -1360,6 +1374,8 @@ def sobrat_dannye(b: Baza) -> dict:
         "_r12_novyh": len(zv4),
         "_komponentov_shtatno": komponenty_shtatno,
         "_следующий_шаг": sleduyushchiy or "все очереди пусты",
+        "_propusheno": len(propusheno),
+        "_propusheno_spisok": [f"{p} — причина: {pp['prichina']}; возврат: {pp['uslovie']}" for p, pp in propusheno],
     }
     return {"стадии": stadii, "модели": po_modelyam, "сводка": svodka}
 
@@ -1459,6 +1475,7 @@ def _main() -> int:
             "products": s["_изделий"],
             "improvement_candidates": s["_кандидатов"],
             "next_step": s["_следующий_шаг"],
+            "skipped": s.get("_propusheno_spisok", []),
             "stages": [
                 {"id": st["id"], "name": st["стадия"],
                  "metrics": st["значения"],
