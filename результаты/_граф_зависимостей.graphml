@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3054</data>
     <data key="g3">2431</data>
-    <data key="g4">1060</data>
+    <data key="g4">1099</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9498,17 +9498,17 @@
     <node id="реальные данные/материалы/tedlar_pet.md">
       <data key="n0">material_tedlar_pet</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/tehnora.md">
       <data key="n0">material_tehnora</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-20</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/termodprokladka.md">
       <data key="n0">material_termodprokladka</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/termopasta.md">
       <data key="n0">material_termopasta</data>
@@ -9538,7 +9538,7 @@
     <node id="реальные данные/материалы/ti3c2tx.md">
       <data key="n0">material_ti3c2tx</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/tin.md">
       <data key="n0">material_tin</data>
@@ -9548,7 +9548,7 @@
     <node id="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="n0">material_uv-absorbing_pmma</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/w-ni-cu.md">
       <data key="n0">material_w-ni-cu</data>
@@ -9563,7 +9563,7 @@
     <node id="реальные данные/материалы/xnbr.md">
       <data key="n0">material_xnbr</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/yb_kgw_kristall.md">
       <data key="n0">material_yb_kgw_kristall</data>
@@ -24245,11 +24245,11 @@
     </edge>
     <edge id="e742" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e743" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e744" source="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md" target="реальные данные/стандарты/IEC 62282.md">
       <data key="e0">стандарт</data>
@@ -24497,11 +24497,11 @@
     </edge>
     <edge id="e805" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e806" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e807" source="реальные данные/изделия/an_prc-117g.md" target="реальные данные/технологии/frezervanie_chpu.md">
       <data key="e0">id/stem</data>
@@ -30541,11 +30541,11 @@
     </edge>
     <edge id="e2316" source="реальные данные/изделия/dea.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2317" source="реальные данные/изделия/dea.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2318" source="реальные данные/изделия/dea.md" target="реальные данные/стандарты/IEC 60034.md">
       <data key="e0">стандарт</data>
@@ -32953,11 +32953,11 @@
     </edge>
     <edge id="e2919" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2920" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e2921" source="реальные данные/изделия/elektroflyuidnye_volokna_mit.md" target="реальные данные/стандарты/IEC 60034.md">
       <data key="e0">стандарт</data>
@@ -51297,15 +51297,15 @@
     </edge>
     <edge id="e7505" source="реальные данные/изделия/m112_podryvnoi_zaryad.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7506" source="реальные данные/изделия/m112_podryvnoi_zaryad.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7507" source="реальные данные/изделия/m112_podryvnoi_zaryad.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7508" source="реальные данные/изделия/m112_podryvnoi_zaryad.md" target="реальные данные/технологии/pressovanie_blokov_vv.md">
       <data key="e0">id/stem</data>
@@ -59865,15 +59865,15 @@
     </edge>
     <edge id="e9647" source="реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9648" source="реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9649" source="реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9650" source="реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md" target="реальные данные/материалы/tin.md">
       <data key="e0">id/stem</data>
@@ -60321,11 +60321,11 @@
     </edge>
     <edge id="e9761" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9762" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9763" source="реальные данные/изделия/optovolokonnaya_shina.md" target="реальные данные/стандарты/ETSI EN 301 489.md">
       <data key="e0">стандарт</data>
@@ -61821,15 +61821,15 @@
     </edge>
     <edge id="e10136" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10137" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10138" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10139" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/стандарты/IEC 61215.md">
       <data key="e0">стандарт</data>
@@ -66841,15 +66841,15 @@
     </edge>
     <edge id="e11391" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11392" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11393" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e11394" source="реальные данные/изделия/rt_1523_sincgars.md" target="реальные данные/стандарты/MIL-STD-1275.md">
       <data key="e0">стандарт</data>
@@ -70721,11 +70721,11 @@
     </edge>
     <edge id="e12361" source="реальные данные/изделия/tcp.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12362" source="реальные данные/изделия/tcp.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e12363" source="реальные данные/изделия/tcp.md" target="реальные данные/стандарты/IEC 60034.md">
       <data key="e0">стандарт</data>
@@ -78521,7 +78521,7 @@
     </edge>
     <edge id="e14311" source="реальные данные/материалы/1317-33-5.md" target="реальные данные/материалы/ti3c2tx.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14312" source="реальные данные/материалы/1317-33-5.md" target="реальные данные/технологии/cvd.md">
       <data key="e0">md-ссылка</data>
@@ -78925,7 +78925,7 @@
     </edge>
     <edge id="e14412" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14413" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/стандарты/ASTM D696.md">
       <data key="e0">стандарт</data>
@@ -79021,7 +79021,7 @@
     </edge>
     <edge id="e14436" source="реальные данные/материалы/25037-45-0.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14437" source="реальные данные/материалы/25038-59-9.md" target="реальные данные/материалы/24981-14-4.md">
       <data key="e0">альтернатива</data>
@@ -82889,11 +82889,11 @@
     </edge>
     <edge id="e15403" source="реальные данные/материалы/epdm.md" target="реальные данные/материалы/xnbr.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15404" source="реальные данные/материалы/epdm.md" target="реальные данные/материалы/xnbr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15405" source="реальные данные/материалы/epdm.md" target="реальные данные/стандарты/ASTM D1418.md">
       <data key="e0">стандарт</data>
@@ -83333,7 +83333,7 @@
     </edge>
     <edge id="e15514" source="реальные данные/материалы/grafen.md" target="реальные данные/материалы/ti3c2tx.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15515" source="реальные данные/материалы/grafen_aerogel.md" target="реальные данные/материалы/aerogel.md">
       <data key="e0">md-ссылка</data>
@@ -83917,7 +83917,7 @@
     </edge>
     <edge id="e15660" source="реальные данные/материалы/low_iron_glass.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15661" source="реальные данные/материалы/lsm_cathode.md" target="реальные данные/технологии/tape_casting.md">
       <data key="e0">md-ссылка</data>
@@ -87117,7 +87117,7 @@
     </edge>
     <edge id="e16460" source="реальные данные/материалы/uv-absorbing_pmma.md" target="реальные данные/материалы/opticheskoe_steklo.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16461" source="реальные данные/материалы/uv-absorbing_pmma.md" target="реальные данные/стандарты/ASTM D4802.md">
       <data key="e0">стандарт</data>
@@ -87177,7 +87177,7 @@
     </edge>
     <edge id="e16475" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/eco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16476" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/epdm.md">
       <data key="e0">альтернатива</data>
@@ -87185,23 +87185,23 @@
     </edge>
     <edge id="e16477" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/fkm-silikon.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16478" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16479" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/hnbr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16480" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/nbr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16481" source="реальные данные/материалы/xnbr.md" target="реальные данные/материалы/neopren.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16482" source="реальные данные/материалы/yb_kgw_kristall.md" target="реальные данные/материалы/avesta_yfoa_yb_caf2.md">
       <data key="e0">альтернатива</data>
@@ -87237,11 +87237,11 @@
     </edge>
     <edge id="e16490" source="реальные данные/материалы/zhidkiy_metal_tim.md" target="реальные данные/материалы/termodprokladka.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16491" source="реальные данные/материалы/zhidkiy_metal_tim.md" target="реальные данные/материалы/termodprokladka.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16492" source="реальные данные/материалы/zhidkiy_metal_tim.md" target="реальные данные/материалы/termopasta.md">
       <data key="e0">md-ссылка</data>
@@ -87981,7 +87981,7 @@
     </edge>
     <edge id="e16676" source="реальные данные/стандарты/ASTM D4802.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16677" source="реальные данные/стандарты/ASTM D4894.md" target="реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy_часть_air_electrode.md">
       <data key="e0">md-ссылка</data>
@@ -88069,7 +88069,7 @@
     </edge>
     <edge id="e16698" source="реальные данные/стандарты/ASTM D882.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16699" source="реальные данные/стандарты/ASTM D885.md" target="реальные данные/материалы/9002-88-4.md">
       <data key="e0">md-ссылка</data>
@@ -90001,7 +90001,7 @@
     </edge>
     <edge id="e17181" source="реальные данные/стандарты/IEC 61215.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17182" source="реальные данные/стандарты/IEC 61730.md" target="реальные данные/изделия/perovskite_tandem.md">
       <data key="e0">md-ссылка</data>
@@ -90025,7 +90025,7 @@
     </edge>
     <edge id="e17187" source="реальные данные/стандарты/IEC 61730.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17188" source="реальные данные/стандарты/IEC 61788.md" target="реальные данные/материалы/107539-20-8.md">
       <data key="e0">md-ссылка</data>
@@ -90497,7 +90497,7 @@
     </edge>
     <edge id="e17305" source="реальные данные/стандарты/ISO 179.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17306" source="реальные данные/стандарты/ISO 1874.md" target="реальные данные/материалы/32131-17-2.md">
       <data key="e0">md-ссылка</data>
@@ -90841,7 +90841,7 @@
     </edge>
     <edge id="e17391" source="реальные данные/стандарты/ISO 3146.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17392" source="реальные данные/стандарты/ISO 3547-1.md" target="реальные данные/материалы/ptfe_kompozit_du_vtulki.md">
       <data key="e0">md-ссылка</data>
@@ -90933,11 +90933,11 @@
     </edge>
     <edge id="e17414" source="реальные данные/стандарты/ISO 7823-1.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17415" source="реальные данные/стандарты/ISO 7823-2.md" target="реальные данные/материалы/uv-absorbing_pmma.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17416" source="реальные данные/стандарты/ISO 815-1.md" target="реальные данные/материалы/63394-02-5.md">
       <data key="e0">md-ссылка</data>
@@ -92581,7 +92581,7 @@
     </edge>
     <edge id="e17826" source="реальные данные/стандарты/MIL-W-22759.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e17827" source="реальные данные/стандарты/MMPA 0100-00.md" target="реальные данные/материалы/smco.md">
       <data key="e0">md-ссылка</data>
@@ -97833,7 +97833,7 @@
     </edge>
     <edge id="e19139" source="результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19140" source="результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/технологии/pressovanie_blokov_vv.md">
       <data key="e0">используемая технология</data>
@@ -104105,7 +104105,7 @@
     </edge>
     <edge id="e20707" source="результаты/модели/john_henry/реальная реализация/optovolokonnaya_shina/_index.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e20708" source="результаты/модели/john_henry/реальная реализация/optovolokonnaya_shina/_index.md" target="реальные данные/технологии/aktivnaya_matritsa.md">
       <data key="e0">используемая технология</data>
@@ -119597,7 +119597,7 @@
     </edge>
     <edge id="e24580" source="результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24581" source="результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/технологии/pressovanie_blokov_vv.md">
       <data key="e0">используемая технология</data>
@@ -120005,7 +120005,7 @@
     </edge>
     <edge id="e24682" source="результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e24683" source="результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md" target="реальные данные/технологии/pressovanie_blokov_vv.md">
       <data key="e0">используемая технология</data>

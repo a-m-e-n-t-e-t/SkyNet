@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1060,
-  "pokrytyh_protokolom": 8105,
+  "ustarevshih_par": 1099,
+  "pokrytyh_protokolom": 8056,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -65,20 +65,24 @@
    "ustarevshih_par": 34
   },
   {
-   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
-   "ustarevshih_par": 30
-  },
-  {
    "osnovanie": "реальные данные/материалы/epoxy_molding.md",
    "ustarevshih_par": 30
   },
   {
-   "osnovanie": "реальные данные/материалы/fkm-silikon.md",
-   "ustarevshih_par": 25
+   "osnovanie": "реальные данные/материалы/tedlar_pet.md",
+   "ustarevshih_par": 29
+  },
+  {
+   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
+   "ustarevshih_par": 29
   },
   {
    "osnovanie": "реальные данные/материалы/karbon.md",
    "ustarevshih_par": 25
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fkm-silikon.md",
+   "ustarevshih_par": 24
   },
   {
    "osnovanie": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
@@ -97,6 +101,10 @@
    "ustarevshih_par": 12
   },
   {
+   "osnovanie": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "ustarevshih_par": 11
+  },
+  {
    "osnovanie": "реальные данные/материалы/bt_resin.md",
    "ustarevshih_par": 11
   },
@@ -105,16 +113,12 @@
    "ustarevshih_par": 11
   },
   {
-   "osnovanie": "реальные данные/материалы/neopren.md",
-   "ustarevshih_par": 9
-  },
-  {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
    "ustarevshih_par": 9
   },
   {
-   "osnovanie": "реальные данные/материалы/nbr.md",
-   "ustarevshih_par": 7
+   "osnovanie": "реальные данные/материалы/neopren.md",
+   "ustarevshih_par": 8
   },
   {
    "osnovanie": "реальные данные/материалы/c_4.md",
@@ -126,6 +130,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/kollagen.md",
+   "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbr.md",
    "ustarevshih_par": 6
   },
   {
@@ -182,10 +190,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/kubicheskii_nitrid_bora.md",
-   "ustarevshih_par": 3
-  },
-  {
-   "osnovanie": "реальные данные/материалы/hnbr.md",
    "ustarevshih_par": 3
   },
   {
@@ -253,7 +257,15 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/hnbr.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/polibutadien.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/xnbr.md",
    "ustarevshih_par": 2
   },
   {
@@ -266,6 +278,14 @@
   },
   {
    "osnovanie": "реальные данные/материалы/snr.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ti3c2tx.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/termodprokladka.md",
    "ustarevshih_par": 2
   },
   {
@@ -298,14 +318,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/grafenovyi_kompozit.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/fvmq.md",
-   "ustarevshih_par": 1
-  },
-  {
-   "osnovanie": "реальные данные/материалы/eco.md",
    "ustarevshih_par": 1
   },
   {
@@ -434,6 +446,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/an_prc-117g.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -451,6 +473,16 @@
   {
    "osnovanie": "реальные данные/изделия/an_prc-117g.md",
    "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "материал"
   },
   {
@@ -629,6 +661,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "id/stem"
@@ -636,6 +678,16 @@
   {
    "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "материал"
   },
   {
@@ -1109,6 +1161,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m112_podryvnoi_zaryad.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/m2a1-7_ognemyot.md",
    "zavisimyi": "реальные данные/материалы/neilonovaya_nit.md",
    "tip": "id/stem"
@@ -1314,6 +1381,31 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/optovolokonnaya_shina.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/optovolokonnaya_shina.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/osdome.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "id/stem"
@@ -1326,6 +1418,21 @@
   {
    "osnovanie": "реальные данные/изделия/osdome.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "материал"
   },
   {
@@ -1421,6 +1528,21 @@
   {
    "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
    "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "материал"
   },
   {
@@ -1521,6 +1643,16 @@
   {
    "osnovanie": "реальные данные/изделия/stm32h743.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tcp.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tcp.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "материал"
   },
   {
@@ -1734,6 +1866,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/1317-33-5.md",
+   "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/14808-60-7.md",
    "zavisimyi": "реальные данные/материалы/langasit.md",
    "tip": "альтернатива"
@@ -1799,8 +1936,18 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/25037-45-0.md",
    "zavisimyi": "реальные данные/материалы/pc_pbt_splav.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25037-45-0.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "альтернатива"
   },
   {
@@ -2029,6 +2176,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/xnbr.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/xnbr.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/fep.md",
    "zavisimyi": "реальные данные/материалы/ectfe.md",
    "tip": "альтернатива"
@@ -2041,6 +2198,11 @@
   {
    "osnovanie": "реальные данные/материалы/fep.md",
    "zavisimyi": "реальные данные/материалы/pfa.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/grafen.md",
+   "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
    "tip": "альтернатива"
   },
   {
@@ -2081,6 +2243,11 @@
   {
    "osnovanie": "реальные данные/материалы/knn.md",
    "zavisimyi": "реальные данные/материалы/bnt.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/low_iron_glass.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "альтернатива"
   },
   {
@@ -2129,41 +2296,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/uv-absorbing_pmma.md",
-   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/eco.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/fvmq.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/hnbr.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/xnbr.md",
-   "zavisimyi": "реальные данные/материалы/neopren.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/yb_kgw_kristall.md",
    "zavisimyi": "реальные данные/материалы/nd_yvo4.md",
    "tip": "альтернатива"
@@ -2171,6 +2303,16 @@
   {
    "osnovanie": "реальные данные/материалы/yb_yag.md",
    "zavisimyi": "реальные данные/материалы/nd_yvo4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
+   "zavisimyi": "реальные данные/материалы/termodprokladka.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/zhidkiy_metal_tim.md",
+   "zavisimyi": "реальные данные/материалы/termodprokladka.md",
    "tip": "альтернатива"
   },
   {
@@ -2249,6 +2391,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM D4802.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM D4894.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
    "tip": "md-ссылка"
@@ -2284,6 +2431,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM D882.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM E140.md",
    "zavisimyi": "реальные данные/материалы/nikasil.md",
    "tip": "md-ссылка"
@@ -2311,6 +2463,16 @@
   {
    "osnovanie": "реальные данные/стандарты/IEC 60243-1.md",
    "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 61215.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 61730.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "md-ссылка"
   },
   {
@@ -2384,6 +2546,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ISO 179.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ISO 22007-2.md",
    "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
    "tip": "md-ссылка"
@@ -2399,6 +2566,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ISO 3146.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ISO 3547-1.md",
    "zavisimyi": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
    "tip": "md-ссылка"
@@ -2406,6 +2578,16 @@
   {
    "osnovanie": "реальные данные/стандарты/ISO 3601.md",
    "zavisimyi": "реальные данные/материалы/fkm-silikon.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 7823-1.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 7823-2.md",
+   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "md-ссылка"
   },
   {
@@ -2436,6 +2618,11 @@
   {
    "osnovanie": "реальные данные/стандарты/MGC HFBT.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/MIL-W-22759.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "md-ссылка"
   },
   {
@@ -2791,6 +2978,11 @@
   {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md",
    "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "используемый материал"
   },
   {
@@ -3221,6 +3413,11 @@
   {
    "osnovanie": "результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md",
    "zavisimyi": "реальные данные/материалы/emc_underfill.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/optovolokonnaya_shina/_index.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "используемый материал"
   },
   {
@@ -4364,6 +4561,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4406,6 +4608,11 @@
   {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md",
    "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/m112_podryvnoi_zaryad/_index.md",
+   "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "используемый материал"
   },
   {
