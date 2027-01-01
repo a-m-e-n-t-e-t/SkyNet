@@ -42,6 +42,8 @@ cas: null   # гибрид SiC/B₄C (композит) — единого CAS-�
     минимальная_рабочая_температура_C: 'не заполняется по причине: материальных ограничений снизу нет (керамика инертна); нижнюю границу задаёт узел подшипника'
     максимальная_рабочая_температура_C: 1000   # аналог класса — пористая L-SiC испытана при 1000 °C (изгиб 78.8 ± 5.1 МПа, Li 2019)
     точка_кюри_C: 'не заполняется по причине: нет магнитного упорядочения (диамагнетик) — точка Кюри не существует'
+  электрические_магнитные:
+    пробивная_напряжённость_кВ_мм: 'не заполняется по причине: пробивная напряжённость пористого SiC/B₄C-гибрида не табулирована (SiC bulk 2–10 кВ/мм — great-ceramic: плотная керамика — на пористую вставку с B₄C-фазами не переносится) — долг поиска'
   химическая_стойкость:
     вода_и_влажность: 4
     кислоты: 4
@@ -86,7 +88,7 @@ cas: null   # гибрид SiC/B₄C (композит) — единого CAS-�
     проверено: '2026-12-02'
     url: 'https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings'
   создано: '2026-11-03'
-  обновлено: '2026-12-11'
+  обновлено: '2027-01-01'   # Б2: пробивная_напряжённость_кВ_мм — долг поиска (пористый гибрид) (issue №3375)
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # sic_b4c_nanostrukturirovannyi_gibrid
@@ -138,6 +140,7 @@ SiC/B₄C наноструктурированный гибрид
 - New Way Air Bearings, «Porous Media resilience»: <https://www.newwayairbearings.com/news/blog/4704/resilience-of-porous-media> (источник уже в poristyi_gazovyi_podshipnik_iz_sic, проверено 2026-12-01)
 - Bently Bearings, «Externally Pressurized Porous Gas Bearings»: <https://bentlybearings.com/restriction-and-compensation> (проверено 2026-12-01)
 - Specialty Components, «Introduction to Air Bearings»: <https://www.specialtycomponents.com/Resources/Technical-Articles/Introduction-to-Air-Bearings> (проверено 2026-12-01)
+- Веб-поиск 2027-01-01: пробивная напряжённость SiC — 2–10 кВ/мм (great-ceramic, плотная керамика); пористый SiC/B₄C-гибрид не табулирован — долг поиска: <https://great-ceramic.com/advanced-ceramics-materials/properties/dielectric-strength> (проверено 2027-01-01 — сниппеты поиска)
 
 ## Химический состав
 
