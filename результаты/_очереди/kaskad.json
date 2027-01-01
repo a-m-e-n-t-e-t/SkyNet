@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1859,
-  "pokrytyh_protokolom": 7329,
+  "ustarevshih_par": 1860,
+  "pokrytyh_protokolom": 7327,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -2705,6 +2705,11 @@
   {
    "osnovanie": "реальные данные/материалы/1344-28-1.md",
    "zavisimyi": "реальные данные/материалы/glass_ceramic_bcas.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1344-28-1.md",
+   "zavisimyi": "реальные данные/материалы/zta.md",
    "tip": "альтернатива"
   },
   {
