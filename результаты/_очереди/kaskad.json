@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 894,
-  "pokrytyh_protokolom": 8228,
+  "ustarevshih_par": 905,
+  "pokrytyh_protokolom": 8218,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -57,11 +57,11 @@
    "ustarevshih_par": 40
   },
   {
-   "osnovanie": "реальные данные/материалы/epoxy_molding.md",
-   "ustarevshih_par": 31
+   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
+   "ustarevshih_par": 30
   },
   {
-   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
+   "osnovanie": "реальные данные/материалы/epoxy_molding.md",
    "ustarevshih_par": 30
   },
   {
@@ -105,6 +105,10 @@
    "ustarevshih_par": 7
   },
   {
+   "osnovanie": "реальные данные/материалы/pcm_rt35.md",
+   "ustarevshih_par": 7
+  },
+  {
    "osnovanie": "реальные данные/материалы/kollagen.md",
    "ustarevshih_par": 6
   },
@@ -127,10 +131,6 @@
   {
    "osnovanie": "реальные данные/материалы/lini_mn_co_o2.md",
    "ustarevshih_par": 5
-  },
-  {
-   "osnovanie": "реальные данные/материалы/fe_n_c.md",
-   "ustarevshih_par": 4
   },
   {
    "osnovanie": "реальные данные/материалы/epm.md",
@@ -161,7 +161,15 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/pd_c.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/kubicheskii_nitrid_bora.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fe_n_c.md",
    "ustarevshih_par": 3
   },
   {
@@ -174,6 +182,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/cnt_kompozit.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/plastic_qfp.md",
    "ustarevshih_par": 3
   },
   {
@@ -266,6 +278,16 @@
   {
    "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
    "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "материал"
   },
   {
@@ -1474,6 +1496,21 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/7440-05-3.md",
+   "zavisimyi": "реальные данные/материалы/pd_c.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-05-3.md",
+   "zavisimyi": "реальные данные/материалы/pd_c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7774-34-7.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/7782-40-3.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
    "tip": "md-ссылка"
@@ -1624,11 +1661,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/pd_c.md",
-   "zavisimyi": "реальные данные/материалы/fe_n_c.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/pet_gf30.md",
    "zavisimyi": "реальные данные/материалы/pa66_gf30.md",
    "tip": "альтернатива"
@@ -1647,11 +1679,6 @@
    "osnovanie": "реальные данные/материалы/pfa.md",
    "zavisimyi": "реальные данные/материалы/ectfe.md",
    "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/plastic_qfp.md",
-   "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
-   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/материалы/polibutadien.md",
@@ -1681,6 +1708,11 @@
   {
    "osnovanie": "реальные данные/материалы/pt_carbon.md",
    "zavisimyi": "реальные данные/материалы/fe_n_c.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pt_carbon.md",
+   "zavisimyi": "реальные данные/материалы/pd_c.md",
    "tip": "альтернатива"
   },
   {
@@ -1929,6 +1961,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM E794.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/BME-PME электроды MLCC.md",
    "zavisimyi": "реальные данные/материалы/ceramic_mlcc.md",
    "tip": "md-ссылка"
@@ -1941,6 +1978,11 @@
   {
    "osnovanie": "реальные данные/стандарты/IEC 62282.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62619.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "md-ссылка"
   },
   {
@@ -1999,6 +2041,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/JEDEC MS-026.md",
+   "zavisimyi": "реальные данные/материалы/plastic_qfp.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/MGC BT resin.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
    "tip": "md-ссылка"
@@ -2006,6 +2053,11 @@
   {
    "osnovanie": "реальные данные/стандарты/MGC HFBT.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/Resonac CEL leadframe EMC.md",
+   "zavisimyi": "реальные данные/материалы/plastic_qfp.md",
    "tip": "md-ссылка"
   },
   {
@@ -2021,6 +2073,11 @@
   {
    "osnovanie": "реальные данные/стандарты/UL 94.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/UL 94.md",
+   "zavisimyi": "реальные данные/материалы/plastic_qfp.md",
    "tip": "md-ссылка"
   },
   {
@@ -2049,6 +2106,11 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/технологии/medlennoe_ohlazhdenie.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/технологии/poshiv_tekstilnyh_izdeliy.md",
    "zavisimyi": "реальные данные/материалы/merino_sherst.md",
    "tip": "материал"
@@ -2066,6 +2128,11 @@
   {
    "osnovanie": "реальные данные/технологии/termosvarka_plenok.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/zalivka_pcm_rt35.md",
+   "zavisimyi": "реальные данные/материалы/pcm_rt35.md",
    "tip": "материал"
   },
   {
