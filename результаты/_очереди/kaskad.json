@@ -1,7 +1,7 @@
 {
  "svodka": {
   "kartochek": 4374,
-  "s_datami": 3048,
+  "s_datami": 3050,
   "reber_vsego": 30249,
   "reber_po_tipam": {
    "id/stem": 7693,
@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 601,
-  "pokrytyh_protokolom": 8500,
+  "ustarevshih_par": 736,
+  "pokrytyh_protokolom": 8388,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -27,6 +27,10 @@
   {
    "osnovanie": "реальные данные/материалы/lsm_cathode.md",
    "ustarevshih_par": 89
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nmc_graphite.md",
+   "ustarevshih_par": 65
   },
   {
    "osnovanie": "реальные данные/материалы/ionogel.md",
@@ -41,8 +45,16 @@
    "ustarevshih_par": 40
   },
   {
+   "osnovanie": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "ustarevshih_par": 40
+  },
+  {
    "osnovanie": "реальные данные/материалы/epoxy_molding.md",
    "ustarevshih_par": 31
+  },
+  {
+   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
+   "ustarevshih_par": 30
   },
   {
    "osnovanie": "реальные данные/материалы/fkm-silikon.md",
@@ -177,15 +189,15 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/p_vdf-trfe-cfe-fa.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/magnitnaya_rezina_ferritovyi_poroshok.md",
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/caf2.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/lifepo4.md",
+   "osnovanie": "реальные данные/материалы/p_vdf-trfe.md",
    "ustarevshih_par": 1
   },
   {
@@ -205,12 +217,22 @@
    "ustarevshih_par": 1
   },
   {
-   "osnovanie": "реальные данные/материалы/lto.md",
+   "osnovanie": "реальные данные/материалы/caf2.md",
    "ustarevshih_par": 1
   }
  ],
  "ustarevshie_pary": [
   {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "работа и и/изделия/halve.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
    "tip": "id/stem"
@@ -263,6 +285,16 @@
   {
    "osnovanie": "реальные данные/изделия/an_prc-117g.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "материал"
   },
   {
@@ -331,6 +363,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -343,6 +390,36 @@
   {
    "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/chetyrehnogaya_roboplatforma_vision60.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "материал"
   },
   {
@@ -411,6 +488,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eo_ir_kamera.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/event_cameras.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
    "tip": "id/stem"
@@ -446,6 +538,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_f2000.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/gr801_noel-v_risc-v.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -516,6 +623,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -538,6 +660,21 @@
   {
    "osnovanie": "реальные данные/изделия/kanalnoventilyatornaya_platforma_thawk.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_platforma_kmp_1500p.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "материал"
   },
   {
@@ -573,6 +710,31 @@
   {
    "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "материал"
   },
   {
@@ -751,6 +913,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/ni-63_betavoltaik_4h-sic.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "id/stem"
@@ -778,6 +955,21 @@
   {
    "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "материал"
   },
   {
@@ -833,6 +1025,21 @@
   {
    "osnovanie": "реальные данные/изделия/rimator_maskirovochnyi_kostyum.md",
    "zavisimyi": "реальные данные/материалы/merino_sherst.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "материал"
   },
   {
@@ -933,6 +1140,21 @@
   {
    "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
    "zavisimyi": "реальные данные/материалы/lini_mn_co_o2.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "материал"
   },
   {
@@ -1026,8 +1248,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/12626-81-2.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12626-81-2.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/14808-60-7.md",
    "zavisimyi": "реальные данные/материалы/langasit.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14808-60-7.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14808-60-7.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "альтернатива"
   },
   {
@@ -1038,6 +1280,31 @@
   {
    "osnovanie": "реальные данные/материалы/24937-79-9.md",
    "zavisimyi": "реальные данные/материалы/ectfe.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe-fa.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe-fa.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe.md",
    "tip": "альтернатива"
   },
   {
@@ -1281,21 +1548,6 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/nmc_graphite.md",
-   "zavisimyi": "реальные данные/материалы/lifepo4.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/nmc_graphite.md",
-   "zavisimyi": "реальные данные/материалы/lto.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
-   "zavisimyi": "реальные данные/материалы/caf2.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/pd_c.md",
    "zavisimyi": "реальные данные/материалы/fe_n_c.md",
    "tip": "альтернатива"
@@ -1426,6 +1678,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/xnbr.md",
    "zavisimyi": "реальные данные/материалы/eco.md",
    "tip": "альтернатива"
@@ -1516,8 +1773,18 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/IEC 62133-2.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/IEC 62282.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEEE 1625.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "md-ссылка"
   },
   {
@@ -1591,6 +1858,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/UN 38.3.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/US4456712A.md",
    "zavisimyi": "реальные данные/материалы/bt_resin.md",
    "tip": "md-ссылка"
@@ -1618,6 +1890,11 @@
   {
    "osnovanie": "реальные данные/технологии/pressovanie_blokov_vv.md",
    "zavisimyi": "реальные данные/материалы/c_4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/termosvarka_plenok.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "материал"
   },
   {
@@ -1656,6 +1933,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -1668,6 +1950,11 @@
   {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -1686,8 +1973,23 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/grace/реальная реализация/boston_dynamics_atlas_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -1706,6 +2008,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk003/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -1718,6 +2025,11 @@
   {
    "osnovanie": "результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -1751,6 +2063,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -1778,6 +2095,11 @@
   {
    "osnovanie": "результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -1851,6 +2173,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -1871,6 +2198,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_submarine/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -1883,6 +2215,11 @@
   {
    "osnovanie": "результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -1901,6 +2238,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_walker/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -1913,6 +2255,11 @@
   {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -1966,6 +2313,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/eo_ir_kamera/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "используемый материал"
@@ -1996,8 +2348,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav11/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2016,8 +2378,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav21/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2036,8 +2408,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav31/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2056,8 +2438,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav41/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2076,8 +2468,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav51/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2093,6 +2495,11 @@
   {
    "osnovanie": "результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2116,6 +2523,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_naval/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2128,6 +2540,11 @@
   {
    "osnovanie": "результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2146,6 +2563,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/moto_terminator/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2161,8 +2583,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh101/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2181,8 +2613,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh107/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2201,8 +2643,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh201/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2221,8 +2673,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh207/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2241,8 +2703,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh301/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2266,6 +2738,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "используемый материал"
@@ -2283,6 +2760,11 @@
   {
    "osnovanie": "результаты/модели/nha17/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "используемый материал"
   },
   {
@@ -2341,6 +2823,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -2353,6 +2840,11 @@
   {
    "osnovanie": "результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2386,6 +2878,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev9/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2403,6 +2900,11 @@
   {
    "osnovanie": "результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/legkii_bpla_planer_raven/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2506,6 +3008,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -2523,6 +3030,11 @@
   {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2546,6 +3058,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_tank/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "используемый материал"
@@ -2553,6 +3070,11 @@
   {
    "osnovanie": "результаты/модели/spider_tank/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2578,6 +3100,11 @@
   {
    "osnovanie": "результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2656,6 +3183,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2668,6 +3200,11 @@
   {
    "osnovanie": "результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2686,6 +3223,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t200/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t200/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2698,6 +3240,11 @@
   {
    "osnovanie": "результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2716,6 +3263,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t204/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t204/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2731,6 +3283,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t300/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t300/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2743,6 +3300,11 @@
   {
    "osnovanie": "результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2766,6 +3328,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t400/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t400/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2781,6 +3348,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t500/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t500/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2793,6 +3365,11 @@
   {
    "osnovanie": "результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2816,6 +3393,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2836,6 +3418,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600_early/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2848,6 +3435,11 @@
   {
    "osnovanie": "результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2871,6 +3463,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t700/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2886,6 +3483,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t720/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -2898,6 +3500,11 @@
   {
    "osnovanie": "результаты/модели/t720/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2926,6 +3533,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t7t/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -2938,6 +3550,11 @@
   {
    "osnovanie": "результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -2956,6 +3573,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t808/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
@@ -2968,6 +3590,11 @@
   {
    "osnovanie": "результаты/модели/t808/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -2991,8 +3618,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t820/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -3003,6 +3640,11 @@
   {
    "osnovanie": "результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -3041,6 +3683,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t850/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -3053,6 +3700,11 @@
   {
    "osnovanie": "результаты/модели/t850/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -3076,6 +3728,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t888/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -3088,6 +3745,11 @@
   {
    "osnovanie": "результаты/модели/t888/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/boston_dynamics_atlas/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
@@ -3108,6 +3770,11 @@
   {
    "osnovanie": "результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
@@ -3136,6 +3803,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t950/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t950/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -3161,6 +3833,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -3181,6 +3858,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_x/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
    "tip": "используемый материал"
@@ -3198,6 +3880,11 @@
   {
    "osnovanie": "результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/legkii_bpla_planer_raven/_index.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "используемый материал"
   },
   {
