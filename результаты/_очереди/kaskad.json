@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1059,
-  "pokrytyh_protokolom": 8121,
+  "ustarevshih_par": 1060,
+  "pokrytyh_protokolom": 8105,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -53,16 +53,16 @@
    "ustarevshih_par": 41
   },
   {
-   "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
-   "ustarevshih_par": 40
-  },
-  {
    "osnovanie": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "ustarevshih_par": 40
   },
   {
+   "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
+   "ustarevshih_par": 39
+  },
+  {
    "osnovanie": "реальные данные/материалы/rubber.md",
-   "ustarevshih_par": 35
+   "ustarevshih_par": 34
   },
   {
    "osnovanie": "реальные данные/материалы/opticheskoe_steklo.md",
@@ -114,7 +114,7 @@
   },
   {
    "osnovanie": "реальные данные/материалы/nbr.md",
-   "ustarevshih_par": 8
+   "ustarevshih_par": 7
   },
   {
    "osnovanie": "реальные данные/материалы/c_4.md",
@@ -197,15 +197,7 @@
    "ustarevshih_par": 3
   },
   {
-   "osnovanie": "реальные данные/материалы/polibutadien.md",
-   "ustarevshih_par": 3
-  },
-  {
    "osnovanie": "реальные данные/материалы/ciir.md",
-   "ustarevshih_par": 3
-  },
-  {
-   "osnovanie": "реальные данные/материалы/sbr.md",
    "ustarevshih_par": 3
   },
   {
@@ -237,6 +229,10 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/soda_izvestkovoe_steklo.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/bst.md",
    "ustarevshih_par": 2
   },
@@ -257,24 +253,32 @@
    "ustarevshih_par": 2
   },
   {
+   "osnovanie": "реальные данные/материалы/polibutadien.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/csm.md",
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/gdbco.md",
+   "osnovanie": "реальные данные/материалы/sbr.md",
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/bscco.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ndbco.md",
+   "osnovanie": "реальные данные/материалы/snr.md",
    "ustarevshih_par": 2
   },
   {
    "osnovanie": "реальные данные/материалы/ectfe.md",
    "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/srfe12o19.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stekloplastik.md",
+   "ustarevshih_par": 1
   },
   {
    "osnovanie": "реальные данные/материалы/pc_pbt_splav.md",
@@ -313,7 +317,27 @@
    "ustarevshih_par": 1
   },
   {
+   "osnovanie": "реальные данные/материалы/gdbco.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bscco.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ndbco.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/smbco.md",
+   "ustarevshih_par": 1
+  },
+  {
    "osnovanie": "реальные данные/материалы/langasit.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sioc.md",
    "ustarevshih_par": 1
   },
   {
@@ -1650,6 +1674,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/исследовательские_группы/nist.md",
+   "zavisimyi": "реальные данные/материалы/stekloplastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12033-89-5.md",
+   "zavisimyi": "реальные данные/материалы/sioc.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/12035-04-0.md",
    "zavisimyi": "реальные данные/материалы/bscco.md",
    "tip": "альтернатива"
@@ -1662,6 +1696,11 @@
   {
    "osnovanie": "реальные данные/материалы/12035-04-0.md",
    "zavisimyi": "реальные данные/материалы/ndbco.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12035-04-0.md",
+   "zavisimyi": "реальные данные/материалы/smbco.md",
    "tip": "альтернатива"
   },
   {
@@ -1707,6 +1746,16 @@
   {
    "osnovanie": "реальные данные/материалы/14808-60-7.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14808-60-7.md",
+   "zavisimyi": "реальные данные/материалы/soda_izvestkovoe_steklo.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14808-60-7.md",
+   "zavisimyi": "реальные данные/материалы/soda_izvestkovoe_steklo.md",
    "tip": "альтернатива"
   },
   {
@@ -1970,6 +2019,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/snr.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/epdm.md",
+   "zavisimyi": "реальные данные/материалы/snr.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/fep.md",
    "zavisimyi": "реальные данные/материалы/ectfe.md",
    "tip": "альтернатива"
@@ -2025,6 +2084,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/magnitotverdyi_ferrit.md",
+   "zavisimyi": "реальные данные/материалы/srfe12o19.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ndfeb.md",
+   "zavisimyi": "реальные данные/материалы/srfe12o19.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/sacnt_sf.md",
    "zavisimyi": "реальные данные/материалы/cnt_kompozit.md",
    "tip": "md-ссылка"
@@ -2035,52 +2104,12 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/smbco.md",
-   "zavisimyi": "реальные данные/материалы/bscco.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/smbco.md",
-   "zavisimyi": "реальные данные/материалы/gdbco.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/smbco.md",
-   "zavisimyi": "реальные данные/материалы/ndbco.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/snr.md",
-   "zavisimyi": "реальные данные/материалы/nbr.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/snr.md",
-   "zavisimyi": "реальные данные/материалы/polibutadien.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/snr.md",
-   "zavisimyi": "реальные данные/материалы/rubber.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/snr.md",
-   "zavisimyi": "реальные данные/материалы/sbr.md",
-   "tip": "альтернатива"
-  },
-  {
    "osnovanie": "реальные данные/материалы/spring_steel.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "альтернатива"
   },
   {
    "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
-   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/stekloplastik.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "альтернатива"
   },

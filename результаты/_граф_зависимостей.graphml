@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3054</data>
     <data key="g3">2431</data>
-    <data key="g4">1059</data>
+    <data key="g4">1060</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9273,7 +9273,7 @@
     <node id="реальные данные/материалы/sioc.md">
       <data key="n0">material_sioc</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/skutterudit.md">
       <data key="n0">material_skutterudit</data>
@@ -9293,7 +9293,7 @@
     <node id="реальные данные/материалы/smbco.md">
       <data key="n0">material_smbco</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/smco.md">
       <data key="n0">material_smco</data>
@@ -9313,7 +9313,7 @@
     <node id="реальные данные/материалы/snr.md">
       <data key="n0">material_snr</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-19</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/so2_an_libri_electrolit.md">
       <data key="n0">material_so2_an_libri_electrolit</data>
@@ -9328,7 +9328,7 @@
     <node id="реальные данные/материалы/soda_izvestkovoe_steklo.md">
       <data key="n0">material_soda_izvestkovoe_steklo</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/splav_sn-pb.md">
       <data key="n0">material_splav_sn-pb</data>
@@ -9348,17 +9348,17 @@
     <node id="реальные данные/материалы/sr2ceo4.md">
       <data key="n0">material_sr2ceo4</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/srceo3.md">
       <data key="n0">material_srceo3</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/srfe12o19.md">
       <data key="n0">material_srfe12o19</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/ss400.md">
       <data key="n0">material_ss400</data>
@@ -9468,7 +9468,7 @@
     <node id="реальные данные/материалы/stekloplastik.md">
       <data key="n0">material_stekloplastik</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-16</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/steklouglerod.md">
       <data key="n0">material_steklouglerod</data>
@@ -77609,7 +77609,7 @@
     </edge>
     <edge id="e14083" source="реальные данные/исследовательские_группы/nist.md" target="реальные данные/материалы/stekloplastik.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14084" source="реальные данные/исследовательские_группы/nvidia.md" target="реальные данные/изделия/nvidia_jetson_orin_nano.md">
       <data key="e0">md-ссылка</data>
@@ -77997,7 +77997,7 @@
     </edge>
     <edge id="e14180" source="реальные данные/материалы/12033-89-5.md" target="реальные данные/материалы/sioc.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14181" source="реальные данные/материалы/12034-09-2.md" target="реальные данные/материалы/12030-85-2.md">
       <data key="e0">альтернатива</data>
@@ -78033,7 +78033,7 @@
     </edge>
     <edge id="e14189" source="реальные данные/материалы/12035-04-0.md" target="реальные данные/материалы/smbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14190" source="реальные данные/материалы/12036-21-4.md" target="реальные данные/материалы/1314-62-1.md">
       <data key="e0">альтернатива</data>
@@ -78741,11 +78741,11 @@
     </edge>
     <edge id="e14366" source="реальные данные/материалы/14808-60-7.md" target="реальные данные/материалы/soda_izvestkovoe_steklo.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14367" source="реальные данные/материалы/14808-60-7.md" target="реальные данные/материалы/soda_izvestkovoe_steklo.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14368" source="реальные данные/материалы/14808-60-7.md" target="реальные данные/стандарты/IEC 60122.md">
       <data key="e0">стандарт</data>
@@ -82881,11 +82881,11 @@
     </edge>
     <edge id="e15401" source="реальные данные/материалы/epdm.md" target="реальные данные/материалы/snr.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15402" source="реальные данные/материалы/epdm.md" target="реальные данные/материалы/snr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15403" source="реальные данные/материалы/epdm.md" target="реальные данные/материалы/xnbr.md">
       <data key="e0">md-ссылка</data>
@@ -83997,7 +83997,7 @@
     </edge>
     <edge id="e15680" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/материалы/srfe12o19.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15681" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/стандарты/IEC 60404-8-1.md">
       <data key="e0">стандарт</data>
@@ -84413,7 +84413,7 @@
     </edge>
     <edge id="e15784" source="реальные данные/материалы/ndfeb.md" target="реальные данные/материалы/srfe12o19.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15785" source="реальные данные/материалы/neilonovaya_nit.md" target="реальные данные/материалы/merino_sherst.md">
       <data key="e0">md-ссылка</data>
@@ -85929,11 +85929,11 @@
     </edge>
     <edge id="e16163" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/bscco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16164" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/gdbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16165" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/nbti.md">
       <data key="e0">альтернатива</data>
@@ -85941,7 +85941,7 @@
     </edge>
     <edge id="e16166" source="реальные данные/материалы/smbco.md" target="реальные данные/материалы/ndbco.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16167" source="реальные данные/материалы/smco.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
@@ -85997,19 +85997,19 @@
     </edge>
     <edge id="e16180" source="реальные данные/материалы/snr.md" target="реальные данные/материалы/nbr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16181" source="реальные данные/материалы/snr.md" target="реальные данные/материалы/polibutadien.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16182" source="реальные данные/материалы/snr.md" target="реальные данные/материалы/rubber.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16183" source="реальные данные/материалы/snr.md" target="реальные данные/материалы/sbr.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16184" source="реальные данные/материалы/snr.md" target="реальные данные/стандарты/ASTM D2000.md">
       <data key="e0">стандарт</data>
@@ -86801,7 +86801,7 @@
     </edge>
     <edge id="e16381" source="реальные данные/материалы/stekloplastik.md" target="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16382" source="реальные данные/материалы/stekloplastik.md" target="реальные данные/материалы/fr4.md">
       <data key="e0">альтернатива</data>
