@@ -17,6 +17,7 @@ cas: '26655-00-5'   # перфторалкокси-сополимер (PFA, TFE 
   механические:
     плотность_кг_м3: 2150   # Wikipedia: 2150 кг/м³
     предел_прочности_МПа: 24   # Wikipedia: 24 МПа; fabdigit: 30 — расхождение ~20 % помечено (сверка Б2), значение сохранено (Wikipedia — первичный источник карточки)
+    предел_прочности_на_изгиб_МПа: 'не заполняется по причине: мягкий фторполимер (модуль 0.4–0.6 ГПа — ptfe.net) — предельное напряжение изгиба не достигается, образец не разрушается при изгибе (ASTM D790: "no break"); даташиты нормируют только flexural modulus (прецедент fep)'
     предел_текучести_МПа: 14   # fabdigit (PFA): yield strength 14 МПа (2 ksi) — заполнено при верификации Б2 (долг поиска закрыт)
     модуль_юна_ГПа: 'не заполняется по причине: в источниках сессии номинал не приводится — долг поиска'
     коэффициент_пуассона: 'не заполняется по причине: в источниках сессии номинал не приводится — долг поиска'
@@ -78,7 +79,7 @@ cas: '26655-00-5'   # перфторалкокси-сополимер (PFA, TFE 
     url: 'https://en.wikipedia.org/wiki/Perfluoroalkoxy_alkane (ρ 2150, 24 МПа, 300 %, Tm 315 °C, 260 °C, ε 2.1, состав TFE+перфторэфиры, применения); https://analyzing-testing.netzsch.com/en-US/polymers-netzsch-com/high-temperature-resistant-thermoplastics/pfa-perfluoroalkoxy (полукристаллический, переработка экструзией/литьём); https://www.fluorotec.com/news/blog/pfa-vs-fep-high-temperature-chemical-processing (PFA непрерывно 260 °C, FEP 204 °C); https://eureka.patsnap.com/materials/pfa-chemical-resistant-polymer (Tm 305–310 против 327 у PTFE); https://www.mebraplastik.com/en/raw-material/fluoropolymers/pfa (термопласт в диапазоне температур PTFE); сверка верификации Б2: https://www.fabdigit.com/materials/polymer-pfa (ρ 2.15, 30/14 МПа, 330 %, Tm 305, Шор D60, служба 260 °C) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — причина no break (прецедент fep) (issue №3375)
 ---
 
 # Перфторалкоксильный полимер (PFA)
