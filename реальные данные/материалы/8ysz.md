@@ -36,6 +36,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: ионный проводник — σ растёт с T экспоненциально (~10⁻⁸ S/m при 25 °C → ~10 S/m при 1000 °C)'
     магнитная_проницаемость: 'не заполняется по причине: диамагнетик (χ ~ −10⁻⁵); примеси редких земель в стабилизаторе дают малый парамагнитный вклад'
+    диэлектрическая_проницаемость: 'не заполняется по причине: спечённая 8YSZ — число εr в сниппетах сессии не зафиксировано: Case 2023 IEEE — порошок 8-YSZ εr = 2.45-j0.04 @32–40 ГГц (порошок — не компакт); Oh 2019 — 14 mol% YSZ 27.2 @микроволн (другой состав); аморфная плёнка ALD ~27 (тело карточки — другой структурный вариант, gate dielectric) — долг поиска'
     тангенс_потерь: 0.0054   # Tangent loss 0.0054 @1 МГц, Dk 27 (MSE Supplies, YSZ single crystal substrates — монокристалл skull melting); 3mol% YSZ CIM: tan δ ~10⁻⁴ @1 МГц (Morgan Technical Ceramics — другая марка) — наихудшее (макс) табулированных точек 0.0054 — правило наихудших значений (веб-поиск 2027-01-01; поле 2026-12-29; issue №3375)
   прочее:
     пористость_pct: 'не заполняется по причине: плотная спечённая керамика — пористость нормируется для TBC-покрытий (8–15 %) и пенокерамики, отдельный продукт'
@@ -172,7 +173,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
     url: 'https://iris.unimore.it/retrieve/fa440ad2-e8c4-4040-85ff-8fd775780b9b/Thermal%20conductivity%20and%20micromechanical%20properties%20of%20plasma-sprayed%20yttria-stabilized%20zirconia%20thermal%20barrier%20coatings.pdf'
     проверено: '2026-12-02'
   создано: '2026-11-04'
-  обновлено: '2027-01-01'   # Б2: тангенс_потерь 0.0054 @1 МГц (MSE YSZ, наихудшее) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: диэлектрическая_проницаемость — долг поиска (спечённая 8YSZ, число в сниппете нет) (issue №3375)
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # 8ysz
@@ -223,6 +224,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
 
 ## Источники
 
+- [партия Б2 — новые опц. поля канона (Dk), 2027-01-01] попытки веб-поиска: Case 2023 (8-YSZ порошок 2.45-j0.04 @32–40 ГГц; спечённый solid — число в сниппете нет): https://www.researchgate.net/publication/375683048_Microwave_Complex_Permittivity_of_Yttria-Stabilized_Zirconia ; Oh 2019 (14 mol% YSZ — 27.2 @микроволн, другой состав): https://www.sciencedirect.com/science/article/pii/S2214860419301265 (проверено 2027-01-01 — сниппеты поиска)
 - 8YSZ yttria stabilized zirconia: properties, applications, selection guide: <https://en.zz-zirconia.com/8ysz-yttria-stabilized-zirconia-properties-applications-selection-guide> (проверено 2026-11-04)
 - Yuki Makinose et al., «Ionic Conductivity of Electrolytes Composed of Oleate-Capped Yttria-Stabilized Zirconia Nanoparticles», ACS Omega 2023: <https://pmc.ncbi.nlm.nih.gov/articles/PMC10753559> (проверено 2026-11-04)
 - C.H. Lim et al., «Composition, processing, and properties of biphasic zirconia» (температурные диапазоны полиморфов m/t/c): <https://pmc.ncbi.nlm.nih.gov/articles/PMC10497227> (проверено 2026-11-06)
