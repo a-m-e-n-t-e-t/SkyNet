@@ -15,11 +15,15 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1106,
-  "pokrytyh_protokolom": 8051,
+  "ustarevshih_par": 1559,
+  "pokrytyh_protokolom": 7603,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/7429-90-5.md",
+   "ustarevshih_par": 411
+  },
   {
    "osnovanie": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "ustarevshih_par": 124
@@ -58,7 +62,7 @@
   },
   {
    "osnovanie": "реальные данные/материалы/carbon_fiber_composite.md",
-   "ustarevshih_par": 39
+   "ustarevshih_par": 38
   },
   {
    "osnovanie": "реальные данные/материалы/rubber.md",
@@ -93,6 +97,10 @@
    "ustarevshih_par": 20
   },
   {
+   "osnovanie": "реальные данные/материалы/7439-98-7.md",
+   "ustarevshih_par": 14
+  },
+  {
    "osnovanie": "реальные данные/материалы/carbon_ptfe.md",
    "ustarevshih_par": 13
   },
@@ -113,7 +121,15 @@
    "ustarevshih_par": 11
   },
   {
+   "osnovanie": "реальные данные/материалы/7439-93-2.md",
+   "ustarevshih_par": 10
+  },
+  {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
+   "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/a572.md",
    "ustarevshih_par": 9
   },
   {
@@ -173,6 +189,10 @@
    "ustarevshih_par": 4
   },
   {
+   "osnovanie": "реальные данные/материалы/7440-23-5.md",
+   "ustarevshih_par": 4
+  },
+  {
    "osnovanie": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
    "ustarevshih_par": 4
   },
@@ -190,6 +210,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/grafit_kompozit_bpp.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-41-7.md",
    "ustarevshih_par": 3
   },
   {
@@ -226,6 +250,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/bnt.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-55-3.md",
    "ustarevshih_par": 3
   },
   {
@@ -420,6 +448,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
    "tip": "id/stem"
   },
@@ -530,6 +573,16 @@
   },
   {
    "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "id/stem"
   },
@@ -779,6 +832,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/flir_lepton_3_5.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lepton_3_5.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lepton_3_5.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
    "zavisimyi": "реальные данные/материалы/pbt_gf30.md",
    "tip": "id/stem"
@@ -1095,6 +1163,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
    "tip": "id/stem"
   },
@@ -1265,6 +1348,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/mikroreaktor_deleniya.md",
+   "zavisimyi": "реальные данные/материалы/7440-23-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikroreaktor_deleniya.md",
+   "zavisimyi": "реальные данные/материалы/7440-23-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikroreaktor_deleniya.md",
+   "zavisimyi": "реальные данные/материалы/7440-23-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikroreaktor_deleniya.md",
    "zavisimyi": "реальные данные/материалы/concrete_barite.md",
    "tip": "id/stem"
   },
@@ -1291,6 +1389,21 @@
   {
    "osnovanie": "реальные данные/изделия/mikroreaktor_deleniya.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
    "tip": "материал"
   },
   {
@@ -1411,6 +1524,21 @@
   {
    "osnovanie": "реальные данные/изделия/optovolokonnaya_shina.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/osdome.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "материал"
   },
   {
@@ -1551,6 +1679,16 @@
   {
    "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
    "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/sic_mosfet.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/sic_mosfet.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "материал"
   },
   {
@@ -1654,6 +1792,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/tcp.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
    "tip": "id/stem"
@@ -1695,6 +1848,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
    "zavisimyi": "реальные данные/материалы/lini_mn_co_o2.md",
    "tip": "id/stem"
   },
@@ -1740,6 +1908,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/velodyne_vlp-16.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
    "tip": "id/stem"
   },
@@ -1755,6 +1938,16 @@
   },
   {
    "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
    "zavisimyi": "реальные данные/материалы/carbon_ptfe.md",
    "tip": "id/stem"
   },
@@ -1796,6 +1989,16 @@
   {
    "osnovanie": "реальные данные/изделия/vodorodnye_toplivnye_elementy.md",
    "zavisimyi": "реальные данные/материалы/grafit_kompozit_bpp.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
    "tip": "материал"
   },
   {
@@ -1876,6 +2079,11 @@
   {
    "osnovanie": "реальные данные/материалы/12626-81-2.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1304-56-9.md",
+   "zavisimyi": "реальные данные/материалы/7440-41-7.md",
    "tip": "альтернатива"
   },
   {
@@ -1974,8 +2182,43 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/7429-90-5.md",
-   "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7440-41-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7440-41-7.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-03-1.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-03-1.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
    "tip": "альтернатива"
   },
   {
@@ -2005,12 +2248,52 @@
   },
   {
    "osnovanie": "реальные данные/материалы/7440-22-4.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-22-4.md",
    "zavisimyi": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
    "tip": "альтернатива"
   },
   {
    "osnovanie": "реальные данные/материалы/7440-50-8.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-50-8.md",
    "zavisimyi": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-56-4.md",
+   "zavisimyi": "реальные данные/материалы/7440-55-3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-62-2.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-62-2.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-66-6.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-66-6.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-74-6.md",
+   "zavisimyi": "реальные данные/материалы/7440-55-3.md",
    "tip": "альтернатива"
   },
   {
@@ -2037,6 +2320,31 @@
    "osnovanie": "реальные данные/материалы/7782-40-3.md",
    "zavisimyi": "реальные данные/материалы/kubicheskii_nitrid_bora.md",
    "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_6061-t6.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_6063-t5.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_bondwire.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_bondwire.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_bondwire.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
   },
   {
    "osnovanie": "реальные данные/материалы/alnico.md",
@@ -2076,6 +2384,11 @@
   {
    "osnovanie": "реальные данные/материалы/cfrc.md",
    "zavisimyi": "реальные данные/материалы/karbon.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/e350.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
    "tip": "альтернатива"
   },
   {
@@ -2224,6 +2537,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/gallinstan.md",
+   "zavisimyi": "реальные данные/материалы/7440-55-3.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/grafen.md",
    "zavisimyi": "реальные данные/материалы/ti3c2tx.md",
    "tip": "альтернатива"
@@ -2284,6 +2602,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/q345b.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/q355b.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/sacnt_sf.md",
    "zavisimyi": "реальные данные/материалы/cnt_kompozit.md",
    "tip": "md-ссылка"
@@ -2294,13 +2622,33 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/sm490.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/spring_steel.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/ss490.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/st52-3.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/steel_17-7ph.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_s355.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
    "tip": "альтернатива"
   },
   {
@@ -2337,6 +2685,26 @@
    "osnovanie": "реальные данные/материалы/zns.md",
    "zavisimyi": "реальные данные/материалы/caf2.md",
    "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM A572.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM B209.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM B479.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM C1051.md",
+   "zavisimyi": "реальные данные/материалы/7440-23-5.md",
+   "tip": "md-ссылка"
   },
   {
    "osnovanie": "реальные данные/стандарты/ASTM C1161.md",
@@ -2455,6 +2823,11 @@
   },
   {
    "osnovanie": "реальные данные/стандарты/ASTM E140.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM E140.md",
    "zavisimyi": "реальные данные/материалы/nikasil.md",
    "tip": "md-ссылка"
   },
@@ -2481,6 +2854,16 @@
   {
    "osnovanie": "реальные данные/стандарты/DIN 1494.md",
    "zavisimyi": "реальные данные/материалы/ptfe_kompozit_du_vtulki.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/EN 10025.md",
+   "zavisimyi": "реальные данные/материалы/a572.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/EN 573-1.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "md-ссылка"
   },
   {
@@ -2614,6 +2997,16 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ISO 6361-1.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 6361-2.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ISO 7823-1.md",
    "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "md-ссылка"
@@ -2684,6 +3077,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/UN 3090.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/UN 38.3.md",
    "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "md-ссылка"
@@ -2694,8 +3092,18 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 11069-2019.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ГОСТ 27006-2019.md",
    "zavisimyi": "реальные данные/материалы/concrete_barite.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 8774-75.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
    "tip": "md-ссылка"
   },
   {
@@ -2764,8 +3172,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2784,13 +3217,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2819,8 +3292,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2829,8 +3322,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2879,6 +3397,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/harvester/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -2914,6 +3437,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk003/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -2939,13 +3467,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_aerial/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_aerial/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -2966,6 +3534,11 @@
   {
    "osnovanie": "результаты/модели/hk_ball/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3019,6 +3592,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_crawler/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3054,13 +3632,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_drone/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_drone/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3081,6 +3699,11 @@
   {
    "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3124,6 +3747,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3146,6 +3774,11 @@
   {
    "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3184,6 +3817,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_jet/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3219,6 +3857,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3241,6 +3884,11 @@
   {
    "osnovanie": "результаты/модели/hk_satellite/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3269,13 +3917,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_submarine/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_submarine/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3294,13 +3982,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_tank/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_tank/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3326,6 +4054,11 @@
   {
    "osnovanie": "результаты/модели/hk_walker/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3369,13 +4102,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hydrobot/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3411,6 +4184,16 @@
   {
    "osnovanie": "результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/unitree_g1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7439-93-2.md",
    "tip": "используемый материал"
   },
   {
@@ -3459,6 +4242,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/john_henry/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3501,6 +4289,11 @@
   {
    "osnovanie": "результаты/модели/lav11/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3559,6 +4352,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav21/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3611,6 +4409,11 @@
   {
    "osnovanie": "результаты/модели/lav31/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3669,6 +4472,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav41/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3724,6 +4532,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav51/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -3759,8 +4572,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/marcus_wright/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3769,8 +4602,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/marcus_wright/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3789,13 +4647,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_naval/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_naval/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3824,13 +4722,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_sub/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/mk_sub/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3849,13 +4787,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/moto_terminator/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/moto_terminator/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3901,6 +4879,11 @@
   {
    "osnovanie": "результаты/модели/nh101/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -3959,6 +4942,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh107/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4011,6 +4999,11 @@
   {
    "osnovanie": "результаты/модели/nh201/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4069,6 +5062,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh207/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4124,6 +5122,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nh301/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4171,6 +5174,11 @@
   {
    "osnovanie": "результаты/модели/nha10/реальная реализация/reshetchatyi_karkas/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4224,6 +5232,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha17/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4251,6 +5264,11 @@
   {
    "osnovanie": "результаты/модели/nha20/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4284,6 +5302,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha27/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4311,6 +5334,11 @@
   {
    "osnovanie": "результаты/модели/nha30/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4349,6 +5377,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev6/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4381,6 +5414,11 @@
   {
    "osnovanie": "результаты/модели/rev7/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4429,8 +5467,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev9/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4439,8 +5497,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev9/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4464,8 +5547,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4474,8 +5567,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4484,13 +5587,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4519,6 +5637,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/_index.md",
    "zavisimyi": "реальные данные/материалы/carbon_fiber_composite.md",
    "tip": "используемый материал"
@@ -4534,8 +5657,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_core/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4564,8 +5712,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4606,6 +5779,11 @@
   {
    "osnovanie": "результаты/модели/spider_bomb/реальная реализация/m112_podryvnoi_zaryad/_index.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4659,6 +5837,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/spider_mine/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4691,6 +5874,11 @@
   {
    "osnovanie": "результаты/модели/spider_tank/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4739,6 +5927,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t000/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -4764,13 +5957,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4800,7 +6033,17 @@
   },
   {
    "osnovanie": "результаты/модели/t1000/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4816,6 +6059,11 @@
   {
    "osnovanie": "результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4845,7 +6093,17 @@
   },
   {
    "osnovanie": "результаты/модели/t1001/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4864,13 +6122,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4889,13 +6187,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t20/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t20/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t20/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t20/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4914,13 +6252,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t200/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t200/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t200/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t200/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4939,13 +6317,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t202/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t202/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t202/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t202/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4964,13 +6382,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t204/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t204/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t204/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t204/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4989,8 +6447,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t300/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t300/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -4999,8 +6477,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t300/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t300/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5019,8 +6517,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t3000/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5029,8 +6547,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t3000/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5049,13 +6592,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t400/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t400/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t400/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t400/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5074,13 +6657,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t500/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t500/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t500/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t500/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5099,8 +6722,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t5000/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5109,8 +6752,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t5000/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5129,13 +6797,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5146,6 +6854,11 @@
   {
    "osnovanie": "результаты/модели/t600/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5164,8 +6877,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600_early/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5174,8 +6907,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600_early/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5194,8 +6947,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t70/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t70/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5204,8 +6977,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t70/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t70/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5224,8 +7022,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t700/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5234,8 +7052,38 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/mmrtg/_index.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t700/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5261,6 +7109,11 @@
   {
    "osnovanie": "результаты/модели/t720/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5309,6 +7162,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t799/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t799/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5334,13 +7192,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t7t/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t7t/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5359,8 +7257,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t800/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t800/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5369,8 +7287,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t800/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t800/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5406,6 +7349,11 @@
   {
    "osnovanie": "результаты/модели/t808/реальная реализация/m2a1-7_ognemyot/_index.md",
    "zavisimyi": "реальные данные/материалы/rubber.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5454,6 +7402,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t810/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t810/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5494,6 +7447,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t820/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t820/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5529,6 +7487,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t831/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t831/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5556,6 +7519,11 @@
   {
    "osnovanie": "результаты/модели/t835/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5594,8 +7562,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t850/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5604,8 +7592,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t850/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5634,6 +7647,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t882/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t882/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5659,13 +7677,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t888/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t888/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5676,6 +7734,11 @@
   {
    "osnovanie": "результаты/модели/t888/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5704,6 +7767,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t90/реальная реализация/tverdooksidnyi_toplivnyi_element/_index.md",
    "zavisimyi": "реальные данные/материалы/lsm_cathode.md",
    "tip": "используемый материал"
@@ -5729,13 +7797,53 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t900/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t900/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t900/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t900/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5746,6 +7854,11 @@
   {
    "osnovanie": "результаты/модели/t900/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5760,6 +7873,11 @@
   },
   {
    "osnovanie": "результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
    "zavisimyi": "реальные данные/материалы/lini_mn_co_o2.md",
    "tip": "используемый материал"
   },
@@ -5769,8 +7887,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t950/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t950/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5779,8 +7917,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t950/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t950/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5795,6 +7958,11 @@
   },
   {
    "osnovanie": "результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
    "zavisimyi": "реальные данные/материалы/lini_mn_co_o2.md",
    "tip": "используемый материал"
   },
@@ -5804,13 +7972,58 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/metalinza/_index.md",
    "zavisimyi": "реальные данные/материалы/metapoverhnost.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/mmrtg/_index.md",
+   "zavisimyi": "реальные данные/материалы/7439-98-7.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5821,6 +8034,11 @@
   {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/silikonovaya_kozha_epidermis/_index.md",
    "zavisimyi": "реальные данные/материалы/silicone-textile_composite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5844,8 +8062,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_x/реальная реализация/hasel/_index.md",
    "zavisimyi": "реальные данные/материалы/p_vdf-trfe-cfe.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5854,8 +8092,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/mwir_nbn_640/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_x/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
@@ -5879,13 +8142,43 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/epoksid_epon_828_teta.md",
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/turret/реальная реализация/flat-face_couplings_iso_16028/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/radiatsionno-stoikii_neiromorfnyi_tmr/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/sic_mosfet/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/turret/реальная реализация/sic_mosfet/_index.md",
    "zavisimyi": "реальные данные/материалы/epoxy_molding.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7429-90-5.md",
    "tip": "используемый материал"
   },
   {
