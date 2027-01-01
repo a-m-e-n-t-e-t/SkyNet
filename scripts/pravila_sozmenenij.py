@@ -595,6 +595,12 @@ SKRIPTY_SHABLONOV = {
     "scripts/treker9_ii_uluchsheniya.py": (
         tuple(TEMPLATY_ZONY),
         "Трекер 9 — ИИ-улучшения изделий: подбор альтернатив — build_9 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 16; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера и режим REZHIM_FAYLA — через модуль-геттер `it.` в момент вызова; сбор — scripts/ai_improvements.py — sobrat_dannye/reestr_md; константы — scripts/konstanty.py)"),
+    "scripts/treker11_trebovaniya.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 11 — требования к реализациям моделей: соответствие Т01–Т13 — build_11 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 17; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера и режим REZHIM_FAYLA — через модуль-геттер `it.` в момент вызова; сбор — scripts/check_requirements.py — sobrat_dannye; константа категорий — scripts/konstanty.py KATEGORII_TREBOVANII)"),
+    "scripts/treker12_polnyi_cikl.py": (
+        tuple(TEMPLATY_ZONY),
+        "Трекер 12 — единый цикл базы: фундамент Б1–Б3 + полный цикл С1–С8 — build_12 (вынесен из issue_trackers.py 2027-01-01, запись 3.9 «нерешенных проблем», шаг 18; потребители — ре-экспорт в issue_trackers.py, реестр TRACKERY; хелперы рендера и режим REZHIM_FAYLA — через модуль-геттер `it.` в момент вызова; сбор — scripts/master_cycle.py — sobrat_dannye, круговой импорт разрешается лениво)"),
     "scripts/issue_trackers.py": (
         tuple(TEMPLATY_ZONY),
         "разделы единого трекера по полям карточных шаблонов — заголовки "
@@ -610,7 +616,11 @@ SKRIPTY_SHABLONOV = {
         "2027-01-01 (шестой ре-экспорт); Трекер 6 — ре-экспорт из "
         "scripts/treker6_svezhost.py 2027-01-01 (седьмой ре-экспорт); "
         "Трекер 9 — ре-экспорт из scripts/treker9_ii_uluchsheniya.py "
-        "2027-01-01 (восьмой ре-экспорт); скан базы — "
+        "2027-01-01 (восьмой ре-экспорт); Трекер 11 — ре-экспорт из "
+        "scripts/treker11_trebovaniya.py 2027-01-01 (девятый "
+        "ре-экспорт); Трекер 12 — ре-экспорт из "
+        "scripts/treker12_polnyi_cikl.py 2027-01-01 (десятый "
+        "ре-экспорт); скан базы — "
         "scripts/baza.py; константы — scripts/konstanty.py; v11.1: неделимость, "
         "отбрасывание_при_интеграции, полнота_состава — Трекер 2, "
         "значимые_параметры/прогноз — Трекер 9; Трекер 10 — проценты выполнения "
