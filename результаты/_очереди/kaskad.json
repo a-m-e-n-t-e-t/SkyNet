@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 1766,
-  "pokrytyh_protokolom": 7431,
+  "ustarevshih_par": 1784,
+  "pokrytyh_protokolom": 7402,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -117,10 +117,6 @@
    "ustarevshih_par": 12
   },
   {
-   "osnovanie": "реальные данные/материалы/uv-absorbing_pmma.md",
-   "ustarevshih_par": 11
-  },
-  {
    "osnovanie": "реальные данные/материалы/smco.md",
    "ustarevshih_par": 11
   },
@@ -129,8 +125,16 @@
    "ustarevshih_par": 11
   },
   {
+   "osnovanie": "реальные данные/материалы/9003-07-0.md",
+   "ustarevshih_par": 11
+  },
+  {
    "osnovanie": "реальные данные/материалы/neilonovaya_nit.md",
    "ustarevshih_par": 11
+  },
+  {
+   "osnovanie": "реальные данные/материалы/uv-absorbing_pmma.md",
+   "ustarevshih_par": 10
   },
   {
    "osnovanie": "реальные данные/материалы/7439-93-2.md",
@@ -143,6 +147,10 @@
   {
    "osnovanie": "реальные данные/материалы/al_bondwire.md",
    "ustarevshih_par": 10
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25037-45-0.md",
+   "ustarevshih_par": 9
   },
   {
    "osnovanie": "реальные данные/материалы/bt_abf_substrate.md",
@@ -410,14 +418,6 @@
   },
   {
    "osnovanie": "реальные данные/материалы/po-210.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/ectfe.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/cuag0_1.md",
    "ustarevshih_par": 2
   }
  ],
@@ -843,6 +843,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
    "zavisimyi": "реальные данные/материалы/ionogel.md",
    "tip": "id/stem"
@@ -1169,6 +1184,21 @@
   },
   {
    "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
    "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
    "tip": "id/stem"
   },
@@ -1355,6 +1385,16 @@
   {
    "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
    "zavisimyi": "реальные данные/материалы/7439-93-2.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
    "tip": "материал"
   },
   {
@@ -1795,6 +1835,36 @@
   {
    "osnovanie": "реальные данные/изделия/osdome.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/25037-45-0.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perenosnoi_toplivnyi_bak.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
    "tip": "материал"
   },
   {
@@ -2130,6 +2200,21 @@
   {
    "osnovanie": "реальные данные/изделия/superkondensatory.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
    "tip": "материал"
   },
   {
@@ -2585,16 +2670,6 @@
   {
    "osnovanie": "реальные данные/материалы/24937-79-9.md",
    "zavisimyi": "реальные данные/материалы/tedlar_pet.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/25037-45-0.md",
-   "zavisimyi": "реальные данные/материалы/pc_pbt_splav.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/25037-45-0.md",
-   "zavisimyi": "реальные данные/материалы/uv-absorbing_pmma.md",
    "tip": "альтернатива"
   },
   {
@@ -3638,6 +3713,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM F316.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/BME-PME электроды MLCC.md",
    "zavisimyi": "реальные данные/материалы/ceramic_mlcc.md",
    "tip": "md-ссылка"
@@ -3750,6 +3830,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ISO 1183-1.md",
    "zavisimyi": "реальные данные/материалы/silikon_80_shore_a_steklyannye_mikrosfery.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 179.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
    "tip": "md-ссылка"
   },
   {
@@ -3955,6 +4040,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ГОСТ 11069-2019.md",
    "zavisimyi": "реальные данные/материалы/7429-90-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 26996-86.md",
+   "zavisimyi": "реальные данные/материалы/9003-07-0.md",
    "tip": "md-ссылка"
   },
   {
