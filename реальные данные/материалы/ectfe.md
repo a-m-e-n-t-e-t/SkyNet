@@ -28,6 +28,7 @@ cas: '25101-45-5'   # CAS сополимера этилен-хлортрифто
     твердость_hrc: 'не заполняется по причине: шкала HRC для полимеров не применима'
     твердость_мооса: 'не заполняется по причине: шкала Мооса для полимеров не применима'
     коэффициент_демпфирования: 'не заполняется по причине: свойство конструкции узла, не материала — демпфирование задаётся трением, контактами и крепежом соединений; внутреннее трение материала вторично'
+    твердость_shore_a: 'не заполняется по причине: полужёсткий фторполимер — твёрдость нормируется по Shore D; шкала Shore A — мягкие эластомеры (насыщение шкалы) — не применимо'
   термические:
     температура_плавления_C: 220   # диапазон 220–227 °C (microsurfacecorp); Solvay Halar 902: 225 — согласовано; fabdigit: 240 — расхождение источника помечено (сверка Б2); одно значение — середина диапазона; переработка в расплаве 200–240 °C (lesker/Aplast) — наихудшее (минимум) диапазона 220–227 °C (microsurfacecorp; Solvay 225) — правило наихудших значений 2026-12-20
     теплопроводность_вт_м_к: 'не заполняется по причине: номинала в источниках сессии нет — долг поиска'
@@ -82,7 +83,7 @@ cas: '25101-45-5'   # CAS сополимера этилен-хлортрифто
     url: 'https://www.microsurfacecorp.com/Halar_ECTFE.php; https://www.lesker.com/corrosion-additive-solutions/pdf/halar_ectfe_design_and_processing_guide_en_v2.8.pdf; https://www.ipolymer.com/pdf/Halar.pdf; https://www.sciencedirect.com/topics/engineering/ethylene-chlorotrifluoroethylene; https://www.nevicolor.it/prodotti/ricerca-polimero/solvay/halar-ectfe-drink/documenti/halar-ectfe-typical-properites-en.pdf; сверка верификации Б2: https://www.fabdigit.com/materials/polymer-ectfe (свойства, стойкость); https://www.lookpolymers.com/pdf/Solvay-Specialty-Polymers-Halar-902-Ethylene-Chlorotrifluoroethylene-Copolymer-ECTFE.pdf (Tm 225 °C, 47 МПа) (2026-12-18)'
     проверено: '2026-12-18'
   создано: '2026-12-16'
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 45 МПа (Lesker/Curbell) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: твердость_shore_a — причина: жёсткий пластик нормируется Shore D (issue №3375)
 ---
 
 # Этилен-хлортрифторэтилен ECTFE (Halar)
