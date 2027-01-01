@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 607,
-  "pokrytyh_protokolom": 8366,
+  "ustarevshih_par": 609,
+  "pokrytyh_protokolom": 8362,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -63,6 +63,10 @@
   {
    "osnovanie": "реальные данные/материалы/7664-41-7.md",
    "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/2551-62-4.md",
+   "ustarevshih_par": 2
   },
   {
    "osnovanie": "реальные данные/материалы/polystyrene.md",
@@ -693,6 +697,16 @@
   {
    "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
    "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/marx_generator.md",
+   "zavisimyi": "реальные данные/материалы/2551-62-4.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/marx_generator.md",
+   "zavisimyi": "реальные данные/материалы/2551-62-4.md",
    "tip": "материал"
   },
   {
