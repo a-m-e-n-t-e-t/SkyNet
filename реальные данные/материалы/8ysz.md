@@ -36,6 +36,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: ионный проводник — σ растёт с T экспоненциально (~10⁻⁸ S/m при 25 °C → ~10 S/m при 1000 °C)'
     магнитная_проницаемость: 'не заполняется по причине: диамагнетик (χ ~ −10⁻⁵); примеси редких земель в стабилизаторе дают малый парамагнитный вклад'
+    тангенс_потерь: 0.0054   # Tangent loss 0.0054 @1 МГц, Dk 27 (MSE Supplies, YSZ single crystal substrates — монокристалл skull melting); 3mol% YSZ CIM: tan δ ~10⁻⁴ @1 МГц (Morgan Technical Ceramics — другая марка) — наихудшее (макс) табулированных точек 0.0054 — правило наихудших значений (веб-поиск 2027-01-01; поле 2026-12-29; issue №3375)
   прочее:
     пористость_pct: 'не заполняется по причине: плотная спечённая керамика — пористость нормируется для TBC-покрытий (8–15 %) и пенокерамики, отдельный продукт'
   химическая_стойкость:
@@ -171,7 +172,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
     url: 'https://iris.unimore.it/retrieve/fa440ad2-e8c4-4040-85ff-8fd775780b9b/Thermal%20conductivity%20and%20micromechanical%20properties%20of%20plasma-sprayed%20yttria-stabilized%20zirconia%20thermal%20barrier%20coatings.pdf'
     проверено: '2026-12-02'
   создано: '2026-11-04'
-  обновлено: '2026-12-29'
+  обновлено: '2027-01-01'   # Б2: тангенс_потерь 0.0054 @1 МГц (MSE YSZ, наихудшее) (issue №3375)
 проверка_на_галлюцинации: 2026-12-10   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # 8ysz
@@ -240,6 +241,7 @@ cas: null   # твёрдый раствор ZrO₂ + 8 мол.% Y₂O₃ — е�
 - Lee J.-H. et al. (2013), «The aging effect on the low temperature mechanical strength of 3.2YSZ single crystals manufactured by the Skull melting method»: черепная плавка монокристаллов YSZ: <https://www.sciencedirect.com/science/article/abs/pii/S0272884212008024> (проверено 2026-12-01)
 - [Chen et al., 2022 (sciopen): Fabrication… of 8YSZ transparent ceramics (HV 12.9 ГПа, изгибная прочность 289–328 МПа)](https://www.sciopen.com/article/10.1007/s40145-022-0602-6) (обращение 2026-12-03)
 
+- MSE Supplies, YSZ (Yttria-Stabilized Zirconia) Single Crystal Substrates (Dielectric constant 27 @1 МГц, Tangent loss 0.0054): https://www.msesupplies.com/products/mse-pro-yttria-stabilized-zirconia-ysz-single-crystal-substrates (проверено 2027-01-01 — сниппет)
 ## Химический состав
 
 ZrO₂ + 8 mol% Y₂O₃ (Zr₀.₉₂Y₀.₀₈O₁.₉₆); чистота ≥99.9% (предпочтительно 99.99%), суммарные примеси SiO₂+Al₂O₃+Fe₂O₃+TiO₂ ≤ 0.1 wt%.
