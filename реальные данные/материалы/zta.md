@@ -41,6 +41,7 @@ cas: null   # композит Al2O3 + ZrO2 (типовая промышленн
     точка_кюри_C: 'не заполняется по причине: нет магнитного упорядочения (диамагнетик) — точка Кюри не существует'
   электрические_магнитные:
     электропроводность_S_м: 'не заполняется по причине: оксидная керамика-диэлектрик; удельное сопротивление >10^13 Ом·см (Alfa Chemistry, 20 °C) — пересчёт в S/м по удельному сопротивлению: <10^-13 — долг поиска точного значения'
+    тангенс_потерь: 0.0005   # tan δ 0.0005 @1 МГц 25 °C (Foundry Service & Supplies ZTA datasheet; Innovacera ≤5×10⁻⁴ @1 МГц — согласовано); наихудшее (максимум) табулированных — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
   химическая_стойкость:                            # оценки по классу оксидной керамики Al2O3 (инженерная оценка); специальных данных ZTA в источниках сессии нет
     вода_и_влажность: 4   # инертна к воде и водяному пару (класс Al2O3)
     кислоты: 4   # стойка к разбавленным и большинству концентрированных кислот; HF растворяет Al2O3-матрицу (класс Al2O3, инженерная оценка)
@@ -88,7 +89,7 @@ cas: null   # композит Al2O3 + ZrO2 (типовая промышленн
     url: 'https://www.goodfellow.com/usa/material/nanomaterials/zirconia-toughened-alumina-zta-al-o-75-zro-25'
     проверено: '2026-12-22'
   создано: '2026-12-22'
-  обновлено: '2026-12-26'
+  обновлено: '2027-01-01'   # Б2: тангенс_потерь — 0.0005 (наихудшее макс) (issue №3375)
 ---
 # zta
 
@@ -133,6 +134,7 @@ cas: null   # композит Al2O3 + ZrO2 (типовая промышленн
 ## Источники
 
 - Goodfellow, «Zirconia Toughened Alumina — ZTA — Al2O3 75 / ZrO2 25» (типовая марка 75/25; нанопорошок): <https://www.goodfellow.com/usa/material/nanomaterials/zirconia-toughened-alumina-zta-al-o-75-zro-25> (проверено 2026-12-22)
+- Foundry Service & Supplies — ZTA datasheet: tan δ 0.0005 @1 МГц 25 °C, ρ 4.05 г/см³; Innovacera — Tangent Of Dielectric Loss ≤5×10⁻⁴ @1 МГц: <https://www.foundryservice.com/product/dense-ceramics-alumina-mullite-zirconia-3200of-3600of-range/zta> (проверено 2027-01-01 — сниппеты поиска)
 - Basha M. M. et al., «A review on synthesis of zirconia toughened alumina (ZTA) for cutting tool applications», 2020 (MEAM ZTA: относительная плотность 99 %, твёрдость 17,7 ГПа, прочность на изгиб 422,5 МПа): <https://www.sciencedirect.com/science/article/abs/pii/S2214785319341458> (проверено 2026-12-22)
 - ResearchGate, «Tougher and harder ZTA composites through in situ formation of LaMgAl11O19» (плотность 4,26 г/см³, твёрдость 17,76 ГПа, изгиб 530,25 МПа): <https://www.researchgate.net/publication/329050887> (проверено 2026-12-22)
 - designerdata.nl, «Zirconia toughened alumina (ZTA)» (прочность на изгиб 460 МПа — минимальное значение марки; tougher than pure alumina): <https://designerdata.nl/materials/engineering-ceramics/zirconia-toughened-alumina> (проверено 2026-12-22)

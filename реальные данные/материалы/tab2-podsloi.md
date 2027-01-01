@@ -41,6 +41,8 @@ cas: '12007-35-1'   # верифицировано 2026-12-21 веб-поиск�
     минимальная_рабочая_температура_C: 'не заполняется по причине: AlB₂-тип стабилен от комнатной вниз — фазовых ограничений снизу нет'
     максимальная_рабочая_температура_C: 700
     точка_кюри_C: 'не заполняется по причине: нет магнитного упорядочения (парамагнетик) — точка Кюри не существует'
+  электрические_магнитные:
+    тангенс_потерь: 'не заполняется по причине: проводящий материал — TaB₂ металлоподобно-проводящий борид тантала (Zhang 2008: good thermal and electrical conductivity; Pioneer Materials: excellent electrical conductivity); тангенс потерь — свойство диэлектрика, для проводников не определяется (прецедент 1333-86-4)'
   химическая_стойкость:
     вода_и_влажность: 4
     кислоты: 4
@@ -84,7 +86,7 @@ cas: '12007-35-1'   # верифицировано 2026-12-21 веб-поиск�
     проверено: '2026-12-02'
     url: 'https://en.wikipedia.org/wiki/Tantalum_boride'
   создано: '2026-11-03'
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — свойство слоя (прецедент подслоёв) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: тангенс_потерь — проводящий борид (прецедент 1333-86-4) (issue №3375)
 проверка_на_галлюцинации: 2026-12-09   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 # tab2-podsloi
@@ -130,6 +132,7 @@ TaB₂-подслой
 ## Источники
 
 - CSV: `начальные данные_final.csv` (пользовательский ввод)
+- Веб-поиск 2027-01-01: Zhang X. et al. 2008 (Materials & Design) — TaB₂: good thermal and electrical conductivity (металлоподобный борид); Pioneer Materials — excellent electrical conductivity: <https://www.sciencedirect.com/science/article/abs/pii/S0167577X08005880> (проверено 2027-01-01 — сниппеты поиска)
 - [партия Б2 «вещества без CAS», 2026-12-21] CAS 12007-35-1 (TaB₂) — 3 независимых источника: EPA SRS Substance Details (Tantalum boride TaB₂ — CAS Number 12007-35-1, formula B₂Ta, MW 202,57); Stanford Advanced Materials — TaB₂ Powder (CAS 12007-35-1); Alfa Chemistry — Tantalum boride (12007-35-1); различие с моноборидом: PubChem — TaB (BTa) CID 82792, CAS 12007-07-7: https://cdxapps.epa.gov/oms-substance-registry-services/substance-details/174342 ; https://www.samaterials.com/ceramic-material/2556-tantalum-diboride-tab2-powder.html ; https://pubchem.ncbi.nlm.nih.gov/compound/Tantalum-boride (проверено 2026-12-21)
 - Wikipedia, «Tantalum boride»: твёрдость ~30 ГПа, стойкость к окислению ниже 700 °C: <https://en.wikipedia.org/wiki/Tantalum_boride> (источник уже в asrg__ии, проверено 2026-12-01)
 - Zhang X. et al., Materials Letters 62 (2008), «Synthesis, densification, and mechanical properties of TaB₂»: Tпл 3200 °C, твёрдость 24,5 ГПа: <https://www.sciencedirect.com/science/article/abs/pii/S0167577X08005880> (проверено 2026-12-12)
