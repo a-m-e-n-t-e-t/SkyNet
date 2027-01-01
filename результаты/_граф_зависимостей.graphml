@@ -16,7 +16,7 @@
   <graph id="graf_zavisimostei" edgedefault="directed">
     <data key="g0">4374</data>
     <data key="g1">30249</data>
-    <data key="g2">3052</data>
+    <data key="g2">3053</data>
     <data key="g3">2431</data>
     <data key="g4">983</data>
     <data key="g5">5</data>
@@ -9043,7 +9043,7 @@
     <node id="реальные данные/материалы/pc_pbt_splav.md">
       <data key="n0">material_pc_pbt_splav</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-26</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/pcm_rt35.md">
       <data key="n0">material_pcm_rt35</data>
@@ -9063,12 +9063,12 @@
     <node id="реальные данные/материалы/pek.md">
       <data key="n0">material_pek</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/pekk.md">
       <data key="n0">material_pekk</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2"></data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/perftoran.md">
       <data key="n0">material_perftoran</data>
@@ -9083,17 +9083,17 @@
     <node id="реальные данные/материалы/pet_gf30.md">
       <data key="n0">material_pet_gf30</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/petg.md">
       <data key="n0">material_petg</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-21</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/pfa.md">
       <data key="n0">material_pfa</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/plastic_qfp.md">
       <data key="n0">material_plastic_qfp</data>
@@ -9128,17 +9128,17 @@
     <node id="реальные данные/материалы/pom.md">
       <data key="n0">material_pom</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-27</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/pps.md">
       <data key="n0">material_pps</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/pps_gf40.md">
       <data key="n0">material_pps_gf40</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-01</data>
     </node>
     <node id="реальные данные/материалы/provodnikovaya_nanoreshetka.md">
       <data key="n0">material_provodnikovaya_nanoreshetka</data>
@@ -38565,15 +38565,15 @@
     </edge>
     <edge id="e4322" source="реальные данные/изделия/glyukoznyi_bte_zebda.md" target="реальные данные/материалы/petg.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4323" source="реальные данные/изделия/glyukoznyi_bte_zebda.md" target="реальные данные/материалы/petg.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4324" source="реальные данные/изделия/glyukoznyi_bte_zebda.md" target="реальные данные/материалы/petg.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4325" source="реальные данные/изделия/glyukoznyi_bte_zebda.md" target="реальные данные/материалы/silikonovyi_elastomer.md">
       <data key="e0">id/stem</data>
@@ -78921,7 +78921,7 @@
     </edge>
     <edge id="e14411" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14412" source="реальные данные/материалы/24937-79-9.md" target="реальные данные/материалы/tedlar_pet.md">
       <data key="e0">альтернатива</data>
@@ -79013,7 +79013,7 @@
     </edge>
     <edge id="e14434" source="реальные данные/материалы/25037-45-0.md" target="реальные данные/материалы/pc_pbt_splav.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14435" source="реальные данные/материалы/25037-45-0.md" target="реальные данные/материалы/polystyrene.md">
       <data key="e0">альтернатива</data>
@@ -83037,11 +83037,11 @@
     </edge>
     <edge id="e15440" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15441" source="реальные данные/материалы/fep.md" target="реальные данные/материалы/pfa.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15442" source="реальные данные/материалы/fkm-silikon.md" target="реальные данные/материалы/fvmq.md">
       <data key="e0">альтернатива</data>
@@ -85145,15 +85145,15 @@
     </edge>
     <edge id="e15967" source="реальные данные/материалы/pet_gf30.md" target="реальные данные/материалы/pa66_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15968" source="реальные данные/материалы/pet_gf30.md" target="реальные данные/материалы/pa6_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15969" source="реальные данные/материалы/pet_gf30.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15970" source="реальные данные/материалы/pet_gf30.md" target="реальные данные/материалы/pps_gf40.md">
       <data key="e0">альтернатива</data>
@@ -85189,7 +85189,7 @@
     </edge>
     <edge id="e15978" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/ectfe.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e15979" source="реальные данные/материалы/pfa.md" target="реальные данные/материалы/fep.md">
       <data key="e0">md-ссылка</data>
@@ -85313,7 +85313,7 @@
     </edge>
     <edge id="e16009" source="реальные данные/материалы/pps.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16010" source="реальные данные/материалы/pps.md" target="реальные данные/материалы/pps_gf40.md">
       <data key="e0">альтернатива</data>
@@ -85325,15 +85325,15 @@
     </edge>
     <edge id="e16012" source="реальные данные/материалы/pps_gf40.md" target="реальные данные/материалы/pa66_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16013" source="реальные данные/материалы/pps_gf40.md" target="реальные данные/материалы/pa6_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16014" source="реальные данные/материалы/pps_gf40.md" target="реальные данные/материалы/pbt_gf30.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">true</data>
+      <data key="e1">false</data>
     </edge>
     <edge id="e16015" source="реальные данные/материалы/pps_gf40.md" target="реальные данные/материалы/pet_gf30.md">
       <data key="e0">альтернатива</data>
@@ -95789,7 +95789,7 @@
     </edge>
     <edge id="e18628" source="результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md" target="реальные данные/материалы/petg.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e18629" source="результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md" target="реальные данные/материалы/silikonovyi_elastomer.md">
       <data key="e0">используемый материал</data>

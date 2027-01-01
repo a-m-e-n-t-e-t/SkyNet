@@ -1,7 +1,7 @@
 {
  "svodka": {
   "kartochek": 4374,
-  "s_datami": 3052,
+  "s_datami": 3053,
   "reber_vsego": 30249,
   "reber_po_tipam": {
    "id/stem": 7693,
@@ -16,7 +16,7 @@
   },
   "osnovaniy_s_zavisimymi": 2431,
   "ustarevshih_par": 983,
-  "pokrytyh_protokolom": 8189,
+  "pokrytyh_protokolom": 8172,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -42,7 +42,7 @@
   },
   {
    "osnovanie": "реальные данные/материалы/pbt_gf30.md",
-   "ustarevshih_par": 53
+   "ustarevshih_par": 50
   },
   {
    "osnovanie": "реальные данные/материалы/ionogel.md",
@@ -145,6 +145,10 @@
    "ustarevshih_par": 5
   },
   {
+   "osnovanie": "реальные данные/материалы/petg.md",
+   "ustarevshih_par": 4
+  },
+  {
    "osnovanie": "реальные данные/материалы/epm.md",
    "ustarevshih_par": 4
   },
@@ -189,6 +193,10 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/pfa.md",
+   "ustarevshih_par": 3
+  },
+  {
    "osnovanie": "реальные данные/материалы/cnt_kompozit.md",
    "ustarevshih_par": 3
   },
@@ -205,15 +213,7 @@
    "ustarevshih_par": 3
   },
   {
-   "osnovanie": "реальные данные/материалы/ectfe.md",
-   "ustarevshih_par": 3
-  },
-  {
    "osnovanie": "реальные данные/материалы/nd_yvo4.md",
-   "ustarevshih_par": 2
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pa66_gf30.md",
    "ustarevshih_par": 2
   },
   {
@@ -249,8 +249,12 @@
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/pa6_gf30.md",
+   "osnovanie": "реальные данные/материалы/ectfe.md",
    "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pc_pbt_splav.md",
+   "ustarevshih_par": 1
   },
   {
    "osnovanie": "реальные данные/материалы/p_vdf-trfe.md",
@@ -666,6 +670,21 @@
   {
    "osnovanie": "реальные данные/изделия/fn_f2000.md",
    "zavisimyi": "реальные данные/материалы/opticheskoe_steklo.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/petg.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/petg.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/petg.md",
    "tip": "материал"
   },
   {
@@ -1564,6 +1583,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/24937-79-9.md",
+   "zavisimyi": "реальные данные/материалы/pfa.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25037-45-0.md",
+   "zavisimyi": "реальные данные/материалы/pc_pbt_splav.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/308068-56-6.md",
    "zavisimyi": "реальные данные/материалы/e-steklo.md",
    "tip": "альтернатива"
@@ -1764,6 +1793,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/fep.md",
+   "zavisimyi": "реальные данные/материалы/pfa.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fep.md",
+   "zavisimyi": "реальные данные/материалы/pfa.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/iir.md",
    "zavisimyi": "реальные данные/материалы/biir.md",
    "tip": "альтернатива"
@@ -1796,46 +1835,6 @@
   {
    "osnovanie": "реальные данные/материалы/knn.md",
    "zavisimyi": "реальные данные/материалы/bnt.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pet_gf30.md",
-   "zavisimyi": "реальные данные/материалы/pa66_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pet_gf30.md",
-   "zavisimyi": "реальные данные/материалы/pa6_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pet_gf30.md",
-   "zavisimyi": "реальные данные/материалы/pbt_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pfa.md",
-   "zavisimyi": "реальные данные/материалы/ectfe.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pps.md",
-   "zavisimyi": "реальные данные/материалы/pbt_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pps_gf40.md",
-   "zavisimyi": "реальные данные/материалы/pa66_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pps_gf40.md",
-   "zavisimyi": "реальные данные/материалы/pa6_gf30.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/pps_gf40.md",
-   "zavisimyi": "реальные данные/материалы/pbt_gf30.md",
    "tip": "альтернатива"
   },
   {
@@ -2371,6 +2370,11 @@
   {
    "osnovanie": "результаты/модели/grace/реальная реализация/boston_dynamics_atlas_2/_index.md",
    "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md",
+   "zavisimyi": "реальные данные/материалы/petg.md",
    "tip": "используемый материал"
   },
   {
