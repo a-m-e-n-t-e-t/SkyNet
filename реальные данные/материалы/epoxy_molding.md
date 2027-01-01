@@ -23,7 +23,8 @@ cas: null   # эпоксидный формовочный компаунд EMC (
     ктр_1_К: 0.00001
     минимальная_рабочая_температура_C: -55
     максимальная_рабочая_температура_C: 125
-  химическая_стойкость:
+  электрические_магнитные:
+    пробивная_напряжённость_кВ_мм: 18   # наихудшее (мин) диапазона EMC 18–25 кВ/мм, ASTM D149 (Ascent Petrochem, EL-класс); традиционные эпоксиды 15–25 кВ/мм (Patsnap) — правило наихудших значений 2026-12-20 (проверено 2027-01-01 — сниппеты поиска)
     вода_и_влажность: 4
     кислоты: 3
     щёлочи: 3
@@ -60,7 +61,7 @@ cas: null   # эпоксидный формовочный компаунд EMC (
     url: 'https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/138/G700L.pdf'
     проверено: '2026-12-02'
   создано: 2026-11-27
-  обновлено: '2027-01-01'   # Б2: предел_прочности_на_изгиб_МПа — значение 120 МПа (ISO 178) (issue №3375)
+  обновлено: '2027-01-01'   # Б2: пробивная_напряжённость_кВ_мм — 18 (наихудший мин EMC 18–25, ASTM D149) (issue №3375)
 проверка_на_галлюцинации: 2026-12-11   # проверка на галлюцинации — отдельный цикл (не цикл свежести/пересмотра)
 ---
 
@@ -147,6 +148,8 @@ cas: null   # эпоксидный формовочный компаунд EMC (
 - `emc_underfill` (underfill) — эпоксидные компаунды электроники (заливка vs формовка корпусов)
 
 ## Источники
+
+- [партия Б2 — новые опц. поля канона (пробивная), 2027-01-01] Ascent Petrochem, High Temperature Resistant EMC (electronic EL grade): dielectric strength 18–25 кВ/мм по ASTM D149: <https://www.ascent-petrochem.com/products/specialty-chemicals/high-temperature-resistant-epoxy-molding-compound-emc-electronic-el-grade.html> (проверено 2027-01-01 — сниппеты поиска)
 
 - Krayden/CAPLINQ, Heat Capacity of Epoxy Molding Compound (0,8 Дж/(г·К)) — https://blog.krayden.com/heat-capacity-of-epoxy-molding-compound_102 (проверено 2026-12-11)
 - Deng et al. 2015, OSTI: теплофизика стеклонаполненного EMC Sumitomo E264H (cp = 0,9035 Дж/(г·°C)) — https://www.osti.gov/servlets/purl/1328167 (проверено 2026-12-11)
