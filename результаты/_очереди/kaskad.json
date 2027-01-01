@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 491,
-  "pokrytyh_protokolom": 8467,
+  "ustarevshih_par": 573,
+  "pokrytyh_protokolom": 8379,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -25,12 +25,28 @@
    "ustarevshih_par": 463
   },
   {
+   "osnovanie": "реальные данные/материалы/abs_plastik.md",
+   "ustarevshih_par": 44
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7631-86-9.md",
+   "ustarevshih_par": 27
+  },
+  {
    "osnovanie": "реальные данные/материалы/pa6.md",
    "ustarevshih_par": 19
   },
   {
+   "osnovanie": "реальные данные/материалы/9002-86-2.md",
+   "ustarevshih_par": 10
+  },
+  {
    "osnovanie": "реальные данные/материалы/borosilikatnoe_steklo.md",
    "ustarevshih_par": 9
+  },
+  {
+   "osnovanie": "реальные данные/материалы/polystyrene.md",
+   "ustarevshih_par": 1
   }
  ],
  "ustarevshie_pary": [
@@ -71,6 +87,16 @@
   },
   {
    "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
   },
@@ -80,6 +106,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/anatomicheskiy_skelet_3b_stan.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -310,6 +351,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/fn_m249_para.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_m249_para.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/fn_m249_para.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -362,6 +418,21 @@
   {
    "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "материал"
   },
   {
@@ -566,6 +637,16 @@
   },
   {
    "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
   },
@@ -577,6 +658,21 @@
   {
    "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/metalinza.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
    "tip": "материал"
   },
   {
@@ -596,12 +692,42 @@
   },
   {
    "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
   },
   {
    "osnovanie": "реальные данные/изделия/mmrtg.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mossberg_590.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mossberg_590.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mossberg_590.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "материал"
   },
   {
@@ -715,6 +841,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/perovskite_tandem.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -740,6 +876,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/rimator_maskirovochnyi_kostyum.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rimator_maskirovochnyi_kostyum.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rimator_maskirovochnyi_kostyum.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -815,6 +966,51 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/svintsovo-kislotnye_akb.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termoelektricheskii_postoyannyi_magnit.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "id/stem"
@@ -858,10 +1054,35 @@
    "osnovanie": "реальные данные/изделия/xbee_s2c.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12033-89-5.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12055-23-1.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1344-28-1.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "альтернатива"
   },
   {
    "osnovanie": "реальные данные/материалы/14808-60-7.md",
    "zavisimyi": "реальные данные/материалы/borosilikatnoe_steklo.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25037-45-0.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25037-45-0.md",
+   "zavisimyi": "реальные данные/материалы/polystyrene.md",
    "tip": "альтернатива"
   },
   {
@@ -872,6 +1093,26 @@
   {
    "osnovanie": "реальные данные/материалы/32131-17-2.md",
    "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9002-83-9.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9002-83-9.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9003-07-0.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9009-54-5.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
    "tip": "альтернатива"
   },
   {
@@ -900,6 +1141,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/mabs.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/mabs.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/pa11.md",
    "zavisimyi": "реальные данные/материалы/pa6.md",
    "tip": "альтернатива"
@@ -920,8 +1171,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/pc_pbt_splav.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/poe.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/poe.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/pom.md",
    "zavisimyi": "реальные данные/материалы/pa6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sioc.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
    "tip": "альтернатива"
   },
   {
@@ -1020,6 +1291,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk003/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1047,6 +1323,11 @@
   {
    "osnovanie": "результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1125,6 +1406,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td/_index.md",
    "zavisimyi": "реальные данные/материалы/pa6.md",
    "tip": "используемый материал"
@@ -1155,6 +1441,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1167,6 +1458,11 @@
   {
    "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/xbee_s2c/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1197,6 +1493,11 @@
   {
    "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1290,6 +1591,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/i950/реальная реализация/anatomicheskiy_skelet_3b_stan/_index.md",
+   "zavisimyi": "реальные данные/материалы/9002-86-2.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1350,6 +1656,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1372,6 +1683,11 @@
   {
    "osnovanie": "результаты/модели/lav21/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1400,6 +1716,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1425,6 +1746,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/lav41/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1447,6 +1773,11 @@
   {
    "osnovanie": "результаты/модели/lav51/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1512,6 +1843,11 @@
   {
    "osnovanie": "результаты/модели/nh101/реальная реализация/chetyrehnogaya_roboplatforma_vision60/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1635,6 +1971,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1652,6 +1993,11 @@
   {
    "osnovanie": "результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1675,6 +2021,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha20/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1692,6 +2043,11 @@
   {
    "osnovanie": "результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1715,6 +2071,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/nha30/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1735,6 +2096,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev6/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -1747,6 +2113,11 @@
   {
    "osnovanie": "результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1782,6 +2153,11 @@
   {
    "osnovanie": "результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -1905,6 +2281,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2025,6 +2406,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t000/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t000/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2052,6 +2438,11 @@
   {
    "osnovanie": "результаты/модели/t1000/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
    "tip": "используемый материал"
   },
   {
@@ -2087,6 +2478,11 @@
   {
    "osnovanie": "результаты/модели/t1001/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/metalinza/_index.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
    "tip": "используемый материал"
   },
   {
@@ -2240,6 +2636,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/mmrtg/_index.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2262,6 +2663,11 @@
   {
    "osnovanie": "результаты/модели/t799/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -2307,6 +2713,11 @@
   {
    "osnovanie": "результаты/модели/t810/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/rimator_maskirovochnyi_kostyum/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
@@ -2405,6 +2816,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t90/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t90/реальная реализация/lidar_robosense_ac1/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2445,6 +2861,11 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/mmrtg/_index.md",
+   "zavisimyi": "реальные данные/материалы/7631-86-9.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_x/реальная реализация/ads-b_priemnik/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
    "tip": "используемый материал"
@@ -2467,6 +2888,11 @@
   {
    "osnovanie": "результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md",
    "zavisimyi": "реальные данные/материалы/fr4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/fn_m249_para/_index.md",
+   "zavisimyi": "реальные данные/материалы/abs_plastik.md",
    "tip": "используемый материал"
   },
   {
