@@ -8773,7 +8773,7 @@
     <node id="реальные данные/материалы/lto.md">
       <data key="n0">material_lto</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/m50.md">
       <data key="n0">material_m50</data>
@@ -9248,7 +9248,7 @@
     <node id="реальные данные/материалы/silica_aerogel_blanket.md">
       <data key="n0">material_silica_aerogel_blanket</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/silicone-textile_composite.md">
       <data key="n0">material_silicone-textile_composite</data>
