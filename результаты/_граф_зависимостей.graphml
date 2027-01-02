@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3062</data>
     <data key="g3">2431</data>
-    <data key="g4">299</data>
+    <data key="g4">304</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -9243,7 +9243,7 @@
     <node id="реальные данные/материалы/sige.md">
       <data key="n0">material_sige</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-29</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/silica_aerogel_blanket.md">
       <data key="n0">material_silica_aerogel_blanket</data>
@@ -78381,7 +78381,7 @@
     </edge>
     <edge id="e14276" source="реальные данные/материалы/1304-82-1.md" target="реальные данные/материалы/sige.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e14277" source="реальные данные/материалы/1304-82-1.md" target="реальные данные/материалы/skutterudit.md">
       <data key="e0">альтернатива</data>
@@ -81877,7 +81877,7 @@
     </edge>
     <edge id="e15150" source="реальные данные/материалы/bi-sb.md" target="реальные данные/материалы/sige.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15151" source="реальные данные/материалы/bi2se3.md" target="реальные данные/материалы/1304-82-1.md">
       <data key="e0">md-ссылка</data>
@@ -83425,7 +83425,7 @@
     </edge>
     <edge id="e15537" source="реальные данные/материалы/half-heusler.md" target="реальные данные/материалы/sige.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15538" source="реальные данные/материалы/halkogenidnoe_ik_steklo.md" target="реальные данные/материалы/1315-09-9.md">
       <data key="e0">альтернатива</data>
@@ -85025,7 +85025,7 @@
     </edge>
     <edge id="e15937" source="реальные данные/материалы/pbte_te1010.md" target="реальные данные/материалы/sige.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15938" source="реальные данные/материалы/pbte_te1010.md" target="реальные данные/материалы/skutterudit.md">
       <data key="e0">альтернатива</data>
@@ -85869,7 +85869,7 @@
     </edge>
     <edge id="e16148" source="реальные данные/материалы/skutterudit.md" target="реальные данные/материалы/sige.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16149" source="реальные данные/материалы/sm2fe17n3.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>

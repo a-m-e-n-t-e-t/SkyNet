@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 299,
-  "pokrytyh_protokolom": 8950,
+  "ustarevshih_par": 304,
+  "pokrytyh_protokolom": 8947,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -39,6 +39,10 @@
   {
    "osnovanie": "реальные данные/материалы/sb2te3.md",
    "ustarevshih_par": 6
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sige.md",
+   "ustarevshih_par": 5
   },
   {
    "osnovanie": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
@@ -335,6 +339,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/1304-82-1.md",
+   "zavisimyi": "реальные данные/материалы/sige.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/1309-48-4.md",
    "zavisimyi": "реальные данные/материалы/cr2o3.md",
    "tip": "альтернатива"
@@ -435,6 +444,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/bi-sb.md",
+   "zavisimyi": "реальные данные/материалы/sige.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/fr4.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "md-ссылка"
@@ -457,6 +471,11 @@
   {
    "osnovanie": "реальные данные/материалы/gst.md",
    "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/half-heusler.md",
+   "zavisimyi": "реальные данные/материалы/sige.md",
    "tip": "альтернатива"
   },
   {
@@ -495,6 +514,11 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/материалы/pbte_te1010.md",
+   "zavisimyi": "реальные данные/материалы/sige.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/poe.md",
    "zavisimyi": "реальные данные/материалы/9002-88-4.md",
    "tip": "md-ссылка"
@@ -502,6 +526,11 @@
   {
    "osnovanie": "реальные данные/материалы/poe.md",
    "zavisimyi": "реальные данные/материалы/9002-88-4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/skutterudit.md",
+   "zavisimyi": "реальные данные/материалы/sige.md",
    "tip": "альтернатива"
   },
   {
