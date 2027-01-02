@@ -15,7 +15,7 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 301,
+  "ustarevshih_par": 299,
   "pokrytyh_protokolom": 8950,
   "odnostoronnih_alternativ": 5
  },
@@ -45,10 +45,6 @@
    "ustarevshih_par": 4
   },
   {
-   "osnovanie": "реальные данные/материалы/12031-63-9.md",
-   "ustarevshih_par": 3
-  },
-  {
    "osnovanie": "реальные данные/материалы/155090-83-8.md",
    "ustarevshih_par": 3
   },
@@ -57,11 +53,11 @@
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/12031-66-2.md",
+   "osnovanie": "реальные данные/материалы/mikrokapsuly_dcpd.md",
    "ustarevshih_par": 2
   },
   {
-   "osnovanie": "реальные данные/материалы/mikrokapsuly_dcpd.md",
+   "osnovanie": "реальные данные/материалы/12031-63-9.md",
    "ustarevshih_par": 2
   },
   {
@@ -82,6 +78,10 @@
   },
   {
    "osnovanie": "реальные данные/материалы/ionogel.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12031-66-2.md",
    "ustarevshih_par": 1
   },
   {
@@ -472,16 +472,6 @@
   {
    "osnovanie": "реальные данные/материалы/knn.md",
    "zavisimyi": "реальные данные/материалы/12031-63-9.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/langasit.md",
-   "zavisimyi": "реальные данные/материалы/12031-63-9.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/langasit.md",
-   "zavisimyi": "реальные данные/материалы/12031-66-2.md",
    "tip": "альтернатива"
   },
   {
