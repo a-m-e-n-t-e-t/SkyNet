@@ -15,11 +15,15 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 174,
-  "pokrytyh_protokolom": 9041,
+  "ustarevshih_par": 760,
+  "pokrytyh_protokolom": 8455,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/7440-50-8.md",
+   "ustarevshih_par": 558
+  },
   {
    "osnovanie": "реальные данные/материалы/100cr6.md",
    "ustarevshih_par": 54
@@ -30,14 +34,22 @@
   },
   {
    "osnovanie": "реальные данные/материалы/7440-06-4.md",
-   "ustarevshih_par": 27
+   "ustarevshih_par": 25
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-33-7.md",
+   "ustarevshih_par": 16
   },
   {
    "osnovanie": "реальные данные/материалы/7440-22-4.md",
-   "ustarevshih_par": 10
+   "ustarevshih_par": 8
   },
   {
    "osnovanie": "реальные данные/материалы/14596-10-2.md",
+   "ustarevshih_par": 8
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-58-6.md",
    "ustarevshih_par": 8
   },
   {
@@ -49,15 +61,19 @@
    "ustarevshih_par": 7
   },
   {
-   "osnovanie": "реальные данные/материалы/7440-25-7.md",
-   "ustarevshih_par": 5
+   "osnovanie": "реальные данные/материалы/7440-66-6.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-61-1.md",
+   "ustarevshih_par": 4
   },
   {
    "osnovanie": "реальные данные/материалы/09g2s.md",
    "ustarevshih_par": 4
   },
   {
-   "osnovanie": "реальные данные/материалы/7440-03-1.md",
+   "osnovanie": "реальные данные/материалы/7440-25-7.md",
    "ustarevshih_par": 4
   },
   {
@@ -69,7 +85,7 @@
    "ustarevshih_par": 3
   },
   {
-   "osnovanie": "реальные данные/материалы/7440-05-3.md",
+   "osnovanie": "реальные данные/материалы/7440-47-3.md",
    "ustarevshih_par": 3
   },
   {
@@ -77,7 +93,19 @@
    "ustarevshih_par": 3
   },
   {
+   "osnovanie": "реальные данные/материалы/7440-62-2.md",
+   "ustarevshih_par": 2
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-03-1.md",
+   "ustarevshih_par": 2
+  },
+  {
    "osnovanie": "реальные данные/материалы/7440-23-5.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-05-3.md",
    "ustarevshih_par": 1
   }
  ],
@@ -93,6 +121,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "работа и и/изделия/SkyNet-LegActuator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-LegActuator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
    "tip": "id/stem"
@@ -100,6 +138,106 @@
   {
    "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-PowerBackpack.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/asrg__ии.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/asrg__ии.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/asrg__ии_часть_alternator__ии.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/asrg__ии_часть_regenerator__ии.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/asrg__ии_часть_regenerator__ии.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/halve.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "работа и и/изделия/tsa.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/tsa.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/active_denial_system.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/active_denial_system.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/active_denial_system.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ads-b_priemnik.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ads-b_priemnik.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/alyuminievo-vozdushnye_toplivnye_elementy.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/an_prc-117g.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -113,6 +251,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/apa.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/apa.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/apa.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
    "tip": "id/stem"
@@ -120,6 +273,16 @@
   {
    "osnovanie": "реальные данные/изделия/asrg.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/asrg.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -133,6 +296,136 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/boston_dynamics_atlas.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/brainchip_akida_2.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/coilgun_gr1_anvil.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dea.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dmfc_generator_efoy.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvoinaya_sshitaya_magnitnaya_myshtsa_unist.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/dvs.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektroflyuidnye_volokna_mit.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
    "tip": "id/stem"
@@ -158,6 +451,216 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/emi-generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/event_cameras.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eversense_e3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eversense_e3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/eversense_e3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_boson_640.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_boson_640.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/flir_lwir_2.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/g-2000.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gps_ins_an_vsn_8.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gusenichnaya_platforma_themis.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/gusenichnaya_platforma_themis.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/hasel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/heartmate_3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/heartmate_3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/heartmate_3.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/ibm_northpole.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/induktivnyi_nakopitel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/infuzionnaya_pompa_tpn.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/ipmc.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
    "tip": "id/stem"
@@ -170,6 +673,46 @@
   {
    "osnovanie": "реальные данные/изделия/ipmc.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_9602.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_sbd.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/iridium_sbd.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kapillyarnaya_teplovaya_trubka.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -183,6 +726,36 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/kaskadnyi_stirling-kriokuler.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kaskadnyi_stirling-kriokuler.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_roboplatforma_kiva.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnaya_roboplatforma_kiva.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kolesnoe_shassi_ninja_h2r.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/kondensatory_keramicheskie.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
    "tip": "id/stem"
@@ -198,6 +771,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/kondensatory_keramicheskie.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kondensatory_keramicheskie.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/kondensatory_keramicheskie.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/layer_7t.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
    "tip": "id/stem"
@@ -210,6 +798,41 @@
   {
    "osnovanie": "реальные данные/изделия/layer_7t.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/layer_7t.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/legkii_bpla_planer_raven.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/lidar_robosense_ac1.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -223,6 +846,46 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/7440-61-1.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/7440-61-1.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/m829a4_apfsds.md",
+   "zavisimyi": "реальные данные/материалы/7440-61-1.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/marx_generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/marx_generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/marx_generator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
    "tip": "id/stem"
@@ -238,6 +901,96 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mednyi_provod.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mednyi_provod.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mednyi_provod.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-imu.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-imu.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mems-mikrofonov.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mikrokanalnye_ohlazhdayuschie_plastiny.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/minigun_m134.md",
+   "zavisimyi": "реальные данные/материалы/7440-47-3.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/minigun_m134.md",
+   "zavisimyi": "реальные данные/материалы/7440-47-3.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/minigun_m134.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/minigun_m134.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/minigun_m134.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
    "tip": "id/stem"
@@ -250,6 +1003,21 @@
   {
    "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -263,6 +1031,16 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mmrtg.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/mptm.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
    "tip": "id/stem"
@@ -270,6 +1048,126 @@
   {
    "osnovanie": "реальные данные/изделия/mptm.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mptm.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mptm.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mptm.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mvad.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mvad.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mvad.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mwir_nbn_640.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/naklonnyi_elektorrotornyj_dvizhitel_u15ii.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nasa_asc-e_srsc.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nasa_asc-e_srsc.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nasa_asc-e_srsc.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/neurointerfeis_openbci_cyton.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/nvidia_jetson_orin_nano.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/obd-ii.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/obd-ii.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/opletku_iz_tokoprovodyaschih_izolirovannyh_provodov.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -283,6 +1181,21 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/pezoelektricheskii_gromkogovoritel.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
    "tip": "id/stem"
@@ -295,6 +1208,16 @@
   {
    "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -313,6 +1236,66 @@
    "tip": "материал"
   },
   {
+   "osnovanie": "реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/radiatsionno-stoikii_neiromorfnyi_tmr.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/reversivnye_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/reversivnye_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/reversivnye_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/rt_1523_sincgars.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/sic_mosfet.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/sic_mosfet.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/sic_mosfet.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/starlink_mini.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/starlink_mini.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
    "osnovanie": "реальные данные/изделия/stm32.md",
    "zavisimyi": "реальные данные/материалы/7440-22-4.md",
    "tip": "id/stem"
@@ -325,6 +1308,121 @@
   {
    "osnovanie": "реальные данные/изделия/stm32.md",
    "zavisimyi": "реальные данные/материалы/7440-22-4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/teng.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/teng.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/teng.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termomoduli_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termomoduli_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/termomoduli_pelte.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv-lenty.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tpv.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnye_akkumulyatory.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tverdotelnyi_mmwave_radar.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/tyazheloe_gusenichnoe_shassi_ripsaw_m5.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "материал"
   },
   {
@@ -395,6 +1493,16 @@
   {
    "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
    "tip": "материал"
   },
   {
@@ -413,6 +1521,26 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/12060-58-1.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12069-32-8.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1308-96-9.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1314-62-1.md",
+   "zavisimyi": "реальные данные/материалы/7440-62-2.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/1344-28-1.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
    "tip": "альтернатива"
@@ -423,8 +1551,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/7439-93-2.md",
+   "zavisimyi": "реальные данные/материалы/7440-66-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7440-66-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-95-4.md",
+   "zavisimyi": "реальные данные/материалы/7440-66-6.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/7439-98-7.md",
    "zavisimyi": "реальные данные/материалы/7440-03-1.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-98-7.md",
+   "zavisimyi": "реальные данные/материалы/7440-62-2.md",
    "tip": "альтернатива"
   },
   {
@@ -433,48 +1581,8 @@
    "tip": "альтернатива"
   },
   {
-   "osnovanie": "реальные данные/материалы/7440-33-7.md",
-   "zavisimyi": "реальные данные/материалы/7440-25-7.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-05-3.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-05-3.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-06-4.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-06-4.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-22-4.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-57-5.md",
-   "zavisimyi": "реальные данные/материалы/7440-22-4.md",
-   "tip": "альтернатива"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-62-2.md",
-   "zavisimyi": "реальные данные/материалы/7440-03-1.md",
-   "tip": "md-ссылка"
-  },
-  {
-   "osnovanie": "реальные данные/материалы/7440-62-2.md",
-   "zavisimyi": "реальные данные/материалы/7440-03-1.md",
+   "osnovanie": "реальные данные/материалы/7440-42-8.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
    "tip": "альтернатива"
   },
   {
@@ -485,6 +1593,16 @@
   {
    "osnovanie": "реальные данные/материалы/7440-67-7.md",
    "zavisimyi": "реальные данные/материалы/7440-25-7.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-67-7.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-67-7.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
    "tip": "альтернатива"
   },
   {
@@ -503,8 +1621,28 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/ag_in_cd.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ag_in_cd.md",
+   "zavisimyi": "реальные данные/материалы/7440-58-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/al_6061-t6.md",
+   "zavisimyi": "реальные данные/материалы/7440-66-6.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/aquamet_17_22.md",
    "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bronze_cusn.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "альтернатива"
   },
   {
@@ -513,13 +1651,53 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/bt_resin.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/cuag0_1.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/cuchr1zr.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/cuchr1zr.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/cufe2p.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/duplex_stal_2205.md",
    "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/fosfornaya_bronza.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/fosfornaya_bronza.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/gdbco.md",
    "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/latun_c36000.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "альтернатива"
   },
   {
@@ -538,6 +1716,11 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/nichrome.md",
+   "zavisimyi": "реальные данные/материалы/7440-47-3.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/pd_c.md",
    "zavisimyi": "реальные данные/материалы/7440-05-3.md",
    "tip": "альтернатива"
@@ -550,6 +1733,11 @@
   {
    "osnovanie": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
    "zavisimyi": "реальные данные/материалы/7440-22-4.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/provodnikovaya_nanoreshetka.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "альтернатива"
   },
   {
@@ -643,6 +1831,21 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/ta-10w.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/w-ni-fe.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/w-ni-fe.md",
+   "zavisimyi": "реальные данные/материалы/7440-61-1.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/AMS 6440.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
    "tip": "md-ссылка"
@@ -650,6 +1853,11 @@
   {
    "osnovanie": "реальные данные/стандарты/ASTM A295.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM B152.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "md-ссылка"
   },
   {
@@ -663,8 +1871,18 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ASTM B760.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "md-ссылка"
+  },
+  {
    "osnovanie": "реальные данные/стандарты/ASTM E140.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM F288.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
    "tip": "md-ссылка"
   },
   {
@@ -728,8 +1946,73 @@
    "tip": "md-ссылка"
   },
   {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 859-2014.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/технологии/volochenie.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/доработанная ии реализация/часть_aerostat_передатчик/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/доработанная ии реализация/часть_aerostat_bomber_передатчик/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -738,8 +2021,423 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/доработанная ии реализация/часть_hk_drone_связной_модуль/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/active_denial_system/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/iridium_9602/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_вычислительный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_движительный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_сенсорный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/доработанная ии реализация/часть_hk_submarine_энергетическая_установка/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/minigun_m134/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_вычислительный_блок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_движитель/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_клешня/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_сенсорный_модуль/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/доработанная ии реализация/часть_hydrobot_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/unitree_g1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/brainchip_akida_2_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/ibm_northpole/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/marcus_wright/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -748,8 +2446,338 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_водомётный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_вычислительный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_сенсорный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/доработанная ии реализация/часть_mk_naval_энергетическая_установка/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_вычислительный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_движительный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_сенсорный_комплекс/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/доработанная ии реализация/часть_mk_sub_энергетическая_установка/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/iridium_sbd/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/lidar_robosense_ac1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/tverdotelnyi_mmwave_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/rev9/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -758,8 +2786,218 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/часть_core_контур_охлаждения/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/доработанная ии реализация/часть_core_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/aesa_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/skynet_core/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_контур_охлаждения/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/доработанная ии реализация/часть_defense_grid_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/aesa_radar/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -768,8 +3006,98 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/minigun_m134/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -778,8 +3106,38 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1000/реальная реализация/povorotnoe_uplotnenie/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/elektroflyuidnye_volokna_mit/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -788,8 +3146,23 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -798,8 +3171,78 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t300/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -808,8 +3251,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t3000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -818,8 +3281,38 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t400/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t500/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -828,8 +3321,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t5000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -838,8 +3351,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t600/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
    "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -848,8 +3381,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t70/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -858,8 +3411,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t70/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t700/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -868,8 +3441,58 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t700/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t800/доработанная ии реализация/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-06-4.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/доработанная ии реализация/часть_t800_оптический_сенсор_1/часть_t800_оптический_сенсор_1_бронеплита/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-33-7.md",
    "tip": "используемый материал"
   },
   {
@@ -878,8 +3501,18 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t800/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -888,8 +3521,93 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/coilgun_gr1_anvil/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/minigun_m134/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/minigun_m134/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t850/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -898,8 +3616,38 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t850/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t888/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -908,8 +3656,68 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t888/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/hasel/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/часть_t900_вычислительный_блок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/часть_t900_плазменный_модуль/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/часть_t900_сенсорный_блок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/часть_t900_эндоскелет_с_приводами/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/доработанная ии реализация/часть_t900_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t900/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -918,8 +3726,63 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t900/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/часть_t950_вычислительный_блок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/часть_t950_руки_со_вооружением/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/часть_t950_сенсорный_блок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/часть_t950_эндоскелет_с_приводами/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/доработанная ии реализация/часть_t950_энергоблок/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t950/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -928,8 +3791,33 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t950/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/tverdotelnye_akkumulyatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_rip/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -938,8 +3826,28 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   },
   {
@@ -948,8 +3856,58 @@
    "tip": "используемый материал"
   },
   {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/naklonnyi_elektorrotornyj_dvizhitel_u15ii/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/brainchip_akida_2/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/kapillyarnaya_teplovaya_trubka/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
    "osnovanie": "результаты/модели/turret/реальная реализация/kondensatory_keramicheskie/_index.md",
    "zavisimyi": "реальные данные/материалы/7440-02-0.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/kondensatory_keramicheskie/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/mikrokanalnye_ohlazhdayuschie_plastiny/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/nasa_asc-e_srsc/_index.md",
+   "zavisimyi": "реальные данные/материалы/7440-50-8.md",
    "tip": "используемый материал"
   }
  ],
