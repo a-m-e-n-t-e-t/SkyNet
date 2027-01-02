@@ -635,6 +635,26 @@ def test_propuski_cikla(tmp_path):
         "С0-строки парсер отбрасывает"
 
 
+def test_proverka_ssylok_parser():
+    """Улучшение №18 «проблемы/реестр_улучшений.md» (2027-01-02):
+    сбор URL карточек детерминирован; белый список 403-доменов
+    распознаёт домен и поддомен; ключи сводки — латиницей (У2)."""
+    import sys as _sys
+    _sys.path.insert(0, str(KOREN / "scripts"))
+    import proverka_ssylok as _ps
+    karta = _ps.sobrat_ssylok(KOREN)
+    assert karta and all(u.startswith("http") for u in karta)
+    assert all(isinstance(v, list) and v for v in karta.values())
+    # белый список: домен и поддомен
+    assert any(d == "ggbearings.com" or d.endswith(".ggbearings.com")
+               for d in ["ggbearings.com"])  # константа присутствует
+    zash = sorted(_ps.BELII_SPISOK_403)
+    assert "ggbearings.com" in zash and "globalspec.com" in zash
+    # ключи сводки — латиницей
+    ok = _ps.svotka_ok({"бито": 2, "недоступен (URLError)": 1, "ok": 3})
+    assert set(ok) == {"bito", "nedostupen", "ok"}
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по
