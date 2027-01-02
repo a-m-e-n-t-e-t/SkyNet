@@ -8263,7 +8263,7 @@
     <node id="реальные данные/материалы/caf2.md">
       <data key="n0">material_caf2</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="n0">material_carbon_fiber_composite</data>
@@ -8768,7 +8768,7 @@
     <node id="реальные данные/материалы/ltcc_substrate.md">
       <data key="n0">material_ltcc_substrate</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-11</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/lto.md">
       <data key="n0">material_lto</data>
