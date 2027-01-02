@@ -15,8 +15,8 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 295,
-  "pokrytyh_protokolom": 8956,
+  "ustarevshih_par": 301,
+  "pokrytyh_protokolom": 8950,
   "odnostoronnih_alternativ": 5
  },
  "top_osnovaniy": [
@@ -35,6 +35,10 @@
   {
    "osnovanie": "реальные данные/материалы/66796-30-3.md",
    "ustarevshih_par": 10
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sb2te3.md",
+   "ustarevshih_par": 6
   },
   {
    "osnovanie": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
@@ -321,6 +325,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/12055-23-1.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/1304-82-1.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/1309-48-4.md",
    "zavisimyi": "реальные данные/материалы/cr2o3.md",
    "tip": "альтернатива"
@@ -411,6 +425,16 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/aist.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/aist.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/fr4.md",
    "zavisimyi": "реальные данные/материалы/bt_abf_substrate.md",
    "tip": "md-ссылка"
@@ -421,8 +445,18 @@
    "tip": "альтернатива"
   },
   {
+   "osnovanie": "реальные данные/материалы/gete_n.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
+   "tip": "альтернатива"
+  },
+  {
    "osnovanie": "реальные данные/материалы/grafen.md",
    "zavisimyi": "реальные данные/материалы/155090-83-8.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/gst.md",
+   "zavisimyi": "реальные данные/материалы/sb2te3.md",
    "tip": "альтернатива"
   },
   {
