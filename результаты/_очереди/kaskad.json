@@ -15,12 +15,595 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
-  "pokrytyh_protokolom": 9208,
+  "ustarevshih_par": 113,
+  "pokrytyh_protokolom": 9105,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/9004-34-6.md",
+   "ustarevshih_par": 107
+  },
+  {
+   "osnovanie": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nmc_graphite.md",
+   "ustarevshih_par": 1
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ionogel.md",
+   "ustarevshih_par": 1
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/glyukoznyi_bte_zebda.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/litii-tionilhloridnye_batarei.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/superkondensatory.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/174899-82-2.md",
+   "zavisimyi": "реальные данные/материалы/ionogel.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/25038-59-9.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7719-09-7.md",
+   "zavisimyi": "реальные данные/материалы/socl2_lialcl4_electrolit.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9002-88-4.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9003-07-0.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/9004-70-0.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/lifepo4.md",
+   "zavisimyi": "реальные данные/материалы/nmc_graphite.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM D646.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IEC 62391-1.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/aerostat_bomber/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/grace/реальная реализация/glyukoznyi_bte_zebda/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/harvester/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk003/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_aerial/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_ball/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_crawler/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_drone/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_heat_ray/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hovercraft/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_hydrofoil/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_jet/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_mini_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_satellite/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_submarine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hk_walker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/hydrobot/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/i950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/john_henry/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav11/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav21/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav31/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav41/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/lav51/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_naval/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/mk_sub/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/moto_terminator/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh101/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh107/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh201/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh207/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nh301/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha10/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha17/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha27/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/nha30/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev6/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rv12_dart/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd50/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd60/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd80/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sd90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/sea_scorpion/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/seeker/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_core/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/skynet_defense_grid/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_bomb/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_mine/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/spider_tank/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t100_wheeled/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t20/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t200/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t202/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t204/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t720/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t799/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t7t/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t808/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t810/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t820/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t831/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t835/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t882/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t90/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/tq7/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/turret/реальная реализация/superkondensatory/_index.md",
+   "zavisimyi": "реальные данные/материалы/9004-34-6.md",
+   "tip": "используемый материал"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
