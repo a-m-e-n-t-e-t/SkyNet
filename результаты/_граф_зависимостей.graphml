@@ -8883,7 +8883,7 @@
     <node id="реальные данные/материалы/ndbco.md">
       <data key="n0">material_ndbco</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/ndfeb.md">
       <data key="n0">material_ndfeb</data>
@@ -9293,7 +9293,7 @@
     <node id="реальные данные/материалы/smbco.md">
       <data key="n0">material_smbco</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/smco.md">
       <data key="n0">material_smco</data>
