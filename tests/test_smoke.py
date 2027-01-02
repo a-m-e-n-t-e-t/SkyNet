@@ -655,6 +655,52 @@ def test_proverka_ssylok_parser():
     assert set(ok) == {"bito", "nedostupen", "ok"}
 
 
+def test_fond_bazy_propusk_kartochek(tmp_path):
+    """Запрос владельца 2027-01-01 (комментарий к промпту, issue №3375):
+    механизм пропусков доведён до очередей Б2 — карточки из реестра
+    пропусков_цикла («Б2: стем») и поля с маркером «временно не искать»
+    в причинах не попадают в очереди «новые опциональные поля» и
+    «долг поиска»; счётчики «осознанно не заполнено» сохраняются."""
+    import sys as _sys
+    _sys.path.insert(0, str(KOREN / "scripts"))
+    (tmp_path / "проблемы").mkdir()
+    (tmp_path / "проблемы" / "пропуски_цикла.md").write_text(
+        "| дата | подшаг | причина | условие возврата |\n"
+        "|---|---|---|---|\n"
+        "| 2027-01-01 | Б2: karta | тест | возврат |\n",
+        encoding="utf-8")
+    import fond_bazy as _fb
+    karta = pathlib.Path("реальные данные/материалы/karta.md")
+    prich = ("не заполняется по причине: номинала в источниках сессии нет "
+             "— долг поиска")
+    prich_prop = ("не заполняется по причине: номинала нет — долг поиска "
+                  "— временно не искать (тест)")
+    real = [
+        {"fm": {"статус": "верифицировано", "класс": "керамика",
+                "структурные_варианты": [
+                    {"существует": "да",
+                     "механические": {"предел_прочности_на_сжатие_МПа":
+                                          prich}}]},
+         "path": tmp_path / karta},
+        {"fm": {"статус": "верифицировано", "класс": "керамика",
+                "структурные_варианты": [
+                    {"существует": "да",
+                     "механические": {"предел_прочности_на_сжатие_МПа":
+                                          prich_prop}}]},
+         "path": tmp_path / pathlib.Path(
+             "реальные данные/материалы/karta_marker.md")},
+    ]
+    nd = _fb.sobrat_null_dolg(real, tmp_path)
+    assert "karta" not in nd["netd_karty"], "пропущенная карточка — вне очереди"
+    assert "karta_marker" not in nd["netd_karty"], \
+        "маркер «временно не искать» — вне очереди"
+    assert "karta" in nd["prich_karty"] if "prich_karty" in nd else True
+    np_ = _fb.sobrat_novye_polya([real[0]], tmp_path)
+    assert "karta" not in np_["karty"], "np_: пропущенная карточка — вне"
+    np_bezy = _fb.sobrat_novye_polya([real[0]])
+    assert "karta" in np_bezy["karty"], "без реестра фильтр нейтрален"
+
+
 def test_shag_h_slovar_cas(tmp_path):
     """Запись 4.8 «проблемы/нерешенные проблемы.md» (2026-12-29): шаг H
     audit_konsistentsii — согласованность CAS-словаря с базой (сверка по

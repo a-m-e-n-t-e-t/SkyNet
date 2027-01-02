@@ -134,8 +134,8 @@ def build_1(b: Baza) -> str:
     #    scripts/fond_bazy.py sobrat_null_dolg (перенос 2026-12-06 без
     #    изменения алгоритма — одно место логики, F26; тот же сбор — у
     #    master_cycle.py, стадия Б2); здесь — только рендеринг ──
-    nd = fb.sobrat_null_dolg(real)
-    np_ = fb.sobrat_novye_polya(real)   # запись 3, 2026-12-29 — новые опц. поля
+    nd = fb.sobrat_null_dolg(real, b.root)
+    np_ = fb.sobrat_novye_polya(real, b.root)   # запись 3, 2026-12-29 — новые опц. поля
     # запись 2 расширения владельца 2026-12-28 («во всей базе а не только
     # в папке материалы»): единый сбор замаскированных долгов по ВСЕМ зонам
     # — fond_bazy.sobrat_zamaskirovannyie_dolgi(b); сводка и раздел ниже

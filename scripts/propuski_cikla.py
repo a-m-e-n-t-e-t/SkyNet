@@ -73,3 +73,18 @@ def propushen(stadia_id: str, ochered: str,
         elif ps.strip().upper() == stadia_id.upper():
             return p
     return None
+
+
+def stemy_propusheno(root: pathlib.Path, stadia_id: str) -> frozenset[str]:
+    """Стемы карточек, поставленных на временный пропуск УРОВНЯ КАРТОЧКИ:
+    строки реестра с подшагом «<стадия>: <стем>» (третья форма подшага —
+    для очередей карточек, например очереди Б2 «новые опциональные поля»
+    и «долг поиска»; запрос владельца 2027-01-01 — «механизм не был
+    реализован до конца»). Сборщики очередей исключают такие карточки;
+    очередь остаётся видимой в трекере без пропущенных карточек, долг не
+    снимается. С0-строки отброшены chitat_propuski."""
+    return frozenset(
+        p["podshag"].split(":", 1)[1].strip()
+        for p in chitat_propuski(root)
+        if p["podshag"].split(":", 1)[0].strip().upper() == stadia_id.upper()
+        and ":" in p["podshag"])

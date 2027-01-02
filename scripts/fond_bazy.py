@@ -57,6 +57,7 @@ from collections import Counter
 # кэшируется декоратором baza.kesh_sobralki — один прогон
 # ediny_treker.py звал этот сборщик 2 раза (дважды внутри
 # mcyc.sobrat_dannye: ediny_treker и build_12).
+import propuski_cikla as prop_c  # noqa: E402 — реестр временных пропусков подшагов
 from baza import Baza, heading_stem, kesh_sobralki  # noqa: F401 — единый скан базы (тип для подсказок; heading_stem — H1-стем карточки: правило аудита дублей-заглушек)
 from konstanty import (NOVYE_POLYA_KANONA,  # noqa: F401 — новые опц. поля канона 2026-12-29: очередь заполнения (запись 3)
                        STUB_STATUSES)
@@ -215,7 +216,8 @@ BLOKI_SVOISTV = (("механические", "мех"),
 
 # ═══════════════ подсчёт null-долга (перенос из Трекера 1) ═══════════════
 
-def sobrat_null_dolg(real: list[dict]) -> dict:
+def sobrat_null_dolg(real: list[dict],
+                root: pathlib.Path | None = None) -> dict:
     """Заполненность значений полей карточек материалов (директивы
     2026-12-02/03/06). Перенесено из issue_trackers.build_1 БЕЗ изменения
     алгоритма (2026-12-06, единый алгоритм): то же поведение, те же
@@ -250,9 +252,12 @@ def sobrat_null_dolg(real: list[dict]) -> dict:
     mask_karty: dict[str, dict[str, set[str]]] = {}
     blok_polya: dict[str, str] = {}          # поле → блок
     karty_null: list[tuple[str, dict[str, set[str]]]] = []  # стем → блок → поля
+    prop = prop_c.stemy_propusheno(root, "Б2") if root is not None else frozenset()
     for c in real:
         if status_of(c["fm"]) in STUB_STATUSES or not status_of(c["fm"]):
             continue      # пустые шаблоны — секция «Приоритет заполнения»
+        if c["path"].stem in prop:
+            continue      # временный пропуск карточки (реестр пропусков_цикла)
         po_karte: dict[str, set[str]] = {}
         for v in c["fm"].get("структурные_варианты") or []:
             if not isinstance(v, dict) or str(v.get("существует")) != "да":
@@ -268,6 +273,8 @@ def sobrat_null_dolg(real: list[dict]) -> dict:
                     if osoznanno_nezapolneno(val):
                         prich_b[blok] += 1
                         prich_p[k] += 1
+                        if "временно не искать" in str(val):
+                            continue   # временный пропуск поля (запрос владельца 2027-01-01)
                         if prichina_net_dannyh(val):
                             netd_b[blok] += 1
                             netd_p[k] += 1
@@ -332,7 +339,8 @@ def sobrat_null_dolg(real: list[dict]) -> dict:
 # шаг 6, issue №3375) — ре-экспорт имён ниже, при основном блоке.
 
 
-def sobrat_novye_polya(real: list[dict]) -> dict:
+def sobrat_novye_polya(real: list[dict],
+                root: pathlib.Path | None = None) -> dict:
     """Очередь заполнения новых опциональных полей канона (запись 3
     «проблемы/нерешенные проблемы.md», 2026-12-29 — «в едином трекере
     не отображаются проблемы с новыми опциональными полями»): карточки
@@ -351,12 +359,15 @@ def sobrat_novye_polya(real: list[dict]) -> dict:
     «vsego»: N, «karty»: {стем: N полей}} — рендер: раздел «Новые
     опциональные поля» Трекера 1 (issue_trackers.py); результат — в
     ст_б2, сводку и детально (sobrat_dannye)."""
+    prop = prop_c.stemy_propusheno(root, "Б2") if root is not None else frozenset()
     po_polyam: dict[str, set[str]] = {}   # поле → стемы
     for c in real:
         fm = c["fm"] or {}
         if status_of(fm) in STUB_STATUSES or not status_of(fm):
             continue      # заглушки — секция «Приоритет заполнения»
         stem = c["path"].stem
+        if stem in prop:
+            continue      # временный пропуск карточки (реестр пропусков_цикла)
         klass = str(fm.get("класс") or "")
         vstrechaetsya: set[str] = set()
         for v in fm.get("структурные_варианты") or []:
@@ -548,13 +559,13 @@ def sobrat_dannye(b: Baza) -> dict:
 
     # ── Б2: материалы (real) + фантастические (для С2 канона) ──
     real = b.zone("реальные данные/материалы")
-    nd = sobrat_null_dolg(real)
+    nd = sobrat_null_dolg(real, b.root)
     dc = sobrat_dubli_cas(real)
     dz = sobrat_dubli_zaglushek(real)   # повторяющийся аудит дублей-заглушек (запись 3)
     sd = sobrat_skrytye_dubli(real)   # повторяющийся аудит скрытых дублей (запись 2026-12-19)
     bvc = sobrat_veschestva_bez_cas(real)  # вещества без CAS — обязанность чистых классов
     dsv = sobrat_diapazony_svoystv(real)   # диапазоны свойств — наихудшие значения (запись владельца 2026-12-20)
-    np_ = sobrat_novye_polya(real)   # новые опц. поля канона без значения/причины — очередь заполнения (запись 3, 2026-12-29)
+    np_ = sobrat_novye_polya(real, b.root)   # новые опц. поля канона без значения/причины — очередь заполнения (запись 3, 2026-12-29)
     fd = sobrat_flagi_dubley(real, dc, dz, sd)   # флаги дублей очередей заполнения — проверка ДО веб-поиска (запись владельца № 2, 2026-12-26)
     cas_s = _cas_statistika(real)
     zaglushki = [c for c in real if status_of(c["fm"]) in STUB_STATUSES]
