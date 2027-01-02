@@ -18,7 +18,7 @@
     <data key="g1">30249</data>
     <data key="g2">3061</data>
     <data key="g3">2431</data>
-    <data key="g4">766</data>
+    <data key="g4">805</data>
     <data key="g5">5</data>
     <node id="работа и и/изделия/SkyNet-LegActuator.md">
       <data key="n0">izdelie_SkyNet-LegActuator</data>
@@ -8033,7 +8033,7 @@
     <node id="реальные данные/материалы/a36.md">
       <data key="n0">material_a36</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/a572.md">
       <data key="n0">material_a572</data>
@@ -8073,7 +8073,7 @@
     <node id="реальные данные/материалы/ag_pena.md">
       <data key="n0">material_ag_pena</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/agm_steklovolokno.md">
       <data key="n0">material_agm_steklovolokno</data>
@@ -8088,12 +8088,12 @@
     <node id="реальные данные/материалы/al_2024-t3.md">
       <data key="n0">material_al_2024-t3</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_5052-h32.md">
       <data key="n0">material_al_5052-h32</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_6061-t6.md">
       <data key="n0">material_al_6061-t6</data>
@@ -8103,27 +8103,27 @@
     <node id="реальные данные/материалы/al_6063-t5.md">
       <data key="n0">material_al_6063-t5</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_6082-t6.md">
       <data key="n0">material_al_6082-t6</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_7075-t6.md">
       <data key="n0">material_al_7075-t6</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_a356-t6.md">
       <data key="n0">material_al_a356-t6</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2026-12-31</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/al_bondwire.md">
       <data key="n0">material_al_bondwire</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/algaas.md">
       <data key="n0">material_algaas</data>
@@ -8138,7 +8138,7 @@
     <node id="реальные данные/материалы/alnico.md">
       <data key="n0">material_alnico</data>
       <data key="n1">реальные данные/материалы</data>
-      <data key="n2">2027-01-01</data>
+      <data key="n2">2027-01-02</data>
     </node>
     <node id="реальные данные/материалы/aluminum_electrolytic.md">
       <data key="n0">material_aluminum_electrolytic</data>
@@ -39609,15 +39609,15 @@
     </edge>
     <edge id="e4583" source="реальные данные/изделия/griffon_8000td.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4584" source="реальные данные/изделия/griffon_8000td.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4585" source="реальные данные/изделия/griffon_8000td.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e4586" source="реальные данные/изделия/griffon_8000td.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">id/stem</data>
@@ -49893,15 +49893,15 @@
     </edge>
     <edge id="e7154" source="реальные данные/изделия/liftsystem.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7155" source="реальные данные/изделия/liftsystem.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7156" source="реальные данные/изделия/liftsystem.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e7157" source="реальные данные/изделия/liftsystem.md" target="реальные данные/материалы/cfrc.md">
       <data key="e0">id/stem</data>
@@ -55489,15 +55489,15 @@
     </edge>
     <edge id="e8553" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8554" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8555" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8556" source="реальные данные/изделия/mmrtg.md" target="реальные данные/материалы/carbon_fiber_composite.md">
       <data key="e0">id/stem</data>
@@ -55913,15 +55913,15 @@
     </edge>
     <edge id="e8659" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8660" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8661" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e8662" source="реальные данные/изделия/mossberg_590.md" target="реальные данные/материалы/steel_4140.md">
       <data key="e0">id/stem</data>
@@ -59345,15 +59345,15 @@
     </edge>
     <edge id="e9517" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9518" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9519" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e9520" source="реальные данные/изделия/nvidia_jetson_orin_nano.md" target="реальные данные/материалы/epoksid_epon_828_teta.md">
       <data key="e0">id/stem</data>
@@ -61797,15 +61797,15 @@
     </edge>
     <edge id="e10130" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">id/stem</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10131" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10132" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e10133" source="реальные данные/изделия/perovskite_tandem.md" target="реальные данные/материалы/low_iron_glass.md">
       <data key="e0">id/stem</data>
@@ -81493,27 +81493,27 @@
     </edge>
     <edge id="e15054" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_2024-t3.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15055" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15056" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15057" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_6082-t6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15058" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_7075-t6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15059" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/al_a356-t6.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15060" source="реальные данные/материалы/al_6061-t6.md" target="реальные данные/материалы/stal_st3.md">
       <data key="e0">альтернатива</data>
@@ -83985,11 +83985,11 @@
     </edge>
     <edge id="e15677" source="реальные данные/материалы/magnitnaya_rezina_ferritovyi_poroshok.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15678" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15679" source="реальные данные/материалы/magnitotverdyi_ferrit.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>
@@ -84397,7 +84397,7 @@
     </edge>
     <edge id="e15780" source="реальные данные/материалы/ndfeb.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e15781" source="реальные данные/материалы/ndfeb.md" target="реальные данные/материалы/magnitotverdyi_ferrit.md">
       <data key="e0">альтернатива</data>
@@ -85481,7 +85481,7 @@
     </edge>
     <edge id="e16051" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16052" source="реальные данные/материалы/q235b.md" target="реальные данные/материалы/e250.md">
       <data key="e0">альтернатива</data>
@@ -85501,7 +85501,7 @@
     </edge>
     <edge id="e16056" source="реальные данные/материалы/q345b.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16057" source="реальные данные/материалы/q345b.md" target="реальные данные/материалы/a572.md">
       <data key="e0">альтернатива</data>
@@ -85537,7 +85537,7 @@
     </edge>
     <edge id="e16065" source="реальные данные/материалы/q355b.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16066" source="реальные данные/материалы/q355b.md" target="реальные данные/материалы/a572.md">
       <data key="e0">альтернатива</data>
@@ -85945,7 +85945,7 @@
     </edge>
     <edge id="e16167" source="реальные данные/материалы/smco.md" target="реальные данные/материалы/alnico.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16168" source="реальные данные/материалы/smco.md" target="реальные данные/материалы/ndfeb.md">
       <data key="e0">альтернатива</data>
@@ -86709,7 +86709,7 @@
     </edge>
     <edge id="e16358" source="реальные данные/материалы/steel_s355.md" target="реальные данные/материалы/a36.md">
       <data key="e0">альтернатива</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16359" source="реальные данные/материалы/steel_s355.md" target="реальные данные/материалы/a572.md">
       <data key="e0">альтернатива</data>
@@ -87697,7 +87697,7 @@
     </edge>
     <edge id="e16605" source="реальные данные/стандарты/ASTM B221.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16606" source="реальные данные/стандарты/ASTM B241.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">md-ссылка</data>
@@ -88097,7 +88097,7 @@
     </edge>
     <edge id="e16705" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16706" source="реальные данные/стандарты/ASTM E140.md" target="реальные данные/материалы/cast_iron.md">
       <data key="e0">md-ссылка</data>
@@ -88481,7 +88481,7 @@
     </edge>
     <edge id="e16801" source="реальные данные/стандарты/EN 755-9.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">md-ссылка</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e16802" source="реальные данные/стандарты/EPJ Appl. Phys. 80, 20901 (2017).md" target="реальные данные/изделия/induktivnyi_nakopitel_часть_coil.md">
       <data key="e0">md-ссылка</data>
@@ -99125,7 +99125,7 @@
     </edge>
     <edge id="e19462" source="результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td/_index.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19463" source="результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -99181,7 +99181,7 @@
     </edge>
     <edge id="e19476" source="результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td_2/_index.md" target="реальные данные/материалы/al_5052-h32.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e19477" source="результаты/модели/hk_hovercraft/реальная реализация/griffon_8000td_2/_index.md" target="реальные данные/материалы/al_6061-t6.md">
       <data key="e0">используемый материал</data>
@@ -129681,7 +129681,7 @@
     </edge>
     <edge id="e27101" source="результаты/модели/t700/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e27102" source="результаты/модели/t700/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
@@ -137961,7 +137961,7 @@
     </edge>
     <edge id="e29171" source="результаты/модели/t_rip/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/al_6063-t5.md">
       <data key="e0">используемый материал</data>
-      <data key="e1">false</data>
+      <data key="e1">true</data>
     </edge>
     <edge id="e29172" source="результаты/модели/t_rip/реальная реализация/mmrtg/_index.md" target="реальные данные/материалы/inconel_625.md">
       <data key="e0">используемый материал</data>
