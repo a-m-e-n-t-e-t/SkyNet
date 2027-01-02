@@ -15,12 +15,515 @@
    "стандарт": 1343
   },
   "osnovaniy_s_zavisimymi": 2431,
-  "ustarevshih_par": 0,
-  "pokrytyh_protokolom": 9190,
+  "ustarevshih_par": 93,
+  "pokrytyh_protokolom": 9116,
   "odnostoronnih_alternativ": 5
  },
- "top_osnovaniy": [],
- "ustarevshie_pary": [],
+ "top_osnovaniy": [
+  {
+   "osnovanie": "реальные данные/материалы/100cr6.md",
+   "ustarevshih_par": 54
+  },
+  {
+   "osnovanie": "реальные данные/материалы/14596-10-2.md",
+   "ustarevshih_par": 8
+  },
+  {
+   "osnovanie": "реальные данные/материалы/39nicrmo3.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12035-04-0.md",
+   "ustarevshih_par": 7
+  },
+  {
+   "osnovanie": "реальные данные/материалы/09g2s.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/09g2.md",
+   "ustarevshih_par": 4
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-89-6.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/11135-81-2.md",
+   "ustarevshih_par": 3
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7439-88-5.md",
+   "ustarevshih_par": 3
+  }
+ ],
+ "ustarevshie_pary": [
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-LegActuator.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "работа и и/изделия/SkyNet-LegActuator.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/bldc.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7439-89-6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7439-89-6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/elektromagnitnye_poroshkovye_mufty_i_tormoza.md",
+   "zavisimyi": "реальные данные/материалы/7439-89-6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/maxon_dcx_32l.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/mit_mini_cheetah_qdd_aktuator.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/planetarnye_rolikovintovye_elektroprivody_s_neodimovymi_magnitami.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/povorotnoe_uplotnenie.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vodometnyi_dvizhitel_castoldi_td490hct.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/vysokotemperaturnyi_sverhprovodyaschii_podshipnik.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "id/stem"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/изделия/zeno_power_am-241.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/107539-20-8.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/12007-25-9.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-06-4.md",
+   "zavisimyi": "реальные данные/материалы/7439-88-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-09-7.md",
+   "zavisimyi": "реальные данные/материалы/11135-81-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-09-7.md",
+   "zavisimyi": "реальные данные/материалы/11135-81-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-16-6.md",
+   "zavisimyi": "реальные данные/материалы/7439-88-5.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-16-6.md",
+   "zavisimyi": "реальные данные/материалы/7439-88-5.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/7440-23-5.md",
+   "zavisimyi": "реальные данные/материалы/11135-81-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/aquamet_17_22.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/bscco.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/duplex_stal_2205.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/gdbco.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/m50.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/nbti.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ndbco.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/po-210.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pu-238.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/pu-238.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "материал"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/smbco.md",
+   "zavisimyi": "реальные данные/материалы/12035-04-0.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/sr-90.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/ss_aisi_304.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stainless_steel_440c.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stal_st3.md",
+   "zavisimyi": "реальные данные/материалы/09g2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stal_st3.md",
+   "zavisimyi": "реальные данные/материалы/09g2s.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/stal_st3.md",
+   "zavisimyi": "реальные данные/материалы/39nicrmo3.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_154cm.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_s355.md",
+   "zavisimyi": "реальные данные/материалы/09g2.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/материалы/steel_s355.md",
+   "zavisimyi": "реальные данные/материалы/09g2s.md",
+   "tip": "альтернатива"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/AMS 6440.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM A295.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ASTM E140.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/DIN 17230.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/IAEA SSR-6.md",
+   "zavisimyi": "реальные данные/материалы/14596-10-2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ISO 683-17.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/JIS G4805.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 19281-2014.md",
+   "zavisimyi": "реальные данные/материалы/09g2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 19281-2014.md",
+   "zavisimyi": "реальные данные/материалы/09g2s.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 19282-73.md",
+   "zavisimyi": "реальные данные/материалы/09g2.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 27772-88.md",
+   "zavisimyi": "реальные данные/материалы/09g2s.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "реальные данные/стандарты/ГОСТ 801-78.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "md-ссылка"
+  },
+  {
+   "osnovanie": "результаты/модели/cameron_phillips/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/marcus_wright/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/rev9/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1000/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t1001/реальная реализация/povorotnoe_uplotnenie/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t300/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t3000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t400/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t500/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t5000/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t600_early/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t70/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t700/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t800/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t850/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t888/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t900/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t950/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_rip/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  },
+  {
+   "osnovanie": "результаты/модели/t_x/реальная реализация/mit_mini_cheetah_qdd_aktuator/_index.md",
+   "zavisimyi": "реальные данные/материалы/100cr6.md",
+   "tip": "используемый материал"
+  }
+ ],
  "odnostoronnie_alternativy": [
   {
    "ot": "реальные данные/материалы/7439-92-1.md",
